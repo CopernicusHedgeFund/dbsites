@@ -170,7 +170,8 @@ def pages(site):
                     + art.tiles([("truck", f'{r["pu"]:,}', "trucks and tractors reported"), ("driver", f'{r["dr"]:,}', "drivers reported"), ("doc", r["dot_number"], "USDOT number"), ("map", st, f'{r["city"]}, {sname}')]))
             size += (f'<h3>Trucks reported: {esc(r["name"])} and the {sname} middle value</h3>'
                      + art.bars([(r["name"], r["pu"], True), (f"{sname} middle value", med_pu, False)], "trucks reported"))
-            p = {"path": base, "hub": None, "h1": f'{r["name"]}: federal mover record',
+            r["_p"] = None
+            p = {"path": base, "hub": None, "h1": f'{r["name"]}, {r["city"]}, {st}: federal mover record',
                  "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
                                           f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), short_title(r["name"], f': USDOT {r["dot_number"]}')),
                  "desc": f'{r["name"]} in {r["city"]}, {sname}: USDOT {r["dot_number"]}, {docket}, {r["pu"]:,} trucks, {r["dr"]:,} drivers, safety rating {rating or "none on file"}. From federal records.',
@@ -185,9 +186,21 @@ def pages(site):
                           (f'Is {r["name"]} registered for interstate moves?', ("Yes. Its federal registration lists it as an interstate carrier with active operating authority." if r["carrier_operation"] == "A"
                                                                                 else "Its federal registration lists it as an intrastate carrier, meaning moves inside one state.")),
                           (f'Does {r["name"]} have a federal safety rating?', (f'Yes: {rating}' + (f', issued {long(r["rated"])}.' if r["rated"] else ".")) if rating else "No. It has no federal safety rating on file, which is the case for most movers.")]}
+            r["_p"] = p
             movers.append(p)
         # ---- state page ----
         lst2 = sorted([x for x in lst if "path" in x], key=lambda x: (-x["pu"], x["name"]))
+        # related movers: same city first, then the rest of the state by closeness in size (internal links)
+        for x in lst2:
+            if not x.get("_p"):
+                continue
+            same = [y for y in lst2 if y is not x and y["city"] == x["city"]]
+            rest = sorted([y for y in lst2 if y is not x and y["city"] != x["city"]], key=lambda y: (abs(y["pu"] - x["pu"]), y["name"]))
+            rel = (same + rest)[:8]
+            if rel:
+                h2 = f'Other movers in {x["city"]} and elsewhere in {sname}' if same else f'Other {sname} movers of a similar size'
+                li = "".join(f'<li><a href="{y["path"]}">{esc(y["name"])}</a>, {esc(y["city"])}: {y["pu"]:,} trucks</li>' for y in rel)
+                x["_p"]["sections"].append({"h2": h2, "html": f'<ul>{li}</ul><p>See all <a href="{spath}">{len(lst2):,} moving companies in {sname}</a>.</p>'})
         trs = "".join(f'<tr><td><a href="{x["path"]}">{esc(x["name"])}</a></td><td>{esc(x["city"])}</td><td>{x["pu"]:,}</td><td>{x["dr"]:,}</td><td>{RATING.get(x["safety_rating"], "None")}</td></tr>' for x in lst2)
         top = lst2[0]; cities = {}
         for x in lst2:

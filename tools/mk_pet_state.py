@@ -164,3 +164,112 @@ page("montana", "Montana", "pet insurance montana", "Pet Insurance in Montana: W
      [["How long is the free look period for pet insurance in Montana?", "15 days from the day you receive the policy, under section 33-24-404 of the Montana Code. It does not apply if you have filed a claim."],
       ["Can a Montana pet insurer apply a waiting period to accidents?", "No. The Montana Pet Insurance Act prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."],
       ["How much training does someone need to sell pet insurance in Montana?", "2 hours before selling, repeated once every 24 months, under section 7 of the act."]])
+
+# ---------------- New Hampshire ----------------
+NH = "https://gc.nh.gov/rsa/html/XXXVII/402-P/402-P-mrg.htm"
+page("new-hampshire", "New Hampshire", "pet insurance new hampshire", "Pet Insurance in New Hampshire: What State Law Requires",
+     "Pet insurance in New Hampshire: what RSA chapter 402-P requires",
+     "New Hampshire's pet insurance law in plain words: a 30-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and what insurers must disclose.",
+     "New Hampshire's pet insurance law is chapter 402-P of the Revised Statutes Annotated. It was enacted in 2023 (chapter 149 of that year's laws) and took effect on January 1, 2024. It sets rules for pet insurance issued to New Hampshire residents or sold in the state. This page explains those rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "nh_rsa", NH, "RSA chapter 402-P as shown November 30, 2026",
+     [("Where the law is", "RSA chapter 402-P, sections 402-P:1 to 402-P:6"),
+      ("In effect since", "January 1, 2024 (Laws of 2023, chapter 149)"),
+      ("Free look period", "30 days from receiving the policy to return it, unless a claim has been filed (RSA 402-P:3, II)"),
+      ("Free look on renewals", "Does not apply to renewals (RSA 402-P:3, II(c))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (RSA 402-P:3, II(b))"),
+      ("Waiting period for accidents", "Prohibited (RSA 402-P:4, II)"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (RSA 402-P:4, II)"),
+      ("Veterinary exam to renew", "The insurer may not require one (RSA 402-P:4, III)"),
+      ("Who must prove a condition is preexisting", "The insurer (RSA 402-P:4, I)")],
+     [("Who the law covers",
+       "<p>Chapter 402-P covers pet insurance issued to New Hampshire residents, sold or offered in the state, or delivered or issued for delivery in the state. New Hampshire's other insurance laws still apply, and this chapter controls where the two differ.</p>"
+       "<p>The chapter also says who may sell it: anyone licensed as an insurance producer in a major line of authority may sell, solicit and negotiate pet insurance. Unlike some other states' pet insurance laws, the chapter has no separate training requirement for sellers and no penalty section of its own. It gives the insurance commissioner power to adopt rules.</p>"),
+      ("A 30-day free look, for new policies only",
+       "<p>You have 30 days from the day you receive a new policy, certificate or rider to examine it and return it, as long as no claim has been filed. The insurer must refund the premium within 30 days after it receives the returned policy.</p>"
+       "<p>New Hampshire spells out one limit that is easy to miss: the right to return does not apply to renewals. It is a right you get when you first buy.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before some coverage begins. In New Hampshire, waiting periods for accidents are prohibited. For illnesses and for orthopedic conditions that do not result from an accident, a waiting period may not exceed 30 days.</p>"
+       "<p>A policy that uses a waiting period must let you waive it by completing a medical examination of your pet. The insurer may require a licensed veterinarian to do the examination, and may require it after purchase. You pay for the examination unless the policy says the insurer covers it. Under the chapter's definition, waiting periods may not be applied to renewals of existing coverage.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>If an insurer excludes a claim as a preexisting condition, the insurer must prove that the exclusion applies to the condition claimed. A condition that was covered in the preceding policy period is not treated as preexisting at renewal, provided there was no break in coverage. That last condition matters: letting a policy lapse and buying again can change how a condition is treated.</p>"
+       "<p>The insurer may not require a veterinary examination of your pet in order to renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose whether the policy excludes preexisting, hereditary, congenital or chronic conditions, and must state that other exclusions may apply. It must disclose waiting or affiliation periods, deductibles, coinsurance, and annual or lifetime limits, and whether your claim history, your pet's age or your location affects coverage or premiums.</p>"
+       "<p>A document called the \"Insurer Disclosure of Important Policy Provisions\" must be delivered in at least 12-point type. A written notice in 12-point boldface must give the Insurance Department's mailing address, toll-free telephone number and website address.</p>"),
+      ("Wellness plans are kept separate",
+       "<p>An insurer may not market a wellness program as pet insurance. If it sells one, buying it cannot be a condition of buying insurance, its costs and terms must be kept separate, it may not duplicate the insurance coverage, its advertising may not be misleading, and a 12-point boldface notice must say that wellness programs are not insurance. Wellness benefits written into the insurance contract itself count as insurance. Your eligibility for a policy cannot depend on joining, or not joining, a wellness program.</p>")],
+     [["How long is the free look period for pet insurance in New Hampshire?", "30 days from the day you receive a new policy, under RSA 402-P:3, II. It does not apply if a claim has been filed, and it does not apply to renewals."],
+      ["Can a New Hampshire pet insurer apply a waiting period to accidents?", "No. RSA 402-P:4, II prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."],
+      ["Who can sell pet insurance in New Hampshire?", "Under RSA 402-P:2, V, anyone licensed as an insurance producer in a major line of authority may sell, solicit and negotiate pet insurance."]])
+
+# ---------------- Ohio ----------------
+OH = "https://codes.ohio.gov/ohio-revised-code/chapter-3970"
+page("ohio", "Ohio", "pet insurance ohio", "Pet Insurance in Ohio: What State Law Requires",
+     "Pet insurance in Ohio: what Revised Code chapter 3970 requires",
+     "Ohio's pet insurance law in plain words: 30 days to cancel for a full refund, no waiting period for accidents, a 30-day cap on illness waiting periods, and required disclosures.",
+     "Ohio's pet insurance law is chapter 3970 of the Ohio Revised Code. It was enacted by Senate Bill 175 of the 135th General Assembly and took effect on January 22, 2025. It sets rules for pet insurance issued to Ohio residents or sold in the state. This page explains those rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "oh_orc", OH, "Ohio Revised Code chapter 3970 as shown November 30, 2026",
+     [("Where the law is", "Ohio Revised Code chapter 3970, sections 3970.01 to 3970.08"),
+      ("In effect since", "January 22, 2025 (Senate Bill 175, 135th General Assembly)"),
+      ("Right to cancel", "30 days after first receiving the policy, for a full refund, if no claim has been made (section 3970.04(B)(1))"),
+      ("Refund deadline", "Within 30 days after the insurer receives timely notice of cancellation (section 3970.04(B)(1))"),
+      ("Waiting period for accidents", "Does not apply to accidents (section 3970.05(C)(2))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (section 3970.05(C)(1))"),
+      ("Waiting period at renewal", "Not allowed on a renewal of existing coverage (section 3970.05(C)(5))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 3970.05(A))")],
+     [("Who the law covers",
+       "<p>Chapter 3970 applies to pet insurance policies issued to an Ohio resident, sold, solicited or negotiated in Ohio, or delivered or issued for delivery in Ohio. Where the chapter is specific, it overrides conflicting general insurance law.</p>"),
+      ("30 days to cancel for a full refund",
+       "<p>Ohio frames the free look as a right to cancel. You may cancel within 30 days after you first receive the policy, rider or certificate and get a full refund, provided no claim has been made under the insurance. The insurer must issue the refund within 30 days after it receives your timely notice of cancellation.</p>"
+       "<p>A notice of this right must be prominently printed on, or attached to, the first page of the policy.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before some coverage begins. In Ohio a waiting period may be no longer than 30 days, and it may apply only to illnesses or orthopedic conditions that do not result from an accident. It does not apply to accidents.</p>"
+       "<p>The policy must allow the waiting period to be waived after a medical examination. The insurer may require a licensed veterinarian to perform it after purchase. You pay for it unless the policy says the insurer pays. A waiting period cannot be applied to a renewal of existing coverage.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>The insurer bears the burden of proving that a preexisting condition exclusion applies to the condition in your claim. A condition that was covered under a policy is not a preexisting condition under any renewal of that policy.</p>"
+       "<p>One difference from several other states: the Ohio chapter, as published, does not contain a line barring insurers from requiring a veterinary examination at renewal. If that matters to you, check the renewal terms in the policy itself.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose exclusions for preexisting, hereditary, congenital and chronic conditions, and any other exclusions. It must disclose waiting and affiliation periods, deductibles, coinsurance and limits. It must say whether your claim history, your pet's age or your location affects coverage or premiums, and whether the underwriter is different from the brand name used in marketing.</p>"
+       "<p>How claims are paid, any benefit schedule, and the basis for usual and customary fees must be disclosed, with links on the insurer's website. A document called the \"Insurer Disclosure of Important Policy Provisions\" must be posted online and provided in at least twelve-point font when a new policy is delivered. The policy must give the insurer's address and customer service telephone number, and if it was issued through an agent, tell you to contact that agent.</p>"),
+      ("Wellness plans, trained agents and rules",
+       "<p>Eligibility for pet insurance cannot be conditioned on taking part in a wellness program, and a wellness program cannot be marketed as pet insurance. If an insurer sells one, it cannot be required for buying insurance, its costs and terms must be kept separate, it may not duplicate the insurance, and buyers must be told it is not pet insurance. Coverage inside a pet insurance policy is insurance even if it is labelled a wellness benefit.</p>"
+       "<p>An agent must be licensed and trained before selling. The training covers preexisting conditions and waiting periods, the difference between insurance and wellness programs, hereditary, congenital and chronic conditions, and rating, underwriting and renewal. The chapter sets no penalties itself. It lets the superintendent of insurance adopt rules to enforce it, and those rules may include penalties.</p>")],
+     [["How long do I have to cancel pet insurance in Ohio for a full refund?", "30 days after you first receive the policy, under section 3970.04(B)(1), if no claim has been made."],
+      ["Can an Ohio pet insurer apply a waiting period to accidents?", "No. Under section 3970.05(C), a waiting period of up to 30 days may apply to illnesses and orthopedic conditions not resulting from an accident, and it does not apply to accidents."],
+      ["When did Ohio's pet insurance law take effect?", "January 22, 2025. It was enacted by Senate Bill 175 of the 135th General Assembly."]])
+
+# ---------------- Rhode Island ----------------
+RI = "https://webserver.rilegislature.gov/Statutes/TITLE27/27-83/INDEX.htm"
+page("rhode-island", "Rhode Island", "pet insurance rhode island", "Pet Insurance in Rhode Island: What the Pet Insurance Act Requires",
+     "Pet insurance in Rhode Island: what the Pet Insurance Act requires",
+     "Rhode Island's Pet Insurance Act in plain words: a 15-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and what insurers must disclose.",
+     "Rhode Island's pet insurance law is chapter 83 of title 27 of the General Laws, the Pet Insurance Act. It was enacted by Public Laws 2025, chapters 422 and 423, and took effect on January 1, 2026. This page explains its rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "ri_gl", RI, "Rhode Island General Laws as shown November 30, 2026",
+     [("Where the law is", "Rhode Island General Laws, title 27, chapter 83, sections 27-83-1 to 27-83-7 (the Pet Insurance Act)"),
+      ("In effect since", "January 1, 2026 (P.L. 2025, chapters 422 and 423)"),
+      ("Free look period", "15 days from receiving the policy to return it, unless a claim has been filed (section 27-83-3(b))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (section 27-83-3(b))"),
+      ("Waiting period for accidents", "Prohibited (section 27-83-4(b))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (section 27-83-4(b))"),
+      ("Veterinary exam to renew", "The insurer may not require one (section 27-83-4)"),
+      ("Who must prove a condition is preexisting", "The insurer (section 27-83-4(a))"),
+      ("Penalties", "Violations are subject to penalties under section 42-14-16 of the General Laws (section 27-83-7)")],
+     [("A new law, in force since January 1, 2026",
+       "<p>Rhode Island's Pet Insurance Act is one of the newer state pet insurance laws. It has seven sections: scope and purpose, definitions, disclosures, policy conditions, sales practices for wellness programs, insurance producer training, and violations.</p>"),
+      ("A 15-day free look",
+       "<p>You have 15 days from the day you receive a new policy, certificate or rider to examine it and return it. The right does not apply if you have filed a claim. The company must refund the premium within 30 days after it receives the returned policy.</p>"
+       "<p>Fifteen days is half the 30 days that some other states give, so the date the policy reaches you matters.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before some coverage begins. Rhode Island prohibits waiting periods for accidents. Waiting periods for illnesses, or for orthopedic conditions that do not result from an accident, may not exceed 30 days.</p>"
+       "<p>An insurer that uses a waiting period must include a provision letting it be waived after a medical examination. The insurer may require a licensed veterinarian to carry out the examination after purchase. You pay for it unless the policy says the insurer will.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>An insurer that relies on a preexisting condition exclusion must prove that the exclusion applies to the condition being claimed. The insurer may not require a veterinary examination of the covered pet for the policy to be renewed.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose whether the policy excludes preexisting conditions, hereditary disorders, congenital anomalies or chronic conditions, and must state that other exclusions may apply if there are any. It must disclose waiting or affiliation periods, deductibles, coinsurance, and annual or lifetime limits. It must say whether it reduces coverage or raises premiums based on claim history, the pet's age, or a change in where you live, and whether the underwriting company differs from the marketing brand name.</p>"
+       "<p>Benefit schedules, the formula for paying claims, and the basis for usual and customary fees must be disclosed. So must any veterinary examination requirement and any waiting period. A document called the \"Insurer Disclosure of Important Policy Provisions\" must be posted on the insurer's website and provided in at least 12-point type when the policy is delivered. A notice in 12-point boldface must give the address and customer service telephone number of the insurer or its agent or broker.</p>"),
+      ("Wellness plans and penalties",
+       "<p>Your eligibility to buy pet insurance cannot depend on joining, or not joining, a separate wellness program. If prescriptive, wellness or other non-insurance benefits are written into a policy, they become part of the contract and must follow the insurance code.</p>"
+       "<p>Violations of the Act are subject to penalties under section 42-14-16 of the General Laws.</p>")],
+     [["How long is the free look period for pet insurance in Rhode Island?", "15 days from the day you receive the policy, under section 27-83-3(b). It does not apply if you have filed a claim."],
+      ["When did Rhode Island's Pet Insurance Act take effect?", "January 1, 2026. It was enacted by Public Laws 2025, chapters 422 and 423."],
+      ["Can a Rhode Island pet insurer apply a waiting period to accidents?", "No. Section 27-83-4(b) prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."]])
