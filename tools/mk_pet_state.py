@@ -637,3 +637,22 @@ qpage("pet-insurance-preexisting-conditions-law", "pet insurance pre existing co
       [["Does pet insurance cover preexisting conditions?", "Usually not. State pet insurance laws allow insurers to exclude preexisting conditions as long as the exclusion is disclosed."],
        ["Who has to prove a condition was preexisting?", "The insurer, in each of the states listed in the table on this page."],
        ["If my pet gets sick while insured, is it preexisting when I renew?", "Under most of these laws, no: a condition that was covered under your policy cannot be treated as preexisting when that policy renews. Check your state's page."]])
+
+qpage("pet-insurance-vet-exam-to-renew", "does pet insurance require a vet exam", "Does Pet Insurance Require a Vet Exam to Renew? By State",
+      "Does pet insurance require a vet exam? What state laws say about renewals",
+      "Can a pet insurer make you get a vet exam before it renews your policy? What state pet insurance laws say, state by state, with the section of law for each.",
+      "Some pet owners worry that an insurer will ask for a new veterinary examination every year and use what it finds to cut their cover. In the states listed here, the law deals with that directly for renewals. This page lists the rule in each state pet insurance law we have read that addresses it, and explains the different rule that applies when you first buy a policy. It is a summary of the law, not legal advice.",
+      "Vet exam to renew, by state", ("veterinary exam to renew", "medical exam to renew"), "{state}",
+      [("At renewal: the insurer may not require an exam",
+        "<p>In each state in the table above, the law says a pet insurer may not require a veterinary examination of your pet in order to renew the policy. The table gives the exact section for each state. A renewal here means a new policy period with the same insurer, or an affiliated one, on substantially the same cover.</p>"
+        "<p>This rule sits next to another one in most of these laws: a condition that was covered under your policy cannot be treated as preexisting when the policy renews. Together they mean a renewal is not a fresh look at your pet's health.</p>"),
+       ("When you first buy: an exam can be asked for",
+        "<p>The renewal rule does not cover a new policy. These laws generally let an insurer ask for an examination when you first buy, and most let you use one to waive a waiting period. Where an exam is required, several of these laws require the insurer to say so clearly before you buy, and to tell you that the records from that exam may lead to a preexisting condition exclusion.</p>"
+        "<p>So the first exam matters. Whatever the vet writes down can be used later to show that a condition was there before the policy began. The insurer still has the burden of proving that.</p>"),
+       ("Switching insurers is not a renewal",
+        "<p>The protection attaches to renewing with the same insurer. If you move to a different company, you are a new applicant: it may ask for an exam, apply its own waiting period, and treat conditions your old policy covered as preexisting. That is worth weighing before you switch for a lower price.</p>"),
+       ("If your state is not listed",
+        "<p>Either your state has no pet insurance law of its own yet, or its law does not address exams at renewal. In that case the policy itself decides. Look for the words examination and renewal in the policy before you buy.</p>")],
+      [["Can a pet insurer require a vet exam to renew my policy?", "Not in the states listed on this page. Their pet insurance laws say the insurer may not require a veterinary examination of the covered pet for renewal."],
+       ["Can a pet insurer require a vet exam when I first buy?", "Generally yes. The renewal rule does not apply to a new policy. Several of these laws require the insurer to disclose an exam requirement before you buy."],
+       ["Does switching pet insurance companies count as renewing?", "No. A renewal is with the same insurer or an affiliate. A new company can ask for an exam and apply its own waiting period and preexisting condition exclusion."]])

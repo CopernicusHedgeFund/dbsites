@@ -140,7 +140,7 @@ class Site:
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">{robots}
 <meta property="og:title" content="{esc(title_tag)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['brand'])}">
+<meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['brand'])}"><meta property="og:image" content="{self.url}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{self.url}/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 {ldh}
