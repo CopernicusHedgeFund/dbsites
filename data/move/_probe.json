@@ -1,0 +1,871 @@
+{
+ "az4n-8mr2": {
+  "name": "Company Census File",
+  "license": null,
+  "licenseId": null,
+  "attribution": null,
+  "rowsUpdatedAt": 1796043124,
+  "columns": [
+   [
+    "mcs150_date",
+    "MCS150_DATE",
+    "text"
+   ],
+   [
+    "add_date",
+    "ADD_DATE",
+    "text"
+   ],
+   [
+    "status_code",
+    "STATUS_CODE",
+    "text"
+   ],
+   [
+    "dot_number",
+    "DOT_NUMBER",
+    "number"
+   ],
+   [
+    "dun_bradstreet_no",
+    "DUN_BRADSTREET_NO",
+    "text"
+   ],
+   [
+    "phy_omc_region",
+    "PHY_OMC_REGION",
+    "text"
+   ],
+   [
+    "safety_inv_terr",
+    "SAFETY_INV_TERR",
+    "text"
+   ],
+   [
+    "carrier_operation",
+    "CARRIER_OPERATION",
+    "text"
+   ],
+   [
+    "business_org_id",
+    "BUSINESS_ORG_ID",
+    "text"
+   ],
+   [
+    "mcs150_mileage",
+    "MCS150_MILEAGE",
+    "text"
+   ],
+   [
+    "mcs150_mileage_year",
+    "MCS150_MILEAGE_YEAR",
+    "text"
+   ],
+   [
+    "mcs151_mileage",
+    "MCS151_MILEAGE",
+    "text"
+   ],
+   [
+    "total_cars",
+    "TOTAL_CARS",
+    "text"
+   ],
+   [
+    "mcs150_update_code_id",
+    "MCS150_UPDATE_CODE_ID",
+    "text"
+   ],
+   [
+    "prior_revoke_flag",
+    "PRIOR_REVOKE_FLAG",
+    "text"
+   ],
+   [
+    "prior_revoke_dot_number",
+    "PRIOR_REVOKE_DOT_NUMBER",
+    "text"
+   ],
+   [
+    "phone",
+    "PHONE",
+    "text"
+   ],
+   [
+    "fax",
+    "FAX",
+    "text"
+   ],
+   [
+    "cell_phone",
+    "CELL_PHONE",
+    "text"
+   ],
+   [
+    "company_officer_1",
+    "COMPANY_OFFICER_1",
+    "text"
+   ],
+   [
+    "company_officer_2",
+    "COMPANY_OFFICER_2",
+    "text"
+   ],
+   [
+    "business_org_desc",
+    "BUSINESS_ORG_DESC",
+    "text"
+   ],
+   [
+    "truck_units",
+    "TRUCK_UNITS",
+    "text"
+   ],
+   [
+    "power_units",
+    "POWER_UNITS",
+    "text"
+   ],
+   [
+    "bus_units",
+    "BUS_UNITS",
+    "text"
+   ],
+   [
+    "fleetsize",
+    "FLEETSIZE",
+    "text"
+   ],
+   [
+    "review_id",
+    "REVIEW_ID",
+    "text"
+   ],
+   [
+    "recordable_crash_rate",
+    "RECORDABLE_CRASH_RATE",
+    "text"
+   ],
+   [
+    "mail_nationality_indicator",
+    "MAIL_NATIONALITY_INDICATOR",
+    "text"
+   ],
+   [
+    "phy_nationality_indicator",
+    "PHY_NATIONALITY_INDICATOR",
+    "text"
+   ],
+   [
+    "phy_barrio",
+    "PHY_BARRIO",
+    "text"
+   ],
+   [
+    "mail_barrio",
+    "MAIL_BARRIO",
+    "text"
+   ],
+   [
+    "carship",
+    "CARSHIP",
+    "text"
+   ],
+   [
+    "docket1prefix",
+    "DOCKET1PREFIX",
+    "text"
+   ],
+   [
+    "docket1",
+    "DOCKET1",
+    "text"
+   ],
+   [
+    "docket2prefix",
+    "DOCKET2PREFIX",
+    "text"
+   ],
+   [
+    "docket2",
+    "DOCKET2",
+    "text"
+   ],
+   [
+    "docket3prefix",
+    "DOCKET3PREFIX",
+    "text"
+   ],
+   [
+    "docket3",
+    "DOCKET3",
+    "text"
+   ],
+   [
+    "pointnum",
+    "POINTNUM",
+    "text"
+   ],
+   [
+    "total_intrastate_drivers",
+    "TOTAL_INTRASTATE_DRIVERS",
+    "text"
+   ],
+   [
+    "mcsipstep",
+    "MCSIPSTEP",
+    "text"
+   ],
+   [
+    "mcsipdate",
+    "MCSIPDATE",
+    "text"
+   ],
+   [
+    "hm_ind",
+    "HM_Ind",
+    "text"
+   ],
+   [
+    "interstate_beyond_100_miles",
+    "INTERSTATE_BEYOND_100_MILES",
+    "text"
+   ],
+   [
+    "interstate_within_100_miles",
+    "INTERSTATE_WITHIN_100_MILES",
+    "text"
+   ],
+   [
+    "intrastate_beyond_100_miles",
+    "INTRASTATE_BEYOND_100_MILES",
+    "text"
+   ],
+   [
+    "intrastate_within_100_miles",
+    "INTRASTATE_WITHIN_100_MILES",
+    "text"
+   ],
+   [
+    "total_cdl",
+    "TOTAL_CDL",
+    "text"
+   ],
+   [
+    "total_drivers",
+    "TOTAL_DRIVERS",
+    "text"
+   ],
+   [
+    "avg_drivers_leased_per_month",
+    "AVG_DRIVERS_LEASED_PER_MONTH",
+    "text"
+   ],
+   [
+    "classdef",
+    "CLASSDEF",
+    "text"
+   ],
+   [
+    "legal_name",
+    "LEGAL_NAME",
+    "text"
+   ],
+   [
+    "dba_name",
+    "DBA_NAME",
+    "text"
+   ],
+   [
+    "phy_street",
+    "PHY_STREET",
+    "text"
+   ],
+   [
+    "phy_city",
+    "PHY_CITY",
+    "text"
+   ],
+   [
+    "phy_country",
+    "PHY_COUNTRY",
+    "text"
+   ],
+   [
+    "phy_state",
+    "PHY_STATE",
+    "text"
+   ],
+   [
+    "phy_zip",
+    "PHY_ZIP",
+    "text"
+   ],
+   [
+    "phy_cnty",
+    "PHY_CNTY",
+    "text"
+   ],
+   [
+    "carrier_mailing_street",
+    "CARRIER_MAILING_STREET",
+    "text"
+   ],
+   [
+    "carrier_mailing_state",
+    "CARRIER_MAILING_STATE",
+    "text"
+   ],
+   [
+    "carrier_mailing_city",
+    "CARRIER_MAILING_CITY",
+    "text"
+   ],
+   [
+    "carrier_mailing_country",
+    "CARRIER_MAILING_COUNTRY",
+    "text"
+   ],
+   [
+    "carrier_mailing_zip",
+    "CARRIER_MAILING_ZIP",
+    "text"
+   ],
+   [
+    "carrier_mailing_cnty",
+    "CARRIER_MAILING_CNTY",
+    "text"
+   ],
+   [
+    "carrier_mailing_und_date",
+    "CARRIER_MAILING_UND_DATE",
+    "text"
+   ],
+   [
+    "driver_inter_total",
+    "DRIVER_INTER_TOTAL",
+    "text"
+   ],
+   [
+    "email_address",
+    "EMAIL_ADDRESS",
+    "text"
+   ],
+   [
+    "review_type",
+    "REVIEW_TYPE",
+    "text"
+   ],
+   [
+    "review_date",
+    "REVIEW_DATE",
+    "text"
+   ],
+   [
+    "safety_rating",
+    "SAFETY_RATING",
+    "text"
+   ],
+   [
+    "safety_rating_date",
+    "SAFETY_RATING_DATE",
+    "text"
+   ],
+   [
+    "undeliv_phy",
+    "UNDELIV_PHY",
+    "text"
+   ],
+   [
+    "crgo_genfreight",
+    "CRGO_GENFREIGHT",
+    "text"
+   ],
+   [
+    "crgo_household",
+    "CRGO_HOUSEHOLD",
+    "text"
+   ],
+   [
+    "crgo_metalsheet",
+    "CRGO_METALSHEET",
+    "text"
+   ],
+   [
+    "crgo_motoveh",
+    "CRGO_MOTOVEH",
+    "text"
+   ],
+   [
+    "crgo_drivetow",
+    "CRGO_DRIVETOW",
+    "text"
+   ],
+   [
+    "crgo_logpole",
+    "CRGO_LOGPOLE",
+    "text"
+   ],
+   [
+    "crgo_bldgmat",
+    "CRGO_BLDGMAT",
+    "text"
+   ],
+   [
+    "crgo_mobilehome",
+    "CRGO_MOBILEHOME",
+    "text"
+   ],
+   [
+    "crgo_machlrg",
+    "CRGO_MACHLRG",
+    "text"
+   ],
+   [
+    "crgo_produce",
+    "CRGO_PRODUCE",
+    "text"
+   ],
+   [
+    "crgo_liqgas",
+    "CRGO_LIQGAS",
+    "text"
+   ],
+   [
+    "crgo_intermodal",
+    "CRGO_INTERMODAL",
+    "text"
+   ],
+   [
+    "crgo_passengers",
+    "CRGO_PASSENGERS",
+    "text"
+   ],
+   [
+    "crgo_oilfield",
+    "CRGO_OILFIELD",
+    "text"
+   ],
+   [
+    "crgo_livestock",
+    "CRGO_LIVESTOCK",
+    "text"
+   ],
+   [
+    "crgo_grainfeed",
+    "CRGO_GRAINFEED",
+    "text"
+   ],
+   [
+    "crgo_coalcoke",
+    "CRGO_COALCOKE",
+    "text"
+   ],
+   [
+    "crgo_meat",
+    "CRGO_MEAT",
+    "text"
+   ],
+   [
+    "crgo_garbage",
+    "CRGO_GARBAGE",
+    "text"
+   ],
+   [
+    "crgo_usmail",
+    "CRGO_USMAIL",
+    "text"
+   ],
+   [
+    "crgo_chem",
+    "CRGO_CHEM",
+    "text"
+   ],
+   [
+    "crgo_drybulk",
+    "CRGO_DRYBULK",
+    "text"
+   ],
+   [
+    "crgo_coldfood",
+    "CRGO_COLDFOOD",
+    "text"
+   ],
+   [
+    "crgo_beverages",
+    "CRGO_BEVERAGES",
+    "text"
+   ],
+   [
+    "crgo_paperprod",
+    "CRGO_PAPERPROD",
+    "text"
+   ],
+   [
+    "crgo_utility",
+    "CRGO_UTILITY",
+    "text"
+   ],
+   [
+    "crgo_farmsupp",
+    "CRGO_FARMSUPP",
+    "text"
+   ],
+   [
+    "crgo_construct",
+    "CRGO_CONSTRUCT",
+    "text"
+   ],
+   [
+    "crgo_waterwell",
+    "CRGO_WATERWELL",
+    "text"
+   ],
+   [
+    "crgo_cargoothr",
+    "CRGO_CARGOOTHR",
+    "text"
+   ],
+   [
+    "crgo_cargoothr_desc",
+    "CRGO_CARGOOTHR_DESC",
+    "text"
+   ],
+   [
+    "owntruck",
+    "OWNTRUCK",
+    "text"
+   ],
+   [
+    "owntract",
+    "OWNTRACT",
+    "text"
+   ],
+   [
+    "owntrail",
+    "OWNTRAIL",
+    "text"
+   ],
+   [
+    "owncoach",
+    "OWNCOACH",
+    "text"
+   ],
+   [
+    "ownschool_1_8",
+    "OWNSCHOOL_1_8",
+    "text"
+   ],
+   [
+    "ownschool_9_15",
+    "OWNSCHOOL_9_15",
+    "text"
+   ],
+   [
+    "ownschool_16",
+    "OWNSCHOOL_16",
+    "text"
+   ],
+   [
+    "ownbus_16",
+    "OWNBUS_16",
+    "text"
+   ],
+   [
+    "ownvan_1_8",
+    "OWNVAN_1_8",
+    "text"
+   ],
+   [
+    "ownvan_9_15",
+    "OWNVAN_9_15",
+    "text"
+   ],
+   [
+    "ownlimo_1_8",
+    "OWNLIMO_1_8",
+    "text"
+   ],
+   [
+    "ownlimo_9_15",
+    "OWNLIMO_9_15",
+    "text"
+   ],
+   [
+    "ownlimo_16",
+    "OWNLIMO_16",
+    "text"
+   ],
+   [
+    "trmtruck",
+    "TRMTRUCK",
+    "text"
+   ],
+   [
+    "trmtract",
+    "TRMTRACT",
+    "text"
+   ],
+   [
+    "trmtrail",
+    "TRMTRAIL",
+    "text"
+   ],
+   [
+    "trmcoach",
+    "TRMCOACH",
+    "text"
+   ],
+   [
+    "trmschool_1_8",
+    "TRMSCHOOL_1_8",
+    "text"
+   ],
+   [
+    "trmschool_9_15",
+    "TRMSCHOOL_9_15",
+    "text"
+   ],
+   [
+    "trmschool_16",
+    "TRMSCHOOL_16",
+    "text"
+   ],
+   [
+    "trmbus_16",
+    "TRMBUS_16",
+    "text"
+   ],
+   [
+    "trmvan_1_8",
+    "TRMVAN_1_8",
+    "text"
+   ],
+   [
+    "trmvan_9_15",
+    "TRMVAN_9_15",
+    "text"
+   ],
+   [
+    "trmlimo_1_8",
+    "TRMLIMO_1_8",
+    "text"
+   ],
+   [
+    "trmlimo_9_15",
+    "TRMLIMO_9_15",
+    "text"
+   ],
+   [
+    "trmlimo_16",
+    "TRMLIMO_16",
+    "text"
+   ],
+   [
+    "trptruck",
+    "TRPTRUCK",
+    "text"
+   ],
+   [
+    "trptract",
+    "TRPTRACT",
+    "text"
+   ],
+   [
+    "trptrail",
+    "TRPTRAIL",
+    "text"
+   ],
+   [
+    "trpcoach",
+    "TRPCOACH",
+    "text"
+   ],
+   [
+    "trpschool_1_8",
+    "TRPSCHOOL_1_8",
+    "text"
+   ],
+   [
+    "trpschool_9_15",
+    "TRPSCHOOL_9_15",
+    "text"
+   ],
+   [
+    "trpschool_16",
+    "TRPSCHOOL_16",
+    "text"
+   ],
+   [
+    "trpbus_16",
+    "TRPBUS_16",
+    "text"
+   ],
+   [
+    "trpvan_1_8",
+    "TRPVAN_1_8",
+    "text"
+   ],
+   [
+    "trpvan_9_15",
+    "TRPVAN_9_15",
+    "text"
+   ],
+   [
+    "trplimo_1_8",
+    "TRPLIMO_1_8",
+    "text"
+   ],
+   [
+    "trplimo_9_15",
+    "TRPLIMO_9_15",
+    "text"
+   ],
+   [
+    "trplimo_16",
+    "TRPLIMO_16",
+    "text"
+   ],
+   [
+    "docket1_status_code",
+    "DOCKET1_STATUS_CODE",
+    "text"
+   ],
+   [
+    "docket2_status_code",
+    "DOCKET2_STATUS_CODE",
+    "text"
+   ],
+   [
+    "docket3_status_code",
+    "DOCKET3_STATUS_CODE",
+    "text"
+   ]
+  ],
+  "sample": [
+   {
+    "mcs150_date": "20260809",
+    "add_date": "19740601",
+    "status_code": "A",
+    "dot_number": "1",
+    "dun_bradstreet_no": "0",
+    "phy_omc_region": "04",
+    "safety_inv_terr": "I",
+    "carrier_operation": "C",
+    "business_org_id": "3",
+    "mcs150_mileage": "1",
+    "mcs150_mileage_year": "2025",
+    "mcs150_update_code_id": "3",
+    "phone": "2222222222",
+    "company_officer_1": "john mary",
+    "business_org_desc": "CORPORATION",
+    "truck_units": "91",
+    "power_units": "91",
+    "bus_units": "0",
+    "fleetsize": "P",
+    "carship": "C;T;I",
+    "total_intrastate_drivers": "0",
+    "mcsipstep": "0",
+    "mcsipdate": "20260602",
+    "hm_ind": "N",
+    "interstate_beyond_100_miles": "1",
+    "interstate_within_100_miles": "1",
+    "intrastate_beyond_100_miles": "0",
+    "intrastate_within_100_miles": "0",
+    "total_cdl": "1",
+    "total_drivers": "2",
+    "classdef": "PRIVATE PROPERTY;AUTHORIZED FOR HIRE",
+    "legal_name": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+    "dba_name": "FMCSA TECHNOLOGY DIVISION",
+    "phy_street": "1200 NEW JERSEY AVENUE SE",
+    "phy_city": "WASHINGTON",
+    "phy_country": "US",
+    "phy_state": "DC",
+    "phy_zip": "20590",
+    "phy_cnty": "001",
+    "carrier_mailing_street": "1200 NEW JERSEY AVENUE SE",
+    "carrier_mailing_state": "DC",
+    "carrier_mailing_city": "WASHINGTON",
+    "carrier_mailing_country": "US",
+    "carrier_mailing_zip": "20590",
+    "carrier_mailing_cnty": "001",
+    "carrier_mailing_und_date": "20230215",
+    "driver_inter_total": "2",
+    "email_address": "carrie@testing.com",
+    "undeliv_phy": "U",
+    "crgo_genfreight": "X",
+    "crgo_passengers": "X",
+    "crgo_cargoothr": "X",
+    "crgo_cargoothr_desc": "UNSPECIFIED",
+    "owntract": "1",
+    "trmtract": "60",
+    "trptract": "30"
+   },
+   {
+    "mcs150_date": "20071214",
+    "add_date": "19740601",
+    "status_code": "I",
+    "dot_number": "4",
+    "dun_bradstreet_no": "3274164",
+    "phy_omc_region": "04",
+    "safety_inv_terr": "I",
+    "carrier_operation": "A",
+    "business_org_id": "1",
+    "mcs150_mileage": "27574",
+    "mcs150_mileage_year": "2005",
+    "mcs150_update_code_id": "3",
+    "phone": "7062835463",
+    "fax": "7062837414",
+    "company_officer_1": "JANET CARRINGTON",
+    "business_org_desc": "INDIVIDUAL",
+    "truck_units": "1",
+    "power_units": "1",
+    "bus_units": "0",
+    "fleetsize": "A",
+    "carship": "C",
+    "docket1prefix": "MC",
+    "docket1": "329366",
+    "total_intrastate_drivers": "0",
+    "mcsipstep": "99",
+    "mcsipdate": "20180517",
+    "hm_ind": "N",
+    "interstate_beyond_100_miles": "1",
+    "interstate_within_100_miles": "0",
+    "intrastate_beyond_100_miles": "0",
+    "intrastate_within_100_miles": "0",
+    "total_cdl": "1",
+    "total_drivers": "1",
+    "classdef": "PRIVATE PROPERTY;AUTHORIZED FOR HIRE",
+    "legal_name": "CONSOLIDATED GRANITE CO INC",
+    "phy_street": "1149 HARTWELL HIGHWAY",
+    "phy_city": "ELBERTON",
+    "phy_country": "US",
+    "phy_state": "GA",
+    "phy_zip": "30635",
+    "phy_cnty": "105",
+    "carrier_mailing_street": "P O BOX 765",
+    "carrier_mailing_state": "GA",
+    "carrier_mailing_city": "ELBERTON",
+    "carrier_mailing_country": "US",
+    "carrier_mailing_zip": "30635-0765",
+    "carrier_mailing_cnty": "105",
+    "driver_inter_total": "1",
+    "review_type": "C",
+    "review_date": "20020801",
+    "safety_rating": "C",
+    "safety_rating_date": "20021009",
+    "crgo_genfreight": "X",
+    "crgo_grainfeed": "X",
+    "crgo_cargoothr": "X",
+    "crgo_cargoothr_desc": "GRANITE",
+    "owntruck": "1",
+    "docket1_status_code": "I"
+   }
+  ],
+  "count": [
+   {
+    "count": "4537275"
+   }
+  ]
+ }
+}
