@@ -62,7 +62,7 @@ def build(site, built):
         if not ps:
             continue
         extra = compare(ps) if hub == "/states/" and site.key in ("pet", "cat") else ""
-        site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n{extra}{cards(ps)}', crumbs=())
+        site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n{extra}{cards(ps)}' + site.cta({"path": hub}), crumbs=())
         top6 = sorted(ps, key=lambda p: -p.get("n", 0))[:6] if site.key == "move" else ps[:6]
         more = f'<p><a href="{hub}">See all {len(ps):,}</a></p>' if len(ps) > 6 else ""
         sections += f'<h2><a href="{hub}">{esc(name)}</a></h2>\n{cards(top6)}\n{more}\n'
@@ -104,7 +104,7 @@ def build(site, built):
 <div class="box">{c['advice']}</div>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": c["brand"], "url": site.url + "/"},
           {"@context": "https://schema.org", "@type": "Organization", "name": c["brand"], "url": site.url + "/", "email": c["contact"]}]
-    site.page("/", c["home_title"], c["what"], home, ld=ld)
+    site.page("/", c["home_title"], c["what"], home + site.cta({"path": "/"}), ld=ld)
     about = f"""<h1>About {esc(c['brand'])}</h1>
 <p class="lede">{c['what']}</p>
 <h2>Why it exists</h2>
