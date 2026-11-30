@@ -75,7 +75,10 @@ def load():
     with gzip.open(ROOT / "data/move/census_hhg.csv.gz", "rt", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             cargo = set(r["cargo"].split(";"))
-            name = r["dba_name"].strip() or r["legal_name"].strip()
+            dba = r["dba_name"].strip()
+            if not re.search(r"[A-Za-z0-9]{2}", dba) or dba.upper() in ("NONE", "N/A", "NA", "SAME"):
+                dba = r["dba_name"] = ""          # placeholder entries such as "--" are not a trading name
+            name = dba or r["legal_name"].strip()
             if not cargo <= {"household", "genfreight"} or r["phy_state"] not in STATES or not r["phy_city"].strip():
                 continue
             if not (NAME_OK.search(r["legal_name"].upper()) or NAME_OK.search(r["dba_name"].upper())):
@@ -100,6 +103,7 @@ def pages(site):
     used = set()
     tot = {"movers": 0, "states": 0, "pu": 0, "dr": 0}
     site.stats = tot
+    site.search_index = []
     for st, lst in sorted(by.items()):
         sname = STATES[st]; spath = f"/states/{slug(sname)}/"
         n = len(lst)
@@ -171,6 +175,7 @@ def pages(site):
             size += (f'<h3>Trucks reported: {esc(r["name"])} and the {sname} middle value</h3>'
                      + art.bars([(r["name"], r["pu"], True), (f"{sname} middle value", med_pu, False)], "trucks reported"))
             r["_p"] = None
+            site.search_index.append([r["name"], r["city"], st, str(r["dot_number"]), base])
             p = {"path": base, "hub": None, "h1": f'{r["name"]}, {r["city"]}, {st}: federal mover record',
                  "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
                                           f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), short_title(r["name"], f': USDOT {r["dot_number"]}')),

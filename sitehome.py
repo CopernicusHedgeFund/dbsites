@@ -98,6 +98,20 @@ def build(site, built):
                + art.tiles([("heart", "Free", "no sign-up, no sales calls"), ("paw", "Cats only", "written for cat owners"), ("scale", "Insurer", "must prove a condition is preexisting"), ("clock", "30 days", "longest illness wait state laws allow")])
                + f'<p>{c["what"]}</p>')
     bar = site.cta_top({"path": "/"})
+    if site.key == "move" and getattr(site, "search_index", None):
+        import json as _json
+        (site.dist / "assets").mkdir(exist_ok=True)
+        (site.dist / "assets" / "movers.json").write_text(_json.dumps(sorted(site.search_index), separators=(",", ":"), ensure_ascii=False))
+        bar = ('<form class="lookup" role="search" onsubmit="return false"><label for="q"><b>Look up a mover</b></label>'
+               '<input id="q" type="search" autocomplete="off" placeholder="Company name, city or USDOT number" aria-controls="qr">'
+               '<ul id="qr" aria-live="polite"></ul></form>'
+               "<script>(function(){var q=document.getElementById('q'),o=document.getElementById('qr'),D=null,L=0;"
+               "function esc(s){return s.replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}"
+               "function show(){var v=q.value.trim().toLowerCase();if(v.length<2||!D){o.innerHTML='';return}var w=v.split(/\\s+/),r=[];"
+               "for(var i=0;i<D.length&&r.length<12;i++){var d=D[i],h=(d[0]+' '+d[1]+' '+d[2]+' '+d[3]).toLowerCase();if(w.every(function(x){return h.indexOf(x)>=0}))r.push(d)}"
+               "o.innerHTML=r.length?r.map(function(d){return '<li><a data-k=\"lookup-interest\" href=\"'+d[4]+'\">'+esc(d[0])+'</a> <span>'+esc(d[1])+', '+d[2]+' &middot; USDOT '+d[3]+'</span></li>'}).join(''):'<li>No mover by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href=\"/guides/\">See how to check any mover</a>.</li>'}"
+               "function load(){if(L)return;L=1;fetch('/assets/movers.json').then(function(r){return r.json()}).then(function(j){D=j;show()})}"
+               "q.addEventListener('focus',load);q.addEventListener('input',function(){load();show()})})();</script>") + bar
     k = top.find('class="tiles"')
     k = top.find("</ul>", k) if k >= 0 else -1
     top = (top[:k + 5] + bar + top[k + 5:]) if k >= 0 else top + bar   # quote bar straight under the hero tiles
