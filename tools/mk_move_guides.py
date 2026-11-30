@@ -172,4 +172,53 @@ write("how-to-get-moving-quotes", {
  "faqs": [["How many moving quotes should I get?", "We suggest at least three written estimates so you can compare. That is a suggestion, not a federal rule."],
           ["Is an online moving quote reliable?", "The federal regulator lists an estimate given by telephone or online, sight unseen, with no inspection of your goods, as a red flag. Ask for an inspection and a written estimate."],
           ["Can a mover charge more than its quote?", "With a binding estimate the total is guaranteed for the items and services listed. With a non-binding estimate the mover cannot require more than 110 percent of it at delivery."]]})
+write("moving-terms-glossary", {
+ "keyword": "moving terms glossary", "title": "Moving Terms Explained: Bill of Lading, Tariff, Cwt and More",
+ "h1": "Moving terms explained: the words on your estimate and bill of lading",
+ "desc": "Plain-English meanings of the terms movers use on estimates and bills of lading, from accessorial charges and cwt to tariff and storage-in-transit, based on the federal glossary.",
+ "lede": "A moving estimate is full of trade words: accessorial, cwt, line haul, long carry, SIT. If you do not know what one means, you cannot tell whether a charge is fair. This page explains the terms you are most likely to meet on an interstate move, in plain words, using the glossary published by the Federal Motor Carrier Safety Administration. That glossary describes common terms and does not change the federal regulations. This page is general information, not legal advice.",
+ "art": art.tiles([("doc", "Bill of lading", "your receipt and your contract"), ("scale", "Cwt", "a price per 100 pounds"), ("box", "SIT", "storage-in-transit"), ("shield", "60 cents", "per pound per article under released value")]),
+ "facts_h2": "The terms at a glance",
+ "facts": [
+  f("Accessorial (additional) services", "Extra services such as packing, appliance servicing, unpacking or carrying a piano up stairs, charged on top of the line haul charges", GLO),
+  f("Advanced charges", "Charges for work done by someone other than the mover at your request; the mover pays them and adds them to your bill", GLO),
+  f("Agent", "A local moving company authorized to act for a larger national company", GLO),
+  f("Bill of lading", "The receipt for your goods and the contract for moving them; do not sign it until it is correct", GLO),
+  f("Broker", "Arranges for a truck to move cargo for pay, but does not drive the truck and does not take responsibility for the cargo", GLO),
+  f("Carrier", "The mover that transports your household goods", GLO),
+  f("Cwt", "A rate or charge per 100 pounds", GLO),
+  f("Declared valuation", "The value you state for your goods, which sets the most the carrier is liable for", GLO),
+  f("Elevator carry", "A charge for the extra labor of moving a shipment by elevator", GLO),
+  f("Flight charge", "An extra charge for carrying items up or down stairs", GLO),
+  f("Line haul charges", "The charges for the transportation part of the move, separate from accessorial charges", GLO),
+  f("Long carry", "A charge for carrying items a long distance between the mover's truck and your home", GLO),
+  f("Peak season rates", "Higher line haul charges that apply during the summer months", GLO),
+  f("Released value", "The basic option at no extra charge: the mover is liable for no more than 60 cents per pound per article", GLO),
+  f("Shuttle (auxiliary) service", "Use of a smaller vehicle when the moving van cannot reach your home, charged by the hour plus extra labor", GLO),
+  f("Storage-in-transit (SIT)", "Temporary warehouse storage of your shipment while it waits to be delivered", GLO),
+  f("Tariff", "The mover's published list of rates, rules and terms of service, which must be given to you if you ask", GLO),
+  f("Warehouse handling", "A charge each time storage-in-transit is provided, for moving items into and out of the warehouse", GLO)],
+ "sections": [
+  {"h2": "The words that set the price",
+   "html": "<p>Most of an interstate moving bill is the line haul charge: the cost of carrying the shipment from one home to the other. On a non-binding estimate the final charge is based on the actual weight of the shipment and the services provided. Cwt is how weight is priced. It means per 100 pounds, so a rate quoted per cwt is multiplied by the shipment's weight divided by 100.</p>"
+           "<p>Peak season rates are higher line haul charges for the summer months. If your dates can move, ask what the rate would be outside the summer.</p>"
+           "<p>The tariff is the mover's own published list of rates, rules and terms. It is the document a mover points to when it explains a charge, and you are entitled to see it if you ask.</p>"},
+  {"h2": "The extra charges",
+   "html": "<p>Anything beyond carrying the shipment is an accessorial, or additional, service. Packing, unpacking and servicing appliances are the common ones. A flight charge is for stairs. An elevator carry is for an elevator. A long carry is for a long walk between the truck and your door. A shuttle is a smaller vehicle used when the van cannot get close to the home.</p>"
+           "<p>Advanced charges are different: they are for work a third party does at your request, which the mover pays and then bills to you.</p>"
+           "<p>Tell the mover about stairs, elevators, narrow streets and long walks when you ask for an estimate, at both addresses. These are the charges that most often turn up later if nobody mentioned them at the start.</p>"},
+  {"h2": "Storage on the way",
+   "html": "<p>Storage-in-transit, or SIT, is temporary warehouse storage of your shipment before delivery. If you cannot accept delivery when the shipment arrives, the added storage charges are yours. Warehouse handling is a separate charge each time SIT is used, for moving the shipment into and out of the warehouse.</p>"},
+  {"h2": "The words about who is responsible",
+   "html": "<p>The carrier is the mover that actually transports your goods. An agent is a local company acting for a larger national one. A broker is neither: it arranges the move for pay, does not drive the truck and does not take responsibility for the cargo. Know which one you are dealing with before you pay a deposit.</p>"
+           "<p>Valuation is how much the mover is liable for if something is lost or damaged. Released value is the basic level, at no extra charge, and it is low: no more than 60 cents per pound per article. Your declared valuation is the value you state for the shipment. Read <a href=\"/guides/moving-company-liability-released-value-vs-full-value/\">released value and full value protection compared</a> before you choose.</p>"},
+  {"h2": "The two papers that matter most",
+   "html": "<p>The estimate says what the move should cost. Whether the mover is held to it depends on whether it is binding or non-binding; see <a href=\"/guides/binding-vs-non-binding-moving-estimate/\">binding and non-binding estimates</a>.</p>"
+           "<p>The bill of lading is the contract. It is also your receipt for the goods. Read it before the truck is loaded, make sure it matches the estimate, and do not sign it until it is right. Keep your copy until the move is finished and any claim is settled.</p>"}],
+ "faqs": [["What does cwt mean on a moving estimate?", "It means per 100 pounds. A rate per cwt is charged for each 100 pounds your shipment weighs."],
+          ["What is a bill of lading in moving?", "It is the receipt for your goods and the contract for transporting them. The federal glossary says not to sign it until it is correct."],
+          ["What is the difference between a mover and a moving broker?", "A carrier, or mover, transports your goods. A broker arranges the transport for pay but does not drive the truck and does not take responsibility for the cargo."],
+          ["What is storage-in-transit?", "Temporary warehouse storage of your shipment before delivery. If you cannot accept delivery on time, the added storage charges are yours."],
+          ["What is a moving tariff?", "The mover's published list of rates, rules and terms of service. The mover must give it to you if you ask."]]})
+
 print("guides written")
