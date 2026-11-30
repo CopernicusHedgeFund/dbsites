@@ -253,6 +253,7 @@ class Site:
         if self.key in ("pet", "cat"):
             who = "your cat" if self.key == "cat" else "your pet"
             rights = "https://petinsurancedatabase.com" if self.key == "cat" else ""
+            note = note.replace("</p>", ' <a href="/terms/#not-an-agent">We are not an insurance agent</a>.</p>')
             body = (f'<h1>Get insurance for {who}</h1><p class="lede">Go straight to an insurer and get a price. It takes a few minutes each, and it is worth getting more than one.</p>'
                     f'<div class="cta"><h2>{len(self.PET_PARTNERS)} insurers that sell online</h2>' + row(self.PET_PARTNERS) + note + '</div>'
                     '<h2>Three things to check on every quote</h2><ul class="steps">'
@@ -307,7 +308,7 @@ class Site:
             return (f'<div class="cta" id="quotes"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. Here are {len(self.PET_PARTNERS)} that sell online, in alphabetical order. Get more than one quote and compare the exclusions, not just the price.</p><p>'
                     + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
                     + '</p><p>Need a vet now, not a policy? Two services that see pets by video. They are not insurance and not for emergencies:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.VET_PARTNERS)
-                    + '</p><p class="src">We are not paid for these links and we do not recommend one company over another. If that changes, this box will say so.</p></div>')
+                    + '</p><p class="src">We are not paid for these links and we do not recommend one company over another. If that changes, this box will say so. <a href="/terms/#not-an-agent">We are not an insurance agent</a>.</p></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p>'
             return ('<div class="cta" id="quotes"><h2>Getting quotes for your move?</h2><p>If you are hiring a mover, get at least three written estimates and check each mover\'s federal record before you sign.</p>' + guide
@@ -322,6 +323,30 @@ class Site:
     def legal(self):
         c, b, m = self.c, self.c["brand"], self.c["contact"]
         upd = TODAY.strftime("%B %-d, %Y")
+        if self.key in ("pet", "cat"):
+            role = f"""<h2 id="not-an-agent">We are not an insurance agent</h2>
+<p>{LEGAL_ORG} is not an insurance company, agent, broker or producer, and holds no insurance license in any state. {b} does not sell, solicit or negotiate insurance. Only the insurer, or a licensed agent, can quote you a price, take an application or issue a policy.</p>
+<p>What that means on this site:</p>
+<ul>
+<li>We link to insurers so you can get a quote from them directly. A link is not a recommendation.</li>
+<li>Where we list insurers, the list is in alphabetical order. We do not rank them and we do not tell you which one to choose.</li>
+<li>We do not describe, compare or give an opinion on any named insurer's policy terms, prices or coverage. For those, read the insurer's own policy and disclosures.</li>
+<li>We do not tell you whether you need insurance, or what kind or how much. That decision is yours.</li>
+<li>What we do publish is general information: what state laws require of pet insurers, and facts about companies taken from their public filings.</li>
+</ul>
+<p>We are not paid for any link to an insurer today. If that changes, any fee we accept will be for the referral only: it will not depend on whether you buy a policy, and buying one will not change the amount. The link and the top of the page will say that it is a paid link.</p>
+<p>Links to online veterinary services are links to a service, not to insurance. Those services are separate companies, and they are not for emergencies.</p>"""
+        else:
+            role = f"""<h2 id="not-a-mover">We are not a mover or a broker</h2>
+<p>{LEGAL_ORG} is not a moving company, a moving broker, a truck rental company or a storage company. {b} does not arrange moves, give estimates, take bookings or handle payments. Only the company you choose can quote you a price or make a contract with you.</p>
+<p>What that means on this site:</p>
+<ul>
+<li>We link to movers, truck and container companies, storage search sites and other services so you can contact them directly. A link is not a recommendation.</li>
+<li>Where we list companies in a quote box or on a menu page, the list is in alphabetical order within each group. We do not rank them.</li>
+<li>A link in a quote box is separate from the federal records we show. No company can pay to change a record, to be listed in the records or to move up a list of records.</li>
+<li>Check any mover's federal record, and get written estimates, before you sign.</li>
+</ul>
+<p>We are not paid for any of those links today. If that changes, the link and the top of the page will say that it is a paid link.</p>"""
         terms = f"""<h1>Terms of use</h1>
 <p>Last updated {upd}.</p>
 <p>{b} is published by {LEGAL_ORG}, a limited liability company ("{LEGAL_ORG}", "we", "us"). By using {b} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
@@ -333,6 +358,7 @@ class Site:
 <p>Pages are short factual summaries, written by us, of public records and official publications. Each fact shows its source and the date we checked it. Before we use a source we read its terms of use, and we list every source on the <a href="/sources/">Our sources</a> page. We check pages regularly, but records change and a page may be wrong or out of date. Always confirm with the original source or the company.</p>
 <h2>How we make money</h2>
 <p>Some pages link to companies where you can get a quote. We are not paid for those links today. If a link becomes an affiliate link, meaning the company or its affiliate network pays us when you click and buy or request a quote, the page will say so at the top. Payment will not change the facts we show. See <a href="/disclosure/">how we make money</a>.</p>
+{role}
 <h2>Names and trademarks</h2>
 <p>Company names and trademarks belong to their owners and are used only to identify each company. To report an error or ask for a correction, email <a href="mailto:{m}">{m}</a>.</p>
 <h2>Acceptable use</h2>
