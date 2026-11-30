@@ -59,3 +59,4 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - 1:35pm: 80 city pages added to the moving site (/cities/<city>-<st>/, cities with 3+ listed movers; hub /cities/; linked from state and mover pages). Moving site now 1,210 pages. Duplicate mover H1s (same name + city) get the USDOT number.
 - Vermont page done (180-day look-back, coverage start rule). Pet: 11 state pages. Remaining: LA, MS, NJ, PA; NE + ME blocked.
 - Louisiana and Pennsylvania pages done. Pet: 13 state pages (CA FL WA DE HI MT NH OH RI MD VT LA PA), 23 pages. Remaining: NJ (effective 1-1-2027), MS (vendor-hosted code); NE + ME blocked.
+- Pet question pages (compiled only from the state pages' own facts; regenerate with tools/mk_pet_state.py whenever a state page is added): waiting periods by state, free look/cancel by state, preexisting conditions law. Pet site: 27 pages.
