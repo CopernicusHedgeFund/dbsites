@@ -347,3 +347,75 @@ page("vermont", "Vermont", "pet insurance vermont", "Pet Insurance in Vermont: W
      [["How far back can a Vermont pet insurer look for a preexisting condition?", "180 days before the policy's effective date, plus any waiting period, under the definition in 8 V.S.A. section 7153."],
       ["How long is the free look period for pet insurance in Vermont?", "30 days after you receive the policy, under 8 V.S.A. section 7154(b). It does not apply once you have filed a claim."],
       ["How soon must pet insurance coverage start in Vermont?", "Not later than 12:01 a.m. on the second calendar day after the premium is paid, under 8 V.S.A. section 7155(b). A policy with no waiting period may set an effective date up to 15 calendar days after purchase if that is clearly disclosed."]])
+
+# ---------------- Louisiana ----------------
+LA = "https://www.legis.la.gov/legis/Law.aspx?d=1337084"
+page("louisiana", "Louisiana", "pet insurance louisiana", "Pet Insurance in Louisiana: What State Law Requires",
+     "Pet insurance in Louisiana: what R.S. 22:1371 to 22:1375 require",
+     "Louisiana's pet insurance law in plain words: a 15-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and what insurers must disclose.",
+     "Louisiana's pet insurance law is in sections 22:1371 to 22:1375 of the Louisiana Revised Statutes. It was enacted by Act 94 of the 2023 regular session and took effect on January 1, 2024. This page explains its rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "la_rs", LA, "Louisiana Revised Statutes as shown November 30, 2026",
+     [("Where the law is", "Louisiana Revised Statutes 22:1371 to 22:1375"),
+      ("In effect since", "January 1, 2024 (Acts 2023, No. 94)"),
+      ("Free look period", "15 days from receiving the policy to return it for a full refund, unless a claim has been filed (R.S. 22:1372(B))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (R.S. 22:1372(B))"),
+      ("Waiting period for accidents", "Prohibited (R.S. 22:1373(B))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (R.S. 22:1373(B))"),
+      ("Veterinary exam to renew", "The insurer may not require one (R.S. 22:1373)"),
+      ("Who must prove a condition is preexisting", "The insurer (R.S. 22:1373(A))")],
+     [("Five sections, in force since 2024",
+       "<p>Louisiana's law is short. Section 22:1371 sets definitions, 22:1372 covers disclosures and the right to return a policy, 22:1373 covers policy conditions, and the remaining sections deal with wellness programs and related matters. The rules below come from sections 1372 and 1373.</p>"),
+      ("A 15-day free look",
+       "<p>You have 15 days from the day you receive a new policy, certificate or endorsement to examine it and return it, to the company or to its agent or producer, if you are not satisfied for any reason. The company must refund the full premium within 30 days after it receives the returned policy, and the refund goes directly to the person who paid. A policy returned within the 15 days is void as if it had never been issued.</p>"
+       "<p>The right does not apply if you have filed a claim. A statement of the right, with instructions for returning the policy, must appear on or be attached to the first page.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy takes effect before some coverage begins. In Louisiana, waiting periods for accidents are prohibited. For illnesses, and for orthopedic conditions that do not result from an accident, a waiting period may not exceed 30 days.</p>"
+       "<p>A policy that uses a waiting period must let it be waived once a medical examination is completed. The insurer may require a licensed veterinarian to perform the examination after purchase. The policyholder pays for it unless the policy says the insurer pays.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>An insurer may exclude preexisting conditions if it gives the policyholder the required disclosures. When it relies on that exclusion, the insurer has the burden of proving that it applies to the condition for which the claim is made. The insurer may not require a veterinary examination for a policy to be renewed.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose whether the policy excludes preexisting conditions, hereditary disorders, congenital anomalies or chronic conditions, and must state that other exclusions may apply if there are more. It must disclose any waiting or affiliation period, deductible, coinsurance, and annual or lifetime limit. It must say whether it reduces coverage or raises premiums based on claim history, the pet's age, or a change in the insured's location, and whether the underwriting company differs from the brand name.</p>"
+       "<p>How claim payments are calculated, any benefit schedule, and any usual-and-customary fee method must be disclosed and linked from the website of the insurer or its program administrator. A separate document, the \"Insurer Disclosure of Important Policy Provisions\", must be printed in at least twelve-point type. A notice in twelve-point boldface must give the Department of Insurance's mailing address, toll-free telephone number and website, and the insurer's or broker's address and customer service number.</p>"),
+      ("Wellness plans",
+       "<p>Pet insurers and producers may not market a wellness program as pet insurance. If one is sold, buying it cannot be a requirement for buying pet insurance, its costs and its terms must be separate and identifiable, it may not duplicate the policy's coverage, and its advertising may not be misleading. Benefits inside a pet insurance policy that are described as wellness benefits are insurance. Buying a policy cannot depend on joining, or not joining, a separate wellness program.</p>")],
+     [["How long is the free look period for pet insurance in Louisiana?", "15 days from the day you receive the policy, under R.S. 22:1372(B). It does not apply if you have filed a claim."],
+      ["Can a Louisiana pet insurer apply a waiting period to accidents?", "No. R.S. 22:1373(B) prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."],
+      ["When did Louisiana's pet insurance law take effect?", "January 1, 2024. It was enacted by Act 94 of the 2023 regular session."]])
+
+# ---------------- Pennsylvania ----------------
+PA = "https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&txtType=HTM&ttl=40&div=0&chpt=47"
+page("pennsylvania", "Pennsylvania", "pet insurance pennsylvania", "Pet Insurance in Pennsylvania: What State Law Requires",
+     "Pet insurance in Pennsylvania: what 40 Pa.C.S. chapter 47 requires",
+     "Pennsylvania's pet insurance law in plain words: a 30-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and penalties up to $5,000 per violation.",
+     "Pennsylvania's pet insurance law is chapter 47 of title 40 of the Pennsylvania Consolidated Statutes, sections 4701 to 4711. It was added by Act 19 of 2024, approved on June 10, 2024 and effective 180 days later. Unlike several other states' laws, it spells out the penalties for breaking it. This page explains the rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "pa_cs", PA, "Pennsylvania Consolidated Statutes as shown November 30, 2026",
+     [("Where the law is", "40 Pa.C.S. chapter 47, sections 4701 to 4711"),
+      ("Enacted by", "Act of June 10, 2024, P.L. 373, No. 19, effective in 180 days"),
+      ("Free look period", "30 days from receiving the policy to return it, unless a claim has been filed (section 4704)"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (section 4704(a))"),
+      ("Waiting period for accidents", "Prohibited (section 4706(b)(1))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (section 4706(b)(2))"),
+      ("Waiting period at renewal", "Not allowed on a renewal of existing coverage (section 4702)"),
+      ("Veterinary exam to renew", "The insurer may not require one (section 4706(c))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 4706(a)(2))"),
+      ("Civil penalty", "Up to $5,000 for each violation, after a hearing (section 4710)")],
+     [("Who the law covers",
+       "<p>Chapter 47 applies to a pet insurance policy that is sold, solicited or negotiated in Pennsylvania and issued to a Pennsylvania resident, or that is delivered or issued for delivery in the Commonwealth. Its stated purpose is a single legal framework for selling pet insurance in Pennsylvania.</p>"),
+      ("A 30-day free look",
+       "<p>You have 30 days from receiving a pet insurance policy to examine it and return it. The insurer must refund the premium within 30 days after it receives the returned policy. The right does not apply to an insured who has already filed a claim under the policy. The notice that explains this must be printed in at least 12-point type.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period for an accident is prohibited. For an illness, or an orthopedic condition that does not result from an accident, a waiting period is allowed but may not exceed 30 days, and it must be clearly and prominently disclosed before you buy.</p>"
+       "<p>The policy must let you waive the waiting period after a medical examination. The insurer may require a veterinarian to perform it. You pay for the examination unless the policy says the insurer pays. The insurer may set out what the examination covers and what documents it needs, but not in a way that unreasonably restricts the waiver. A waiting period may not be applied to a renewal of existing coverage.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>An insurer may exclude preexisting conditions if it follows the chapter's disclosure rules. It bears the burden of proving that the exclusion applies to the condition claimed. A condition covered by the policy may not be considered preexisting upon any renewal, and the insurer may not require a veterinary examination when you renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>Pennsylvania requires a separate document in at least 12-point type, titled \"Insurer Disclosure of Important Policy Provisions\", that gathers the required disclosures and the free look right in one place. Among other things it must give clear and prominent notice of any waiting periods, and of any veterinary examination needed to start coverage, with a statement that the examination records may lead to a preexisting condition exclusion.</p>"
+       "<p>A written notice in 12-point boldface must give the Insurance Department's mailing address, toll-free telephone number and website address, along with the address and customer service number of the insurer or its producer.</p>"),
+      ("Wellness plans and trained sellers",
+       "<p>A wellness program may not be described as pet insurance. Buying one cannot be required in order to buy a policy, its costs and terms must be separate and identifiable, it may not duplicate the policy's coverage, and its advertising must not be misleading. It must carry a 12-point boldface notice that it is not insurance. Eligibility for a policy cannot depend on taking part in a wellness program.</p>"
+       "<p>A producer must be licensed in Pennsylvania and complete training before selling pet insurance. The training covers preexisting conditions and waiting periods, the difference between insurance and wellness programs, hereditary, congenital and chronic conditions, and rating, underwriting and renewal.</p>"),
+      ("Penalties",
+       "<p>If a hearing finds a violation of the chapter, the Insurance Commissioner may order the conduct to stop, suspend, revoke or refuse to issue or renew a license or certificate, impose a civil penalty of up to $5,000 for each violation, and order other remedies including restitution. A violation is also treated as an unfair method of competition and an unfair or deceptive act or practice under Pennsylvania's Unfair Insurance Practices Act.</p>")],
+     [["How long is the free look period for pet insurance in Pennsylvania?", "30 days from receiving the policy, under 40 Pa.C.S. section 4704. It does not apply to an insured who has filed a claim."],
+      ["What is the penalty for breaking Pennsylvania's pet insurance law?", "After a hearing, the Insurance Commissioner may impose a civil penalty of up to $5,000 for each violation, among other remedies, under 40 Pa.C.S. section 4710."],
+      ["Can a Pennsylvania pet insurer apply a waiting period to accidents?", "No. Section 4706(b) prohibits a waiting period for an accident and caps waiting periods for illness and orthopedic conditions at 30 days."]])
