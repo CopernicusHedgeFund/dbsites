@@ -109,7 +109,7 @@ def build(site, built):
                "function esc(s){return s.replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}"
                "function show(){var v=q.value.trim().toLowerCase();if(v.length<2||!D){o.innerHTML='';return}var w=v.split(/\\s+/),r=[];"
                "for(var i=0;i<D.length&&r.length<12;i++){var d=D[i],h=(d[0]+' '+d[1]+' '+d[2]+' '+d[3]).toLowerCase();if(w.every(function(x){return h.indexOf(x)>=0}))r.push(d)}"
-               "o.innerHTML=r.length?r.map(function(d){return '<li><a data-k=\"lookup-interest\" href=\"'+d[4]+'\">'+esc(d[0])+'</a> <span>'+esc(d[1])+', '+d[2]+' &middot; USDOT '+d[3]+'</span></li>'}).join(''):'<li>No mover by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href=\"/guides/\">See how to check any mover</a>.</li>'}"
+               "o.innerHTML=r.length?r.map(function(d){return '<li><a href=\"'+d[4]+'\">'+esc(d[0])+'</a> <span>'+esc(d[1])+', '+d[2]+' &middot; USDOT '+d[3]+'</span></li>'}).join(''):'<li>No mover by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href=\"/guides/\">See how to check any mover</a>.</li>'}"
                "function load(){if(L)return;L=1;fetch('/assets/movers.json').then(function(r){return r.json()}).then(function(j){D=j;show()})}"
                "q.addEventListener('focus',load);q.addEventListener('input',function(){load();show()})})();</script>") + bar
     k = top.find('class="tiles"')
