@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.petinsuranceforcats\.com$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://petinsuranceforcats.com/$1 [R=301,L]
+ErrorDocument 404 /404.html

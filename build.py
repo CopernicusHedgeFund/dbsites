@@ -303,10 +303,18 @@ class Site:
         self.page("/sources/", "Our sources and how we check them", f"Where {self.c['brand']}'s facts come from, and the terms-of-use check each source must pass first.", body)
 
     def finish(self):
+        self.page("/404.html", "Page not found", "That page isn't here.", '<h1>Page not found</h1>\n<p class="lede">That page isn\'t here. It may have moved, or the link may be wrong.</p>\n<p><a class="btn" href="/">Go to the home page</a></p>', index=False)
         (self.dist / "assets").mkdir(parents=True, exist_ok=True)
         (self.dist / "assets/site.css").write_text(CSS)
         (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{self.c["accent"]}"/><path d="M8 22V10h6a4 4 0 010 8h-3v4z" fill="#fff"/></svg>')
         (self.dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
+        dom = self.c["domain"].replace(".", "\\.")
+        (self.dist / ".htaccess").write_text(
+            "RewriteEngine On\n"
+            f"RewriteCond %{{HTTP_HOST}} ^www\\.{dom}$ [NC,OR]\n"
+            "RewriteCond %{HTTPS} !=on\n"
+            f"RewriteRule ^(.*)$ https://{self.c['domain']}/$1 [R=301,L]\n"
+            "ErrorDocument 404 /404.html\n")
         # per-site static files (search engine verification files etc.)
         st = ROOT / "static" / self.key
         if st.is_dir():
