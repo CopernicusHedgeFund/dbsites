@@ -5,7 +5,7 @@ on:
     - cron: "23 9 * * 1"
   push:
     branches: [main]
-    paths: ["tools/fmcsa_fetch.py", ".github/workflows/fmcsa_fetch.yml"]
+    paths: ["tools/fmcsa_fetch.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,10 +19,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/fmcsa_fetch.py
+      - name: Rebuild the sites from the fresh data
+        run: python3 build.py
       - if: always()
         run: |
           git config user.name "dbsites-bot"
           git config user.email "noreply@github.com"
-          git add -A data/move
+          git add -A data/move dist_pet dist_cat dist_move
           git commit -m "FMCSA mover data refresh" || exit 0
           git push

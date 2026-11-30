@@ -44,6 +44,12 @@ def nice(name):
     return " ".join(out)
 
 
+def short_title(name, tail, n=60):
+    """Long company names: cut the name at a word, keep the USDOT number whole."""
+    cut = name[:n - len(tail) - 1]
+    return cut[:cut.rfind(' ')].rstrip(' ,&-') + '…' + tail
+
+
 def d(s):
     if not re.fullmatch(r"\d{8}", s or ""):
         return None
@@ -157,7 +163,7 @@ def pages(site):
                      "<p>Before you hire any mover, ask for its USDOT number, check that the name and address match the federal record, and get the estimate in writing.</p>")
             p = {"path": base, "hub": None, "h1": f'{r["name"]}: federal mover record',
                  "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
-                                          f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), f'{r["name"]}: USDOT {r["dot_number"]}'),
+                                          f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), short_title(r["name"], f': USDOT {r["dot_number"]}')),
                  "desc": f'{r["name"]} in {r["city"]}, {sname}: USDOT {r["dot_number"]}, {docket}, {r["pu"]:,} trucks, {r["dr"]:,} drivers, safety rating {rating or "none on file"}. From federal records.',
                  "lede": (f'{esc(r["name"])} is a household goods mover in {esc(r["city"])}, {sname}, registered with the Federal Motor Carrier Safety Administration under USDOT number {r["dot_number"]}. '
                           f'This page shows what its federal registration says. It is a public record, not a review, and it does not rate the company.'),
