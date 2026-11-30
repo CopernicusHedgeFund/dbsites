@@ -78,6 +78,9 @@ table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}th,td{tex
 footer.site{border-top:1px solid #e3e6ea;margin-top:50px;padding:24px 0 40px;font-size:14px;color:#5b6570}footer.site a{color:#5b6570;margin-right:14px}
 .updated{font-size:14px;color:#5b6570}@media(max-width:600px){h1{font-size:28px}table{font-size:15px}}"""
 
+import art
+CSS += art.CSS
+
 BEACON = """<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},P=function(o){var b=JSON.stringify(o);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})};d.e=0;P(d);document.addEventListener('click',function(v){var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(a.host&&a.host!==location.host)P({p:location.pathname,o:h.slice(0,300),k:a.getAttribute('data-k')||'',w:innerWidth})},true);var E=['scroll','click','touchstart','keydown','mousemove'],once=function(){d.e=1;P(d);E.forEach(function(t){removeEventListener(t,once,true)})};E.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>"""
 
 
@@ -137,7 +140,7 @@ class Site:
 {ldh}
 </head>
 <body style="--a:{c['accent']}">
-<header class="site"><div class="wrap"><a class="logo" href="/">{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
+<header class="site"><div class="wrap"><a class="logo" href="/">{art.LOGO_TRUCK if self.key == "move" else ""}{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
 <main><div class="wrap">
 {cr}
 {disc}
@@ -190,6 +193,7 @@ class Site:
         """p: dict from data/<site>/pages/*.json"""
         facts = p.get("facts", [])
         body = f'<h1>{esc(p["h1"])}</h1>\n<p class="lede">{p["lede"]}</p>\n<p class="updated">Last checked {esc(p["checked"])}.</p>\n'
+        body += p.get("art", "")
         if facts:
             body += f'<h2>{esc(p.get("facts_h2", "Key facts"))}</h2>\n' + self.fact_rows(facts)
         for s in p.get("sections", []):

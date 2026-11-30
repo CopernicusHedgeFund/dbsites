@@ -1,5 +1,6 @@
 """Home page, section hubs and About page. Hubs are only built for sections that have pages."""
 from html import escape as esc
+import art
 
 HUBS = {
     "pet": {
@@ -23,7 +24,7 @@ HUBS = {
 
 def cards(pages):
     return '<ul class="cards">' + "".join(
-        f'<li><a href="{p["path"]}">{esc(p["h1"])}</a><div class="src">{esc(p["desc"])}</div></li>' for p in pages) + "</ul>"
+        f'<li>{("<div class=stabbr>" + p["abbr"] + "</div>") if p.get("abbr") else ""}<a href="{p["path"]}">{esc(p["h1"])}</a><div class="src">{esc(p["desc"])}</div></li>' for p in pages) + "</ul>"
 
 
 def build(site, built):
@@ -39,8 +40,18 @@ def build(site, built):
             continue
         site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n{cards(ps)}', crumbs=())
         sections += f'<h2><a href="{hub}">{esc(name)}</a></h2>\n{cards(ps[:6])}\n'
-    home = f"""<h1>{esc(c['tagline'])}</h1>
-<p class="lede">{c['what']}</p>
+    top = f"""<h1>{esc(c['tagline'])}</h1>
+<p class="lede">{c['what']}</p>"""
+    st = getattr(site, "stats", None)
+    if site.key == "move" and st:
+        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English federal records for {st["movers"]:,} moving companies in {st["states"]:,} states. No ads from movers, no paid rankings.</p></div>{art.HERO_MOVE}</div>'
+               + art.tiles([("box", f'{st["movers"]:,}', "moving companies listed"), ("map", f'{st["states"]:,}', "states covered"), ("truck", f'{st["pu"]:,}', "trucks and tractors on record"), ("driver", f'{st["dr"]:,}', "drivers on record")])
+               + f'<p>{c["what"]}</p>'
+               + '<h2>Three checks before you hire a mover</h2><ul class="steps">'
+               + f'<li>{art.ICON["search"]}<b>1. Get the USDOT number</b>Ask the mover for it, then find its record here or on the federal lookup.</li>'
+               + f'<li>{art.ICON["doc"]}<b>2. Match the name and address</b>The company on your estimate should be the company on the federal record.</li>'
+               + f'<li>{art.ICON["shield"]}<b>3. Check its authority</b>Moving to another state? The mover needs active interstate authority.</li></ul>')
+    home = f"""{top}
 {sections}
 <h2>How this site works</h2>
 <p>Every fact names the public record it came from and the date we checked it. We read each source's terms of use before using it, and we list them all on <a href="/sources/">Our sources</a>. Figures are shown exactly as the source gives them.</p>

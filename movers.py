@@ -10,6 +10,7 @@ Every figure is shown exactly as the carrier reported it to FMCSA. Nothing is ro
 import csv, gzip, json, re, statistics
 from datetime import date
 from html import escape as esc
+import art
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -97,6 +98,8 @@ def pages(site):
         by.setdefault(r["st"], []).append(r)
     movers, states = [], []
     used = set()
+    tot = {"movers": 0, "states": 0, "pu": 0, "dr": 0}
+    site.stats = tot
     for st, lst in sorted(by.items()):
         sname = STATES[st]; spath = f"/states/{slug(sname)}/"
         n = len(lst)
@@ -161,6 +164,12 @@ def pages(site):
                      '<a href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx" rel="noopener nofollow">safer.fmcsa.dot.gov</a>. '
                      f'Search by USDOT number {r["dot_number"]}. The federal page also shows insurance filings and inspection results, which this page does not.</p>'
                      "<p>Before you hire any mover, ask for its USDOT number, check that the name and address match the federal record, and get the estimate in writing.</p>")
+            bkind = {"S": "green", "C": "amber", "U": "red"}.get(r["safety_rating"], "grey")
+            mart = ('<p>' + art.badge("blue", "Active federal authority") + art.badge("blue" if r["carrier_operation"] == "A" else "grey", oper.capitalize() + " mover", "check" if r["carrier_operation"] == "A" else "dot")
+                    + art.badge(bkind, f"Safety rating: {rating}" if rating else "No safety rating on file", "check" if bkind == "green" else "dot") + '</p>'
+                    + art.tiles([("truck", f'{r["pu"]:,}', "trucks and tractors reported"), ("driver", f'{r["dr"]:,}', "drivers reported"), ("doc", r["dot_number"], "USDOT number"), ("map", st, f'{r["city"]}, {sname}')]))
+            size += (f'<h3>Trucks reported: {esc(r["name"])} and the {sname} middle value</h3>'
+                     + art.bars([(r["name"], r["pu"], True), (f"{sname} middle value", med_pu, False)], "trucks reported"))
             p = {"path": base, "hub": None, "h1": f'{r["name"]}: federal mover record',
                  "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
                                           f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), short_title(r["name"], f': USDOT {r["dot_number"]}')),
@@ -168,7 +177,7 @@ def pages(site):
                  "lede": (f'{esc(r["name"])} is a household goods mover in {esc(r["city"])}, {sname}, registered with the Federal Motor Carrier Safety Administration under USDOT number {r["dot_number"]}. '
                           f'This page shows what its federal registration says. It is a public record, not a review, and it does not rate the company.'),
                  "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state"), (spath, sname)],
-                 "facts_h2": "Federal record at a glance", "facts": facts,
+                 "art": mart, "facts_h2": "Federal record at a glance", "facts": facts,
                  "sections": [{"h2": f"How big it is, compared with other {sname} movers", "html": size}, {"h2": "What its operating authority covers", "html": auth},
                               {"h2": "Safety rating", "html": saf}, {"h2": "How current this record is", "html": fresh or "<p>The federal file gives no update date for this record.</p>"},
                               {"h2": "How to check this mover yourself", "html": check}],
@@ -196,11 +205,15 @@ def pages(site):
         body2 = ("<p>Start with the federal record. Ask the mover for its USDOT number and compare the name and address it gives you with what is on file. If you are moving out of state, check that it is registered for interstate moves. "
                  "A safety rating, where one exists, tells you the result of a past federal review. Most movers have none, and that alone means nothing.</p>"
                  f"<p>Smaller local movers that report fewer than 5 trucks are not listed yet. Moves that stay inside {sname} may also be covered by state rules that this federal file does not show.</p>")
-        states.append({"path": spath, "hub": "/states/", "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
+        sart = art.tiles([("box", f"{len(lst2):,}", f"{sname} movers listed"), ("road", f"{n_inter:,}", "registered for interstate moves"),
+                          ("truck", f'{sum(x["pu"] for x in lst2):,}', "trucks and tractors reported"), ("driver", f'{sum(x["dr"] for x in lst2):,}', "drivers reported")])
+        chart = (f'<h3>The {min(10, len(lst2)):,} {sname} movers reporting the most trucks</h3>' + art.bars([(x["name"], x["pu"], False) for x in lst2[:10]], "trucks reported")) if len(lst2) >= 3 else ""
+        tot["movers"] += len(lst2); tot["states"] += 1; tot["pu"] += sum(x["pu"] for x in lst2); tot["dr"] += sum(x["dr"] for x in lst2)
+        states.append({"path": spath, "hub": "/states/", "abbr": st, "art": sart, "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
                        "desc": f"{len(lst2):,} {sname} moving companies with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public federal records.",
                        "lede": f"Federal registration records for {len(lst2):,} moving companies based in {sname}, with the trucks, drivers and safety rating each one has on file.",
                        "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state")], "facts_h2": f"{sname} at a glance", "facts": sfacts,
                        "sections": [{"h2": f"What this list covers", "html": body1},
-                                    {"h2": f"{sname} movers by size", "html": f'<table><tr><th>Mover</th><th>City</th><th>Trucks</th><th>Drivers</th><th>Safety rating</th></tr>{trs}</table>'},
+                                    {"h2": f"{sname} movers by size", "html": chart + f'<table><tr><th>Mover</th><th>City</th><th>Trucks</th><th>Drivers</th><th>Safety rating</th></tr>{trs}</table>'},
                                     {"h2": "How to use these records", "html": body2}]})
     return movers, states
