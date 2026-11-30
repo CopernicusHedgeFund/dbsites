@@ -130,11 +130,15 @@ for host, nice, dist, emoji in ALL:
         return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list(D(m).items())[:8]) or f"<li>{empty}</li>"
     pv15, pvT = S("pv", True), S("pv")
     rate15 = f"{S('paid', True) / pv15 * 100:.2f}" if pv15 else "0.00"; rateT = f"{S('paid') / pvT * 100:.2f}" if pvT else "0.00"
-    has_income = bool(ck.get("paid_by_partner") or ck.get("forms_by_partner"))
+    has_income = bool(D(ck.get("paid_by_partner")) or D(ck.get("forms_by_partner")))
+    keys = list(D(ck.get("paid_by_partner"))) + list(D(ck.get("forms_by_partner")))
+    all_test = bool(keys) and all(k.endswith("-unpaid") or k.endswith("-interest") for k in keys)
+    test_note = ('<p style="font-size:14px;color:#666">These are test links: nobody pays for them yet. Names ending in "-unpaid" are plain links to insurers, and "quotes-interest" counts people who clicked "How to get moving quotes". They show how many visitors want a quote, which is what a partner will ask about.</p>' if all_test else "")
     money_html = f"""<h3 style="color:{GREEN};margin:20px 0 4px">💰 Money watch</h3>
 <p style="font-size:15px">Last 15 days: <b>{S('paid', True):,}</b> clicks on income links and <b>{S('forms', True):,}</b> income forms sent. Since launch: <b>{S('paid'):,}</b> clicks and <b>{S('forms'):,}</b> forms.
 That is {rate15} income-link clicks per 100 real page views in the last 15 days ({rateT} since launch). All clicks out to other sites: {S('out', True):,} in 15 days, {S('out'):,} since launch.</p>
-{'' if has_income else '<p style="font-size:14px;color:#666">No income links or forms are on this site yet, so these are 0 for now. The moment one goes on, its clicks land here, split by partner and by page.</p>'}
+{'' if has_income else '<p style="font-size:14px;color:#666">No clicks on the quote links yet. They went on the site on November 30, 2026 as unpaid test links; clicks land here, split by link and by page.</p>'}
+{test_note}
 {money}
 <table width="100%" style="border-collapse:collapse;font-size:14px"><tr valign="top">
 <td width="50%" style="padding-right:8px"><b>Income-link clicks by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('paid_by_partner'), 'none yet')}</ul><b>Forms sent by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('forms_by_partner'), 'none yet')}</ul></td>
@@ -153,7 +157,7 @@ if TOT["pu15"]: cheer.append(f"<b>{TOT['pu15']:,}</b> real people used your site
 else: cheer.append("No real visitors were recorded in the last 15 days. That is normal for brand-new sites: search engines take weeks to start sending people.")
 if best: cheer.append(f"Busiest day so far: <b>{dt.date.fromisoformat(best[0]).strftime('%B %-d')}</b> on {best[2]}, with <b>{best[1]:,}</b> real visitors.")
 cheer.append(f"<b>{sum(pages_built(ds) for _, _, ds, _ in ALL if ds in LIVE):,}</b> pages are live, every fact tied to a public record, and the data refreshes itself with your laptop off.")
-if not (TOT["paid"] or TOT["forms"]): cheer.append("No income yet: there are no income links or forms on the sites. The Money watch section will show their clicks the day the first one goes on.")
+if not (TOT["paid"] or TOT["forms"]): cheer.append("No income yet: the quote links on the sites are unpaid test links, and nobody has clicked one so far. Money watch below counts every click.")
 else: cheer.append(f"Money watch: <b>{TOT['paid15']:,}</b> clicks on income links and <b>{TOT['forms15']:,}</b> income forms sent in the last 15 days ({TOT['paid']:,} and {TOT['forms']:,} since launch).")
 period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {today.strftime('%B %-d, %Y')}"
 html = f"""<!DOCTYPE html><html><body style="margin:0;background:#eef5ff;font-family:Helvetica,Arial,sans-serif;color:#222">

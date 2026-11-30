@@ -142,4 +142,34 @@ write("mover-holding-goods-hostage-file-complaint", {
  "faqs": [["How do I file a complaint against a moving company?", "For an interstate move, use FMCSA's National Consumer Complaint Database online or call 1-888-DOT-SAFT (1-888-368-7238). Fraud can also be reported to the DOT Inspector General at 1-800-424-9071."],
           ["Can a mover hold my belongings until I pay more?", "FMCSA says that if you have paid 110% of a non-binding estimate or 100% of a binding estimate and the mover fails to deliver, it has violated federal regulations."],
           ["Will FMCSA get my money back?", "No. FMCSA says it does not have the authority to resolve claims against a moving company. A complaint goes on the carrier's permanent record and could trigger a federal investigation."]]})
+write("how-to-get-moving-quotes", {
+ "keyword": "moving quotes", "title": "Moving Quotes: How to Get Estimates You Can Trust",
+ "h1": "Moving quotes: how to get estimates you can trust",
+ "desc": "How to collect moving quotes safely: written estimates only, an inspection of your goods, binding or non-binding, the 110 percent rule, and checking each mover's federal record first.",
+ "lede": "A moving quote is only worth something if it is the kind the federal rules recognise. This guide walks through how to collect quotes for a move between states so that the number you are given is the number you can hold the mover to. It draws on the Federal Motor Carrier Safety Administration's consumer publications and is general information, not legal advice.",
+ "art": art.tiles([("doc", "3", "written estimates is a sensible minimum"), ("search", "Inspect", "a real estimate follows a look at your goods"), ("road", "110%", "cap at delivery on a non-binding estimate")]),
+ "facts_h2": "What the federal rules say about quotes",
+ "facts": [
+  f("A quote is not an estimate", "Your mover must give you a written estimate of all charges; a mover's rate quote is not an estimate", FAQ),
+  f("Inspection", "FMCSA lists an estimate given over the telephone or online, sight unseen, with no inspection of your household items, as a red flag", RED),
+  f("Binding estimate", "An agreement made in advance that guarantees the total cost of the move, based on the quantities and services shown on the estimate", GLO),
+  f("Non-binding estimate", "The mover cannot require you to pay more than 110 percent of the estimate at the time of delivery", FAQ),
+  f("Deposits", "FMCSA lists a demand for cash or a large deposit before the move as a red flag", RED),
+  f("Liability options to price", "Interstate movers must offer Full Value Protection and Released Value (no more than 60 cents per pound per article)", LIA)],
+ "sections": [
+  {"h2": "Step 1: make a short list and check each mover first",
+   "html": '<p>Before you ask anyone for a price, check that the company is what it says it is. Look up each mover here, starting from <a href="/states/">movers by state</a> or <a href="/cities/">movers by city</a>, and note its USDOT number, its registered name and address, and whether it is registered for interstate moves. A mover that cannot give you a USDOT number, or whose name does not match its federal record, should come off the list.</p>'
+           "<p>Three movers is a sensible minimum to compare. That is our suggestion, not a federal rule.</p>"},
+  {"h2": "Step 2: insist on an inspection and a written estimate",
+   "html": "<p>Ask each mover to look at what you are moving, in person or by video, and then to put the price in writing. Under the federal rules your mover must give you a written estimate of all charges, and a rate quote is not an estimate. The regulator lists a price given by phone or online, sight unseen, as a warning sign.</p>"
+           "<p>Give every mover the same list of rooms, large items, stairs and access problems, so the estimates are for the same job.</p>"},
+  {"h2": "Step 3: compare like with like",
+   "html": '<p>Check which kind of estimate each one is. A binding estimate guarantees the total for the items and services listed. A non-binding estimate is the mover\'s best guess, and the mover cannot require more than 110 percent of it at delivery. A low non-binding figure is not automatically cheaper than a higher binding one. Our guide to <a href="/guides/binding-vs-non-binding-moving-estimate/">binding and non-binding estimates</a> explains the difference.</p>'
+           '<p>Check the liability level each estimate assumes. Released Value is free but pays no more than 60 cents per pound per article; Full Value Protection costs more. See <a href="/guides/moving-company-liability-released-value-vs-full-value/">released value and full value protection</a>.</p>'},
+  {"h2": "Step 4: watch how they ask for money",
+   "html": '<p>A demand for cash or a large deposit before the move is on the federal list of red flags, and so is being asked to sign blank documents. Read the <a href="/guides/moving-scam-red-flags/">full list of red flags</a> before you sign anything.</p>'
+           "<p>We do not arrange moves, pass your details to movers, or take payment from movers to be listed. If we add a quote service later, this page will say so and say how it is paid for.</p>"}],
+ "faqs": [["How many moving quotes should I get?", "We suggest at least three written estimates so you can compare. That is a suggestion, not a federal rule."],
+          ["Is an online moving quote reliable?", "The federal regulator lists an estimate given by telephone or online, sight unseen, with no inspection of your goods, as a red flag. Ask for an inspection and a written estimate."],
+          ["Can a mover charge more than its quote?", "With a binding estimate the total is guaranteed for the items and services listed. With a non-binding estimate the mover cannot require more than 110 percent of it at delivery."]]})
 print("guides written")

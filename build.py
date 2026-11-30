@@ -83,7 +83,7 @@ footer.site{border-top:1px solid #e3e6ea;margin-top:50px;padding:24px 0 40px;fon
 import art
 CSS += art.CSS
 
-BEACON = """<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},P=function(o){var b=JSON.stringify(o);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})};d.e=0;P(d);document.addEventListener('click',function(v){var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(a.host&&a.host!==location.host)P({p:location.pathname,o:h.slice(0,300),k:a.getAttribute('data-k')||'',w:innerWidth})},true);document.addEventListener('submit',function(v){var f=v.target;if(f&&f.getAttribute&&f.getAttribute('data-k'))P({p:location.pathname,f:f.getAttribute('data-k'),w:innerWidth})},true);var E=['scroll','click','touchstart','keydown','mousemove'],once=function(){d.e=1;P(d);E.forEach(function(t){removeEventListener(t,once,true)})};E.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>"""
+BEACON = """<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},P=function(o){var b=JSON.stringify(o);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})};d.e=0;P(d);document.addEventListener('click',function(v){var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';var K=a.getAttribute('data-k')||'';if((a.host&&a.host!==location.host)||K)P({p:location.pathname,o:h.slice(0,300),k:K,w:innerWidth})},true);document.addEventListener('submit',function(v){var f=v.target;if(f&&f.getAttribute&&f.getAttribute('data-k'))P({p:location.pathname,f:f.getAttribute('data-k'),w:innerWidth})},true);var E=['scroll','click','touchstart','keydown','mousemove'],once=function(){d.e=1;P(d);E.forEach(function(t){removeEventListener(t,once,true)})};E.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>"""
 
 
 def words(html):
@@ -218,6 +218,7 @@ class Site:
             body += "<h2>Common questions</h2>\n" + "".join(f'<h3>{esc(q)}</h3>\n<p>{a}</p>\n' for q, a in p["faqs"])
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in p["faqs"]]})
+        body += self.cta(p)
         body += f'<div class="box">{self.c["advice"]}</div>'
         if not self.gate(p["path"], body, facts):
             return False
@@ -226,6 +227,19 @@ class Site:
                    "mainEntityOfPage": self.url + p["path"]})
         self.page(p["path"], p["title"], p["desc"], body, crumbs=p.get("crumbs", ()), ld=ld, affiliate=bool(p.get("affiliate")))
         return True
+
+    def cta(self, p):
+        """Income-link slots. Every link carries data-k so clicks are counted. Keys ending in -unpaid are plain links we are not paid for yet."""
+        if self.key in ("pet", "cat"):
+            who = "your cat" if self.key == "cat" else "your pet"
+            return (f'<div class="cta"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. These are two of the large pet insurers; get more than one quote and compare the exclusions, not just the price.</p>'
+                    '<p><a class="btn" data-k="trupanion-unpaid" href="https://www.trupanion.com/" rel="nofollow noopener" target="_blank">Get a quote at Trupanion</a> '
+                    '<a class="btn" data-k="lemonade-unpaid" href="https://www.lemonade.com/pet" rel="nofollow noopener" target="_blank">Get a quote at Lemonade</a></p>'
+                    '<p class="src">We are not paid for these links and we do not recommend one insurer over another. If that changes, this box will say so.</p></div>')
+        if self.key == "move" and p["path"] != "/guides/how-to-get-moving-quotes/":
+            return ('<div class="cta"><h2>Getting quotes from movers?</h2><p>Get at least three written estimates, and check each mover\'s federal record before you sign.</p>'
+                    '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p></div>')
+        return ""
 
     # ---------- standard pages ----------
     def legal(self):

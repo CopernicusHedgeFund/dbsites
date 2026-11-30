@@ -34,6 +34,7 @@ CSS = """
 .a-bob{animation:a-bob 1.1s ease-in-out infinite}.a-beat{animation:a-beat 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .a-sway{animation:a-sway 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}.a-blink{animation:a-blink 3s ease-in-out infinite}
 .a-road{stroke-dasharray:46 34;animation:a-road 1.1s linear infinite}
+.cta{border:2px solid var(--a);border-radius:16px;padding:6px 20px 12px;margin:30px 0 18px;background:#fbfdff}.cta h2{margin-top:14px}.cta .btn{margin:4px 8px 4px 0}
 .tile svg{transition:transform .2s}.tile:hover svg{transform:scale(1.15) rotate(-6deg)}
 @media(prefers-reduced-motion:reduce){.a-drift,.a-pulse,.a-bob,.a-beat,.a-sway,.a-blink,.a-road{animation:none}}
 """
