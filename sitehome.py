@@ -41,7 +41,7 @@ def build(site, built):
 <div class="box">{c['advice']}</div>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": c["brand"], "url": site.url + "/"},
           {"@context": "https://schema.org", "@type": "Organization", "name": c["brand"], "url": site.url + "/", "email": c["contact"]}]
-    site.page("/", f"{c['brand']}: {c['tagline']}", c["what"], home, ld=ld)
+    site.page("/", c["home_title"], c["what"], home, ld=ld)
     about = f"""<h1>About {esc(c['brand'])}</h1>
 <p class="lede">{c['what']}</p>
 <h2>Why it exists</h2>

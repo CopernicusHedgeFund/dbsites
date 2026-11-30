@@ -26,7 +26,7 @@ SITES = {
     "pet": {
         "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet",
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
-        "tagline": "Pet insurance facts from public records",
+        "tagline": "Pet insurance facts from public records", "home_title": "Pet Insurance Database: Facts From Public Records",
         "nav": [("/companies/", "Companies"), ("/states/", "State laws"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
         "what": ("We publish facts about pet insurance companies, state pet insurance laws and veterinary costs, compiled from "
                  "public records such as state insurance department records, state statutes and company filings with the U.S. "
@@ -40,7 +40,7 @@ SITES = {
     "move": {
         "domain": "movingcompanylookup.com", "brand": "Moving Company Lookup", "dist": "dist_move",
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
-        "tagline": "Look up a moving company's public record",
+        "tagline": "Look up a moving company's public record", "home_title": "Moving Company Lookup: Check a Mover's Public Record",
         "nav": [("/companies/", "Movers"), ("/states/", "By state"), ("/guides/", "Guides"), ("/sources/", "Our sources")],
         "what": ("We publish facts about moving companies compiled from public government records, such as U.S. Department of "
                  "Transportation registration, operating authority, insurance filings and safety records. We are not a moving "
