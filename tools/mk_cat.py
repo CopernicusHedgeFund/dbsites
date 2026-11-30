@@ -82,4 +82,70 @@ write("insuring-an-older-cat", {
  "faqs": [["Can I get pet insurance for an older cat?", "Often yes, but each insurer sets its own age limits in its policy. What state laws add is disclosure: the insurer must tell you whether it raises premiums or reduces coverage based on your cat's age."],
           ["Will my older cat's existing problems be covered?", "Usually not. Conditions that appear in the vet records before the policy starts, or during the waiting period, can be excluded as preexisting. The insurer has to prove the exclusion applies."],
           ["Should I get a vet exam to skip the waiting period?", "It can remove the wait, but the law requires insurers to tell you that the exam's records may lead to a preexisting condition exclusion. Weigh that for an older cat."]]})
+NE4 = "https://nebraskalegislature.gov/laws/statutes.php?statute=44-6504"
+NE5 = "https://nebraskalegislature.gov/laws/statutes.php?statute=44-6505"
+NE7 = "https://nebraskalegislature.gov/laws/statutes.php?statute=44-6507"
+def ne(label, value, url):
+    return {"label": label, "value": value, "source": "ne_statutes", "url": url, "as_of": "Nebraska Revised Statutes online as shown November 30, 2026"}
+
+write("cat-insurance-hereditary-congenital-conditions", {
+ "keyword": "cat insurance hereditary conditions", "title": "Cat Insurance and Hereditary or Congenital Conditions",
+ "h1": "Cat insurance and hereditary or congenital conditions: what the law makes insurers tell you",
+ "desc": "What hereditary, congenital and chronic mean in pet insurance law, why they matter for a cat, and the disclosure an insurer must give you before you buy.",
+ "lede": "Some cats are born with a problem, or inherit one that shows up years later. Whether a policy pays for it is one of the biggest differences between pet insurance policies, and it is easy to miss. State pet insurance laws do not force insurers to cover these conditions. What they do is define the words and make the insurer tell you, before you buy, whether they are excluded. This page uses Nebraska's Pet Insurance Act as the worked example, because its wording is close to the other state pet insurance laws we have read. It is general information, not veterinary, insurance or legal advice.",
+ "facts_h2": "The legal definitions (Nebraska, as an example)",
+ "facts": [
+  ne("Hereditary disorder", "An abnormality that is genetically transmitted from parent to offspring and may cause illness or disease (section 44-6504(3))", NE4),
+  ne("Congenital anomaly or disorder", "A condition present from birth, whether inherited or caused by the environment, that may cause or contribute to illness or disease (section 44-6504(2))", NE4),
+  ne("Chronic condition", "A condition that can be treated or managed, but not cured (section 44-6504(1))", NE4),
+  ne("What the insurer must disclose", "Whether the policy excludes coverage for a preexisting condition, a hereditary condition, a congenital anomaly or disorder, or a chronic condition (section 44-6505(1)(a))", NE5),
+  ne("Where the disclosures must be", "In a separate document titled \"Insurer Disclosure of Important Policy Provisions\", linked clearly from the main page of the insurer's or program administrator's website and given to the consumer (section 44-6505(8))", NE5),
+  law("Who must prove a condition is preexisting (Nebraska)", "Nebraska", "who must prove")],
+ "sections": [
+  {"h2": "Three words that decide a claim",
+   "html": "<p>Pet insurance law uses three terms that sound alike and are not. A hereditary disorder is passed down genetically from parent to offspring. A congenital anomaly or disorder is present from birth, and it can be inherited or caused by the environment. A chronic condition is one that can be treated or managed but not cured.</p>"
+           "<p>They overlap. A problem a kitten is born with can be congenital and hereditary, and if it needs care for life it is chronic too. A policy can treat each of the three differently, which is why the law lists them separately.</p>"},
+  {"h2": "The law requires disclosure, not coverage",
+   "html": "<p>Nothing in these acts makes an insurer cover hereditary, congenital or chronic conditions. An insurer may exclude any of them. What it may not do is leave you to find out after a claim. It has to tell you whether the policy excludes each one, and that disclosure has to be part of a summary of important policy provisions that is linked from the main page of its website and handed to you.</p>"
+           "<p>So the practical step is simple. Before you buy, open that disclosure document and look for the three words. If one is excluded, the policy will not pay for it however long you have been insured.</p>"},
+  {"h2": "How this meets the preexisting condition rule",
+   "html": "<p>A hereditary condition is not automatically a preexisting one. Under these laws a condition is preexisting when, before the policy started or during a waiting period, a vet gave advice about it, the cat was treated for it, or the records show signs or symptoms of it. A condition a cat has carried in its genes since birth, with no signs in the record yet, does not meet that test on its own. Whether the policy pays then turns on whether it excludes hereditary conditions.</p>"
+           "<p>If the insurer does deny a claim as preexisting, it has the burden of proving the exclusion applies. And a condition that was covered under your policy cannot be treated as preexisting when the policy is renewed.</p>"},
+  {"h2": "What to do for a kitten or a purebred cat",
+   "html": "<p>Insure early if you are going to insure at all: the fewer signs in the vet record before the policy starts, the less there is to exclude. Read the disclosure for the words hereditary, congenital and chronic. Ask the insurer in writing how it treats a condition that is inherited but has not shown up yet. Keep the renewal going with the same insurer once a condition is covered, because the renewal protection does not follow you to a new company.</p>"
+           f'<p>For the rules in your own state, see <a href="{PETSITE}/states/">your rights by state</a> and <a href="{PETSITE}/questions/pet-insurance-preexisting-conditions-law/">what counts as preexisting</a> on our sister site.</p>'}],
+ "faqs": [["Does cat insurance cover hereditary conditions?", "It depends on the policy. State pet insurance laws let an insurer exclude them, but require it to tell you before you buy whether it does."],
+          ["Is a hereditary condition the same as a preexisting condition?", "No. Preexisting depends on what is in the vet record before the policy starts or during a waiting period. Hereditary describes where the condition comes from. A policy can exclude either, and must disclose both."],
+          ["Where do I find out what a cat insurance policy excludes?", "In the insurer's disclosure of important policy provisions, which these laws require to be linked from the main page of its website, and in the exclusions section of the policy."]]})
+
+write("cat-wellness-plan-vs-cat-insurance", {
+ "keyword": "cat wellness plan vs insurance", "title": "Cat Wellness Plan vs Cat Insurance: The Legal Difference",
+ "h1": "Cat wellness plan or cat insurance? The difference the law draws",
+ "desc": "A wellness plan pays for routine care; insurance pays when something goes wrong. What state pet insurance laws say about selling the two, using Nebraska's act as the example.",
+ "lede": "Wellness plans and pet insurance are often sold side by side, sometimes by the same company, and they are not the same thing. A wellness plan helps with routine care such as check-ups. Insurance pays when your cat has an accident or gets sick. State pet insurance laws draw a hard line between the two and set rules for how a wellness plan may be sold. This page uses Nebraska's Pet Insurance Act as the worked example; its wording is close to the other state pet insurance laws we have read. It is general information, not insurance or legal advice.",
+ "facts_h2": "The rules at a glance (Nebraska, as an example)",
+ "facts": [
+  ne("What a wellness program is", "A subscription or reimbursement program, separate from an insurance policy, that provides goods and services to promote the pet's general health, safety or well-being (section 44-6504(11))", NE4),
+  ne("Marketing", "A pet insurer or insurance producer may not market a wellness program as pet insurance (section 44-6507(1))", NE7),
+  ne("Buying one", "Buying a wellness program may not be required in order to buy pet insurance (section 44-6507(2)(a))", NE7),
+  ne("Costs and terms", "Must be separate and identifiable from any pet insurance policy (section 44-6507(2)(b) and (c))", NE7),
+  ne("Overlap with the policy", "A wellness program may not offer products or coverage that duplicate those in the pet insurance policy (section 44-6507(2)(d))", NE7),
+  ne("Required written notice", "In twelve-point bold type: that wellness programs are not insurance, with contact details for the Department of Insurance and for the insurer or producer (section 44-6507(2)(f))", NE7),
+  ne("\"Wellness benefits\" inside a policy", "Are insurance (section 44-6507(3))", NE7)],
+ "sections": [
+  {"h2": "Two different products",
+   "html": "<p>Under these laws a wellness program is something separate from an insurance policy. It provides goods and services meant to keep a pet generally healthy. Insurance is the policy that covers accidents and illnesses. The law treats a program that pays out a set amount when an unforeseen event happens as insurance, whatever it is called, and makes it follow insurance law.</p>"
+           "<p>For a cat owner the plain version is this. A wellness plan is a way of budgeting for care you know is coming. Insurance is for the bill you did not see coming.</p>"},
+  {"h2": "How a wellness plan may be sold",
+   "html": "<p>An insurer or agent may not market a wellness program as pet insurance. If one is offered alongside a policy, you cannot be made to buy it in order to get the policy. Its price has to be shown separately from the premium, and its terms and conditions have to be separate from the policy's. It may not duplicate products or coverage already in the policy, and its advertising may not be misleading.</p>"
+           "<p>You must also be given a written notice, in twelve-point bold type, saying that wellness programs are not insurance and giving contact details for the state Department of Insurance and for the company or agent.</p>"},
+  {"h2": "Why the difference matters",
+   "html": "<p>The protections in a pet insurance act attach to insurance. The free look period, the limits on waiting periods and the rules on preexisting conditions are rules about the policy. A separate wellness plan is a contract of its own, with its own cancellation terms, and those are the ones to read before you sign up for it.</p>"
+           "<p>The other direction matters too. If a benefit described as a wellness benefit is written into the insurance policy itself, the law treats it as insurance. And an insurer may not make your eligibility for a policy depend on whether you join, or stay out of, a separate wellness program.</p>"},
+  {"h2": "A quick way to tell what you are being sold",
+   "html": "<p>Ask three questions. Is there one price or two? Is there one set of terms or two? Does the paperwork say anywhere that the product is not insurance? Two prices, two sets of terms and that notice mean you are looking at a wellness plan sold next to a policy, and you can take the policy without it.</p>"
+           f'<p>For the rules in your own state, see <a href="{PETSITE}/states/">your rights by state</a> on our sister site.</p>'}],
+ "faqs": [["Is a cat wellness plan the same as cat insurance?", "No. Under state pet insurance laws a wellness program is separate from an insurance policy, and it may not be marketed as pet insurance."],
+          ["Do I have to buy a wellness plan to get cat insurance?", "No. Under Nebraska's act, buying a wellness program may not be required in order to buy pet insurance."],
+          ["Does the free look period cover a wellness plan?", "The free look is a rule about the insurance policy. A separate wellness plan has its own terms, so check its own cancellation rules."]]})
 print("cat pages written")

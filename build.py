@@ -266,7 +266,7 @@ class Site:
 <h2>Where the information comes from</h2>
 <p>Pages are short factual summaries, written by us, of public records and official publications. Each fact shows its source and the date we checked it. Before we use a source we read its terms of use, and we list every source on the <a href="/sources/">Our sources</a> page. We check pages regularly, but records change and a page may be wrong or out of date. Always confirm with the original source or the company.</p>
 <h2>How we make money</h2>
-<p>Some links are affiliate links: if you click one and buy or request a quote, the company or its affiliate network may pay us. Pages with such links say so at the top. Payment doesn't change the facts we show. See <a href="/disclosure/">How we make money</a>.</p>
+<p>Some pages link to companies where you can get a quote. We are not paid for those links today. If a link becomes an affiliate link, meaning the company or its affiliate network pays us when you click and buy or request a quote, the page will say so at the top. Payment will not change the facts we show. See <a href="/disclosure/">how we make money</a>.</p>
 <h2>Names and trademarks</h2>
 <p>Company names and trademarks belong to their owners and are used only to identify each company. To report an error or ask for a correction, email <a href="mailto:{m}">{m}</a>.</p>
 <h2>Acceptable use</h2>
@@ -297,8 +297,8 @@ class Site:
 <h2>What we collect</h2>
 <p>You can browse {b} without an account and without giving us any personal information. The site has no sign-up forms and no quote forms.</p>
 <p>Our web host keeps standard server logs (such as IP address, browser and pages requested) for security and troubleshooting. To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. It stores no IP address and sets no cookies. When you click a link to another site, the counter records which link was clicked, again with no IP address and no cookie.</p>
-<h2>Affiliate links</h2>
-<p>If you click an affiliate link, you leave {b}. The company you visit, or the affiliate network that tracks the link, may set cookies and collect information under its own privacy policy. We receive only totals of clicks and sales from those networks, not your personal details.</p>
+<h2>Links to other companies</h2>
+<p>If you click a link to a company, you leave {b}. That company may set cookies and collect information under its own privacy policy. We are not paid for those links today. If we join an affiliate program later, the affiliate network that tracks the link may also set cookies; we would receive only totals of clicks and sales, not your personal details.</p>
 <h2>How we use and share it</h2>
 <p>We use the counts to understand which pages are useful and to run the site. We don't sell, rent or trade personal information, and we don't share it with advertisers.</p>
 <h2>Email</h2>
@@ -312,16 +312,16 @@ class Site:
         self.page("/privacy/", "Privacy policy", f"Privacy policy for {b}: no accounts, no tracking cookies, a cookie-free visit counter.", privacy)
         disclosure = f"""<h1>How we make money</h1>
 <p>Last updated {upd}.</p>
-<p>{b} is free to use. It is paid for by affiliate links on some pages. Many pages have none.</p>
-<h2>What an affiliate link is</h2>
-<p>Some links to companies are affiliate links. If you click one and then buy, book or ask for a quote, that company or its affiliate network may pay us a fee. It costs you nothing extra.</p>
-<h2>How you can tell</h2>
-<p>Any page that has an affiliate link says so in a notice at the top of the page.</p>
+<p>{b} is free to use. Today the site earns nothing: it has no ads and no paid links.</p>
+<h2>The links in our quote boxes</h2>
+<p>Some pages have a box with links to companies where you can get a quote. We are not paid for those links, and each box says so. The companies are listed in alphabetical order and we do not recommend one over another. We count how many times each link is clicked, with no cookie and no IP address.</p>
+<h2>What may change</h2>
+<p>We plan to join affiliate programs. An affiliate link is one where, if you click it and then buy, book or ask for a quote, the company or its affiliate network pays us a fee. It costs you nothing extra. When a link becomes a paid link, the box it sits in will say so, the page will carry a notice at the top, and this page will be updated first.</p>
 <h2>What payment does not do</h2>
 <p>Payment never changes a fact, a figure or the order of a table. Facts come from public records, and every fact shows its source. Companies can't pay to be listed, to be removed, or to have a fact changed. If a record is wrong, email <a href="mailto:{m}">{m}</a> with the official source and we'll correct it.</p>
 <h2>What we are not</h2>
 <p>{c['what']}</p>"""
-        self.page("/disclosure/", "How we make money", f"How {b} is paid for: affiliate links, clearly marked, that never change the facts shown.", disclosure)
+        self.page("/disclosure/", "How we make money", f"How {b} is paid for: no ads and no paid links today, and how any paid link will be marked.", disclosure)
 
     def sources_page(self):
         rows = ""
