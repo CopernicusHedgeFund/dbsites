@@ -4,8 +4,8 @@
  "keyword": "pet insurance waiting period",
  "title": "Pet Insurance Waiting Periods: What State Laws Allow",
  "h1": "Pet insurance waiting periods: what state laws allow",
- "desc": "How long can a pet insurer make you wait before coverage starts? The limits written into 15 state pet insurance laws, state by state, with the section of law for each.",
- "lede": "A waiting period is the time after a pet insurance policy starts before some or all of its coverage begins. Insurers set their own waiting periods, but a growing number of states now cap them by law. This page lists the cap in each of the 15 state pet insurance laws we have read, and what those laws say about accidents, renewals and waiving the wait. It is a summary of the law, not legal advice.",
+ "desc": "How long can a pet insurer make you wait before coverage starts? The limits written into 16 state pet insurance laws, state by state, with the section of law for each.",
+ "lede": "A waiting period is the time after a pet insurance policy starts before some or all of its coverage begins. Insurers set their own waiting periods, but a growing number of states now cap them by law. This page lists the cap in each of the 16 state pet insurance laws we have read, and what those laws say about accidents, renewals and waiving the wait. It is a summary of the law, not legal advice.",
  "checked": "November 30, 2026",
  "checked_iso": "2026-11-30",
  "crumbs": [
@@ -50,6 +50,13 @@
    "source": "la_rs",
    "url": "https://www.legis.la.gov/legis/Law.aspx?d=1337084",
    "as_of": "Louisiana Revised Statutes as shown November 30, 2026"
+  },
+  {
+   "label": "Maine",
+   "value": "No more than 30 days when not the result of an accident (section 3156(2))",
+   "source": "me_statutes",
+   "url": "https://legislature.maine.gov/statutes/24-A/title24-Asec3156.html",
+   "as_of": "Maine Revised Statutes online, text current through October 1, 2026, as shown November 30, 2026"
   },
   {
    "label": "Maryland",
@@ -125,11 +132,11 @@
  "sections": [
   {
    "h2": "Accidents: no waiting period",
-   "html": "<p>Every one of the 15 state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland words this a little differently: it bars a waiting period for an illness or orthopedic condition that results from an accident.</p>"
+   "html": "<p>Every one of the 16 state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland and Maine word this a little differently: they bar a waiting period for an illness or orthopedic condition that results from an accident.</p>"
   },
   {
    "h2": "Illness and orthopedic conditions: 30 days at most",
-   "html": "<p>For illnesses, and for orthopedic conditions that do not come from an accident, each of these 15 laws allows a waiting period but caps it at 30 days. Orthopedic conditions are things like hip dysplasia and a ruptured cruciate ligament. Before these laws, some policies made owners wait six months or a year for that kind of claim. In a state with one of these laws, 30 days is the most a policy may impose.</p><p>Two of these states also say when coverage itself must begin. Vermont: not later than 12:01 a.m. on the second calendar day after the premium is paid. Mississippi: by 12:01 a.m. on the second calendar day after purchase, with listed exceptions. Mississippi's limits are in its Insurance Department regulation, which the state's pet insurance act authorises.</p>"
+   "html": "<p>For illnesses, and for orthopedic conditions that do not come from an accident, each of these 16 laws allows a waiting period but caps it at 30 days. Orthopedic conditions are things like hip dysplasia and a ruptured cruciate ligament. Before these laws, some policies made owners wait six months or a year for that kind of claim. In a state with one of these laws, 30 days is the most a policy may impose.</p><p>Two of these states also say when coverage itself must begin. Vermont: not later than 12:01 a.m. on the second calendar day after the premium is paid. Mississippi: by 12:01 a.m. on the second calendar day after purchase, with listed exceptions. Mississippi's limits are in its Insurance Department regulation, which the state's pet insurance act authorises.</p>"
   },
   {
    "h2": "You can usually waive the wait with a vet exam",
@@ -141,17 +148,17 @@
   },
   {
    "h2": "Read the full rules for each state",
-   "html": "<p>State pages: <a href=\"/states/california/\">California</a>, <a href=\"/states/delaware/\">Delaware</a>, <a href=\"/states/florida/\">Florida</a>, <a href=\"/states/hawaii/\">Hawaii</a>, <a href=\"/states/louisiana/\">Louisiana</a>, <a href=\"/states/maryland/\">Maryland</a>, <a href=\"/states/mississippi/\">Mississippi</a>, <a href=\"/states/montana/\">Montana</a>, <a href=\"/states/nebraska/\">Nebraska</a>, <a href=\"/states/new-hampshire/\">New Hampshire</a>, <a href=\"/states/ohio/\">Ohio</a>, <a href=\"/states/pennsylvania/\">Pennsylvania</a>, <a href=\"/states/rhode-island/\">Rhode Island</a>, <a href=\"/states/vermont/\">Vermont</a>, <a href=\"/states/washington/\">Washington</a>.</p>"
+   "html": "<p>State pages: <a href=\"/states/california/\">California</a>, <a href=\"/states/delaware/\">Delaware</a>, <a href=\"/states/florida/\">Florida</a>, <a href=\"/states/hawaii/\">Hawaii</a>, <a href=\"/states/louisiana/\">Louisiana</a>, <a href=\"/states/maine/\">Maine</a>, <a href=\"/states/maryland/\">Maryland</a>, <a href=\"/states/mississippi/\">Mississippi</a>, <a href=\"/states/montana/\">Montana</a>, <a href=\"/states/nebraska/\">Nebraska</a>, <a href=\"/states/new-hampshire/\">New Hampshire</a>, <a href=\"/states/ohio/\">Ohio</a>, <a href=\"/states/pennsylvania/\">Pennsylvania</a>, <a href=\"/states/rhode-island/\">Rhode Island</a>, <a href=\"/states/vermont/\">Vermont</a>, <a href=\"/states/washington/\">Washington</a>.</p>"
   }
  ],
  "faqs": [
   [
    "What is the longest waiting period a pet insurer can use for illness?",
-   "In each of the 15 states listed on this page, 30 days. In states without a pet insurance law, it is whatever the policy says."
+   "In each of the 16 states listed on this page, 30 days. In states without a pet insurance law, it is whatever the policy says."
   ],
   [
    "Is there a waiting period for accidents?",
-   "Not in the 15 states listed here. Their laws prohibit waiting periods for accidents."
+   "Not in the 16 states listed here. Their laws prohibit waiting periods for accidents."
   ],
   [
    "Can I skip the waiting period?",

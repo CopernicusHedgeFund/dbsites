@@ -549,6 +549,52 @@ for _f in _d["facts"]:
         _f["url"] = "https://nebraskalegislature.gov/laws/statutes.php?statute=44-6510"
 _p.write_text(_j2.dumps(_d, indent=1, ensure_ascii=False))
 
+# ---------------- Maine ----------------
+ME5 = "https://legislature.maine.gov/statutes/24-A/title24-Asec3155.html"
+ME6 = "https://legislature.maine.gov/statutes/24-A/title24-Asec3156.html"
+page("maine", "Maine", "pet insurance maine", "Pet Insurance in Maine: What State Law Requires",
+     "Pet insurance in Maine: what the Pet Insurance Act requires",
+     "Maine's Pet Insurance Act in plain words: a 15-day free look, no waiting period for accident-related conditions, a 30-day cap for illness, and a way to waive the wait with a vet exam.",
+     "Maine's Pet Insurance Act is chapter 44 of Title 24-A of the Maine Revised Statutes, sections 3151 to 3161. It was enacted by Public Law 2021, chapter 562, and took effect on January 1, 2023, the first state pet insurance act of its kind. This page explains the rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "me_statutes", ME6, "Maine Revised Statutes online, text current through October 1, 2026, as shown November 30, 2026",
+     [("Where the law is", "24-A M.R.S. chapter 44, sections 3151 to 3161 (PL 2021, c. 562)"),
+      ("In effect since", "January 1, 2023 (section 3161)"),
+      ("Free look period", "15 days from receiving the policy to return it, unless a claim has been filed (section 3155(2))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (section 3155(2))"),
+      ("Waiting period after an accident", "Prohibited for an illness or orthopedic condition that results from an accident (section 3156(2))"),
+      ("Waiting period for illness and orthopedic conditions", "No more than 30 days when not the result of an accident (section 3156(2))"),
+      ("Waiving the waiting period", "The policy must allow it on completion of a medical examination (section 3156(2))"),
+      ("Veterinary exam to renew", "The insurer may not require one (section 3156(3))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 3156(1))"),
+      ("If an insurer breaks the chapter", "The Superintendent of Insurance may assess a civil penalty (section 3159)")],
+     [("Who the law covers",
+       "<p>The chapter applies to pet insurance policies that are sold, solicited, negotiated or offered in Maine and issued to a Maine resident, and to policies or certificates delivered or issued for delivery in the state. The rest of Maine's insurance code still applies, and this chapter takes priority where a general rule conflicts with it.</p>"),
+      ("A 15-day free look",
+       "<p>Unless you have filed a claim, you may return a new policy within 15 days of receiving it. The insurer must refund the premium within 30 days after it receives the returned policy, and the policy is then void as if it had never been issued. You can return it to the company's administrative office or to the producer you bought it from. The notice of this right must be printed prominently on the first page of the policy or attached to it.</p>"
+       "<p>Maine's 15 days is shorter than the 30 days most later state laws give.</p>"),
+      ("Waiting periods, and how to waive one",
+       "<p>An insurer may not apply a waiting period to an illness or orthopedic condition that results from an accident. For illnesses and orthopedic conditions that do not result from an accident, a waiting period may not be longer than 30 days.</p>"
+       "<p>A policy with a waiting period must let you waive it by completing a medical examination of the pet. You pay for that examination unless the policy says the insurer will. Any waiting period, and the requirements that go with it, must be disclosed clearly and prominently before you buy.</p>"),
+      ("Preexisting conditions and renewal",
+       "<p>The insurer has the burden of proving that a preexisting condition exclusion applies to the condition in your claim. If a veterinary examination is required to get cover, the insurer must tell you before you buy what the examination involves, and that its records may lead to a preexisting condition exclusion. The insurer may not require a veterinary examination of your pet in order to renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>Before you buy, the insurer must disclose whether the policy excludes preexisting conditions, hereditary disorders, congenital anomalies or disorders, or chronic conditions. It must also put its required disclosures in a separate document titled \"Insurer Disclosure of Important Policy Provisions\", link to it clearly from the main page of its website, and give you a copy with a new policy.</p>"),
+      ("Wellness programs and enforcement",
+       "<p>An insurer may not make your eligibility to buy a policy depend on joining, or not joining, a separate wellness program. If an insurer breaks the chapter, the Superintendent of Insurance may assess a civil penalty or take the other enforcement steps Maine's insurance code allows.</p>"),
+      ("About the Maine statute text",
+       "<p>This page is our own summary. It does not reproduce the statute. Maine asks publishers of its statutes to pass on the following notice, and we do: all copyrights and other rights to statutory text are reserved by the State of Maine. The text we read reflects changes made through the Second Regular Session of the 132nd Maine Legislature and is current through October 1, 2026. The text is subject to change without notice. It is a version that has not been officially certified by the Secretary of State. Refer to the Maine Revised Statutes Annotated and supplements for certified text.</p>")],
+     [["How long is the free look period for pet insurance in Maine?", "15 days from receiving the policy, as long as you have not filed a claim (24-A M.R.S. section 3155(2))."],
+      ["Can a Maine pet insurer apply a waiting period after an accident?", "No. Section 3156(2) prohibits a waiting period for an illness or orthopedic condition that results from an accident, and caps other illness and orthopedic waiting periods at 30 days."],
+      ["Can I skip the waiting period in Maine?", "A policy with a waiting period must allow it to be waived on completion of a medical examination. You pay for the examination unless the policy says the insurer will (section 3156(2))."],
+      ["When did Maine's pet insurance law start?", "January 1, 2023, under section 3161."]])
+import json as _j3
+_p = ROOT / "data/pet/pages/state-maine.json"; _d = _j3.loads(_p.read_text())
+for _f in _d["facts"]:
+    if "3155" in _f["value"]: _f["url"] = ME5
+    if "3161" in _f["value"]: _f["url"] = "https://legislature.maine.gov/statutes/24-A/title24-Asec3161.html"
+    if "3159" in _f["value"]: _f["url"] = "https://legislature.maine.gov/statutes/24-A/title24-Asec3159.html"
+_p.write_text(_j3.dumps(_d, indent=1, ensure_ascii=False))
+
 # ================= Question pages compiled from the state pages above (every figure is the one on that state's page) =================
 ST = {}
 PENDING = {"/states/new-jersey/"}  # law passed but not yet in force: has its own page, left out of the by-state question pages until it starts
@@ -586,7 +632,7 @@ qpage("pet-insurance-waiting-periods-by-state", "pet insurance waiting period", 
       f"A waiting period is the time after a pet insurance policy starts before some or all of its coverage begins. Insurers set their own waiting periods, but a growing number of states now cap them by law. This page lists the cap in each of the {N} state pet insurance laws we have read, and what those laws say about accidents, renewals and waiving the wait. It is a summary of the law, not legal advice.",
       "Longest waiting period allowed for illness, by state", ("waiting period for illness",), "{state}",
       [("Accidents: no waiting period",
-        f"<p>Every one of the {N} state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland words this a little differently: it bars a waiting period for an illness or orthopedic condition that results from an accident.</p>"),
+        f"<p>Every one of the {N} state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland and Maine word this a little differently: they bar a waiting period for an illness or orthopedic condition that results from an accident.</p>"),
        ("Illness and orthopedic conditions: 30 days at most",
         f"<p>For illnesses, and for orthopedic conditions that do not come from an accident, each of these {N} laws allows a waiting period but caps it at 30 days. Orthopedic conditions are things like hip dysplasia and a ruptured cruciate ligament. Before these laws, some policies made owners wait six months or a year for that kind of claim. In a state with one of these laws, 30 days is the most a policy may impose.</p>"
         "<p>Two of these states also say when coverage itself must begin. Vermont: not later than 12:01 a.m. on the second calendar day after the premium is paid. Mississippi: by 12:01 a.m. on the second calendar day after purchase, with listed exceptions. Mississippi's limits are in its Insurance Department regulation, which the state's pet insurance act authorises.</p>"),
@@ -656,3 +702,22 @@ qpage("pet-insurance-vet-exam-to-renew", "does pet insurance require a vet exam"
       [["Can a pet insurer require a vet exam to renew my policy?", "Not in the states listed on this page. Their pet insurance laws say the insurer may not require a veterinary examination of the covered pet for renewal."],
        ["Can a pet insurer require a vet exam when I first buy?", "Generally yes. The renewal rule does not apply to a new policy. Several of these laws require the insurer to disclose an exam requirement before you buy."],
        ["Does switching pet insurance companies count as renewing?", "No. A renewal is with the same insurer or an affiliate. A new company can ask for an exam and apply its own waiting period and preexisting condition exclusion."]])
+
+
+qpage("pet-insurance-refund-how-long", "pet insurance refund", "Pet Insurance Refund: How Long the Insurer Has, by State",
+      "Pet insurance refunds after you cancel in the free look: how long the insurer has",
+      "You sent a new pet insurance policy back. How long can the insurer take to refund you? The deadline in each state pet insurance law, with the section for each.",
+      "State pet insurance laws give you a short period to send a new policy back for a refund, usually called the free look. They also say how quickly the insurer has to pay that refund. This page lists the refund deadline in each state law we have read, and what starts the clock. It is a summary of the law, not legal advice.",
+      "Refund deadline, by state", ("refund deadline",), "{state}",
+      [("What starts the clock",
+        "<p>In most of these states the deadline runs from the day the insurer receives the policy you returned, not the day you posted it. So keep proof of when and how you sent it back. Ohio is worded as a right to cancel: its clock runs from the insurer receiving your notice of cancellation.</p>"),
+       ("Who gets the money, and what happens to the policy",
+        "<p>The refund is of the premium paid. Once the policy is returned inside the free look, these laws generally treat it as void, as if it had never been issued. That means there is no cover for anything that happened in between.</p>"),
+       ("When the refund rule does not apply",
+        "<p>The free look, and the refund that goes with it, generally ends once you have filed a claim under the policy. It also covers only the short period at the start. If you cancel later in the term, the refund is whatever the policy's own cancellation section says.</p>"
+        "<p>To see how many days you have to send a policy back in the first place, read <a href=\"/questions/pet-insurance-free-look-period-by-state/\">days to cancel by state</a>.</p>"),
+       ("If the refund is late",
+        "<p>Write to the insurer with the date it received the policy and the section of your state's law from the table above. If that does not work, your state's insurance department takes complaints about insurers.</p>")],
+      [["How long does a pet insurer have to refund me after I cancel in the free look?", "In the states listed on this page, within 30 days after the insurer receives the returned policy, or in Ohio your notice of cancellation. Check the table for your state."],
+       ["Do I get a refund if I already made a claim?", "Generally no. Under these laws the free look right does not apply once a claim has been filed."],
+       ["What if I cancel pet insurance after the free look period?", "Then the refund is governed by the policy's own cancellation terms, not by the free look rule."]])
