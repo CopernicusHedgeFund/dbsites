@@ -207,6 +207,7 @@ class Site:
             t = ([("calendar", fl, "to change your mind on a new policy")] if fl else []) + ([("clock", il, "longest wait allowed for illness")] if il else []) \
                 + ([("shield", "No wait", "allowed after an accident")] if acc else []) + [("scale", "Insurer", "must prove a condition is preexisting")] * bool(any("who must prove" in f["label"].lower() for f in facts))
             body += art.tiles(t)
+        body += self.cta_top(p)
         if facts:
             body += f'<h2>{esc(p.get("facts_h2", "Key facts"))}</h2>\n' + self.fact_rows(facts)
         for s in p.get("sections", []):
@@ -234,6 +235,19 @@ class Site:
     MOVE_PARTNERS = [("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
     MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/")]
+
+    def cta_top(self, p):
+        """Slim quote bar near the top of the page. Same partners as the full box lower down; keys carry -top so the report shows which position gets the clicks."""
+        btn = lambda name, key, url: f'<a class="btn" data-k="{key}-top-unpaid" href="{url}" rel="nofollow noopener" target="_blank">{esc(name)}</a> '
+        if self.key in ("pet", "cat"):
+            who = "your cat" if self.key == "cat" else "your pet"
+            return (f'<div class="cta ctatop"><b>Get a quote for {who}:</b> ' + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
+                    + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one.</span></div>')
+        if self.key == "move":
+            guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<a class="btn" data-k="quotes-top-interest" href="/guides/how-to-get-moving-quotes/">How to get quotes safely</a> '
+            return ('<div class="cta ctatop"><b>Getting quotes for your move?</b> ' + guide + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES + self.MOVE_PARTNERS)
+                    + '<span class="src">We are not paid for these links. Check any mover\'s record first.</span></div>')
+        return ""
 
     def cta(self, p):
         """Income-link slots. Keys ending in -unpaid are plain links we are not paid for yet; drop the suffix and set the page's affiliate flag when a partner is signed."""

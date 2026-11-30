@@ -62,7 +62,7 @@ def build(site, built):
         if not ps:
             continue
         extra = compare(ps) if hub == "/states/" and site.key in ("pet", "cat") else ""
-        site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n{extra}{cards(ps)}' + site.cta({"path": hub}), crumbs=())
+        site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n' + site.cta_top({"path": hub}) + f'{extra}{cards(ps)}' + site.cta({"path": hub}), crumbs=())
         top6 = sorted(ps, key=lambda p: -p.get("n", 0))[:6] if site.key == "move" else ps[:6]
         more = f'<p><a href="{hub}">See all {len(ps):,}</a></p>' if len(ps) > 6 else ""
         sections += f'<h2><a href="{hub}">{esc(name)}</a></h2>\n{cards(top6)}\n{more}\n'
@@ -79,7 +79,7 @@ def build(site, built):
                + f'<li>{art.ICON["shield"]}<b>3. Check its authority</b>Moving to another state? The mover needs active interstate authority.</li></ul>')
     if site.key == "pet":
         nst = len(by_hub.get("/states/", []))
-        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for pet owners: waiting periods, refunds, preexisting conditions and the rules in {nst:,} states. No sales pitch.</p></div>{art.HERO_PET}</div>'
+        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for pet owners: waiting periods, refunds, preexisting conditions and the rules in {nst:,} states. No insurer pays us.</p></div>{art.HERO_PET}</div>'
                + art.tiles([("heart", "Free", "no sign-up, no sales calls"), ("map", f"{nst:,}", "state laws explained"), ("calendar", "10 to 30 days", "to change your mind, by state"), ("clock", "30 days", "longest illness wait these laws allow")])
                + '<h2>Four things to check before you buy</h2><ul class="steps" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">'
                + f'<li>{art.ICON["clock"]}<b>1. The waiting period</b>How long before coverage starts? <a href="/questions/pet-insurance-waiting-periods-by-state/">See what your state allows</a>.</li>'
@@ -94,9 +94,13 @@ def build(site, built):
             if ps:
                 sections += f'<h2><a href="{hub}">{esc(HUBS["pet"][hub][0])}</a></h2>\n{cards(ps if hub == "/states/" else ps[:6])}\n'
     if site.key == "cat":
-        top = (f'<div class="hero" style="background:linear-gradient(135deg,#f1e6fa 0%,#fff4dc 100%)"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for cat owners: chronic illness, older cats, waiting periods and your rights. No sales pitch.</p></div>{art.HERO_CAT}</div>'
+        top = (f'<div class="hero" style="background:linear-gradient(135deg,#f1e6fa 0%,#fff4dc 100%)"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for cat owners: chronic illness, older cats, waiting periods and your rights. No insurer pays us.</p></div>{art.HERO_CAT}</div>'
                + art.tiles([("heart", "Free", "no sign-up, no sales calls"), ("paw", "Cats only", "written for cat owners"), ("scale", "Insurer", "must prove a condition is preexisting"), ("clock", "30 days", "longest illness wait state laws allow")])
                + f'<p>{c["what"]}</p>')
+    bar = site.cta_top({"path": "/"})
+    k = top.find('class="tiles"')
+    k = top.find("</ul>", k) if k >= 0 else -1
+    top = (top[:k + 5] + bar + top[k + 5:]) if k >= 0 else top + bar   # quote bar straight under the hero tiles
     home = f"""{top}
 {sections}
 <h2>How this site works</h2>
