@@ -58,8 +58,8 @@ SMALL = {
 LOGO_TRUCK = f'<svg viewBox="0 0 40 30" aria-hidden="true"><rect x="1" y="4" width="23" height="17" rx="3" fill="{NAVY}"/><path d="M24 9h7l7 7v5H24z" fill="{ORANGE}"/><rect x="27" y="11" width="5" height="4" rx="1" fill="#fff"/><circle cx="9" cy="24" r="4.500" fill="#222"/><circle cx="9" cy="24" r="1.700" fill="#fff"/><circle cx="31" cy="24" r="4.500" fill="#222"/><circle cx="31" cy="24" r="1.700" fill="#fff"/></svg>'
 
 # Home-page scene: a moving truck on a road, a house, stacked boxes, a plant, sun and clouds.
-HERO_MOVE = f'''<svg viewBox="0 0 520 300" role="img" aria-label="Illustration of a moving truck parked by a house with stacked boxes">
-<circle class="a-pulse" cx="440" cy="62" r="34" fill="{YELLOW}"/>
+HERO_MOVE = f'''<svg viewBox="0 0 520 300" role="img" aria-label="Illustration of a moving truck by a house with stacked boxes under a smiling sun">
+<g class="a-pulse"><circle cx="440" cy="62" r="34" fill="{YELLOW}"/><circle cx="428" cy="54" r="4" fill="#5b4a1e"/><circle cx="452" cy="54" r="4" fill="#5b4a1e"/><path d="M424 68c8 12 24 12 32 0" fill="none" stroke="#5b4a1e" stroke-width="4" stroke-linecap="round"/><circle cx="420" cy="66" r="4.500" fill="{ORANGE}" opacity=".45"/><circle cx="460" cy="66" r="4.500" fill="{ORANGE}" opacity=".45"/></g>
 <g fill="#fff" class="a-drift"><ellipse cx="110" cy="52" rx="44" ry="15"/><ellipse cx="140" cy="42" rx="28" ry="15"/><ellipse cx="330" cy="88" rx="36" ry="12"/><ellipse cx="352" cy="80" rx="22" ry="12"/></g>
 <path d="M0 262h520v38H0z" fill="#5b6570"/><path class="a-road" d="M0 281h520" stroke="{YELLOW}" stroke-width="4"/>
 <path d="M0 252h520v12H0z" fill="#9bd3a7"/>
