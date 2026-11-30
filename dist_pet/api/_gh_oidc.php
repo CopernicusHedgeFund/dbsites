@@ -16,7 +16,7 @@ function _gh_oidc_check(string $jwt, string $aud, array $workflows): bool {
     $ref = (string)($cl['job_workflow_ref'] ?? ''); $okw = false;
     foreach ($workflows as $w) if ($ref === "CopernicusHedgeFund/dbsites/.github/workflows/$w@refs/heads/main") $okw = true;
     if (!$okw) return false;
-    $cache = sdo_private() . '/gh_jwks.json';
+    $cache = db_private() . '/gh_jwks.json';
     $load = function (bool $fresh) use ($cache) {
         if (!$fresh && is_file($cache) && filemtime($cache) > time() - 86400) return json_decode((string)file_get_contents($cache), true);
         $j = @file_get_contents('https://token.actions.githubusercontent.com/.well-known/jwks', false, stream_context_create(['http' => ['timeout' => 10]]));
