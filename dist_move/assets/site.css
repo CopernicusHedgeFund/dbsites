@@ -33,7 +33,7 @@ footer.site{border-top:1px solid #e3e6ea;margin-top:50px;padding:24px 0 40px;fon
 @keyframes a-beat{0%,100%{transform:scale(1)}15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.12)}60%{transform:scale(1)}}
 @keyframes a-sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
 @keyframes a-blink{0%,100%{opacity:1}50%{opacity:.35}}
-@keyframes a-road{from{stroke-dashoffset:0}to{stroke-dashoffset:-80}}
+@keyframes a-road{from{stroke-dashoffset:0}to{stroke-dashoffset:80}}
 .a-drift{animation:a-drift 9s ease-in-out infinite}.a-pulse{animation:a-pulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .a-bob{animation:a-bob 1.1s ease-in-out infinite}.a-beat{animation:a-beat 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .a-sway{animation:a-sway 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}.a-blink{animation:a-blink 3s ease-in-out infinite}

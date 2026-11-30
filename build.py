@@ -232,9 +232,11 @@ class Site:
     # Partners we expect to apply to later. Every link is a plain, unpaid link today and carries data-k so clicks are counted per partner.
     PET_PARTNERS = [("Embrace", "embrace", "https://www.embracepetinsurance.com/"), ("Fetch", "fetch", "https://www.fetchpet.com/"), ("Healthy Paws", "healthypaws", "https://www.healthypawspetinsurance.com/"),
                     ("Lemonade", "lemonade", "https://www.lemonade.com/pet"), ("Pets Best", "petsbest", "https://www.petsbest.com/"), ("Trupanion", "trupanion", "https://www.trupanion.com/")]
-    MOVE_PARTNERS = [("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
+    MOVE_PARTNERS = [("1-800-PACK-RAT containers", "packrat", "https://www.1800packrat.com/"), ("Budget Truck Rental", "budgettruck", "https://www.budgettruck.com/"),
+                     ("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
-    MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/")]
+    MOVE_HELP = [("HireAHelper (movers by the hour)", "hireahelper", "https://www.hireahelper.com/"), ("Montway car shipping", "montway", "https://www.montway.com/")]
+    MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/"), ("Storage.com storage search", "storagecom", "https://www.storage.com/")]
 
     def cta_top(self, p):
         """Slim quote bar near the top of the page. Same partners as the full box lower down; keys carry -top so the report shows which position gets the clicks."""
@@ -245,8 +247,8 @@ class Site:
                     + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one.</span></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<a class="btn" data-k="quotes-top-interest" href="/guides/how-to-get-moving-quotes/">How to get quotes safely</a> '
-            return ('<div class="cta ctatop"><b>Getting quotes for your move?</b> ' + guide + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES + self.MOVE_PARTNERS)
-                    + '<span class="src">We are not paid for these links. Check any mover\'s record first.</span></div>')
+            return ('<div class="cta ctatop"><b>Getting quotes for your move?</b> ' + guide + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES + self.MOVE_PARTNERS + self.MOVE_HELP)
+                    + '<span class="src">We are not paid for these links. Check any mover\'s record first. <a href="#quotes">Storage, internet and more</a>.</span></div>')
         return ""
 
     def cta(self, p):
@@ -259,9 +261,10 @@ class Site:
                     + '</p><p class="src">We are not paid for these links and we do not recommend one insurer over another. If that changes, this box will say so.</p></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p>'
-            return ('<div class="cta"><h2>Getting quotes for your move?</h2><p>If you are hiring a mover, get at least three written estimates and check each mover\'s federal record before you sign.</p>' + guide
-                    + '<p>Thinking of moving it yourself instead? Two national options:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_PARTNERS)
+            return ('<div class="cta" id="quotes"><h2>Getting quotes for your move?</h2><p>If you are hiring a mover, get at least three written estimates and check each mover\'s federal record before you sign.</p>' + guide
+                    + '<p>Thinking of moving it yourself instead? Trucks and containers, in alphabetical order:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_PARTNERS)
                     + '</p><p>Want a national company to quote? Three that take quote requests online, in alphabetical order. Check each one\'s record first, like any mover:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES)
+                    + '</p><p>Need hands to load, or a car shipped?</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_HELP)
                     + '</p><p>Also on most moving lists, storage and internet at the new place:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_EXTRAS)
                     + '</p><p class="src">We are not paid for these links and we do not recommend one company over another. If that changes, this box will say so.</p></div>')
         return ""
