@@ -84,8 +84,23 @@ for host, nice, dist, emoji in ALL:
     for day, m in ps.get("daily", {}).items():
         if in_period(day):
             for k, v in m.items(): per[k] = per.get(k, 0) + v
-    tot = ps.get("since_launch", {}); keys = sorted(set(per) | set(tot), key=lambda k: -(per.get(k, 0) * 100000 + tot.get(k, 0)))
+    tot = ps.get("since_launch", {})
+    # Google and Bing are always shown side by side, even at 0; other sources follow by size
+    rest = sorted((set(per) | set(tot)) - {"google", "bing"}, key=lambda k: -(per.get(k, 0) * 100000 + tot.get(k, 0)))
+    keys = ["google", "bing"] + rest
+    g15, b15, gT, bT = per.get("google", 0), per.get("bing", 0), tot.get("google", 0), tot.get("bing", 0)
+    TOT["g15"] = TOT.get("g15", 0) + g15; TOT["b15"] = TOT.get("b15", 0) + b15; TOT["g"] = TOT.get("g", 0) + gT; TOT["b"] = TOT.get("b", 0) + bT
     src = ""
+    if dates:
+        sd = ps.get("daily", {}); fig, ax = plt.subplots(figsize=(8, 2.6)); x = range(len(dates)); w = .4
+        ax.bar([i - w / 2 for i in x], [sd.get(k, {}).get("google", 0) for k in dates], w, color="#4285f4", label="Google")
+        ax.bar([i + w / 2 for i in x], [sd.get(k, {}).get("bing", 0) for k in dates], w, color="#008373", label="Bing")
+        ax.set_title(f"{nice}: real visitors from Google and Bing, by day"); n = len(dates); step = max(1, n // 10)
+        ax.set_xticks(range(0, n, step)); ax.set_xticklabels([dt.date.fromisoformat(k).strftime("%b %-d") for k in dates][::step])
+        ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25); ax.legend(frameon=False, loc="upper left")
+        cid = save(fig, f"{dist}_gb.png")
+        src += (f'<p style="font-size:15px"><b>Search engines:</b> Google sent <b>{g15:,}</b> real visitors and Bing sent <b>{b15:,}</b> in the last 15 days (since launch: Google {gT:,}, Bing {bT:,}).</p>'
+                f'<img src="{cid}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0">')
     if keys:
         fig, ax = plt.subplots(figsize=(8, 0.45 * len(keys) + 1)); ks = keys[::-1]; vals = [per.get(k, 0) for k in ks]
         ax.barh(ks, vals, color=[{"google": "#4285f4", "bing": "#008373", "facebook": "#1877f2", "instagram": "#c13584", "direct": GOLD}.get(k, GREEN) for k in ks])
@@ -93,7 +108,7 @@ for host, nice, dist, emoji in ALL:
         ax.set_title(f"{nice}: where real visitors came from (last 15 days)"); ax.xaxis.set_major_locator(MaxNLocator(integer=True))
         cid = save(fig, f"{dist}_src.png")
         rows = "".join(f"<tr><td style='padding:4px 10px'>{k}</td><td style='padding:4px 10px;text-align:right'><b>{per.get(k, 0):,}</b></td><td style='padding:4px 10px;text-align:right;color:#666'>{tot.get(k, 0):,}</td></tr>" for k in keys)
-        src = (f'<img src="{cid}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0"><table style="border-collapse:collapse;font-size:14px;margin:0 0 14px">'
+        src += (f'<img src="{cid}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0"><table style="border-collapse:collapse;font-size:14px;margin:0 0 14px">'
                f"<tr style='color:#666'><td style='padding:4px 10px'>Source (real visitors)</td><td style='padding:4px 10px'>Last 15 days</td><td style='padding:4px 10px'>Since launch</td></tr>{rows}</table>")
     top = list((s.get("top_pages_7d") or {}).items())[:8]
     top_html = "".join(f"<li>{p} <span style='color:#888'>({c:,})</span></li>" for p, c in top) or "<li>No page views in the last 7 days yet.</li>"
@@ -104,7 +119,7 @@ Since launch: <b>{S('pu'):,}</b> real visitors and <b>{S('pv'):,}</b> real page 
 {img or '<p style="font-size:15px;color:#666">No visits recorded yet.</p>'}{src}
 <p style="font-size:15px"><b>Money side:</b> {S('out', True):,} clicks out to other sites in the last 15 days ({S('out'):,} since launch). Paid-link clicks: {S('paid', True):,} in the last 15 days, {S('paid'):,} since launch ({partners}).</p>
 <p style="font-size:15px;margin-bottom:2px"><b>Most-viewed pages, last 7 days (incl. bots):</b></p><ul style="font-size:14px;line-height:1.5;margin-top:4px">{top_html}</ul>"""
-    text.append(f"{nice}: {S('pu', True)} real visitors / {S('pv', True)} real page views in 15 days (with bots {S('visitors', True)} / {S('views', True)}); since launch {S('pu')} real visitors (with bots {S('visitors')}); clicks out {S('out', True)}, paid {S('paid', True)}.")
+    text.append(f"{nice}: {S('pu', True)} real visitors / {S('pv', True)} real page views in 15 days (with bots {S('visitors', True)} / {S('views', True)}); since launch {S('pu')} real visitors (with bots {S('visitors')}); clicks out {S('out', True)}, paid {S('paid', True)}; real visitors from Google {g15} and Bing {b15} in 15 days.")
 
 comb_html, _ = charts("all", "All live sites", combined) if len([1 for _, _, ds, _ in ALL if ds in LIVE]) > 1 else ("", [])
 cheer = []
@@ -122,6 +137,7 @@ html = f"""<!DOCTYPE html><html><body style="margin:0;background:#eef5ff;font-fa
 <div style="font-size:15px;opacity:.95">Traffic report · {period_label}</div></div>
 <div style="padding:18px 20px">
 <table width="100%" style="border-collapse:collapse"><tr>{card(TOT['pu15'], "real visitors (15 days)", PURPLE)}{card(TOT['pv15'], "real page views (15 days)", ORANGE)}{card(TOT['pu'], "real visitors since launch", BLUE)}</tr>
+<tr>{card(TOT.get('g15', 0), "real visitors from Google (15 days)", "#4285f4")}{card(TOT.get('b15', 0), "real visitors from Bing (15 days)", "#008373")}{card(TOT['s15'], "real visits from all search (15 days)", GOLD)}</tr>
 <tr>{card(TOT['u15'], "visitors incl. bots (15 days)", GRAY)}{card(TOT['out15'], "clicks out (15 days)", GREEN)}{card(TOT['paid15'], "paid-link clicks (15 days)", PINK)}</tr></table>
 <h2 style="color:{BLUE};margin:22px 0 6px">🎉 The short version</h2>
 <ul style="font-size:15px;line-height:1.55;padding-left:20px">{''.join(f'<li>{c}</li>' for c in cheer)}</ul>
