@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Twice-monthly traffic email for Ward's database sites (movingcompanylookup.com, petinsurancedatabase.com, petinsuranceforcats.com).
+
+Usage:  python3 tools/report_email.py <traffic_live.json> <out_dir>
+Writes <out_dir>/email.html, chart PNGs, <out_dir>/Database-sites-report-YYYY-MM-DD.pdf and <out_dir>/manifest.json:
+  {"subject", "text", "images": [png paths in cid:att0.. order], "pdf"}
+Counts only (no visitor details). Exact numbers, never rounded. Real people and totals with bots are always shown separately.
+"""
+import json, os, re, sys, subprocess, shutil, datetime as dt
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
+
+SRC, OUT = sys.argv[1], sys.argv[2]
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.makedirs(OUT, exist_ok=True)
+d = json.load(open(SRC))
+ALL = [("movingcompanylookup.com", "Moving Company Lookup", "dist_move", "🚚"), ("petinsurancedatabase.com", "Pet Insurance Database", "dist_pet", "🐶"),
+       ("petinsuranceforcats.com", "Pet Insurance for Cats", "dist_cat", "🐱")]
+LIVE = set(re.findall(r'"(dist_\w+)":', open(os.path.join(ROOT, "tools/indexnow.py")).read().split("LIVE")[1].split("}")[0]))
+BLUE, ORANGE, PURPLE, GREEN, GOLD, GRAY, PINK = "#1f4e8c", "#ff8a3d", "#7b61ff", "#2e9e6b", "#e8b100", "#9aa5b1", "#e15779"
+plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False, "axes.titleweight": "bold", "axes.titlesize": 13, "figure.dpi": 110})
+today = dt.date.fromisoformat(d["generated"][:10]); period_start = today - dt.timedelta(days=15)
+def in_period(x): return dt.date.fromisoformat(x) > period_start
+def pages_built(dist):
+    p = os.path.join(ROOT, dist, "sitemap.xml")
+    return open(p).read().count("<loc>") if os.path.exists(p) else 0
+
+imgs = []
+def save(fig, name):
+    p = os.path.join(OUT, name); fig.tight_layout(); fig.savefig(p, facecolor="white"); plt.close(fig)
+    imgs.append(p); return f"cid:att{len(imgs) - 1}"
+
+def charts(tag, title, days):
+    dates = sorted(days)
+    if not dates: return "", dates
+    labels = [dt.date.fromisoformat(x).strftime("%b %-d") for x in dates]
+    def cum(k):
+        t, o = 0, []
+        for x in dates: t += days[x][k]; o.append(t)
+        return o
+    def ticks(ax):
+        n = len(labels); step = max(1, n // 10); ax.set_xticks(range(0, n, step)); ax.set_xticklabels(labels[::step])
+        ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25); ax.legend(frameon=False, loc="upper left")
+    def line(t, a, b, ca, cb, name):
+        fig, ax = plt.subplots(figsize=(8, 3.1)); x = range(len(dates))
+        ax.plot(x, a, color=ca, lw=3, marker="o", ms=4, label="Page views"); ax.fill_between(x, a, color=ca, alpha=.08)
+        ax.plot(x, b, color=cb, lw=3, marker="o", ms=4, label="Visitors"); ax.set_title(t); ticks(ax); return save(fig, name)
+    def bar(t, a, b, ca, cb, name):
+        fig, ax = plt.subplots(figsize=(8, 2.6)); x = range(len(dates)); w = .4
+        ax.bar([i - w / 2 for i in x], a, w, color=ca, label="Page views"); ax.bar([i + w / 2 for i in x], b, w, color=cb, label="Visitors")
+        ax.set_title(t); ticks(ax); return save(fig, name)
+    ids = [line(f"{title}: running total since launch (incl. bots)", cum("views"), cum("visitors"), GRAY, BLUE, f"{tag}_1.png"),
+           bar(f"{title}: daily volume (incl. bots)", [days[x]["views"] for x in dates], [days[x]["visitors"] for x in dates], GRAY, BLUE, f"{tag}_2.png"),
+           line(f"{title}: real people only, running total", cum("pv"), cum("pu"), ORANGE, PURPLE, f"{tag}_3.png"),
+           bar(f"{title}: real people only, daily volume", [days[x]["pv"] for x in dates], [days[x]["pu"] for x in dates], ORANGE, PURPLE, f"{tag}_4.png")]
+    return "".join(f'<img src="{c}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0">' for c in ids), dates
+
+def card(num, label, color):
+    return f"<td style='padding:6px'><div style='background:{color};color:#fff;border-radius:14px;padding:14px 10px;text-align:center'><div style='font-size:26px;font-weight:800'>{num:,}</div><div style='font-size:12px'>{label}</div></div></td>"
+
+combined, sections, text, notlive = {}, "", [], []
+TOT = {"pu15": 0, "pu": 0, "v15": 0, "v": 0, "u15": 0, "u": 0, "pv15": 0, "pv": 0, "out15": 0, "out": 0, "paid15": 0, "paid": 0, "s15": 0}
+best = None
+for host, nice, dist, emoji in ALL:
+    n_pages = pages_built(dist)
+    if dist not in LIVE:
+        notlive.append(f"{emoji} <b>{nice}</b> ({host}): not launched yet, {n_pages:,} pages built."); continue
+    s = d["sites"].get(host, {}); days = {}
+    for x in s.get("daily", []):
+        days[x["date"]] = {"views": x["views"], "visitors": x["visitors"], "pv": x["people_views"], "pu": x["people_visitors"],
+                           "out": x.get("clicks_out", 0), "paid": x.get("clicks_paid", 0), "ps": x.get("people_search_visits", 0)}
+        c = combined.setdefault(x["date"], {"views": 0, "visitors": 0, "pv": 0, "pu": 0})
+        for k in c: c[k] += days[x["date"]][k]
+    def S(k, per=False): return sum(v[k] for x, v in days.items() if not per or in_period(x))
+    for a, k in (("pu", "pu"), ("v", "views"), ("u", "visitors"), ("pv", "pv"), ("out", "out"), ("paid", "paid")):
+        TOT[a] += S(k); TOT[a + "15"] += S(k, True)
+    TOT["s15"] += S("ps", True)
+    for x, v in days.items():
+        if v["pu"] and (best is None or v["pu"] > best[1]): best = (x, v["pu"], nice)
+    img, dates = charts(dist, nice, days)
+    ps = s.get("people_sources", {}); per = {}
+    for day, m in ps.get("daily", {}).items():
+        if in_period(day):
+            for k, v in m.items(): per[k] = per.get(k, 0) + v
+    tot = ps.get("since_launch", {}); keys = sorted(set(per) | set(tot), key=lambda k: -(per.get(k, 0) * 100000 + tot.get(k, 0)))
+    src = ""
+    if keys:
+        fig, ax = plt.subplots(figsize=(8, 0.45 * len(keys) + 1)); ks = keys[::-1]; vals = [per.get(k, 0) for k in ks]
+        ax.barh(ks, vals, color=[{"google": "#4285f4", "bing": "#008373", "facebook": "#1877f2", "instagram": "#c13584", "direct": GOLD}.get(k, GREEN) for k in ks])
+        for i, v in enumerate(vals): ax.text(v, i, f" {v:,}", va="center")
+        ax.set_title(f"{nice}: where real visitors came from (last 15 days)"); ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+        cid = save(fig, f"{dist}_src.png")
+        rows = "".join(f"<tr><td style='padding:4px 10px'>{k}</td><td style='padding:4px 10px;text-align:right'><b>{per.get(k, 0):,}</b></td><td style='padding:4px 10px;text-align:right;color:#666'>{tot.get(k, 0):,}</td></tr>" for k in keys)
+        src = (f'<img src="{cid}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0"><table style="border-collapse:collapse;font-size:14px;margin:0 0 14px">'
+               f"<tr style='color:#666'><td style='padding:4px 10px'>Source (real visitors)</td><td style='padding:4px 10px'>Last 15 days</td><td style='padding:4px 10px'>Since launch</td></tr>{rows}</table>")
+    top = list((s.get("top_pages_7d") or {}).items())[:8]
+    top_html = "".join(f"<li>{p} <span style='color:#888'>({c:,})</span></li>" for p, c in top) or "<li>No page views in the last 7 days yet.</li>"
+    ck = s.get("clicks", {}); partners = ", ".join(f"{k} {v:,}" for k, v in (ck.get("paid_by_partner") or {}).items()) or "no paid links on the site yet"
+    sections += f"""<h2 style="color:{BLUE};margin:26px 0 6px">{emoji} {nice}</h2>
+<p style="font-size:15px">{n_pages:,} pages live. Last 15 days: <b>{S('pu', True):,}</b> real visitors and <b>{S('pv', True):,}</b> real page views (with bots: {S('visitors', True):,} visitors, {S('views', True):,} page views).
+Since launch: <b>{S('pu'):,}</b> real visitors and <b>{S('pv'):,}</b> real page views (with bots: {S('visitors'):,} and {S('views'):,}).</p>
+{img or '<p style="font-size:15px;color:#666">No visits recorded yet.</p>'}{src}
+<p style="font-size:15px"><b>Money side:</b> {S('out', True):,} clicks out to other sites in the last 15 days ({S('out'):,} since launch). Paid-link clicks: {S('paid', True):,} in the last 15 days, {S('paid'):,} since launch ({partners}).</p>
+<p style="font-size:15px;margin-bottom:2px"><b>Most-viewed pages, last 7 days (incl. bots):</b></p><ul style="font-size:14px;line-height:1.5;margin-top:4px">{top_html}</ul>"""
+    text.append(f"{nice}: {S('pu', True)} real visitors / {S('pv', True)} real page views in 15 days (with bots {S('visitors', True)} / {S('views', True)}); since launch {S('pu')} real visitors (with bots {S('visitors')}); clicks out {S('out', True)}, paid {S('paid', True)}.")
+
+comb_html, _ = charts("all", "All live sites", combined) if len([1 for _, _, ds, _ in ALL if ds in LIVE]) > 1 else ("", [])
+cheer = []
+if TOT["pu15"]: cheer.append(f"<b>{TOT['pu15']:,}</b> real people used your sites in the last 15 days, and <b>{TOT['s15']:,}</b> of their visits came from a search engine.")
+else: cheer.append("No real visitors were recorded in the last 15 days. That is normal for brand-new sites: search engines take weeks to start sending people.")
+if best: cheer.append(f"Busiest day so far: <b>{dt.date.fromisoformat(best[0]).strftime('%B %-d')}</b> on {best[2]}, with <b>{best[1]:,}</b> real visitors.")
+cheer.append(f"<b>{sum(pages_built(ds) for _, _, ds, _ in ALL if ds in LIVE):,}</b> pages are live, every fact tied to a public record, and the data refreshes itself with your laptop off.")
+if not TOT["paid"]: cheer.append("No income yet: there are no paid links on the sites. This report will show paid-link clicks the day the first one goes on.")
+period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {today.strftime('%B %-d, %Y')}"
+html = f"""<!DOCTYPE html><html><body style="margin:0;background:#eef5ff;font-family:Helvetica,Arial,sans-serif;color:#222">
+<div style="max-width:640px;margin:0 auto;background:#ffffff">
+<div style="background:linear-gradient(135deg,#1f4e8c,#ff8a3d);background-color:#1f4e8c;color:#fff;padding:28px 24px;text-align:center">
+<div style="font-size:40px">🚚 📦 🐶 🐱</div>
+<h1 style="margin:8px 0 4px;font-size:26px">Your database sites: the scoreboard</h1>
+<div style="font-size:15px;opacity:.95">Traffic report · {period_label}</div></div>
+<div style="padding:18px 20px">
+<table width="100%" style="border-collapse:collapse"><tr>{card(TOT['pu15'], "real visitors (15 days)", PURPLE)}{card(TOT['pv15'], "real page views (15 days)", ORANGE)}{card(TOT['pu'], "real visitors since launch", BLUE)}</tr>
+<tr>{card(TOT['u15'], "visitors incl. bots (15 days)", GRAY)}{card(TOT['out15'], "clicks out (15 days)", GREEN)}{card(TOT['paid15'], "paid-link clicks (15 days)", PINK)}</tr></table>
+<h2 style="color:{BLUE};margin:22px 0 6px">🎉 The short version</h2>
+<ul style="font-size:15px;line-height:1.55;padding-left:20px">{''.join(f'<li>{c}</li>' for c in cheer)}</ul>
+{('<h2 style="color:' + BLUE + ';margin:26px 0 6px">📈 All live sites together</h2>' + comb_html) if comb_html else ''}
+{sections}
+{('<h2 style="color:' + BLUE + ';margin:26px 0 6px">🛠️ Still in the workshop</h2><ul style="font-size:15px;line-height:1.55;padding-left:20px">' + ''.join(f'<li>{x}</li>' for x in notlive) + '</ul>') if notlive else ''}
+<p style="font-size:12px;color:#888;margin-top:26px">Real people = visitors who scrolled, clicked, tapped or typed. Totals with bots include automated programs. Counts come from the sites' own cookie-free counter; no personal details are stored. Numbers are exact. Days are Denver time.</p>
+</div></div></body></html>"""
+open(os.path.join(OUT, "email.html"), "w").write(html)
+# ---- PDF to keep: same page with the charts as local files, printed by headless Chrome
+page = html
+for i, p in enumerate(imgs): page = page.replace(f'"cid:att{i}"', f'"{os.path.basename(p)}"')
+ph = os.path.abspath(os.path.join(OUT, "report_print.html")); open(ph, "w").write(page)
+pdf = os.path.abspath(os.path.join(OUT, f"Database-sites-report-{today.isoformat()}.pdf"))
+for exe in ("google-chrome", "chromium", "chromium-browser"):
+    if shutil.which(exe):
+        subprocess.run([exe, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf}", "file://" + ph], capture_output=True, timeout=180); break
+subject = f"🚚🐾 Database sites report: {TOT['pu15']:,} real visitors in 15 days ({period_label})"
+json.dump({"subject": subject, "text": "Database sites traffic report, " + period_label + "\n" + "\n".join(text) + ("\nNot launched yet: " + "; ".join(re.sub('<[^>]+>', '', x) for x in notlive) if notlive else ""),
+           "images": imgs, "pdf": pdf if os.path.exists(pdf) else None}, open(os.path.join(OUT, "manifest.json"), "w"), indent=1)
+print(subject); print("images:", len(imgs), "pdf:", os.path.exists(pdf))

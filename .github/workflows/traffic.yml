@@ -1,0 +1,49 @@
+name: Traffic snapshot
+
+# On-demand traffic check for the database sites (movingcompanylookup.com, petinsurancedatabase.com, petinsuranceforcats.com), for Claude's cloud tasks.
+# Start:  gh api -X POST repos/CopernicusHedgeFund/dbsites/actions/workflows/traffic.yml/dispatches -f ref=main
+# Read (~1 min later): gh api "repos/CopernicusHedgeFund/dbsites/contents/data/traffic_live.json?ref=traffic-data" -H "Accept: application/vnd.github.raw"
+# The run proves itself to the server with a GitHub identity token; no secret is stored anywhere.
+# Also runs by itself every 6 hours, so a recent snapshot is usually waiting without anyone triggering it.
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: traffic
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch
+        run: |
+          mkdir -p out/data
+          T=$(curl -sS -f -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=dbsites-traffic" | python3 -c "import json,sys;print(json.load(sys.stdin)['value'])")
+          echo "::add-mask::$T"
+          for n in 1 2 3 4; do
+            code=$(curl -sS -m 90 -A "dbsites-traffic-snapshot" --data-urlencode "t=$T" "https://movingcompanylookup.com/api/traffic.php" -o out/data/traffic_live.json -w "%{http_code}" || echo 000)
+            if [ "$code" = "200" ] && head -c 1 out/data/traffic_live.json | grep -q '{'; then break; fi
+            echo "attempt $n: $code"; head -c 600 out/data/traffic_live.json; echo
+            # server busy for a moment (e.g. the hourly :37 site update): skip quietly, the next run catches up
+            [ "$n" = 4 ] && { echo "::warning::server busy, skipping this snapshot"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0; }
+            sleep 45
+          done
+          [ "${SKIP:-}" = "1" ] || python3 -c "import json;d=json.load(open('out/data/traffic_live.json'));[print(h,x['date'],x['views'],x['visitors'],x['people_visitors']) for h,s in d['sites'].items() for x in s['daily'][-7:]]"
+      - name: Save to traffic-data branch
+        if: env.SKIP != '1'
+        run: |
+          cd out
+          git init -q -b traffic-data
+          git config user.name "dbsites-bot"
+          git config user.email "noreply@github.com"
+          git add data/traffic_live.json
+          git commit -qm "Traffic snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" traffic-data
