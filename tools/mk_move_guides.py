@@ -76,4 +76,70 @@ write("moving-company-liability-released-value-vs-full-value", {
  "faqs": [["How much does a mover pay under released value?", "No more than 60 cents per pound per article. FMCSA's example: a 25-pound TV would bring $15."],
           ["Do I have to pay for full value protection?", "Full Value Protection is the more expensive option and its cost varies by mover. It is also the default: your goods move under it unless you choose Released Value."],
           ["Is released value protection insurance?", "It is a level of the mover's own liability, which FMCSA calls valuation coverage, offered at no additional charge. Separate third-party insurance is a different purchase."]]})
+RED = "https://www.fmcsa.dot.gov/protect-your-move/red-flags"
+CMP = "https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/how-do-i-file-complaint-against-moving-company"
+PFAQ = "https://www.fmcsa.dot.gov/protect-your-move/faq"
+HFAQ = "https://www.fmcsa.dot.gov/faq?keyword=&term_node_tid_depth=23066"
+
+write("moving-scam-red-flags", {
+ "keyword": "moving company scams", "title": "Moving Scams: 6 Red Flags From the Federal Regulator",
+ "h1": "Moving scams: six red flags the federal regulator tells you to watch for",
+ "desc": "Six warning signs of a dishonest mover, taken from the Federal Motor Carrier Safety Administration's own list: sight-unseen estimates, no written estimate, cash deposits, blank documents and more.",
+ "lede": "Most movers are honest. The ones that are not tend to use the same handful of tricks, and the federal agency that regulates interstate movers publishes a list of them. This guide walks through six of those red flags in plain words and says what to do about each. It is general information for people hiring a mover, not legal advice.",
+ "art": art.tiles([("search", "6", "red flags from the federal list"), ("doc", "Written", "estimate, every time"), ("shield", "Check", "the mover's federal record first")]),
+ "facts_h2": "FMCSA's red flags",
+ "facts": [
+  f("Red flag 1", "The mover or broker doesn't perform an on-site inspection of your household items and gives an estimate over the telephone or online, sight unseen", RED),
+  f("Red flag 2", "The mover or broker does not provide a written estimate, or says they will determine the cost after loading", RED),
+  f("Red flag 3", "The moving company demands cash or a large deposit before the move", RED),
+  f("Red flag 4", "The mover asks you to sign blank documents", RED),
+  f("Red flag 5", "The mover claims that you have more belongings than estimated", RED),
+  f("Red flag 6", "The mover or broker doesn't provide you with a copy of the Your Rights and Responsibilities When You Move booklet", RED)],
+ "sections": [
+  {"h2": "Before the move: the estimate tells you a lot",
+   "html": "<p>The first two red flags are about the estimate. A mover that will not look at what you own, in person or by video, cannot know what it is quoting for. And a mover that will not put the price in writing, or says the cost will be worked out once everything is on the truck, has left itself free to name any figure later, when it is holding your belongings.</p>"
+           '<p>The federal rules back this up: your mover must give you a written estimate of all charges, and a rate quote is not an estimate. Our guide to <a href="/guides/binding-vs-non-binding-moving-estimate/">binding and non-binding estimates</a> explains the two kinds and the 110 percent rule.</p>'},
+  {"h2": "Cash up front and blank paperwork",
+   "html": "<p>A demand for cash or a large deposit before the move is the third red flag. Money handed over in advance is the hardest to get back if the mover does not show up or the price changes.</p>"
+           "<p>The fourth is being asked to sign blank documents. A blank or half-filled estimate or bill of lading can be completed afterwards with terms you never agreed to. Read every page, check that the numbers are filled in, and keep a copy of what you signed.</p>"},
+  {"h2": "On moving day",
+   "html": "<p>The fifth red flag appears once the truck is loaded: the mover says you have more belongings than estimated and the price has gone up. Sometimes that is true, which is why the inspection matters. If you have a non-binding estimate, the mover cannot require more than 110 percent of it at delivery. If you have a binding estimate, the total is guaranteed for the items and services listed.</p>"
+           "<p>The sixth is quieter. Interstate movers are expected to give you the booklet Your Rights and Responsibilities When You Move. A mover or broker that never mentions it is skipping a basic federal requirement.</p>"},
+  {"h2": "What to do if you see one",
+   "html": '<p>One red flag is a reason to slow down and ask questions. Several together are a reason to walk away before anything is loaded. Check the company first: ask for its USDOT number and look at its federal record, starting from <a href="/states/">movers by state</a> or <a href="/cities/">movers by city</a>. The name and address on your estimate should match.</p>'
+           '<p>If the move has already gone wrong, see <a href="/guides/mover-holding-goods-hostage-file-complaint/">what to do when a mover will not deliver, and how to file a complaint</a>.</p>'}],
+ "faqs": [["What are the signs of a moving scam?", "FMCSA's list includes a sight-unseen estimate, no written estimate, a demand for cash or a large deposit, being asked to sign blank documents, a claim after loading that you have more belongings than estimated, and not being given the Your Rights and Responsibilities When You Move booklet."],
+          ["Should I pay a mover a large deposit?", "FMCSA lists a demand for cash or a large deposit before the move as a red flag."],
+          ["Is a phone estimate from a mover safe?", "FMCSA lists an estimate given over the telephone or online, sight unseen, without an inspection of your household items, as a red flag."]]})
+
+write("mover-holding-goods-hostage-file-complaint", {
+ "keyword": "file complaint against moving company", "title": "Mover Won't Deliver? How to File a Federal Complaint",
+ "h1": "When a mover won't deliver your goods, and how to file a federal complaint",
+ "desc": "What the federal rules say when an interstate mover holds your belongings, and how to complain: the National Consumer Complaint Database, the 1-888-368-7238 hotline and the Inspector General's fraud line.",
+ "lede": "The worst moving-day story is the truck that will not unload until you pay more. On a move between states, federal rules say how much a mover can demand before delivering, and the federal regulator takes complaints. This guide sets out the rule and the exact places to complain, from the Federal Motor Carrier Safety Administration's own pages. It is general information, not legal advice.",
+ "art": art.tiles([("road", "110%", "of a non-binding estimate is the most a mover can require at delivery"), ("doc", "100%", "of a binding estimate"), ("search", "1-888-368-7238", "FMCSA complaint hotline")]),
+ "facts_h2": "The rule and where to complain",
+ "facts": [
+  f("When a mover must deliver", "If you have paid 110% of the non-binding estimate or 100% of the binding estimate and the mover fails to deliver your goods, it has violated the federal regulations that protect household goods shippers", PFAQ),
+  f("Complain online", "FMCSA's National Consumer Complaint Database", CMP),
+  f("Complain by phone", "1-888-DOT-SAFT (1-888-368-7238), toll-free", CMP),
+  f("Hotline hours", "8:00 am to 8:00 pm, Monday through Friday, Eastern Time", HFAQ),
+  f("Report fraud to the Inspector General", "DOT Office of Inspector General hotline: 1-800-424-9071", CMP),
+  f("What happens to a complaint", "It is entered into the National Consumer Complaint Database and kept in the carrier's file as part of its permanent record", HFAQ)],
+ "sections": [
+  {"h2": "The delivery rule in plain words",
+   "html": "<p>On an interstate move, what the mover can insist on before unloading depends on your estimate. With a non-binding estimate, it is 110 percent of the estimate. With a binding estimate, it is the estimate itself, 100 percent. FMCSA says that if you have paid that amount and the mover still fails to deliver your goods, the mover has violated the federal regulations that protect household goods shippers.</p>"
+           "<p>So keep your written estimate with you on delivery day. It is the document that fixes the number.</p>"},
+  {"h2": "How to file a complaint",
+   "html": "<p>FMCSA takes complaints two ways: online through its National Consumer Complaint Database, or by phone at 1-888-DOT-SAFT, which is 1-888-368-7238. The hotline is staffed from 8:00 am to 8:00 pm Eastern Time, Monday through Friday.</p>"
+           "<p>If you believe you were the victim of fraud, you can also report it to the Department of Transportation's Office of Inspector General at 1-800-424-9071. If a mover has disappeared with your possessions, FMCSA adds that you may contact your State Attorney General's office or the enforcement agency in your state.</p>"},
+  {"h2": "What a complaint does and does not do",
+   "html": "<p>Be clear about what to expect. FMCSA says it does not have the authority to resolve claims against a moving company. Filing a complaint will not, by itself, get your furniture delivered or your money back.</p>"
+           "<p>What it does is go on the record. Your complaint is entered into the National Consumer Complaint Database and kept in the carrier's file as part of its permanent record, and FMCSA says a complaint could trigger a federal investigation. For a loss or damage claim, or a dispute over charges, you deal with the mover directly under the terms of your paperwork, and you may want legal advice.</p>"},
+  {"h2": "Have these ready",
+   "html": '<p>Have the mover\'s name, address and telephone number, its USDOT number, and your estimate and bill of lading. You can find a mover\'s USDOT number and registered address on its page here, starting from <a href="/states/">movers by state</a> or <a href="/cities/">movers by city</a>.</p>'
+           '<p>To avoid the problem next time, see the <a href="/guides/moving-scam-red-flags/">red flags to watch for</a> before you hire.</p>'}],
+ "faqs": [["How do I file a complaint against a moving company?", "For an interstate move, use FMCSA's National Consumer Complaint Database online or call 1-888-DOT-SAFT (1-888-368-7238). Fraud can also be reported to the DOT Inspector General at 1-800-424-9071."],
+          ["Can a mover hold my belongings until I pay more?", "FMCSA says that if you have paid 110% of a non-binding estimate or 100% of a binding estimate and the mover fails to deliver, it has violated federal regulations."],
+          ["Will FMCSA get my money back?", "No. FMCSA says it does not have the authority to resolve claims against a moving company. A complaint goes on the carrier's permanent record and could trigger a federal investigation."]]})
 print("guides written")
