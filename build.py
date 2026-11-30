@@ -28,6 +28,7 @@ SITES = {
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
         "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
         "nav": [("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
+        "actions": [("/get-insurance/", "Get insurance now")],
         "what": ("We help pet owners shop for pet insurance with their eyes open: how long you can be made to wait for coverage, "
                  "how many days you have to change your mind, what counts as a preexisting condition, and what your state makes "
                  "insurers tell you. It is free and written in plain words, and every rule links to the law it comes from. We are "
@@ -43,6 +44,7 @@ SITES = {
         "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
         "tagline": "Insurance for your cat: what to know before you buy", "home_title": "Pet Insurance for Cats: What to Know Before You Buy",
         "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
+        "actions": [("/get-insurance/", "Get insurance now")],
         "what": ("We help cat owners shop for insurance with their eyes open. Whether insurance helps with a long-running illness "
                  "depends on the rules for chronic and preexisting conditions, so that is where we start. We explain those rules in "
                  "plain words and link each one to the law or the federal record it comes from. We are not an insurance company, "
@@ -57,6 +59,7 @@ SITES = {
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
         "tagline": "Hiring a mover? Check them first", "home_title": "Moving Company Lookup: Check a Mover Before You Hire",
         "nav": [("/companies/", "Movers"), ("/guides/", "Guides"), ("/states/", "By state"), ("/cities/", "By city"), ("/sources/", "Our sources")],
+        "actions": [("/hire-a-mover/", "Hire a mover"), ("/rent-a-truck/", "Rent a truck"), ("/self-storage/", "Get self storage")],
         "what": ("We help people hire a mover without getting burned: look up a company before you sign, see how big it really is "
                  "and whether it is allowed to move you across state lines, and learn the rules on estimates and damaged goods. "
                  "It is free, with no ads from movers and no paid rankings, and every fact links to the federal record it comes "
@@ -70,7 +73,7 @@ SITES = {
 
 CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1b1f23;background:#fff}
 .wrap{max-width:920px;margin:0 auto;padding:0 20px}header.site{border-bottom:1px solid #e3e6ea}header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:14px;padding-bottom:14px}
-.logo{font-weight:800;font-size:20px;color:var(--a);text-decoration:none}nav.main a{margin-right:16px;color:#1b1f23;text-decoration:none;font-weight:600;font-size:15px}nav.main a:hover{color:var(--a)}
+.logo{font-weight:800;font-size:20px;color:var(--a);text-decoration:none}nav.main a{margin-right:16px;color:#1b1f23;text-decoration:none;font-weight:600;font-size:15px}nav.main a:hover{color:var(--a)}nav.main a.navcta{background:var(--a);color:#fff;padding:6px 12px;border-radius:999px;margin-right:8px;white-space:nowrap;display:inline-block;margin-top:4px;margin-bottom:4px}nav.main a.navcta:hover{color:#fff;opacity:.9}
 h1{font-size:34px;line-height:1.2;margin:28px 0 12px}h2{font-size:24px;line-height:1.3;margin:34px 0 10px}h3{font-size:19px;margin:24px 0 8px}a{color:var(--a)}
 .lede{font-size:19px;color:#3a4149}.crumbs{font-size:14px;color:#5b6570;margin-top:18px}.crumbs a{color:#5b6570}
 table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e3e6ea;vertical-align:top}th{background:#f5f7f9}
@@ -116,6 +119,7 @@ class Site:
         desc = fit(desc, 158)
         url = self.url + path
         nav = "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in c["nav"])
+        nav += "".join(f'<a class="navcta" data-k="menu{h.strip("/").replace("-", "")}-interest" href="{h}">{esc(t)}</a>' for h, t in c.get("actions", []))
         cr = ""
         lds = list(ld)
         if crumbs:
@@ -239,6 +243,38 @@ class Site:
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
     MOVE_HELP = [("HireAHelper (movers by the hour)", "hireahelper", "https://www.hireahelper.com/"), ("Montway car shipping", "montway", "https://www.montway.com/")]
     MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/"), ("Storage.com storage search", "storagecom", "https://www.storage.com/")]
+
+    def action_pages(self):
+        """Menu landing pages for the partner links (kept out of search: they are link pages, not reference pages). Keys carry -menu so the report shows them apart."""
+        btn = lambda name, key, url: f'<a class="btn" data-k="{key}-menu-unpaid" href="{url}" rel="nofollow noopener" target="_blank">{esc(name)}</a> '
+        row = lambda lst: '<p>' + "".join(btn(n, k, u) for n, k, u in lst) + '</p>'
+        note = '<p class="src">We are not paid for these links and we do not recommend one company over another. Listed in alphabetical order. If that changes, this page will say so.</p>'
+        box = f'<div class="box">{self.c["advice"]}</div>'
+        if self.key in ("pet", "cat"):
+            who = "your cat" if self.key == "cat" else "your pet"
+            rights = "https://petinsurancedatabase.com" if self.key == "cat" else ""
+            body = (f'<h1>Get insurance for {who}</h1><p class="lede">Go straight to an insurer and get a price. It takes a few minutes each, and it is worth getting more than one.</p>'
+                    f'<div class="cta"><h2>{len(self.PET_PARTNERS)} insurers that sell online</h2>' + row(self.PET_PARTNERS) + note + '</div>'
+                    '<h2>Three things to check on every quote</h2><ul class="steps">'
+                    f'<li>{art.ICON["clock"]}<b>1. The waiting period</b>How long before illness cover starts. <a href="{rights}/questions/pet-insurance-waiting-periods-by-state/">What states allow</a>.</li>'
+                    f'<li>{art.ICON["scale"]}<b>2. What is excluded</b>Preexisting, hereditary and chronic conditions. <a href="{rights}/questions/pet-insurance-preexisting-conditions-law/">What counts as preexisting</a>.</li>'
+                    f'<li>{art.ICON["calendar"]}<b>3. Your days to change your mind</b>You can send a new policy back for a refund. <a href="{rights}/questions/pet-insurance-free-look-period-by-state/">Days by state</a>.</li></ul>'
+                    '<div class="cta"><h2>Need a vet now, not a policy?</h2><p>Two services that see pets by video. They are not insurance and not for emergencies.</p>' + row(self.VET_PARTNERS) + note + '</div>' + box)
+            self.page("/get-insurance/", f"Get Insurance for {who.title()}", f"Links to {len(self.PET_PARTNERS)} pet insurers that sell online, and three things to check on every quote.", body, index=False)
+        if self.key == "move":
+            g = '<p>Before you sign anything, read <a href="/guides/how-to-get-moving-quotes/">how to get moving quotes safely</a> and <a href="/guides/moving-scam-red-flags/">the red flags of a moving scam</a>.</p>'
+            self.page("/hire-a-mover/", "Hire a Mover", "Links to national movers that take quote requests online, and what to check before you sign.",
+                      '<h1>Hire a mover</h1><p class="lede">Get at least three written estimates, and look up each mover\'s federal record before you sign.</p>'
+                      '<div class="cta"><h2>National movers that take quote requests online</h2>' + row(self.MOVE_VANLINES) + '<h2>Movers by the hour, and car shipping</h2>' + row(self.MOVE_HELP) + note + '</div>'
+                      + g + '<p>Hiring a local company instead? <a href="/states/">Look it up by state</a> or <a href="/cities/">by city</a> first.</p>' + box, index=False)
+            self.page("/rent-a-truck/", "Rent a Moving Truck or Container", "Links to truck rental and moving container companies, for people moving themselves.",
+                      '<h1>Rent a truck or a moving container</h1><p class="lede">Moving it yourself? You can drive a rental truck, or pack a container and have it driven for you.</p>'
+                      '<div class="cta"><h2>Trucks and containers</h2>' + row(self.MOVE_PARTNERS) + '<h2>Need hands to load?</h2>' + row(self.MOVE_HELP[:1]) + note + '</div>'
+                      + '<p>Rather have someone else do it all? See <a href="/hire-a-mover/">hire a mover</a>.</p>' + box, index=False)
+            self.page("/self-storage/", "Get Self Storage", "Links to self-storage search sites and to internet providers for the new place.",
+                      '<h1>Get self storage</h1><p class="lede">Need somewhere to keep things between homes? These sites search storage units near you by price and size.</p>'
+                      '<div class="cta"><h2>Storage search</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] != "att"]) + '<h2>Storage containers brought to you</h2>' + row([x for x in self.MOVE_PARTNERS if x[1] in ("packrat", "upack")])
+                      + '<h2>Internet at the new place</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"]) + note + '</div>' + box, index=False)
 
     def cta_top(self, p):
         """Slim quote bar near the top of the page. Same partners as the full box lower down; keys carry -top so the report shows which position gets the clicks."""
@@ -411,7 +447,7 @@ class Site:
         for f in self.dist.rglob("index.html"): f.unlink()
         built = [p for p in pages if self.content_page(p)]
         sitehome.build(self, built)
-        self.legal(); self.sources_page(); self.finish()
+        self.action_pages(); self.legal(); self.sources_page(); self.finish()
         self.c["nav"] = all_nav
         print(f"{self.c['domain']}: {len(self.lastmod)} pages built, {len(self.skipped)} held back as too thin")
         for path, w, n in self.skipped[:15]:

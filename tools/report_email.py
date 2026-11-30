@@ -134,10 +134,13 @@ for host, nice, dist, emoji in ALL:
     rate15 = f"{S('paid', True) / pv15 * 100:.2f}" if pv15 else "0.00"; rateT = f"{S('paid') / pvT * 100:.2f}" if pvT else "0.00"
     # Roll the raw link names up: one total per partner, and top quote bar vs bottom quote box.
     raw = D(ck.get("paid_by_partner")); merged, pos = {}, {"Top quote bar": 0, "Bottom quote box": 0}
+    pos["Menu pages"] = 0; pos["Top menu buttons"] = 0
     for k, v in raw.items():
-        top = "-top-" in k
-        name = k.replace("-top-", "-").replace("-unpaid", "").replace("quotes-interest", "moving quotes guide")
-        merged[name] = merged.get(name, 0) + v; pos["Top quote bar" if top else "Bottom quote box"] += v
+        if k.startswith("menu") and k.endswith("-interest"):
+            pos["Top menu buttons"] += v; continue
+        where = "Top quote bar" if "-top-" in k else "Menu pages" if "-menu-" in k else "Bottom quote box"
+        name = k.replace("-top-", "-").replace("-menu-", "-").replace("-unpaid", "").replace("quotes-interest", "moving quotes guide")
+        merged[name] = merged.get(name, 0) + v; pos[where] += v
     merged = dict(sorted(merged.items(), key=lambda kv: -kv[1])); pos = {k: v for k, v in pos.items() if raw}
     has_income = bool(D(ck.get("paid_by_partner")) or D(ck.get("forms_by_partner")))
     keys = list(D(ck.get("paid_by_partner"))) + list(D(ck.get("forms_by_partner")))
