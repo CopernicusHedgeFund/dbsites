@@ -89,3 +89,78 @@ page("delaware", "Delaware", "pet insurance delaware", "Pet Insurance in Delawar
      [["How long is the free look period for pet insurance in Delaware?", "30 days from the day you receive the policy, under section 8804(b) of title 18. It does not apply if you have filed a claim."],
       ["Can a Delaware pet insurer apply a waiting period to accidents?", "No. Section 8805(b) prohibits a waiting period for accidents. For illness and orthopedic conditions not caused by an accident, the waiting period may not exceed 30 days."],
       ["What happens if a pet insurer breaks Delaware's Pet Insurance Act?", "Section 8809 says a violation is subject to penalties under section 329 of title 18 of the Delaware Code."]])
+
+# ---------------- Hawaii ----------------
+HI = "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0033-0104.htm"
+page("hawaii", "Hawaii", "pet insurance hawaii", "Pet Insurance in Hawaii: What the Pet Insurance Act Requires",
+     "Pet insurance in Hawaii: what the Hawaii Pet Insurance Act requires",
+     "The Hawaii Pet Insurance Act in plain words: a 30-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and what insurers must disclose.",
+     "Hawaii's pet insurance law is article 33 of chapter 431 of the Hawaii Revised Statutes, called the Hawaii Pet Insurance Act. It was passed as Act 79 of 2025, approved on May 19, 2025, and took effect on January 1, 2026. This page explains its rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "hi_hrs", HI, "Hawaii Revised Statutes as shown November 30, 2026",
+     [("Where the law is", "Hawaii Revised Statutes, chapter 431, article 33 (the Hawaii Pet Insurance Act)"),
+      ("In effect since", "January 1, 2026 (Act 79, Session Laws of Hawaii 2025, approved May 19, 2025)"),
+      ("Free look period", "30 days from receiving the policy to return it, unless a claim has been filed (section 431:33-104(b))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (section 431:33-104(b))"),
+      ("Waiting period for accidents", "Prohibited (section 431:33-105(c))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (section 431:33-105(c))"),
+      ("Waiting period at renewal", "Not allowed on a renewal of existing coverage (section 431:33-105(c))"),
+      ("Medical exam to renew", "The insurer may not require one (section 431:33-105(d))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 431:33-105(b))")],
+     [("Who the law covers",
+       "<p>The Act applies to pet insurance policies issued to a Hawaii resident and sold, solicited, negotiated or offered in Hawaii, and to policies or certificates delivered or issued for delivery in the state. Its stated purpose is to set up one legal framework for selling pet insurance in Hawaii.</p>"
+       "<p>The Act does not prohibit or limit the kinds of exclusions an insurer may use, and it does not force an insurer to use any of the exclusions it defines. It sets definitions, requires disclosure, and puts limits on waiting periods and renewals.</p>"),
+      ("A 30-day free look",
+       "<p>You may examine a new policy, certificate or rider and return it within 30 days of receiving it. The insurer must refund the premium within 30 days after it receives the returned policy. The right does not apply if you have filed a claim under the policy.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before some or all of the coverage begins. Hawaii prohibits waiting periods for accidents. For illnesses, and for orthopedic conditions that do not result from an accident, a waiting period may not exceed 30 days.</p>"
+       "<p>A policy with a waiting period must let you waive it once a medical examination is completed. The insurer may require a veterinarian to do the examination after you buy, may say what it must include, and may ask for documentation. Those requirements may not unreasonably restrict your ability to waive the waiting period. You pay for the examination unless the policy says the insurer will.</p>"
+       "<p>Waiting periods may not be applied to renewals of existing coverage.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>If an insurer relies on a preexisting condition exclusion, the insurer has the burden of proving that the exclusion applies to the condition being claimed. A condition that was covered under your policy cannot be treated as preexisting when the policy renews. The insurer also may not require a medical examination of your pet as a condition of renewal.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose whether the policy excludes a chronic condition, a congenital anomaly or disorder, a hereditary disorder, or a preexisting condition, and must say so if other exclusions apply. It must disclose any waiting period, affiliation period, deductible, coinsurance, and annual or lifetime policy limit. It must say whether it reduces coverage or raises premiums based on your claim history, your pet's age, or a change in where your pet lives. And it must say whether the underwriting company is different from the brand name used to market and sell the product.</p>"
+       "<p>These points go into a document titled \"Insurer Disclosure of Important Policy Provisions\", in at least twelve-point type. When the policy is issued or delivered you must also get a notice in twelve-point boldface giving the insurance division's mailing address, toll-free telephone number and website, and the address and customer service number of the insurer or the agent or broker of record.</p>"),
+      ("Wellness plans, sellers and penalties",
+       "<p>An insurer or producer may not market a wellness program as pet insurance. A wellness program's terms must be separate from any pet insurance policy, and whether you take part in one cannot decide your eligibility to buy a policy. Wellness or other non-insurance benefits written into a policy form become part of the insurance contract.</p>"
+       "<p>A producer must be licensed for property and casualty lines and trained before selling pet insurance. The training covers preexisting conditions and waiting periods, the difference between insurance and wellness programs, and chronic, congenital and hereditary conditions. Violations of the article are subject to penalties under chapter 431 and its rules.</p>")],
+     [["When did Hawaii's pet insurance law take effect?", "January 1, 2026. It was enacted as Act 79 of the 2025 session, approved on May 19, 2025."],
+      ["How long is the free look period for pet insurance in Hawaii?", "30 days from the day you receive the policy, under section 431:33-104(b). It does not apply if you have filed a claim."],
+      ["Can a Hawaii pet insurer apply a waiting period to accidents?", "No. Section 431:33-105(c) prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."]])
+
+# ---------------- Montana ----------------
+MT = "https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0040.pdf"
+page("montana", "Montana", "pet insurance montana", "Pet Insurance in Montana: What the Pet Insurance Act Requires",
+     "Pet insurance in Montana: what the Montana Pet Insurance Act requires",
+     "The Montana Pet Insurance Act in plain words: a 15-day free look, no waiting period for accidents, a 30-day cap on illness waiting periods, and what insurers must disclose.",
+     "Montana's pet insurance law is the Montana Pet Insurance Act, passed in 2025 as House Bill 78 (chapter 40, Laws of 2025) and placed in Title 33, chapter 24, part 4 of the Montana Code Annotated. It sets rules for pet insurance policies issued to Montana residents or sold in the state. This page explains those rules in plain words and gives the section of the act for each one. It is a summary of the law, not legal advice.",
+     "mt_leg", MT, "Chapter 40, Laws of 2025 (HB 78), read November 30, 2026",
+     [("Where the law is", "Title 33, chapter 24, part 4, Montana Code Annotated (the Montana Pet Insurance Act)"),
+      ("Enacted by", "House Bill 78, chapter 40, Laws of 2025"),
+      ("Free look period", "15 days from receiving the policy to return it, unless a claim has been filed (act section 4(2); MCA 33-24-404)"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (act section 4(2); MCA 33-24-404)"),
+      ("Waiting period for accidents", "Prohibited (act section 5(2))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (act section 5(2))"),
+      ("Waiting period at renewal", "Not allowed on a renewal of existing coverage (act section 3)"),
+      ("Veterinary exam to renew", "The insurer may not require one (act section 5(3))"),
+      ("Who must prove a condition is preexisting", "The insurer (act section 5(1))"),
+      ("Training for sellers", "2 hours before selling, repeated once every 24 months (act section 7)")],
+     [("Who the law covers",
+       "<p>The act applies to pet insurance policies issued to a Montana resident and sold, solicited, negotiated or offered in Montana, and to policies or certificates delivered or issued for delivery in the state. The rest of Title 33, Montana's insurance code, still applies to pet insurance, except where this act says something more specific.</p>"),
+      ("A 15-day free look",
+       "<p>You have 15 days from the day you receive a new policy, certificate or rider to examine it and return it. The company must refund the premium within 30 days after it receives the returned policy. The right applies only if you have not filed a claim under the policy.</p>"
+       "<p>Fifteen days is shorter than the 30 days some other states give, so note the date your policy arrives.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before some coverage begins. Montana prohibits waiting periods for accidents. For illnesses, and for orthopedic conditions that do not result from an accident, the waiting period may not be longer than 30 days.</p>"
+       "<p>A policy with a waiting period must allow it to be waived after a medical examination. The insurer may require a licensed veterinarian to do the examination after you buy. You pay for it unless the policy states that the insurer will. Waiting periods may not be applied to renewals of existing coverage.</p>"),
+      ("Preexisting conditions and renewals",
+       "<p>Under the act, a condition is preexisting if, before the policy's effective date or during a waiting period, a veterinarian gave medical advice about it, the pet received treatment for it, or verifiable sources show the pet had signs or symptoms directly related to it.</p>"
+       "<p>The insurer has the burden of proving that a preexisting condition exclusion applies to the condition in your claim. A condition covered under a policy cannot be treated as preexisting on any renewal, and the insurer may not require a veterinary examination for you to renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>Before the sale is completed, the insurer must disclose whether the policy excludes preexisting, hereditary, congenital or chronic conditions, with a set statement if other exclusions apply. It must disclose waiting periods, affiliation periods, deductibles, coinsurance and policy limits. It must say whether coverage or premiums change because of claims, the pet's age, or location, and whether the underwriter's name differs from the brand name.</p>"
+       "<p>The policy must also explain how claims are paid, any benefit schedule, and any usual-and-customary fee limit. A separate document titled \"Insurer Disclosure of Important Policy Provisions\" must be provided in at least 12-point type when the policy is delivered. A notice in at least 12-point boldface must give the insurance commissioner's mailing address, toll-free telephone number and website, along with contact details for the insurer and any agent or broker.</p>"),
+      ("Wellness plans, trained sellers and penalties",
+       "<p>An insurer or producer may not market a wellness program as pet insurance, and may not market one during the sale, solicitation or negotiation of pet insurance. If a wellness program is sold, it cannot be required for buying a policy, its costs and terms must be separate and identifiable, it may not duplicate the policy's coverage, and it must carry a 12-point boldface statement that wellness programs are not insurance. Eligibility for insurance may not depend on taking part in one.</p>"
+       "<p>Montana is specific about training. A producer must be licensed and complete 2 hours of training before selling pet insurance, and repeat it once every 24 months. Insurers must verify the training and keep records. Violations are subject to the penalties and remedies in sections 33-1-317 and 33-1-318 and Title 33, chapter 18, of the Montana Code.</p>")],
+     [["How long is the free look period for pet insurance in Montana?", "15 days from the day you receive the policy, under section 33-24-404 of the Montana Code. It does not apply if you have filed a claim."],
+      ["Can a Montana pet insurer apply a waiting period to accidents?", "No. The Montana Pet Insurance Act prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."],
+      ["How much training does someone need to sell pet insurance in Montana?", "2 hours before selling, repeated once every 24 months, under section 7 of the act."]])
