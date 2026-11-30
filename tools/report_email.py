@@ -22,6 +22,7 @@ LIVE = set(re.findall(r'"(dist_\w+)":', open(os.path.join(ROOT, "tools/indexnow.
 BLUE, ORANGE, PURPLE, GREEN, GOLD, GRAY, PINK = "#1f4e8c", "#ff8a3d", "#7b61ff", "#2e9e6b", "#e8b100", "#9aa5b1", "#e15779"
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False, "axes.titleweight": "bold", "axes.titlesize": 13, "figure.dpi": 110})
 today = dt.date.fromisoformat(d["generated"][:10]); period_start = today - dt.timedelta(days=15)
+def D(x): return x if isinstance(x, dict) else {}   # PHP sends an empty array as [] not {}
 def in_period(x): return dt.date.fromisoformat(x) > period_start
 def pages_built(dist):
     p = os.path.join(ROOT, dist, "sitemap.xml")
@@ -67,7 +68,7 @@ for host, nice, dist, emoji in ALL:
     n_pages = pages_built(dist)
     if dist not in LIVE:
         notlive.append(f"{emoji} <b>{nice}</b> ({host}): not launched yet, {n_pages:,} pages built."); continue
-    s = d["sites"].get(host, {}); days = {}
+    s = D(d["sites"].get(host)); days = {}
     for x in s.get("daily", []):
         days[x["date"]] = {"views": x["views"], "visitors": x["visitors"], "pv": x["people_views"], "pu": x["people_visitors"],
                            "out": x.get("clicks_out", 0), "paid": x.get("clicks_paid", 0), "forms": x.get("forms", 0), "ps": x.get("people_search_visits", 0)}
@@ -80,11 +81,11 @@ for host, nice, dist, emoji in ALL:
     for x, v in days.items():
         if v["pu"] and (best is None or v["pu"] > best[1]): best = (x, v["pu"], nice)
     img, dates = charts(dist, nice, days)
-    ps = s.get("people_sources", {}); per = {}
-    for day, m in ps.get("daily", {}).items():
+    ps = D(s.get("people_sources")); per = {}
+    for day, m in D(ps.get("daily")).items():
         if in_period(day):
             for k, v in m.items(): per[k] = per.get(k, 0) + v
-    tot = ps.get("since_launch", {})
+    tot = D(ps.get("since_launch"))
     # Google and Bing are always shown side by side, even at 0; other sources follow by size
     rest = sorted((set(per) | set(tot)) - {"google", "bing"}, key=lambda k: -(per.get(k, 0) * 100000 + tot.get(k, 0)))
     keys = ["google", "bing"] + rest
@@ -92,9 +93,10 @@ for host, nice, dist, emoji in ALL:
     TOT["g15"] = TOT.get("g15", 0) + g15; TOT["b15"] = TOT.get("b15", 0) + b15; TOT["g"] = TOT.get("g", 0) + gT; TOT["b"] = TOT.get("b", 0) + bT
     src = ""
     if dates:
-        sd = ps.get("daily", {}); fig, ax = plt.subplots(figsize=(8, 2.6)); x = range(len(dates)); w = .4
-        ax.bar([i - w / 2 for i in x], [sd.get(k, {}).get("google", 0) for k in dates], w, color="#4285f4", label="Google")
-        ax.bar([i + w / 2 for i in x], [sd.get(k, {}).get("bing", 0) for k in dates], w, color="#008373", label="Bing")
+        sd = D(ps.get("daily")); fig, ax = plt.subplots(figsize=(8, 2.6)); x = range(len(dates)); w = .4
+        ax.bar([i - w / 2 for i in x], [D(sd.get(k)).get("google", 0) for k in dates], w, color="#4285f4", label="Google")
+        ax.bar([i + w / 2 for i in x], [D(sd.get(k)).get("bing", 0) for k in dates], w, color="#008373", label="Bing")
+        ax.set_ylim(0, max(1, max([D(sd.get(k)).get("google", 0) for k in dates] + [D(sd.get(k)).get("bing", 0) for k in dates])) * 1.15)
         ax.set_title(f"{nice}: real visitors from Google and Bing, by day"); n = len(dates); step = max(1, n // 10)
         ax.set_xticks(range(0, n, step)); ax.set_xticklabels([dt.date.fromisoformat(k).strftime("%b %-d") for k in dates][::step])
         ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25); ax.legend(frameon=False, loc="upper left")
@@ -110,21 +112,22 @@ for host, nice, dist, emoji in ALL:
         rows = "".join(f"<tr><td style='padding:4px 10px'>{k}</td><td style='padding:4px 10px;text-align:right'><b>{per.get(k, 0):,}</b></td><td style='padding:4px 10px;text-align:right;color:#666'>{tot.get(k, 0):,}</td></tr>" for k in keys)
         src += (f'<img src="{cid}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0"><table style="border-collapse:collapse;font-size:14px;margin:0 0 14px">'
                f"<tr style='color:#666'><td style='padding:4px 10px'>Source (real visitors)</td><td style='padding:4px 10px'>Last 15 days</td><td style='padding:4px 10px'>Since launch</td></tr>{rows}</table>")
-    top = list((s.get("top_pages_7d") or {}).items())[:8]
+    top = list(D(s.get("top_pages_7d")).items())[:8]
     top_html = "".join(f"<li>{p} <span style='color:#888'>({c:,})</span></li>" for p, c in top) or "<li>No page views in the last 7 days yet.</li>"
     # ---- money watch: clicks on income links, income-form submits, and all clicks out
-    ck = s.get("clicks", {}); money = ""
+    ck = D(s.get("clicks")); money = ""
     if dates:
         fig, ax = plt.subplots(figsize=(8, 2.8)); x = range(len(dates)); w = .27
         ax.bar([i - w for i in x], [days[k]["paid"] for k in dates], w, color=GREEN, label="Income-link clicks")
         ax.bar([i for i in x], [days[k]["forms"] for k in dates], w, color=PINK, label="Income forms sent")
         ax.bar([i + w for i in x], [days[k]["out"] for k in dates], w, color=GRAY, label="All clicks out")
+        ax.set_ylim(0, max(1, max(days[k]["out"] for k in dates), max(days[k]["paid"] for k in dates), max(days[k]["forms"] for k in dates)) * 1.15)
         ax.set_title(f"{nice}: money watch, by day"); n = len(dates); step = max(1, n // 10)
         ax.set_xticks(range(0, n, step)); ax.set_xticklabels([dt.date.fromisoformat(k).strftime("%b %-d") for k in dates][::step])
         ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25); ax.legend(frameon=False, loc="upper left", fontsize=9)
         money = f'<img src="{save(fig, f"{dist}_money.png")}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0">'
     def lst(m, empty):
-        return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list((m or {}).items())[:8]) or f"<li>{empty}</li>"
+        return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list(D(m).items())[:8]) or f"<li>{empty}</li>"
     pv15, pvT = S("pv", True), S("pv")
     rate15 = f"{S('paid', True) / pv15 * 100:.2f}" if pv15 else "0.00"; rateT = f"{S('paid') / pvT * 100:.2f}" if pvT else "0.00"
     has_income = bool(ck.get("paid_by_partner") or ck.get("forms_by_partner"))
