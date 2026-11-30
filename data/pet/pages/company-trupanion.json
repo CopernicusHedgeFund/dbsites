@@ -1,0 +1,54 @@
+{
+  "path": "/companies/trupanion/",
+  "hub": "/companies/",
+  "keyword": "trupanion reviews",
+  "title": "Trupanion Pet Insurance: Company Facts From Public Filings",
+  "h1": "Trupanion pet insurance: what the public filings show",
+  "desc": "Who underwrites Trupanion, how many pets it insures, how long customers stay and what regulators control, taken from its filings with the SEC.",
+  "lede": "Trupanion, Inc. is a publicly traded pet insurance company, so it must file detailed reports with the U.S. Securities and Exchange Commission. This page pulls the facts a pet owner is most likely to want from those filings. It is not a review and it does not rate the company.",
+  "checked": "November 30, 2026",
+  "checked_iso": "2026-11-30",
+  "crumbs": [["/companies/", "Companies"]],
+  "facts_h2": "Trupanion at a glance",
+  "facts": [
+    {"label": "Legal name", "value": "Trupanion, Inc., a Delaware corporation based in Seattle, Washington", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"},
+    {"label": "Founded", "value": "2000, in Canada, as Vetinsurance Ltd.", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"},
+    {"label": "U.S. underwriter", "value": "American Pet Insurance Company, a Trupanion subsidiary licensed in all 50 states", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"},
+    {"label": "Pets on its own subscription plans", "value": "1,096,173 on December 31, 2025", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"},
+    {"label": "All pets enrolled, including plans it underwrites for others", "value": "1,647,565 on December 31, 2025", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000008/ex991q42025.htm", "as_of": "fourth-quarter 2025 results"},
+    {"label": "Subscription revenue", "value": "$989.3 million in 2025", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"},
+    {"label": "Employees", "value": "1,121 on December 31, 2025", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm", "as_of": "annual report for 2025"}
+  ],
+  "sections": [
+    {
+      "h2": "Who actually insures a Trupanion policy",
+      "html": "<p>A pet insurance brand and the insurance company behind it are often two different things. With Trupanion they belong to the same group. Its annual report says U.S. policies are underwritten by American Pet Insurance Company, a subsidiary that is licensed in all 50 states. That matters if you ever need to complain to a regulator, because your state insurance department will look the policy up under the underwriter's name, not the brand name.</p><p>The same report describes a second U.S. insurance subsidiary, ZPIC Insurance Company, licensed in 40 states, which had not started underwriting. In Canada, most business is moving to another subsidiary, GPIC Insurance Company.</p><p>Trupanion also sells in Canada under the names Furkin and PHI Direct, and some other companies market plans labeled \"Powered by Trupanion\". The report also says Trupanion has a contractual relationship as an underwriter for Pets Best, a separate pet insurance brand. That is why its count of all enrolled pets is larger than the count on its own subscription plans.</p>"
+    },
+    {
+      "h2": "How much customers pay and how long they stay",
+      "html": "<p>Trupanion reports two figures each quarter that say a lot in a small space. The first is the average it collects per pet each month. The second is average monthly retention, which is the share of enrolled pets that stay from one month to the next, averaged over the previous 12 months.</p><p>The average monthly amount rose from $77.53 to $85.79 over one year. That is an increase of $8.26 a month, or 10.65%. It is an average across every enrolled pet, so it reflects price increases on existing policies as well as the mix of pets joining. Your own price depends on your pet and where you live.</p><p>In a separate filing, Trupanion used a 98.36% monthly retention rate for 2025 and worked that out to an average of 61.0 months that a pet stays enrolled, a little over five years.</p>",
+      "facts": [
+        {"label": "Average monthly revenue per pet", "value": "$85.79 for the three months ended March 31, 2026, up from $77.53 a year earlier", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm", "as_of": "quarterly report for March 31, 2026"},
+        {"label": "Average monthly retention", "value": "98.35% at March 31, 2026, compared with 98.28% a year earlier", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm", "as_of": "quarterly report for March 31, 2026"},
+        {"label": "Average time a pet stays enrolled", "value": "61.0 months, based on 98.36% monthly retention for 2025", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm", "as_of": "2026 proxy statement"}
+      ]
+    },
+    {
+      "h2": "How much of each premium dollar goes to vet bills",
+      "html": "<p>Trupanion calls the money it pays out for claims \"veterinary invoice expense\". In its subscription business, that expense was 71% of revenue in the first three months of 2026, compared with 72% in the same months of 2025. Put simply, about 71 cents of each dollar collected on its own plans went to paying veterinary invoices in that quarter. The rest covers running the company, signing up new pets and any profit.</p><p>The annual report also describes patented software that lets a veterinary hospital be paid directly for an approved invoice, so the owner does not have to pay the full bill first and wait to be reimbursed. The filing does not say how many hospitals use it, so we don't give a number.</p>",
+      "facts": [
+        {"label": "Veterinary invoice expense, subscription business", "value": "71% of revenue for the three months ended March 31, 2026; 72% a year earlier", "source": "sec_edgar", "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm", "as_of": "quarterly report for March 31, 2026"}
+      ]
+    },
+    {
+      "h2": "Who controls price increases",
+      "html": "<p>Pet insurance prices are regulated state by state. Trupanion's annual report says most states require a license and regulatory approval before an insurer can market a new insurance product, and that regulators can reduce or refuse a requested price change. It adds that these reviews have delayed its rate changes in the past. So a price increase on a Trupanion policy generally has to be filed with, and accepted by, the insurance regulator in the policyholder's state before it takes effect.</p><p>The company had an accumulated deficit of $206.5 million at the end of 2025, meaning that over its whole history it has lost more than it has earned.</p>"
+    }
+  ],
+  "faqs": [
+    ["Who is the underwriter for Trupanion?", "In the United States, Trupanion policies are underwritten by American Pet Insurance Company, a Trupanion subsidiary that its 2025 annual report says is licensed in all 50 states."],
+    ["How many pets does Trupanion insure?", "Its filings show 1,096,173 pets on its own subscription plans and 1,647,565 pets in total on December 31, 2025. The larger number includes plans it underwrites for other brands."],
+    ["Is Trupanion a public company?", "Yes. Trupanion, Inc. files annual and quarterly reports with the U.S. Securities and Exchange Commission, which is where the figures on this page come from."],
+    ["Does Trupanion underwrite other pet insurance brands?", "Its 2025 annual report says it has a contractual relationship as an underwriter for Pets Best, and that third parties market plans labeled Powered by Trupanion."]
+  ]
+}
