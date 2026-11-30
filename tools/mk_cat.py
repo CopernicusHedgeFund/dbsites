@@ -148,4 +148,62 @@ write("cat-wellness-plan-vs-cat-insurance", {
  "faqs": [["Is a cat wellness plan the same as cat insurance?", "No. Under state pet insurance laws a wellness program is separate from an insurance policy, and it may not be marketed as pet insurance."],
           ["Do I have to buy a wellness plan to get cat insurance?", "No. Under Nebraska's act, buying a wellness program may not be required in order to buy pet insurance."],
           ["Does the free look period cover a wellness plan?", "The free look is a rule about the insurance policy. A separate wellness plan has its own terms, so check its own cancellation rules."]]})
+write("kitten-insurance-when-to-start", {
+ "keyword": "kitten insurance", "title": "Kitten Insurance: When to Start and What to Check",
+ "h1": "Kitten insurance: why the start date matters, and what to check first",
+ "desc": "Why insuring a kitten early matters under pet insurance law: how preexisting conditions are defined, how long waiting periods can last, and how many days you get to change your mind.",
+ "lede": "The question with a kitten is usually not whether insurance is allowed, but when to start it. Under the state pet insurance laws we have read, what an insurer can exclude depends heavily on what is already in the vet record on the day the policy begins. This page explains the three rules that make the start date matter, with the law for each. It is general information, not veterinary, insurance or legal advice.",
+ "facts_h2": "The rules that make timing matter",
+ "facts": [
+  law("Who must prove a condition is preexisting (Nebraska, as an example)", "Nebraska", "who must prove"),
+  law("Longest waiting period for illness (Washington, as an example)", "Washington", "waiting period for illness"),
+  law("Waiting period for accidents (Washington, as an example)", "Washington", "waiting period for accidents"),
+  law("How far back an insurer may look (Vermont)", "Vermont", "look-back"),
+  law("Days to change your mind (Pennsylvania, as an example)", "Pennsylvania", "free look period"),
+  law("Vet exam to renew (Maine, as an example)", "Maine", "veterinary exam to renew")],
+ "sections": [
+  {"h2": "A short vet record means less to exclude",
+   "html": "<p>Under these laws a condition is preexisting when, before the policy starts or during a waiting period, a vet gave advice about it, the cat was treated for it, or the records show signs or symptoms of it. A young kitten usually has a short record. Every month that passes adds visits, notes and findings, and any of them can later be pointed to as the start of a condition.</p>"
+           "<p>The insurer has to prove that an exclusion applies, and it does that from the vet record. So the practical point is simple: the earlier the policy starts, the less there is in the record that could be used that way.</p>"},
+  {"h2": "The waiting period still applies",
+   "html": "<p>Starting early does not mean cover starts at once. A policy can have a waiting period for illness, which these laws cap at 30 days. Anything that shows up during the waiting period can be treated as preexisting. In the states with these laws, a waiting period may not be applied to accidents.</p>"
+           "<p>Most of these laws let you waive the waiting period by having the kitten examined. Before you do, know that the exam's records can later be used to show a condition was preexisting; several of these laws require insurers to tell you so.</p>"},
+  {"h2": "Check the words hereditary and congenital",
+   "html": "<p>A problem a kitten is born with is a congenital condition, and one passed down from its parents is a hereditary one. An insurer may exclude either, but must tell you before you buy whether it does. For a kitten, and especially a purebred one, this disclosure is worth reading before anything else.</p>"
+           '<p>We explain those terms on <a href="/questions/cat-insurance-hereditary-congenital-conditions/">hereditary and congenital conditions</a>.</p>'},
+  {"h2": "You get time to change your mind",
+   "html": "<p>If you buy and then find an exclusion you did not expect, these laws give you a short period to send the policy back for a refund, as long as you have not filed a claim. Use it to read the policy itself, not the brochure.</p>"
+           "<p>Once a condition has been covered under your policy, it cannot be treated as preexisting when that policy renews, and in many of these states the insurer may not require a vet exam to renew. That protection stays with the same insurer; it does not move with you to a new one.</p>"
+           f'<p>For the rules in your own state, see <a href="{PETSITE}/states/">your rights by state</a> on our sister site.</p>'}],
+ "faqs": [["When should I insure a kitten?", "There is no legal deadline. Under pet insurance laws, what can be excluded depends on the vet record when the policy starts, so a shorter record leaves less to exclude."],
+          ["Is there a waiting period on kitten insurance?", "A policy can have one for illness. The state pet insurance laws we have read cap it at 30 days and do not allow one for accidents."],
+          ["Can a kitten's birth defect be excluded?", "Yes. Insurers may exclude congenital and hereditary conditions, but these laws require them to tell you before you buy whether they do."]]})
+
+write("cancel-cat-insurance-refund", {
+ "keyword": "cancel cat insurance", "title": "Cancel Cat Insurance for a Refund: Your Free Look Days",
+ "h1": "Cancelling a new cat insurance policy for a refund",
+ "desc": "How many days you have to send a new cat insurance policy back for a refund, when the right ends, and how fast the insurer must pay, with examples from state law.",
+ "lede": "You bought a policy for your cat, read it properly, and it is not what you expected. In states with a pet insurance law you have a short period, usually called the free look, to send a new policy back and get your premium refunded. This page explains how that works, with examples from state law. It is general information, not insurance or legal advice.",
+ "facts_h2": "Examples from state law",
+ "facts": [
+  law("Free look (Pennsylvania)", "Pennsylvania", "free look period"),
+  law("Free look (Washington)", "Washington", "free look period"),
+  law("Free look (Maine)", "Maine", "free look period"),
+  law("Free look (Nebraska)", "Nebraska", "free look period"),
+  law("Refund deadline (Vermont)", "Vermont", "refund deadline"),
+  law("Refund deadline (Nebraska)", "Nebraska", "refund deadline")],
+ "sections": [
+  {"h2": "How many days you get",
+   "html": "<p>It depends on your state. Among the state laws we have read, the free look runs from 10 days to 30 days. The table above shows four examples. The clock starts when you receive the policy, not when you paid for it.</p>"
+           f'<p>Find your own state on <a href="{PETSITE}/questions/pet-insurance-free-look-period-by-state/">days to cancel by state</a> on our sister site.</p>'},
+  {"h2": "When the right ends",
+   "html": "<p>In nearly all of these laws the free look does not apply once you have filed a claim. It is for reading a new policy and deciding whether to keep it. If your cat needs the vet in the first days, think about which you want more: the claim or the right to send the policy back.</p>"},
+  {"h2": "How to do it, and how fast the refund comes",
+   "html": "<p>Return the policy to the insurer, or to the agent who sold it, within the free look period, and keep proof of the date. In most of these states the insurer must refund the premium within 30 days after it receives the returned policy. The policy is then treated as if it had never been issued, so there is no cover for anything that happened in between.</p>"
+           f'<p>See <a href="{PETSITE}/questions/pet-insurance-refund-how-long/">how long the insurer has to refund you, by state</a>.</p>'},
+  {"h2": "After the free look",
+   "html": "<p>Once the free look has passed, cancelling is governed by the policy's own cancellation terms. Read that section to see what refund, if any, you would get later in the term. And before you cancel to switch insurers, remember that a new insurer can treat conditions your old policy covered as preexisting.</p>"}],
+ "faqs": [["How long do I have to cancel new cat insurance for a refund?", "It depends on your state. Among the state pet insurance laws we have read, the free look runs from 10 days to 30 days from the day you receive the policy."],
+          ["Can I cancel cat insurance after making a claim?", "You can cancel under the policy's own terms, but in nearly all of these laws the free look refund right ends once a claim has been filed."],
+          ["How fast must the insurer refund me?", "In most of these states, within 30 days after it receives the returned policy."]]})
 print("cat pages written")
