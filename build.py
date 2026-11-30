@@ -92,7 +92,8 @@ class Site:
     # ---------- shell ----------
     def page(self, path, title, desc, body, crumbs=(), ld=(), index=True, affiliate=False):
         c = self.c
-        title_tag = fit(title, 60 - len(" | " + c["brand"])) + " | " + c["brand"] if path != "/" else fit(title, 60)
+        suffix = " | " + c["brand"]
+        title_tag = title + suffix if path != "/" and len(title + suffix) <= 60 else fit(title, 60)
         desc = fit(desc, 158)
         url = self.url + path
         nav = "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in c["nav"])
