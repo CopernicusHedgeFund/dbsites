@@ -1,0 +1,87 @@
+{
+ "path": "/questions/how-much-does-pet-insurance-cost/",
+ "hub": "/questions/",
+ "keyword": "how much is pet insurance",
+ "title": "How Much Is Pet Insurance? One Insurer's Real Numbers",
+ "h1": "How much is pet insurance? What one large insurer's own filings show",
+ "desc": "Real figures, not a survey: Trupanion told the SEC its average pet brought in $85.79 a month in early 2026, up from $77.53 a year before. What that means and what to check in your own quote.",
+ "lede": "Most pages that answer this question quote averages collected from insurers' websites or from surveys. This page uses something different: what one large, publicly traded pet insurer reported to the U.S. Securities and Exchange Commission about its own customers. It is one company, not the whole market, so treat it as a real data point and not as a price list. It is general information, not insurance or financial advice.",
+ "checked": "November 30, 2026",
+ "checked_iso": "2026-11-30",
+ "crumbs": [
+  [
+   "/questions/",
+   "Questions"
+  ]
+ ],
+ "facts_h2": "What Trupanion reported",
+ "facts": [
+  {
+   "label": "Average monthly revenue per pet",
+   "value": "$85.79 for the three months ended March 31, 2026, up from $77.53 a year earlier",
+   "source": "sec_edgar",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm",
+   "as_of": "quarterly report for March 31, 2026"
+  },
+  {
+   "label": "Share of that revenue paid out on veterinary invoices",
+   "value": "71% of revenue for the three months ended March 31, 2026; 72% a year earlier",
+   "source": "sec_edgar",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm",
+   "as_of": "quarterly report for March 31, 2026"
+  },
+  {
+   "label": "Customers who stay each month",
+   "value": "98.35% at March 31, 2026, compared with 98.28% a year earlier",
+   "source": "sec_edgar",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000096/trup-20260331.htm",
+   "as_of": "quarterly report for March 31, 2026"
+  },
+  {
+   "label": "Average time a pet stays enrolled",
+   "value": "61.0 months, based on 98.36% monthly retention for 2025",
+   "source": "sec_edgar",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm",
+   "as_of": "2026 proxy statement"
+  },
+  {
+   "label": "Pets this is based on",
+   "value": "1,096,173 on December 31, 2025",
+   "source": "sec_edgar",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371285/000137128526000018/trup-20251231.htm",
+   "as_of": "annual report for 2025"
+  }
+ ],
+ "sections": [
+  {
+   "h2": "The number, and what it is",
+   "html": "<p>Trupanion reported that the average pet on its subscription plans brought in $85.79 a month in the first three months of 2026. A year earlier the figure was $77.53. That is $8.26 more per month, a rise of 10.65 percent in one year. Both figures come straight from the company's filing; the difference and the percentage are our arithmetic.</p><p>This is what customers actually paid on average, across dogs and cats of every age and in every state where the company sells. It is not a quote for your pet. Your own price depends on things like your pet's species, age and where you live, and each insurer sets its own prices. What the figure does give you is a sense of scale from a company's own filings instead of from advertising.</p>"
+  },
+  {
+   "h2": "Where the money goes",
+   "html": "<p>The same filing shows how much of that revenue went back out to pay veterinary invoices: 71 percent in the first three months of 2026, and 72 percent a year earlier. The rest covers the company's costs and any profit. That ratio is worth knowing when you compare insurers, because it tells you how much of each premium dollar is returned to pet owners as claims.</p>"
+  },
+  {
+   "h2": "Prices rise, and the law says insurers must tell you how",
+   "html": "<p>The year-over-year rise above is the practical lesson: pet insurance is not a fixed price for the life of the pet. Most of the 13 state pet insurance laws we have read require an insurer to tell you, before you buy, whether it raises premiums or reduces coverage based on your pet's age, your claim history, or a move to a different area.</p><p>So when you get a quote, ask three questions and look for the answers in the disclosure document: does the price go up as my pet ages, does it go up after I claim, and does it change if I move? Then check <a href=\"/states/\">your rights in your state</a>, including how long you have to <a href=\"/questions/pet-insurance-free-look-period-by-state/\">send a new policy back for a refund</a>.</p>"
+  },
+  {
+   "h2": "What this page does not tell you",
+   "html": "<p>It does not tell you what any other insurer charges, what a particular breed or age costs, or which policy is the best value. We do not collect quotes from insurer websites, because the website terms we have read do not allow it, and we do not recommend policies. More about the company behind these figures is on our <a href=\"/companies/\">company pages</a>.</p>"
+  }
+ ],
+ "faqs": [
+  [
+   "How much is pet insurance a month?",
+   "It varies by pet, plan, insurer and state. As one real data point, Trupanion reported average monthly revenue of $85.79 per pet for the first three months of 2026."
+  ],
+  [
+   "Does pet insurance get more expensive every year?",
+   "It can. Trupanion's average monthly revenue per pet rose from $77.53 to $85.79 in a year. Many state laws require insurers to disclose whether premiums rise with your pet's age or your claims."
+  ],
+  [
+   "How much of my premium is paid out in claims?",
+   "At Trupanion, veterinary invoice expense was 71 percent of subscription revenue for the first three months of 2026, according to its SEC filing."
+  ]
+ ]
+}
