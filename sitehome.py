@@ -18,7 +18,7 @@ HUBS = {
         "/companies/": ("Moving companies", "Moving company records", "Public registration, authority, insurance and safety records for moving companies."),
         "/states/": ("Movers by state", "Moving companies by state: federal records", "Moving companies in each state that hold active federal operating authority, with the trucks, drivers and safety rating each has on file."),
         "/cities/": ("Movers by city", "Moving companies by city: federal records", "Moving companies in each city that hold active federal operating authority, with the USDOT number, trucks, drivers and safety rating each has on file."),
-        "/guides/": ("Moving guides", "Guides to checking a moving company", "How to check a mover's registration, insurance and complaint record before you hire."),
+        "/guides/": ("Know the rules before you sign", "Moving guides: know the rules before you sign", "Plain-English guides to estimates, damaged goods and checking a mover, from the federal rules that protect you."),
     },
 }
 
@@ -54,7 +54,10 @@ def build(site, built):
         if p["hub"]:
             by_hub.setdefault(p["hub"], []).append(p)
     sections = ""
-    for hub, (name, title, desc) in HUBS[site.key].items():
+    hub_items = list(HUBS[site.key].items())
+    if site.key == "move":
+        hub_items.sort(key=lambda kv: 0 if kv[0] == "/guides/" else 1)
+    for hub, (name, title, desc) in hub_items:
         ps = by_hub.get(hub)
         if not ps:
             continue
@@ -67,7 +70,7 @@ def build(site, built):
 <p class="lede">{c['what']}</p>"""
     st = getattr(site, "stats", None)
     if site.key == "move" and st:
-        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English federal records for {st["movers"]:,} moving companies in {st["states"]:,} states. No ads from movers, no paid rankings.</p></div>{art.HERO_MOVE}</div>'
+        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Look up any of {st["movers"]:,} moving companies in {st["states"]:,} states before you sign, and learn the rules that protect you. Free. No ads from movers, no paid rankings.</p></div>{art.HERO_MOVE}</div>'
                + art.tiles([("box", f'{st["movers"]:,}', "moving companies listed"), ("map", f'{st["states"]:,}', "states covered"), ("truck", f'{st["pu"]:,}', "trucks and tractors on record"), ("driver", f'{st["dr"]:,}', "drivers on record")])
                + f'<p>{c["what"]}</p>'
                + '<h2>Three checks before you hire a mover</h2><ul class="steps">'

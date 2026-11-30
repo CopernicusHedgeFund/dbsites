@@ -55,11 +55,12 @@ SITES = {
     "move": {
         "domain": "movingcompanylookup.com", "brand": "Moving Company Lookup", "dist": "dist_move",
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
-        "tagline": "Look up a moving company's public record", "home_title": "Moving Company Lookup: Check a Mover's Public Record",
-        "nav": [("/companies/", "Movers"), ("/states/", "By state"), ("/cities/", "By city"), ("/guides/", "Guides"), ("/sources/", "Our sources")],
-        "what": ("We publish facts about moving companies compiled from public government records, such as U.S. Department of "
-                 "Transportation registration, operating authority, insurance filings and safety records. We are not a moving "
-                 "company or a moving broker. We don't arrange moves, give estimates or handle payments."),
+        "tagline": "Hiring a mover? Check them first", "home_title": "Moving Company Lookup: Check a Mover Before You Hire",
+        "nav": [("/companies/", "Movers"), ("/guides/", "Guides"), ("/states/", "By state"), ("/cities/", "By city"), ("/sources/", "Our sources")],
+        "what": ("We help people hire a mover without getting burned: look up a company before you sign, see how big it really is "
+                 "and whether it is allowed to move you across state lines, and learn the rules on estimates and damaged goods. "
+                 "It is free, with no ads from movers and no paid rankings, and every fact links to the federal record it comes "
+                 "from. We are not a moving company or a moving broker. We don't arrange moves, give estimates or handle payments."),
         "advice": ("Nothing on the site is legal or professional advice. A listing is a snapshot of public records on the date "
                    "shown and may be out of date. Confirm a mover's registration, insurance and written estimate yourself "
                    "before you hire."),
