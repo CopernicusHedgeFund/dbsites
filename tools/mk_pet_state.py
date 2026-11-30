@@ -273,3 +273,39 @@ page("rhode-island", "Rhode Island", "pet insurance rhode island", "Pet Insuranc
      [["How long is the free look period for pet insurance in Rhode Island?", "15 days from the day you receive the policy, under section 27-83-3(b). It does not apply if you have filed a claim."],
       ["When did Rhode Island's Pet Insurance Act take effect?", "January 1, 2026. It was enacted by Public Laws 2025, chapters 422 and 423."],
       ["Can a Rhode Island pet insurer apply a waiting period to accidents?", "No. Section 27-83-4(b) prohibits waiting periods for accidents and caps waiting periods for illness and orthopedic conditions at 30 days."]])
+
+# ---------------- Maryland ----------------
+MD = "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=19-1104&enactments=false"
+page("maryland", "Maryland", "pet insurance maryland", "Pet Insurance in Maryland: What State Law Requires",
+     "Pet insurance in Maryland: what the Insurance Article requires",
+     "Maryland's pet insurance law in plain words: 10 days to cancel with a prorated refund, a 30-day cap on illness waiting periods, none after an accident, and required disclosures.",
+     "Maryland's pet insurance rules are in title 19, subtitle 11 of the Insurance Article of the Maryland Code. They apply to pet insurance policies issued to Maryland residents or sold in the state. Maryland's cancellation right works differently from most other states, so it is worth reading closely. This page explains the rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "md_code", MD, "Maryland Code, Insurance Article, as shown November 30, 2026",
+     [("Where the law is", "Maryland Code, Insurance Article, title 19, subtitle 11 (sections 19-1103 to 19-1105 read for this page)"),
+      ("Right to cancel", "Within 10 days after the policy is delivered (section 19-1104(b))"),
+      ("Refund on cancelling", "A prorated share of the premium for the rest of the policy term; none if a claim has been made (section 19-1104(b))"),
+      ("Waiting period after an accident", "Not allowed for an illness or orthopedic condition that results from an accident (section 19-1105(b)(1))"),
+      ("Waiting period for illness and orthopedic conditions", "May not exceed 30 days (section 19-1105(b)(1))"),
+      ("Medical exam to renew", "The insurer may not require one (section 19-1105(d))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 19-1105(a)(2))"),
+      ("When a claim is filed", "After you have paid the veterinary practitioner (section 19-1105(c))")],
+     [("Who the law covers",
+       "<p>The subtitle applies only to pet insurance policies or certificates issued to a resident of Maryland, or sold, solicited, negotiated or offered in the state. The rest of the Insurance Article also applies to pet insurance. Where a specific rule in this subtitle conflicts with a general rule, the specific rule controls.</p>"),
+      ("10 days to cancel, with a prorated refund",
+       "<p>Maryland handles the early-cancellation right differently from most states with a pet insurance law. The policy must carry a notice that you may surrender it for cancellation within 10 days after the date it is delivered to you. If you cancel in that window, you get back a prorated share of the premium for the rest of the policy term.</p>"
+       "<p>Two things stand out. Ten days is shorter than the 15 or 30 days other states give. And the refund is prorated rather than described as a full refund. You are not entitled to that refund if you have made a claim under the policy.</p>"),
+      ("Waiting periods are capped",
+       "<p>A waiting period is the time after a policy starts before coverage begins. In Maryland an insurer may impose a waiting period of no more than 30 days for an illness or orthopedic condition that does not result from an accident. It may not impose any waiting period for an illness or orthopedic condition that results from an accident.</p>"
+       "<p>A policy with a waiting period must allow it to be waived after a medical examination. The insurer may require the examination to be done by a veterinary practitioner after you buy. You pay for it unless the policy says the insurer pays. The insurer may say what the examination includes and ask for documentation, but may not unreasonably restrict your ability to waive the waiting period. Waiting period requirements must be clearly and prominently disclosed before you buy.</p>"),
+      ("Preexisting conditions, claims and renewals",
+       "<p>An insurer may exclude preexisting conditions if it makes appropriate disclosure. If it relies on the exclusion, the insurer has the burden of proving that it applies to the condition being claimed.</p>"
+       "<p>Maryland also writes the usual claims sequence into law: you file a claim only after paying the veterinary practitioner. In other words, pet insurance here is reimbursement, and you should expect to pay the bill first.</p>"
+       "<p>The insurer may not require a medical examination of your pet as a condition of renewal.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose all policy exclusions, including those for preexisting, hereditary, congenital and chronic conditions. It must disclose provisions that limit coverage through waiting periods, deductibles, coinsurance, or annual or lifetime limits. It must say whether your claim history, your pet's age, or a change in location reduces coverage or raises premiums, and must identify the underwriter if it differs from the brand name.</p>"
+       "<p>How claim payments are calculated, any benefit schedule, and the basis for usual and customary fees must be in the policy and linked from the insurer's website. A separate document in 12-point type, titled \"Insurer Disclosure of Important Policy Provisions\", must come with the policy. A notice in 12-point boldface must give the Maryland Insurance Administration's mailing address, toll-free telephone number and website, and the address and customer service number of the insurer or its producer.</p>"),
+      ("Wellness plans",
+       "<p>An insurer may not make your eligibility to buy a policy depend on joining, or not joining, a separate wellness program. Prescriptive, wellness or other noninsurance benefits that are written into a pet policy are part of the policy and are subject to the Insurance Article.</p>")],
+     [["How long do I have to cancel pet insurance in Maryland?", "10 days after the policy is delivered, under section 19-1104(b) of the Insurance Article. The refund is a prorated share of the premium, and there is none if you have made a claim."],
+      ["Can a Maryland pet insurer apply a waiting period after an accident?", "No. Section 19-1105(b)(1) bars a waiting period for an illness or orthopedic condition that results from an accident, and caps other waiting periods at 30 days."],
+      ["Do I pay the vet first in Maryland?", "Yes. Under section 19-1105(c), a claim is submitted after you have paid the veterinary practitioner."]])

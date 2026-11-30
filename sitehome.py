@@ -35,7 +35,7 @@ def compare(ps):
                 return f["value"].split(" (")[0]
         return "See the state page"
     rows = "".join(f'<tr><td><a href="{p["path"]}">{esc(p["path"].strip("/").split("/")[-1].replace("-", " ").title())}</a></td>'
-                   f'<td>{esc(val(p, "free look period", "right to cancel"))}</td><td>{esc(val(p, "waiting period for illness"))}</td><td>{esc(val(p, "waiting period for accidents"))}</td></tr>' for p in ps)
+                   f'<td>{esc(val(p, "free look period", "right to cancel"))}</td><td>{esc(val(p, "waiting period for illness"))}</td><td>{esc(val(p, "waiting period for accidents", "waiting period after an accident"))}</td></tr>' for p in ps)
     return ('<h2>State pet insurance laws compared</h2><p>Each row comes from that state\'s own law. Open the state page for the section numbers and the full rules.</p>'
             f'<table><tr><th>State</th><th>Free look</th><th>Illness waiting period</th><th>Accident waiting period</th></tr>{rows}</table><h2>All state pages</h2>')
 
