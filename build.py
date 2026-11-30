@@ -303,6 +303,12 @@ class Site:
         (self.dist / "assets/site.css").write_text(CSS)
         (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{self.c["accent"]}"/><path d="M8 22V10h6a4 4 0 010 8h-3v4z" fill="#fff"/></svg>')
         (self.dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
+        # per-site static files (search engine verification files etc.)
+        st = ROOT / "static" / self.key
+        if st.is_dir():
+            for f in st.iterdir():
+                if f.is_file():
+                    (self.dist / f.name).write_bytes(f.read_bytes())
         (self.dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {self.url}/sitemap.xml\n")
         # lastmod: keep the old date when the content hash is unchanged
         lm_file = self.dist / "lastmod.json"
