@@ -231,7 +231,9 @@ class Site:
 
     # Partners we expect to apply to later. Every link is a plain, unpaid link today and carries data-k so clicks are counted per partner.
     PET_PARTNERS = [("Embrace", "embrace", "https://www.embracepetinsurance.com/"), ("Fetch", "fetch", "https://www.fetchpet.com/"), ("Healthy Paws", "healthypaws", "https://www.healthypawspetinsurance.com/"),
-                    ("Lemonade", "lemonade", "https://www.lemonade.com/pet"), ("Pets Best", "petsbest", "https://www.petsbest.com/"), ("Trupanion", "trupanion", "https://www.trupanion.com/")]
+                    ("Lemonade", "lemonade", "https://www.lemonade.com/pet"), ("MetLife Pet", "metlife", "https://www.metlifepetinsurance.com/"), ("Odie", "odie", "https://getodie.com/"),
+                    ("Pets Best", "petsbest", "https://www.petsbest.com/"), ("Spot", "spot", "https://spotpet.com/"), ("Trupanion", "trupanion", "https://www.trupanion.com/")]
+    VET_PARTNERS = [("Dutch (online vet membership)", "dutch", "https://www.dutch.com/"), ("Vetster (online vet visits)", "vetster", "https://vetster.com/")]
     MOVE_PARTNERS = [("1-800-PACK-RAT containers", "packrat", "https://www.1800packrat.com/"), ("Budget Truck Rental", "budgettruck", "https://www.budgettruck.com/"),
                      ("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
@@ -244,7 +246,7 @@ class Site:
         if self.key in ("pet", "cat"):
             who = "your cat" if self.key == "cat" else "your pet"
             return (f'<div class="cta ctatop"><b>Get a quote for {who}:</b> ' + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
-                    + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one.</span></div>')
+                    + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one. <a href="#quotes">Talk to a vet online</a>.</span></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<a class="btn" data-k="quotes-top-interest" href="/guides/how-to-get-moving-quotes/">How to get quotes safely</a> '
             return ('<div class="cta ctatop"><b>Getting quotes for your move?</b> ' + guide + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES + self.MOVE_PARTNERS + self.MOVE_HELP)
@@ -256,9 +258,10 @@ class Site:
         btn = lambda name, key, url: f'<a class="btn" data-k="{key}-unpaid" href="{url}" rel="nofollow noopener" target="_blank">{esc(name)}</a> '
         if self.key in ("pet", "cat"):
             who = "your cat" if self.key == "cat" else "your pet"
-            return (f'<div class="cta"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. Here are six that sell online, in alphabetical order. Get more than one quote and compare the exclusions, not just the price.</p><p>'
+            return (f'<div class="cta" id="quotes"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. Here are {len(self.PET_PARTNERS)} that sell online, in alphabetical order. Get more than one quote and compare the exclusions, not just the price.</p><p>'
                     + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
-                    + '</p><p class="src">We are not paid for these links and we do not recommend one insurer over another. If that changes, this box will say so.</p></div>')
+                    + '</p><p>Need a vet now, not a policy? Two services that see pets by video. They are not insurance and not for emergencies:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.VET_PARTNERS)
+                    + '</p><p class="src">We are not paid for these links and we do not recommend one company over another. If that changes, this box will say so.</p></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p>'
             return ('<div class="cta" id="quotes"><h2>Getting quotes for your move?</h2><p>If you are hiring a mover, get at least three written estimates and check each mover\'s federal record before you sign.</p>' + guide
