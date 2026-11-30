@@ -309,3 +309,41 @@ page("maryland", "Maryland", "pet insurance maryland", "Pet Insurance in Marylan
      [["How long do I have to cancel pet insurance in Maryland?", "10 days after the policy is delivered, under section 19-1104(b) of the Insurance Article. The refund is a prorated share of the premium, and there is none if you have made a claim."],
       ["Can a Maryland pet insurer apply a waiting period after an accident?", "No. Section 19-1105(b)(1) bars a waiting period for an illness or orthopedic condition that results from an accident, and caps other waiting periods at 30 days."],
       ["Do I pay the vet first in Maryland?", "Yes. Under section 19-1105(c), a claim is submitted after you have paid the veterinary practitioner."]])
+
+# ---------------- Vermont ----------------
+VT = "https://legislature.vermont.gov/statutes/fullchapter/08/149"
+page("vermont", "Vermont", "pet insurance vermont", "Pet Insurance in Vermont: What State Law Requires",
+     "Pet insurance in Vermont: what 8 V.S.A. chapter 149 requires",
+     "Vermont's pet insurance law in plain words: a 30-day free look, a 180-day limit on what counts as preexisting, a 30-day cap on illness waiting periods, and required disclosures.",
+     "Vermont's pet insurance law is chapter 149 of title 8 of the Vermont Statutes Annotated, sections 7151 to 7159. It was added by Act 110 of the 2023 adjourned session and took effect on July 1, 2025. It goes further than most state pet insurance laws in two places: it limits how far back an insurer can look for a preexisting condition, and it says how soon coverage must start. This page explains the rules in plain words and gives the section for each one. It is a summary of the law, not legal advice.",
+     "vt_statutes", VT, "Vermont Statutes Online as shown November 30, 2026",
+     [("Where the law is", "8 V.S.A. chapter 149, sections 7151 to 7159"),
+      ("In effect since", "July 1, 2025 (2023, No. 110 (Adj. Sess.), section 28)"),
+      ("Free look period", "30 days after receiving the policy to return it, unless a claim has been filed (section 7154(b)(1))"),
+      ("Refund deadline", "Within 30 days after the insurer receives the returned policy (section 7154(b)(2))"),
+      ("Look-back for preexisting conditions", "180 days before the policy's effective date, or during a waiting period (section 7153(c)(6))"),
+      ("Waiting period for accidents", "Prohibited (section 7155(b))"),
+      ("Waiting period for illness and orthopedic conditions", "No more than 30 days from the policy's effective date (section 7155(b))"),
+      ("When coverage must start", "Not later than 12:01 a.m. on the second calendar day after the premium is paid (section 7155(b))"),
+      ("Veterinary exam to renew", "The insurer may not require one (section 7155(c))"),
+      ("Who must prove a condition is preexisting", "The insurer (section 7155(a))")],
+     [("Who the law covers",
+       "<p>The chapter covers pet insurance policies issued to Vermont residents, sold or offered in Vermont, or delivered or issued for delivery in Vermont. Other Vermont insurance law still applies, and this chapter takes priority over general provisions that conflict with it.</p>"),
+      ("A 30-day free look",
+       "<p>You may return a new policy within 30 days after you receive it if you are not satisfied for any reason, and get your premium back. The company must make the refund within 30 days after it receives the returned policy. The right does not apply once you have filed a claim.</p>"),
+      ("A 180-day limit on \"preexisting\"",
+       "<p>In most states with a pet insurance law, a condition can count as preexisting if the pet showed signs of it, was treated for it, or a vet gave advice about it at any time before the policy began. Vermont narrows that. Its definition reaches back only 180 days before the policy's effective date, plus any waiting period.</p>"
+       "<p>The insurer may still exclude preexisting conditions if it discloses the exclusion, and it has the burden of proving that the exclusion applies to the condition in your claim. A condition that was covered under your policy cannot be treated as preexisting when the policy renews.</p>"),
+      ("Waiting periods, and when coverage starts",
+       "<p>Waiting periods for accidents are prohibited. For illnesses, and for orthopedic conditions that do not result from an accident, a waiting period may be no more than 30 days from the policy's effective date.</p>"
+       "<p>Vermont also sets a start time. Coverage must take effect not later than 12:01 a.m. on the second calendar day after the premium is paid. A policy that has no waiting period at all may instead set an effective date up to 15 calendar days after purchase, if that is clearly disclosed.</p>"
+       "<p>A policy with a waiting period must let you waive it after a medical examination. The insurer may require a licensed veterinarian to do the examination after you buy. You pay for it unless the policy says the insurer pays. A waiting period may not be applied to a renewal of existing coverage, and the insurer may not require a veterinary examination to renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>The insurer must disclose whether the policy excludes preexisting conditions, hereditary disorders, congenital anomalies or disorders, or chronic conditions, and must state that other exclusions may apply. It must disclose waiting or affiliation periods, deductibles, coinsurance, and annual or lifetime limits. It must say whether it reduces coverage or raises premiums based on your claim history, your pet's age, or a change in where you live, and whether the underwriting company differs from the brand name.</p>"
+       "<p>A document called the \"Insurer Disclosure of Important Policy Provisions\" must be delivered in at least 12-point type. A notice in 12-point boldface must give the Department of Financial Regulation's mailing address, toll-free telephone number and website, and the address and customer service number of the insurer or broker.</p>"),
+      ("Wellness plans, trained sellers and penalties",
+       "<p>A wellness program may not be marketed as pet insurance. If one is sold, it cannot be required for buying insurance, its costs and terms must be separate, it may not duplicate the insurance coverage, its advertising may not be misleading, and it must carry a notice that it is not insurance. Your eligibility for insurance cannot depend on taking part in a wellness program.</p>"
+       "<p>A producer must be licensed and trained before selling pet insurance. The training covers preexisting conditions and waiting periods, the difference between insurance and wellness programs, hereditary, congenital and chronic conditions, and rating, underwriting and renewal. Violations of the chapter are subject to the penalties and enforcement provisions of section 3661 of title 8.</p>")],
+     [["How far back can a Vermont pet insurer look for a preexisting condition?", "180 days before the policy's effective date, plus any waiting period, under the definition in 8 V.S.A. section 7153."],
+      ["How long is the free look period for pet insurance in Vermont?", "30 days after you receive the policy, under 8 V.S.A. section 7154(b). It does not apply once you have filed a claim."],
+      ["How soon must pet insurance coverage start in Vermont?", "Not later than 12:01 a.m. on the second calendar day after the premium is paid, under 8 V.S.A. section 7155(b). A policy with no waiting period may set an effective date up to 15 calendar days after purchase if that is clearly disclosed."]])
