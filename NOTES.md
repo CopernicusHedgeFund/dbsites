@@ -31,3 +31,14 @@ terms/privacy/disclosure match what the site really does; domain attached to GoD
 repo working; robots.txt and sitemap reachable; Search Console + Bing Webmaster verified and sitemaps submitted; counter logging.
 Order: movingcompanylookup.com first (1,130 pages ready), petinsurancedatabase.com when it has enough fact pages, petinsuranceforcats.com
 only once it has real cat-specific pages (do not launch it as six foundation pages).
+
+## Hosting, as found on Nov 30, 2026 (GoDaddy Web Hosting Deluxe, account "philip", cPanel user pwycuxm0hcts)
+- One hosting account (primary domain copernicushedgefund.com). Usage: 3.71 GB of 50 GB, 135,772 of 250,000 files.
+- Shelter sites publish by ONE cron job at :37 every hour:
+  cd /home/pwycuxm0hcts/repositories/shelterdayout && git pull -q origin main && cp -R dist/. public_html/shelterdayout.com/ && cp -R dist_adopt/. public_html/shelteradoption.com/
+  The repo clone was made in cPanel "Git Version Control" (shell access is off). The shelter repo is public, so no key is needed.
+- movingcompanylookup.com was added to the hosting on Nov 30, 2026 (no charge, no app installed). Document root: /public_html/movingcompanylookup.com
+- Still to do for launch: clone dbsites in cPanel Git Version Control (needs the repo public, or a read-only deploy key: Ward to choose),
+  add a cron line like the shelter one copying dist_move/. to public_html/movingcompanylookup.com/, check HTTPS, set a mail forwarder
+  for hello@movingcompanylookup.com, then Search Console + Bing.
+- GoDaddy's "Add Website" page: the Continue button sits under the "Contact Us" chat bubble; click the top edge of the button.
