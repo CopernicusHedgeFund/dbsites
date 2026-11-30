@@ -233,7 +233,7 @@ class Site:
 <p>{b}'s database, including its selection and arrangement of records, its summaries, tables, guides and graphics, is the work of {LEGAL_ORG}. You may use the site for your own research, and you may quote an individual fact or figure with credit and a link to the page.</p>
 <p>Without our written permission you may not: (a) use any robot, spider, scraper, script, crawler, headless or automated browser, AI agent or similar tool, or any manual process, to copy, download, extract or collect pages, records or data from the site in bulk; (b) disguise such a tool as an ordinary browser, rotate network addresses or otherwise get around the site's technical limits or blocks; (c) republish, mirror, frame or redistribute the site or a substantial part of it; or (d) use material from the site to build, update or supply another directory, database, list, app, product or service, or to train or improve any artificial intelligence or machine-learning model.</p>
 <p>Search engines and other crawlers that identify themselves truthfully and follow the site's <a href="/robots.txt">robots.txt</a> file may index its public pages so people can find them. To ask for permission or a data license, email <a href="mailto:{m}">{m}</a>.</p>
-<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost revenue), and recovery of our costs and attorneys' fees where the law allows. We monitor for copied and cloned versions of the site, and our pages and data contain tracers that let us identify copied content. Public records themselves remain available from the government sources we cite, and this section doesn't limit anyone's right to get them there.</p>
+<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost revenue), and recovery of our costs and attorneys' fees where the law allows. Public records themselves remain available from the government sources we cite, and this section doesn't limit anyone's right to get them there.</p>
 <h2>Links to other sites</h2>
 <p>We link to government sites and company sites for your convenience. We don't control those sites and aren't responsible for their content, policies or practices.</p>
 <h2>No warranties</h2>
@@ -270,7 +270,7 @@ class Site:
         self.page("/privacy/", "Privacy policy", f"Privacy policy for {b}: no accounts, no tracking cookies, a cookie-free visit counter.", privacy)
         disclosure = f"""<h1>How we make money</h1>
 <p>Last updated {upd}.</p>
-<p>{b} is free to use. It is paid for by affiliate links.</p>
+<p>{b} is free to use. It is paid for by affiliate links on some pages. Many pages have none.</p>
 <h2>What an affiliate link is</h2>
 <p>Some links to companies are affiliate links. If you click one and then buy, book or ask for a quote, that company or its affiliate network may pay us a fee. It costs you nothing extra.</p>
 <h2>How you can tell</h2>

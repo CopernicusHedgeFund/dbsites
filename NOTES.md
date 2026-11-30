@@ -11,7 +11,7 @@ Research doc: https://claude.ai/artifact/S4uDNuK6FCceWvKYELEt2k
 - Counter: /api/hit.php, logs in ~/dbsites_private/{hits,hits_people,clicks}/{pet|move}/YYYY-MM-DD.log (Denver days).
 
 ## Open before launch
-- Tracers named in the terms are not built yet: add them or remove that sentence.
+- Tracer sentence removed from the terms on Nov 30, 2026 (no tracers are built). Add it back only if tracers are added.
 - hello@ mailboxes for both domains do not exist yet.
 - Attach both domains to GoDaddy hosting; cPanel Git deployment (.cpanel.yml) like shelterdayout.
 - Search Console + Bing Webmaster verification; submit sitemaps; IndexNow workflow.
@@ -24,3 +24,10 @@ Research doc: https://claude.ai/artifact/S4uDNuK6FCceWvKYELEt2k
   5 to 2,000 power units, >= 1 driver. 1,075 mover pages + 48 state pages on first build.
 - Verification: every mover page's USDOT, trucks, drivers, docket and rating were compared with its source row (0 mismatches).
 - After each data refresh the sites must be rebuilt (python3 build.py) and committed; not automated yet.
+
+## Launch (Ward, Nov 30, 2026: "go live with all when your done")
+Launch a site only when ALL are true: real fact pages built and verified; contact address on the site actually receives mail;
+terms/privacy/disclosure match what the site really does; domain attached to GoDaddy hosting with HTTPS working; deploy from this
+repo working; robots.txt and sitemap reachable; Search Console + Bing Webmaster verified and sitemaps submitted; counter logging.
+Order: movingcompanylookup.com first (1,130 pages ready), petinsurancedatabase.com when it has enough fact pages, petinsuranceforcats.com
+only once it has real cat-specific pages (do not launch it as six foundation pages).
