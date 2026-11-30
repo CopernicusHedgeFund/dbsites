@@ -1,0 +1,200 @@
+"""Mover record pages for movingcompanylookup.com, built from the public FMCSA Company Census File
+(data/move/census_hhg.csv.gz, refreshed weekly by .github/workflows/fmcsa_fetch.yml).
+
+Who gets a page (v1, "start small and strong"):
+  * active USDOT record with active operating authority, household goods listed as cargo, and no cargo type other than
+    household goods and general freight;
+  * a business name that says it moves or stores (so records filed under a person's own name are left out);
+  * 5 to 2,000 power units and at least 1 driver reported (drops obvious data-entry errors).
+Every figure is shown exactly as the carrier reported it to FMCSA. Nothing is rounded or estimated."""
+import csv, gzip, json, re, statistics
+from datetime import date
+from html import escape as esc
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+SRC_URL = "https://data.transportation.gov/Trucking-and-Motorcoaches/Company-Census-File/az4n-8mr2"
+STATES = {"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DE":"Delaware","DC":"District of Columbia","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming"}
+NAME_OK = re.compile(r"\b(MOV(E|ES|ER|ERS|ING)|VAN LINES?|RELOCATIONS?|STORAGE|TRANSFER)\b")
+OPER = {"A": ("interstate", "It is registered as an interstate carrier, which means it may carry household goods across state lines under its federal operating authority."),
+        "B": ("intrastate (hazardous materials)", "It is registered as an intrastate carrier, which means its federal registration covers moves inside one state. State rules, not federal ones, govern most of its moving work."),
+        "C": ("intrastate", "It is registered as an intrastate carrier, which means its federal registration covers moves inside one state. State rules, not federal ones, govern most of its moving work.")}
+RATING = {"S": "Satisfactory", "C": "Conditional", "U": "Unsatisfactory"}
+SMALL = {"AND", "OF", "THE", "A", "IN", "FOR"}
+KEEP_UP = {"LLC", "INC", "LP", "LLP", "USA", "US", "II", "III", "IV", "DBA", "NYC", "LA", "DC", "PA", "CO"}
+
+
+def num(x):
+    try:
+        return int(float(x))
+    except Exception:
+        return 0
+
+
+def nice(name):
+    out = []
+    for i, w in enumerate(re.sub(r"\s+", " ", name.strip()).split(" ")):
+        core = re.sub(r"[^A-Z0-9&]", "", w)
+        if core in KEEP_UP and not (core == "CO" and i == 0):
+            out.append(w.replace("CO", "Co") if core == "CO" else w)
+        elif core in SMALL and i:
+            out.append(w.lower())
+        else:
+            out.append("-".join(p[:1] + p[1:].lower() for p in w.split("-")))
+    return " ".join(out)
+
+
+def d(s):
+    if not re.fullmatch(r"\d{8}", s or ""):
+        return None
+    try:
+        return date(int(s[:4]), int(s[4:6]), int(s[6:]))
+    except ValueError:
+        return None
+
+
+def long(dt):
+    return dt.strftime("%B %-d, %Y")
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def load():
+    meta = json.loads((ROOT / "data/move/census_hhg_meta.json").read_text())
+    pulled = date.fromisoformat(meta["pulled_utc"][:10])
+    out = []
+    with gzip.open(ROOT / "data/move/census_hhg.csv.gz", "rt", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            cargo = set(r["cargo"].split(";"))
+            name = r["dba_name"].strip() or r["legal_name"].strip()
+            if not cargo <= {"household", "genfreight"} or r["phy_state"] not in STATES or not r["phy_city"].strip():
+                continue
+            if not (NAME_OK.search(r["legal_name"].upper()) or NAME_OK.search(r["dba_name"].upper())):
+                continue
+            pu, dr = num(r["power_units"]), num(r["total_drivers"])
+            if not (5 <= pu <= 2000) or dr < 1 or r["carrier_operation"] not in OPER or not r["docket1"]:
+                continue
+            r.update(pu=pu, dr=dr, cdl=num(r["total_cdl"]), name=nice(name), legal=nice(r["legal_name"]), city=nice(r["phy_city"]), st=r["phy_state"],
+                     added=d(r["add_date"]), upd=d(r["mcs150_date"]), rated=d(r["safety_rating_date"]), miles=num(r["mcs150_mileage"]))
+            out.append(r)
+    return out, pulled
+
+
+def pages(site):
+    """Returns (mover_pages, state_pages) as dicts for Site.content_page."""
+    rows, pulled = load()
+    asof = f"FMCSA data pulled {long(pulled)}"
+    by = {}
+    for r in rows:
+        by.setdefault(r["st"], []).append(r)
+    movers, states = [], []
+    used = set()
+    for st, lst in sorted(by.items()):
+        sname = STATES[st]; spath = f"/states/{slug(sname)}/"
+        n = len(lst)
+        med_pu = statistics.median(x["pu"] for x in lst); med_dr = statistics.median(x["dr"] for x in lst)
+        n_rated = sum(1 for x in lst if x["safety_rating"] in RATING)
+        n_inter = sum(1 for x in lst if x["carrier_operation"] == "A")
+        fmt = lambda v: f"{v:g}"
+        for r in lst:
+            base = f'/companies/{slug(r["name"])}-usdot-{r["dot_number"]}/'
+            if base in used:
+                continue
+            used.add(base); r["path"] = base
+            more = sum(1 for x in lst if x["pu"] > r["pu"]); same = sum(1 for x in lst if x["pu"] == r["pu"]) - 1
+            oper, oper_txt = OPER[r["carrier_operation"]]
+            docket = f'{r["docket1prefix"]}-{r["docket1"]}'
+            src = lambda label, value: {"label": label, "value": value, "source": "fmcsa_open_data", "url": SRC_URL, "as_of": asof}
+            facts = [src("USDOT number", r["dot_number"]), src("Registered name", r["legal"])]
+            if r["dba_name"].strip():
+                facts.append(src("Trade name", r["name"]))
+            facts += [src("Location on file", f'{r["city"]}, {sname}'), src("Operating authority", f"{docket}, active"), src("Type of operation", oper.capitalize()),
+                      src("Trucks and tractors reported", f'{r["pu"]:,}'), src("Drivers reported", f'{r["dr"]:,}' + (f' ({r["cdl"]:,} with a commercial license)' if r["cdl"] else ""))]
+            rating = RATING.get(r["safety_rating"])
+            facts.append(src("Federal safety rating", f'{rating}, issued {long(r["rated"])}' if rating and r["rated"] else (rating or "None on file")))
+            if r["upd"]:
+                facts.append(src("Registration last updated", long(r["upd"])))
+            if r["added"]:
+                facts.append(src("In federal records since", long(r["added"])))
+            # --- size ---
+            cmp_med = "more than" if r["pu"] > med_pu else ("fewer than" if r["pu"] < med_pu else "the same as")
+            rank = (f'{more:,} report more trucks than {r["name"]} does' if more else f'none reports more trucks than {r["name"]} does')
+            size = (f'<p>{esc(r["name"])} reports {r["pu"]:,} trucks and tractors and {r["dr"]:,} drivers. That is {cmp_med} the middle value for the {n:,} {sname} movers in this database, '
+                    f'which is {fmt(med_pu)} trucks and {fmt(med_dr)} drivers. Of those {n:,} movers, {rank}' + (f', and {same:,} report the same number' if same > 0 else "") + ".</p>"
+                    f'<p>These counts are what the company itself told the federal agency on its registration form. Nobody audits them line by line, so treat them as the company\'s own statement. '
+                    + (f'It works out to {r["dr"] / r["pu"]:.2f} drivers for each truck. ' if r["pu"] else "")
+                    + "A mover with more trucks is not better or worse. Size mostly tells you whether you are dealing with a small local outfit or a larger operation.</p>")
+            # --- authority ---
+            auth = (f'<p>{esc(r["name"])} holds active operating authority under docket number {docket}. {oper_txt}</p>'
+                    f'<p>Of the {n:,} {sname} movers listed here, {n_inter:,} are registered for interstate work. If you are moving to another state, the mover you hire needs active interstate authority of its own, '
+                    "or it must tell you in writing which carrier will actually haul your goods. A company that only arranges moves and hands them to someone else is a broker, and it must say so.</p>")
+            # --- safety ---
+            if rating and r["rated"]:
+                yrs = (pulled - r["rated"]).days // 365
+                saf = (f'<p>The federal record shows a {rating} safety rating for {esc(r["name"])}, issued on {long(r["rated"])}. That is {yrs:,} years before this data was pulled, '
+                       "so it describes the company as it was then. A rating comes from an on-site federal compliance review, and many carriers are never reviewed again.</p>")
+            elif rating:
+                saf = f'<p>The federal record shows a {rating} safety rating for {esc(r["name"])}, with no date attached.</p>'
+            else:
+                saf = (f'<p>{esc(r["name"])} has no federal safety rating on file. That is the usual case, not a warning sign: only {n_rated:,} of the {n:,} {sname} movers in this database have one. '
+                       "A rating is issued only after an on-site federal compliance review, and most carriers have never had one.</p>")
+            saf += "<p>The three possible ratings are Satisfactory, Conditional and Unsatisfactory. This database shows the rating exactly as the federal file gives it and adds no score of its own.</p>"
+            # --- freshness ---
+            fresh = ""
+            if r["upd"]:
+                days = (pulled - r["upd"]).days
+                fresh += (f'<p>The company last updated its federal registration on {long(r["upd"])}, {days:,} days before this data was pulled. Carriers are required to update that form every two years, '
+                          + ("so this record is within that window." if days <= 731 else "so this record is past that window, and the truck and driver counts may be stale.") + "</p>")
+            if r["miles"] and r["mcs150_mileage_year"]:
+                fresh += f'<p>On that form it reported {r["miles"]:,} miles driven in {esc(r["mcs150_mileage_year"])}.</p>'
+            if r["added"]:
+                fresh += f'<p>Its USDOT record was created on {long(r["added"])}. June 1, 1974 is the earliest date in the federal file, so a company showing it may be older.</p>' if r["added"] == date(1974, 6, 1) else f'<p>Its USDOT record was created on {long(r["added"])}.</p>'
+            check = ('<p>You can confirm every line on this page for free at the Federal Motor Carrier Safety Administration\'s own company lookup, at '
+                     '<a href="https://safer.fmcsa.dot.gov/CompanySnapshot.aspx" rel="noopener nofollow">safer.fmcsa.dot.gov</a>. '
+                     f'Search by USDOT number {r["dot_number"]}. The federal page also shows insurance filings and inspection results, which this page does not.</p>'
+                     "<p>Before you hire any mover, ask for its USDOT number, check that the name and address match the federal record, and get the estimate in writing.</p>")
+            p = {"path": base, "hub": None, "h1": f'{r["name"]}: federal mover record',
+                 "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
+                                          f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), f'{r["name"]}: USDOT {r["dot_number"]}'),
+                 "desc": f'{r["name"]} in {r["city"]}, {sname}: USDOT {r["dot_number"]}, {docket}, {r["pu"]:,} trucks, {r["dr"]:,} drivers, safety rating {rating or "none on file"}. From federal records.',
+                 "lede": (f'{esc(r["name"])} is a household goods mover in {esc(r["city"])}, {sname}, registered with the Federal Motor Carrier Safety Administration under USDOT number {r["dot_number"]}. '
+                          f'This page shows what its federal registration says. It is a public record, not a review, and it does not rate the company.'),
+                 "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state"), (spath, sname)],
+                 "facts_h2": "Federal record at a glance", "facts": facts,
+                 "sections": [{"h2": f"How big it is, compared with other {sname} movers", "html": size}, {"h2": "What its operating authority covers", "html": auth},
+                              {"h2": "Safety rating", "html": saf}, {"h2": "How current this record is", "html": fresh or "<p>The federal file gives no update date for this record.</p>"},
+                              {"h2": "How to check this mover yourself", "html": check}],
+                 "faqs": [(f'What is the USDOT number for {r["name"]}?', f'{r["dot_number"]}. Its operating authority docket number is {docket}.'),
+                          (f'Is {r["name"]} registered for interstate moves?', ("Yes. Its federal registration lists it as an interstate carrier with active operating authority." if r["carrier_operation"] == "A"
+                                                                                else "Its federal registration lists it as an intrastate carrier, meaning moves inside one state.")),
+                          (f'Does {r["name"]} have a federal safety rating?', (f'Yes: {rating}' + (f', issued {long(r["rated"])}.' if r["rated"] else ".")) if rating else "No. It has no federal safety rating on file, which is the case for most movers.")]}
+            movers.append(p)
+        # ---- state page ----
+        lst2 = sorted([x for x in lst if "path" in x], key=lambda x: (-x["pu"], x["name"]))
+        trs = "".join(f'<tr><td><a href="{x["path"]}">{esc(x["name"])}</a></td><td>{esc(x["city"])}</td><td>{x["pu"]:,}</td><td>{x["dr"]:,}</td><td>{RATING.get(x["safety_rating"], "None")}</td></tr>' for x in lst2)
+        top = lst2[0]; cities = {}
+        for x in lst2:
+            cities[x["city"]] = cities.get(x["city"], 0) + 1
+        topc = sorted(cities.items(), key=lambda kv: (-kv[1], kv[0]))[:5]
+        s_src = lambda label, value: {"label": label, "value": value, "source": "fmcsa_open_data", "url": SRC_URL, "as_of": asof}
+        sfacts = [s_src(f"{sname} movers in this database", f"{len(lst2):,}"), s_src("Registered for interstate moves", f"{n_inter:,}"), s_src("With a federal safety rating on file", f"{n_rated:,}"),
+                  s_src("Middle value, trucks per mover", fmt(med_pu)), s_src("Middle value, drivers per mover", fmt(med_dr)),
+                  s_src("Most trucks reported", f'{top["name"]}, {top["city"]}: {top["pu"]:,}')]
+        body1 = (f'<p>This page lists {len(lst2):,} household goods movers based in {sname} that hold active federal operating authority and report at least 5 trucks. '
+                 f'{n_inter:,} of them are registered for interstate moves, and {n_rated:,} have a federal safety rating on file. The cities with the most listed movers are '
+                 + ", ".join(f"{esc(c)} ({k:,})" for c, k in topc) + ".</p>"
+                 "<p>The list is built from the federal government's own registration file. A mover appears here because of what it filed, not because it paid, and no mover can pay to be added, removed or moved up. "
+                 "The table is sorted by the number of trucks each company reports, largest first. That is a measure of size only.</p>")
+        body2 = ("<p>Start with the federal record. Ask the mover for its USDOT number and compare the name and address it gives you with what is on file. If you are moving out of state, check that it is registered for interstate moves. "
+                 "A safety rating, where one exists, tells you the result of a past federal review. Most movers have none, and that alone means nothing.</p>"
+                 f"<p>Smaller local movers that report fewer than 5 trucks are not listed yet. Moves that stay inside {sname} may also be covered by state rules that this federal file does not show.</p>")
+        states.append({"path": spath, "hub": "/states/", "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
+                       "desc": f"{len(lst2):,} {sname} moving companies with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public federal records.",
+                       "lede": f"Federal registration records for {len(lst2):,} moving companies based in {sname}, with the trucks, drivers and safety rating each one has on file.",
+                       "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state")], "facts_h2": f"{sname} at a glance", "facts": sfacts,
+                       "sections": [{"h2": f"What this list covers", "html": body1},
+                                    {"h2": f"{sname} movers by size", "html": f'<table><tr><th>Mover</th><th>City</th><th>Trucks</th><th>Drivers</th><th>Safety rating</th></tr>{trs}</table>'},
+                                    {"h2": "How to use these records", "html": body2}]})
+    return movers, states

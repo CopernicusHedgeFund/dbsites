@@ -166,14 +166,18 @@ class Site:
 
     # ---------- facts and gate ----------
     def fact_rows(self, facts):
-        rows = ""
+        rows, cites = "", []
         for f in facts:
             s = self.sources.get(f["source"])
             if not s or s.get("verdict") != "cleared":
                 sys.exit(f"BUILD STOPPED: fact '{f['label']}' uses source '{f['source']}' that is not cleared in data/sources.json")
-            link = f'<a href="{esc(f["url"])}" rel="noopener nofollow">{esc(s["name"])}</a>'
-            rows += f'<tr><th scope="row">{esc(f["label"])}</th><td>{esc(str(f["value"]))}<div class="src">Source: {link}, {esc(f.get("as_of", ""))}</div></td></tr>'
-        return f"<table>{rows}</table>" if rows else ""
+            cites.append(f'<a href="{esc(f["url"])}" rel="noopener nofollow">{esc(s["name"])}</a>, {esc(f.get("as_of", ""))}')
+        one = len(set(cites)) == 1          # every fact in the table has the same source: say it once, under the table
+        for f, c in zip(facts, cites):
+            rows += f'<tr><th scope="row">{esc(f["label"])}</th><td>{esc(str(f["value"]))}' + ("" if one else f'<div class="src">Source: {c}</div>') + "</td></tr>"
+        if not rows:
+            return ""
+        return f"<table>{rows}</table>" + (f'<p class="src">Source for every line above: {cites[0]}.</p>' if one else "")
 
     def gate(self, path, body, facts):
         w = words(body)
@@ -317,11 +321,15 @@ class Site:
             shutil.rmtree(self.dist); self.dist.mkdir()
             if keep: (self.dist / "lastmod.json").write_text(keep)
         pages = [json.loads(f.read_text()) for f in sorted((ROOT / f"data/{self.key}/pages").glob("*.json"))]
+        if self.key == "move" and (ROOT / "data/move/census_hhg.csv.gz").exists():
+            import movers
+            mv, st = movers.pages(self)
+            pages += st + mv
         import sitehome
         all_nav = list(self.c["nav"])
         # pass 1 finds which pages clear the gate, so the menu only links to sections that exist
         built = [p for p in pages if self.content_page(p)]
-        hubs = {p["hub"] for p in built}
+        hubs = {p["hub"] for p in built if p["hub"]}
         self.c["nav"] = [(h, t) for h, t in all_nav if h in hubs or h == "/sources/"]
         self.lastmod, self.skipped = {}, []
         for f in self.dist.rglob("index.html"): f.unlink()
@@ -330,7 +338,7 @@ class Site:
         self.legal(); self.sources_page(); self.finish()
         self.c["nav"] = all_nav
         print(f"{self.c['domain']}: {len(self.lastmod)} pages built, {len(self.skipped)} held back as too thin")
-        for path, w, n in self.skipped:
+        for path, w, n in self.skipped[:15]:
             print(f"   held back {path}: {w} words, {n} facts (needs {MIN_WORDS} words and {MIN_FACTS} facts)")
 
 

@@ -16,3 +16,11 @@ Research doc: https://claude.ai/artifact/S4uDNuK6FCceWvKYELEt2k
 - Attach both domains to GoDaddy hosting; cPanel Git deployment (.cpanel.yml) like shelterdayout.
 - Search Console + Bing Webmaster verification; submit sitemaps; IndexNow workflow.
 - Lawyer questions: insurance referral licensing by state, TCPA if lead forms are ever added, state privacy notices.
+
+## Moving site data (Nov 30, 2026)
+- Source: FMCSA Company Census File (public, terms logged). Weekly cloud pull: .github/workflows/fmcsa_fetch.yml -> data/move/census_hhg.csv.gz
+  (approved by Ward). Officer names, emails and cell numbers are never requested; sole-proprietor ("INDIVIDUAL") rows are dropped.
+- movers.py decides who gets a page: household goods (+ general freight only), active authority, mover/storage word in the name,
+  5 to 2,000 power units, >= 1 driver. 1,075 mover pages + 48 state pages on first build.
+- Verification: every mover page's USDOT, trucks, drivers, docket and rating were compared with its source row (0 mismatches).
+- After each data refresh the sites must be rebuilt (python3 build.py) and committed; not automated yet.

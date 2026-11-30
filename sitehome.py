@@ -15,7 +15,7 @@ HUBS = {
     },
     "move": {
         "/companies/": ("Moving companies", "Moving company records", "Public registration, authority, insurance and safety records for moving companies."),
-        "/states/": ("Moving companies by state", "Moving companies by state", "Registered household goods movers by state, from public federal records."),
+        "/states/": ("Movers by state", "Moving companies by state: federal records", "Moving companies in each state that hold active federal operating authority, with the trucks, drivers and safety rating each has on file."),
         "/guides/": ("Moving guides", "Guides to checking a moving company", "How to check a mover's registration, insurance and complaint record before you hire."),
     },
 }
@@ -30,7 +30,8 @@ def build(site, built):
     c = site.c
     by_hub = {}
     for p in built:
-        by_hub.setdefault(p["hub"], []).append(p)
+        if p["hub"]:
+            by_hub.setdefault(p["hub"], []).append(p)
     sections = ""
     for hub, (name, title, desc) in HUBS[site.key].items():
         ps = by_hub.get(hub)
