@@ -82,3 +82,41 @@ def bars(rows, unit):
         out += (f'<div class="row{" me" if me else ""}"><div class="nm">{esc(name)}</div><div><span class="bar" style="width:{max(1.0, v / top * 78):.1f}%"></span>'
                 f'<span class="v">{v:g}</span></div></div>')
     return f'<div class="chart" role="img" aria-label="Bar chart of {esc(unit)}">{out}</div>'
+
+
+# ---------------- pet site artwork (original) ----------------
+PG, PINKC = "#0b6e4f", "#ff7aa2"
+ICON.update({
+    "paw": f'<svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="26" rx="9" ry="7.500" fill="{ORANGE}"/><ellipse cx="9" cy="17" rx="3.600" ry="4.600" fill="{ORANGE}"/><ellipse cx="16" cy="10" rx="3.600" ry="4.800" fill="{ORANGE}"/><ellipse cx="24" cy="10" rx="3.600" ry="4.800" fill="{ORANGE}"/><ellipse cx="31" cy="17" rx="3.600" ry="4.600" fill="{ORANGE}"/></svg>',
+    "calendar": f'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="8" width="30" height="27" rx="4" fill="#fff" stroke="{PG}" stroke-width="2.400"/><rect x="5" y="8" width="30" height="9" rx="4" fill="{PG}"/><rect x="11" y="4" width="3" height="8" rx="1.500" fill="{ORANGE}"/><rect x="26" y="4" width="3" height="8" rx="1.500" fill="{ORANGE}"/><path d="M13 26l4 4 9-9" fill="none" stroke="{ORANGE}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    "clock": f'<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="21" r="14" fill="#fff" stroke="{PG}" stroke-width="2.600"/><path d="M20 12v9l6 4" fill="none" stroke="{ORANGE}" stroke-width="3" stroke-linecap="round"/><rect x="17" y="2" width="6" height="4" rx="1.500" fill="{PG}"/></svg>',
+    "heart": f'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34S5 25 5 14.500C5 9 9 6 13 6c3 0 5.500 1.700 7 4 1.500-2.300 4-4 7-4 4 0 8 3 8 8.500C35 25 20 34 20 34z" fill="{PINKC}"/><path d="M11 19h5l2-4 3 8 2-4h6" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    "scale": f'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v26M12 34h16" stroke="{PG}" stroke-width="2.600" stroke-linecap="round"/><path d="M7 11h26" stroke="{PG}" stroke-width="2.600" stroke-linecap="round"/><path d="M7 11l-4 10a5 5 0 0010 0zM33 11l-4 10a5 5 0 0010 0z" fill="{YELLOW}" stroke="{PG}" stroke-width="1.600"/></svg>',
+})
+LOGO_PAW = f'<svg viewBox="0 0 40 30" aria-hidden="true"><ellipse cx="20" cy="20" rx="8" ry="6.500" fill="{ORANGE}"/><ellipse cx="9" cy="13" rx="3.200" ry="4" fill="{ORANGE}"/><ellipse cx="16" cy="6.500" rx="3.200" ry="4.200" fill="{ORANGE}"/><ellipse cx="24" cy="6.500" rx="3.200" ry="4.200" fill="{ORANGE}"/><ellipse cx="31" cy="13" rx="3.200" ry="4" fill="{ORANGE}"/></svg>'
+
+# Home scene: a dog and a cat sitting side by side with a heart, a shield and a few paw prints. Drawn from basic shapes.
+HERO_PET = f'''<svg viewBox="0 0 520 300" role="img" aria-label="Illustration of a happy dog and a cat sitting together">
+<circle cx="452" cy="56" r="30" fill="{YELLOW}"/>
+<g fill="#fff"><ellipse cx="96" cy="50" rx="40" ry="14"/><ellipse cx="124" cy="40" rx="26" ry="14"/><ellipse cx="330" cy="70" rx="32" ry="11"/></g>
+<path d="M0 262h520v38H0z" fill="#9bd3a7"/><ellipse cx="190" cy="264" rx="96" ry="10" fill="#7fc291"/><ellipse cx="372" cy="264" rx="74" ry="9" fill="#7fc291"/>
+<g><path d="M132 262c-6-58 14-104 58-104s64 46 58 104z" fill="#d9a066"/><ellipse cx="190" cy="232" rx="30" ry="34" fill="#f3d9b5"/>
+<path d="M138 96c-22 4-32 30-26 62 14 0 26-10 32-26z" fill="#9c6b35"/><path d="M242 96c22 4 32 30 26 62-14 0-26-10-32-26z" fill="#9c6b35"/>
+<ellipse cx="190" cy="122" rx="56" ry="50" fill="#d9a066"/><ellipse cx="190" cy="142" rx="30" ry="24" fill="#f3d9b5"/>
+<circle cx="170" cy="112" r="6.500" fill="#222"/><circle cx="210" cy="112" r="6.500" fill="#222"/><circle cx="172" cy="110" r="2" fill="#fff"/><circle cx="212" cy="110" r="2" fill="#fff"/>
+<ellipse cx="190" cy="132" rx="9" ry="6.500" fill="#222"/><path d="M176 146c6 10 22 10 28 0" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/><path d="M184 152c0 12 12 12 12 0z" fill="{PINKC}"/>
+<rect x="150" y="166" width="80" height="12" rx="6" fill="{PG}"/><circle cx="190" cy="184" r="8" fill="{YELLOW}"/>
+<ellipse cx="160" cy="262" rx="18" ry="9" fill="#c98f52"/><ellipse cx="220" cy="262" rx="18" ry="9" fill="#c98f52"/></g>
+<g><path d="M420 262c22-10 40-36 30-66" fill="none" stroke="#8a8f98" stroke-width="13" stroke-linecap="round"/>
+<path d="M326 262c-6-50 10-88 46-88s52 38 46 88z" fill="#8a8f98"/><ellipse cx="372" cy="236" rx="22" ry="28" fill="#eef0f2"/>
+<path d="M334 110l6 34 26-16z" fill="#8a8f98"/><path d="M410 110l-6 34-26-16z" fill="#8a8f98"/><path d="M340 120l3 16 12-8z" fill="{PINKC}"/><path d="M404 120l-3 16-12-8z" fill="{PINKC}"/>
+<ellipse cx="372" cy="152" rx="42" ry="36" fill="#8a8f98"/><ellipse cx="372" cy="166" rx="20" ry="14" fill="#eef0f2"/>
+<ellipse cx="356" cy="146" rx="6" ry="7.500" fill="#2e9e6b"/><ellipse cx="388" cy="146" rx="6" ry="7.500" fill="#2e9e6b"/><ellipse cx="356" cy="146" rx="2" ry="6" fill="#222"/><ellipse cx="388" cy="146" rx="2" ry="6" fill="#222"/>
+<path d="M368 160h8l-4 5z" fill="{PINKC}"/><path d="M372 165c-4 6-10 5-12 2M372 165c4 6 10 5 12 2" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+<path d="M340 160l-22-4M340 166l-22 4M404 160l22-4M404 166l22 4" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="354" cy="262" rx="14" ry="7" fill="#777c85"/><ellipse cx="390" cy="262" rx="14" ry="7" fill="#777c85"/></g>
+<path d="M282 86s-22-13-22-28c0-8 6-13 12-13 4 0 8 2 10 6 2-4 6-6 10-6 6 0 12 5 12 13 0 15-22 28-22 28z" fill="{PINKC}"/>
+<g transform="translate(456 150)"><path d="M0-34l26 10v18c0 18-12 30-26 36-14-6-26-18-26-36v-18z" fill="{PG}"/><path d="M-12 0l9 9 16-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g fill="#cfe8d6"><ellipse cx="52" cy="232" rx="7" ry="6"/><ellipse cx="44" cy="222" rx="3" ry="3.600"/><ellipse cx="52" cy="218" rx="3" ry="3.600"/><ellipse cx="60" cy="222" rx="3" ry="3.600"/>
+<ellipse cx="84" cy="200" rx="6" ry="5"/><ellipse cx="77" cy="192" rx="2.600" ry="3"/><ellipse cx="84" cy="188" rx="2.600" ry="3"/><ellipse cx="91" cy="192" rx="2.600" ry="3"/></g>
+</svg>'''

@@ -4,9 +4,9 @@ import art
 
 HUBS = {
     "pet": {
-        "/companies/": ("Pet insurance companies", "Pet insurance companies: public-record profiles", "Profiles of pet insurance companies built from public records: who underwrites each brand, what its filings show, and what regulators have on record."),
-        "/states/": ("Pet insurance laws by state", "Pet insurance laws by state", "What each state's pet insurance law requires of insurers: disclosures, waiting periods, free-look periods and how to complain."),
-        "/questions/": ("Pet insurance questions", "Pet insurance questions answered from public records", "Plain answers to common pet insurance questions, with the public source for each fact."),
+        "/companies/": ("Who is behind each brand", "Pet insurance companies: who is behind each brand", "Who actually underwrites each pet insurance brand and what its own filings show, so you know who you are buying from."),
+        "/states/": ("Your rights by state", "Pet insurance laws by state: your rights", "What your state's pet insurance law does for you: limits on waiting periods, days to cancel for a refund, and what insurers must tell you."),
+        "/questions/": ("Before you buy: common questions", "Pet insurance questions, answered plainly", "Plain answers to the questions pet owners ask before buying insurance, with the law behind each answer."),
         "/vet-costs/": ("Veterinary costs", "What vet care costs", "What common veterinary procedures cost, from published public sources."),
     },
     "cat": {
@@ -21,6 +21,10 @@ HUBS = {
         "/guides/": ("Moving guides", "Guides to checking a moving company", "How to check a mover's registration, insurance and complaint record before you hire."),
     },
 }
+
+
+ABBR = {"california": "CA", "delaware": "DE", "florida": "FL", "hawaii": "HI", "louisiana": "LA", "maryland": "MD", "montana": "MT", "new-hampshire": "NH", "ohio": "OH",
+        "pennsylvania": "PA", "rhode-island": "RI", "vermont": "VT", "washington": "WA", "new-jersey": "NJ", "mississippi": "MS", "nebraska": "NE", "maine": "ME"}
 
 
 def cards(pages):
@@ -45,6 +49,8 @@ def build(site, built):
     c = site.c
     by_hub = {}
     for p in built:
+        if site.key in ("pet", "cat") and p["path"].startswith("/states/"):
+            p["abbr"] = ABBR.get(p["path"].strip("/").split("/")[-1], "")
         if p["hub"]:
             by_hub.setdefault(p["hub"], []).append(p)
     sections = ""
@@ -66,6 +72,22 @@ def build(site, built):
                + f'<li>{art.ICON["search"]}<b>1. Get the USDOT number</b>Ask the mover for it, then find its record here or on the federal lookup.</li>'
                + f'<li>{art.ICON["doc"]}<b>2. Match the name and address</b>The company on your estimate should be the company on the federal record.</li>'
                + f'<li>{art.ICON["shield"]}<b>3. Check its authority</b>Moving to another state? The mover needs active interstate authority.</li></ul>')
+    if site.key == "pet":
+        nst = len(by_hub.get("/states/", []))
+        top = (f'<div class="hero"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for pet owners: waiting periods, refunds, preexisting conditions and the rules in {nst:,} states. No sales pitch.</p></div>{art.HERO_PET}</div>'
+               + art.tiles([("heart", "Free", "no sign-up, no sales calls"), ("map", f"{nst:,}", "state laws explained"), ("calendar", "10 to 30 days", "to change your mind, by state"), ("clock", "30 days", "longest illness wait these laws allow")])
+               + '<h2>Four things to check before you buy</h2><ul class="steps" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">'
+               + f'<li>{art.ICON["clock"]}<b>1. The waiting period</b>How long before coverage starts? <a href="/questions/pet-insurance-waiting-periods-by-state/">See what your state allows</a>.</li>'
+               + f'<li>{art.ICON["calendar"]}<b>2. Your time to change your mind</b>You can send a new policy back for a refund. <a href="/questions/pet-insurance-free-look-period-by-state/">See how many days you get</a>.</li>'
+               + f'<li>{art.ICON["scale"]}<b>3. Preexisting conditions</b>What counts, and who has to prove it. <a href="/questions/pet-insurance-preexisting-conditions-law/">Read the rules</a>.</li>'
+               + f'<li>{art.ICON["shield"]}<b>4. Who is really behind the brand</b>The name on the ad is often not the insurer. <a href="/companies/">Look up a company</a>.</li></ul>'
+               + f'<p>{c["what"]}</p>')
+        order = ["/questions/", "/states/", "/companies/", "/vet-costs/"]
+        sections = ""
+        for hub in order:
+            ps = by_hub.get(hub)
+            if ps:
+                sections += f'<h2><a href="{hub}">{esc(HUBS["pet"][hub][0])}</a></h2>\n{cards(ps if hub == "/states/" else ps[:6])}\n'
     home = f"""{top}
 {sections}
 <h2>How this site works</h2>

@@ -26,12 +26,13 @@ SITES = {
     "pet": {
         "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet",
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
-        "tagline": "Pet insurance facts from public records", "home_title": "Pet Insurance Database: Facts From Public Records",
-        "nav": [("/companies/", "Companies"), ("/states/", "State laws"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
-        "what": ("We publish facts about pet insurance companies, state pet insurance laws and veterinary costs, compiled from "
-                 "public records such as state insurance department records, state statutes and company filings with the U.S. "
-                 "Securities and Exchange Commission. We are not an insurance company, agent, broker or producer. We don't sell, "
-                 "solicit or negotiate insurance, give quotes, or recommend a policy for your situation."),
+        "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
+        "nav": [("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
+        "what": ("We help pet owners shop for pet insurance with their eyes open: how long you can be made to wait for coverage, "
+                 "how many days you have to change your mind, what counts as a preexisting condition, and what your state makes "
+                 "insurers tell you. It is free and written in plain words, and every rule links to the law it comes from. We are "
+                 "not an insurance company, agent, broker or producer. We don't sell, solicit or negotiate insurance, give quotes, "
+                 "or recommend a policy for your situation."),
         "advice": ("Nothing on the site is insurance, veterinary, legal or financial advice. Coverage, prices, waiting periods and "
                    "exclusions are set by each insurer's policy for your state and your pet. Read the policy and confirm with the "
                    "insurer before you buy."),
@@ -140,7 +141,7 @@ class Site:
 {ldh}
 </head>
 <body style="--a:{c['accent']}">
-<header class="site"><div class="wrap"><a class="logo" href="/">{art.LOGO_TRUCK if self.key == "move" else ""}{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
+<header class="site"><div class="wrap"><a class="logo" href="/">{art.LOGO_TRUCK if self.key == "move" else art.LOGO_PAW}{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
 <main><div class="wrap">
 {cr}
 {disc}
@@ -194,6 +195,17 @@ class Site:
         facts = p.get("facts", [])
         body = f'<h1>{esc(p["h1"])}</h1>\n<p class="lede">{p["lede"]}</p>\n<p class="updated">Last checked {esc(p["checked"])}.</p>\n'
         body += p.get("art", "")
+        if self.key in ("pet", "cat") and p["path"].startswith("/states/") and facts:
+            def fv(*keys):
+                for f in facts:
+                    if any(k in f["label"].lower() for k in keys):
+                        m = re.search(r"(\d+) days", f["value"]); return (m.group(1) + " days") if m else None
+                return None
+            fl, il = fv("free look period", "right to cancel"), fv("waiting period for illness")
+            acc = next((f["value"].split(" (")[0] for f in facts if "accident" in f["label"].lower()), None)
+            t = ([("calendar", fl, "to change your mind on a new policy")] if fl else []) + ([("clock", il, "longest wait allowed for illness")] if il else []) \
+                + ([("shield", "No wait", "allowed after an accident")] if acc else []) + [("scale", "Insurer", "must prove a condition is preexisting")] * bool(any("who must prove" in f["label"].lower() for f in facts))
+            body += art.tiles(t)
         if facts:
             body += f'<h2>{esc(p.get("facts_h2", "Key facts"))}</h2>\n' + self.fact_rows(facts)
         for s in p.get("sections", []):
