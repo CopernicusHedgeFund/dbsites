@@ -541,3 +541,49 @@ page("new-jersey", "New Jersey", "pet insurance new jersey", "Pet Insurance in N
       ["How long is the free look period in New Jersey?", "From January 1, 2027, 30 business days after you receive the policy, as long as you have not filed a claim (section 5.b.)."],
       ["Can a pet insurer in New Jersey make me wait after an accident?", "Not once the act is in effect. Section 6.b. prohibits waiting periods for accidents and caps illness and orthopedic waiting periods at 30 days."],
       ["Does the New Jersey law set a deadline for paying claims?", "No. The act has no claims-payment deadline. It requires the insurer to disclose the basis it uses to decide claim payments."]])
+
+# ---------------- Mississippi (act + Insurance Department regulation) ----------------
+MS_ACT = "https://billstatus.ls.state.ms.us/documents/2023/html/SB/2200-2299/SB2228SG.htm"
+MS_REG = "https://apps.mid.ms.gov/legal/regulations/Post-2012/20238reg.pdf"
+page("mississippi", "Mississippi", "pet insurance mississippi", "Pet Insurance in Mississippi: What the Law and Regulation Require",
+     "Pet insurance in Mississippi: what Senate Bill 2228 and the state regulation require",
+     "Mississippi's pet insurance rules in plain words: a 30-day free look, no waiting period for accidents, a 30-day cap for illness, and a way to waive the wait with a vet exam.",
+     "Mississippi's pet insurance rules come in two parts. The first is Senate Bill 2228 of the 2023 regular session, in force from July 1, 2023, which sets definitions and required disclosures and lets the Commissioner of Insurance write the detailed rules. The second is the Insurance Department's Pet Insurance Regulation (Title 19, Part 5, Chapter 6), in effect from January 1, 2024, which holds most of the protections buyers ask about: the free look, the limits on waiting periods and the rules on renewal. This page explains both in plain words and gives the section or rule for each point. It is a summary, not legal advice.",
+     "ms_mid", MS_REG, "Mississippi Insurance Department regulation text as shown November 30, 2026",
+     [("Where the rules are", "Senate Bill 2228 (2023 regular session) and the Insurance Department's Pet Insurance Regulation (Title 19, Part 5, Chapter 6)"),
+      ("Act in force since", "July 1, 2023 (Senate Bill 2228, section 6)"),
+      ("Regulation in effect since", "January 1, 2024 (Rule 6.08)"),
+      ("Free look period", "30 days after receiving the policy to return it for a full refund, unless a claim has been filed (Rule 6.03(B)(1))"),
+      ("Refund deadline", "Within 30 days after the company receives the returned policy (Rule 6.03(B)(2))"),
+      ("Waiting period for accidents", "Prohibited (Rule 6.04(B))"),
+      ("Waiting period for illness and orthopedic conditions", "No more than 30 days (Rule 6.04(B))"),
+      ("Waiving the waiting period", "The policy must allow it on completion of a medical examination (Rule 6.04(B)(2))"),
+      ("When coverage must start", "By 12:01 a.m. on the second calendar day after purchase, with listed exceptions (Rule 6.04(B)(1))"),
+      ("Veterinary exam to renew", "The insurer must not require one (Rule 6.04(C))"),
+      ("Who must prove a condition is preexisting", "The insurer (Rule 6.04(A))"),
+      ("Fine for a violation", "Up to $5,000 per violation under Miss. Code Ann. section 83-5-17 (Rule 6.07)")],
+     [("Two layers: an act and a regulation",
+       "<p>Senate Bill 2228 applies to pet insurance policies issued to Mississippi residents, sold, solicited, negotiated or offered in Mississippi, and policies or certificates delivered or issued for delivery in the state. The act itself has no free look period and no cap on waiting periods. Instead, its section 5 lets the Commissioner of Insurance make rules on policy disclosures, policy conditions, sales practices for wellness programs and penalties. The Insurance Department used that power to adopt the Pet Insurance Regulation, which is where the day counts on this page come from.</p>"),
+      ("A 30-day free look",
+       "<p>Unless you have filed a claim, you have 30 days from the day you receive a policy to examine it and return it for a full refund of the premium. You can return it to the company or to the producer who sold it. The refund must be paid within 30 days after the company receives the returned policy, and the policy is then void as if it had never been issued.</p>"),
+      ("Waiting periods, and how to waive one",
+       "<p>Waiting periods for accidents are prohibited. For illnesses, and for orthopedic conditions that do not result from an accident, a waiting period may not be longer than 30 days. Waiting periods may not be applied when you renew existing coverage.</p>"
+       "<p>An insurer that uses a waiting period must let you waive it by completing a medical examination of the pet. Under the rule, you pay for that examination unless the policy says the insurer will pay. The insurer may say what the examination must cover and ask for documentation, but it may not unreasonably restrict the waiver. Waiting periods and their requirements must be disclosed clearly and prominently before you buy.</p>"),
+      ("When coverage starts",
+       "<p>Coverage must be in effect by 12:01 a.m. on the second calendar day after purchase. The rule lists exceptions for individual underwriting, for setting up how the premium will be paid, and for employer or organisation plans. A policy with no waiting period for illness or orthopedic conditions may start up to 15 calendar days after purchase if that date is disclosed and no premium is charged before it.</p>"),
+      ("Preexisting conditions and renewal",
+       "<p>Under the act, a condition is preexisting if, before the policy's effective date or during a waiting period, a veterinarian gave medical advice about it, the pet was treated for it, or verifiable sources show the pet had signs or symptoms directly related to it. The insurer may exclude preexisting conditions with proper disclosure, but it has the burden of proving the exclusion applies to the condition in your claim. A condition that was covered under your policy cannot be treated as preexisting when the policy renews, and the insurer must not require a veterinary examination to renew.</p>"),
+      ("What the insurer must tell you",
+       "<p>The act requires the insurer to disclose whether the policy excludes preexisting conditions, hereditary disorders, congenital anomalies or disorders, or chronic conditions; whether coverage is limited by a waiting or affiliation period, a deductible, coinsurance, or an annual or lifetime limit; whether it reduces coverage or raises premiums based on your claim history, your pet's age or a change in where you live; and whether the company that underwrites the policy is different from the brand name used to sell it.</p>"),
+      ("Wellness programs",
+       "<p>A wellness program may not be marketed as pet insurance. You cannot be required to buy one in order to buy a policy, and its costs and terms must be kept separate and identifiable. Whether you can get pet insurance may not depend on joining, or not joining, a wellness program.</p>")],
+     [["How long is the free look period for pet insurance in Mississippi?", "30 days from the day you receive the policy, as long as you have not filed a claim (Rule 6.03(B)(1))."],
+      ["Can a pet insurer in Mississippi make me wait after an accident?", "No. Rule 6.04(B) prohibits waiting periods for accidents and caps illness and orthopedic waiting periods at 30 days."],
+      ["Can I skip the waiting period in Mississippi?", "The policy must allow the waiting period to be waived when a medical examination of the pet is completed. You pay for the examination unless the policy says the insurer will (Rule 6.04(B))."],
+      ["What is the penalty if an insurer breaks the Mississippi rules?", "Rule 6.07 provides for a fine of up to $5,000 per violation under Miss. Code Ann. section 83-5-17."]])
+import json as _j
+_p = ROOT / "data/pet/pages/state-mississippi.json"; _d = _j.loads(_p.read_text())
+for _f in _d["facts"]:
+    if _f["label"] == "Act in force since":
+        _f.update(source="ms_leg", url=MS_ACT, as_of="Mississippi Legislature bill text (as sent to the Governor) as shown November 30, 2026")
+_p.write_text(_j.dumps(_d, indent=1, ensure_ascii=False))
