@@ -12,5 +12,5 @@ function db_secret(): string {
 }
 function db_site(): string {
     $h = strtolower(preg_replace('/^www\./', '', (string)($_SERVER['HTTP_HOST'] ?? '')));
-    return $h === 'movingcompanylookup.com' ? 'move' : 'pet';
+    return $h === 'movingcompanylookup.com' ? 'move' : ($h === 'petinsuranceforcats.com' ? 'cat' : 'pet');
 }

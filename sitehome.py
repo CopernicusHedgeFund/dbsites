@@ -8,6 +8,11 @@ HUBS = {
         "/questions/": ("Pet insurance questions", "Pet insurance questions answered from public records", "Plain answers to common pet insurance questions, with the public source for each fact."),
         "/vet-costs/": ("Veterinary costs", "What vet care costs", "What common veterinary procedures cost, from published public sources."),
     },
+    "cat": {
+        "/questions/": ("Cat insurance questions", "Cat insurance questions answered from public records", "Plain answers to common questions about insurance for cats, with the public source for each fact."),
+        "/costs/": ("What cat insurance and cat care cost", "Cat insurance and vet costs", "What insurance for a cat costs and what common cat treatments cost, from published public sources."),
+        "/companies/": ("Companies that insure cats", "Companies that insure cats: public-record profiles", "Public-record profiles of the companies that sell insurance for cats."),
+    },
     "move": {
         "/companies/": ("Moving companies", "Moving company records", "Public registration, authority, insurance and safety records for moving companies."),
         "/states/": ("Moving companies by state", "Moving companies by state", "Registered household goods movers by state, from public federal records."),

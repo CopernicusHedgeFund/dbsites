@@ -1,4 +1,4 @@
-# Pet Insurance Database + Moving Company Lookup
+# Pet Insurance Database + Moving Company Lookup + Pet Insurance for Cats
 
 Owner: AltMountain LLC. Domains registered Nov 30, 2026 (GoDaddy order 4231529980).
 Research doc: https://claude.ai/artifact/S4uDNuK6FCceWvKYELEt2k

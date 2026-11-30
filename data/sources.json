@@ -2,7 +2,8 @@
   "sec_edgar": {
     "name": "U.S. Securities and Exchange Commission (EDGAR)",
     "sites": [
-      "pet"
+      "pet",
+      "cat"
     ],
     "verdict": "cleared",
     "checked": "November 30, 2026",
@@ -12,7 +13,8 @@
   "lemonade_site": {
     "name": "lemonade.com",
     "sites": [
-      "pet"
+      "pet",
+      "cat"
     ],
     "verdict": "blocked",
     "checked": "November 30, 2026",
@@ -22,7 +24,8 @@
   "trupanion_site": {
     "name": "trupanion.com",
     "sites": [
-      "pet"
+      "pet",
+      "cat"
     ],
     "verdict": "blocked",
     "checked": "November 30, 2026",
@@ -32,7 +35,8 @@
   "serff_sfa": {
     "name": "SERFF Filing Access (NAIC)",
     "sites": [
-      "pet"
+      "pet",
+      "cat"
     ],
     "verdict": "blocked",
     "checked": "November 30, 2026",

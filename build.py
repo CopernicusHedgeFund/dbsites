@@ -37,6 +37,20 @@ SITES = {
                    "insurer before you buy."),
         "listed": "insurance companies, brands and underwriters",
     },
+    "cat": {
+        "domain": "petinsuranceforcats.com", "brand": "Pet Insurance for Cats", "dist": "dist_cat",
+        "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
+        "tagline": "Cat insurance facts from public records", "home_title": "Pet Insurance for Cats: Facts From Public Records",
+        "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
+        "what": ("We publish facts about insurance for cats: what it covers, what it costs and who sells it, compiled from public "
+                 "records such as state insurance department records, state statutes and company filings with the U.S. Securities "
+                 "and Exchange Commission. We are not an insurance company, agent, broker or producer. We don't sell, solicit or "
+                 "negotiate insurance, give quotes, or recommend a policy for your cat."),
+        "advice": ("Nothing on the site is insurance, veterinary, legal or financial advice. Coverage, prices, waiting periods and "
+                   "exclusions are set by each insurer's policy for your state and your cat. Read the policy and confirm with the "
+                   "insurer before you buy."),
+        "listed": "insurance companies, brands and underwriters",
+    },
     "move": {
         "domain": "movingcompanylookup.com", "brand": "Moving Company Lookup", "dist": "dist_move",
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
