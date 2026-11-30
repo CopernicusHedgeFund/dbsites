@@ -1,0 +1,18 @@
+# Pet Insurance Database + Moving Company Lookup
+
+Owner: AltMountain LLC. Domains registered Nov 30, 2026 (GoDaddy order 4231529980).
+Research doc: https://claude.ai/artifact/S4uDNuK6FCceWvKYELEt2k
+
+## Rules
+- Keyword research first; each page targets one researched phrase.
+- No thin pages: build.py holds back any content page under 350 words or 5 sourced facts.
+- Every source needs a terms-of-use check logged in data/sources.json (verdict "cleared") before a fact can use it; the build stops otherwise.
+- Exact figures, original writing, public records only. No lead forms in v1 (outbound links only).
+- Counter: /api/hit.php, logs in ~/dbsites_private/{hits,hits_people,clicks}/{pet|move}/YYYY-MM-DD.log (Denver days).
+
+## Open before launch
+- Tracers named in the terms are not built yet: add them or remove that sentence.
+- hello@ mailboxes for both domains do not exist yet.
+- Attach both domains to GoDaddy hosting; cPanel Git deployment (.cpanel.yml) like shelterdayout.
+- Search Console + Bing Webmaster verification; submit sitemaps; IndexNow workflow.
+- Lawyer questions: insurance referral licensing by state, TCPA if lead forms are ever added, state privacy notices.

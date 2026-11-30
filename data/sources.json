@@ -1,0 +1,14 @@
+{
+  "sec_edgar": {"name": "U.S. Securities and Exchange Commission (EDGAR)", "sites": ["pet"], "verdict": "cleared", "checked": "November 30, 2026",
+    "terms_url": "https://www.sec.gov/about/privacy-information",
+    "note": "The SEC states that information on its website is public information and may be copied or further distributed, and asks to be cited as the source. Automated crawling is not permitted, so filings are read one at a time."},
+  "lemonade_site": {"name": "lemonade.com", "sites": ["pet"], "verdict": "blocked", "checked": "November 30, 2026",
+    "terms_url": "https://www.lemonade.com/terms-of-service",
+    "note": "Its terms of service (last updated June 24, 2026) do not allow using or republishing information taken from the site."},
+  "trupanion_site": {"name": "trupanion.com", "sites": ["pet"], "verdict": "blocked", "checked": "November 30, 2026",
+    "terms_url": "https://trupanion.com/site/terms-of-use",
+    "note": "The U.S. terms page could not be read on the date checked, so the site is not used."},
+  "serff_sfa": {"name": "SERFF Filing Access (NAIC)", "sites": ["pet"], "verdict": "blocked", "checked": "November 30, 2026",
+    "terms_url": "https://filingaccess.serff.com/sfa/userAgreement.xhtml",
+    "note": "Access requires accepting a user agreement that bars automated download. Not used."}
+}

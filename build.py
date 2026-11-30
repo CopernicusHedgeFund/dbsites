@@ -1,0 +1,324 @@
+#!/usr/bin/env python3
+"""Static site builder for petinsurancedatabase.com and movingcompanylookup.com.
+
+Design rules (Ward, Nov 30, 2026):
+  * Every page is built on one researched search phrase (data/<site>/keywords.json holds the Keyword Planner lookups).
+  * No thin pages: a content page is NOT built unless it clears MIN_WORDS and MIN_FACTS (see gate()).
+  * Every fact carries a source that passed a terms-of-use check (data/sources.json). A fact whose source is not
+    cleared there stops the build.
+  * Exact figures only. Nothing is rounded by this code.
+  * Built for Google and Bing: canonical URLs, sitemaps, lastmod hashes for IndexNow, JSON-LD, no client-side rendering.
+"""
+import hashlib, json, os, re, shutil, sys
+from datetime import date
+from html import escape as esc
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+TODAY = date.today()
+LEGAL_ORG = "AltMountain LLC"
+LEGAL_ADDR = "PO Box 2341, Vail, CO 81658"
+INDEXNOW_KEY = "7f3c9a1e5b2d48c6a0e4f19d3b6c8a52"
+MIN_WORDS = 350      # visible words on a content page
+MIN_FACTS = 5        # sourced facts on a content page
+
+SITES = {
+    "pet": {
+        "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet",
+        "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
+        "tagline": "Pet insurance facts from public records",
+        "nav": [("/companies/", "Companies"), ("/states/", "State laws"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
+        "what": ("We publish facts about pet insurance companies, state pet insurance laws and veterinary costs, compiled from "
+                 "public records such as state insurance department records, state statutes and company filings with the U.S. "
+                 "Securities and Exchange Commission. We are not an insurance company, agent, broker or producer. We don't sell, "
+                 "solicit or negotiate insurance, give quotes, or recommend a policy for your situation."),
+        "advice": ("Nothing on the site is insurance, veterinary, legal or financial advice. Coverage, prices, waiting periods and "
+                   "exclusions are set by each insurer's policy for your state and your pet. Read the policy and confirm with the "
+                   "insurer before you buy."),
+        "listed": "insurance companies, brands and underwriters",
+    },
+    "move": {
+        "domain": "movingcompanylookup.com", "brand": "Moving Company Lookup", "dist": "dist_move",
+        "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
+        "tagline": "Look up a moving company's public record",
+        "nav": [("/companies/", "Movers"), ("/states/", "By state"), ("/guides/", "Guides"), ("/sources/", "Our sources")],
+        "what": ("We publish facts about moving companies compiled from public government records, such as U.S. Department of "
+                 "Transportation registration, operating authority, insurance filings and safety records. We are not a moving "
+                 "company or a moving broker. We don't arrange moves, give estimates or handle payments."),
+        "advice": ("Nothing on the site is legal or professional advice. A listing is a snapshot of public records on the date "
+                   "shown and may be out of date. Confirm a mover's registration, insurance and written estimate yourself "
+                   "before you hire."),
+        "listed": "moving companies and brokers",
+    },
+}
+
+CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1b1f23;background:#fff}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}header.site{border-bottom:1px solid #e3e6ea}header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:14px;padding-bottom:14px}
+.logo{font-weight:800;font-size:20px;color:var(--a);text-decoration:none}nav.main a{margin-right:16px;color:#1b1f23;text-decoration:none;font-weight:600;font-size:15px}nav.main a:hover{color:var(--a)}
+h1{font-size:34px;line-height:1.2;margin:28px 0 12px}h2{font-size:24px;line-height:1.3;margin:34px 0 10px}h3{font-size:19px;margin:24px 0 8px}a{color:var(--a)}
+.lede{font-size:19px;color:#3a4149}.crumbs{font-size:14px;color:#5b6570;margin-top:18px}.crumbs a{color:#5b6570}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e3e6ea;vertical-align:top}th{background:#f5f7f9}
+.src{font-size:13px;color:#5b6570}.box{background:#f5f7f9;border-left:4px solid var(--a);padding:12px 16px;margin:18px 0}.disc{font-size:14px;color:#5b6570;background:#fbfbf4;border:1px solid #ece9c8;padding:10px 14px;margin:18px 0}
+.btn{display:inline-block;background:var(--a);color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;padding:0;list-style:none}.cards li{border:1px solid #e3e6ea;border-radius:8px;padding:14px}.cards a{font-weight:700;text-decoration:none}
+footer.site{border-top:1px solid #e3e6ea;margin-top:50px;padding:24px 0 40px;font-size:14px;color:#5b6570}footer.site a{color:#5b6570;margin-right:14px}
+.updated{font-size:14px;color:#5b6570}@media(max-width:600px){h1{font-size:28px}table{font-size:15px}}"""
+
+BEACON = """<script>(function(){try{var d={p:location.pathname,r:document.referrer,w:innerWidth},P=function(o){var b=JSON.stringify(o);if(navigator.sendBeacon)navigator.sendBeacon('/api/hit.php',new Blob([b],{type:'application/json'}));else fetch('/api/hit.php',{method:'POST',body:b,keepalive:true})};d.e=0;P(d);document.addEventListener('click',function(v){var a=v.target&&v.target.closest?v.target.closest('a[href]'):null;if(!a)return;var h=a.href||'';if(a.host&&a.host!==location.host)P({p:location.pathname,o:h.slice(0,300),k:a.getAttribute('data-k')||'',w:innerWidth})},true);var E=['scroll','click','touchstart','keydown','mousemove'],once=function(){d.e=1;P(d);E.forEach(function(t){removeEventListener(t,once,true)})};E.forEach(function(t){addEventListener(t,once,{capture:true,passive:true})})}catch(e){}})();</script>"""
+
+
+def words(html):
+    return len(re.findall(r"[A-Za-z0-9$%.,'’-]+", re.sub(r"<[^>]+>", " ", html)))
+
+
+def fit(s, n):
+    s = " ".join(s.split())
+    if len(s) <= n:
+        return s
+    cut = s[:n - 1]
+    return cut[:cut.rfind(" ")].rstrip(",;:. ") + "…"
+
+
+class Site:
+    def __init__(self, key):
+        self.key = key
+        self.c = SITES[key]
+        self.url = "https://" + self.c["domain"]
+        self.dist = ROOT / self.c["dist"]
+        self.lastmod = {}
+        self.sources = json.loads((ROOT / "data/sources.json").read_text())
+        self.skipped = []
+
+    # ---------- shell ----------
+    def page(self, path, title, desc, body, crumbs=(), ld=(), index=True, affiliate=False):
+        c = self.c
+        title_tag = fit(title, 60 - len(" | " + c["brand"])) + " | " + c["brand"] if path != "/" else fit(title, 60)
+        desc = fit(desc, 158)
+        url = self.url + path
+        nav = "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in c["nav"])
+        cr = ""
+        lds = list(ld)
+        if crumbs:
+            items = [("/", "Home")] + list(crumbs)
+            cr = '<p class="crumbs">' + " › ".join(f'<a href="{h}">{esc(t)}</a>' for h, t in items) + "</p>"
+            lds.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": t, "item": self.url + h} for i, (h, t) in enumerate(items + [(path, title)])]})
+        disc = ('<p class="disc">Some links on this page are affiliate links. If you buy through one, we may be paid, at no cost to you. '
+                'Payment never changes the facts shown. <a href="/disclosure/">How we make money</a>.</p>') if affiliate else ""
+        ldh = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+        robots = "" if index else '<meta name="robots" content="noindex">'
+        html = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title_tag)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">{robots}
+<meta property="og:title" content="{esc(title_tag)}"><meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['brand'])}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+{ldh}
+</head>
+<body style="--a:{c['accent']}">
+<header class="site"><div class="wrap"><a class="logo" href="/">{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
+<main><div class="wrap">
+{cr}
+{disc}
+{body}
+</div></main>
+<footer class="site"><div class="wrap">
+<p><a href="/about/">About</a><a href="/sources/">Our sources</a><a href="/disclosure/">How we make money</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
+<p>{esc(c['brand'])} is independent. It is not affiliated with, endorsed by or sponsored by any of the {c['listed']} listed. Names and trademarks belong to their owners and are used only to identify them.</p>
+<p>&copy; {TODAY.year} {LEGAL_ORG}. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
+</div></footer>
+{BEACON}
+</body>
+</html>
+"""
+        self.write(path, html, index)
+
+    def write(self, path, html, index=True):
+        out = self.dist / path.lstrip("/")
+        if path.endswith("/"):
+            out = out / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8")
+        if index and path.endswith("/"):
+            body = re.sub(r"<footer.*", "", html, flags=re.S)
+            self.lastmod[path] = hashlib.sha256(body.encode()).hexdigest()[:16]
+
+    # ---------- facts and gate ----------
+    def fact_rows(self, facts):
+        rows = ""
+        for f in facts:
+            s = self.sources.get(f["source"])
+            if not s or s.get("verdict") != "cleared":
+                sys.exit(f"BUILD STOPPED: fact '{f['label']}' uses source '{f['source']}' that is not cleared in data/sources.json")
+            link = f'<a href="{esc(f["url"])}" rel="noopener nofollow">{esc(s["name"])}</a>'
+            rows += f'<tr><th scope="row">{esc(f["label"])}</th><td>{esc(str(f["value"]))}<div class="src">Source: {link}, {esc(f.get("as_of", ""))}</div></td></tr>'
+        return f"<table>{rows}</table>" if rows else ""
+
+    def gate(self, path, body, facts):
+        w = words(body)
+        if w < MIN_WORDS or len(facts) < MIN_FACTS:
+            self.skipped.append((path, w, len(facts)))
+            return False
+        return True
+
+    def content_page(self, p):
+        """p: dict from data/<site>/pages/*.json"""
+        facts = p.get("facts", [])
+        body = f'<h1>{esc(p["h1"])}</h1>\n<p class="lede">{p["lede"]}</p>\n<p class="updated">Last checked {esc(p["checked"])}.</p>\n'
+        if facts:
+            body += f'<h2>{esc(p.get("facts_h2", "Key facts"))}</h2>\n' + self.fact_rows(facts)
+        for s in p.get("sections", []):
+            body += f'<h2>{esc(s["h2"])}</h2>\n{s["html"]}\n'
+            if s.get("facts"):
+                body += self.fact_rows(s["facts"]); facts = facts + s["facts"]
+        ld = []
+        if p.get("faqs"):
+            body += "<h2>Common questions</h2>\n" + "".join(f'<h3>{esc(q)}</h3>\n<p>{a}</p>\n' for q, a in p["faqs"])
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in p["faqs"]]})
+        body += f'<div class="box">{self.c["advice"]}</div>'
+        if not self.gate(p["path"], body, facts):
+            return False
+        ld.append({"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "dateModified": p["checked_iso"],
+                   "author": {"@type": "Organization", "name": self.c["brand"]}, "publisher": {"@type": "Organization", "name": self.c["brand"]},
+                   "mainEntityOfPage": self.url + p["path"]})
+        self.page(p["path"], p["title"], p["desc"], body, crumbs=p.get("crumbs", ()), ld=ld, affiliate=bool(p.get("affiliate")))
+        return True
+
+    # ---------- standard pages ----------
+    def legal(self):
+        c, b, m = self.c, self.c["brand"], self.c["contact"]
+        upd = TODAY.strftime("%B %-d, %Y")
+        terms = f"""<h1>Terms of use</h1>
+<p>Last updated {upd}.</p>
+<p>{b} is published by {LEGAL_ORG}, a limited liability company ("{LEGAL_ORG}", "we", "us"). By using {b} (the "site") you agree to these terms. If you don't agree, please don't use the site.</p>
+<h2>An information site, not a service provider</h2>
+<p>{c['what']} Listing a company doesn't mean the company endorses us or that we endorse it. We're not affiliated with any listed company.</p>
+<h2>Not advice</h2>
+<p>{c['advice']}</p>
+<h2>Where the information comes from</h2>
+<p>Pages are short factual summaries, written by us, of public records and official publications. Each fact shows its source and the date we checked it. Before we use a source we read its terms of use, and we list every source on the <a href="/sources/">Our sources</a> page. We check pages regularly, but records change and a page may be wrong or out of date. Always confirm with the original source or the company.</p>
+<h2>How we make money</h2>
+<p>Some links are affiliate links: if you click one and buy or request a quote, the company or its affiliate network may pay us. Pages with such links say so at the top. Payment doesn't change the facts we show. See <a href="/disclosure/">How we make money</a>.</p>
+<h2>Names and trademarks</h2>
+<p>Company names and trademarks belong to their owners and are used only to identify each company. To report an error or ask for a correction, email <a href="mailto:{m}">{m}</a>.</p>
+<h2>Acceptable use</h2>
+<p>Don't submit false information, impersonate a company or another person, or try to disrupt or break into the site.</p>
+<h2 id="no-scraping">No scraping or copying</h2>
+<p>{b}'s database, including its selection and arrangement of records, its summaries, tables, guides and graphics, is the work of {LEGAL_ORG}. You may use the site for your own research, and you may quote an individual fact or figure with credit and a link to the page.</p>
+<p>Without our written permission you may not: (a) use any robot, spider, scraper, script, crawler, headless or automated browser, AI agent or similar tool, or any manual process, to copy, download, extract or collect pages, records or data from the site in bulk; (b) disguise such a tool as an ordinary browser, rotate network addresses or otherwise get around the site's technical limits or blocks; (c) republish, mirror, frame or redistribute the site or a substantial part of it; or (d) use material from the site to build, update or supply another directory, database, list, app, product or service, or to train or improve any artificial intelligence or machine-learning model.</p>
+<p>Search engines and other crawlers that identify themselves truthfully and follow the site's <a href="/robots.txt">robots.txt</a> file may index its public pages so people can find them. To ask for permission or a data license, email <a href="mailto:{m}">{m}</a>.</p>
+<p>Breaking this section ends your permission to use the site. We may block access and seek every remedy available under the law, including court orders, damages, compensation for our losses (including lost revenue), and recovery of our costs and attorneys' fees where the law allows. We monitor for copied and cloned versions of the site, and our pages and data contain tracers that let us identify copied content. Public records themselves remain available from the government sources we cite, and this section doesn't limit anyone's right to get them there.</p>
+<h2>Links to other sites</h2>
+<p>We link to government sites and company sites for your convenience. We don't control those sites and aren't responsible for their content, policies or practices.</p>
+<h2>No warranties</h2>
+<p>The site is provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, completeness, fitness for a particular purpose and non-infringement.</p>
+<h2>Limitation of liability</h2>
+<p>To the fullest extent the law allows, {LEGAL_ORG} and its members, managers and contractors aren't liable for any indirect, incidental, special or consequential damages, or for any loss, damage or dispute arising from a purchase, a policy, a claim, a move, a listed company's actions, or your use of the site. Our total liability for any claim relating to the site is limited to $100.</p>
+<h2>Indemnity</h2>
+<p>You agree to hold {LEGAL_ORG} harmless from claims arising from your misuse of the site or your breach of these terms.</p>
+<h2>Copyright concerns</h2>
+<p>The site's design, text and graphics are &copy; {TODAY.year} {LEGAL_ORG}. If you believe something on the site infringes your rights, email <a href="mailto:{m}">{m}</a> with the page address and details and we'll review it promptly and remove it if appropriate.</p>
+<h2>Governing law</h2>
+<p>These terms are governed by the laws of the State of Colorado, without regard to its conflict-of-law rules. Any dispute will be handled in the state or federal courts located in Colorado.</p>
+<h2>Changes and contact</h2>
+<p>We may update these terms; the date above shows the latest version, and continued use means you accept the update. Questions: <a href="mailto:{m}">{m}</a>. Mail: {LEGAL_ORG}, {LEGAL_ADDR}.</p>"""
+        self.page("/terms/", "Terms of use", f"Terms of use for {b}, published by {LEGAL_ORG}.", terms, crumbs=())
+        privacy = f"""<h1>Privacy policy</h1>
+<p>Last updated {upd}.</p>
+<p>{b} is published by {LEGAL_ORG}. This policy explains what we collect and how we use it.</p>
+<h2>What we collect</h2>
+<p>You can browse {b} without an account and without giving us any personal information. The site has no sign-up forms and no quote forms.</p>
+<p>Our web host keeps standard server logs (such as IP address, browser and pages requested) for security and troubleshooting. To count visits we use our own cookie-free counter: it records the page, the site you came from, your device type and browser family, and a daily anonymous code that can't be traced back to you. It stores no IP address and sets no cookies. When you click a link to another site, the counter records which link was clicked, again with no IP address and no cookie.</p>
+<h2>Affiliate links</h2>
+<p>If you click an affiliate link, you leave {b}. The company you visit, or the affiliate network that tracks the link, may set cookies and collect information under its own privacy policy. We receive only totals of clicks and sales from those networks, not your personal details.</p>
+<h2>How we use and share it</h2>
+<p>We use the counts to understand which pages are useful and to run the site. We don't sell, rent or trade personal information, and we don't share it with advertisers.</p>
+<h2>Email</h2>
+<p>If you email us, we keep your message and address so we can reply, for up to 24 months. To see, correct or delete what you sent, email <a href="mailto:{m}">{m}</a> and we'll respond within 30 days, whatever state you live in.</p>
+<h2>Security</h2>
+<p>The site uses HTTPS, and counter data is stored outside the public website. No method of storage or transmission is completely secure.</p>
+<h2>Children</h2>
+<p>The site isn't directed to children under 13, and we don't knowingly collect their information.</p>
+<h2>Changes and contact</h2>
+<p>We'll post any changes here with a new date. Questions: <a href="mailto:{m}">{m}</a>. Mail: {LEGAL_ORG}, {LEGAL_ADDR}.</p>"""
+        self.page("/privacy/", "Privacy policy", f"Privacy policy for {b}: no accounts, no tracking cookies, a cookie-free visit counter.", privacy)
+        disclosure = f"""<h1>How we make money</h1>
+<p>Last updated {upd}.</p>
+<p>{b} is free to use. It is paid for by affiliate links.</p>
+<h2>What an affiliate link is</h2>
+<p>Some links to companies are affiliate links. If you click one and then buy, book or ask for a quote, that company or its affiliate network may pay us a fee. It costs you nothing extra.</p>
+<h2>How you can tell</h2>
+<p>Any page that has an affiliate link says so in a notice at the top of the page.</p>
+<h2>What payment does not do</h2>
+<p>Payment never changes a fact, a figure or the order of a table. Facts come from public records, and every fact shows its source. Companies can't pay to be listed, to be removed, or to have a fact changed. If a record is wrong, email <a href="mailto:{m}">{m}</a> with the official source and we'll correct it.</p>
+<h2>What we are not</h2>
+<p>{c['what']}</p>"""
+        self.page("/disclosure/", "How we make money", f"How {b} is paid for: affiliate links, clearly marked, that never change the facts shown.", disclosure)
+
+    def sources_page(self):
+        rows = ""
+        for k, s in self.sources.items():
+            if self.key not in s.get("sites", []):
+                continue
+            verdict = "Used" if s["verdict"] == "cleared" else "Not used"
+            rows += f'<tr><th scope="row">{esc(s["name"])}</th><td>{verdict}</td><td>{esc(s["note"])}<div class="src">Terms checked {esc(s["checked"])}</div></td></tr>'
+        body = f"""<h1>Our sources and how we check them</h1>
+<p class="lede">Every fact on {esc(self.c['brand'])} names its source. Before a source is used, we read its terms of use. If the terms don't allow it, we don't use that source.</p>
+<h2>The rules we follow</h2>
+<ul><li>Public records and official publications only.</li><li>Facts are written up in our own words. We don't copy text, reviews, ratings, logos or images.</li><li>Figures are shown exactly as the source gives them. We don't round.</li><li>Each fact shows the date we checked it.</li><li>If a source's terms forbid reuse, we leave it out, even when that means a page has less on it.</li></ul>
+<h2>Source list</h2>
+<table><tr><th>Source</th><th>Status</th><th>What its terms allow</th></tr>{rows}</table>
+<h2>Corrections</h2>
+<p>If something is wrong or out of date, email <a href="mailto:{self.c['contact']}">{self.c['contact']}</a> with a link to the official record. We correct errors promptly.</p>"""
+        self.page("/sources/", "Our sources and how we check them", f"Where {self.c['brand']}'s facts come from, and the terms-of-use check each source must pass first.", body)
+
+    def finish(self):
+        (self.dist / "assets").mkdir(parents=True, exist_ok=True)
+        (self.dist / "assets/site.css").write_text(CSS)
+        (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{self.c["accent"]}"/><path d="M8 22V10h6a4 4 0 010 8h-3v4z" fill="#fff"/></svg>')
+        (self.dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
+        (self.dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {self.url}/sitemap.xml\n")
+        # lastmod: keep the old date when the content hash is unchanged
+        lm_file = self.dist / "lastmod.json"
+        old = json.loads(lm_file.read_text()) if lm_file.exists() else {}
+        lm = {p: {"h": h, "d": old[p]["d"] if old.get(p, {}).get("h") == h else TODAY.isoformat()} for p, h in sorted(self.lastmod.items())}
+        lm_file.write_text(json.dumps(lm, indent=0))
+        urls = "".join(f"<url><loc>{self.url}{p}</loc><lastmod>{v['d']}</lastmod></url>\n" for p, v in lm.items())
+        (self.dist / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+        api = self.dist / "api"; api.mkdir(exist_ok=True)
+        for f in (ROOT / "src/api").glob("*.php"):
+            shutil.copy(f, api / f.name)
+
+    def build(self):
+        if self.dist.exists():
+            keep = (self.dist / "lastmod.json").read_text() if (self.dist / "lastmod.json").exists() else None
+            shutil.rmtree(self.dist); self.dist.mkdir()
+            if keep: (self.dist / "lastmod.json").write_text(keep)
+        pages = [json.loads(f.read_text()) for f in sorted((ROOT / f"data/{self.key}/pages").glob("*.json"))]
+        import sitehome
+        all_nav = list(self.c["nav"])
+        # pass 1 finds which pages clear the gate, so the menu only links to sections that exist
+        built = [p for p in pages if self.content_page(p)]
+        hubs = {p["hub"] for p in built}
+        self.c["nav"] = [(h, t) for h, t in all_nav if h in hubs or h == "/sources/"]
+        self.lastmod, self.skipped = {}, []
+        for f in self.dist.rglob("index.html"): f.unlink()
+        built = [p for p in pages if self.content_page(p)]
+        sitehome.build(self, built)
+        self.legal(); self.sources_page(); self.finish()
+        self.c["nav"] = all_nav
+        print(f"{self.c['domain']}: {len(self.lastmod)} pages built, {len(self.skipped)} held back as too thin")
+        for path, w, n in self.skipped:
+            print(f"   held back {path}: {w} words, {n} facts (needs {MIN_WORDS} words and {MIN_FACTS} facts)")
+
+
+if __name__ == "__main__":
+    for k in SITES:
+        Site(k).build()
