@@ -60,7 +60,9 @@ def build(site, built):
             continue
         extra = compare(ps) if hub == "/states/" and site.key in ("pet", "cat") else ""
         site.page(hub, title, desc, f'<h1>{esc(title)}</h1>\n<p class="lede">{esc(desc)}</p>\n{extra}{cards(ps)}', crumbs=())
-        sections += f'<h2><a href="{hub}">{esc(name)}</a></h2>\n{cards(ps[:6])}\n'
+        top6 = sorted(ps, key=lambda p: -p.get("n", 0))[:6] if site.key == "move" else ps[:6]
+        more = f'<p><a href="{hub}">See all {len(ps):,}</a></p>' if len(ps) > 6 else ""
+        sections += f'<h2><a href="{hub}">{esc(name)}</a></h2>\n{cards(top6)}\n{more}\n'
     top = f"""<h1>{esc(c['tagline'])}</h1>
 <p class="lede">{c['what']}</p>"""
     st = getattr(site, "stats", None)

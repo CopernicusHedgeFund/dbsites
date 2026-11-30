@@ -250,7 +250,7 @@ def pages(site):
                   "Nothing in this table is a review or a recommendation, and no mover can pay to appear here or to move up the list.</p>" + oth)
             cart = art.tiles([("box", f"{k:,}", f"movers based in {c}"), ("road", f"{ci:,}", "registered for interstate moves"), ("truck", f"{tpu:,}", "trucks and tractors reported"), ("driver", f"{tdr:,}", "drivers reported")])
             cchart = f'<h3>Trucks reported by each {esc(c)} mover</h3>' + art.bars([(x["name"], x["pu"], False) for x in v[:10]], "trucks reported")
-            states.append({"path": cpath(c), "hub": "/cities/", "abbr": st, "art": cart, "h1": f"Moving companies in {c}, {st}: federal records",
+            states.append({"path": cpath(c), "hub": "/cities/", "abbr": st, "n": k, "art": cart, "h1": f"Moving companies in {c}, {st}: federal records",
                            "title": next((t for t in (f"Moving Companies in {c}, {st}: {k:,} Federal Records", f"Movers in {c}, {st}: {k:,} Federal Records") if len(t) <= 60), short_title(f"Movers in {c}, {st}", "")),
                            "desc": f"{k:,} moving companies based in {c}, {sname} with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public records.",
                            "lede": f"Federal registration records for the {k:,} moving companies based in {esc(c)}, {sname}, with the USDOT number, trucks, drivers and safety rating each one has on file.",
@@ -266,7 +266,7 @@ def pages(site):
         if big:
             city_links = "<h3>" + sname + " cities</h3><p>" + ", ".join(f'<a href="{cpath(c)}">{esc(c)}</a> ({len(v):,})' for c, v in sorted(big.items(), key=lambda kv: (-len(kv[1]), kv[0]))) + ".</p>"
             body2 += city_links
-        states.append({"path": spath, "hub": "/states/", "abbr": st, "art": sart, "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
+        states.append({"path": spath, "hub": "/states/", "abbr": st, "n": len(lst2), "art": sart, "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
                        "desc": f"{len(lst2):,} {sname} moving companies with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public federal records.",
                        "lede": f"Federal registration records for {len(lst2):,} moving companies based in {sname}, with the trucks, drivers and safety rating each one has on file.",
                        "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state")], "facts_h2": f"{sname} at a glance", "facts": sfacts,
