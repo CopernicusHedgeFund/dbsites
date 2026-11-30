@@ -1,78 +1,100 @@
 {
-  "sec_edgar": {
-    "name": "U.S. Securities and Exchange Commission (EDGAR)",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "cleared",
-    "checked": "November 30, 2026",
-    "terms_url": "https://www.sec.gov/about/privacy-information",
-    "note": "The SEC states that information on its website is public information and may be copied or further distributed, and asks to be cited as the source. Automated crawling is not permitted, so filings are read one at a time."
-  },
-  "lemonade_site": {
-    "name": "lemonade.com",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "blocked",
-    "checked": "November 30, 2026",
-    "terms_url": "https://www.lemonade.com/terms-of-service",
-    "note": "Its terms of service (last updated June 24, 2026) do not allow using or republishing information taken from the site."
-  },
-  "trupanion_site": {
-    "name": "trupanion.com",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "blocked",
-    "checked": "November 30, 2026",
-    "terms_url": "https://trupanion.com/site/terms-of-use",
-    "note": "The U.S. terms page could not be read on the date checked, so the site is not used."
-  },
-  "serff_sfa": {
-    "name": "SERFF Filing Access (NAIC)",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "blocked",
-    "checked": "November 30, 2026",
-    "terms_url": "https://filingaccess.serff.com/sfa/userAgreement.xhtml",
-    "note": "Access requires accepting a user agreement that bars automated download. Not used."
-  },
-  "fmcsa_open_data": {
-    "name": "Federal Motor Carrier Safety Administration (FMCSA) Open Data",
-    "sites": [
-      "move"
-    ],
-    "verdict": "cleared",
-    "checked": "November 30, 2026",
-    "terms_url": "https://www.fmcsa.dot.gov/registration/fmcsa-data-dissemination-program",
-    "note": "FMCSA publishes these datasets through its Open Data Program at no charge to the public, with rights marked public. The page sets no license or reuse limits. FMCSA notes the files are daily snapshots, not real-time, and may differ from its other systems."
-  },
-  "ca_leginfo": {
-    "name": "California Legislative Information (official state code)",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "cleared",
-    "checked": "November 30, 2026",
-    "terms_url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
-    "note": "The California Legislature's official site for the text of state law. The code page showed no terms of use limiting reuse, and the text of a statute is law, which is not subject to copyright. Pages are read one at a time by hand; nothing is collected automatically."
-  },
-  "fl_statutes": {
-    "name": "Online Sunshine, the Florida Legislature's official statutes site",
-    "sites": [
-      "pet",
-      "cat"
-    ],
-    "verdict": "cleared",
-    "checked": "November 30, 2026",
-    "terms_url": "https://www.leg.state.fl.us/statutes/",
-    "note": "The Florida Legislature's official site for the Florida Statutes. The page carries a copyright notice for the site but no terms of use limiting reuse, and the text of a statute is law, which is not subject to copyright. We summarise the law in our own words and read pages one at a time by hand."
-  }
+ "sec_edgar": {
+  "name": "U.S. Securities and Exchange Commission (EDGAR)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://www.sec.gov/about/privacy-information",
+  "note": "The SEC states that information on its website is public information and may be copied or further distributed, and asks to be cited as the source. Automated crawling is not permitted, so filings are read one at a time."
+ },
+ "lemonade_site": {
+  "name": "lemonade.com",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "blocked",
+  "checked": "November 30, 2026",
+  "terms_url": "https://www.lemonade.com/terms-of-service",
+  "note": "Its terms of service (last updated June 24, 2026) do not allow using or republishing information taken from the site."
+ },
+ "trupanion_site": {
+  "name": "trupanion.com",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "blocked",
+  "checked": "November 30, 2026",
+  "terms_url": "https://trupanion.com/site/terms-of-use",
+  "note": "The U.S. terms page could not be read on the date checked, so the site is not used."
+ },
+ "serff_sfa": {
+  "name": "SERFF Filing Access (NAIC)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "blocked",
+  "checked": "November 30, 2026",
+  "terms_url": "https://filingaccess.serff.com/sfa/userAgreement.xhtml",
+  "note": "Access requires accepting a user agreement that bars automated download. Not used."
+ },
+ "fmcsa_open_data": {
+  "name": "Federal Motor Carrier Safety Administration (FMCSA) Open Data",
+  "sites": [
+   "move"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://www.fmcsa.dot.gov/registration/fmcsa-data-dissemination-program",
+  "note": "FMCSA publishes these datasets through its Open Data Program at no charge to the public, with rights marked public. The page sets no license or reuse limits. FMCSA notes the files are daily snapshots, not real-time, and may differ from its other systems."
+ },
+ "ca_leginfo": {
+  "name": "California Legislative Information (official state code)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+  "note": "The California Legislature's official site for the text of state law. The code page showed no terms of use limiting reuse, and the text of a statute is law, which is not subject to copyright. Pages are read one at a time by hand; nothing is collected automatically."
+ },
+ "fl_statutes": {
+  "name": "Online Sunshine, the Florida Legislature's official statutes site",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://www.leg.state.fl.us/statutes/",
+  "note": "The Florida Legislature's official site for the Florida Statutes. The page carries a copyright notice for the site but no terms of use limiting reuse, and the text of a statute is law, which is not subject to copyright. We summarise the law in our own words and read pages one at a time by hand."
+ },
+ "wa_rcw": {
+  "name": "Washington State Legislature, Revised Code of Washington (official)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://lawfilesext.leg.wa.gov/law/RCWPDF/RCW%20%2048%20%20TITLE/RCW%20%2048%20.205%20%20CHAPTER/RCW%20%2048%20.205%20%20COMBINEDCHAPTER.pdf",
+  "note": "The Washington State Legislature's official published text of chapter 48.205 RCW. The documents carry a certification date and no copyright notice or limit on reuse, and the text of a statute is law, which is not subject to copyright. We summarise the law in our own words and read documents one at a time by hand."
+ },
+ "de_code": {
+  "name": "Delaware Code Online (Delaware General Assembly, official)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "November 30, 2026",
+  "terms_url": "https://delcode.delaware.gov/title18/c088/index.html",
+  "note": "The Delaware General Assembly's official online code. The chapter page showed no terms of use or copyright notice limiting reuse, and the text of a statute is law, which is not subject to copyright. We summarise the law in our own words and read pages one at a time by hand."
+ }
 }

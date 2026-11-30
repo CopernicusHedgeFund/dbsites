@@ -42,3 +42,9 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
   add a cron line like the shelter one copying dist_move/. to public_html/movingcompanylookup.com/, check HTTPS, set a mail forwarder
   for hello@movingcompanylookup.com, then Search Console + Bing.
 - GoDaddy's "Add Website" page: the Continue button sits under the "Contact Us" chat bubble; click the top edge of the button.
+
+## Nov 30, 2026 (afternoon)
+- movingcompanylookup.com LIVE. Repo is public; cPanel Git clone at /home/pwycuxm0hcts/repositories/dbsites; cron at :07 hourly copies dist_move. hello@ forwards to Ward. .htaccess does www/http redirects. Daily IndexNow workflow (tools/indexnow.py; add a site to LIVE only after launch).
+- Graphics: art.py (original SVG, tiles, badges, bars). Numbers in graphics = the exact table figures.
+- Pet state-law pages: NAIC chart (Summer 2026, research only, not cited) shows NO pet insurance act in Texas, New York, Colorado -> no pages. Acts exist in: CA, FL (done), WA, DE (done), HI, LA, ME, MD, MS, MT, NE, NH, NJ (effective 1-1-2027), OH, PA, RI, VT. Do these next; read the official code twice per state; add each official site to sources.json after checking for reuse limits. tools/mk_pet_state.py holds WA and DE.
+- Search Console: property https://movingcompanylookup.com/ added, verification file in static/move/. Verify + submit sitemap, then Bing Webmaster.
