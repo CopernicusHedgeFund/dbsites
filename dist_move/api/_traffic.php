@@ -32,29 +32,38 @@ function db_traffic_summary(): array {
             }
         }
         // outbound clicks (k = affiliate key when the link is a paid link)
-        $clicks = []; $chosts = []; $ckeys = [];
+        $clicks = []; $chosts = []; $ckeys = []; $cpages = []; $lkeys = []; $lpages = [];
         foreach (glob(db_private() . "/clicks/$key/*.log") ?: [] as $f) {
             $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
             foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
                 $x = explode("\t", $line); if (count($x) < 4) continue;
                 $clicks[$d]['all'] = ($clicks[$d]['all'] ?? 0) + 1; $chosts[$x[3]] = ($chosts[$x[3]] ?? 0) + 1;
-                if (($x[4] ?? '') !== '') { $clicks[$d]['paid'] = ($clicks[$d]['paid'] ?? 0) + 1; $ckeys[$x[4]] = ($ckeys[$x[4]] ?? 0) + 1; }
+                if (($x[4] ?? '') !== '') { $clicks[$d]['paid'] = ($clicks[$d]['paid'] ?? 0) + 1; $ckeys[$x[4]] = ($ckeys[$x[4]] ?? 0) + 1; $cpages[$x[2]] = ($cpages[$x[2]] ?? 0) + 1; }
             }
         }
+        // income-form submissions (counts only)
+        foreach (glob(db_private() . "/leads/$key/*.log") ?: [] as $f) {
+            $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
+            foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+                $x = explode("\t", $line); if (count($x) < 4) continue;
+                $clicks[$d]['forms'] = ($clicks[$d]['forms'] ?? 0) + 1; $lkeys[$x[3]] = ($lkeys[$x[3]] ?? 0) + 1; $lpages[$x[2]] = ($lpages[$x[2]] ?? 0) + 1;
+            }
+        }
+        foreach ($clicks as $d => $_) if (!isset($days[$d])) $days[$d] = [];
         ksort($days); ksort($src); ksort($clicks); $daily = []; $tv = $tu = $tpv = $tpu = 0;
         foreach ($days as $d => $x) {
             $u = count($x['u'] ?? []); $pu = count($x['pu'] ?? []);
             $tv += $x['v'] ?? 0; $tu += $u; $tpv += $x['pv'] ?? 0; $tpu += $pu;
             $daily[] = ['date' => $d, 'views' => $x['v'] ?? 0, 'visitors' => $u, 'search_visits' => $x['s'] ?? 0,
                 'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0,
-                'clicks_out' => $clicks[$d]['all'] ?? 0, 'clicks_paid' => $clicks[$d]['paid'] ?? 0];
+                'clicks_out' => $clicks[$d]['all'] ?? 0, 'clicks_paid' => $clicks[$d]['paid'] ?? 0, 'forms' => $clicks[$d]['forms'] ?? 0];
         }
-        arsort($pages); arsort($refs); arsort($others); arsort($chosts); arsort($ckeys); $tot = [];
+        arsort($pages); arsort($refs); arsort($others); arsort($chosts); arsort($ckeys); arsort($cpages); arsort($lkeys); arsort($lpages); $tot = [];
         foreach ($src as $x) foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v;
         arsort($tot);
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true),
             'people_sources' => ['since_launch' => $tot, 'daily' => $src, 'other_sites' => array_slice($others, 0, 20, true)],
-            'clicks' => ['by_day' => $clicks, 'top_hosts' => array_slice($chosts, 0, 15, true), 'paid_by_partner' => $ckeys]];
+            'clicks' => ['by_day' => $clicks, 'top_hosts' => array_slice($chosts, 0, 15, true), 'paid_by_partner' => $ckeys, 'paid_by_page' => array_slice($cpages, 0, 15, true), 'forms_by_partner' => $lkeys, 'forms_by_page' => array_slice($lpages, 0, 15, true)]];
     }
     return $out;
 }

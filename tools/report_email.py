@@ -61,7 +61,7 @@ def card(num, label, color):
     return f"<td style='padding:6px'><div style='background:{color};color:#fff;border-radius:14px;padding:14px 10px;text-align:center'><div style='font-size:26px;font-weight:800'>{num:,}</div><div style='font-size:12px'>{label}</div></div></td>"
 
 combined, sections, text, notlive = {}, "", [], []
-TOT = {"pu15": 0, "pu": 0, "v15": 0, "v": 0, "u15": 0, "u": 0, "pv15": 0, "pv": 0, "out15": 0, "out": 0, "paid15": 0, "paid": 0, "s15": 0}
+TOT = {"pu15": 0, "pu": 0, "v15": 0, "v": 0, "u15": 0, "u": 0, "pv15": 0, "pv": 0, "out15": 0, "out": 0, "paid15": 0, "paid": 0, "forms15": 0, "forms": 0, "s15": 0}
 best = None
 for host, nice, dist, emoji in ALL:
     n_pages = pages_built(dist)
@@ -70,11 +70,11 @@ for host, nice, dist, emoji in ALL:
     s = d["sites"].get(host, {}); days = {}
     for x in s.get("daily", []):
         days[x["date"]] = {"views": x["views"], "visitors": x["visitors"], "pv": x["people_views"], "pu": x["people_visitors"],
-                           "out": x.get("clicks_out", 0), "paid": x.get("clicks_paid", 0), "ps": x.get("people_search_visits", 0)}
+                           "out": x.get("clicks_out", 0), "paid": x.get("clicks_paid", 0), "forms": x.get("forms", 0), "ps": x.get("people_search_visits", 0)}
         c = combined.setdefault(x["date"], {"views": 0, "visitors": 0, "pv": 0, "pu": 0})
         for k in c: c[k] += days[x["date"]][k]
     def S(k, per=False): return sum(v[k] for x, v in days.items() if not per or in_period(x))
-    for a, k in (("pu", "pu"), ("v", "views"), ("u", "visitors"), ("pv", "pv"), ("out", "out"), ("paid", "paid")):
+    for a, k in (("pu", "pu"), ("v", "views"), ("u", "visitors"), ("pv", "pv"), ("out", "out"), ("paid", "paid"), ("forms", "forms")):
         TOT[a] += S(k); TOT[a + "15"] += S(k, True)
     TOT["s15"] += S("ps", True)
     for x, v in days.items():
@@ -112,14 +112,37 @@ for host, nice, dist, emoji in ALL:
                f"<tr style='color:#666'><td style='padding:4px 10px'>Source (real visitors)</td><td style='padding:4px 10px'>Last 15 days</td><td style='padding:4px 10px'>Since launch</td></tr>{rows}</table>")
     top = list((s.get("top_pages_7d") or {}).items())[:8]
     top_html = "".join(f"<li>{p} <span style='color:#888'>({c:,})</span></li>" for p, c in top) or "<li>No page views in the last 7 days yet.</li>"
-    ck = s.get("clicks", {}); partners = ", ".join(f"{k} {v:,}" for k, v in (ck.get("paid_by_partner") or {}).items()) or "no paid links on the site yet"
+    # ---- money watch: clicks on income links, income-form submits, and all clicks out
+    ck = s.get("clicks", {}); money = ""
+    if dates:
+        fig, ax = plt.subplots(figsize=(8, 2.8)); x = range(len(dates)); w = .27
+        ax.bar([i - w for i in x], [days[k]["paid"] for k in dates], w, color=GREEN, label="Income-link clicks")
+        ax.bar([i for i in x], [days[k]["forms"] for k in dates], w, color=PINK, label="Income forms sent")
+        ax.bar([i + w for i in x], [days[k]["out"] for k in dates], w, color=GRAY, label="All clicks out")
+        ax.set_title(f"{nice}: money watch, by day"); n = len(dates); step = max(1, n // 10)
+        ax.set_xticks(range(0, n, step)); ax.set_xticklabels([dt.date.fromisoformat(k).strftime("%b %-d") for k in dates][::step])
+        ax.yaxis.set_major_locator(MaxNLocator(integer=True)); ax.grid(axis="y", alpha=.25); ax.legend(frameon=False, loc="upper left", fontsize=9)
+        money = f'<img src="{save(fig, f"{dist}_money.png")}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0">'
+    def lst(m, empty):
+        return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list((m or {}).items())[:8]) or f"<li>{empty}</li>"
+    pv15, pvT = S("pv", True), S("pv")
+    rate15 = f"{S('paid', True) / pv15 * 100:.2f}" if pv15 else "0.00"; rateT = f"{S('paid') / pvT * 100:.2f}" if pvT else "0.00"
+    has_income = bool(ck.get("paid_by_partner") or ck.get("forms_by_partner"))
+    money_html = f"""<h3 style="color:{GREEN};margin:20px 0 4px">💰 Money watch</h3>
+<p style="font-size:15px">Last 15 days: <b>{S('paid', True):,}</b> clicks on income links and <b>{S('forms', True):,}</b> income forms sent. Since launch: <b>{S('paid'):,}</b> clicks and <b>{S('forms'):,}</b> forms.
+That is {rate15} income-link clicks per 100 real page views in the last 15 days ({rateT} since launch). All clicks out to other sites: {S('out', True):,} in 15 days, {S('out'):,} since launch.</p>
+{'' if has_income else '<p style="font-size:14px;color:#666">No income links or forms are on this site yet, so these are 0 for now. The moment one goes on, its clicks land here, split by partner and by page.</p>'}
+{money}
+<table width="100%" style="border-collapse:collapse;font-size:14px"><tr valign="top">
+<td width="50%" style="padding-right:8px"><b>Income-link clicks by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('paid_by_partner'), 'none yet')}</ul><b>Forms sent by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('forms_by_partner'), 'none yet')}</ul></td>
+<td width="50%"><b>Pages earning the most income clicks</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('paid_by_page'), 'none yet')}</ul><b>Where other clicks out go</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('top_hosts'), 'none yet')}</ul></td></tr></table>"""
     sections += f"""<h2 style="color:{BLUE};margin:26px 0 6px">{emoji} {nice}</h2>
 <p style="font-size:15px">{n_pages:,} pages live. Last 15 days: <b>{S('pu', True):,}</b> real visitors and <b>{S('pv', True):,}</b> real page views (with bots: {S('visitors', True):,} visitors, {S('views', True):,} page views).
 Since launch: <b>{S('pu'):,}</b> real visitors and <b>{S('pv'):,}</b> real page views (with bots: {S('visitors'):,} and {S('views'):,}).</p>
 {img or '<p style="font-size:15px;color:#666">No visits recorded yet.</p>'}{src}
-<p style="font-size:15px"><b>Money side:</b> {S('out', True):,} clicks out to other sites in the last 15 days ({S('out'):,} since launch). Paid-link clicks: {S('paid', True):,} in the last 15 days, {S('paid'):,} since launch ({partners}).</p>
+{money_html}
 <p style="font-size:15px;margin-bottom:2px"><b>Most-viewed pages, last 7 days (incl. bots):</b></p><ul style="font-size:14px;line-height:1.5;margin-top:4px">{top_html}</ul>"""
-    text.append(f"{nice}: {S('pu', True)} real visitors / {S('pv', True)} real page views in 15 days (with bots {S('visitors', True)} / {S('views', True)}); since launch {S('pu')} real visitors (with bots {S('visitors')}); clicks out {S('out', True)}, paid {S('paid', True)}; real visitors from Google {g15} and Bing {b15} in 15 days.")
+    text.append(f"{nice}: {S('pu', True)} real visitors / {S('pv', True)} real page views in 15 days (with bots {S('visitors', True)} / {S('views', True)}); since launch {S('pu')} real visitors (with bots {S('visitors')}); clicks out {S('out', True)}, income-link clicks {S('paid', True)}, income forms sent {S('forms', True)}; real visitors from Google {g15} and Bing {b15} in 15 days.")
 
 comb_html, _ = charts("all", "All live sites", combined) if len([1 for _, _, ds, _ in ALL if ds in LIVE]) > 1 else ("", [])
 cheer = []
@@ -127,7 +150,8 @@ if TOT["pu15"]: cheer.append(f"<b>{TOT['pu15']:,}</b> real people used your site
 else: cheer.append("No real visitors were recorded in the last 15 days. That is normal for brand-new sites: search engines take weeks to start sending people.")
 if best: cheer.append(f"Busiest day so far: <b>{dt.date.fromisoformat(best[0]).strftime('%B %-d')}</b> on {best[2]}, with <b>{best[1]:,}</b> real visitors.")
 cheer.append(f"<b>{sum(pages_built(ds) for _, _, ds, _ in ALL if ds in LIVE):,}</b> pages are live, every fact tied to a public record, and the data refreshes itself with your laptop off.")
-if not TOT["paid"]: cheer.append("No income yet: there are no paid links on the sites. This report will show paid-link clicks the day the first one goes on.")
+if not (TOT["paid"] or TOT["forms"]): cheer.append("No income yet: there are no income links or forms on the sites. The Money watch section will show their clicks the day the first one goes on.")
+else: cheer.append(f"Money watch: <b>{TOT['paid15']:,}</b> clicks on income links and <b>{TOT['forms15']:,}</b> income forms sent in the last 15 days ({TOT['paid']:,} and {TOT['forms']:,} since launch).")
 period_label = f"{(period_start + dt.timedelta(days=1)).strftime('%B %-d')} to {today.strftime('%B %-d, %Y')}"
 html = f"""<!DOCTYPE html><html><body style="margin:0;background:#eef5ff;font-family:Helvetica,Arial,sans-serif;color:#222">
 <div style="max-width:640px;margin:0 auto;background:#ffffff">
@@ -138,7 +162,7 @@ html = f"""<!DOCTYPE html><html><body style="margin:0;background:#eef5ff;font-fa
 <div style="padding:18px 20px">
 <table width="100%" style="border-collapse:collapse"><tr>{card(TOT['pu15'], "real visitors (15 days)", PURPLE)}{card(TOT['pv15'], "real page views (15 days)", ORANGE)}{card(TOT['pu'], "real visitors since launch", BLUE)}</tr>
 <tr>{card(TOT.get('g15', 0), "real visitors from Google (15 days)", "#4285f4")}{card(TOT.get('b15', 0), "real visitors from Bing (15 days)", "#008373")}{card(TOT['s15'], "real visits from all search (15 days)", GOLD)}</tr>
-<tr>{card(TOT['u15'], "visitors incl. bots (15 days)", GRAY)}{card(TOT['out15'], "clicks out (15 days)", GREEN)}{card(TOT['paid15'], "paid-link clicks (15 days)", PINK)}</tr></table>
+<tr>{card(TOT['u15'], "visitors incl. bots (15 days)", GRAY)}{card(TOT['paid15'], "income-link clicks (15 days)", GREEN)}{card(TOT['forms15'], "income forms sent (15 days)", PINK)}</tr></table>
 <h2 style="color:{BLUE};margin:22px 0 6px">🎉 The short version</h2>
 <ul style="font-size:15px;line-height:1.55;padding-left:20px">{''.join(f'<li>{c}</li>' for c in cheer)}</ul>
 {('<h2 style="color:' + BLUE + ';margin:26px 0 6px">📈 All live sites together</h2>' + comb_html) if comb_html else ''}

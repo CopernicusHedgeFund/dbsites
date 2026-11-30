@@ -23,6 +23,13 @@ $t = (new DateTime('now', $tz))->format('H:i:s');
 $vid = substr(hash('sha256', $day . '|' . db_secret() . '|' . ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . $ua), 0, 12);
 $os = preg_match('/Windows/', $ua) ? 'Windows' : (preg_match('/iPhone|iPad/', $ua) ? 'iOS' : (preg_match('/Android/', $ua) ? 'Android' : (preg_match('/Macintosh/', $ua) ? 'Mac' : (preg_match('/Linux|X11/', $ua) ? 'Linux' : 'other'))));
 $br = preg_match('/Edg\//', $ua) ? 'Edge' : (preg_match('/Firefox\//', $ua) ? 'Firefox' : (preg_match('/Chrome\//', $ua) ? 'Chrome' : (preg_match('/Safari\//', $ua) ? 'Safari' : 'other')));
+if (!empty($in['f'])) {   // an income form was submitted (f = the form's partner key). Only the fact of the submit is logged, never what was typed.
+    $k = substr(preg_replace('/[^a-z0-9_\-]/', '', strtolower((string)$in['f'])), 0, 40);
+    $dir = db_private() . "/leads/$site";
+    if (!is_dir($dir)) @mkdir($dir, 0700, true);
+    file_put_contents("$dir/$day.log", "$t\t$vid\t$path\t$k\n", FILE_APPEND | LOCK_EX);
+    http_response_code(204); exit;
+}
 if (!empty($in['o'])) {
     $host = substr(preg_replace('/[^a-z0-9.\-]/', '', strtolower((string)parse_url((string)$in['o'], PHP_URL_HOST))), 0, 80);
     $k = substr(preg_replace('/[^a-z0-9_\-]/', '', strtolower((string)($in['k'] ?? ''))), 0, 40);
