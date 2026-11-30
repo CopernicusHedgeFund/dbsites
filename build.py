@@ -55,7 +55,7 @@ SITES = {
         "domain": "movingcompanylookup.com", "brand": "Moving Company Lookup", "dist": "dist_move",
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
         "tagline": "Look up a moving company's public record", "home_title": "Moving Company Lookup: Check a Mover's Public Record",
-        "nav": [("/companies/", "Movers"), ("/states/", "By state"), ("/guides/", "Guides"), ("/sources/", "Our sources")],
+        "nav": [("/companies/", "Movers"), ("/states/", "By state"), ("/cities/", "By city"), ("/guides/", "Guides"), ("/sources/", "Our sources")],
         "what": ("We publish facts about moving companies compiled from public government records, such as U.S. Department of "
                  "Transportation registration, operating authority, insurance filings and safety records. We are not a moving "
                  "company or a moving broker. We don't arrange moves, give estimates or handle payments."),

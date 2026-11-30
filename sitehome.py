@@ -17,6 +17,7 @@ HUBS = {
     "move": {
         "/companies/": ("Moving companies", "Moving company records", "Public registration, authority, insurance and safety records for moving companies."),
         "/states/": ("Movers by state", "Moving companies by state: federal records", "Moving companies in each state that hold active federal operating authority, with the trucks, drivers and safety rating each has on file."),
+        "/cities/": ("Movers by city", "Moving companies by city: federal records", "Moving companies in each city that hold active federal operating authority, with the USDOT number, trucks, drivers and safety rating each has on file."),
         "/guides/": ("Moving guides", "Guides to checking a moving company", "How to check a mover's registration, insurance and complaint record before you hire."),
     },
 }

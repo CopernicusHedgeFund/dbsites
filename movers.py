@@ -222,6 +222,50 @@ def pages(site):
                           ("truck", f'{sum(x["pu"] for x in lst2):,}', "trucks and tractors reported"), ("driver", f'{sum(x["dr"] for x in lst2):,}', "drivers reported")])
         chart = (f'<h3>The {min(10, len(lst2)):,} {sname} movers reporting the most trucks</h3>' + art.bars([(x["name"], x["pu"], False) for x in lst2[:10]], "trucks reported")) if len(lst2) >= 3 else ""
         tot["movers"] += len(lst2); tot["states"] += 1; tot["pu"] += sum(x["pu"] for x in lst2); tot["dr"] += sum(x["dr"] for x in lst2)
+        # ---- city pages (cities with 3 or more listed movers) ----
+        bycity = {}
+        for x in lst2:
+            bycity.setdefault(x["city"], []).append(x)
+        big = {c: v for c, v in bycity.items() if len(v) >= 3}
+        cpath = lambda c: f"/cities/{slug(c)}-{st.lower()}/"
+        city_links = ""
+        for c, v in sorted(big.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+            k = len(v); ci = sum(1 for x in v if x["carrier_operation"] == "A"); cr = sum(1 for x in v if x["safety_rating"] in RATING)
+            cmed = statistics.median(x["pu"] for x in v); ctop = v[0]; tpu = sum(x["pu"] for x in v); tdr = sum(x["dr"] for x in v)
+            ctrs = "".join(f'<tr><td><a href="{x["path"]}">{esc(x["name"])}</a></td><td>{x["dot_number"]}</td><td>{x["pu"]:,}</td><td>{x["dr"]:,}</td><td>{OPER[x["carrier_operation"]][0].capitalize()}</td><td>{RATING.get(x["safety_rating"], "None")}</td></tr>' for x in v)
+            others = [o for o in sorted(big, key=lambda o: (-len(big[o]), o)) if o != c][:8]
+            oth = ("<p>Other " + sname + " cities with listed movers: " + ", ".join(f'<a href="{cpath(o)}">{esc(o)}</a> ({len(big[o]):,})' for o in others) + ".</p>") if others else ""
+            cf = [s_src(f"Movers based in {c} in this database", f"{k:,}"), s_src("Registered for interstate moves", f"{ci:,}"), s_src("With a federal safety rating on file", f"{cr:,}"),
+                  s_src("Trucks and tractors reported, all together", f"{tpu:,}"), s_src("Drivers reported, all together", f"{tdr:,}"),
+                  s_src("Middle value, trucks per mover", fmt(cmed)), s_src("Most trucks reported", f'{ctop["name"]}: {ctop["pu"]:,}')]
+            c1 = (f'<p>This page lists the {k:,} household goods movers whose federal registration gives {esc(c)}, {sname} as their place of business, and that hold active federal operating authority and report at least 5 trucks. '
+                  f'{ci:,} of the {k:,} are registered for interstate moves, which means they may carry household goods across state lines. {cr:,} have a federal safety rating on file. '
+                  f'Across {sname} as a whole, this database lists {len(lst2):,} movers, so {esc(c)} accounts for {k:,} of them.</p>'
+                  f'<p>Together the {esc(c)} movers listed here report {tpu:,} trucks and tractors and {tdr:,} drivers. The middle value is {fmt(cmed)} trucks per mover, against {fmt(med_pu)} for {sname} overall. '
+                  f'The largest by reported trucks is {esc(ctop["name"])}, with {ctop["pu"]:,}.</p>'
+                  "<p>The city shown is the one on the mover's federal registration. A mover based in a nearby town may also work here, and a mover listed here may serve a much wider area, so also look at the "
+                  f'<a href="{spath}">full {sname} list</a>.</p>')
+            c2 = ("<p>Pick a mover from the table and open its page to see its full federal record. Then ask the mover for its USDOT number yourself and check that it matches. The company named on your written estimate should be the same company, at the same address, as the one on the federal record.</p>"
+                  "<p>If you are moving to another state, choose a mover marked Interstate in the table, or get it in writing which carrier will haul your goods. A safety rating of None is the usual case and is not a warning: a rating exists only after an on-site federal review. "
+                  "Nothing in this table is a review or a recommendation, and no mover can pay to appear here or to move up the list.</p>" + oth)
+            cart = art.tiles([("box", f"{k:,}", f"movers based in {c}"), ("road", f"{ci:,}", "registered for interstate moves"), ("truck", f"{tpu:,}", "trucks and tractors reported"), ("driver", f"{tdr:,}", "drivers reported")])
+            cchart = f'<h3>Trucks reported by each {esc(c)} mover</h3>' + art.bars([(x["name"], x["pu"], False) for x in v[:10]], "trucks reported")
+            states.append({"path": cpath(c), "hub": "/cities/", "abbr": st, "art": cart, "h1": f"Moving companies in {c}, {st}: federal records",
+                           "title": next((t for t in (f"Moving Companies in {c}, {st}: {k:,} Federal Records", f"Movers in {c}, {st}: {k:,} Federal Records") if len(t) <= 60), short_title(f"Movers in {c}, {st}", "")),
+                           "desc": f"{k:,} moving companies based in {c}, {sname} with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public records.",
+                           "lede": f"Federal registration records for the {k:,} moving companies based in {esc(c)}, {sname}, with the USDOT number, trucks, drivers and safety rating each one has on file.",
+                           "checked": long(pulled), "checked_iso": pulled.isoformat(), "crumbs": [("/states/", "Movers by state"), (spath, sname)], "facts_h2": f"{c} movers at a glance", "facts": cf,
+                           "sections": [{"h2": f"What this {c} list covers", "html": c1}, {"h2": f"{c} movers and their federal records", "html": cchart + f'<table><tr><th>Mover</th><th>USDOT</th><th>Trucks</th><th>Drivers</th><th>Operation</th><th>Safety rating</th></tr>{ctrs}</table>'},
+                                        {"h2": f"How to check a mover in {c}", "html": c2}],
+                           "faqs": [(f"How many moving companies are based in {c}, {st}?", f"This database lists {k:,} with active federal operating authority and at least 5 trucks reported. {ci:,} of them are registered for interstate moves."),
+                                    (f"Which {c} mover reports the most trucks?", f'{ctop["name"]}, with {ctop["pu"]:,} trucks and tractors on its federal registration. That is a measure of size only.')]})
+            tot["cities"] = tot.get("cities", 0) + 1
+            for x in v:
+                if x.get("_p"):
+                    x["_p"]["sections"][-1]["html"] += f'<p>See all <a href="{cpath(c)}">{k:,} moving companies in {esc(c)}, {st}</a>.</p>'
+        if big:
+            city_links = "<h3>" + sname + " cities</h3><p>" + ", ".join(f'<a href="{cpath(c)}">{esc(c)}</a> ({len(v):,})' for c, v in sorted(big.items(), key=lambda kv: (-len(kv[1]), kv[0]))) + ".</p>"
+            body2 += city_links
         states.append({"path": spath, "hub": "/states/", "abbr": st, "art": sart, "h1": f"Moving companies in {sname}: federal records", "title": f"Moving Companies in {sname}: {len(lst2):,} Federal Records",
                        "desc": f"{len(lst2):,} {sname} moving companies with active federal operating authority: USDOT number, trucks, drivers and safety rating for each, from public federal records.",
                        "lede": f"Federal registration records for {len(lst2):,} moving companies based in {sname}, with the trucks, drivers and safety rating each one has on file.",
@@ -229,4 +273,9 @@ def pages(site):
                        "sections": [{"h2": f"What this list covers", "html": body1},
                                     {"h2": f"{sname} movers by size", "html": chart + f'<table><tr><th>Mover</th><th>City</th><th>Trucks</th><th>Drivers</th><th>Safety rating</th></tr>{trs}</table>'},
                                     {"h2": "How to use these records", "html": body2}]})
+    import collections
+    dup = collections.Counter(p["h1"] for p in movers)
+    for p in movers:
+        if dup[p["h1"]] > 1:
+            p["h1"] = p["h1"].replace(": federal mover record", f' (USDOT {p["path"].rstrip("/").split("-")[-1]}): federal mover record')
     return movers, states
