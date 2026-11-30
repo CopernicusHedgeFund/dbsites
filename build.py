@@ -228,17 +228,24 @@ class Site:
         self.page(p["path"], p["title"], p["desc"], body, crumbs=p.get("crumbs", ()), ld=ld, affiliate=bool(p.get("affiliate")))
         return True
 
+    # Partners we expect to apply to later. Every link is a plain, unpaid link today and carries data-k so clicks are counted per partner.
+    PET_PARTNERS = [("Embrace", "embrace", "https://www.embracepetinsurance.com/"), ("Healthy Paws", "healthypaws", "https://www.healthypawspetinsurance.com/"),
+                    ("Lemonade", "lemonade", "https://www.lemonade.com/pet"), ("Pets Best", "petsbest", "https://www.petsbest.com/"), ("Trupanion", "trupanion", "https://www.trupanion.com/")]
+    MOVE_PARTNERS = [("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
+
     def cta(self, p):
-        """Income-link slots. Every link carries data-k so clicks are counted. Keys ending in -unpaid are plain links we are not paid for yet."""
+        """Income-link slots. Keys ending in -unpaid are plain links we are not paid for yet; drop the suffix and set the page's affiliate flag when a partner is signed."""
+        btn = lambda name, key, url: f'<a class="btn" data-k="{key}-unpaid" href="{url}" rel="nofollow noopener" target="_blank">{esc(name)}</a> '
         if self.key in ("pet", "cat"):
             who = "your cat" if self.key == "cat" else "your pet"
-            return (f'<div class="cta"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. These are two of the large pet insurers; get more than one quote and compare the exclusions, not just the price.</p>'
-                    '<p><a class="btn" data-k="trupanion-unpaid" href="https://www.trupanion.com/" rel="nofollow noopener" target="_blank">Get a quote at Trupanion</a> '
-                    '<a class="btn" data-k="lemonade-unpaid" href="https://www.lemonade.com/pet" rel="nofollow noopener" target="_blank">Get a quote at Lemonade</a></p>'
-                    '<p class="src">We are not paid for these links and we do not recommend one insurer over another. If that changes, this box will say so.</p></div>')
-        if self.key == "move" and p["path"] != "/guides/how-to-get-moving-quotes/":
-            return ('<div class="cta"><h2>Getting quotes from movers?</h2><p>Get at least three written estimates, and check each mover\'s federal record before you sign.</p>'
-                    '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p></div>')
+            return (f'<div class="cta"><h2>Ready to get a quote for {who}?</h2><p>Go straight to the insurer. Here are five that sell online, in alphabetical order. Get more than one quote and compare the exclusions, not just the price.</p><p>'
+                    + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
+                    + '</p><p class="src">We are not paid for these links and we do not recommend one insurer over another. If that changes, this box will say so.</p></div>')
+        if self.key == "move":
+            guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<p><a class="btn" data-k="quotes-interest" href="/guides/how-to-get-moving-quotes/">How to get moving quotes safely</a></p>'
+            return ('<div class="cta"><h2>Getting quotes for your move?</h2><p>If you are hiring a mover, get at least three written estimates and check each mover\'s federal record before you sign.</p>' + guide
+                    + '<p>Thinking of moving it yourself instead? Two national options:</p><p>' + "".join(btn(n, k, u) for n, k, u in self.MOVE_PARTNERS)
+                    + '</p><p class="src">We are not paid for these links. If that changes, this box will say so.</p></div>')
         return ""
 
     # ---------- standard pages ----------

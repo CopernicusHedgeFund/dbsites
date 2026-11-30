@@ -133,7 +133,7 @@ for host, nice, dist, emoji in ALL:
     has_income = bool(D(ck.get("paid_by_partner")) or D(ck.get("forms_by_partner")))
     keys = list(D(ck.get("paid_by_partner"))) + list(D(ck.get("forms_by_partner")))
     all_test = bool(keys) and all(k.endswith("-unpaid") or k.endswith("-interest") for k in keys)
-    test_note = ('<p style="font-size:14px;color:#666">These are test links: nobody pays for them yet. Names ending in "-unpaid" are plain links to insurers, and "quotes-interest" counts people who clicked "How to get moving quotes". They show how many visitors want a quote, which is what a partner will ask about.</p>' if all_test else "")
+    test_note = ('<p style="font-size:14px;color:#666">These are test links: nobody pays for them yet. Names ending in "-unpaid" are plain links to companies we may apply to as partners, and "quotes-interest" counts people who clicked "How to get moving quotes". They show how many visitors want a quote, which is what a partner will ask about.</p>' if all_test else "")
     money_html = f"""<h3 style="color:{GREEN};margin:20px 0 4px">💰 Money watch</h3>
 <p style="font-size:15px">Last 15 days: <b>{S('paid', True):,}</b> clicks on income links and <b>{S('forms', True):,}</b> income forms sent. Since launch: <b>{S('paid'):,}</b> clicks and <b>{S('forms'):,}</b> forms.
 That is {rate15} income-link clicks per 100 real page views in the last 15 days ({rateT} since launch). All clicks out to other sites: {S('out', True):,} in 15 days, {S('out'):,} since launch.</p>
