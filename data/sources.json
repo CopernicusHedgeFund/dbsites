@@ -52,5 +52,16 @@
     "checked": "November 30, 2026",
     "terms_url": "https://www.fmcsa.dot.gov/registration/fmcsa-data-dissemination-program",
     "note": "FMCSA publishes these datasets through its Open Data Program at no charge to the public, with rights marked public. The page sets no license or reuse limits. FMCSA notes the files are daily snapshots, not real-time, and may differ from its other systems."
+  },
+  "ca_leginfo": {
+    "name": "California Legislative Information (official state code)",
+    "sites": [
+      "pet",
+      "cat"
+    ],
+    "verdict": "cleared",
+    "checked": "November 30, 2026",
+    "terms_url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+    "note": "The California Legislature's official site for the text of state law. The code page showed no terms of use limiting reuse, and the text of a statute is law, which is not subject to copyright. Pages are read one at a time by hand; nothing is collected automatically."
   }
 }
