@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KEY = "7f3c9a1e5b2d48c6a0e4f19d3b6c8a52"
-LIVE = {"dist_move": "movingcompanylookup.com", "dist_pet": "petinsurancedatabase.com"}          # add a site here only after it is launched
+LIVE = {"dist_move": "movingcompanylookup.com", "dist_pet": "petinsurancedatabase.com", "dist_cat": "petinsuranceforcats.com"}          # add a site here only after it is launched
 since = (date.today() - timedelta(days=2)).isoformat()
 bad = 0
 for dist, host in LIVE.items():

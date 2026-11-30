@@ -41,12 +41,12 @@ SITES = {
     "cat": {
         "domain": "petinsuranceforcats.com", "brand": "Pet Insurance for Cats", "dist": "dist_cat",
         "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
-        "tagline": "Cat insurance facts from public records", "home_title": "Pet Insurance for Cats: Facts From Public Records",
+        "tagline": "Insurance for your cat: what to know before you buy", "home_title": "Pet Insurance for Cats: What to Know Before You Buy",
         "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
-        "what": ("We publish facts about insurance for cats: what it covers, what it costs and who sells it, compiled from public "
-                 "records such as state insurance department records, state statutes and company filings with the U.S. Securities "
-                 "and Exchange Commission. We are not an insurance company, agent, broker or producer. We don't sell, solicit or "
-                 "negotiate insurance, give quotes, or recommend a policy for your cat."),
+        "what": ("We help cat owners shop for insurance with their eyes open. Whether insurance helps with a long-running illness "
+                 "depends on the rules for chronic and preexisting conditions, so that is where we start. We explain those rules in "
+                 "plain words and link each one to the law or the federal record it comes from. We are not an insurance company, "
+                 "agent, broker or producer. We don't sell, solicit or negotiate insurance, give quotes, or recommend a policy for your cat."),
         "advice": ("Nothing on the site is insurance, veterinary, legal or financial advice. Coverage, prices, waiting periods and "
                    "exclusions are set by each insurer's policy for your state and your cat. Read the policy and confirm with the "
                    "insurer before you buy."),

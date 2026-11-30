@@ -120,3 +120,16 @@ HERO_PET = f'''<svg viewBox="0 0 520 300" role="img" aria-label="Illustration of
 <g fill="#cfe8d6"><ellipse cx="52" cy="232" rx="7" ry="6"/><ellipse cx="44" cy="222" rx="3" ry="3.600"/><ellipse cx="52" cy="218" rx="3" ry="3.600"/><ellipse cx="60" cy="222" rx="3" ry="3.600"/>
 <ellipse cx="84" cy="200" rx="6" ry="5"/><ellipse cx="77" cy="192" rx="2.600" ry="3"/><ellipse cx="84" cy="188" rx="2.600" ry="3"/><ellipse cx="91" cy="192" rx="2.600" ry="3"/></g>
 </svg>'''
+
+
+def _cat_only():
+    a = HERO_PET.index('<g><path d="M420 262'); b = HERO_PET.index('<path d="M282 86')
+    cat = HERO_PET[a:b]
+    return (f'<svg viewBox="0 0 520 300" role="img" aria-label="Illustration of a cat sitting beside a ball of yarn">'
+            f'<circle cx="452" cy="56" r="30" fill="{YELLOW}"/><g fill="#fff"><ellipse cx="96" cy="50" rx="40" ry="14"/><ellipse cx="124" cy="40" rx="26" ry="14"/></g>'
+            f'<path d="M0 262h520v38H0z" fill="#e3d4ee"/><ellipse cx="262" cy="264" rx="90" ry="10" fill="#cdb6df"/>'
+            f'<g transform="translate(-110 0)">{cat}</g>'
+            f'<g><circle cx="410" cy="236" r="28" fill="{PINKC}"/><path d="M388 226c14-10 32-10 44 0M384 238c18-8 36-8 52 0M390 250c12-6 28-6 40 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M432 256c20 10 40 4 56 12" fill="none" stroke="{PINKC}" stroke-width="4" stroke-linecap="round"/></g>'
+            f'<path d="M150 100s-18-11-18-23c0-7 5-11 10-11 3 0 6 2 8 5 2-3 5-5 8-5 5 0 10 4 10 11 0 12-18 23-18 23z" fill="{PINKC}"/>'
+            f'<g transform="translate(96 190) scale(.8)"><path d="M0-34l26 10v18c0 18-12 30-26 36-14-6-26-18-26-36v-18z" fill="#7a3e9d"/><path d="M-12 0l9 9 16-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>')
+HERO_CAT = _cat_only()

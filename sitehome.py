@@ -10,7 +10,7 @@ HUBS = {
         "/vet-costs/": ("Veterinary costs", "What vet care costs", "What common veterinary procedures cost, from published public sources."),
     },
     "cat": {
-        "/questions/": ("Cat insurance questions", "Cat insurance questions answered from public records", "Plain answers to common questions about insurance for cats, with the public source for each fact."),
+        "/questions/": ("Before you insure your cat", "Cat insurance questions, answered plainly", "Plain answers to what cat owners ask before buying insurance, with the law or federal record behind each answer."),
         "/costs/": ("What cat insurance and cat care cost", "Cat insurance and vet costs", "What insurance for a cat costs and what common cat treatments cost, from published public sources."),
         "/companies/": ("Companies that insure cats", "Companies that insure cats: public-record profiles", "Public-record profiles of the companies that sell insurance for cats."),
     },
@@ -88,6 +88,10 @@ def build(site, built):
             ps = by_hub.get(hub)
             if ps:
                 sections += f'<h2><a href="{hub}">{esc(HUBS["pet"][hub][0])}</a></h2>\n{cards(ps if hub == "/states/" else ps[:6])}\n'
+    if site.key == "cat":
+        top = (f'<div class="hero" style="background:linear-gradient(135deg,#f1e6fa 0%,#fff4dc 100%)"><div><h1>{esc(c["tagline"])}</h1><p class="lede">Free, plain-English help for cat owners: chronic illness, older cats, waiting periods and your rights. No sales pitch.</p></div>{art.HERO_CAT}</div>'
+               + art.tiles([("heart", "Free", "no sign-up, no sales calls"), ("paw", "Cats only", "written for cat owners"), ("scale", "Insurer", "must prove a condition is preexisting"), ("clock", "30 days", "longest illness wait state laws allow")])
+               + f'<p>{c["what"]}</p>')
     home = f"""{top}
 {sections}
 <h2>How this site works</h2>
