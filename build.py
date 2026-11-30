@@ -28,7 +28,7 @@ SITES = {
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
         "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
         "nav": [("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
-        "actions": [("/get-insurance/", "Get insurance now")],
+        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet")],
         "what": ("We help pet owners shop for pet insurance with their eyes open: how long you can be made to wait for coverage, "
                  "how many days you have to change your mind, what counts as a preexisting condition, and what your state makes "
                  "insurers tell you. It is free and written in plain words, and every rule links to the law it comes from. We are "
@@ -44,7 +44,7 @@ SITES = {
         "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
         "tagline": "Insurance for your cat: what to know before you buy", "home_title": "Pet Insurance for Cats: What to Know Before You Buy",
         "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
-        "actions": [("/get-insurance/", "Get insurance now")],
+        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet")],
         "what": ("We help cat owners shop for insurance with their eyes open. Whether insurance helps with a long-running illness "
                  "depends on the rules for chronic and preexisting conditions, so that is where we start. We explain those rules in "
                  "plain words and link each one to the law or the federal record it comes from. We are not an insurance company, "
@@ -259,8 +259,18 @@ class Site:
                     f'<li>{art.ICON["clock"]}<b>1. The waiting period</b>How long before illness cover starts. <a href="{rights}/questions/pet-insurance-waiting-periods-by-state/">What states allow</a>.</li>'
                     f'<li>{art.ICON["scale"]}<b>2. What is excluded</b>Preexisting, hereditary and chronic conditions. <a href="{rights}/questions/pet-insurance-preexisting-conditions-law/">What counts as preexisting</a>.</li>'
                     f'<li>{art.ICON["calendar"]}<b>3. Your days to change your mind</b>You can send a new policy back for a refund. <a href="{rights}/questions/pet-insurance-free-look-period-by-state/">Days by state</a>.</li></ul>'
-                    '<div class="cta"><h2>Need a vet now, not a policy?</h2><p>Two services that see pets by video. They are not insurance and not for emergencies.</p>' + row(self.VET_PARTNERS) + note + '</div>' + box)
+                    '<p>Need a vet now, not a policy? See <a href="/talk-to-a-vet/">talk to a vet online</a>.</p>' + box)
             self.page("/get-insurance/", f"Get Insurance for {who.title()}", f"Links to {len(self.PET_PARTNERS)} pet insurers that sell online, and three things to check on every quote.", body, index=False)
+        if self.key in ("pet", "cat"):
+            what = "cat" if self.key == "cat" else "pet"
+            self.page("/talk-to-a-vet/", "Talk to a Vet Online", f"Links to services that let you see a licensed vet by video about your {what}.",
+                      f'<h1>Talk to a vet online</h1><p class="lede">Worried about your {what} and can\'t get to a clinic? These services let you see a vet by video.</p>'
+                      '<div class="cta"><h2>Online vet services</h2>' + row(self.VET_PARTNERS) + note + '</div>'
+                      '<h2>What to know first</h2><ul class="steps">'
+                      f'<li>{art.ICON["shield"]}<b>Not for emergencies</b>If your {what} is in serious trouble, go to the nearest emergency clinic.</li>'
+                      f'<li>{art.ICON["doc"]}<b>Not insurance</b>A vet visit by video is a service you pay for. It does not cover the cost of treatment.</li>'
+                      f'<li>{art.ICON["search"]}<b>Check the price and the rules</b>Each service sets its own price, and what a vet may do online depends on your state.</li></ul>'
+                      f'<p>Looking for cover for the next big bill? See <a href="/get-insurance/">get insurance for your {what}</a>.</p>' + box, index=False)
         if self.key == "move":
             g = '<p>Before you sign anything, read <a href="/guides/how-to-get-moving-quotes/">how to get moving quotes safely</a> and <a href="/guides/moving-scam-red-flags/">the red flags of a moving scam</a>.</p>'
             self.page("/hire-a-mover/", "Hire a Mover", "Links to national movers that take quote requests online, and what to check before you sign.",
@@ -282,7 +292,7 @@ class Site:
         if self.key in ("pet", "cat"):
             who = "your cat" if self.key == "cat" else "your pet"
             return (f'<div class="cta ctatop"><b>Get a quote for {who}:</b> ' + "".join(btn(n, k, u) for n, k, u in self.PET_PARTNERS)
-                    + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one. <a href="#quotes">Talk to a vet online</a>.</span></div>')
+                    + '<span class="src">We are not paid for these links. Listed A to Z; compare more than one. <a data-k="menutalktoavet-interest" href="/talk-to-a-vet/">Talk to a vet online</a>.</span></div>')
         if self.key == "move":
             guide = "" if p["path"] == "/guides/how-to-get-moving-quotes/" else '<a class="btn" data-k="quotes-top-interest" href="/guides/how-to-get-moving-quotes/">How to get quotes safely</a> '
             return ('<div class="cta ctatop"><b>Getting quotes for your move?</b> ' + guide + "".join(btn(n, k, u) for n, k, u in self.MOVE_VANLINES + self.MOVE_PARTNERS + self.MOVE_HELP)
