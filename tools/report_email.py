@@ -128,12 +128,21 @@ for host, nice, dist, emoji in ALL:
         money = f'<img src="{save(fig, f"{dist}_money.png")}" width="600" style="width:100%;max-width:600px;display:block;margin:10px 0">'
     def lst(m, empty):
         return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list(D(m).items())[:8]) or f"<li>{empty}</li>"
+    def lst2(m, empty):
+        return "".join(f"<li>{k} <span style='color:#888'>({v:,})</span></li>" for k, v in list(m.items())[:14]) or f"<li>{empty}</li>"
     pv15, pvT = S("pv", True), S("pv")
     rate15 = f"{S('paid', True) / pv15 * 100:.2f}" if pv15 else "0.00"; rateT = f"{S('paid') / pvT * 100:.2f}" if pvT else "0.00"
+    # Roll the raw link names up: one total per partner, and top quote bar vs bottom quote box.
+    raw = D(ck.get("paid_by_partner")); merged, pos = {}, {"Top quote bar": 0, "Bottom quote box": 0}
+    for k, v in raw.items():
+        top = "-top-" in k
+        name = k.replace("-top-", "-").replace("-unpaid", "").replace("quotes-interest", "moving quotes guide")
+        merged[name] = merged.get(name, 0) + v; pos["Top quote bar" if top else "Bottom quote box"] += v
+    merged = dict(sorted(merged.items(), key=lambda kv: -kv[1])); pos = {k: v for k, v in pos.items() if raw}
     has_income = bool(D(ck.get("paid_by_partner")) or D(ck.get("forms_by_partner")))
     keys = list(D(ck.get("paid_by_partner"))) + list(D(ck.get("forms_by_partner")))
     all_test = bool(keys) and all(k.endswith("-unpaid") or k.endswith("-interest") for k in keys)
-    test_note = ('<p style="font-size:14px;color:#666">These are test links: nobody pays for them yet. Names ending in "-unpaid" are plain links to companies we may apply to as partners, and "quotes-interest" counts people who clicked "How to get moving quotes". They show how many visitors want a quote, which is what a partner will ask about.</p>' if all_test else "")
+    test_note = ('<p style="font-size:14px;color:#666">These are test links: nobody pays for them yet. They are plain links to companies we may apply to as partners; "moving quotes guide" counts people who clicked through to our how-to-get-quotes guide. They show how many visitors want a quote, which is what a partner will ask about.</p>' if all_test else "")
     money_html = f"""<h3 style="color:{GREEN};margin:20px 0 4px">💰 Money watch</h3>
 <p style="font-size:15px">Last 15 days: <b>{S('paid', True):,}</b> clicks on income links and <b>{S('forms', True):,}</b> income forms sent. Since launch: <b>{S('paid'):,}</b> clicks and <b>{S('forms'):,}</b> forms.
 That is {rate15} income-link clicks per 100 real page views in the last 15 days ({rateT} since launch). All clicks out to other sites: {S('out', True):,} in 15 days, {S('out'):,} since launch.</p>
@@ -141,7 +150,7 @@ That is {rate15} income-link clicks per 100 real page views in the last 15 days 
 {test_note}
 {money}
 <table width="100%" style="border-collapse:collapse;font-size:14px"><tr valign="top">
-<td width="50%" style="padding-right:8px"><b>Income-link clicks by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('paid_by_partner'), 'none yet')}</ul><b>Forms sent by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('forms_by_partner'), 'none yet')}</ul></td>
+<td width="50%" style="padding-right:8px"><b>Income-link clicks by partner</b><ul style="margin:4px 0;padding-left:18px">{lst2(merged, 'none yet')}</ul><b>Which spot on the page gets the clicks</b><ul style="margin:4px 0;padding-left:18px">{lst(pos, 'none yet')}</ul><b>Forms sent by partner</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('forms_by_partner'), 'none yet')}</ul></td>
 <td width="50%"><b>Pages earning the most income clicks</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('paid_by_page'), 'none yet')}</ul><b>Where other clicks out go</b><ul style="margin:4px 0;padding-left:18px">{lst(ck.get('top_hosts'), 'none yet')}</ul></td></tr></table>"""
     sections += f"""<h2 style="color:{BLUE};margin:26px 0 6px">{emoji} {nice}</h2>
 <p style="font-size:15px">{n_pages:,} pages live. Last 15 days: <b>{S('pu', True):,}</b> real visitors and <b>{S('pv', True):,}</b> real page views (with bots: {S('visitors', True):,} visitors, {S('views', True):,} page views).
