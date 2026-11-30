@@ -420,91 +420,6 @@ page("pennsylvania", "Pennsylvania", "pet insurance pennsylvania", "Pet Insuranc
       ["What is the penalty for breaking Pennsylvania's pet insurance law?", "After a hearing, the Insurance Commissioner may impose a civil penalty of up to $5,000 for each violation, among other remedies, under 40 Pa.C.S. section 4710."],
       ["Can a Pennsylvania pet insurer apply a waiting period to accidents?", "No. Section 4706(b) prohibits a waiting period for an accident and caps waiting periods for illness and orthopedic conditions at 30 days."]])
 
-# ================= Question pages compiled from the state pages above (every figure is the one on that state's page) =================
-ST = {}
-for f in sorted((ROOT / "data/pet/pages").glob("state-*.json")):
-    p = json.loads(f.read_text()); nm = p["path"].strip("/").split("/")[-1].replace("-", " ").title()
-    ST[nm] = p
-def fact(p, *keys):
-    for x in p["facts"]:
-        if any(k in x["label"].lower() for k in keys):
-            return x
-    return None
-def qpage(slug, kw, title, h1, desc, lede, facts_h2, keys, label, sections, faqs):
-    facts = []
-    for nm, p in ST.items():
-        x = fact(p, *keys)
-        if x:
-            facts.append({"label": label.format(state=nm), "value": x["value"], "source": x["source"], "url": x["url"], "as_of": x["as_of"]})
-    links = "<p>State pages: " + ", ".join(f'<a href="{p["path"]}">{nm}</a>' for nm, p in ST.items()) + ".</p>"
-    q = {"path": f"/questions/{slug}/", "hub": "/questions/", "keyword": kw, "title": title, "h1": h1, "desc": desc, "lede": lede, "checked": CHK, "checked_iso": ISO,
-         "crumbs": [["/questions/", "Questions"]], "facts_h2": facts_h2, "facts": facts,
-         "sections": [{"h2": a, "html": b} for a, b in sections] + [{"h2": "Read the full rules for each state", "html": links}], "faqs": faqs}
-    (ROOT / f"data/pet/pages/question-{slug}.json").write_text(json.dumps(q, indent=1, ensure_ascii=False))
-N = len(ST)
-def states_where(keys, needle):
-    return [nm for nm, p in ST.items() if (fact(p, *keys) or {"value": ""})["value"].startswith(needle)]
-fl15 = states_where(("free look period",), "15 days"); fl30 = [nm for nm, p in ST.items() if (fact(p, "free look period", "right to cancel") or {"value": ""})["value"].lower().lstrip("not less than ").startswith("30 days")]
-join = lambda l: ", ".join(l[:-1]) + " and " + l[-1] if len(l) > 1 else "".join(l)
-
-qpage("pet-insurance-waiting-periods-by-state", "pet insurance waiting period", "Pet Insurance Waiting Periods: What State Laws Allow",
-      "Pet insurance waiting periods: what state laws allow",
-      f"How long can a pet insurer make you wait before coverage starts? The limits written into {N} state pet insurance laws, state by state, with the section of law for each.",
-      f"A waiting period is the time after a pet insurance policy starts before some or all of its coverage begins. Insurers set their own waiting periods, but a growing number of states now cap them by law. This page lists the cap in each of the {N} state pet insurance laws we have read, and what those laws say about accidents, renewals and waiving the wait. It is a summary of the law, not legal advice.",
-      "Longest waiting period allowed for illness, by state", ("waiting period for illness",), "{state}",
-      [("Accidents: no waiting period",
-        f"<p>Every one of the {N} state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland words this a little differently: it bars a waiting period for an illness or orthopedic condition that results from an accident.</p>"),
-       ("Illness and orthopedic conditions: 30 days at most",
-        f"<p>For illnesses, and for orthopedic conditions that do not come from an accident, each of these {N} laws allows a waiting period but caps it at 30 days. Orthopedic conditions are things like hip dysplasia and a ruptured cruciate ligament. Before these laws, some policies made owners wait six months or a year for that kind of claim. In a state with one of these laws, 30 days is the most a policy may impose.</p>"
-        "<p>Vermont adds a rule about when coverage itself must begin: not later than 12:01 a.m. on the second calendar day after the premium is paid.</p>"),
-       ("You can usually waive the wait with a vet exam",
-        "<p>Most of these laws require a policy that has a waiting period to let you waive it by having your pet examined. The insurer may require a licensed veterinarian to do the examination and may ask for it after you buy the policy. You pay for the examination unless the policy says the insurer will. The insurer may say what the examination must include, but may not set requirements that unreasonably restrict your ability to waive the waiting period.</p>"
-        "<p>One caution that these laws generally require insurers to tell you: what the vet writes down in that examination can later be used to show that a condition was preexisting.</p>"),
-       ("No new waiting period when you renew",
-        "<p>A waiting period applies when coverage first starts. Under most of these laws it may not be applied again to a renewal of coverage you already have. They also generally require the waiting period, and any conditions attached to it, to be disclosed clearly before you buy.</p>"
-        "<p>If your state is not listed, it may have no pet insurance law of its own yet, and the waiting period is whatever the policy says. Read the policy's waiting period section before you buy.</p>")],
-      [["What is the longest waiting period a pet insurer can use for illness?", f"In each of the {N} states listed on this page, 30 days. In states without a pet insurance law, it is whatever the policy says."],
-       ["Is there a waiting period for accidents?", f"Not in the {N} states listed here. Their laws prohibit waiting periods for accidents."],
-       ["Can I skip the waiting period?", "In most of these states a policy with a waiting period must let you waive it after a veterinary examination, which you pay for unless the policy says otherwise. Check your state's page."]])
-
-qpage("pet-insurance-free-look-period-by-state", "cancel pet insurance", "Cancel Pet Insurance for a Refund: Free Look by State",
-      "Cancelling a new pet insurance policy for a refund: the free look period by state",
-      f"How many days you have to return a new pet insurance policy for a refund under {N} state laws, from 10 days to 30, with the section of law for each state.",
-      f"A free look period is a set number of days after a new pet insurance policy arrives during which you can send it back and get your money back. State laws set the number, and it is not the same everywhere. This page lists it for each of the {N} state pet insurance laws we have read. It is a summary of the law, not legal advice.",
-      "Days to return a new policy, by state", ("free look period", "right to cancel"), "{state}",
-      [("The number of days depends on your state",
-        f"<p>Among the {N} states listed here, the free look period runs from 10 days to 30 days. " + (f"{join(fl15)} give 15 days. " if fl15 else "")
-        + "Maryland gives 10 days after the policy is delivered, and its refund is a prorated share of the premium for the rest of the term. Most of the other states listed give 30 days. Check the table for your state, and count from the day the policy reached you, not the day you bought it.</p>"),
-       ("Filing a claim ends the right",
-        "<p>In nearly all of these laws the free look right carries one main exception: it does not apply once you have filed a claim under the policy. New Hampshire adds that the right does not apply to renewals. So the free look is for reading a new policy and deciding whether you want it. It is not a way to use the coverage and then get the premium back.</p>"),
-       ("How the refund works",
-        "<p>You return the policy to the insurer, or to the agent or producer who sold it. In most of these states the insurer must then refund the premium within 30 days after it receives the returned policy, the refund goes to whoever paid, and the policy is treated as if it had never been issued. Ohio describes the same thing as a right to cancel: you give notice within 30 days of first receiving the policy, and the refund is due within 30 days of that notice.</p>"
-        "<p>The policy has to tell you about this right. Most of these laws require a notice on, or attached to, the first page, with instructions for returning the policy.</p>"),
-       ("After the free look ends",
-        "<p>Once the free look period has passed, cancelling is governed by the policy's own cancellation terms and by your state's general insurance law, not by the free look rule. Read the cancellation section of the policy to see what refund, if any, applies later in the term.</p>")],
-      [["How long do I have to cancel a new pet insurance policy for a refund?", f"It depends on your state. Among the {N} states on this page it ranges from 10 days in Maryland to 30 days in most of the others; several give 15 days."],
-       ["Can I get a refund if I already filed a claim?", "Under nearly all of these state laws the free look right does not apply once a claim has been filed. Check your state's page."],
-       ["When does the free look period start?", "These laws count from the day you receive the policy (Maryland: the day it is delivered), not the day you paid."]])
-
-qpage("pet-insurance-preexisting-conditions-law", "pet insurance pre existing conditions", "Pet Insurance and Preexisting Conditions: The Law",
-      "Pet insurance and preexisting conditions: what state laws say",
-      f"What counts as a preexisting condition under {N} state pet insurance laws, who has to prove it, and why a covered condition stays covered when you renew.",
-      f"Almost every pet insurance policy excludes preexisting conditions, and state laws allow that. What the laws do is define the term, put the burden of proof on the insurer, and protect you at renewal. This page sets out those rules from the {N} state pet insurance laws we have read. It is a summary of the law, not legal advice.",
-      "Who must prove a condition is preexisting, by state", ("who must prove",), "{state}",
-      [("What \"preexisting\" means in these laws",
-        "<p>The state laws that follow the national model define a preexisting condition as one for which, before the policy took effect or during a waiting period, any of three things is true: a veterinarian gave medical advice about it, the pet received treatment for it, or verifiable sources show the pet had signs or symptoms directly related to the condition being claimed.</p>"
-        "<p>Note what that includes. A condition does not need a diagnosis to be preexisting. Signs or symptoms recorded in a vet's notes can be enough. It also includes anything that shows up during the waiting period.</p>"),
-       ("Vermont limits the look-back to 180 days",
-        "<p>In most of these states the definition has no time limit: anything before the policy's start date can count. Vermont is different. Its definition reaches back only 180 days before the policy's effective date, plus any waiting period. A problem that was treated and resolved earlier than that falls outside Vermont's definition.</p>"),
-       ("The insurer has to prove it",
-        f"<p>In each of the states in the table above, the law puts the burden of proof on the insurer. If a claim is denied as preexisting, it is the insurer's job to show that the exclusion applies to the condition claimed. In practice that means the insurer needs something in the veterinary records. If you think a denial is wrong, ask the insurer which record it relied on.</p>"),
-       ("A covered condition stays covered at renewal",
-        "<p>Most of these laws also say that a condition which was covered under your policy cannot be treated as preexisting when that policy renews. This matters for chronic conditions such as diabetes or arthritis: if the condition first appeared while you were insured, renewing does not turn it into an exclusion. New Hampshire attaches a condition: there must be no break in coverage. Switching to a different insurer is not a renewal, so a condition covered by your old policy can be preexisting to a new company.</p>"
-        "<p>Several of these laws also bar the insurer from requiring a veterinary examination in order to renew, and require the insurer to tell you before you buy that the records from any start-up examination could lead to a preexisting condition exclusion.</p>")],
-      [["Does pet insurance cover preexisting conditions?", "Usually not. State pet insurance laws allow insurers to exclude preexisting conditions as long as the exclusion is disclosed."],
-       ["Who has to prove a condition was preexisting?", "The insurer, in each of the states listed in the table on this page."],
-       ["If my pet gets sick while insured, is it preexisting when I renew?", "Under most of these laws, no: a condition that was covered under your policy cannot be treated as preexisting when that policy renews. Check your state's page."]])
-
 # ---------------- New Jersey (law starts January 1, 2027) ----------------
 NJ = "https://pub.njleg.gov/Bills/2024/PL25/224_.HTM"
 page("new-jersey", "New Jersey", "pet insurance new jersey", "Pet Insurance in New Jersey: The New Law Starting January 1, 2027",
@@ -587,3 +502,92 @@ for _f in _d["facts"]:
     if _f["label"] == "Act in force since":
         _f.update(source="ms_leg", url=MS_ACT, as_of="Mississippi Legislature bill text (as sent to the Governor) as shown November 30, 2026")
 _p.write_text(_j.dumps(_d, indent=1, ensure_ascii=False))
+
+# ================= Question pages compiled from the state pages above (every figure is the one on that state's page) =================
+ST = {}
+PENDING = {"/states/new-jersey/"}  # law passed but not yet in force: has its own page, left out of the by-state question pages until it starts
+for f in sorted((ROOT / "data/pet/pages").glob("state-*.json")):
+    p = json.loads(f.read_text())
+    if p["path"] in PENDING:
+        continue
+    nm = p["path"].strip("/").split("/")[-1].replace("-", " ").title()
+    ST[nm] = p
+def fact(p, *keys):
+    for x in p["facts"]:
+        if any(k in x["label"].lower() for k in keys):
+            return x
+    return None
+def qpage(slug, kw, title, h1, desc, lede, facts_h2, keys, label, sections, faqs):
+    facts = []
+    for nm, p in ST.items():
+        x = fact(p, *keys)
+        if x:
+            facts.append({"label": label.format(state=nm), "value": x["value"], "source": x["source"], "url": x["url"], "as_of": x["as_of"]})
+    links = "<p>State pages: " + ", ".join(f'<a href="{p["path"]}">{nm}</a>' for nm, p in ST.items()) + ".</p>"
+    q = {"path": f"/questions/{slug}/", "hub": "/questions/", "keyword": kw, "title": title, "h1": h1, "desc": desc, "lede": lede, "checked": CHK, "checked_iso": ISO,
+         "crumbs": [["/questions/", "Questions"]], "facts_h2": facts_h2, "facts": facts,
+         "sections": [{"h2": a, "html": b} for a, b in sections] + [{"h2": "Read the full rules for each state", "html": links}], "faqs": faqs}
+    (ROOT / f"data/pet/pages/question-{slug}.json").write_text(json.dumps(q, indent=1, ensure_ascii=False))
+N = len(ST)
+def states_where(keys, needle):
+    return [nm for nm, p in ST.items() if (fact(p, *keys) or {"value": ""})["value"].startswith(needle)]
+fl15 = states_where(("free look period",), "15 days"); fl30 = [nm for nm, p in ST.items() if (fact(p, "free look period", "right to cancel") or {"value": ""})["value"].lower().lstrip("not less than ").startswith("30 days")]
+join = lambda l: ", ".join(l[:-1]) + " and " + l[-1] if len(l) > 1 else "".join(l)
+
+qpage("pet-insurance-waiting-periods-by-state", "pet insurance waiting period", "Pet Insurance Waiting Periods: What State Laws Allow",
+      "Pet insurance waiting periods: what state laws allow",
+      f"How long can a pet insurer make you wait before coverage starts? The limits written into {N} state pet insurance laws, state by state, with the section of law for each.",
+      f"A waiting period is the time after a pet insurance policy starts before some or all of its coverage begins. Insurers set their own waiting periods, but a growing number of states now cap them by law. This page lists the cap in each of the {N} state pet insurance laws we have read, and what those laws say about accidents, renewals and waiving the wait. It is a summary of the law, not legal advice.",
+      "Longest waiting period allowed for illness, by state", ("waiting period for illness",), "{state}",
+      [("Accidents: no waiting period",
+        f"<p>Every one of the {N} state laws listed here bars an insurer from applying a waiting period to accidents. If your pet is hurt in an accident the day after a policy takes effect, the insurer cannot refuse the claim on the ground that a waiting period was still running. Maryland words this a little differently: it bars a waiting period for an illness or orthopedic condition that results from an accident.</p>"),
+       ("Illness and orthopedic conditions: 30 days at most",
+        f"<p>For illnesses, and for orthopedic conditions that do not come from an accident, each of these {N} laws allows a waiting period but caps it at 30 days. Orthopedic conditions are things like hip dysplasia and a ruptured cruciate ligament. Before these laws, some policies made owners wait six months or a year for that kind of claim. In a state with one of these laws, 30 days is the most a policy may impose.</p>"
+        "<p>Two of these states also say when coverage itself must begin. Vermont: not later than 12:01 a.m. on the second calendar day after the premium is paid. Mississippi: by 12:01 a.m. on the second calendar day after purchase, with listed exceptions. Mississippi's limits are in its Insurance Department regulation, which the state's pet insurance act authorises.</p>"),
+       ("You can usually waive the wait with a vet exam",
+        "<p>Most of these laws require a policy that has a waiting period to let you waive it by having your pet examined. The insurer may require a licensed veterinarian to do the examination and may ask for it after you buy the policy. You pay for the examination unless the policy says the insurer will. The insurer may say what the examination must include, but may not set requirements that unreasonably restrict your ability to waive the waiting period.</p>"
+        "<p>One caution that these laws generally require insurers to tell you: what the vet writes down in that examination can later be used to show that a condition was preexisting.</p>"),
+       ("No new waiting period when you renew",
+        "<p>A waiting period applies when coverage first starts. Under most of these laws it may not be applied again to a renewal of coverage you already have. They also generally require the waiting period, and any conditions attached to it, to be disclosed clearly before you buy.</p>"
+        "<p>If your state is not listed, it may have no pet insurance law of its own yet, and the waiting period is whatever the policy says. Read the policy's waiting period section before you buy.</p>")],
+      [["What is the longest waiting period a pet insurer can use for illness?", f"In each of the {N} states listed on this page, 30 days. In states without a pet insurance law, it is whatever the policy says."],
+       ["Is there a waiting period for accidents?", f"Not in the {N} states listed here. Their laws prohibit waiting periods for accidents."],
+       ["Can I skip the waiting period?", "In most of these states a policy with a waiting period must let you waive it after a veterinary examination, which you pay for unless the policy says otherwise. Check your state's page."]])
+
+qpage("pet-insurance-free-look-period-by-state", "cancel pet insurance", "Cancel Pet Insurance for a Refund: Free Look by State",
+      "Cancelling a new pet insurance policy for a refund: the free look period by state",
+      f"How many days you have to return a new pet insurance policy for a refund under {N} state laws, from 10 days to 30, with the section of law for each state.",
+      f"A free look period is a set number of days after a new pet insurance policy arrives during which you can send it back and get your money back. State laws set the number, and it is not the same everywhere. This page lists it for each of the {N} state pet insurance laws we have read. It is a summary of the law, not legal advice.",
+      "Days to return a new policy, by state", ("free look period", "right to cancel"), "{state}",
+      [("The number of days depends on your state",
+        f"<p>Among the {N} states listed here, the free look period runs from 10 days to 30 days. " + (f"{join(fl15)} give 15 days. " if fl15 else "")
+        + "Maryland gives 10 days after the policy is delivered, and its refund is a prorated share of the premium for the rest of the term. Most of the other states listed give 30 days. Check the table for your state, and count from the day the policy reached you, not the day you bought it.</p>"),
+       ("Filing a claim ends the right",
+        "<p>In nearly all of these laws the free look right carries one main exception: it does not apply once you have filed a claim under the policy. New Hampshire adds that the right does not apply to renewals. So the free look is for reading a new policy and deciding whether you want it. It is not a way to use the coverage and then get the premium back.</p>"),
+       ("How the refund works",
+        "<p>You return the policy to the insurer, or to the agent or producer who sold it. In most of these states the insurer must then refund the premium within 30 days after it receives the returned policy, the refund goes to whoever paid, and the policy is treated as if it had never been issued. Ohio describes the same thing as a right to cancel: you give notice within 30 days of first receiving the policy, and the refund is due within 30 days of that notice.</p>"
+        "<p>The policy has to tell you about this right. Most of these laws require a notice on, or attached to, the first page, with instructions for returning the policy.</p>"),
+       ("After the free look ends",
+        "<p>Once the free look period has passed, cancelling is governed by the policy's own cancellation terms and by your state's general insurance law, not by the free look rule. Read the cancellation section of the policy to see what refund, if any, applies later in the term.</p>")],
+      [["How long do I have to cancel a new pet insurance policy for a refund?", f"It depends on your state. Among the {N} states on this page it ranges from 10 days in Maryland to 30 days in most of the others; several give 15 days."],
+       ["Can I get a refund if I already filed a claim?", "Under nearly all of these state laws the free look right does not apply once a claim has been filed. Check your state's page."],
+       ["When does the free look period start?", "These laws count from the day you receive the policy (Maryland: the day it is delivered), not the day you paid."]])
+
+qpage("pet-insurance-preexisting-conditions-law", "pet insurance pre existing conditions", "Pet Insurance and Preexisting Conditions: The Law",
+      "Pet insurance and preexisting conditions: what state laws say",
+      f"What counts as a preexisting condition under {N} state pet insurance laws, who has to prove it, and why a covered condition stays covered when you renew.",
+      f"Almost every pet insurance policy excludes preexisting conditions, and state laws allow that. What the laws do is define the term, put the burden of proof on the insurer, and protect you at renewal. This page sets out those rules from the {N} state pet insurance laws we have read. It is a summary of the law, not legal advice.",
+      "Who must prove a condition is preexisting, by state", ("who must prove",), "{state}",
+      [("What \"preexisting\" means in these laws",
+        "<p>The state laws that follow the national model define a preexisting condition as one for which, before the policy took effect or during a waiting period, any of three things is true: a veterinarian gave medical advice about it, the pet received treatment for it, or verifiable sources show the pet had signs or symptoms directly related to the condition being claimed.</p>"
+        "<p>Note what that includes. A condition does not need a diagnosis to be preexisting. Signs or symptoms recorded in a vet's notes can be enough. It also includes anything that shows up during the waiting period.</p>"),
+       ("Vermont limits the look-back to 180 days",
+        "<p>In most of these states the definition has no time limit: anything before the policy's start date can count. Vermont is different. Its definition reaches back only 180 days before the policy's effective date, plus any waiting period. A problem that was treated and resolved earlier than that falls outside Vermont's definition.</p>"),
+       ("The insurer has to prove it",
+        f"<p>In each of the states in the table above, the law puts the burden of proof on the insurer. If a claim is denied as preexisting, it is the insurer's job to show that the exclusion applies to the condition claimed. In practice that means the insurer needs something in the veterinary records. If you think a denial is wrong, ask the insurer which record it relied on.</p>"),
+       ("A covered condition stays covered at renewal",
+        "<p>Most of these laws also say that a condition which was covered under your policy cannot be treated as preexisting when that policy renews. This matters for chronic conditions such as diabetes or arthritis: if the condition first appeared while you were insured, renewing does not turn it into an exclusion. New Hampshire attaches a condition: there must be no break in coverage. Switching to a different insurer is not a renewal, so a condition covered by your old policy can be preexisting to a new company.</p>"
+        "<p>Several of these laws also bar the insurer from requiring a veterinary examination in order to renew, and require the insurer to tell you before you buy that the records from any start-up examination could lead to a preexisting condition exclusion.</p>")],
+      [["Does pet insurance cover preexisting conditions?", "Usually not. State pet insurance laws allow insurers to exclude preexisting conditions as long as the exclusion is disclosed."],
+       ["Who has to prove a condition was preexisting?", "The insurer, in each of the states listed in the table on this page."],
+       ["If my pet gets sick while insured, is it preexisting when I renew?", "Under most of these laws, no: a condition that was covered under your policy cannot be treated as preexisting when that policy renews. Check your state's page."]])
