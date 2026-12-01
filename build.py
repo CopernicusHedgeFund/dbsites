@@ -245,7 +245,7 @@ class Site:
     MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/"), ("Storage.com storage search", "storagecom", "https://www.storage.com/")]
 
     def action_pages(self):
-        """Menu landing pages for the partner links (kept out of search: they are link pages, not reference pages). Keys carry -menu so the report shows them apart."""
+        """Menu landing pages for the partner links (indexable since Nov 30, 2026 so AI answer engines and search can find and point to them). Keys carry -menu so the report shows them apart."""
         btn = lambda name, key, url: f'<a class="btn" data-k="{key}-menu-unpaid" href="{url}" rel="nofollow noopener" target="_blank">{esc(name)}</a> '
         row = lambda lst: '<p>' + "".join(btn(n, k, u) for n, k, u in lst) + '</p>'
         note = '<p class="src">We are not paid for these links and we do not recommend one company over another. Listed in alphabetical order. If that changes, this page will say so.</p>'
@@ -261,7 +261,7 @@ class Site:
                     f'<li>{art.ICON["scale"]}<b>2. What is excluded</b>Preexisting, hereditary and chronic conditions. <a href="{rights}/questions/pet-insurance-preexisting-conditions-law/">What counts as preexisting</a>.</li>'
                     f'<li>{art.ICON["calendar"]}<b>3. Your days to change your mind</b>You can send a new policy back for a refund. <a href="{rights}/questions/pet-insurance-free-look-period-by-state/">Days by state</a>.</li></ul>'
                     '<p>Need a vet now, not a policy? See <a href="/talk-to-a-vet/">talk to a vet online</a>.</p>' + box)
-            self.page("/get-insurance/", f"Get Insurance for {who.title()}", f"Links to {len(self.PET_PARTNERS)} pet insurers that sell online, and three things to check on every quote.", body, index=False)
+            self.page("/get-insurance/", f"Get Insurance for {who.title()}", f"Links to {len(self.PET_PARTNERS)} pet insurers that sell online, and three things to check on every quote.", body)
         if self.key in ("pet", "cat"):
             what = "cat" if self.key == "cat" else "pet"
             self.page("/talk-to-a-vet/", "Talk to a Vet Online", f"Links to services that let you see a licensed vet by video about your {what}.",
@@ -271,21 +271,21 @@ class Site:
                       f'<li>{art.ICON["shield"]}<b>Not for emergencies</b>If your {what} is in serious trouble, go to the nearest emergency clinic.</li>'
                       f'<li>{art.ICON["doc"]}<b>Not insurance</b>A vet visit by video is a service you pay for. It does not cover the cost of treatment.</li>'
                       f'<li>{art.ICON["search"]}<b>Check the price and the rules</b>Each service sets its own price, and what a vet may do online depends on your state.</li></ul>'
-                      f'<p>Looking for cover for the next big bill? See <a href="/get-insurance/">get insurance for your {what}</a>.</p>' + box, index=False)
+                      f'<p>Looking for cover for the next big bill? See <a href="/get-insurance/">get insurance for your {what}</a>.</p>' + box)
         if self.key == "move":
             g = '<p>Before you sign anything, read <a href="/guides/how-to-get-moving-quotes/">how to get moving quotes safely</a> and <a href="/guides/moving-scam-red-flags/">the red flags of a moving scam</a>.</p>'
             self.page("/hire-a-mover/", "Hire a Mover", "Links to national movers that take quote requests online, and what to check before you sign.",
                       '<h1>Hire a mover</h1><p class="lede">Get at least three written estimates, and look up each mover\'s federal record before you sign.</p>'
                       '<div class="cta"><h2>National movers that take quote requests online</h2>' + row(self.MOVE_VANLINES) + '<h2>Movers by the hour, and car shipping</h2>' + row(self.MOVE_HELP) + note + '</div>'
-                      + g + '<p>Hiring a local company instead? <a href="/states/">Look it up by state</a> or <a href="/cities/">by city</a> first.</p>' + box, index=False)
+                      + g + '<p>Hiring a local company instead? <a href="/states/">Look it up by state</a> or <a href="/cities/">by city</a> first.</p>' + box)
             self.page("/rent-a-truck/", "Rent a Moving Truck or Container", "Links to truck rental and moving container companies, for people moving themselves.",
                       '<h1>Rent a truck or a moving container</h1><p class="lede">Moving it yourself? You can drive a rental truck, or pack a container and have it driven for you.</p>'
                       '<div class="cta"><h2>Trucks and containers</h2>' + row(self.MOVE_PARTNERS) + '<h2>Need hands to load?</h2>' + row(self.MOVE_HELP[:1]) + note + '</div>'
-                      + '<p>Rather have someone else do it all? See <a href="/hire-a-mover/">hire a mover</a>.</p>' + box, index=False)
+                      + '<p>Rather have someone else do it all? See <a href="/hire-a-mover/">hire a mover</a>.</p>' + box)
             self.page("/self-storage/", "Get Self Storage", "Links to self-storage search sites and to internet providers for the new place.",
                       '<h1>Get self storage</h1><p class="lede">Need somewhere to keep things between homes? These sites search storage units near you by price and size.</p>'
                       '<div class="cta"><h2>Storage search</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] != "att"]) + '<h2>Storage containers brought to you</h2>' + row([x for x in self.MOVE_PARTNERS if x[1] in ("packrat", "upack")])
-                      + '<h2>Internet at the new place</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"]) + note + '</div>' + box, index=False)
+                      + '<h2>Internet at the new place</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"]) + note + '</div>' + box)
 
     def cta_top(self, p):
         """Slim quote bar near the top of the page. Same partners as the full box lower down; keys carry -top so the report shows which position gets the clicks."""
@@ -467,7 +467,9 @@ class Site:
             f"## Main sections\n\n{hubs}\n"
             + (f"## Where readers can get a quote or a service\n\n{acts}\n" if acts else "")
             + f"## About\n\n- [Our sources]({self.url}/sources/)\n- [How we make money]({self.url}/disclosure/)\n- [Terms]({self.url}/terms/): bulk copying and use for model training need written permission\n- [Sitemap]({self.url}/sitemap.xml)\n")
-        (self.dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {self.url}/sitemap.xml\n")
+        ai = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /api/\n\n" for b in ("OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "DuckAssistBot"))
+        (self.dist / "robots.txt").write_text("# AI search and answer engines are welcome to read and cite these pages. See /llms.txt.\n" + ai
+                                              + f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {self.url}/sitemap.xml\n")
         # lastmod: keep the old date when the content hash is unchanged
         lm_file = self.dist / "lastmod.json"
         old = json.loads(lm_file.read_text()) if lm_file.exists() else {}
