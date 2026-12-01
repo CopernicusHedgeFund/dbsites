@@ -243,6 +243,9 @@ class Site:
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
     MOVE_HELP = [("HireAHelper (movers by the hour)", "hireahelper", "https://www.hireahelper.com/"), ("Montway car shipping", "montway", "https://www.montway.com/")]
     MOVE_EXTRAS = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("SpareFoot storage search", "sparefoot", "https://www.sparefoot.com/"), ("Storage.com storage search", "storagecom", "https://www.storage.com/")]
+    MOVE_NET = [("AT&T Internet", "att", "https://www.att.com/internet/"), ("Frontier", "frontier", "https://frontier.com/"), ("Hughesnet (satellite)", "hughesnet", "https://www.hughesnet.com/"),
+                ("Spectrum", "spectrum", "https://www.spectrum.com/internet"), ("T-Mobile Home Internet", "tmobile", "https://www.t-mobile.com/home-internet"),
+                ("Verizon Home Internet", "verizon", "https://www.verizon.com/home/internet/"), ("Xfinity", "xfinity", "https://www.xfinity.com/learn/internet-service")]
 
     def action_pages(self):
         """Menu landing pages for the partner links (indexable since Nov 30, 2026 so AI answer engines and search can find and point to them). Keys carry -menu so the report shows them apart."""
@@ -286,10 +289,10 @@ class Site:
                       '<h1>Get self storage</h1><p class="lede">Need somewhere to keep things between homes? These sites search storage units near you by price and size.</p>'
                       '<div class="cta"><h2>Storage search</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] != "att"]) + '<h2>Storage containers brought to you</h2>' + row([x for x in self.MOVE_PARTNERS if x[1] in ("packrat", "upack")])
                       + note + '</div><p>Setting up the new place? See <a href="/internet/">get internet at your new home</a>.</p>' + box)
-            self.page("/internet/", "Get Internet at Your New Home", "A link to check home internet at your new address, and what to sort out before moving day.",
+            self.page("/internet/", "Get Internet at Your New Home", "Links to check home internet at your new address with seven providers, and what to sort out before moving day.",
                       '<h1>Get internet at your new home</h1><p class="lede">Internet is one of the easiest things to forget until the day you move in. Check what is available at the new address before you go.</p>'
-                      '<div class="cta"><h2>Check your new address</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"])
-                      + '<p class="src">We are not paid for this link and we do not recommend one provider over another. If that changes, this page will say so.</p></div>'
+                      '<div class="cta"><h2>Check your new address with each provider</h2><p>No provider covers every address. Each of these has an address check on its site.</p>' + row(self.MOVE_NET)
+                      + '<p class="src">We are not paid for these links and we do not recommend one provider over another. Listed in alphabetical order. If that changes, this page will say so.</p></div>'
                       '<h2>Three things to sort out first</h2><ul class="steps">'
                       f'<li>{art.ICON["search"]}<b>1. Check the exact address</b>What you can get depends on the address, so check the new one, not your current one.</li>'
                       f'<li>{art.ICON["calendar"]}<b>2. Pick the start date</b>Ask for service to start on or just before move-in day, and ask whether someone needs to be home.</li>'
