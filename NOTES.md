@@ -112,3 +112,6 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Programs (not applied; Ward applies himself): Chewy's own page (chewy.com/app/content/affiliate) says it runs through Impact, rate not stated on the page; third-party lists say 4% and a 15-day cookie, and name Partnerize/CJ (older). PetSmart: one list says up to 7%, network unconfirmed. Petco: lists say 2% to 4%, 7-day cookie, network unclear (Impact/CJ/Rakuten). All rates unconfirmed until a program's own terms are read.
 - Retail, not insurance: no licensing question. When any store pays us, change the "We are not paid" note on /shop/ and the Disclosure page the same day.
 - Pet: 37 pages. Cat: 16 pages.
+
+## Dec 1, 2026 ~9:20am: tab icons still showed the old "P" for Ward
+- The new icons (truck, paw, cat) were live since f550abf9, but the file kept the old address /favicon.svg, so Chrome kept showing its saved copy of the old "P". Renamed to /icon-v2.svg so every browser fetches the new one. If the icon ever changes again, change the file name too (icon-v3.svg).

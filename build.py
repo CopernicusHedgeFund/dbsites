@@ -141,7 +141,7 @@ class Site:
 <link rel="canonical" href="{url}">{robots}
 <meta property="og:title" content="{esc(title_tag)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:site_name" content="{esc(c['brand'])}"><meta property="og:image" content="{self.url}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{self.url}/og.png">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-v2.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 {ldh}
 </head>
@@ -467,7 +467,7 @@ class Site:
             "pet": '<ellipse cx="16" cy="21" rx="6.5" ry="5.5" fill="#fff"/><ellipse cx="7.500" cy="15" rx="2.600" ry="3.300" fill="#fff"/><ellipse cx="12.500" cy="9.500" rx="2.600" ry="3.400" fill="#fff"/><ellipse cx="19.500" cy="9.500" rx="2.600" ry="3.400" fill="#fff"/><ellipse cx="24.500" cy="15" rx="2.600" ry="3.300" fill="#fff"/>',
             "cat": '<path d="M7 7l5 5h8l5-5v11a9 9 0 01-18 0z" fill="#fff"/><circle cx="12.500" cy="16.500" r="1.800" fill="#1b1f23"/><circle cx="19.500" cy="16.500" r="1.800" fill="#1b1f23"/><path d="M14.500 20.500h3l-1.500 1.800z" fill="#ff7aa8"/>',
         }[self.key]
-        (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="{self.c["accent"]}"/>{icon}</svg>')
+        (self.dist / "icon-v2.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="{self.c["accent"]}"/>{icon}</svg>')
         (self.dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
         dom = self.c["domain"].replace(".", "\\.")
         (self.dist / ".htaccess").write_text(
