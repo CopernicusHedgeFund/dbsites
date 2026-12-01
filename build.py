@@ -59,7 +59,7 @@ SITES = {
         "contact": "hello@movingcompanylookup.com", "accent": "#1f4e8c",
         "tagline": "Hiring a mover? Check them first", "home_title": "Moving Company Lookup: Check a Mover Before You Hire",
         "nav": [("/companies/", "Movers"), ("/guides/", "Guides"), ("/states/", "By state"), ("/cities/", "By city"), ("/sources/", "Our sources")],
-        "actions": [("/hire-a-mover/", "Hire a mover"), ("/rent-a-truck/", "Rent a truck"), ("/self-storage/", "Get self storage")],
+        "actions": [("/hire-a-mover/", "Hire a mover"), ("/rent-a-truck/", "Rent a truck"), ("/self-storage/", "Get self storage"), ("/internet/", "Get internet")],
         "what": ("We help people hire a mover without getting burned: look up a company before you sign, see how big it really is "
                  "and whether it is allowed to move you across state lines, and learn the rules on estimates and damaged goods. "
                  "It is free, with no ads from movers and no paid rankings, and every fact links to the federal record it comes "
@@ -285,7 +285,16 @@ class Site:
             self.page("/self-storage/", "Get Self Storage", "Links to self-storage search sites and to internet providers for the new place.",
                       '<h1>Get self storage</h1><p class="lede">Need somewhere to keep things between homes? These sites search storage units near you by price and size.</p>'
                       '<div class="cta"><h2>Storage search</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] != "att"]) + '<h2>Storage containers brought to you</h2>' + row([x for x in self.MOVE_PARTNERS if x[1] in ("packrat", "upack")])
-                      + '<h2>Internet at the new place</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"]) + note + '</div>' + box)
+                      + note + '</div><p>Setting up the new place? See <a href="/internet/">get internet at your new home</a>.</p>' + box)
+            self.page("/internet/", "Get Internet at Your New Home", "A link to check home internet at your new address, and what to sort out before moving day.",
+                      '<h1>Get internet at your new home</h1><p class="lede">Internet is one of the easiest things to forget until the day you move in. Check what is available at the new address before you go.</p>'
+                      '<div class="cta"><h2>Check your new address</h2>' + row([x for x in self.MOVE_EXTRAS if x[1] == "att"])
+                      + '<p class="src">We are not paid for this link and we do not recommend one provider over another. If that changes, this page will say so.</p></div>'
+                      '<h2>Three things to sort out first</h2><ul class="steps">'
+                      f'<li>{art.ICON["search"]}<b>1. Check the exact address</b>What you can get depends on the address, so check the new one, not your current one.</li>'
+                      f'<li>{art.ICON["calendar"]}<b>2. Pick the start date</b>Ask for service to start on or just before move-in day, and ask whether someone needs to be home.</li>'
+                      f'<li>{art.ICON["doc"]}<b>3. Close the old account</b>Tell your current provider the date you are leaving, and ask what to do with its equipment.</li></ul>'
+                      '<p>Still planning the move itself? See <a href="/hire-a-mover/">hire a mover</a>, <a href="/rent-a-truck/">rent a truck</a> or <a href="/self-storage/">get self storage</a>.</p>' + box)
 
     def cta_top(self, p):
         """Slim quote bar near the top of the page. Same partners as the full box lower down; keys carry -top so the report shows which position gets the clicks."""
