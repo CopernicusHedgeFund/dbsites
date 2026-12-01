@@ -28,7 +28,7 @@ SITES = {
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
         "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
         "nav": [("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
-        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet")],
+        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet"), ("/shop/", "Shop")],
         "what": ("We help pet owners shop for pet insurance with their eyes open: how long you can be made to wait for coverage, "
                  "how many days you have to change your mind, what counts as a preexisting condition, and what your state makes "
                  "insurers tell you. It is free and written in plain words, and every rule links to the law it comes from. We are "
@@ -44,7 +44,7 @@ SITES = {
         "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
         "tagline": "Insurance for your cat: what to know before you buy", "home_title": "Pet Insurance for Cats: What to Know Before You Buy",
         "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
-        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet")],
+        "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet"), ("/shop/", "Shop")],
         "what": ("We help cat owners shop for insurance with their eyes open. Whether insurance helps with a long-running illness "
                  "depends on the rules for chronic and preexisting conditions, so that is where we start. We explain those rules in "
                  "plain words and link each one to the law or the federal record it comes from. We are not an insurance company, "
@@ -238,6 +238,7 @@ class Site:
                     ("Lemonade", "lemonade", "https://www.lemonade.com/pet"), ("MetLife Pet", "metlife", "https://www.metlifepetinsurance.com/"), ("Odie", "odie", "https://getodie.com/"),
                     ("Pets Best", "petsbest", "https://www.petsbest.com/"), ("Spot", "spot", "https://spotpet.com/"), ("Trupanion", "trupanion", "https://www.trupanion.com/")]
     VET_PARTNERS = [("Dutch (online vet membership)", "dutch", "https://www.dutch.com/"), ("Vetster (online vet visits)", "vetster", "https://vetster.com/")]
+    SHOP_PARTNERS = [("Chewy", "chewy", "https://www.chewy.com/"), ("Petco", "petco", "https://www.petco.com/"), ("PetSmart", "petsmart", "https://www.petsmart.com/")]
     MOVE_PARTNERS = [("1-800-PACK-RAT containers", "packrat", "https://www.1800packrat.com/"), ("Budget Truck Rental", "budgettruck", "https://www.budgettruck.com/"),
                      ("U-Haul truck rental", "uhaul", "https://www.uhaul.com/"), ("U-Pack (you pack, they drive)", "upack", "https://www.upack.com/")]
     MOVE_VANLINES = [("Allied Van Lines", "allied", "https://www.allied.com/"), ("College Hunks Hauling Junk & Moving", "collegehunks", "https://www.collegehunkshaulingjunk.com/"), ("North American Van Lines", "northamerican", "https://www.northamerican.com/")]
@@ -275,6 +276,17 @@ class Site:
                       f'<li>{art.ICON["doc"]}<b>Not insurance</b>A vet visit by video is a service you pay for. It does not cover the cost of treatment.</li>'
                       f'<li>{art.ICON["search"]}<b>Check the price and the rules</b>Each service sets its own price, and what a vet may do online depends on your state.</li></ul>'
                       f'<p>Looking for cover for the next big bill? See <a href="/get-insurance/">get insurance for your {what}</a>.</p>' + box)
+        if self.key in ("pet", "cat"):
+            what = "cat" if self.key == "cat" else "pet"
+            shop_note = '<p class="src">We are not paid for these links and we do not recommend one store over another. Listed in alphabetical order. If that changes, this page will say so.</p>'
+            self.page("/shop/", f"Shop for Your {what.title()}", f"Links to three national pet stores that sell {what} food, medicine and supplies online.",
+                      f'<h1>Shop for your {what}</h1><p class="lede">Food, litter, toys and medicine for your {what}, from three national pet stores that deliver.</p>'
+                      '<div class="cta"><h2>Pet stores that sell online</h2>' + row(self.SHOP_PARTNERS) + shop_note + '</div>'
+                      '<h2>Three things to check before you order</h2><ul class="steps">'
+                      f'<li>{art.ICON["calendar"]}<b>1. Repeat deliveries</b>A repeat order keeps shipping and charging until you cancel it. Check the date of the next one.</li>'
+                      f'<li>{art.ICON["doc"]}<b>2. Prescription items</b>Prescription food and medicine need a prescription from your vet before the store can ship them.</li>'
+                      f'<li>{art.ICON["search"]}<b>3. Returns</b>Each store sets its own return rules. Read them before you buy something large.</li></ul>'
+                      f'<p>Insurance does not pay for food or supplies. For vet bills, see <a href="/get-insurance/">get insurance for your {what}</a>, or <a href="/talk-to-a-vet/">talk to a vet online</a>.</p>' + box)
         if self.key == "move":
             g = '<p>Before you sign anything, read <a href="/guides/how-to-get-moving-quotes/">how to get moving quotes safely</a> and <a href="/guides/moving-scam-red-flags/">the red flags of a moving scam</a>.</p>'
             self.page("/hire-a-mover/", "Hire a Mover", "Links to national movers that take quote requests online, and what to check before you sign.",
