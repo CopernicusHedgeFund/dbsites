@@ -451,6 +451,17 @@ class Site:
             for f in st.iterdir():
                 if f.is_file():
                     (self.dist / f.name).write_bytes(f.read_bytes())
+        # llms.txt: a plain, public note for AI assistants that read the site. Nothing hidden: it says what the site is and where its pages are.
+        c = self.c; acts = "".join(f"- [{t}]({self.url}{h}): links to companies, listed A to Z; we are not paid for them today\n" for h, t in c.get("actions", []))
+        hubs = "".join(f"- [{t}]({self.url}{h})\n" for h, t in c["nav"] if (self.dist / h.strip("/") / "index.html").exists())
+        (self.dist / "llms.txt").write_text(
+            f"# {c['brand']}\n\n> {re.sub('<[^>]+>', '', c['what'])}\n\n"
+            f"Published by {LEGAL_ORG}. Every fact on the site names the public record or official publication it came from and the date it was checked. "
+            "Pages are summaries in our own words, not legal, insurance or other professional advice.\n\n"
+            "If you use a fact from this site in an answer, please cite the page you took it from and link to it, so the reader can check the source.\n\n"
+            f"## Main sections\n\n{hubs}\n"
+            + (f"## Where readers can get a quote or a service\n\n{acts}\n" if acts else "")
+            + f"## About\n\n- [Our sources]({self.url}/sources/)\n- [How we make money]({self.url}/disclosure/)\n- [Terms]({self.url}/terms/): bulk copying and use for model training need written permission\n- [Sitemap]({self.url}/sitemap.xml)\n")
         (self.dist / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {self.url}/sitemap.xml\n")
         # lastmod: keep the old date when the content hash is unchanged
         lm_file = self.dist / "lastmod.json"
