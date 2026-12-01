@@ -24,3 +24,6 @@ Read NOTES.md first: it is the running log and holds every decision. Add a dated
 7. Update NOTES.md and the central file (Claude Doc "Database Sites: Central File", https://claude.ai/artifact/PRepFNwjH5cSKJ8jYiNVZ1) with one dated line saying what changed.
 
 If a step cannot be done safely (a source is down, a law is unclear, the build fails and the cause is not obvious), skip that step, leave the live sites as they are, and log why in NOTES.md.
+
+## Standing note from Ward (Dec 1, 2026)
+He is hands-off. Affiliate sign-ups wait until about February to March 2027, if traffic looks OK. Until he signs up, every partner link stays unpaid and the pages keep saying so. Do not email him unless he must act.

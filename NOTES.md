@@ -115,3 +115,9 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 
 ## Dec 1, 2026 ~9:20am: tab icons still showed the old "P" for Ward
 - The new icons (truck, paw, cat) were live since f550abf9, but the file kept the old address /favicon.svg, so Chrome kept showing its saved copy of the old "P". Renamed to /icon-v2.svg so every browser fetches the new one. If the icon ever changes again, change the file name too (icon-v3.svg).
+
+## Dec 1, 2026 4:52pm: Ward goes hands-off
+- Ward: "im going hand off for a long time now... we can set up affiliates in maybe 2-3 months if traffic looks ok."
+- So: no affiliate applications until about February to March 2027, and only if traffic looks OK. All links stay unpaid and say so. Do not contact him unless he must act.
+- What keeps running without him: hourly publish (cPanel crons), daily IndexNow, 6-hourly traffic snapshot, weekly FMCSA data fetch, freshness check-up on the 9th and 23rd (MAINTENANCE.md), traffic report email on the 1st and 15th.
+- In the February and March 2027 reports, say plainly whether traffic looks ready for affiliate sign-ups and which partners got the most clicks.
