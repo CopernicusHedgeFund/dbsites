@@ -221,4 +221,43 @@ write("moving-terms-glossary", {
           ["What is storage-in-transit?", "Temporary warehouse storage of your shipment before delivery. If you cannot accept delivery on time, the added storage charges are yours."],
           ["What is a moving tariff?", "The mover's published list of rates, rules and terms of service. The mover must give it to you if you ask."]]})
 
+SUBE = "https://www.fmcsa.dot.gov/protect-your-move/pickup-my-shipment-household-goods-subpart-e"
+write("moving-paperwork-order-for-service-inventory-bill-of-lading", {
+ "keyword": "bill of lading moving", "title": "Moving Paperwork: Order for Service, Inventory, Bill of Lading",
+ "h1": "Moving day paperwork: the order for service, the inventory and the bill of lading",
+ "desc": "The three documents an interstate mover must prepare, what each one is for, when you get your copy, and your rights when the shipment is weighed.",
+ "lede": "On a move between states, the mover must prepare three documents before your goods leave: an order for service, an inventory and a bill of lading. Each does a different job, and only one of them is the contract. This page explains what each is, when you should get your copy, and what to check before you sign, using the federal regulator's guidance on picking up a shipment. It is general information, not legal advice.",
+ "art": art.tiles([("doc", "3 documents", "order for service, inventory, bill of lading"), ("shield", "The contract", "is the bill of lading"), ("calendar", "3 days", "to rescind an order for service, in some cases"), ("scale", "Free", "re-weigh before unloading")]),
+ "facts_h2": "The federal rules at a glance",
+ "facts": [
+  f("Order for service", "The mover must prepare one for every shipment, and you are entitled to a copy; it is not a contract", SUBE),
+  f("Signing the order for service", "You and the mover must both sign it, and the mover must give you a dated copy", SUBE),
+  f("Changing your mind", "If loading is scheduled more than three days after you sign, the mover must let you rescind the order for service without penalty for three days", SUBE),
+  f("Inventory", "The mover must prepare a written inventory before or at the time of loading", SUBE),
+  f("Bill of lading", "The mover must prepare one for every shipment; it is the contract between you and the mover", SUBE),
+  f("Your copy of the bill of lading", "The driver who loads your shipment must give you a copy before or at the time of loading", SUBE),
+  f("Pickup and delivery dates", "Agree on definite dates or periods; the regulator says not to agree to \"as soon as possible\"", SUBE),
+  f("Weighing", "You have the right to observe all weighings of your shipment", SUBE),
+  f("Re-weigh", "If the shipment was weighed at origin, you may ask for a re-weigh before unloading begins, and the mover may not charge you for it", SUBE)],
+ "sections": [
+  {"h2": "The order for service: the plan, not the contract",
+   "html": "<p>The order for service records what the mover is being asked to do: who you are, who the mover is, the dates, the services and how the charges will be paid. The mover must prepare one for every shipment. Both of you sign it, and you get a dated copy.</p>"
+           "<p>It is not a contract. If you cancel or delay the move, or decide not to use that mover, tell the mover promptly. And if loading is scheduled more than three days after you sign, the mover must let you rescind the order without any penalty for three days.</p>"},
+  {"h2": "The inventory: your record of what went on the truck",
+   "html": "<p>The mover must write an inventory of your shipment before or at the time of loading. It lists the items and their condition. Read it before you sign. Sign each page, and ask the driver to sign each page too. Keep your copy.</p>"
+           "<p>This is the document a damage or loss claim is checked against. If the driver has written that something was already scratched or worn and you disagree, write your disagreement on the inventory before you sign it. At delivery, check items off against it and note anything missing or damaged before you sign again.</p>"},
+  {"h2": "The bill of lading: the contract",
+   "html": "<p>The bill of lading is the contract between you and the mover. The mover must prepare one for every shipment, and the driver who loads your goods must give you a copy before or at the time of loading. What it says should match the order for service.</p>"
+           "<p>Read it before you sign, because you are agreeing to pay the charges it sets out. Keep your copy with you, and hold on to it until the shipment has been delivered, the charges are paid and any claim is settled.</p>"
+           '<p>For the terms printed on these documents, see <a href="/guides/moving-terms-glossary/">moving terms explained</a>.</p>'},
+  {"h2": "Dates, and the weight you are billed for",
+   "html": "<p>Agree on definite pickup and delivery dates, or periods of time, and make sure they are written on the order for service and the bill of lading. The regulator's advice is not to accept \"as soon as possible\".</p>"
+           "<p>If your charges depend on weight, you have the right to watch every weighing. The mover must tell you where and when it will happen and give you a fair chance to be there. If the shipment was weighed where it was picked up, you can ask for it to be weighed again before unloading starts. The mover may not charge you for that, and if the weight is different the charges must be worked out again.</p>"
+           '<p>How the final bill relates to your estimate depends on the kind of estimate you signed. See <a href="/guides/binding-vs-non-binding-moving-estimate/">binding and non-binding estimates</a>.</p>'}],
+ "faqs": [["Is an order for service a contract?", "No. The federal regulator says the order for service is not a contract. The bill of lading is the contract between you and the mover."],
+          ["When should I get the bill of lading?", "The driver who loads your shipment must give you a copy before or at the time of loading."],
+          ["Can I cancel an order for service?", "Yes. If loading is scheduled more than three days after you sign, the mover must let you rescind it without penalty for three days."],
+          ["Can I ask for my shipment to be weighed again?", "Yes. If it was weighed at origin, you may ask for a re-weigh before unloading begins, and the mover may not charge you for it."],
+          ["Do I have to sign the mover's inventory?", "You should sign each page after checking it, and you may write on it where you disagree with a note about an item's condition."]]})
+
 print("guides written")
