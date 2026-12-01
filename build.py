@@ -450,7 +450,12 @@ class Site:
         self.page("/404.html", "Page not found", "That page isn't here.", '<h1>Page not found</h1>\n<p class="lede">That page isn\'t here. It may have moved, or the link may be wrong.</p>\n<p><a class="btn" href="/">Go to the home page</a></p>', index=False)
         (self.dist / "assets").mkdir(parents=True, exist_ok=True)
         (self.dist / "assets/site.css").write_text(CSS)
-        (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="{self.c["accent"]}"/><path d="M8 22V10h6a4 4 0 010 8h-3v4z" fill="#fff"/></svg>')
+        icon = {
+            "move": '<rect x="4" y="10" width="15" height="11" rx="2" fill="#fff"/><path d="M19 13h5l4 4v4h-9z" fill="#ff8a3d"/><circle cx="10" cy="23" r="3" fill="#1b1f23" stroke="#fff" stroke-width="1.5"/><circle cx="23" cy="23" r="3" fill="#1b1f23" stroke="#fff" stroke-width="1.5"/>',
+            "pet": '<ellipse cx="16" cy="21" rx="6.5" ry="5.5" fill="#fff"/><ellipse cx="7.500" cy="15" rx="2.600" ry="3.300" fill="#fff"/><ellipse cx="12.500" cy="9.500" rx="2.600" ry="3.400" fill="#fff"/><ellipse cx="19.500" cy="9.500" rx="2.600" ry="3.400" fill="#fff"/><ellipse cx="24.500" cy="15" rx="2.600" ry="3.300" fill="#fff"/>',
+            "cat": '<path d="M7 7l5 5h8l5-5v11a9 9 0 01-18 0z" fill="#fff"/><circle cx="12.500" cy="16.500" r="1.800" fill="#1b1f23"/><circle cx="19.500" cy="16.500" r="1.800" fill="#1b1f23"/><path d="M14.500 20.500h3l-1.500 1.800z" fill="#ff7aa8"/>',
+        }[self.key]
+        (self.dist / "favicon.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="{self.c["accent"]}"/>{icon}</svg>')
         (self.dist / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
         dom = self.c["domain"].replace(".", "\\.")
         (self.dist / ".htaccess").write_text(
