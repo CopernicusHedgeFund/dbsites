@@ -121,3 +121,11 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - So: no affiliate applications until about February to March 2027, and only if traffic looks OK. All links stay unpaid and say so. Do not contact him unless he must act.
 - What keeps running without him: hourly publish (cPanel crons), daily IndexNow, 6-hourly traffic snapshot, weekly FMCSA data fetch, freshness check-up on the 9th and 23rd (MAINTENANCE.md), traffic report email on the 1st and 15th.
 - In the February and March 2027 reports, say plainly whether traffic looks ready for affiliate sign-ups and which partners got the most clicks.
+
+## Dec 3, 2026 ~1:00pm: search box shows closest movers for cities with none
+- Ward typed "vail" and "aspen" in Look up a mover and got a wrong name match ("Available Movers") or nothing. He asked: if a city has no mover listed, show the closest cities' movers.
+- Now: typing a city (or "city, ST") with no listed mover shows "No movers are listed in X. The closest listed movers:" with up to 6 movers and approximate straight-line miles. Same city name in several states: up to 4 places, 3 movers each. Name matching now starts at the beginning of a word, so "vail" no longer matches "Available".
+- Data: U.S. Census Bureau Gazetteer Files 2025 (places: 32,331 names; ZIP areas: 33,791), fetched in the cloud by `.github/workflows/places_fetch.yml` (run by hand, and each Feb 3). Recorded as `census_gazetteer` in data/sources.json and shown on Our sources. Movers are placed by city centre first, ZIP area as fallback (big rural ZIP areas have centres far from town: Silverthorne's ZIP centre made Vail look 9 miles away when the towns are about 15 apart). All 1,075 movers placed.
+- Files: tools/places_fetch.py, sitehome.py (LOOKUP_JS), movers.py (ZIP added to search index, stripped before publishing), /assets/places.json (loaded only when needed).
+- Lesson: one commit went out after a failed build and briefly removed 26 built files from dist_move; the cloud job rebuilt them within seconds, before the hourly publish. Always check the build log ends with all three "pages built" lines before `git add`.
+- No tracking added on these result links: they go to our own mover pages.

@@ -42,9 +42,9 @@ for(var i=0;i<D.length&&r.length<12;i++){var d=D[i],h=' '+nk(d[0]+' '+d[1]+' '+d
 var cityHit=D.some(function(d){var c=nk(d[1]);return c===v||(st&&c===city&&d[2]===st)}),out='';
 if(!cityHit&&v.length>=3){if(!P){loadP()}else{var ps=P.filter(function(p){return nk(p[0])===v||(st&&nk(p[0])===city&&p[1]===st)});
 if(st){var e=ps.filter(function(p){return p[1]===st&&nk(p[0])===city});if(e.length)ps=e}
-ps.slice(0,4).forEach(function(p){var n=near(p);if(!n.length)return;
+ps=ps.slice(0,4);ps.forEach(function(p){var n=near(p).slice(0,ps.length>1?3:6);if(!n.length)return;
 out+='<li class="nh"><b>No movers are listed in '+esc(p[0])+', '+p[1]+'.</b> The closest listed movers:</li>'+n.map(function(x){return row(x[1],' &middot; about '+Math.round(x[0])+' miles away')}).join('')});
-if(out)out+='<li class="nn">Distances are straight lines between city centres, not driving miles. A mover does not have to be near you to move you.</li>'}}
+if(out)out+='<li class="nn">Distances are approximate straight lines between places, not driving miles. A mover does not have to be near you to move you.</li>'}}
 if(r.length)out+=(out?'<li class="nh"><b>Movers matching &ldquo;'+esc(raw)+'&rdquo; by name:</b></li>':'')+r.map(function(d){return row(d)}).join('');
 o.innerHTML=out||'<li>No mover or city by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href="/guides/">See how to check any mover</a>.</li>'}
 function load(){if(L)return;L=1;fetch('/assets/movers.json').then(function(r){return r.json()}).then(function(j){D=j;show()})}
@@ -134,7 +134,7 @@ def build(site, built):
             nk = lambda s: re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", "", s.lower().replace("saint ", "st ").replace("-", " "))).strip()
             pm = {(nk(n), st): (la, lo) for n, st, la, lo in places}
             for r, out in zip(idx, rows):
-                pt = zips.get(r[5] if len(r) > 5 else "") or pm.get((nk(r[1]), r[2]))   # ZIP on the federal record first, then the city name
+                pt = pm.get((nk(r[1]), r[2])) or zips.get(r[5] if len(r) > 5 else "")   # city centre first (big rural ZIP areas have centres far from town), ZIP area as the fallback
                 if pt: out.extend(pt)
             (site.dist / "assets" / "places.json").write_text(_json.dumps(places, separators=(",", ":"), ensure_ascii=False))
         (site.dist / "assets" / "movers.json").write_text(_json.dumps(rows, separators=(",", ":"), ensure_ascii=False))
