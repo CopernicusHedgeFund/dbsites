@@ -271,5 +271,15 @@
   "checked": "November 30, 2026",
   "terms_url": "https://www.mid.ms.gov/mississippi-insurance-department/mississippi-insurance-department-website-disclaimer/",
   "note": "The Mississippi Insurance Department's website. Its disclaimer, read in full, covers accuracy only and sets no terms on copying or reuse; the footer carries a general 'Mississippi Insurance Department, all rights reserved' notice. The text of a law or regulation is not subject to copyright, and we do not reproduce it: we summarise it in our own words, cite the section or rule, and read pages one at a time by hand."
+ },
+ "census_gazetteer": {
+  "name": "U.S. Census Bureau, Gazetteer Files (places)",
+  "sites": [
+   "move"
+  ],
+  "verdict": "cleared",
+  "checked": "December 3, 2026",
+  "terms_url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+  "note": "A federal agency's own reference file, published for free download. The gazetteer pages set no license or reuse limits. We use only place names and their centre-point coordinates, to work out straight-line distances between cities in the search box."
  }
 }

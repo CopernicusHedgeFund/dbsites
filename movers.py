@@ -175,7 +175,7 @@ def pages(site):
             size += (f'<h3>Trucks reported: {esc(r["name"])} and the {sname} middle value</h3>'
                      + art.bars([(r["name"], r["pu"], True), (f"{sname} middle value", med_pu, False)], "trucks reported"))
             r["_p"] = None
-            site.search_index.append([r["name"], r["city"], st, str(r["dot_number"]), base])
+            site.search_index.append([r["name"], r["city"], st, str(r["dot_number"]), base, r["phy_zip"].strip()[:5]])
             p = {"path": base, "hub": None, "h1": f'{r["name"]}, {r["city"]}, {st}: federal mover record',
                  "title": next((t for t in (f'{r["name"]} ({r["city"]}, {st}): USDOT {r["dot_number"]} Record', f'{r["name"]}: USDOT {r["dot_number"]} Mover Record',
                                           f'{r["name"]}: USDOT {r["dot_number"]}') if len(t) <= 60), short_title(r["name"], f': USDOT {r["dot_number"]}')),

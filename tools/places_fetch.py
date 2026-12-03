@@ -39,6 +39,18 @@ def main():
     rows.sort()
     OUT.write_text(json.dumps({"source": used, "count": len(rows), "places": rows}, separators=(",", ":"), ensure_ascii=False))
     print(len(rows), "places from", used)
+    # ZIP code areas, so each mover can be placed by the ZIP on its federal record
+    zu = used.replace("_Gaz_place_national", "_Gaz_zcta_national")
+    req = urllib.request.Request(zu, headers={"User-Agent": "movingcompanylookup.com data fetch (hello@movingcompanylookup.com)"})
+    z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(req, timeout=120).read())); lines = z.read(z.namelist()[0]).decode("utf-8", "replace").splitlines()
+    sep = "|" if "|" in lines[0] else "\t"; head = [h.strip() for h in lines[0].split(sep)]; ix = {h: i for i, h in enumerate(head)}
+    zc = {}
+    for ln in lines[1:]:
+        f = [x.strip() for x in ln.split(sep)]
+        try: zc[f[ix["GEOID"]]] = [round(float(f[ix["INTPTLAT"]]), 3), round(float(f[ix["INTPTLONG"]]), 3)]
+        except (ValueError, IndexError): pass
+    pathlib.Path("data/move/zcta.json").write_text(json.dumps({"source": zu, "count": len(zc), "zips": zc}, separators=(",", ":")))
+    print(len(zc), "ZIP areas from", zu)
 
 if __name__ == "__main__":
     main()

@@ -1,3 +1,4 @@
+import pathlib, re
 """Home page, section hubs and About page. Hubs are only built for sections that have pages."""
 from html import escape as esc
 import art
@@ -26,6 +27,29 @@ HUBS = {
 ABBR = {"california": "CA", "delaware": "DE", "florida": "FL", "hawaii": "HI", "louisiana": "LA", "maryland": "MD", "montana": "MT", "new-hampshire": "NH", "ohio": "OH",
         "pennsylvania": "PA", "rhode-island": "RI", "vermont": "VT", "washington": "WA", "new-jersey": "NJ", "mississippi": "MS", "nebraska": "NE", "maine": "ME"}
 
+
+
+LOOKUP_JS = r"""(function(){var q=document.getElementById('q'),o=document.getElementById('qr'),D=null,P=null,L=0,PL=0;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function nk(s){return s.toLowerCase().replace(/saint /g,'st ').replace(/-/g,' ').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
+function row(d,x){return '<li><a href="'+d[4]+'">'+esc(d[0])+'</a> <span>'+esc(d[1])+', '+d[2]+' &middot; USDOT '+d[3]+(x||'')+'</span></li>'}
+function mi(a,b,c,e){var r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((e-b)*r/2),h=x*x+Math.cos(a*r)*Math.cos(c*r)*y*y;return 3958.8*2*Math.asin(Math.sqrt(h))}
+function near(p){var m=[];for(var i=0;i<D.length;i++){var d=D[i];if(d.length>6)m.push([mi(p[2],p[3],d[5],d[6]),d])}m.sort(function(a,b){return a[0]-b[0]});return m.slice(0,6)}
+function show(){var raw=q.value.trim();if(raw.length<2||!D){o.innerHTML='';return}
+var v=nk(raw),w=v.split(' '),r=[],st='',city=v,m=raw.match(/^(.*?)[,\s]+([A-Za-z]{2})$/);
+if(m){st=m[2].toUpperCase();city=nk(m[1])}
+for(var i=0;i<D.length&&r.length<12;i++){var d=D[i],h=' '+nk(d[0]+' '+d[1]+' '+d[2]+' '+d[3]);if(w.every(function(x){return h.indexOf(' '+x)>=0}))r.push(d)}
+var cityHit=D.some(function(d){var c=nk(d[1]);return c===v||(st&&c===city&&d[2]===st)}),out='';
+if(!cityHit&&v.length>=3){if(!P){loadP()}else{var ps=P.filter(function(p){return nk(p[0])===v||(st&&nk(p[0])===city&&p[1]===st)});
+if(st){var e=ps.filter(function(p){return p[1]===st&&nk(p[0])===city});if(e.length)ps=e}
+ps.slice(0,4).forEach(function(p){var n=near(p);if(!n.length)return;
+out+='<li class="nh"><b>No movers are listed in '+esc(p[0])+', '+p[1]+'.</b> The closest listed movers:</li>'+n.map(function(x){return row(x[1],' &middot; about '+Math.round(x[0])+' miles away')}).join('')});
+if(out)out+='<li class="nn">Distances are straight lines between city centres, not driving miles. A mover does not have to be near you to move you.</li>'}}
+if(r.length)out+=(out?'<li class="nh"><b>Movers matching &ldquo;'+esc(raw)+'&rdquo; by name:</b></li>':'')+r.map(function(d){return row(d)}).join('');
+o.innerHTML=out||'<li>No mover or city by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href="/guides/">See how to check any mover</a>.</li>'}
+function load(){if(L)return;L=1;fetch('/assets/movers.json').then(function(r){return r.json()}).then(function(j){D=j;show()})}
+function loadP(){if(PL)return;PL=1;fetch('/assets/places.json').then(function(r){return r.json()}).then(function(j){P=j;show()})}
+q.addEventListener('focus',load);q.addEventListener('input',function(){load();show()})})();"""
 
 def cards(pages):
     return '<ul class="cards">' + "".join(
@@ -101,17 +125,22 @@ def build(site, built):
     if site.key == "move" and getattr(site, "search_index", None):
         import json as _json
         (site.dist / "assets").mkdir(exist_ok=True)
-        (site.dist / "assets" / "movers.json").write_text(_json.dumps(sorted(site.search_index), separators=(",", ":"), ensure_ascii=False))
+        idx = sorted(site.search_index)
+        rows = [r[:5] for r in idx]
+        pf, zf = pathlib.Path("data/move/places.json"), pathlib.Path("data/move/zcta.json")
+        if pf.exists():
+            places = _json.loads(pf.read_text())["places"]
+            zips = _json.loads(zf.read_text())["zips"] if zf.exists() else {}
+            nk = lambda s: re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", "", s.lower().replace("saint ", "st ").replace("-", " "))).strip()
+            pm = {(nk(n), st): (la, lo) for n, st, la, lo in places}
+            for r, out in zip(idx, rows):
+                pt = zips.get(r[5] if len(r) > 5 else "") or pm.get((nk(r[1]), r[2]))   # ZIP on the federal record first, then the city name
+                if pt: out.extend(pt)
+            (site.dist / "assets" / "places.json").write_text(_json.dumps(places, separators=(",", ":"), ensure_ascii=False))
+        (site.dist / "assets" / "movers.json").write_text(_json.dumps(rows, separators=(",", ":"), ensure_ascii=False))
         bar = ('<form class="lookup" role="search" onsubmit="return false"><label for="q"><b>Look up a mover</b></label>'
                '<input id="q" type="search" autocomplete="off" placeholder="Company name, city or USDOT number" aria-controls="qr">'
-               '<ul id="qr" aria-live="polite"></ul></form>'
-               "<script>(function(){var q=document.getElementById('q'),o=document.getElementById('qr'),D=null,L=0;"
-               "function esc(s){return s.replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}"
-               "function show(){var v=q.value.trim().toLowerCase();if(v.length<2||!D){o.innerHTML='';return}var w=v.split(/\\s+/),r=[];"
-               "for(var i=0;i<D.length&&r.length<12;i++){var d=D[i],h=(d[0]+' '+d[1]+' '+d[2]+' '+d[3]).toLowerCase();if(w.every(function(x){return h.indexOf(x)>=0}))r.push(d)}"
-               "o.innerHTML=r.length?r.map(function(d){return '<li><a href=\"'+d[4]+'\">'+esc(d[0])+'</a> <span>'+esc(d[1])+', '+d[2]+' &middot; USDOT '+d[3]+'</span></li>'}).join(''):'<li>No mover by that name in this database. It lists movers with active federal authority and at least 5 trucks. <a href=\"/guides/\">See how to check any mover</a>.</li>'}"
-               "function load(){if(L)return;L=1;fetch('/assets/movers.json').then(function(r){return r.json()}).then(function(j){D=j;show()})}"
-               "q.addEventListener('focus',load);q.addEventListener('input',function(){load();show()})})();</script>") + bar
+               '<ul id="qr" aria-live="polite"></ul></form><script>' + LOOKUP_JS + '</script>') + bar
     k = top.find('class="tiles"')
     k = top.find("</ul>", k) if k >= 0 else -1
     top = (top[:k + 5] + bar + top[k + 5:]) if k >= 0 else top + bar   # quote bar straight under the hero tiles
