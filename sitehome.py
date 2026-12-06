@@ -2,6 +2,7 @@ import pathlib, re
 """Home page, section hubs and About page. Hubs are only built for sections that have pages."""
 from html import escape as esc
 import art
+import json as _json
 
 HUBS = {
     "pet": {
@@ -9,6 +10,7 @@ HUBS = {
         "/states/": ("Your rights by state", "Pet insurance laws by state: your rights", "What your state's pet insurance law does for you: limits on waiting periods, days to cancel for a refund, and what insurers must tell you."),
         "/questions/": ("Before you buy: common questions", "Pet insurance questions, answered plainly", "Plain answers to the questions pet owners ask before buying insurance, with the law behind each answer."),
         "/vet-costs/": ("Veterinary costs", "What vet care costs", "What common veterinary procedures cost, from published public sources."),
+        "/breeds/": ("Insurance by breed", "Pet insurance by dog breed", "For each breed: the health problems vets record most often, from published studies, and the policy terms to read with them in mind."),
     },
     "cat": {
         "/questions/": ("Before you insure your cat", "Cat insurance questions, answered plainly", "Plain answers to what cat owners ask before buying insurance, with the law or federal record behind each answer."),
@@ -111,7 +113,18 @@ def build(site, built):
                + f'<li>{art.ICON["scale"]}<b>3. Preexisting conditions</b>What counts, and who has to prove it. <a href="/questions/pet-insurance-preexisting-conditions-law/">Read the rules</a>.</li>'
                + f'<li>{art.ICON["shield"]}<b>4. Who is really behind the brand</b>The name on the ad is often not the insurer. <a href="/companies/">Look up a company</a>.</li></ul>'
                + f'<p>{c["what"]}</p>')
-        order = ["/questions/", "/states/", "/companies/", "/vet-costs/"]
+        bp = by_hub.get("/breeds/", [])
+        if bp:
+            names = [[x["path"].split("pet-insurance-for-")[1].strip("/").replace("-", " "), x["path"]] for x in bp]
+            top += ('<form class="lookup" role="search" onsubmit="return false"><label for="bq"><b>Search by breed</b></label>'
+                    '<input id="bq" type="search" autocomplete="off" placeholder="Type a dog breed, such as French Bulldog" aria-controls="bqr"><ul id="bqr" aria-live="polite"></ul></form>'
+                    '<script>(function(){var B=' + _json.dumps(names) + ',q=document.getElementById("bq"),o=document.getElementById("bqr");'
+                    'function t(s){return s.replace(/\\b[a-z]/g,function(c){return c.toUpperCase()})}'
+                    'q.addEventListener("input",function(){var v=q.value.toLowerCase().replace(/[^a-z ]/g,"").trim();if(v.length<2){o.innerHTML="";return}'
+                    'var r=B.filter(function(b){return b[0].indexOf(v)>=0||v.indexOf(b[0])>=0||(v.indexOf("frenchie")>=0&&b[0]=="french bulldog")||(v.indexOf("gsd")>=0&&b[0]=="german shepherd")});'
+                    'o.innerHTML=r.length?r.map(function(b){return \'<li><a href="\'+b[1]+\'">Pet insurance for a \'+t(b[0])+\'</a></li>\'}).join(""):'
+                    '\'<li>We do not have a page for that breed yet. The same checks apply to any dog: <a href="/questions/pet-insurance-preexisting-conditions-law/">what counts as preexisting</a>. <a href="/breeds/">See the breeds we cover</a>.</li>\'})})();</script>')
+        order = ["/breeds/", "/questions/", "/states/", "/companies/", "/vet-costs/"]
         sections = ""
         for hub in order:
             ps = by_hub.get(hub)
@@ -123,7 +136,6 @@ def build(site, built):
                + f'<p>{c["what"]}</p>')
     bar = site.cta_top({"path": "/"})
     if site.key == "move" and getattr(site, "search_index", None):
-        import json as _json
         (site.dist / "assets").mkdir(exist_ok=True)
         idx = sorted(site.search_index)
         rows = [r[:5] for r in idx]

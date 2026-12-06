@@ -27,3 +27,8 @@ If a step cannot be done safely (a source is down, a law is unclear, the build f
 
 ## Standing note from Ward (Dec 1, 2026)
 He is hands-off. Affiliate sign-ups wait until about February to March 2027, if traffic looks OK. Until he signs up, every partner link stays unpaid and the pages keep saying so. Do not email him unless he must act.
+
+## Breed pages (added Dec 6, 2026)
+- Pet site only. One new breed per check-up at most, in the demand order listed in NOTES.md (Dec 6 entry), and only when an open-access study under CC BY (such as a Royal Veterinary College VetCompass breed study) gives the figures. Read every figure twice, from two copies. Credit the authors and link the license on the page.
+- Never put a price on a breed page. Never describe a named insurer's terms. Insurer websites and SERFF stay blocked.
+- Add the breed as one entry in `tools/mk_pet_breed.py`, run it, then `python3 build.py`, and check the log ends with all three "pages built" lines before committing.

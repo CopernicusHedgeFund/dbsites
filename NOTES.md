@@ -129,3 +129,20 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Files: tools/places_fetch.py, sitehome.py (LOOKUP_JS), movers.py (ZIP added to search index, stripped before publishing), /assets/places.json (loaded only when needed).
 - Lesson: one commit went out after a failed build and briefly removed 26 built files from dist_move; the cloud job rebuilt them within seconds, before the hourly publish. Always check the build log ends with all three "pages built" lines before `git add`.
 - No tracking added on these result links: they go to our own mover pages.
+
+## Dec 6, 2026: breed pages and breed search (handoff from the shelter/rescue session)
+- Ward (via handoff): "i like the idea of being able to search by breed on all sites."
+- Before: neither pet site had any breed content.
+- Keyword Planner (Ward's Google Ads account, United States, Google, Nov 2025 to Oct 2026, avg monthly searches; exact phrases looked up, 152 phrases):
+  - French bulldog: insurance 590, pet insurance 480, insurance cost 20. Bulldog: 590 / 170 / 10. English bulldog: 50 / 170 / 10. Dachshund: 50 / 210 / 10. Pit bull: insurance 210, cost 30 (much of this is likely home liability insurance, not pet insurance).
+  - German shepherd 70 / 110 / 10. Corgi: "pet insurance for corgi" 170, "corgi pet insurance" 20. Pug 70 / 90 / 10. Golden retriever 30 / 110 / 10. Labrador 40 / 70 / 10. Great dane 30 / 70 / 10. Chihuahua 30 / 70 / 10.
+  - Rottweiler 30 / 40 / 10. Shih tzu 20 / 50 / 10. Greyhound 20 / 30 / 10. Boxer 40 / 10. Goldendoodle 10 / 20 + "pet insurance for goldendoodle" 20. Bernese 20 / 20. Doberman 20 / 10 / 10. Husky pet insurance 20, cost 10, "pet insurance for husky" 10. Beagle pet insurance 30. Yorkie 20 / 10. Cocker spaniel 10 / 10 / 10. Labradoodle 10 / 10 / 10. Basset 10 + cost 10. Border collie 10 / 10. Australian shepherd 10. Cavalier 10. Poodle 10.
+  - Zero: collie, sheltie, great pyrenees.
+  - NOT dog demand (company names): "corgi insurance" 9,900, "husky insurance" 6,600, "beagle insurance" 1,000.
+  - Cats: Maine coon 10 / 10 / 10. Bengal 10 / 10. Ragdoll 10 / 10. Persian 10. Siamese 10. Sphynx 10. Too small to justify cat breed pages now.
+- Content source decision: the handoff suggested insurers' pages and state rate filings. Both are blocked in data/sources.json (Lemonade's terms bar reuse, Trupanion's terms could not be read, SERFF bars automated download), and house rules bar describing a named insurer's terms or prices. So: no prices on breed pages. Health figures come from open-access Royal Veterinary College VetCompass studies (CC BY 4.0), cleared as `vetcompass_oa`; each figure read twice from two copies. Law rows are copied from rows already on the site (Nebraska act).
+- Built first batch (3): /breeds/pet-insurance-for-french-bulldog/, -german-shepherd/, -pug/. About 1,800 words each. Affiliate bar at top and box at bottom come automatically. Number tiles at top.
+- Also: "By breed" in the pet menu, /breeds/ hub, "Search by breed" box on the pet home page (jumps to the breed page; unknown breed gets a pointer to the general checks), and a breed link line on every pet question and state page.
+- Source quirks: the French Bulldog paper gives the total dog count as 445,557 in the abstract and 455,557 in the results, so the total is not used. Pug paper is England only, 2013 subset of 1,009.
+- Generator: tools/mk_pet_breed.py (add a breed = add one BREEDS entry). Run it before build.py.
+- Next breeds, by demand, need a VetCompass (or other CC BY) paper each, read twice: English bulldog/bulldog (PLOS One 2019, CC BY), dachshund, corgi, golden retriever, labrador, great dane, chihuahua, rottweiler, shih tzu, greyhound, boxer. Not cross-linked to the rescue or shelter sites, per the handoff.

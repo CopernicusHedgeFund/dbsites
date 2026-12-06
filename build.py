@@ -27,7 +27,7 @@ SITES = {
         "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet",
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
         "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
-        "nav": [("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
+        "nav": [("/breeds/", "By breed"), ("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
         "actions": [("/get-insurance/", "Get insurance now"), ("/talk-to-a-vet/", "Talk to a vet"), ("/shop/", "Shop")],
         "what": ("We help pet owners shop for pet insurance with their eyes open: how long you can be made to wait for coverage, "
                  "how many days you have to change your mind, what counts as a preexisting condition, and what your state makes "
@@ -223,6 +223,10 @@ class Site:
             body += "<h2>Common questions</h2>\n" + "".join(f'<h3>{esc(q)}</h3>\n<p>{a}</p>\n' for q, a in p["faqs"])
             ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in p["faqs"]]})
+        if self.key == "pet" and p["path"].startswith(("/questions/", "/states/")):
+            bl = [json.loads(x.read_text()) for x in sorted((ROOT / "data/pet/pages").glob("breed-*.json"))]
+            if bl:
+                body += '<p><b>Insuring a particular breed?</b> See what to check for ' + ", ".join(f'<a href="{x["path"]}">{esc(x["path"].split("pet-insurance-for-")[1].strip("/").replace("-", " ").title())}s</a>' for x in bl) + ', or <a href="/breeds/">all breeds</a>.</p>\n'
         body += self.cta(p)
         body += f'<div class="box">{self.c["advice"]}</div>'
         if not self.gate(p["path"], body, facts):

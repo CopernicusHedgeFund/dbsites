@@ -281,5 +281,16 @@
   "checked": "December 3, 2026",
   "terms_url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
   "note": "A federal agency's own reference file, published for free download. The gazetteer pages set no license or reuse limits. We use only place names and their centre-point coordinates, to work out straight-line distances between cities in the search box."
+ },
+ "vetcompass_oa": {
+  "name": "Royal Veterinary College VetCompass studies (open-access journal articles)",
+  "sites": [
+   "pet",
+   "cat"
+  ],
+  "verdict": "cleared",
+  "checked": "December 6, 2026",
+  "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+  "note": "Peer-reviewed studies of UK veterinary records, published open access in Canine Genetics and Epidemiology under the Creative Commons Attribution 4.0 International License, which allows reuse and adaptation with credit. Each article's own license statement was read on the article page. We credit the authors, link the article and the license on every page that uses it, and say that the wording and selection are ours. Each figure was read twice, from two copies of the article."
  }
 }
