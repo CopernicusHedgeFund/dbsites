@@ -146,3 +146,6 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Source quirks: the French Bulldog paper gives the total dog count as 445,557 in the abstract and 455,557 in the results, so the total is not used. Pug paper is England only, 2013 subset of 1,009.
 - Generator: tools/mk_pet_breed.py (add a breed = add one BREEDS entry). Run it before build.py.
 - Next breeds, by demand, need a VetCompass (or other CC BY) paper each, read twice: English bulldog/bulldog (PLOS One 2019, CC BY), dachshund, corgi, golden retriever, labrador, great dane, chihuahua, rottweiler, shih tzu, greyhound, boxer. Not cross-linked to the rescue or shelter sites, per the handoff.
+
+## Dec 7, 2026 7:35am: traffic snapshot job fix
+- A hand-run snapshot failed: the server did not answer within 90 seconds (14:31 UTC), and the job stopped on a missing-file error instead of trying again. Fixed the retry loop in traffic.yml so a timeout is retried up to 4 times, then skipped quietly. The retry a few minutes later worked; the sites were up.

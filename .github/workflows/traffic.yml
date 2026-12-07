@@ -30,8 +30,8 @@ jobs:
           echo "::add-mask::$T"
           for n in 1 2 3 4; do
             code=$(curl -sS -m 90 -A "dbsites-traffic-snapshot" --data-urlencode "t=$T" "https://movingcompanylookup.com/api/traffic.php" -o out/data/traffic_live.json -w "%{http_code}" || echo 000)
-            if [ "$code" = "200" ] && head -c 1 out/data/traffic_live.json | grep -q '{'; then break; fi
-            echo "attempt $n: $code"; head -c 600 out/data/traffic_live.json; echo
+            if [ "$code" = "200" ] && head -c 1 out/data/traffic_live.json 2>/dev/null | grep -q '{'; then break; fi
+            echo "attempt $n: $code"; head -c 600 out/data/traffic_live.json 2>/dev/null || true; echo
             # server busy for a moment (e.g. the hourly :37 site update): skip quietly, the next run catches up
             [ "$n" = 4 ] && { echo "::warning::server busy, skipping this snapshot"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0; }
             sleep 45
