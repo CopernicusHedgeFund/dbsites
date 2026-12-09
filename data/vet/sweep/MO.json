@@ -6,7 +6,8 @@
   "Columbia": "2026-12-09",
   "Saint Louis": "2026-12-09",
   "Lee's Summit": "2026-12-09",
-  "Blue Springs": "2026-12-09"
+  "Blue Springs": "2026-12-09",
+  "Joplin": "2026-12-09"
  },
  "records": [
   {
@@ -566,6 +567,135 @@
    "species": "dogs and cats",
    "src": [
     "https://www.fixemkc.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Joplin Humane Society Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Joplin",
+   "street": "140 E. Emperor Lane",
+   "zip": "64801",
+   "phone": "417-623-3642",
+   "website": "https://www.joplinhumane.org/",
+   "service_area": "Joplin and the Four State region; no income or location restrictions",
+   "run_by": "nonprofit humane society",
+   "about": "Joplin Humane Society runs a low-cost spay and neuter clinic inside its shelter on Emperor Lane. The clinic says it has no restrictions based on income or location. Dogs of any size and cats have flat surgery prices, and vaccines, tests, preventatives and microchips can be added only at the time of surgery. The shelter has also held occasional low-cost vaccine clinics with posted dates, and says it does not currently offer regular vaccine or wellness clinics. A non-refundable deposit is required when booking and is applied to the day-of cost.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies, distemper and Bordetella vaccines with surgery",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm preventatives",
+    "occasional low-cost vaccine clinic events",
+    "rabbit sterilization"
+   ],
+   "eligibility": "Open to all pet owners with no income or location restrictions. Pets over 4 months need a current rabies vaccine or one is given for $20. Vaccines and extras are only available with surgery.",
+   "prices": [
+    {
+     "item": "dog spay or neuter (any size)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine (canine or feline)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "take-home pain meds",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia/FIV test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule a spay/neuter online through the clinic page; owners with a voucher should call the shelter to book; a non-refundable deposit is taken at scheduling.",
+   "hours": "Shelter adoption hours Mon-Thu 1-5pm, Fri 1-7pm, Sat 10am-5pm, Sun 1-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Visa, MasterCard, Discover and cash only.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.joplinhumane.org/clinic.html",
+    "https://www.joplinhumane.org/services-offered.html",
+    "https://www.joplinhumane.org/low-cost-vaccine-clinic.html",
+    "https://www.joplinhumane.org/hours--directions.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Spay & Neuter Collaborative of Kansas City (SNCKC)",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.snckc.org/",
+   "service_area": "Kansas City area; pets must live within 45 miles of Kansas City, MO",
+   "run_by": "collaboration of animal welfare organizations",
+   "about": "Spay & Neuter Collaborative of Kansas City arranges free spay and neuter surgery for owned dogs and cats at events held every few months with partner veterinary clinics. Pets also receive basic vaccinations and a microchip at surgery. Event dates are announced only on social media a couple of weeks ahead, with instructions for booking that differ by location. A Priority Pet Helpline can arrange faster free surgery for pets in urgent situations, such as large dogs, possibly pregnant pets, owners whose housing is at risk or people who are houseless. The group says it has altered nearly 2,500 pets since late 2023.",
+   "services": [
+    "free spay/neuter events",
+    "basic vaccinations at surgery",
+    "microchip at surgery",
+    "Priority Pet Helpline for urgent cases",
+    "list of low-cost spay/neuter clinics"
+   ],
+   "eligibility": "Owned pets living within 45 miles of Kansas City, MO. Feral/community cats and pets in the care of a shelter or rescue are not accepted. Some locations have residency restrictions and some only do dogs or only cats. Priority helpline: dogs 70 lbs or more, possibly pregnant pets, housing at risk because the pet is not fixed, or owner is houseless.",
+   "prices": [],
+   "booking": "Watch the group's social media for event announcements and the appointment link; priority cases complete the helpline form on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snckc.org/",
+    "https://www.snckc.org/faq",
+    "https://www.snckc.org/prioritypethelpline",
+    "https://www.snckc.org/about"
    ],
    "checked": "December 2026"
   }
