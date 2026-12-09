@@ -1,0 +1,311 @@
+{
+ "state": "US",
+ "state_done": false,
+ "cities": {},
+ "records": [
+  {
+   "name": "RedRover Relief",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Sacramento",
+   "zip": "95818",
+   "phone": "(916) 429-2457",
+   "website": "https://redrover.org/relief/",
+   "run_by": "national nonprofit (United Animal Nations, doing business as RedRover)",
+   "about": "RedRover Relief is the emergency veterinary assistance program of the national nonprofit RedRover, based in Sacramento, California. Its Urgent Care Grants give financial help for lifesaving veterinary care to good Samaritans, animal rescuers and pet owners who face economic hardship when an animal is in a life-threatening situation. RedRover reports that 580 animals received Urgent Care grants in 2025, totaling $173,132. The organization also runs Safe Escape grants that pay for pet boarding so families can leave domestic violence together with their pets; those applications must be completed by a domestic violence shelter advocate.",
+   "services": [
+    "Urgent Care Grants for life-threatening veterinary emergencies",
+    "Safe Escape grants for pet boarding for domestic violence survivors (application by a shelter advocate)",
+    "advice and resources for pet owners in crisis"
+   ],
+   "eligibility": "Pet guardians, rescuers and good Samaritans with economic hardship and an animal in a life-threatening situation; Safe Escape applications must come from a domestic violence shelter advocate.",
+   "booking": "Apply through the Apply for Help and Get Help pages on redrover.org; questions by phone or at the Sacramento address.",
+   "species": "pets and animals in life-threatening situations",
+   "src": [
+    "https://redrover.org/relief/",
+    "https://redrover.org/get-help/"
+   ],
+   "state": "US",
+   "street": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "Frankie's Friends",
+   "kinds": [
+    "bill_help"
+   ],
+   "phone": "888.465.PETS",
+   "website": "https://www.frankiesfriends.org/",
+   "run_by": "national nonprofit",
+   "about": "Frankie's Friends provides financial assistance grants to family-owned pets that need lifesaving emergency or specialty veterinary care when the caregivers cannot afford the full cost. Programs cover emergency and specialty care, cancer treatment under a veterinary oncologist, a Florida program, a program for two named Rhode Island zip codes (02777 and 02818), a fund for approved rescues, a disaster relief fund, and dialysis and plasma exchange access. Funding is limited, so pets treated at hospitals that run their own assistance funds, including Banfield, BluePearl and VCA, are not eligible.",
+   "services": [
+    "emergency and specialty veterinary care grants",
+    "cancer treatment assistance for pets under a veterinary oncologist",
+    "disaster relief grants for pets and nonprofits",
+    "dialysis and plasma exchange access program"
+   ],
+   "eligibility": "The pet must have been seen by a licensed veterinarian who gives a good prognosis with treatment; the treatment plan must not yet be paid, since payments already made are not reimbursed; pets treated at hospitals with their own assistance funds (such as Banfield, BluePearl, VCA) are not helped.",
+   "booking": "Complete the online application on frankiesfriends.org; questions at 888.465.PETS or giving@frankiesfriends.com.",
+   "species": "family-owned pets",
+   "src": [
+    "https://www.frankiesfriends.org/programs",
+    "https://www.frankiesfriends.org/apply-for-assistance-4"
+   ],
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "Paws 4 A Cure",
+   "kinds": [
+    "bill_help"
+   ],
+   "website": "https://paws4acure.org/",
+   "run_by": "all-volunteer 501(c)(3) nonprofit",
+   "about": "Paws 4 A Cure is an all-volunteer nonprofit that gives financial assistance for urgent veterinary care to dogs and cats across the United States, regardless of breed, age or diagnosis. It covers treatment of illness and injury, including medication, insulin, heartworm-positive treatment and equipment such as wheelchairs. It does not help with spay or neuter, vaccines, flea and tick or heartworm prevention, routine visits, euthanasia or cremation, and it does not pay outstanding bills. Its site says funds are critically low and approved help is currently capped at $200.",
+   "services": [
+    "urgent veterinary care assistance for dogs and cats",
+    "medication and insulin assistance",
+    "heartworm-positive treatment and mobility equipment assistance"
+   ],
+   "eligibility": "Pet owners (not rescues or breeders) with proof of financial hardship; the pet needs a diagnosis and treatment plan first; the practice must be in the United States and willing to work with nonprofits; approved owners must complete a Paws 4 A Cure fundraising page.",
+   "booking": "Download the application packet from the Ask For Help page; submit it with proof-of-hardship documents; the treating practice then receives a veterinary packet by email.",
+   "prices": [
+    {
+     "item": "maximum assistance per approved application",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://paws4acure.org/",
+    "https://paws4acure.org/askforhelp/"
+   ],
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "The Onyx & Breezy Foundation",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Tuxedo Park",
+   "zip": "10987",
+   "website": "https://www.onyxandbreezy.org/",
+   "run_by": "501(c)(3) nonprofit foundation",
+   "about": "The Onyx & Breezy Foundation, based in Tuxedo Park, New York, has helped animals since 2004 and makes grants to pet owners facing medical hardship as well as to shelters and rescues. Individuals apply with a complete package: tax return, diagnosis and prognosis, a cost estimate and contact information, plus proof of a CareCredit application and its approval or denial. Payments go directly to veterinarians, pharmacies and other providers. The foundation does not pay past veterinary bills, and incomplete packages are not reviewed.",
+   "services": [
+    "grants toward necessary veterinary treatment for owners with hardship",
+    "grants to nonprofit shelters and rescues"
+   ],
+   "eligibility": "Individuals must submit a tax return and apply for CareCredit first, providing proof of denial or approval with available balance; funding is for current necessary treatment, not past bills.",
+   "booking": "Download the individual questionnaire PDF from the Grants page and send the complete package by email as PDFs (ten pages maximum) or by mail.",
+   "species": "pets",
+   "src": [
+    "https://onyxandbreezy.org/pages/grants",
+    "https://onyxandbreezy.org/pages/grant-faqs"
+   ],
+   "state": "US",
+   "street": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "Pet Assistance, Inc.",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "New Preston",
+   "website": "https://www.petassistanceinc.org/",
+   "run_by": "nonprofit",
+   "about": "Pet Assistance, Inc. (PAi), based in New Preston, Connecticut, aims to keep pets in their homes during financial and medical crises by helping owners with emergency veterinary bills. Its site argues that helping an owner pay is less costly and more humane than sending the pet to a shelter. For torn cruciate ligament cases it says it may help only when the total cost of a TPLO surgery is under $3700, and it asks applicants to be flexible about which repair method they choose.",
+   "services": [
+    "help with emergency veterinary bills",
+    "advice on lower-cost cruciate ligament repair options"
+   ],
+   "eligibility": "For cruciate ligament repair, total TPLO cost must be under $3700 and the owner flexible about repair method.",
+   "booking": "See the application on petassistanceinc.org; contact by mail at Box 2015, New Preston, CT 06777.",
+   "species": "pets",
+   "src": [
+    "https://www.petassistanceinc.org/"
+   ],
+   "state": "US",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "SpayUSA (North Shore Animal League America)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Port Washington",
+   "phone": "(800) 248-7729",
+   "website": "https://www.animalleague.org/spayusa",
+   "run_by": "national referral network run by North Shore Animal League America, a nonprofit",
+   "about": "SpayUSA is a nationwide referral network for affordable spay and neuter services, run by North Shore Animal League America. Its site says it has helped hundreds of thousands of people for over 20 years and matches callers with the nearest and most appropriate of about 2,000 participating programs and veterinarians, some open to anyone and some income-based. Clients pay the veterinarian at the time of surgery. Participating veterinarians offer discounted spay and neuter rates, and a referral certificate is required.",
+   "services": [
+    "referral to low-cost spay and neuter clinics and veterinarians",
+    "referral form and certificate for discounted surgery",
+    "feral cat subsidy program in NY, NJ, CT and PA"
+   ],
+   "booking": "Call (800) 248-7729 or fill out the referral form to receive the required certificate.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalleague.org/spayusa",
+    "https://www.animalleague.org/get-involved/spay-usa/pet-owner-faqs/"
+   ],
+   "state": "US",
+   "street": "",
+   "zip": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "United Spay Alliance",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "website": "https://www.unitedspayalliance.org/",
+   "run_by": "nonprofit",
+   "about": "United Spay Alliance works to make affordable, accessible and timely spay and neuter services available nationwide. It does this through a national network of state and local spay/neuter referral organizations, research, education and public outreach, and advocacy for spay/neuter policy. Its site includes a state and local program locator map that pet owners can use to find programs, and it runs wet lab training for veterinary professionals.",
+   "services": [
+    "state and local spay/neuter program locator",
+    "network of state and local referral organizations",
+    "training wet labs for veterinary teams"
+   ],
+   "booking": "Use the program locator map on the site to find a state or local program.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.unitedspayalliance.org/",
+    "https://www.neighborhoodcats.org/low-cost-spay-neuter"
+   ],
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  },
+  {
+   "name": "ASPCA Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "free_vet"
+   ],
+   "website": "https://www.aspca.org/veterinary-services",
+   "run_by": "national nonprofit (ASPCA)",
+   "service_area": "New York City, Los Angeles area, Miami, Asheville and Western North Carolina",
+   "about": "The ASPCA runs appointment-based veterinary services in several U.S. locations. In New York City it offers urgent care in Manhattan and affordable primary care in Brooklyn, the Bronx and Queens for low-income residents, plus a virtual waitlist for low-cost spay and neuter. In Los Angeles it offers free spay and neuter on a mobile clinic and a waitlist for South Los Angeles residents, plus affordable primary care in Carson. It also serves Miami's Liberty City area and offers low-cost spay and neuter in Western North Carolina.",
+   "services": [
+    "affordable primary pet care for low-income residents",
+    "urgent care in Manhattan",
+    "free spay and neuter on a Los Angeles County mobile clinic",
+    "low-cost spay and neuter in Western North Carolina"
+   ],
+   "eligibility": "Most programs are for low-income residents of the named neighborhoods; check each location page.",
+   "booking": "Appointment-based or by virtual waitlist; choose your location on the ASPCA veterinary services page.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aspca.org/veterinary-services",
+    "https://www.aspca.org/pet-care/general-pet-care/low-cost-spayneuter-programs"
+   ],
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026"
+  },
+  {
+   "name": "Scratch Pay",
+   "kinds": [
+    "bill_help"
+   ],
+   "website": "https://scratchpay.com/",
+   "phone": "855-727-2395",
+   "run_by": "financial technology company (Scratch Financial, Inc.); plans issued by WebBank",
+   "about": "Scratch Pay offers payment plans for veterinary care at participating practices; its site says more than 17,000 providers accept it as of September 2025. Plans run 12 or 24 monthly payments with a $15 down payment and an APR of 0-36 percent, and interest is waived on eligible 12- or 18-month plans paid within six months. Checking eligibility does not affect a credit score, though repayment may be reported to credit bureaus if a loan is accepted. Plans are subject to eligibility and may not be available in all states, and late fees apply.",
+   "services": [
+    "12 and 24 month payment plans for vet bills",
+    "find a participating practice tool"
+   ],
+   "eligibility": "Subject to approval and state availability; apply online or at a participating practice.",
+   "prices": [
+    {
+     "item": "down payment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "APR range",
+     "price": "0-36%",
+     "as_shown": "December 2026"
+    }
+   ],
+   "payment": "Financing through Scratch Pay at participating practices.",
+   "species": "pets",
+   "src": [
+    "https://scratchpay.com/",
+    "https://scratchpay.com/how-it-works/"
+   ],
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "service_area": "nationwide"
+  }
+ ]
+}
