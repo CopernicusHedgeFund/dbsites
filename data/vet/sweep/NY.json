@@ -13,7 +13,10 @@
   "Latham": "2026-12-09",
   "Schenectady": "2026-12-09",
   "Staten Island": "2026-12-09",
-  "Borough of Queens": "2026-12-09"
+  "Borough of Queens": "2026-12-09",
+  "Astoria": "2026-12-09",
+  "Ithaca": "2026-12-09",
+  "Hamburg": "2026-12-09"
  },
  "records": [
   {
@@ -1001,6 +1004,111 @@
    "species": "dogs and cats",
    "src": [
     "https://www.thekiafoundation.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Queens Low Cost Veterinary Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Astoria",
+   "street": "2827 Steinway Street",
+   "zip": "11103",
+   "phone": "(718) 685-2332",
+   "website": "https://queensvet.online",
+   "service_area": "Astoria and western Queens",
+   "run_by": "private veterinary clinic that describes itself as low cost",
+   "about": "Queens Low Cost Veterinary Center on Steinway Street in Astoria says it offers veterinary care at affordable prices so owners do not need a second mortgage to treat a pet. It lists exams and rabies vaccines at $25 each, cat neuters at $50 for pets current on vaccines and tested for FeLV/FIV, and spays at $200 up to 20 pounds. Dental scaling, major soft-tissue and orthopedic surgery, digital X-ray, in-house lab work, microchipping and euthanasia are also listed. Blood work, X-rays, anesthesia, hospitalization and medication are charged additionally on surgeries.",
+   "services": [
+    "wellness exams",
+    "vaccines for dogs and cats",
+    "low cost spay and neuter",
+    "dental scaling and polishing",
+    "digital X-ray and lab",
+    "major soft tissue and orthopedic surgery",
+    "microchip",
+    "euthanasia"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat spay up to 20 pounds",
+     "price": "$200 (plus $5 per pound over 20)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "full dental scaling and polishing",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "major surgeries such as bladder stones, pyometra, foreign body removal",
+     "price": "$750-$1750 starting range with prior diagnostics",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (718) 685-2332 or call/text (646) 994-7962.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://queensvet.online"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "SPCA of Tompkins County Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Ithaca",
+   "street": "1640 Hanshaw Road",
+   "zip": "14850",
+   "phone": "(607) 257-1822 ext. 244",
+   "website": "https://www.spcaonline.com/spay-neuter",
+   "service_area": "Tompkins and surrounding counties; qualified New York State residents",
+   "run_by": "SPCA of Tompkins County (nonprofit), with partner Shelter Outreach Services",
+   "about": "The SPCA of Tompkins County runs a public low cost spay and neuter clinic for qualified New York State residents as well as local residents of Tompkins and surrounding counties. Clinics are typically held every Tuesday and some weekends, by appointment only. Working with its partner Shelter Outreach Services, the SPCA offers several programs for cats and dogs, including ones for people receiving public assistance. Owners complete a spay/neuter application that can be mailed, dropped off or emailed. The shelter also lists free rabies clinics among its services.",
+   "services": [
+    "low cost spay and neuter for cats and dogs",
+    "programs for owners on public assistance",
+    "spay/neuter application support"
+   ],
+   "eligibility": "Qualified New York State residents and local residents of Tompkins and surrounding counties; some programs for people on public assistance. Application required.",
+   "prices": [],
+   "booking": "Appointments required: call (607) 257-1822 ext. 244 or email clinic@spcaonline.com for an application.",
+   "hours": "Clinics typically every Tuesday and some weekends; shelter Wed 12-4:30PM, Thu 12-6:30PM, Fri-Sun 12-4:30PM, Mon by appointment, Tue closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.spcaonline.com/spay-neuter",
+    "https://www.spcaonline.com/"
    ],
    "checked": "December 2026"
   }
