@@ -2,7 +2,12 @@
  "state": "RI",
  "state_done": true,
  "cities": {
-  "Warwick": "2026-12-09"
+  "Warwick": "2026-12-09",
+  "East Greenwich": "2026-12-09",
+  "Providence": "2026-12-09",
+  "Cumberland": "2026-12-09",
+  "East Providence": "2026-12-09",
+  "West Warwick": "2026-12-09"
  },
  "records": [
   {
@@ -224,6 +229,149 @@
    "species": "dogs and cats",
    "src": [
     "https://www.rispca.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Providence Animal Rescue League Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Providence",
+   "street": "34 Elbow St",
+   "zip": "02903",
+   "phone": "(401) 421-1399",
+   "website": "https://www.parl.org/spay-neuter",
+   "service_area": "Providence and Rhode Island; no residency rule stated",
+   "run_by": "nonprofit animal rescue league (PARL)",
+   "about": "The Providence Animal Rescue League books dog and cat spay and neuter surgery by phone or email, with a wait list because of demand. Prices drop sharply for owners who show proof of state or federal assistance, and a multi-pet discount applies to those households. Dog prices include routine vaccines, an e-collar and pain medication; cat prices include FVRCP and rabies vaccines, an e-collar, pain medication and a flea/tick dose. Payment in full is required at booking; 48 hours' notice earns a 50% refund.",
+   "services": [
+    "dog and cat spay and neuter",
+    "routine vaccines included with surgery",
+    "FeLV/FIV and heartworm tests",
+    "microchip",
+    "rabies vaccine",
+    "nail trim"
+   ],
+   "eligibility": "Reduced prices require proof of state or federal assistance. Cats must weigh 3 lbs or more.",
+   "prices": [
+    {
+     "item": "dog spay/neuter under 50 lbs",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 50 lbs with proof of assistance",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 50-75 lbs",
+     "price": "$475",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 50-75 lbs with proof of assistance",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, 3 lbs or more",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter with proof of assistance",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat multi-pet assistance price per pet",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 401-421-1399 ext. 204 or email the surgery address on the page; wait list possible; payment link sent by text or email.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full at booking; 50% refund with 48 hours' notice.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.parl.org/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Providence Animal Rescue League Vaccine Clinics and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Providence",
+   "street": "34 Elbow St",
+   "zip": "02903",
+   "phone": "(401) 421-1399",
+   "website": "https://www.parl.org/vaccine-clinics",
+   "service_area": "Providence and offsite clinic locations around Rhode Island",
+   "run_by": "nonprofit animal rescue league (PARL)",
+   "about": "PARL runs low-cost preventive vet clinics for dogs and cats that sell rabies and distemper vaccines and microchips, with dated onsite and offsite clinics; all are cash only. Separately, its pet food pantry hands out free pet food, cat litter and supplies with no proof of income, through a self-serve Paw n' Go pantry in the Elbow Street parking lot that is open daily and an onsite pantry on set mornings.",
+   "services": [
+    "rabies vaccine",
+    "distemper vaccine",
+    "bordetella vaccine for dogs",
+    "microchip",
+    "flea and tick products",
+    "free pet food pantry"
+   ],
+   "eligibility": "Pantry needs no proof of income. Vaccine clinics are for dogs and cats.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, distemper and microchip together",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the vaccine clinic page for dates; call 401-421-1399 with questions. Pantry: self-serve Paw n' Go pantry open daily and filled once a day.",
+   "hours": "Paw n' Go pantry open daily; onsite pantry on posted mornings 9:30-11am",
+   "open_24h_confirmed": false,
+   "payment": "All clinics cash only.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.parl.org/vaccine-clinics",
+    "https://www.parl.org/pet-food-pantry"
    ],
    "checked": "December 2026"
   }
