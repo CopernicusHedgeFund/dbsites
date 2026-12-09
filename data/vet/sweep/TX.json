@@ -43,7 +43,13 @@
   "El Paso": "2026-12-09",
   "Jollyville": "2026-12-09",
   "Killeen": "2026-12-09",
-  "Arlington": "2026-12-09"
+  "Arlington": "2026-12-09",
+  "Bedford": "2026-12-09",
+  "Coppell": "2026-12-09",
+  "Corpus Christi": "2026-12-09",
+  "Forney": "2026-12-09",
+  "Kerrville": "2026-12-09",
+  "San Angelo": "2026-12-09"
  },
  "records": [
   {
@@ -1109,6 +1115,36 @@
    "species": "dogs and cats",
    "src": [
     "https://www.arlingtontx.gov/City-Services/Animals-Pets/Pet-Information/Low-Cost-Vet-Services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "San Antonio Animal Care Services Free Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "San Antonio",
+   "street": "803 Castroville Road, Suite 120",
+   "zip": "78237",
+   "phone": "210-207-6710",
+   "service_area": "City of San Antonio residents",
+   "run_by": "City of San Antonio Animal Care Services (city government)",
+   "website": "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter",
+   "about": "San Antonio Animal Care Services runs free spay and neuter surgery for pets of City of San Antonio residents at its own clinics, including the West clinic on Castroville Road, and sponsors free surgeries at partner clinics including Pet Shotz and the San Antonio Humane Society. No voucher is needed for city residents. Appointments are required and walk-ins are not accepted; each clinic has its own booking process and some open extra slots at the start of each month. Partner clinics may also offer low-cost vaccinations, preventatives and microchips, and may charge extra for added medical care or a rabies shot.",
+   "services": [
+    "free spay and neuter for dogs and cats",
+    "partner clinic low-cost vaccinations, preventatives and microchips (ask when booking)"
+   ],
+   "eligibility": "Free surgery is for City of San Antonio residents; bring a picture ID with your current address or a bill showing it. Residents outside city limits may still qualify for low-cost services by asking a partner clinic. Dogs and cats usually need to be at least two months old and weigh at least two pounds, and clinics check that the pet is healthy enough for surgery.",
+   "prices": [],
+   "booking": "Appointments are required, no walk-ins. West clinic: 210-207-6710; Pet Shotz appointments 210-505-3778.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter"
    ],
    "checked": "December 2026"
   }
