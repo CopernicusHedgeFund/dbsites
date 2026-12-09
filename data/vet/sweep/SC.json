@@ -1,0 +1,139 @@
+{
+ "state": "SC",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "SC",
+   "name": "Pawmetto Lifeline",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "pet_food",
+    "dental",
+    "euthanasia",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Columbia",
+   "street": "1275 Bower Parkway",
+   "zip": "29212",
+   "phone": "(803) 465-9150",
+   "website": "https://pawmettolifeline.org/",
+   "service_area": "Midlands of South Carolina (Columbia, Richland and Lexington counties); Care-A-Van mobile vaccine clinic travels across South Carolina",
+   "run_by": "nonprofit animal shelter",
+   "about": "Pawmetto Lifeline is a nonprofit shelter in the Harbison area of Columbia that also runs several low-cost animal health programs. It has a high-volume spay and neuter clinic for public pets and community cats (by appointment, Monday to Thursday), a wellness clinic with a licensed veterinarian, and the Care-A-Van, a mobile vaccine clinic that sets up in Columbia on Fridays and around the state on weekends. A food pantry called Pet Soup gives emergency pet food to approved families, and a veterans program covers boarding and basic care for pets while a veteran is in treatment.",
+   "services": [
+    "spay and neuter surgery for public pets and community cats",
+    "wellness exams",
+    "vaccinations",
+    "Care-A-Van mobile vaccine clinic",
+    "heartworm testing and treatment",
+    "microchipping",
+    "dental cleanings and extractions",
+    "hospice and euthanasia services",
+    "emergency pet food pantry (Pet Soup)",
+    "Boots in Service program for veterans' pets"
+   ],
+   "eligibility": "Pet Soup food pantry: applicants must be pre-approved, currently receive public assistance (Medicaid, disability, food stamps, TANF or unemployment) and have proof their pets are spayed or neutered; discounted spay/neuter for Pet Soup clients living in Lexington and Richland counties. Boots in Service: veterans referred through Veterans Affairs who have no other option for their pets. Care-A-Van cannot treat tipped-ear or feral cats.",
+   "prices": [
+    {
+     "item": "wellness clinic office visit",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year (wellness clinic)",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Care-A-Van heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (Care-A-Van)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim at wellness clinic",
+     "price": "$20 and up",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: appointment only, with a rabies certificate required at drop-off at 8:00 am; phone (803) 465-9100 or clinic@pawmettolifeline.org. Wellness clinic: appointment only, (803) 465-9196. Care-A-Van: check the posted schedule; on-site clinic Wednesdays and Fridays. Pet Soup: contact the volunteer office for pre-approval.",
+   "hours": "Spay/neuter clinic Mon-Thu 9:00 AM-5:00 PM; wellness clinic appointments Mon, Wed, Thu and Sat 8:00 AM-5:00 PM; Care-A-Van Wed, Fri, Sat and Sun (locations vary)",
+   "open_24h_confirmed": false,
+   "payment": "Cherry payment plans accepted at the wellness clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawmettolifeline.org/medical-services/spay-neuter-clinic/",
+    "https://pawmettolifeline.org/medical-services/wellness-clinic/",
+    "https://pawmettolifeline.org/medical-services/care-a-van-mobile-vaccine-clinic/",
+    "https://pawmettolifeline.org/resources/pet-food-pantry/",
+    "https://pawmettolifeline.org/boots-in-service/",
+    "https://pawmettolifeline.org/about/directions-and-hours/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "SCVets Care Foundation Pet Vets for Seniors",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Columbia",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://scav.memberclicks.net/senior-pets-program",
+   "service_area": "Statewide, South Carolina",
+   "run_by": "nonprofit foundation of the South Carolina Association of Veterinarians",
+   "about": "Pet Vets for Seniors is a statewide program of the SCVets Care Foundation, working with the South Carolina Lieutenant Governor's Office on Aging. It arranges low-cost or free pet care for qualifying older residents who receive services through that office. Participating South Carolina veterinarians donate vaccinations, spay and neuter surgery, diagnostics and other care. The program was set up because many seniors in rural areas cannot afford routine care for their pets or cannot travel to a clinic, and it has identified more than 5,000 seniors who need help.",
+   "services": [
+    "pet vaccinations for seniors",
+    "spay and neuter for seniors' pets",
+    "diagnostic services",
+    "annual check-ups"
+   ],
+   "eligibility": "Senior citizens receiving services through the South Carolina Lieutenant Governor's Office on Aging; the page does not list income limits.",
+   "prices": [],
+   "booking": "",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://scav.memberclicks.net/senior-pets-program"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
