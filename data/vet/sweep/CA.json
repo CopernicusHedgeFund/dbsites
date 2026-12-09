@@ -13,7 +13,13 @@
   "Santa Barbara": "2026-12-09",
   "Mountain View": "2026-12-09",
   "Poway": "2026-12-09",
-  "Roseville": "2026-12-09"
+  "Roseville": "2026-12-09",
+  "Sacramento": "2026-12-09",
+  "Santa Monica": "2026-12-09",
+  "Berkeley": "2026-12-09",
+  "Culver City": "2026-12-09",
+  "Elk Grove": "2026-12-09",
+  "Lake Forest": "2026-12-09"
  },
  "records": [
   {
@@ -398,6 +404,105 @@
    "species": "dogs and cats",
    "src": [
     "https://www.care4paws.org/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "916.383.7387",
+   "prices": [
+    {
+     "item": "DHPP vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cat, negative test required)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "Low-cost vaccine clinic Mon-Wed and Sat by appointment; spay/neuter clinic Mon-Sat by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Spay/neuter: dogs and cats 3 months to 7 years old; two appointments per week per home; 50% discount with proof of SMUD EAPR or PG&E CARE enrollment (current utility bill with name and address).",
+   "checked": "December 2026",
+   "service_area": "Sacramento area",
+   "booking": "Schedule vaccine or microchip appointments online (a $5 non-refundable deposit applies); join the spay/neuter waitlist online (a $10 deposit for dogs and $5 for cats applies).",
+   "name": "Sacramento SPCA Low-Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Sacramento",
+   "website": "https://www.sspca.org/",
+   "run_by": "nonprofit SPCA",
+   "about": "The Sacramento SPCA runs a low-cost vaccine clinic and a low-cost spay and neuter clinic, both by appointment, and a Community PAWPantry that gives out free pet food. Its published price list shows vaccines such as DHPP and bordetella at $25 each. Spay and neuter surgery is open to dogs and cats between 3 months and 7 years old, limited to two appointments per week per home, with a 50 percent discount for residents enrolled in SMUD's Energy Assistance Program Rate or PG&E's CARE program. The SPCA says it has performed low-cost surgeries since 2007.",
+   "services": [
+    "low-cost vaccine clinic by appointment",
+    "low-cost spay and neuter surgery by appointment",
+    "microchips",
+    "free pet food through the Community PAWPantry"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sspca.org/",
+    "https://www.sspca.org/clinicpricing"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Berkeley and the East Bay",
+   "booking": "Review the service details, then submit the Appointment Request Form on the Berkeley Humane site.",
+   "name": "Berkeley Humane Spay the Bay",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Berkeley",
+   "website": "https://berkeleyhumane.org/low-cost-spay-neuter-surgeries/",
+   "run_by": "nonprofit humane society",
+   "about": "Berkeley Humane founded Spay the Bay, a program that provides low-cost spay and neuter surgeries by appointment only. Because it is a nonprofit with limited staff, it focuses on essential care for people who cannot afford it elsewhere, does not offer full veterinary services, and warns of long waits. Owners submit an appointment request form, and requests are reviewed in the order received, which can take several weeks. Berkeley Humane also lists low-cost vaccines and microchips at PetSmart Pinole and monthly free pet food for families in need.",
+   "services": [
+    "low-cost spay and neuter surgery by appointment",
+    "low-cost vaccines and microchips at PetSmart Pinole",
+    "monthly free pet food for pet families in need"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://berkeleyhumane.org/low-cost-spay-neuter-surgeries/",
+    "https://berkeleyhumane.org/"
    ]
   }
  ]
