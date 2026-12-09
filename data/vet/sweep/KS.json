@@ -25,7 +25,13 @@
   "Kansas City": "2026-12-09",
   "Louisburg": "2026-12-09",
   "Mission": "2026-12-09",
-  "Newton": "2026-12-09"
+  "Newton": "2026-12-09",
+  "Pratt": "2026-12-09",
+  "Baldwin City": "2026-12-09",
+  "Basehor": "2026-12-09",
+  "Beloit": "2026-12-09",
+  "Emporia": "2026-12-09",
+  "Garden City": "2026-12-09"
  },
  "records": [
   {
@@ -533,6 +539,58 @@
     "https://hsgkc.org/",
     "https://hsgkc.org/spay-neuter-services/",
     "https://hsgkc.org/pet-vaccinations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Prairie Paws Emporia Low-Cost Spay/Neuter and Mobile Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Emporia",
+   "street": "1216 Hatcher St",
+   "zip": "66801",
+   "phone": "620-340-6345",
+   "website": "https://www.prairiepaws.org/emporia-spay-neuter",
+   "service_area": "Emporia; the same group's mobile trailer also serves rural Kansas host sites such as Clay Center, and it runs low-cost clinics in Ottawa and Manhattan",
+   "run_by": "nonprofit animal shelter (Prairie Paws)",
+   "about": "Prairie Paws brings its mobile spay and neuter trailer to Emporia one to two times a week. Owners apply online (one application can cover up to five pets), choose a clinic date, and prepay by card one week ahead once approved. The flat package covers surgery, a rabies shot, a microchip and a core vaccine. Drop-off is early morning and pick-up is mid-afternoon the same day, with three days of pain medication sent home. Extras such as nail trims or heartworm tests are not offered at these clinics.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies vaccine",
+    "DAPPV vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "microchip",
+    "three days of pain medication at pick-up"
+   ],
+   "eligibility": "Application must be approved; digital application only. Dogs must not exceed 80 pounds. Microchip and vaccines are given unless proof of vaccination or an existing microchip is shown. The page does not state an income test.",
+   "prices": [
+    {
+     "item": "dog spay or neuter package (effective 1/1/26)",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter package (effective 1/1/26)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online application and surgical consent, pick a clinic date, then prepay by credit or debit card one week before the clinic after approval by email. Drop-off dogs 8:00-8:15am, cats 8:15-8:30am; pick-up dogs 2-3pm, cats 3-4pm.",
+   "hours": "Shelter Mon-Sat 9am-6pm, Sun 1-5pm; spay/neuter clinic days are set by the sign-up page",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment by credit or debit card is required one week before the clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.prairiepaws.org/emporia-spay-neuter",
+    "https://www.prairiepaws.org/mobile-spay-neuter-1",
+    "https://www.prairiepaws.org/spayneuter",
+    "https://www.prairiepaws.org/contact-us"
    ],
    "checked": "December 2026"
   }
