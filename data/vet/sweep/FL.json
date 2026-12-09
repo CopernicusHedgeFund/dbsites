@@ -61,7 +61,13 @@
   "Lake Worth": "2026-12-09",
   "Largo": "2026-12-09",
   "Lehigh Acres": "2026-12-09",
-  "Lutz": "2026-12-09"
+  "Lutz": "2026-12-09",
+  "Melbourne": "2026-12-09",
+  "New Port Richey": "2026-12-09",
+  "North Port": "2026-12-09",
+  "Odessa": "2026-12-09",
+  "Orange Park": "2026-12-09",
+  "Palm Harbor": "2026-12-09"
  },
  "records": [
   {
@@ -1186,6 +1192,125 @@
     "https://www.spaynsave.org/services.html",
     "https://www.spaynsave.org/book-your-appointment.html",
     "https://www.spaynsave.org/about-our-clinic.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "ARC Spay & Neuter Specialists (Animal Rescue Coalition)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Sarasota",
+   "street": "6320 Tower Ln",
+   "zip": "34240",
+   "phone": "941.957.1955",
+   "website": "https://www.arcsrq.org/",
+   "service_area": "Sarasota and Manatee counties for discounted rates; open to Florida pet owners at standard income-based rates, including North Port area",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "ARC is a nonprofit spay and neuter clinic in Sarasota that says it has done over 170,000 surgeries since 1999. Surgery prices are set by household income and, for dogs, weight. Residents of Sarasota and Manatee counties, plus veterans and active-duty service members, can qualify for much lower public rates backed by county funding. ARC also runs a wellness clinic with set-price vaccines and a feral cat program. A deposit is needed to book, and dogs over 100 pounds are not accepted.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "wellness clinic with vaccines and exams",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm prevention",
+    "feral cat program"
+   ],
+   "eligibility": "Income-based rates require the first page of a Form 1040, disability documentation or proof of government assistance, plus a matching driver's license; without proof the standard rate applies. Discounted public rates are for qualifying Sarasota County and Manatee County residents, military veterans and active-duty service members. Dogs over 100 lbs are not accepted.",
+   "prices": [
+    {
+     "item": "female dog spay, household income under $75,000, small 0-25 lb",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, household income under $75,000, large 50-100 lb",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, household income under $75,000, small 0-25 lb",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, household income under $75,000, large 50-100 lb",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay, household income under $75,000",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter, household income under $75,000",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay, household income $75,000 and over",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter, household income $75,000 and over",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "discounted public rate, any dog or cat surgery, Sarasota County residents",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "discounted public rate, any dog or cat surgery, Manatee County residents",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's appointment link; a deposit is required (the spay/neuter page lists $25, the pricing page and wellness page list $50, credited toward the bill). Cancel at least 24 hours ahead. Dogs check in at 8:00 am and cats at 10:00 am; pickup is 4:00 pm for dogs and 4:30 pm for cats. Text 941.321.1600 or email booking@arcsrq.org.",
+   "hours": "Mon-Fri 8 am-5 pm; closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards only; Cherry payment plans offered through a third-party lender.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.arcsrq.org/pricing",
+    "https://www.arcsrq.org/spay-neuter",
+    "https://www.arcsrq.org/wellness-clinic",
+    "https://www.arcsrq.org/whats-happening/december-wellness-clinics"
    ],
    "checked": "December 2026"
   }
