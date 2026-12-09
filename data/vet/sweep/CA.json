@@ -55,7 +55,13 @@
   "Long Beach": "2026-12-09",
   "Los Gatos": "2026-12-09",
   "Modesto": "2026-12-09",
-  "Palo Alto": "2026-12-09"
+  "Palo Alto": "2026-12-09",
+  "Rancho Cucamonga": "2026-12-09",
+  "San Ramon": "2026-12-09",
+  "Signal Hill": "2026-12-09",
+  "Albany": "2026-12-09",
+  "Arroyo Grande": "2026-12-09",
+  "Chico": "2026-12-09"
  },
  "records": [
   {
@@ -988,6 +994,113 @@
    "src": [
     "https://www.longbeach.gov/acs/programs-services/spay-and-neuter/",
     "https://www.longbeach.gov/acs/resources/i-need-help-with-my-pet/spayneuter-clinics/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "1356 Longfellow Ave",
+   "zip": "",
+   "phone": "(530) 343-7917",
+   "prices": [],
+   "hours": "Walk-in vaccines Tuesday-Friday 8:15am-11:30am and 1:00pm-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash and major credit cards; no checks or CareCredit.",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Chico and Butte County",
+   "booking": "Call (530) 343-7917; clinic services need a 50% deposit (refundable with 48 hours' notice). Walk-in vaccines Tuesday-Friday.",
+   "city": "Chico",
+   "name": "Butte Humane Society Veterinary Center",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "dental"
+   ],
+   "website": "https://buttehumane.org/clinic/",
+   "run_by": "nonprofit humane society",
+   "about": "Butte Humane Society's Veterinary Center in Chico offers affordable non-emergency veterinary care for the community, including exams, dental procedures, vaccinations, lab work and medications. Walk-in vaccines are offered Tuesday through Friday, and clinic services require a 50 percent deposit to book. Surgery patients check in between 7:00 and 7:30 am. The society also points owners to the PawPrints Spay/Neuter Assistance Program voucher through an online request form. It accepts cash and major credit cards but not checks or CareCredit.",
+   "services": [
+    "exams, dental procedures, vaccinations and lab work",
+    "walk-in vaccines",
+    "spay and neuter surgery by appointment",
+    "spay/neuter vouchers through the PawPrints program"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://buttehumane.org/clinic/",
+    "https://buttehumane.org/pricing",
+    "https://buttehumane.org/spay-neuter-assistance/",
+    "https://www.tehama.gov/?p=7918"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "875 Oklahoma Ave.",
+   "zip": "93405",
+   "phone": "(805) 543-9316",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Healthy, owned dogs and cats; free vaccine clinics are for pets six weeks or older with no history of vaccine reactions (community outdoor cats do not qualify).",
+   "checked": "December 2026",
+   "service_area": "San Luis Obispo County, with a second location in Atascadero (2300 Ramona Rd.)",
+   "booking": "Book spay/neuter online (credit card deposit) or by phone at your preferred location; free vaccine clinics are by appointment.",
+   "city": "San Luis Obispo",
+   "name": "Woods Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "website": "https://woodshumanesociety.org/spay-neuter",
+   "run_by": "privately funded nonprofit animal shelter",
+   "about": "Woods Humane Society runs a high-volume, low-cost spay and neuter clinic for healthy owned dogs and cats at its San Luis Obispo and Atascadero locations, booked through an online system with a surgery deposit, and trap-neuter-return for community cats with no deposit. With Petco Love it also offers free quarterly pet vaccine clinics, starting March 14, 2026, giving DAPPv for dogs and HCP for cats by appointment to healthy owned pets six weeks or older.",
+   "services": [
+    "low-cost spay and neuter for healthy owned dogs and cats",
+    "trap-neuter-return for community cats with no deposit",
+    "free quarterly vaccine clinics with Petco Love"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://woodshumanesociety.org/spay-neuter",
+    "https://woodshumanesociety.org/petco-love-and-woods-humane-society-announce-free-quarterly-pet-vaccine-clinics-beginning-march-14-2026/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "(909) 623-9777 ext. 669",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "After the initial visit, pets must be spayed or neutered to remain eligible; one pet per appointment.",
+   "checked": "December 2026",
+   "service_area": "Inland Valley and San Gabriel Valley; appointments open to residents in and out of its service area",
+   "booking": "Call (909) 623-9777 ext. 669 or submit the online spay/neuter request form.",
+   "city": "",
+   "name": "Inland Valley Humane Society & SPCA Low-Cost Veterinary Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "website": "https://www.ivhsspca.org/low-cost-vet",
+   "run_by": "nonprofit humane society and SPCA",
+   "about": "Inland Valley Humane Society and SPCA runs a community clinic with low-cost veterinary care, spay and neuter, and vaccine clinics. Appointments for all residents, in and out of its service area, are made by calling its main number, extension 669. After the first visit, pets must be spayed or neutered to remain eligible for services. Vaccine appointments may not be bookable at times, so it posts on-site and off-site vaccine clinics on a calendar. Its Good Mobile is a fully equipped mobile spay and neuter clinic.",
+   "services": [
+    "community clinic low-cost veterinary care",
+    "spay and neuter by online request",
+    "low-cost vaccine clinics",
+    "Good Mobile spay/neuter clinic"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ivhsspca.org/low-cost-vet"
    ]
   }
  ]
