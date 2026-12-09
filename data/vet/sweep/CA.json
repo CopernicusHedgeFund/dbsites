@@ -61,7 +61,13 @@
   "Signal Hill": "2026-12-09",
   "Albany": "2026-12-09",
   "Arroyo Grande": "2026-12-09",
-  "Chico": "2026-12-09"
+  "Chico": "2026-12-09",
+  "Davis": "2026-12-09",
+  "Fountain Valley": "2026-12-09",
+  "Hollister": "2026-12-09",
+  "La Crescenta-Montrose": "2026-12-09",
+  "Laguna Niguel": "2026-12-09",
+  "Lawndale": "2026-12-09"
  },
  "records": [
   {
@@ -1102,6 +1108,40 @@
    "src": [
     "https://www.ivhsspca.org/low-cost-vet"
    ]
+  },
+  {
+   "state": "CA",
+   "name": "Mission Viejo Animal Services Low-Cost Vaccination and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Mission Viejo",
+   "street": "28095 Hillcrest",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
+   "service_area": "Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita",
+   "run_by": "city animal services",
+   "about": "Mission Viejo Animal Services holds low-cost vaccination and microchip clinics at the shelter on Hillcrest in Mission Viejo from 8:30 a.m. to 10:00 a.m., weather permitting, for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only. The city also lists drive-through pet vaccine clinics, where prices exclude a $3 per pet medical waste disposal fee, and a separate monthly clinic run by Heart4Pets that is open to all cat and dog owners by appointment only with pre-registration.",
+   "services": [
+    "low-cost vaccination and microchip clinics at the Mission Viejo shelter",
+    "drive-through pet vaccine clinics",
+    "monthly Heart4Pets clinic open to all cat and dog owners by appointment"
+   ],
+   "eligibility": "Shelter clinics are for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only.",
+   "prices": [],
+   "booking": "Heart4Pets clinic: pre-register by appointment, call (714) 993-9193.",
+   "hours": "Shelter clinics 8:30 a.m. to 10:00 a.m., weather permitting",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
+    "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
