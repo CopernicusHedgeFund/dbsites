@@ -26,7 +26,13 @@
   "Savoy": "2026-12-09",
   "Schaumburg": "2026-12-09",
   "Algonquin": "2026-12-09",
-  "Belleville": "2026-12-09"
+  "Belleville": "2026-12-09",
+  "Carbondale": "2026-12-09",
+  "Crystal Lake": "2026-12-09",
+  "DeKalb": "2026-12-09",
+  "Des Plaines": "2026-12-09",
+  "East Saint Louis": "2026-12-09",
+  "Edwardsville": "2026-12-09"
  },
  "records": [
   {
@@ -909,6 +915,142 @@
     "https://www.quincyhumanesociety.org/programs-services/spay-neuter-clinic/",
     "https://www.quincyhumanesociety.org/programs-services/vaccination-clinic/",
     "https://www.quincyhumanesociety.org"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Humane Society of Southern Illinois Pennies for Pets",
+   "kinds": [
+    "spay_neuter",
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Murphysboro",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://hssip4p.org/",
+   "service_area": "Southern Illinois: Jackson County and nearby (Carbondale, Murphysboro); vouchers usable at participating vets in Jackson, Randolph and Union Counties",
+   "run_by": "nonprofit humane society",
+   "about": "Pennies for Pets is a program of the Humane Society of Southern Illinois, founded in 1956, which closed its shelter in 2024 and now helps people keep their pets at home. It sells low-cost spay/neuter vouchers, gives away free dog and cat food and flea/tick preventatives, donates pet food to local food banks, and partners each year with Jackson County Animal Control on low-cost vaccine clinics. Vouchers and giveaways are handled on the first Saturday of each month at the American Legion in Murphysboro, with extra dates posted on the group's Facebook page.",
+   "services": [
+    "low-cost spay/neuter vouchers redeemed at participating veterinarians",
+    "free cat and dog food giveaway",
+    "free flea and tick preventative giveaway",
+    "yearly low-cost vaccine clinics with Jackson County Animal Control",
+    "pet food donations to local food banks"
+   ],
+   "eligibility": "Vouchers: one per household per month, animal at least 4 months old, bring ID, cash only; anyone may buy one but it is used at participating vets in Jackson, Randolph and Union Counties. Food giveaway is open to everyone with no ID or pet required.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vouchers are sold first-come, first-served on the first Saturday of each month starting at 9am at the American Legion, 1700 Gartside St., Murphysboro (list stops at 30 people); then call a participating vet and say you are using a Pennies for Pets voucher. Vouchers expire 4 months after issue and do not cover vaccines, aftercare or complications.",
+   "hours": "First Saturday of the month, from 9am",
+   "open_24h_confirmed": false,
+   "payment": "Cash only for vouchers.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hssip4p.org/spay-neuter-vouchers",
+    "https://hssip4p.org/food-preventative-giveaways",
+    "https://hssip4p.org/about",
+    "https://jacksoncounty-il.gov/171/Spay-Neuter-Program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "South Suburban Humane Society Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Matteson",
+   "street": "21800 Central Avenue",
+   "zip": "60443",
+   "phone": "708-755-7387",
+   "website": "https://southsuburbanhumane.org/low-cost-spayneuter-clinic",
+   "service_area": "South suburbs of Chicago and northwest Indiana; pricing set by the owner's zip code zone; open to all pet owners",
+   "run_by": "nonprofit humane society",
+   "about": "South Suburban Humane Society in Matteson runs a low-cost spay and neuter clinic for dogs and cats four days a week, by appointment only. All pet owners are eligible, but surgery prices fall into three zip-code tiers, with the lowest prices for the nearest listed zip codes and pit bull discounts. A non-refundable deposit books the visit. Vaccines, tests and a free microchip can be added to the surgery, and extra fees apply for complications such as pregnancy, pyometra or hernia repair. Check-in is early in the morning and pets go home the same day.",
+   "services": [
+    "dog and cat spay/neuter",
+    "rabies, distemper, bordetella and lepto vaccines with surgery",
+    "heartworm and FIV/FeLV tests with surgery",
+    "free microchip with surgery",
+    "nail trims"
+   ],
+   "eligibility": "All pet owners may use the clinic; price depends on zip code (Zone 1, Zone 2 or Other). Appointment required. Check-in 7:00-7:30 AM and late arrivals are rescheduled with the deposit lost.",
+   "prices": [
+    {
+     "item": "cat spay/neuter, Zone 1",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, Zone 2",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, other zip codes",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 75 lbs spay/neuter, Zone 1",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 75 lbs spay/neuter, Zone 2",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 75 lbs spay/neuter, other zip codes",
+     "price": "$310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull under 75 lbs spay/neuter, Zone 1",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit, dog (non-refundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit, cat (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine with surgery, Zone 1 dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with surgery",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; clinic phone 708-755-1110 and text line 708-613-0088. Check-in 7:00-7:30 AM; pickup before 3pm the same day.",
+   "hours": "By appointment only, Monday-Thursday 8am-4pm; closed Friday-Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://southsuburbanhumane.org/low-cost-spayneuter-clinic"
    ],
    "checked": "December 2026"
   }
