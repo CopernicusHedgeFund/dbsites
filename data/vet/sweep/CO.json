@@ -1,0 +1,179 @@
+{
+ "state": "CO",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "CO",
+   "name": "Humane Colorado Veterinary Hospital at CSU Spur",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "dental",
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Denver",
+   "street": "4817 National Western Drive",
+   "zip": "80216",
+   "phone": "303.722.5800",
+   "website": "https://humanecolorado.org/",
+   "service_area": "Denver metro for vaccine and wellness clinics; spay/neuter clinics held in Denver and elsewhere in Colorado",
+   "run_by": "nonprofit humane society (Humane Colorado)",
+   "about": "Humane Colorado runs a donor-subsidized veterinary hospital at CSU Spur in Denver for owned cats and dogs whose families need help with costs. It offers same-day urgent care and surgery by appointment, dentistry, and low-cost community clinics for spay/neuter, vaccines and wellness exams (Healthy Pets Plus). Vaccine clinics are mobile and rotate through Denver metro locations. The hospital cannot manage critical cases or overnight stays, and the spay/neuter clinics do not serve for-profit breeders or rescue groups.",
+   "services": [
+    "urgent care for owned cats and dogs (same-day appointments, no overnight hospitalization)",
+    "spay and neuter clinic for owned cats and dogs",
+    "community vaccine clinics at rotating Denver-area locations",
+    "Healthy Pets Plus wellness exams",
+    "microchipping with registration",
+    "dental care (COHAT)",
+    "end-of-life services"
+   ],
+   "eligibility": "Owned cats and dogs only. The spay/neuter program is designed for owners who need financial help and is not offered to for-profit breeders or rescue groups; no income qualification is required for vaccine clinics. Healthy Pets Plus is for healthy owned puppies and kittens, cats under 10 years old and dogs under 8 years old. Cats and dogs must be 2 months old and 2 lbs for surgery. Pugs, English Bulldogs, Boston Terriers and French Bulldogs are not accepted at the high-volume spay/neuter clinics. Pets 8 years and older need bloodwork before surgery.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 2-29 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 30-69 lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-29 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 30-69 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Healthy Pets Plus exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinics and Healthy Pets Plus: request an appointment online through the patient portal (walk-ins limited). Spay/neuter: schedule online. Hospital urgent care: call 303.722.5800.",
+   "hours": "Hospital: Mon, Tue, Thu, Fri 7 a.m. - 6 p.m.; closed Wed, Sat, Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash and major credit cards; the CSU Spur hospital also accepts Cherry, CareCredit, Scratch Pay and Varidi. Payment due on day of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanecolorado.org/services/spay-neuter-clinic/",
+    "https://humanecolorado.org/services/vaccine-clinic/",
+    "https://humanecolorado.org/services/community-veterinary-services/",
+    "https://humanecolorado.org/services/community-veterinary-services/healthy-pets-plus/",
+    "https://humanecolorado.org/locations/veterinary-hospital-at-csu-spur/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Colorado Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "303.818.0618",
+   "website": "https://coloradopetpantry.org/",
+   "service_area": "Colorado statewide; pantries at over 100 locations",
+   "run_by": "nonprofit",
+   "about": "Colorado Pet Pantry is a Boulder-based nonprofit that gives supplemental dog and cat food to Colorado pet owners facing financial hardship, with the goal of keeping pets in their homes. Food is handed out at pantries held at partner food banks and other sites across the state, listed on its calendar and map. It also supplies food to animal welfare groups through its Animal Welfare Share Program and works with low-cost spay/neuter groups.",
+   "services": [
+    "supplemental dog and cat food at public pantries",
+    "pet food for animal welfare groups through the Animal Welfare Share Program",
+    "client navigator help by form"
+   ],
+   "eligibility": "Food is for the client's own existing pets only, not strays, ferals or other people's pets. One pickup every three months. ID is needed at registration. Maximum 34 lbs of food per visit for dogs and 20 lbs for cats. Services may be cancelled if unspayed/unneutered pets have litters.",
+   "prices": [],
+   "booking": "Show up to an open-to-the-public pantry (most need no pre-registration; a few require reservations); check the pantry calendar or map. Online registration in advance is optional.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://coloradopetpantry.org/",
+    "https://coloradopetpantry.org/how-to-get-pet-food/",
+    "https://coloradopetpantry.org/how-to-get-pet-food/client-policies/",
+    "https://coloradopetpantry.org/about-us/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Mesa County Animal Services Project PUPs",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Grand Junction",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.mesacounty.us/departments-and-services/animal-services/shelter-services/spay-and-neuter-assistance",
+   "service_area": "Mesa County",
+   "run_by": "county animal services",
+   "about": "Project PUPs is a Mesa County Animal Services program that helps residents pay to spay or neuter pets. It is a partnership between pet owners, participating local veterinarians and the county. Certificates are sent to participating veterinarians and are available through them, giving a credit toward the surgery. The county page also notes that Colorado has a state Pet Overpopulation Fund and refers people to the State of Colorado for that program.",
+   "services": [
+    "neuter credit for dogs, cats, rabbits and potbelly pigs",
+    "spay credit for dogs, cats, rabbits and potbelly pigs",
+    "list of participating veterinarians"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "neuter credit (any dog, cat, rabbit or potbelly pig)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay credit (any dog, cat, rabbit or potbelly pig)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact a participating veterinarian from the county's list and ask for a PUPs certificate.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats, rabbits and potbelly pigs",
+   "src": [
+    "https://www.mesacounty.us/departments-and-services/animal-services/shelter-services/spay-and-neuter-assistance"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
