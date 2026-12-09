@@ -13,7 +13,13 @@
   "Stratford": "2026-12-09",
   "Berlin": "2026-12-09",
   "Hartford": "2026-12-09",
-  "Kensington": "2026-12-09"
+  "Kensington": "2026-12-09",
+  "Madison": "2026-12-09",
+  "Milford": "2026-12-09",
+  "New Haven": "2026-12-09",
+  "Plainville": "2026-12-09",
+  "Ridgefield": "2026-12-09",
+  "Wallingford": "2026-12-09"
  },
  "records": [
   {
@@ -356,6 +362,72 @@
    "species": "",
    "src": [
     "https://www.medvet.com/location/norwalk/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Pieper Memorial Veterinary Center Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Middletown",
+   "street": "730 Randolph Road",
+   "zip": "",
+   "phone": "860-347-8387",
+   "website": "https://pieperveterinary.com/emergency-services/",
+   "service_area": "Middlesex County and central Connecticut, including Madison, Berlin and Wallingford area",
+   "run_by": "Pieper Veterinary (private veterinary hospital group)",
+   "about": "Pieper Veterinary's Middletown emergency and critical care hospital at 730 Randolph Road lists itself as open 24/7 on its emergency services page. It treats pets with life-threatening illness or injury and runs advanced diagnostics and critical care, alongside specialty services such as internal medicine, oncology, surgery and neurology. It is a full-price private hospital, not a reduced-fee clinic, listed here for owners who need round-the-clock emergency care. The page directs owners to call 860-347-8387 when a pet is in an emergency.",
+   "services": [
+    "emergency and critical care",
+    "diagnostic imaging",
+    "internal medicine",
+    "surgery",
+    "oncology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 860-347-8387; open around the clock for emergencies.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://pieperveterinary.com/emergency-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "HELP for Pets Inc.",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Danbury",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.helpforpetsinc.org/",
+   "service_area": "Greater Danbury area, Connecticut",
+   "run_by": "volunteer nonprofit (501(c)(3), founded 1990)",
+   "about": "HELP for Pets Inc., short for Humane & Ethical Lives, Please, is a volunteer-run 501(c)(3) nonprofit founded in 1990 that serves the Greater Danbury area. Its site says it provides low-cost spay and neuter, works to reduce the feral cat population, runs a winter shelter for community feral cats and finds homes for pets in need. Contact details and program rules are on its site's contact and about pages. The organization relies on donations to continue its work.",
+   "services": [
+    "low-cost spay and neuter",
+    "feral cat population control",
+    "winter shelter for community feral cats",
+    "pet adoption"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the Contact Us page on the organization's site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.helpforpetsinc.org/"
    ],
    "checked": "December 2026"
   }
