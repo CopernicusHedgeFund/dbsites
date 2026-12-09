@@ -44,7 +44,8 @@
   "Orland Park": "2026-12-09",
   "Pekin": "2026-12-09",
   "South Elgin": "2026-12-09",
-  "St. Charles": "2026-12-09"
+  "St. Charles": "2026-12-09",
+  "Tinley Park": "2026-12-09"
  },
  "records": [
   {
@@ -1185,6 +1186,105 @@
     "https://pcvetcare.org/services/pet-vaccinations/",
     "https://pcvetcare.org/about/payment-options/",
     "https://www.spayillinois.org"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "South Suburban Humane Society Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Matteson",
+   "street": "21800 Central Avenue",
+   "zip": "60443",
+   "phone": "708-320-0977",
+   "website": "https://southsuburbanhumane.org/low-cost-vet-clinic",
+   "service_area": "South suburbs of Chicago, including Tinley Park and Matteson",
+   "run_by": "nonprofit humane society",
+   "about": "South Suburban Humane Society in Matteson runs an appointment-based, outpatient low-cost veterinary clinic that says it aims to bridge the gap between high-quality service and affordability. It offers dog and cat vaccines, tests, microchipping with registration at no charge, general surgeries quoted after an exam, heartworm treatment for positive dogs, and walk-in end-of-life services for dogs and cats. A deposit is required to confirm appointments, and unspayed or unneutered pets over six months old pay an extra $100 per visit that can be applied to a spay/neuter appointment. It does not treat emergencies.",
+   "services": [
+    "dog and cat vaccines",
+    "wellness exams",
+    "heartworm testing and low-cost heartworm treatment",
+    "free microchipping with registration",
+    "general surgeries by appointment",
+    "end-of-life services for dogs and cats",
+    "blood panels and fecal tests"
+   ],
+   "eligibility": "Appointments required except end-of-life services; a deposit is needed within 48 hours to confirm. Pets over 6 months old that are not spayed or neutered pay an extra $100 fee per visit, creditable toward a spay/neuter appointment. Not an emergency facility.",
+   "prices": [
+    {
+     "item": "dog distemper/parvo vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year with tag (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic blood panel (Chem 10 + CBC)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with home burial, under 50 lbs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with communal cremation, under 50 lbs",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with home burial, over 50 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule through the clinic's online portal, phone 708-320-0977 or text line 708-564-3240. End-of-life services do not need an appointment.",
+   "hours": "Monday-Friday 8am-12pm and 1pm-5pm; closed Saturday and Sunday; end-of-life services Monday-Friday 8am-11:45am and 1pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://southsuburbanhumane.org/low-cost-vet-clinic"
    ],
    "checked": "December 2026"
   }
