@@ -1,7 +1,12 @@
 {
  "state": "WV",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Huntington": "2026-12-09",
+  "Charleston": "2026-12-09",
+  "Martinsburg": "2026-12-09",
+  "Morgantown": "2026-12-09"
+ },
  "records": [
   {
    "state": "WV",
@@ -180,6 +185,176 @@
    "src": [
     "https://www.adoptcharleston.com/",
     "https://www.adoptcharleston.com/animal-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "SNIP WV (Spay Neuter Incentive Program of West Virginia)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Morgantown",
+   "street": "1470 Earl L Core Road",
+   "zip": "26505",
+   "phone": "304-943-7460",
+   "service_area": "Open to anyone who can come to the Morgantown clinic; some grant programs are for West Virginia residents",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "https://www.snipwv.org/",
+   "about": "SNIP WV is described by itself as the first high-volume, low-cost spay and neuter clinic in Morgantown, run as a 501(c)(3) nonprofit to reduce the number of homeless pets. It has no income or location limits for its listed prices, though breeders pay an extra convenience fee on wellness visits. Surgery needs a healthy animal of at least 3 lbs. Cat and dog surgery prices include three days of take-home pain medication. Preventative care visits cover vaccines, parasite treatment and microchips. A Feral Free program for community cats is limited to West Virginia caregivers. Vouchers from local programs are accepted.",
+   "services": [
+    "cat and dog spay and neuter",
+    "rabies, distemper and other vaccines",
+    "microchips with lifetime registration",
+    "parasite treatment and prevention",
+    "FIV/FeLV and heartworm-panel tests",
+    "Feral Free trap-neuter-return program"
+   ],
+   "eligibility": "No income or geographic restrictions on listed pricing. Animal must be healthy and at least 3 lbs for surgery. Feral Free program is limited to West Virginia residents. Breeders pay an extra convenience fee per wellness or preventative visit.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$57",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 40 lbs",
+     "price": "$87",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 40-80 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 80+ lbs",
+     "price": "$137",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 40 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40-80 lbs",
+     "price": "$128",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 80+ lbs",
+     "price": "$144",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine as surgery add-on",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at wellness visit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine (proof of prior rabies required)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPvL core dog vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$34",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Make an Appointment page. Cat surgery needs a deposit equal to the service cost (forfeited with under 48 hours notice) unless a voucher is listed; preventative care visits need a $35 deposit. Dog surgery requests go by email, with priority for voucher or rescue contracts. Appointments sell out, so check back or watch the clinic's social posts for new openings.",
+   "hours": "Varies week to week; the clinic posts open days on its social media.",
+   "open_24h_confirmed": false,
+   "payment": "Deposit required at booking; vouchers from local programs accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snipwv.org/",
+    "https://www.snipwv.org/services",
+    "https://www.snipwv.org/make-an-appointment",
+    "https://www.snipwv.org/resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "Berkeley County Humane Society Spay/Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Martinsburg",
+   "street": "554 Charles Town Road",
+   "zip": "25405",
+   "phone": "(304) 267-8389",
+   "service_area": "Eastern Panhandle of West Virginia, with emphasis on Berkeley County",
+   "run_by": "nonprofit humane society",
+   "website": "https://berkeley.wvhumane.com/",
+   "about": "Berkeley County Humane Society has sheltered stray cats and dogs in Martinsburg since 1915. Its on-site Evelyn Kilmer Spay and Neuter Clinic opened in 2010 and, besides surgery for adopted animals, the society offers low-cost spay and neuter assistance to the general public. Owners stop by the shelter to complete paperwork and pay the fee in cash, and the appointment is booked at that visit. Microchips and rabies vaccine are available, and the society also provides private pet cremation by arrangement. It serves the Eastern Panhandle and neighboring states.",
+   "services": [
+    "low-cost spay and neuter assistance for the public",
+    "microchips",
+    "rabies vaccine at time of surgery",
+    "private pet cremation",
+    "on-site spay and neuter clinic"
+   ],
+   "eligibility": "Open to the general public; owner must visit the shelter to complete paperwork and pay.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery if no proof of rabies",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Stop by the shelter to fill out paperwork and pay the cash fee; the surgery appointment is scheduled then. Call for spay and neuter prices. Spay and neuter clinic line: (304) 350-1220.",
+   "hours": "Intake and adoption Mon-Sat 10am-4pm; closed Sundays and holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cash only for spay and neuter assistance fee.",
+   "species": "dogs and cats",
+   "src": [
+    "https://berkeley.wvhumane.com/",
+    "https://berkeley.wvhumane.com/services-provided/"
    ],
    "checked": "December 2026"
   }
