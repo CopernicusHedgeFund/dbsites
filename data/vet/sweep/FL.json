@@ -79,7 +79,13 @@
   "Saint Cloud": "2026-12-09",
   "Sebring": "2026-12-09",
   "Seminole": "2026-12-09",
-  "South Patrick Shores": "2026-12-09"
+  "South Patrick Shores": "2026-12-09",
+  "Spring Hill": "2026-12-09",
+  "Stuart": "2026-12-09",
+  "Wesley Chapel": "2026-12-09",
+  "West Melbourne": "2026-12-09",
+  "West Palm Beach": "2026-12-09",
+  "Winter Springs": "2026-12-09"
  },
  "records": [
   {
@@ -1567,6 +1573,43 @@
    "species": "dogs and cats",
    "src": [
     "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of the Naturecoast Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Brooksville",
+   "street": "",
+   "zip": "",
+   "phone": "(352) 796-2711",
+   "website": "https://humanerescue.org/what-we-do/",
+   "service_area": "Hernando County, including Spring Hill and Brooksville",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the Naturecoast, a limited-intake shelter serving Hernando County, runs a Pet Pantry that gives free food to county residents who are struggling to feed their pets. Supplies are limited and handed out first come, first served. The Little Pet Pantry sits just outside the main gate on the Mobley Road side of the property, and if it is empty during business hours, visitors can ask inside for more supplies. The society also accepts donations of pet food to keep the pantry stocked.",
+   "services": [
+    "free pet food for Hernando County residents",
+    "outdoor Little Pet Pantry open outside the main gate",
+    "pet food donation drop-off"
+   ],
+   "eligibility": "Residents of Hernando County who are struggling to feed their pets.",
+   "prices": [
+    {
+     "item": "pet food from the Pet Pantry",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment: take food from the Little Pet Pantry outside the main gate on the Mobley Road side; if empty during business hours, ask inside. Call (352) 796-2711 with questions.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanerescue.org/what-we-do/"
    ],
    "checked": "December 2026"
   }
