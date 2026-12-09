@@ -31,7 +31,13 @@
   "Castle Pines": "2026-12-09",
   "Centennial": "2026-12-09",
   "Durango": "2026-12-09",
-  "Glendale": "2026-12-09"
+  "Glendale": "2026-12-09",
+  "Golden": "2026-12-09",
+  "Greenwood Village": "2026-12-09",
+  "Ken Caryl": "2026-12-09",
+  "Woodland Park": "2026-12-09",
+  "Berthoud": "2026-12-09",
+  "Commerce City": "2026-12-09"
  },
  "records": [
   {
@@ -672,6 +678,73 @@
    "src": [
     "https://www.hsppr.org/services/veterinary-services/pueblo-wellness-clinic/",
     "https://www.hsppr.org/services/veterinary-services/pueblo-spay-neuter-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Foothills Animal Shelter Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Golden",
+   "street": "580 McIntyre Street",
+   "zip": "80401",
+   "phone": "303.278.7575",
+   "website": "https://foothillsanimalshelter.org/",
+   "service_area": "Jefferson County",
+   "run_by": "nonprofit animal shelter",
+   "about": "Foothills Animal Shelter, Jefferson County's full-service shelter in Golden, holds a low-cost vaccine clinic every Thursday from 3 to 4:30 pm at the shelter. Dogs and cats can get rabies and core vaccines, a dewormer, a microchip and a pet license, and owners pay only for what they need. The clinic is for healthy animals only and does not do exams. Check-in starts at 2:30 pm outdoors, and a limited supply of pet food is given free at clinics.",
+   "services": [
+    "low-cost rabies, distemper/parvo, FVRCP and Bordetella vaccines",
+    "dewormer",
+    "microchipping",
+    "pet licenses",
+    "free pet food while supplies last at clinics"
+   ],
+   "eligibility": "Healthy dogs and cats only; no veterinary exams. Proof of records is needed only for 3-year rabies.",
+   "prices": [
+    {
+     "item": "rabies vaccine, dogs and cats",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo (DA2PPV) or FVRCP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in; check-in begins 2:30 pm, and you will be served if you arrive before 4:30 pm.",
+   "hours": "Thursdays 3:00-4:30 pm; special Sunday clinics on select 2026 dates",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://foothillsanimalshelter.org/?p=533",
+    "https://foothillsanimalshelter.org/"
    ],
    "checked": "December 2026"
   }
