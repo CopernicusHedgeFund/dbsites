@@ -7,7 +7,13 @@
   "Farragut": "2026-12-09",
   "Murfreesboro": "2026-12-09",
   "Clarksville": "2026-12-09",
-  "Cookeville": "2026-12-09"
+  "Cookeville": "2026-12-09",
+  "Germantown": "2026-12-09",
+  "Memphis": "2026-12-09",
+  "Oak Ridge": "2026-12-09",
+  "Collierville": "2026-12-09",
+  "Crossville": "2026-12-09",
+  "Kingsport": "2026-12-09"
  },
  "records": [
   {
@@ -220,6 +226,166 @@
    "src": [
     "https://www.heschatt.org/spayandneuter",
     "https://www.heschatt.org/vaccineclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Spay Memphis",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Memphis",
+   "street": "3787 Summer Ave.",
+   "zip": "38122",
+   "phone": "901-324-3202",
+   "website": "https://www.spaymemphis.org/",
+   "service_area": "Memphis and the Mid-South",
+   "run_by": "nonprofit spay/neuter clinic (Animal Protection Association)",
+   "about": "Spay Memphis is a nonprofit clinic on Summer Avenue that does spay and neuter surgery at set low prices, paid in full at drop-off by cash or card (no checks). Dogs and cats must be at least 8 weeks old, and cats at least 2 pounds. Optional vaccines, a microchip and tests can be added on surgery day only. Pets age 7 and over need pre-op blood work. Donor and grant money can lower the price for some owners, including seniors 65 and older, and the clinic has held special $10 surgery days. Wellness-only visits are limited to boosters for pets fixed at the clinic. It does not treat illness or injury.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "feral and community cat spay and neuter",
+    "rabies, DAPP, bordetella and leptospirosis vaccines with surgery",
+    "microchipping with surgery",
+    "heartworm testing and prevention with surgery",
+    "booster-only wellness visits",
+    "grant and donor funded surgeries"
+   ],
+   "eligibility": "Open to the public. Grant funding is for owned pets only (not rescues, breeders or rehomed pets); seniors 65+ qualify for one grant with photo ID. The December 15-18, 2026 $10 days required owners who cannot afford regular prices and excluded purchased, designer-breed and brachycephalic pets; all slots were booked.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral or community cat spay or neuter (in trap only)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter for owners age 65+ (grant)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter for owners age 65+ (grant)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-op blood work for pets age 7+",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online; appointments required. Request grant funding when booking, with photo ID upload for the senior grant.",
+   "hours": "Front desk Tue-Fri 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit and debit cards; checks not accepted. Full payment at drop-off.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spaymemphis.org/",
+    "https://spaymemphis.org/spay-neuter-surgery-pricing/",
+    "https://spaymemphis.org/additional-services/",
+    "https://spaymemphis.org/grant-donor-funding/",
+    "https://spaymemphis.org/10-spay-neuter-days/",
+    "https://spaymemphis.org/wellness-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Humane Society of Memphis and Shelby County Low-Cost Community Vet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Memphis",
+   "street": "935 Farm Road",
+   "zip": "38134",
+   "phone": "(901) 937-3900",
+   "website": "https://memphishumane.org/low-cost-vet-clinic/",
+   "service_area": "Memphis and Shelby County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Memphis and Shelby County offers non-emergency low-cost veterinary care to Shelby County residents who receive income assistance. Services include vaccines, microchips, heartworm tests and discounted spay and neuter surgery, plus a spay/neuter voucher. Animals over six months old must be fixed to qualify for the vaccine service, and the clinic cannot treat sick or injured pets or those with chronic conditions. Appointments open 30 days ahead and a deposit is required. The society also runs quarterly drive-through vaccine clinics listed on its events page.",
+   "services": [
+    "low-cost vaccinations",
+    "spay and neuter for dogs and cats",
+    "microchipping",
+    "heartworm tests",
+    "spay/neuter voucher",
+    "quarterly drive-through vaccine clinics"
+   ],
+   "eligibility": "Shelby County residents with a state-issued photo ID and proof of assistance in the same name and address, such as Social Security, disability, unemployment, food stamps, TennCare/Medicare/Medicaid, reduced lunch, Section 8 or WIC. Dogs must be at least 16 weeks old for surgery; cats at least 12 weeks and 3 pounds.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$8",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine appointment deposit",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; appointments only 30 days ahead and the clinic is often booked about a month out. A $35 non-refundable deposit applies to the total.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://memphishumane.org/low-cost-vet-clinic/",
+    "https://memphishumane.org/low-cost-vet-clinic/low-cost-vaccinations/",
+    "https://memphishumane.org/low-cost-vet-clinic/low-cost-spay-neuter/"
    ],
    "checked": "December 2026"
   }
