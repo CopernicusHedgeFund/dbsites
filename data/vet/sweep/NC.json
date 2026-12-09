@@ -1,0 +1,110 @@
+{
+ "state": "NC",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NC",
+   "name": "North Carolina Spay/Neuter Program (NCDA&CS Animal Welfare Section)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Raleigh",
+   "street": "2 West Edenton Street",
+   "zip": "27601",
+   "phone": "(919) 707-3280",
+   "website": "https://www.ncagr.gov/divisions/veterinary/aws/fix",
+   "service_area": "Statewide, delivered through participating counties and municipalities",
+   "run_by": "state government (NC Department of Agriculture and Consumer Services)",
+   "about": "A state program run by the Animal Welfare Section of the NC Department of Agriculture and Consumer Services. It repays counties, cities and contracted organizations for the direct costs of spay and neuter surgeries done on dogs and cats owned by low-income residents. Part of the money also pays for outreach about controlling pet overpopulation. Funding comes partly from the Animal Lovers license plate, which sends $20 per plate to the program. Owners reach the benefit through their local participating government or partner, not through the state office itself.",
+   "services": [
+    "reimbursement to local governments for low-income spay/neuter of dogs and cats",
+    "public education on animal population control"
+   ],
+   "eligibility": "Covers dogs and cats owned by low-income individuals; the page says the program reimburses counties and municipalities (or contracted entities) for these procedures.",
+   "prices": [],
+   "booking": "Ask your county or city animal services about a local participating program; the state Animal Welfare office can be reached at the phone number listed.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ncagr.gov/divisions/veterinary/aws/fix"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "NC State Community Access Program (mobile veterinary clinic)",
+   "kinds": [
+    "low_cost_vet",
+    "mobile_clinic",
+    "vaccines"
+   ],
+   "city": "Raleigh",
+   "street": "1060 William Moore Drive",
+   "zip": "27607",
+   "phone": "919-513-6786",
+   "website": "https://cvm.ncsu.edu/nc-state-community-access-program/",
+   "service_area": "Mobile clinics at set dates and locations in central and southeastern North Carolina (December 2026 listings: Durham, Lumberton, Smithfield, Lillington)",
+   "run_by": "NC State University College of Veterinary Medicine",
+   "about": "A mobile veterinary unit from the NC State College of Veterinary Medicine that visits communities for people who struggle to reach a vet because of cost or distance. The program is paid for by sponsors and donations and asks for a suggested $10 per pet, with no formal charge. It gives vaccines, in-house screening tests, parasite treatment samples and care for minor illness or injury. It is not set up for emergencies and sees only dogs and cats.",
+   "services": [
+    "vaccines for dogs and cats, plus rabies vaccine for ferrets",
+    "in-house heartworm, tick-borne disease, feline leukemia and FIV tests",
+    "samples of parasite treatments and preventives",
+    "exams and treatment for minor problems such as ear and skin infections, limping, vomiting and diarrhea",
+    "limited lab work, microscopy and point-of-care ultrasound",
+    "sedation for minor wound repair"
+   ],
+   "eligibility": "Aimed at pet owners who might otherwise struggle to reach a vet; the page lists no income test. Generally two pets per owner per clinic, one registration form per pet.",
+   "prices": [
+    {
+     "item": "suggested fee per pet (no formal charge)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pick a listed clinic date, fill in the online registration form (usually opens about 10 days before and closes about 48 hours before), then confirm the emailed appointment time within one business day. Appointments are required unless a clinic is marked walk-in.",
+   "hours": "Per clinic date, for example 9:30 am to 1:30 pm in Durham on 12/10/2026 (full)",
+   "open_24h_confirmed": false,
+   "payment": "Pay what you are able.",
+   "species": "dogs and cats",
+   "src": [
+    "https://cvm.ncsu.edu/nc-state-community-access-program/",
+    "https://cvm.ncsu.edu/contact-community-access-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Humane Society of Charlotte Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Charlotte",
+   "street": "1348 Parker Drive",
+   "zip": "28208",
+   "phone": "704-494-7718",
+   "website": "https://humanesocietyofcharlotte.org/pfb/",
+   "service_area": "Charlotte area",
+   "run_by": "nonprofit humane society",
+   "about": "A temporary assistance program of the Humane Society of Charlotte that gives pet food and basic supplies to people facing financial hardship, so that pets can stay with the families who love them. The most requested items are dry and wet dog food, dry and wet cat food and cat litter. The program is run out of the society's Pet Help Center on Parker Drive, and questions about getting help go to the Pet Help Center by phone or email. Donations of food are also accepted at the same building.",
+   "services": [
+    "temporary pet food assistance",
+    "cat litter and essential supplies"
+   ],
+   "eligibility": "Community members experiencing financial hardship; no income limits are stated on the page.",
+   "prices": [],
+   "booking": "Contact the Pet Help Center by phone or email (pethelp@humanecharlotte.org) about getting help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietyofcharlotte.org/pfb/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
