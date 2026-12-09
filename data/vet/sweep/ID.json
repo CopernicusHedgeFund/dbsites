@@ -1,7 +1,14 @@
 {
  "state": "ID",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Boise": "2026-12-09",
+  "Meridian": "2026-12-09",
+  "Idaho Falls": "2026-12-09",
+  "Nampa": "2026-12-09",
+  "Caldwell": "2026-12-09",
+  "Dalton Gardens": "2026-12-09"
+ },
  "records": [
   {
    "state": "ID",
@@ -153,6 +160,68 @@
    "species": "dogs and cats",
    "src": [
     "https://idahohumanesociety.org/programs/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "WestVet Boise 24/7 Animal Emergency and Specialty Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Boise",
+   "service_area": "Boise and the Treasure Valley",
+   "run_by": "private hospital (part of the MedVet network)",
+   "website": "https://www.medvet.com/?p=10636",
+   "about": "WestVet Boise is an emergency and specialty animal hospital that says it is available 24 hours a day, 365 days a year, and that no appointment is ever needed for emergency care. It is part of the MedVet network and is staffed by board-certified specialists plus a veterinary social work team that supports owners. The hospital has a separate cat waiting room and works with the family veterinarian. Financing and payment plans are offered through CareCredit for qualified owners.",
+   "services": [
+    "24-hour emergency care",
+    "critical care and internal medicine",
+    "specialty surgery",
+    "veterinary social work support"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies; no appointment needed.",
+   "hours": "24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit financing for qualified owners",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.medvet.com/?p=10636"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Spay Neuter Idaho Pets (SNIP Clinic)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Meridian",
+   "service_area": "Idaho; Treasure Valley and Southeast Idaho rescues",
+   "run_by": "nonprofit (501c3, founded 2008)",
+   "website": "https://www.snipidaho.org",
+   "about": "Spay Neuter Idaho Pets runs a high-quality, high-volume, low-cost spay and neuter clinic in Meridian following the ASPCA Humane Alliance gold standard model. It serves owners with limited resources, nonprofit rescues and people with feral cats, each through its own online scheduling page. Besides surgery it offers vaccines and microchips. The group began in 2008 as a voucher program with local veterinarians, and it reported 2,323 spay or neuter procedures in 2020. All appointments are booked online.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "feral cat spay/neuter",
+    "rescue partner surgeries",
+    "vaccines",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Schedule online through the clinic's scheduling portal.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snipidaho.org"
    ],
    "checked": "December 2026"
   }
