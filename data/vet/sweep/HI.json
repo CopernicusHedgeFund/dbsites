@@ -1,7 +1,13 @@
 {
  "state": "HI",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Honolulu": "2026-12-09",
+  "Hilo": "2026-12-09",
+  "Kahului": "2026-12-09",
+  "Kaneohe": "2026-12-09",
+  "Kihei": "2026-12-09"
+ },
  "records": [
   {
    "state": "HI",
@@ -229,6 +235,65 @@
     "https://hihs.org/services/spay-neuter/",
     "https://hihs.org/services/community-veterinary-care/",
     "https://hihs.org/services/community-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Maui Humane Society Community Spay/Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Puunene",
+   "street": "1350 Mehameha Loop",
+   "zip": "96784",
+   "phone": "808-877-3680",
+   "website": "https://www.mauihumanesociety.org/",
+   "service_area": "Island of Maui (shelter sits between Kahului and Kihei)",
+   "run_by": "nonprofit humane society",
+   "about": "Maui Humane Society offers community spay and neuter surgery for owned cats and dogs at its Puunene shelter, between Kahului and Kihei, performed by veterinarians trained in high-volume surgery. Prices were updated on April 1, 2026, and owned dog appointments were listed as full when the page was read, so owners are told to check back. The society also runs community cat trap, neuter and return help and notes that Hawaii requires all cats and dogs to be microchipped.",
+   "services": [
+    "owned cat and dog spay/neuter",
+    "community cat trap-neuter-return support",
+    "microchipping",
+    "dog licensing"
+   ],
+   "eligibility": "Healthy dogs and cats can generally be fixed from 8 weeks old and over 2 lbs. Extra charges apply for cryptorchid, high-risk, brachycephalic and previous pregnancy or C-section surgeries.",
+   "prices": [
+    {
+     "item": "owned cat spay/neuter (effective April 1, 2026)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned dog spay/neuter under 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned dog spay/neuter over 50 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge per cryptorchid testicle",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge for high-risk, brachycephalic or previous pregnancy/C-section surgery",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 808-877-3680 (ext. 3 was used for spay/neuter appointments on past event pages) or see the community spay/neuter page; owned dog appointments were full when checked.",
+   "hours": "Shelter: Mon, Tue, Thu, Fri, Sat 11am-5pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mauihumanesociety.org/services/veterinary-services/community-spay-neuter/",
+    "https://www.mauihumanesociety.org/about-us/faqs/"
    ],
    "checked": "December 2026"
   }
