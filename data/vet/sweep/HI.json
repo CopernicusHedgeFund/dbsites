@@ -1,0 +1,236 @@
+{
+ "state": "HI",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "HI",
+   "name": "Hawaiian Humane Society Ginny Tiu Community Spay/Neuter Centers",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Honolulu",
+   "street": "2700 Waiʻalae Avenue",
+   "zip": "96826",
+   "phone": "(808) 356-2255",
+   "website": "https://hawaiianhumane.org/",
+   "service_area": "Oʻahu; second campus at 91-1945 Fort Weaver Road, ʻEwa Beach, HI 96706",
+   "run_by": "nonprofit humane society",
+   "about": "The Hawaiian Humane Society runs two high-volume, low-fee spay/neuter centers on Oʻahu, one at its Mōʻiliʻili campus in Honolulu and one at the Kosasa Family Campus at Hoʻopili in ʻEwa Beach. Flat fees cover the pre-operative exam, anesthesia, surgery, a microchip, nail trim and pain medication for dogs. Appointments are required and book months ahead. The society also sells Neuter Now certificates that discount surgery at participating private clinics for households on assistance, and its Feline Fix program covers free-roaming cats.",
+   "services": [
+    "spay and neuter for pet cats and dogs",
+    "microchip included with surgery",
+    "optional FVRCP or DHLPP vaccination",
+    "Neuter Now discount certificates for households on assistance",
+    "Feline Fix no-fee surgery for free-roaming cats at participating clinics"
+   ],
+   "eligibility": "Center surgery: pets at least 8 weeks old and 2 pounds; dogs over 60 pounds are not accepted. Neuter Now certificates: owners with EBT/Kokua, Quest Integration or Medicaid cards or a current low-income housing notice or voucher; up to 10 certificates per year, each valid for one dog or cat.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (fee schedule effective March 1, 2025)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "optional vaccination add-on, cat or dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Neuter Now certificate",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, no walk-ins; book online for the Mōʻiliʻili or Hoʻopili campus. If none are open, leave a voicemail at 808-356-2255 or email SpayNeuterCenter@hawaiianhumane.org. Same-day surgery; pickup the same day.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hawaiianhumane.org/spay-neuter-owned-pets",
+    "https://hawaiianhumane.org/neuter-now/",
+    "https://hawaiianhumane.org/feline-fix/",
+    "https://hawaiianhumane.org/visit-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Hawaiian Humane Society Pet Food Bank and Pet Kōkua",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Honolulu",
+   "street": "2700 Waiʻalae Avenue",
+   "zip": "96826",
+   "phone": "(808) 356-2200",
+   "website": "https://hawaiianhumane.org/pet-kokua/",
+   "service_area": "Oʻahu; second pantry site at 91-1945 Fort Weaver Road, ʻEwa Beach, HI 96706",
+   "run_by": "nonprofit humane society",
+   "about": "Pet Kōkua is the Hawaiian Humane Society's outreach program meant to keep pets with their people. It includes a pet food bank at two campuses, with set weekly hours, that offers temporary dry and canned dog and cat food while donations last. It also hosts regular community wellness clinics, usually monthly, offering low-cost vaccinations, microchips, nail trims and flea and tick preventatives with partner clinics.",
+   "services": [
+    "pet food bank for dogs and cats",
+    "community wellness clinics with low-cost vaccines",
+    "microchipping",
+    "nail trims",
+    "flea and tick preventatives"
+   ],
+   "eligibility": "Pet food bank: completed application and photo ID; one application per household; personal pets only, not for cat colony caregivers or people feeding free-roaming cats; pickups may be limited to once per month.",
+   "prices": [],
+   "booking": "Food bank is walk-up during open hours: Mōʻiliʻili campus Tuesday and Friday 10:00 am to 1:00 pm; Hoʻopili campus Sunday and Wednesday 10:00 am to 1:00 pm. Bring a reusable bag. Questions: Outreach@HawaiianHumane.org.",
+   "hours": "Food bank: Tue and Fri 10am-1pm (Mōʻiliʻili); Sun and Wed 10am-1pm (Hoʻopili)",
+   "open_24h_confirmed": false,
+   "payment": "free",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hawaiianhumane.org/pet-food-bank",
+    "https://hawaiianhumane.org/pet-kokua/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Kauaʻi Humane Society Low-Cost Spay/Neuter and Community Care Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Līhuʻe",
+   "street": "3-825 Kaumualii Hwy",
+   "zip": "96766",
+   "phone": "808.632.0610",
+   "website": "https://www.kauaihumane.org/",
+   "service_area": "Island of Kauaʻi",
+   "run_by": "nonprofit humane society",
+   "about": "The Kauaʻi Humane Society offers low-cost spay and neuter for cats and dogs by appointment, with a Spay Neuter Assistance Program for qualified individuals. Its Community Care Center, funded by a PetSmart Charities grant, provides affordable preventive care and treatment of non-life-threatening conditions on set days. Its pet food bank, Gomez' Galley, gives registered households donated food on a two-week pickup schedule.",
+   "services": [
+    "low-cost cat and dog spay/neuter with microchip",
+    "Spay Neuter Assistance Program (SNAP) funding",
+    "Community Care Center vaccines and exams",
+    "pet food bank (Gomez' Galley)",
+    "health certificates for travel off-island"
+   ],
+   "eligibility": "Spay/neuter: cats at least two pounds and two months, dogs at least three months, in good health, microchipped (can be done at surgery). Food bank: one registration per household, valid six months; re-registration then requires participating in SNAP.",
+   "prices": [
+    {
+     "item": "cat spay or neuter, microchip included",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, any size, microchip included",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Community Care Center vaccine, each",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Community Care Center consultation exam",
+     "price": "$50-$75 depending on case severity",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at a visit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: appointment only, drop-off 8-9 am and pick-up 4-5 pm, paid in advance and non-refundable; email for scheduling or SNAP help. Community Care Center: Tuesdays and Saturdays 10 am-4 pm, by appointment, walk-ins accepted until 1 pm. Food bank: call 808-632-0610 to register.",
+   "hours": "Community Care Center: Tue and Sat 10am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats; small animals by arrangement",
+   "src": [
+    "https://kauaihumane.org/service/veterinary-services/",
+    "https://kauaihumane.org/service/gomez-galley/",
+    "https://www.kauaihumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Hawaii Island Humane Society Spay/Neuter, Community Vet Care and Pet Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "free_vet",
+    "spay_neuter",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Keaau",
+   "street": "16-873 Keaau Pahoa Rd",
+   "zip": "96749",
+   "phone": "808-966-5458",
+   "website": "https://hihs.org/",
+   "service_area": "Island of Hawaiʻi; services in Keaau and at the Animal Community Center in Kona (78-6767 Mamalahoa Hwy, Holualoa)",
+   "run_by": "nonprofit humane society",
+   "about": "Hawaii Island Humane Society runs low-cost spay and neuter for owned pets, a community veterinary care program with free wellness exams and vaccinations, and a donation-supplied community pet pantry. Services run from the Keaau Shelter and the Animal Community Center in Kona. Space is limited and most services need an appointment, with priority for owners facing financial hardship or on reduced income.",
+   "services": [
+    "spay and neuter for owned dogs and cats",
+    "free wellness exams",
+    "heartworm and FIV/FeLV tests",
+    "vaccinations",
+    "monthly flea, tick and parasite preventatives",
+    "community pet pantry",
+    "microchipping"
+   ],
+   "eligibility": "Spay/neuter: healthy owned pets up to 80 lbs, safely handleable, cats in carriers and dogs leashed. Community vet care: dogs and cats only; priority to owners with financial hardship or reduced income; no emergency or same-day visits.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost microchip with surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim with surgery",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: sign up on the wait list form or call/text 808-938-7954. Community vet care: call/text 808-322-3489. Pantry: urgent need visits to the Keaau Shelter front office on Fridays 2:00-3:00 pm; questions 808-334-3357.",
+   "hours": "Shelters: Mon, Tue, Fri-Sun 10am-4pm; Wed and Thu by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hihs.org/services/spay-neuter/",
+    "https://hihs.org/services/community-veterinary-care/",
+    "https://hihs.org/services/community-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
