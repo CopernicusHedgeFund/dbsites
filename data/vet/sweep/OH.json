@@ -17,7 +17,13 @@
   "Canton": "2026-12-09",
   "Dayton": "2026-12-09",
   "Westerville": "2026-12-09",
-  "Batavia": "2026-12-09"
+  "Batavia": "2026-12-09",
+  "Dublin": "2026-12-09",
+  "Findlay": "2026-12-09",
+  "Gahanna": "2026-12-09",
+  "Grandview Heights": "2026-12-09",
+  "Grove City": "2026-12-09",
+  "Huber Heights": "2026-12-09"
  },
  "records": [
   {
@@ -1135,6 +1141,256 @@
    "src": [
     "https://starkervet.com/",
     "https://starkervet.com/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society & SPCA of Hancock County Low Cost Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Findlay",
+   "street": "4550 Fostoria Ave.",
+   "zip": "45840",
+   "phone": "419-423-1664",
+   "website": "https://hancockhumanesociety.com/spay-and-neuter-clinic/",
+   "service_area": "Findlay and Hancock County, Ohio",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society & SPCA of Hancock County runs a low-cost spay and neuter clinic in the surgery suite at its Findlay shelter, using licensed veterinarians. Surgeries are by appointment only. Pets stay overnight, so owners drop off the day before surgery and payment is due at drop-off. Dogs must be at least 4 months old, and the clinic cannot take male dogs over 75 pounds or female dogs over 40 pounds. Cats must be at least 2 months old and 2 pounds. A current rabies vaccine is required or can be bought there, and low-priced add-on vaccines and microchips are offered with surgery.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies, DAPP, Bordetella and FVRCP vaccines with surgery",
+    "PetLink microchip",
+    "nail trims",
+    "community cat trap-neuter-return with the City of Findlay"
+   ],
+   "eligibility": "Dogs 4 months or older; male dogs up to 75 lbs and female dogs up to 40 lbs; cats at least 2 months and 2 lbs in a carrier; current rabies vaccine required.",
+   "prices": [
+    {
+     "item": "dog spay/neuter, 4-49 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 50-75 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, male or female",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "PetLink microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 419-423-1664 to schedule; drop off the day before surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at drop-off.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hancockhumanesociety.com/spay-and-neuter-clinic/",
+    "https://hancockhumanesociety.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Rascal Unit",
+   "kinds": [
+    "mobile_clinic",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Dublin",
+   "street": "",
+   "zip": "43016",
+   "phone": "614-791-7729",
+   "website": "https://www.rascalunit.com/",
+   "service_area": "Travels throughout Ohio with local humane organizations, pounds and shelters; Dublin location for scheduled surgery",
+   "run_by": "Rascal Unit, Ltd. (mobile veterinary hospitals)",
+   "about": "Rascal Unit is a pair of mobile veterinary hospitals based in Dublin that travel across Ohio, partnering with humane societies, pounds and shelters to bring pet sterilization and routine care to owners in need. Each month it runs spay and neuter days plus wellness and vaccine clinics at host locations, with a published clinic schedule on its site. Its price list covers exams, vaccines, testing, microchips, dental cleanings and surgeries for dogs, cats and rabbits. Surgery patients without written proof of rabies vaccination are charged for the shot on surgery day.",
+   "services": [
+    "dog, cat and rabbit spay and neuter",
+    "wellness exams",
+    "vaccines",
+    "heartworm and FeLV/FIV testing",
+    "microchips",
+    "dental cleaning",
+    "wellness profiles"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam / wellness visit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, all sizes",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, all sizes",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter, 6 months or older",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHLPP",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning, average range",
+     "price": "$150-300",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the clinic schedule on the site; schedule surgery online or call 614-389-3500 or 614-791-7729.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.rascalunit.com/",
+    "https://www.rascalunit.com/services.pml"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "CO-PAW Nonprofit Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental",
+    "vaccines"
+   ],
+   "city": "Columbus",
+   "street": "",
+   "zip": "",
+   "phone": "614-721-5569",
+   "website": "https://www.copaw.org/",
+   "service_area": "Columbus and Central Ohio",
+   "run_by": "nonprofit 501(c)(3) clinic (Central Ohio's Programs for Animal Welfare)",
+   "about": "CO-PAW, short for Central Ohio's Programs for Animal Welfare, is a Columbus nonprofit veterinary clinic founded in 2020. It offers wellness visits, vaccines, spay and neuter, dental care and surgery at prices set so more families can afford care, and says it has served over 10,000 animals. Appointments can be booked online or by phone, and walk-ins are welcome Monday to Wednesday from 10 AM to 1 PM, though calling ahead is advised. Payment plans through Cherry or Scratchpay are available, and it also runs a cat lounge with adoptable cats.",
+   "services": [
+    "wellness visits",
+    "vaccinations",
+    "spay and neuter",
+    "dental care",
+    "surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online or call 614-721-5569; walk-ins Mon-Wed 10am-1pm (call ahead).",
+   "hours": "Walk-ins Mon-Wed 10am-1pm; cat lounge Tue-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through Cherry or Scratchpay; cash and major cards.",
+   "species": "",
+   "src": [
+    "https://www.copaw.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Capital City Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Columbus",
+   "street": "2752 Sawbury Blvd.",
+   "zip": "43235",
+   "phone": "(614) 761-7551",
+   "website": "https://www.capitalcityspayandneuter.com/",
+   "service_area": "Columbus area, Ohio",
+   "run_by": "private spay/neuter clinic",
+   "about": "Capital City Spay and Neuter Clinic in Columbus says its narrow focus and efficient facility let it charge less than full-service Columbus veterinarians, and it has performed high-volume pet surgeries since 2004. Beyond spay and neuter it provides vaccinations, preventative care, heartworm testing and prevention, deworming, flea and tick prevention, microchipping, dental cleanings and extractions, and offers full-service dog grooming. Appointments for spay/neuter surgery are made by phone. Its site links a pricing information page.",
+   "services": [
+    "spay and neuter",
+    "vaccinations",
+    "heartworm testing and prevention",
+    "deworming and flea/tick prevention",
+    "microchipping",
+    "dental cleanings and extractions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (614) 761-7551 to schedule.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.capitalcityspayandneuter.com/",
+    "https://www.capitalcityspayandneuter.com/contact.php"
    ],
    "checked": "December 2026"
   }
