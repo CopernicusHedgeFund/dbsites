@@ -1,7 +1,14 @@
 {
  "state": "PA",
- "state_done": false,
- "cities": {},
+ "state_done": true,
+ "cities": {
+  "Philadelphia": "2026-12-09",
+  "Pittsburgh": "2026-12-09",
+  "Erie": "2026-12-09",
+  "Lancaster": "2026-12-09",
+  "Allentown": "2026-12-09",
+  "West Chester": "2026-12-09"
+ },
  "records": [
   {
    "state": "PA",
@@ -421,6 +428,177 @@
    "species": "dogs and cats",
    "src": [
     "https://humaneanimalrescue.org/veterinary-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "MedVet Pittsburgh Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "McMurray",
+   "street": "2810 Washington Rd.",
+   "zip": "15317",
+   "phone": "724.717.2273",
+   "website": "https://www.medvet.com/location/pittsburgh/",
+   "service_area": "Pittsburgh, Allegheny County and surrounding communities",
+   "run_by": "private specialty and emergency hospital group (MedVet)",
+   "about": "MedVet Pittsburgh is an emergency, critical care and specialty animal hospital in McMurray that says its emergency room is open 24 hours a day, 365 days a year, with no appointment needed. It serves more than 10,000 patients a year and works alongside family veterinarians. Beyond emergency medicine it lists cardiology, critical care, internal medicine, medical oncology, neurology and neurosurgery, ophthalmology, radiology, surgery and urgent care. This is a full-price hospital and is listed as an emergency option, not a discounted clinic.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "urgent care",
+    "cardiology",
+    "internal medicine",
+    "medical oncology",
+    "neurology and neurosurgery",
+    "ophthalmology",
+    "radiology",
+    "surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in directly at any hour; no appointment needed for emergencies. Phone 724.717.2273.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.medvet.com/location/pittsburgh/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania SPCA Philadelphia Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Philadelphia",
+   "website": "https://www.pspca.org/vaccine-clinics",
+   "service_area": "Philadelphia",
+   "run_by": "nonprofit SPCA",
+   "about": "The Pennsylvania SPCA runs walk-in low-cost vaccine clinics at its Philadelphia headquarters every Wednesday and Saturday from 9:00 am to 3:00 pm, closed on major holidays. Owners pay per vaccine or service and are not charged an exam fee. A virtual waitlist opens at 8:30 am. Vaccines are also given during regular veterinary clinic hours Monday to Saturday, 8:30 AM to 5:30 PM, with a $20 technician visit fee. The Danville center offers vaccines by appointment. Dogs must be leashed and cats in carriers.",
+   "services": [
+    "rabies and distemper vaccines",
+    "Lyme, Bordetella and Leptospirosis vaccines",
+    "microchip",
+    "deworming",
+    "nail trims",
+    "flea and tick prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "Rabies/Distemper (FVRCP for cats, DHLPP for dogs)",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Leptospirosis vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic deworming",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in first come, first served; join the virtual waitlist from 8:30 am on clinic days.",
+   "hours": "Wednesday and Saturday 9:00am-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pspca.org/vaccine-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Brandywine Valley SPCA Spay and Neuter Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental"
+   ],
+   "city": "West Chester",
+   "website": "https://bvspca.org/hospital/spay-neuter/",
+   "service_area": "Chester County and surrounding area",
+   "run_by": "nonprofit SPCA",
+   "about": "The Brandywine Valley SPCA runs low-cost clinics in Pennsylvania, Delaware and Washington, D.C. that perform spay and neuter surgery for family pets as well as shelter and rescue animals. It describes its wellness clinics as full-service practices with lower costs than a private practice. Dog prices rise with weight and cats are priced by sex. Payment is by credit card only. Community cat pricing varies with grant funding and must be confirmed with its Animal Health Center. Appointments are requested online.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "dental during surgery",
+    "community cat surgery",
+    "wellness exams"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay/neuter under 40 lbs (male / female)",
+     "price": "$160 / $180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 40-60 lbs (male / female)",
+     "price": "$180 / $200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 60-80 lbs (male / female)",
+     "price": "$200 / $220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 80-100 lbs (male / female)",
+     "price": "$250 / $270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 100+ lbs (male / female)",
+     "price": "$270 / $320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat surgery (male / female)",
+     "price": "$70 / $80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental during spay/neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online or call or visit a clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Credit card only; no cash or checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bvspca.org/hospital/spay-neuter/",
+    "https://bvspca.org/hospital"
    ],
    "checked": "December 2026"
   }
