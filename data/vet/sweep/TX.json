@@ -25,7 +25,13 @@
   "Highland Park": "2026-12-09",
   "Humble": "2026-12-09",
   "Irving": "2026-12-09",
-  "Prosper": "2026-12-09"
+  "Prosper": "2026-12-09",
+  "Leander": "2026-12-09",
+  "Mesquite": "2026-12-09",
+  "Rockwall": "2026-12-09",
+  "Carrollton": "2026-12-09",
+  "Flower Mound": "2026-12-09",
+  "Grand Prairie": "2026-12-09"
  },
  "records": [
   {
@@ -889,6 +895,66 @@
     "https://texaslittercontrol.org/vaccine-wellness-pricing",
     "https://texaslittercontrol.org/voucher-programs",
     "https://www.texaslittercontrol.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Operation Kindness Humane Society Community Initiatives",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "free_vet",
+    "low_cost_vet"
+   ],
+   "city": "Carrollton",
+   "street": "3201 Earhart Drive",
+   "zip": "75006",
+   "phone": "(972) 418-7297",
+   "service_area": "Carrollton, Dallas and North Texas; free dog spay/neuter in ZIP codes 75208, 75211, 75212, 75216, 75217, 75224, 75227, 75228, 75232, 75241",
+   "run_by": "501(c)(3) nonprofit humane society",
+   "website": "https://www.operationkindness.org/community-initiatives/",
+   "about": "Operation Kindness is a Carrollton humane society whose community team offers affordable veterinary services across North Texas. Its pet food pantry hands out free dog and cat food based on availability: drive-thru at the Carrollton shelter every Thursday and Sunday from 11am to 1pm, and at a Dallas site on the third Wednesday of each month. Dogs living in ten listed Dallas ZIP codes qualify for free spay or neuter with microchip and core vaccines, with free transport offered. Low-cost spay and neuter for dogs and cats is available by online booking, and free or low-cost vaccine and microchip clinics move to new areas each week.",
+   "services": [
+    "free dog and cat food pantry",
+    "free dog spay/neuter in eligible ZIP codes with microchip, rabies and parvo/distemper vaccines",
+    "low-cost dog and cat spay/neuter",
+    "free or low-cost vaccine and microchip pop-up clinics"
+   ],
+   "eligibility": "Free dog spay/neuter is for dogs living in ZIP codes 75208, 75211, 75212, 75216, 75217, 75224, 75227, 75228, 75232 and 75241. Pantry food is free based on availability. Low-cost surgeries are open to the public.",
+   "prices": [
+    {
+     "item": "canine spay, 3-29 lbs",
+     "price": "$90.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, 30-49 lbs",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, 3-29 lbs",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, 30-49 lbs",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Free dog surgery: call 972-418-7297, email spayneuter@operationkindness.org or book online through the clinic's ezyVet link. Low-cost surgeries are booked online. Pantry is walk-up; an assistance application is linked on the pantry page.",
+   "hours": "Pet food pantry: Thu and Sun 11am-1pm at Carrollton; third Wednesday monthly 11am-1pm at 1771 Terre Colony Ct, Dallas",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.operationkindness.org/community-initiatives/",
+    "https://www.operationkindness.org/spay-neuter/",
+    "https://www.operationkindness.org/pet-food-pantry/"
    ],
    "checked": "December 2026"
   }
