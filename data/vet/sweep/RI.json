@@ -1,7 +1,9 @@
 {
  "state": "RI",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Warwick": "2026-12-09"
+ },
  "records": [
   {
    "state": "RI",
@@ -157,6 +159,71 @@
     "https://potterleague.org/programs/potter-pet-food-pantry/",
     "https://potterleague.org/resources/care-fund/",
     "https://potterleague.org/resources/keeping-families-together-programs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "RISPCA Animal Health Center WESNP Spay/Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Warwick",
+   "street": "155 Plan Way",
+   "zip": "02886",
+   "phone": "401-383-9300",
+   "website": "https://www.rispca.org/spay-neuter",
+   "service_area": "Rhode Island; open to any pet owner, no need to be a clinic client",
+   "run_by": "nonprofit SPCA (Rhode Island SPCA)",
+   "about": "The Rhode Island SPCA Animal Health Center in Warwick runs WESNP, a high-quality, high-volume spay and neuter program for owned cats, dogs and rabbits. The site says there are no financial qualifications and no need to be an existing client. Healthy pets under five years old can book directly; older pets first need an exam and bloodwork. Pets with heart murmurs and short-nosed breeds are excluded from the program price. Drop-off is 8:15 to 9:00am and pick-up 3:45 to 5:15pm, with vaccines and nail trims available for an added fee.",
+   "services": [
+    "spay and neuter for cats, dogs and rabbits",
+    "add-on vaccines",
+    "nail trims",
+    "pre-surgical exam and bloodwork for pets over five"
+   ],
+   "eligibility": "Open to all owners with no financial test. Pets must be healthy; those over 5 years need an exam and bloodwork first. Pets with heart murmurs and brachycephalic pets cannot use the WESNP price.",
+   "prices": [],
+   "booking": "Call the Animal Health Center at 401-383-9300 to schedule a surgical intake appointment between 8:15 and 9:00am; late drop-off or pick-up costs extra. A full price list is linked from the program page.",
+   "hours": "Animal Health Center Mon-Fri 8:30am-5:30pm (closed daily 12-1pm); closed weekends and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs and rabbits",
+   "src": [
+    "https://www.rispca.org/spay-neuter",
+    "https://www.rispca.org/ahc"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "RISPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Warwick",
+   "street": "155 Plan Way",
+   "zip": "02886",
+   "phone": "(401) 383-1900",
+   "website": "https://www.rispca.org/pet-food-pantry",
+   "service_area": "Rhode Island; no residency rule stated",
+   "run_by": "nonprofit SPCA (Rhode Island SPCA)",
+   "about": "The Rhode Island SPCA keeps a pet food pantry for owners facing financial hardship, with the goal of keeping pets in their homes. Through donations it gives free dog and cat food to households needing temporary help. People can stop by during open hours or apply online. Shelves are stocked only by donations, supplies are limited, and food is first come, first served. The shelter also accepts unopened donated food, litter, small animal pellets and treats.",
+   "services": [
+    "free dog and cat food for households in need",
+    "online application option"
+   ],
+   "eligibility": "Pet owners facing financial hardship needing temporary assistance.",
+   "prices": [],
+   "booking": "Stop by during open hours or apply online through the pantry page.",
+   "hours": "Daily 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.rispca.org/pet-food-pantry"
    ],
    "checked": "December 2026"
   }
