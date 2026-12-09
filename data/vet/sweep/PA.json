@@ -25,7 +25,11 @@
   "Bethel Park": "2026-12-09",
   "Bethlehem": "2026-12-09",
   "Chadds Ford": "2026-12-09",
-  "Cranberry Township": "2026-12-09"
+  "Cranberry Township": "2026-12-09",
+  "Harrisburg": "2026-12-09",
+  "Downingtown": "2026-12-09",
+  "Franklin Park": "2026-12-09",
+  "Greensburg": "2026-12-09"
  },
  "records": [
   {
@@ -907,6 +911,201 @@
     "https://humanepa.org/?p=13646"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "city": "Harrisburg",
+   "street": "7790 Grayson Road",
+   "zip": "17111",
+   "website": "https://humanesocietyhbg.org/veterinary-resource-center/",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Humane Society of Harrisburg Area Veterinary Resource Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "phone": "(717) 702-7330",
+   "service_area": "Harrisburg area; pet owners who cannot afford private-practice veterinary fees",
+   "about": "The Veterinary Resource Center is the clinic of the Humane Society of Harrisburg Area, a nonprofit shelter. It was set up for owners who cannot afford a privately owned veterinary hospital, and it keeps fees as low as possible for people on limited or fixed incomes. Care includes illness assessment and treatment options, diagnostics, dental and surgical services, x-rays, spay and neuter, physical exams, vaccinations, microchips and blood work. It is not an emergency clinic and has no staff in the evenings or weekends. For emergencies the site names Shores Veterinary Emergency Center and Hershey Animal Emergency Center.",
+   "services": [
+    "spay and neuter",
+    "physical exams",
+    "vaccinations",
+    "microchips",
+    "blood work",
+    "pet surgery",
+    "dental services",
+    "x-rays and diagnostics",
+    "pharmacy"
+   ],
+   "eligibility": "Aimed at owners who cannot afford a private veterinary hospital; no income limit or proof is stated on the page.",
+   "prices": [],
+   "booking": "Call the Veterinary Resource Center direct line at 717-702-7330 to schedule an appointment. Not an emergency clinic: do not leave voicemail or email for emergencies.",
+   "hours": "Not staffed evenings or weekends",
+   "payment": "",
+   "src": [
+    "https://www.humanesocietyhbg.org/veterinary-resource-center/"
+   ],
+   "open_24h_confirmed": false
+  },
+  {
+   "state": "PA",
+   "city": "Harrisburg",
+   "street": "7790 Grayson Road",
+   "zip": "17111",
+   "website": "https://humanesocietyhbg.org/veterinary-resource-center/vaccination-clinics/",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Humane Society of Harrisburg Area Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "phone": "(717) 564-3320",
+   "service_area": "Open to the public",
+   "about": "The Humane Society of Harrisburg Area holds affordable walk-in vaccine clinics for the public on selected Saturdays year-round. No appointment is needed and service is first come, first served. Every clinic runs 9 am to 12 pm and the line forms outside, so owners should dress for the weather. Waits can run from a few minutes to over an hour. Listed dates run from November 2026 through June 2027, every other Saturday. Dogs can get rabies, distemper, Lyme and kennel cough vaccines and cats can get rabies and FVRCP, plus deworming and microchips.",
+   "services": [
+    "dog vaccines",
+    "cat vaccines",
+    "deworming",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog rabies vaccine (1 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper DHPP (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHLPP with lepto (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme (1 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine (1 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (Strongid)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$27",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in, no appointment. First come, first served. Dates: Dec 19 2026; Jan 9 and 23, Feb 6 and 20, Mar 6 and 20, Apr 3 and 17, May 1 and 15, Jun 5 and 19 2027.",
+   "hours": "Clinic Saturdays 9am-12pm",
+   "payment": "",
+   "src": [
+    "https://humanesocietyhbg.org/veterinary-resource-center/vaccination-clinics/"
+   ],
+   "open_24h_confirmed": false
+  },
+  {
+   "state": "PA",
+   "city": "Harrisburg",
+   "street": "7790 Grayson Road",
+   "zip": "17111",
+   "website": "https://humanesocietyhbg.org/get-assistance/hsha-pet-food-bank/",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Humane Society of Harrisburg Area Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "phone": "(717) 564-3320",
+   "service_area": "Dauphin, Cumberland and Perry County residents",
+   "about": "The Humane Society of Harrisburg Area runs a pet food bank for people who are struggling to afford pet food. No appointment is needed: visitors walk in during the shelter's normal Adoption Center hours. The food bank is closed whenever an event is held at the shelter, so the events calendar is worth checking first. Food is available for cats and dogs only. Because supply is limited, it is not available for outdoor community cats or feral colonies. Residents must show ID on arrival.",
+   "services": [
+    "dog food assistance",
+    "cat food assistance"
+   ],
+   "eligibility": "Residents of Dauphin, Cumberland and Perry counties only; ID must be shown. Cats and dogs only; no food for outdoor community cats or feral colonies.",
+   "prices": [],
+   "booking": "Walk in during Adoption Center hours; no appointment. Closed during shelter events.",
+   "hours": "Adoption Center hours",
+   "payment": "",
+   "src": [
+    "https://humanesocietyhbg.org/get-assistance/hsha-pet-food-bank/"
+   ],
+   "open_24h_confirmed": false
+  },
+  {
+   "state": "PA",
+   "city": "Harrisburg",
+   "street": "7790 Grayson Road",
+   "zip": "17111",
+   "website": "https://humanesocietyhbg.org/get-assistance/community-cats/",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "species": "community (feral) cats",
+   "name": "Humane Society of Harrisburg Area Community Cat TNVR Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "phone": "(717) 702-7330",
+   "service_area": "Harrisburg area",
+   "about": "The Humane Society of Harrisburg Area offers trap, neuter, vaccinate, return service for community cats brought to its Veterinary Resource Center. An appointment costs $40 per cat and covers spay or neuter surgery, rabies and FVRCP vaccines and an ear tip. Cats must arrive in a humane live-release trap. Appointments run Monday to Friday and some Saturdays. Two walk-in cats are accepted each weekday without an appointment, first come first served, arriving by 8:30 am. Live traps can be rented for $10 per week at the rear Pet Resource Center entrance while supplies last.",
+   "services": [
+    "community cat spay and neuter",
+    "rabies and FVRCP vaccines",
+    "ear tipping",
+    "trap rental"
+   ],
+   "eligibility": "Cats must be brought in a humane live-release trap.",
+   "prices": [
+    {
+     "item": "TNVR per cat (surgery, rabies, FVRCP, ear tip)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "live trap rental per week",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 717-702-7330 to schedule, or walk in Mon-Fri by 8:30am (2 cats per day).",
+   "hours": "Mon-Fri, some Saturdays",
+   "payment": "",
+   "src": [
+    "https://humanesocietyhbg.org/get-assistance/community-cats/"
+   ],
+   "open_24h_confirmed": false
   }
  ]
 }
