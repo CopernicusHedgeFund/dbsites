@@ -19,7 +19,13 @@
   "Prairie Village": "2026-12-09",
   "Arkansas City": "2026-12-09",
   "Derby": "2026-12-09",
-  "El Dorado": "2026-12-09"
+  "El Dorado": "2026-12-09",
+  "Fort Scott": "2026-12-09",
+  "Great Bend": "2026-12-09",
+  "Kansas City": "2026-12-09",
+  "Louisburg": "2026-12-09",
+  "Mission": "2026-12-09",
+  "Newton": "2026-12-09"
  },
  "records": [
   {
@@ -394,6 +400,139 @@
    "species": "",
    "src": [
     "https://bluepearlvet.com/hospital/overland-park-ks/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Humane Society of Greater Kansas City Affordable Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Kansas City",
+   "street": "5445 Parallel Pkwy",
+   "zip": "66104",
+   "phone": "(913) 596-1000",
+   "website": "https://hsgkc.org/",
+   "service_area": "Kansas City metro; the site does not state a residency limit",
+   "run_by": "nonprofit humane society (no-kill shelter)",
+   "about": "The Humane Society of Greater Kansas City, a nonprofit shelter founded in 1912, runs an affordable care clinic at its Parallel Parkway campus in Kansas City, Kansas. The clinic sells set bundles for dog and cat spay and neuter surgery and for wellness vaccines, plus microchips, dental cleanings and heartworm treatment. Many prices depend on the pet's weight and age. A $50 deposit holds a surgery spot and is deducted from the final bill. Appointments are made by phone or by email, and walk-ins and urgent care are taken depending on availability.",
+   "services": [
+    "dog and cat spay and neuter bundles",
+    "canine and feline vaccine wellness packages",
+    "microchip",
+    "pre-surgical bloodwork",
+    "dental cleanings (Fridays)",
+    "heartworm testing and treatment",
+    "online pharmacy",
+    "urgent care when capacity allows"
+   ],
+   "eligibility": "Surgery pets must be over 12 weeks old and over 3 pounds. Bloodwork before surgery is required for pets over 7 years old. No income test stated.",
+   "prices": [
+    {
+     "item": "dog spay/neuter standard bundle, under 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter standard bundle, 51-80 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter standard bundle, 80+ lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter elite bundle, under 50 lbs",
+     "price": "$315",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter standard bundle",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter elite bundle",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgery bloodwork (pets over 7)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit (deducted from bill)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog essential paws wellness package, all sizes",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog ultimate paws wellness package, up to 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "growing puppy wellness package",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat essential whiskers wellness package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat ultimate whiskers wellness package",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV combo test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning grade 1",
+     "price": "$315-459",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (913) 596-1000 or email the clinic scheduling address listed on the site to book. Surgery drop-off is 8-9am and pick-up is 2-4pm. Walk-ins and urgent care depend on availability; call first.",
+   "hours": "Clinic Mon-Fri 8:00am-5:00pm; closed daily 12-1pm for lunch",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans available; the site links to Scratchpay. Financial assistance can be asked about when reserving a surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsgkc.org/",
+    "https://hsgkc.org/spay-neuter-services/",
+    "https://hsgkc.org/pet-vaccinations/"
    ],
    "checked": "December 2026"
   }
