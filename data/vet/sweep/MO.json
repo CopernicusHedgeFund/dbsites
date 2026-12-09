@@ -7,7 +7,13 @@
   "Saint Louis": "2026-12-09",
   "Lee's Summit": "2026-12-09",
   "Blue Springs": "2026-12-09",
-  "Joplin": "2026-12-09"
+  "Joplin": "2026-12-09",
+  "Springfield": "2026-12-09",
+  "O'Fallon": "2026-12-09",
+  "St. Louis": "2026-12-09",
+  "Brentwood": "2026-12-09",
+  "Creve Coeur": "2026-12-09",
+  "Liberty": "2026-12-09"
  },
  "records": [
   {
@@ -230,25 +236,27 @@
    "zip": "63139",
    "phone": "314-596-2128",
    "website": "https://bi-statepetfoodpantry.org/",
-   "service_area": "St. Louis area, Missouri and Illinois",
-   "run_by": "nonprofit",
+   "service_area": "St. Louis area",
+   "run_by": "nonprofit pet food pantry",
    "about": "Bi-State Pet Food Pantry's mission is to keep animals and their guardians together during financially difficult times by providing emergency pet food. It reports helping more than 2,000 pets and distributing over 155,000 pounds of food in a year. Owners in financial difficulty apply for help; the group gives enough food for about one month per animal, up to 40 pounds per animal, no more than once a month, and food is first come, first served. Recipients must be the pet owner, age 18 or older, and present in person because there is no delivery.",
    "services": [
-    "emergency pet food distribution",
-    "application for assistance",
-    "distribution events"
+    "dog and cat food assistance",
+    "about one month of food per animal, up to 40 lbs per animal",
+    "spay/neuter financial support (ask the pantry)"
    ],
-   "eligibility": "",
+   "eligibility": "Applicant must be the pet owner, 18 or older, with the pet for at least 6 months. First visit: government photo ID, proof of need (Medicaid, food stamps, unemployment, disability, or low-income tax return) and proof of spay/neuter for at least one pet, with another pet fixed each month until all are done; all pets need current rabies vaccination. One person per household; food once per month; pets may not be tethered or chained 24/7; not available to breeders or rescue foster parents.",
    "prices": [],
-   "booking": "Fill out the Application for Assistance on the website and check the Distribution Information page for dates and times.",
-   "hours": "See posted distribution dates and times",
+   "booking": "Submit the online application for assistance, then attend a distribution; see the distribution information page for current dates and times. Recipients must be present; no delivery.",
+   "hours": "",
    "open_24h_confirmed": false,
-   "payment": "",
-   "species": "pets",
+   "payment": "free",
+   "species": "dogs and cats",
    "src": [
     "https://www.bistatepetfoodpantry.org/",
     "https://www.bistatepetfoodpantry.org/need-help/",
-    "https://bi-statepetfoodpantry.org/"
+    "https://bi-statepetfoodpantry.org/",
+    "https://bi-statepetfoodpantry.org/need-help/",
+    "https://bi-statepetfoodpantry.org/need-help/application-for-assistance/"
    ],
    "checked": "December 2026"
   },
@@ -696,6 +704,156 @@
     "https://www.snckc.org/faq",
     "https://www.snckc.org/prioritypethelpline",
     "https://www.snckc.org/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Animal Medical Center of Mid-America (AMCMA) Low-Cost Spay and Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "St. Louis",
+   "street": "1201 Macklind Avenue",
+   "zip": "63110",
+   "phone": "314.951.1534",
+   "website": "https://amcma.org/",
+   "service_area": "St. Louis city and county; second clinic in Maryland Heights; SNIP program is for Missouri residents",
+   "run_by": "veterinary hospital affiliated with the Humane Society of Missouri",
+   "about": "AMCMA is the veterinary hospital tied to the Humane Society of Missouri, with locations in St. Louis city and Maryland Heights. It offers two spay and neuter tiers for dogs and cats: a classic surgery priced at cost, open to owners from anywhere, and the donation-subsidized SNIP program for Missouri residents, which is cheaper but can run out of funding. Surgeries use general anesthesia and pain medication, and microchipping can be added during the same visit.",
+   "services": [
+    "classic spay and neuter for dogs and cats",
+    "SNIP subsidized spay and neuter for Missouri residents",
+    "microchipping with registration included",
+    "pre-anesthetic blood testing",
+    "laser therapy after surgery"
+   ],
+   "eligibility": "SNIP is for Missouri residents, up to three pets per household each year, while grant funds last. Pets must be at least four months old with rabies and distemper vaccines given by a licensed veterinarian at least two weeks before surgery. Classic surgery is open to all owners regardless of residence.",
+   "prices": [
+    {
+     "item": "SNIP cat spay/neuter",
+     "price": "$49.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP dog under 50 lbs",
+     "price": "$59.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP dog 50 lbs and over",
+     "price": "$79.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP dog 100 lbs and over",
+     "price": "$99.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Classic cat spay/neuter",
+     "price": "$179.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Classic dog under 50 lbs",
+     "price": "$189.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Classic dog 50-100 lbs",
+     "price": "$205.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Classic dog over 100 lbs",
+     "price": "$225.95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 314.951.1534 to schedule. A non-refundable $50 deposit is due when booking a SNIP appointment.",
+   "hours": "Mon-Fri 8:00am-6:00pm; Sat 8:00am-4:00pm; Sun closed (St. Louis city location)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://amcma.org/services/spay-neuter/",
+    "https://hsmo.org/operation-snip/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Operation Spot (OpSPOT)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "St. Louis",
+   "street": "",
+   "zip": "63127",
+   "phone": "314-995-8678",
+   "website": "https://opspot.org/",
+   "service_area": "St. Louis and Metro East area, with participating veterinary clinics across the region",
+   "run_by": "nonprofit (501(c)(3) since 1995)",
+   "about": "Operation Spot is a St. Louis nonprofit working since 1995 to cut unnecessary euthanasia of dogs and cats in the St. Louis and Metro East area through free or low-cost spay and neuter programs plus public information on responsible pet care. Its TenSPOT Fix program runs each March and September with participating veterinary clinics that fix healthy cats or dogs under 50 pounds for a flat fee. It also keeps a regional spay/neuter directory.",
+   "services": [
+    "TenSPOT Fix spay/neuter days each March and September",
+    "spay/neuter directory for the St. Louis region",
+    "lost and found pet resources",
+    "humane education"
+   ],
+   "eligibility": "TenSPOT Fix covers healthy cats and dogs under 50 lbs at the flat fee; larger dogs carry an extra client charge. Some clinics require proof of vaccination, which can be bought at the clinic.",
+   "prices": [
+    {
+     "item": "TenSPOT Fix spay or neuter, healthy cat or dog under 50 lbs",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact one of the participating clinics listed on the TenSPOT Fix page to book an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.opspot.org/",
+    "https://opspot.org/tenspot-fix/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Pound Pals Spay and Neuter Assistance",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "St. Louis",
+   "street": "",
+   "zip": "63143",
+   "phone": "",
+   "website": "https://poundpals.org/",
+   "service_area": "Greater St. Louis metro area, parts of rural Missouri and nearby Illinois",
+   "run_by": "volunteer-run nonprofit funding spay/neuter, active since 1997",
+   "about": "Pound Pals began in 1997 as a shelter volunteer group and now pays veterinarians directly for spay and neuter surgeries. It funds surgeries for community cats in trap, neuter and return programs and for owned cats and dogs whose people need financial help. It has no paid staff or office, works in the St. Louis metro area plus parts of rural Missouri and nearby Illinois, and takes requests through an online form or email.",
+   "services": [
+    "funding for spay/neuter of community cats in TNR programs",
+    "funding for spay/neuter of owned cats and dogs for people needing financial help",
+    "list of other local spay/neuter and pet financial resources"
+   ],
+   "eligibility": "Owned-pet help is for people who need financial help; no specific income limit is stated on the site.",
+   "prices": [],
+   "booking": "Fill out the form on the spay and neuter assistance page or email info@poundpals.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.poundpals.org/",
+    "https://poundpals.org/spay-neuter-assistance/"
    ],
    "checked": "December 2026"
   }
