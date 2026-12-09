@@ -63,7 +63,7 @@ List every city you finished in `done_cities` (also cities where you found nothi
 2. Wait: `timeout 60 tail -f /dev/null`, then poll every 20 seconds until your run is `completed`:
    `gh api "repos/CopernicusHedgeFund/dbsites/actions/workflows/vet_reader.yml/runs?per_page=8" --jq '.workflow_runs[] | [.id,.status,.conclusion,.created_at] | @tsv'`
    One batch per lane at a time.
-3. Results: `git fetch -q origin vet-reader-vetN && git show origin/vet-reader-vetN:pages.json > /tmp/pages.json`.
+3. Results: `git fetch -q origin vet-reader-vetN && git show FETCH_HEAD:pages.json > /tmp/pages.json`.
    Each entry: `url`, `ok`, `text`, `links` ([label, address]), `tel_links`.
 4. From each home page's `links`, pick the same-site pages about services, prices/fees, spay/neuter, vaccines, eligibility or
    "who qualifies", appointments, hours, locations, and send them as a second batch. Then write the record from the text.
