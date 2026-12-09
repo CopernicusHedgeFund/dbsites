@@ -1,7 +1,12 @@
 {
  "state": "MA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Boston": "2026-12-09",
+  "Worcester": "2026-12-09",
+  "Watertown": "2026-12-09",
+  "Arlington": "2026-12-09"
+ },
  "records": [
   {
    "state": "MA",
@@ -324,6 +329,223 @@
    "src": [
     "https://vet.tufts.edu/lerner-spay-neuter-clinic/about",
     "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic at Worcester Animal Rescue League",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Worcester",
+   "service_area": "Worcester, Brockton, Gardner, Fitchburg, Webster, Southbridge and Leominster residents only",
+   "run_by": "nonprofit (MSPCA-Angell with Worcester Animal Rescue League)",
+   "website": "https://www.mspca.org/programs-resources/mspca-worcester-spay-neuter/",
+   "about": "A $25 cat spay/neuter program for qualifying residents of seven central Massachusetts cities and towns, run by the MSPCA-Angell in partnership with the Worcester Animal Rescue League. Appointments are required and requested through an online application. The page lists only cats, so dogs are not covered by this site. Residents of other towns are pointed to the other MSPCA clinics or to the Massachusetts Animal Coalition list of low-cost spay/neuter programs in Massachusetts and New Hampshire.",
+   "services": [
+    "cat spay and neuter",
+    "subsidized $25 cat surgery for residents of seven listed cities and towns"
+   ],
+   "eligibility": "Residents of the listed towns on SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC. State medical insurance, SSI, VA assistance, unemployment or student status alone does not qualify. Others may explain financial need.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online application; questions to worcesterclinic@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/mspca-worcester-spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Animal Rescue League of Boston Pet Wellness Waggin",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Boston",
+   "service_area": "Dorchester, Roxbury, Mattapan, Hyde Park and East Boston residents",
+   "run_by": "nonprofit (Animal Rescue League of Boston, with Action for Boston Community Development)",
+   "website": "https://www.arlboston.org/wellness-waggin/",
+   "about": "A mobile veterinary unit with an exam room that parks outside neighborhood community centers and gives dogs and cats a low-cost wellness package for residents of five Boston neighborhoods. The unit is not a full-service hospital and cannot handle medical emergencies. It is funded by donations to the Animal Rescue League of Boston and run together with a community action agency, with a weekly rotation of stops.",
+   "services": [
+    "physical exam",
+    "rabies vaccine",
+    "distemper vaccine",
+    "flea treatment",
+    "microchip"
+   ],
+   "eligibility": "Residents of Dorchester, Roxbury, Mattapan, Hyde Park and East Boston only.",
+   "prices": [
+    {
+     "item": "Pet Wellness Package for a cat or dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online through the Wellness Waggin page (eligible neighborhoods only).",
+   "hours": "Mondays at ABCD Roxbury; Wednesdays at ABCD Dorchester; select Thursdays in East Boston; Fridays at ABCD Mattapan",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.arlboston.org/wellness-waggin/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Animal Rescue League of Boston Spay Waggin",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Boston",
+   "service_area": "Greater Boston, Southeastern Massachusetts and Cape Cod; stops in Boston, Brockton, Kingston, North Attleboro, North Dartmouth, Taunton and Wareham",
+   "run_by": "nonprofit (Animal Rescue League of Boston)",
+   "phone": "1-877-590-7729",
+   "website": "https://www.arlboston.org/services/spay-waggin/",
+   "about": "A mobile surgical vehicle that performs spay and neuter surgery for cats and dogs at set stops around eastern and southeastern Massachusetts. Prices are all-inclusive packages that include a rabies vaccine and parasite treatment. Pets must be 2 months to 5 years old, and dogs are limited to 55 pounds because of kennel size. Appointments are prepaid and booked online. Messages left on the phone line are returned only if a slot is open.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter up to 55 pounds",
+    "feral cat spay/neuter with ear tip",
+    "rabies vaccine",
+    "microchip as an add-on",
+    "FeLV/FIV or heartworm test as an add-on"
+   ],
+   "eligibility": "Cats and dogs aged 2 months to 5 years, dogs up to 55 lbs. The page states no income test.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 50 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 50-55 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat (trapped)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip add-on",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test or heartworm test add-on",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the ARL scheduling site; email spaywaggin@arlboston.org. Prepaid, nonrefundable within 48 hours of the date.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment at booking",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.arlboston.org/services/spay-waggin/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Second Chance Animal Services Community Veterinary Hospitals",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Worcester",
+   "service_area": "Central and Western Massachusetts; hospitals in North Brookfield, Westfield, Worcester and Southbridge",
+   "run_by": "nonprofit animal shelter",
+   "website": "https://www.secondchanceanimals.org/vetcare/",
+   "about": "A nonprofit shelter that runs four community veterinary hospitals open to everyone, with reduced fees for households under an income limit and regular fees for everyone else. It also runs a low-cost spay/neuter clinic for pets up to age five, free state-voucher days when available, weekly vaccine clinics at its hospitals and pop-up community vaccine clinics. Subsidized fees depend on proof of household income, and breeders are excluded.",
+   "services": [
+    "wellness exams and sick visits",
+    "surgery, x-ray, ultrasound, dental care",
+    "low-cost spay/neuter clinic for dogs and cats up to age 5",
+    "weekly vaccine clinics",
+    "community pop-up vaccine clinics",
+    "feral cat program",
+    "microchips"
+   ],
+   "eligibility": "Subsidized pricing needs combined household income below 150% of the poverty level with a photo ID and income proof (tax returns, or a DTA cash-benefits letter). Each adult's income must be shown. EBT/SNAP, WIC, Medicare/Medicaid and W-2 or 1099 forms are not accepted as proof. Breeders are excluded.",
+   "prices": [
+    {
+     "item": "cat neuter, includes free rabies vaccine",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, includes free rabies vaccine",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter (F.A.S.T.)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull spay/neuter, male, 75 lbs and under",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull spay/neuter, female, 75 lbs and under",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccination",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$22",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the hospital page or call the location. Surgery drop-off is in the morning with payment at drop-off.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit, ScratchPay and Varidi accepted",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.secondchanceanimals.org/vetcare/",
+    "https://www.secondchanceanimals.org/s-n/",
+    "https://www.secondchanceanimals.org/?p=54476"
    ],
    "checked": "December 2026"
   }
