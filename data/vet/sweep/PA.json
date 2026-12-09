@@ -29,7 +29,13 @@
   "Harrisburg": "2026-12-09",
   "Downingtown": "2026-12-09",
   "Franklin Park": "2026-12-09",
-  "Greensburg": "2026-12-09"
+  "Greensburg": "2026-12-09",
+  "Easton": "2026-12-09",
+  "Johnstown": "2026-12-09",
+  "Kennett Square": "2026-12-09",
+  "King of Prussia": "2026-12-09",
+  "Langhorne": "2026-12-09",
+  "Lehighton": "2026-12-09"
  },
  "records": [
   {
@@ -1106,6 +1112,246 @@
     "https://humanesocietyhbg.org/get-assistance/community-cats/"
    ],
    "open_24h_confirmed": false
+  },
+  {
+   "state": "PA",
+   "name": "The Bridge Clinic (Bensalem)",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Bensalem",
+   "street": "Cherokee Drive, Unit D",
+   "zip": "19020",
+   "phone": "(215) 639-3333",
+   "website": "https://www.thebridgeclinic.org/",
+   "service_area": "Bucks County and Southeastern Pennsylvania, parts of New Jersey; public customers and rescue partners",
+   "run_by": "nonprofit veterinary clinic (501(c)(3)) connected to Rescue Purrfect",
+   "about": "Full-service nonprofit veterinary clinic in Bensalem, Bucks County, whose stated mission is quality care at low prices. It works as a volume curbside clinic where pets are dropped off, and serves public pet owners and rescue groups across Southeastern Pennsylvania and parts of New Jersey. It offers wellness and sick visits, spay/neuter, dental work, surgery, lab work, x-rays and ultrasound, and runs a feral cat spay/neuter rate. Grant programs for Bucks County seniors and veterans help with urgent surgeries.",
+   "services": [
+    "wellness and sick visits",
+    "cat and dog spay/neuter",
+    "feral cat spay/neuter",
+    "dental procedures",
+    "vaccinations",
+    "microchips",
+    "FeLV/FIV and heartworm tests",
+    "x-rays and ultrasound",
+    "orthopedic and specialty surgery"
+   ],
+   "eligibility": "Open to the public; feral cat rate requires cats to arrive in a trap and receive an ear tip.",
+   "prices": [
+    {
+     "item": "wellness appointment (15 min)",
+     "price": "$37.93",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter",
+     "price": "$48.18 to $52.28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter (domestic breeds)",
+     "price": "$77.90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter under 20 lbs (Bensalem)",
+     "price": "$225.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$20.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$30.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat dental cleaning with dental x-rays",
+     "price": "$410.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the website or call (215) 639-3333; read the drop-off instructions and appointment policies first.",
+   "hours": "Mon-Fri 8:00 am-5:00 pm; closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thebridgeclinic.org/",
+    "https://www.thebridgeclinic.org/locations",
+    "https://www.thebridgeclinic.org/full-pricing"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "The Bridge Clinic Savings for Seniors and Value for Veterans Grants",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Bensalem",
+   "street": "",
+   "zip": "19020",
+   "phone": "(215) 639-3333",
+   "website": "https://www.thebridgeclinic.org/community-programs",
+   "service_area": "Bucks County, PA residents",
+   "run_by": "nonprofit veterinary clinic with matching funds from the Bucks County SPCA",
+   "about": "Two grant programs that put up to $500 per household toward life-saving, urgent or emergency surgery or dental work for dogs or cats at The Bridge Clinic in Bensalem. One is for Bucks County residents aged 55 or older, the other for veterans and active-duty members living in Bucks County. Routine visits, spay/neuter and other elective procedures are not covered. Owners pay the remaining balance the morning of surgery, and awards depend on need, medical necessity and available funding.",
+   "services": [
+    "grant toward emergency or urgent surgery",
+    "grant toward dental procedures"
+   ],
+   "eligibility": "Seniors: age 55 or older, Bucks County resident, copy of driver's license or PA state ID, demonstrated financial need. Veterans: veteran or active-duty member with valid military ID, Bucks County resident, demonstrated financial need. Pet must be owned by an individual, not a rescue.",
+   "prices": [],
+   "booking": "Call (215) 639-3333 and ask about the program to check eligibility.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant of up to $500 per household; owner pays balance on surgery morning.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thebridgeclinic.org/community-programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Lehigh Valley Humane Society Community Vet Clinic",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Allentown",
+   "street": "640 Dixon Street",
+   "zip": "18103",
+   "phone": "(610) 797-1205",
+   "website": "https://lehighvalleyhumanesociety.org/",
+   "service_area": "Lehigh Valley; open to pet owners by appointment",
+   "run_by": "nonprofit humane society",
+   "about": "Community veterinary clinic run by the Lehigh Valley Humane Society in Allentown, with a stated mission of high-quality medical care at affordable prices. Visits are by appointment only. It offers vaccines, dog and cat spay/neuter, dental cleaning and extractions, microchips, tests and parasite preventives. Surgery and dental appointments need a $50 nonrefundable deposit credited to the final bill, and pets must be current on rabies and distemper vaccines.",
+   "services": [
+    "vaccines",
+    "dog and cat spay/neuter",
+    "dental cleaning and extractions",
+    "microchips",
+    "radiographs",
+    "FeLV/FIV and 4DX tests",
+    "heartworm, flea and deworming products"
+   ],
+   "eligibility": "Pets must be up to date on rabies and distemper vaccines; dogs on a non-retractable leash, cats in carriers.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay up to 30 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 11-30 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online scheduling portal on the website, or call (610) 797-1205 x302 or email the clinic; full payment due at first appointment.",
+   "hours": "Mon-Tue and Thu-Fri 8am-4pm; closed Wed, Sat, Sun",
+   "open_24h_confirmed": false,
+   "payment": "Full payment due at the time of first appointment.",
+   "species": "dogs and cats",
+   "src": [
+    "https://lehighvalleyhumanesociety.org/clinic-services",
+    "https://lehighvalleyhumanesociety.org/vet-clinic-about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "The Bridge Clinic (Philadelphia)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Philadelphia",
+   "street": "2275 Bridge Street, Building 209",
+   "zip": "19137",
+   "phone": "(215) 639-3333",
+   "website": "https://www.thebridgeclinic.org/",
+   "service_area": "Philadelphia and Southeastern Pennsylvania; public customers and rescue partners",
+   "run_by": "nonprofit veterinary clinic (501(c)(3)) connected to Rescue Purrfect",
+   "about": "Philadelphia location of The Bridge Clinic, a nonprofit full-service veterinary clinic that states its mission as low-priced, quality care. It offers wellness and sick visits, vaccines, microchips, dental procedures and dog and cat spay/neuter. Dog spay/neuter at this site is priced by three weight bands and includes take-home medication and an e-collar. Pets are dropped off at the first-floor space of Building 209 inside the Bridge Street complex. Appointments are requested through the website, and the clinic is open weekdays only.",
+   "services": [
+    "wellness and sick visits",
+    "cat and dog spay/neuter",
+    "feral cat spay/neuter",
+    "vaccinations",
+    "microchips",
+    "dental procedures"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay/neuter under 50 lbs (Philadelphia)",
+     "price": "$230.63",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 50-90 lbs (Philadelphia)",
+     "price": "$281.88",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter over 90 lbs (Philadelphia)",
+     "price": "$333.13",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter (domestic breeds)",
+     "price": "$77.90",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a Philadelphia appointment on the website or call (215) 639-3333.",
+   "hours": "Mon-Fri 8:00 am-5:00 pm; closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thebridgeclinic.org/locations",
+    "https://www.thebridgeclinic.org/full-pricing"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
