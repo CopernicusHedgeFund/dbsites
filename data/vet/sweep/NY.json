@@ -1,7 +1,14 @@
 {
  "state": "NY",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Brooklyn": "2026-12-09",
+  "New York": "2026-12-09",
+  "Long Island City": "2026-12-09",
+  "New York City": "2026-12-09",
+  "Manhattan": "2026-12-09",
+  "Rochester": "2026-12-09"
+ },
  "records": [
   {
    "state": "NY",
@@ -318,6 +325,144 @@
    "species": "pets",
    "src": [
     "https://www.projectstreetvet.org/get-help"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Flatbush Vet",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Brooklyn",
+   "street": "1460 Flatbush Avenue",
+   "zip": "11210",
+   "phone": "718-619-8009",
+   "website": "https://flatbushvet.org/",
+   "service_area": "Brooklyn and New York City",
+   "run_by": "nonprofit clinic run by Flatbush Cats",
+   "about": "Flatbush Vet is a nonprofit clinic in Brooklyn that describes itself as providing financially accessible veterinary care. It has four service areas: primary care for routine needs, illness, diagnostics and end-of-life care; high-volume spay and neuter for cats and dogs; outpatient procedures that need a primary care consult first; and dentistry, listed as coming soon. It also holds free community clinics scheduled during the year. It is not an emergency hospital and does not manage ongoing chronic disease, and vets can explain referral options when a pet needs care elsewhere.",
+   "services": [
+    "primary care exams",
+    "spay and neuter for cats and dogs",
+    "wellness exams",
+    "vaccinations",
+    "end-of-life care",
+    "outpatient procedures",
+    "free community clinics (scheduled through the year)",
+    "dentistry (coming soon)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Request an appointment through the website or call the clinic.",
+   "hours": "Monday-Friday 8am-6pm; Saturday-Sunday closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flatbushvet.org/services/",
+    "https://www.flatbushcats.org/flatbush-vet"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Lollypop Farm Spay/Neuter Incentive Program (SNIP)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fairport",
+   "website": "https://www.lollypop.org/resources/spay-neuter-incentive-program-s-n-i-p/",
+   "service_area": "Greater Rochester area; surgery at the Klingenstein Veterinary Clinic on the Lollypop Farm campus in Fairport",
+   "run_by": "Humane Society of Greater Rochester (Lollypop Farm), nonprofit",
+   "about": "SNIP gives qualifying owners reduced-cost spay and neuter surgery for a household cat or dog at Lollypop Farm's Klingenstein Veterinary Clinic in Fairport, by appointment only. Surgery comes with anesthesia, pain medicine, rabies and distemper vaccines, a general exam and a nail trim. The program is high volume and does not diagnose illness or run labs. At the time of reading, only cat applications were being accepted and dog applications were on hold. A non-refundable deposit books the visit and is credited toward the total.",
+   "services": [
+    "spay and neuter surgery with anesthesia and pain medicine",
+    "rabies and distemper vaccinations included",
+    "pre-operative exam",
+    "nail trim",
+    "optional microchip, flea and tick treatment, deworming, e-collar"
+   ],
+   "eligibility": "Owner must receive SNAP, SSI, Medicaid, Section 8, Safety Net Assistance or Family Assistance, or have adopted from a New York municipal or nonprofit shelter whose fee did not include spay/neuter; proof required. Pet must be 4 months to 6 years old, at least 4 pounds, healthy, no aggression history, in owner's custody 30+ days; female dogs under 90 pounds.",
+   "prices": [
+    {
+     "item": "male cat",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit (cat)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit (dog)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online with proof of qualification and pay the deposit by card; requests reviewed within about 72 hours. Questions: snip@lollypop.org or (585) 223-1330 ext. 170.",
+   "hours": "Appointments Monday-Thursday; cat drop-off 7:30 a.m., dog drop-off 8:00 a.m.",
+   "open_24h_confirmed": false,
+   "payment": "Credit or debit card only; no cash, checks or money orders",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lollypop.org/resources/spay-neuter-incentive-program-s-n-i-p/",
+    "https://www.lollypop.org/services/spayneuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "BluePearl Pet Hospital Downtown NYC",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "New York",
+   "street": "1 W 15th St.",
+   "zip": "10011",
+   "phone": "212.924.3311",
+   "website": "https://bluepearlvet.com/hospital/downtown-nyc/",
+   "service_area": "Manhattan and New York City",
+   "run_by": "BluePearl Pet Hospital (private emergency and specialty hospital)",
+   "about": "BluePearl Pet Hospital Downtown NYC is an emergency and specialty animal hospital on West 15th Street in Manhattan. Its own site lists emergency care as available 24/7, while specialty services run Monday through Friday, 8am to 6pm. Owners can request an appointment through the website or call the hospital. It is a full-price hospital rather than a reduced-fee clinic, listed here for owners who need round-the-clock emergency care.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care",
+    "appointment requests online"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 212.924.3311 or request an appointment on the website.",
+   "hours": "Emergency: 24/7; specialty Mon-Fri 8am-6pm",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/downtown-nyc/specialties-services/emergency-care/",
+    "https://bluepearlvet.com/hospital/downtown-nyc/"
    ],
    "checked": "December 2026"
   }
