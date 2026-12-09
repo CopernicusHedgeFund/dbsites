@@ -1,7 +1,14 @@
 {
  "state": "NH",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Nashua": "2026-12-09",
+  "Manchester": "2026-12-09",
+  "Dover": "2026-12-09",
+  "Exeter": "2026-12-09",
+  "Lebanon": "2026-12-09",
+  "Portsmouth": "2026-12-09"
+ },
  "records": [
   {
    "state": "NH",
@@ -181,6 +188,180 @@
     "https://www.nhpetaid.org/faq",
     "https://www.nhpetaid.org/about",
     "https://www.nhpetaid.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Upper Valley Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Enfield",
+   "street": "300 Old Route 10",
+   "zip": "03748",
+   "phone": "603-448-6888",
+   "website": "https://uvhs.org/",
+   "service_area": "Upper Valley (Lebanon, Hanover, Enfield, Canaan, Plainfield and nearby NH towns); pet food also delivered to Upper Valley pantries",
+   "run_by": "nonprofit humane society",
+   "about": "The Upper Valley Humane Society, based in Enfield with a Lebanon mailing address, runs reduced-cost spay/neuter clinics three times each month and a wellness clinic with low posted prices for exams, vaccines, tests and microchips. It also offers a free Spay the Mom program for residents of its service area, a pet food pantry that gives temporary help to more than 50 families a month, and free emergency boarding for owners in hardship. Public dental cleanings are paused for now.",
+   "services": [
+    "reduced-cost spay and neuter clinics three times each month",
+    "wellness clinic exams and vaccines",
+    "microchipping",
+    "free Spay the Mom program",
+    "pet food pantry with pickup and deliveries to local food pantries",
+    "free emergency boarding for owners in crisis"
+   ],
+   "eligibility": "Spay/neuter animals must be at least 3 months and no more than 6 years old and within weight limits; no surgery for dogs over 60 pounds, obese, in-heat, flat-faced breeds or animals with heart or respiratory disorders. Pantry is for individuals and families only, not rescues or breeders. Spay the Mom is for residents of the UVHS service area; weaned offspring are signed over for adoption.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$204",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$154",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 3-30 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$308",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 3-30 lbs",
+     "price": "$363",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$418",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary exam (required with all services)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DAPP vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-operative bloodwork",
+     "price": "$99",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for the next spay/neuter clinic through the Services page; call 603-448-6888 for the pet food pantry, Spay the Mom or other help (email info@uvhs.org).",
+   "hours": "Open by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://uvhs.org/services/",
+    "https://uvhs.org/",
+    "https://uvhs.org/benefits-of-spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Port City Veterinary Referral Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Portsmouth",
+   "street": "231 Corporate Dr",
+   "zip": "03801",
+   "phone": "(603) 433-0056",
+   "website": "https://portcityvet.com/",
+   "service_area": "Seacoast NH: Portsmouth, Dover, Hampton and surrounding areas",
+   "run_by": "Ethos Veterinary Health hospital",
+   "about": "Port City Veterinary Referral Hospital is a 24-hour emergency and specialty animal hospital in Portsmouth, established in New Hampshire in 2008, treating dogs and cats from Portsmouth, Dover, Hampton and nearby communities. Its site advertises 24/7 emergency care alongside specialty services such as internal medicine, surgery, cardiology, neurology, oncology and diagnostic imaging. It also publishes a page of payment options for owners. It is a full-price hospital, listed here for round-the-clock emergency access.",
+   "services": [
+    "24/7 emergency and critical care",
+    "specialty surgery",
+    "internal medicine",
+    "diagnostic imaging",
+    "payment options page"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (603) 433-0056 for emergencies; online appointments and client registration form available on the site.",
+   "hours": "24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://portcityvet.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Kitty Angels Spay and Neuter Assistance",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Londonderry",
+   "street": "194 Rockingham Rd",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.kittyangels.org/",
+   "service_area": "Cat owners who could not otherwise afford spay/neuter; clinic held in Londonderry",
+   "run_by": "all-volunteer nonprofit cat rescue",
+   "about": "Kitty Angels, an all-volunteer cat rescue, holds one or two low-cost cat spay and neuter clinics each month at Animal Rescue Veterinary Services in Londonderry. Surgery is by appointment and done by a licensed veterinarian. Every cat also gets a distemper and rabies vaccination, a physical exam, a microchip and a nail trim. The fee runs on a sliding scale with a suggested donation, and grant money may be available for owners who cannot pay.",
+   "services": [
+    "cat spay and neuter",
+    "distemper and rabies vaccination",
+    "microchip",
+    "physical exam and nail trim"
+   ],
+   "eligibility": "Cats only, for owners who otherwise could not afford spay/neuter; kittens must weigh at least two pounds.",
+   "prices": [
+    {
+     "item": "suggested donation per cat (sliding scale)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email the request with your name, phone, town, and cat's name, gender and age (address on the Spay/Neuter Assistance page); allow a week or more for a reply. Check-in 8:00-8:45 am, cash only.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash only at check-in; sliding scale; grant money may be available.",
+   "species": "cats",
+   "src": [
+    "https://www.kittyangels.org/spay-neuter.html"
    ],
    "checked": "December 2026"
   }
