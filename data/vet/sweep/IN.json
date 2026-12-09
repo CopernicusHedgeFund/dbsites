@@ -1,0 +1,152 @@
+{
+ "state": "IN",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "IN",
+   "name": "Pet Friendly Services of Indiana - Spay/Neuter Assistance Program (SNAP)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "",
+   "phone": "317-762-0912",
+   "website": "https://petfriendlyservices.org/spay-neuter-services/spay-neuter-assistance-program-snap/",
+   "service_area": "Statewide, Indiana residents only",
+   "run_by": "statewide nonprofit (Spay-Neuter Services, Inc.)",
+   "about": "Pet Friendly Services of Indiana describes itself as the state's only statewide animal welfare organization focused on ending euthanasia of dogs and cats, funded partly by the Pet Friendly license plate. Its Spay/Neuter Assistance Program lets income-qualified Indiana pet owners pay a flat fee per surgery at vets in its network, using a mailed certificate. A limited number of certificates are issued each week, and community cats have a lower fee.",
+   "services": [
+    "income-qualified spay/neuter certificates for dogs and cats",
+    "community cat spay/neuter certificates with mandatory ear tip",
+    "Public Vet mobile clinic discounts for cats",
+    "statewide directory of spay/neuter programs and pet food pantries"
+   ],
+   "eligibility": "Indiana residents only; not available to breeders, rescue organizations or shelter employees. Qualify by receiving Energy Assistance, Hoosier Works food stamps, HIP, major VA disability, Medicaid, Section 8, SSD or SSI, or by gross annual income under $31,300 (1 person), $42,300 (2), $53,500 (3), $64,300 (4), plus $11,000 per extra person. Proof document required. Limit 2 certificates per household per week and 15 per lifetime (not community cats).",
+   "prices": [
+    {
+     "item": "SNAP spay/neuter surgery certificate, per pet",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat SNAP certificate, per cat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "The online SNAP request form opens each Monday at 9:00 a.m.; 100 certificates are issued per week and the form closes when they run out. Certificates are mailed (allow up to 30 days), then you book with a participating vet. Check the participating vet list and ask about waiting lists first.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://petfriendlyservices.org/spay-neuter-services/spay-neuter-assistance-program-snap/",
+    "https://petfriendlyservices.org/spay-neuter-services/public-vet/",
+    "https://www.petfriendlyservices.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "IndyHumane Downtown Spay and Neuter Clinic and Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Indianapolis",
+   "street": "456 N. Holmes Ave.",
+   "zip": "46222",
+   "website": "https://indyhumane.org/clinics/spay-neuter-clinics/",
+   "service_area": "Indianapolis and central Indiana",
+   "run_by": "nonprofit humane society",
+   "about": "IndyHumane runs a low-cost spay/neuter clinic at its downtown campus on North Holmes Avenue and a separate vaccine clinic. Licensed veterinarians do surgery as a drop-off-in-the-morning, pick-up-in-the-afternoon service, with pain medication, nail trim and an e-collar included. Booking is online with a $70 deposit per pet that counts toward the bill. Vaccine clinic prices are listed per shot for dogs and cats.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "community cat package (surgery, rabies, FVRCP, pain injection, flea treatment, ear tip)",
+    "rabies and core vaccines",
+    "microchips and preventatives"
+   ],
+   "eligibility": "Pets must be at least 2 months old and 2 lbs for surgery; no maximum weight. Proof of rabies vaccine required for pets 3+ months and 3+ lbs (a tag is not enough). An office fee applies at the vaccine clinic for unaltered pets over 6 months.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit per pet (credited to bill)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPV vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$32",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book surgery online by choosing a date and paying the $70 deposit by card; cancel or reschedule up to 72 hours ahead for a full refund. Questions: spayneuterhelp@indyhumane.org.",
+   "hours": "Surgery drop-off 7:30 AM dogs, 8:00 AM cats; pick-up 3:30 PM dogs, 4:00 PM cats",
+   "open_24h_confirmed": false,
+   "payment": "Deposit by Visa, MasterCard, Discover or American Express; CareCredit accepted for surgery (deposit refunded that day).",
+   "species": "dogs and cats",
+   "src": [
+    "https://indyhumane.org/clinics/spay-neuter-clinics/",
+    "https://indyhumane.org/clinics/vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Furry Friends Food Bank (Friends of Columbus Animal Care Services)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Columbus",
+   "street": "4770 Ray Boll Blvd.",
+   "zip": "",
+   "phone": "(812) 376-2505",
+   "website": "https://www.columbus.in.gov/animal-care-services/furry-friends-food-bank/",
+   "service_area": "Columbus and local community members",
+   "run_by": "nonprofit friends group of city animal care services",
+   "about": "Friends of Columbus Animal Care Services, the nonprofit partner of Columbus Animal Care Services, runs a monthly pet food distribution called the Furry Friends Food Bank. It is one of several programs meant as alternatives to shelter intake, helping community members keep pets in their homes. Food is handed to people in their vehicles at the Columbus Municipal Airport. Cat food comes in 4.5 pound bags and dog food in 14.5 pound bags, in mixed brands.",
+   "services": [
+    "monthly drive-up pet food distribution",
+    "dog food in 14.5 pound bags",
+    "cat food in 4.5 pound bags"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No booking stated; stay in your vehicle and line up on the west side of the driveway. Not held during active thunder and lightning.",
+   "hours": "Third Thursday of each month, 4:00pm-5:30pm, or until supplies last",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.columbus.in.gov/animal-care-services/furry-friends-food-bank/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
