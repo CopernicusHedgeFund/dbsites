@@ -49,7 +49,13 @@
   "Encinitas": "2026-12-09",
   "Escondido": "2026-12-09",
   "Fairbanks Ranch": "2026-12-09",
-  "Folsom": "2026-12-09"
+  "Folsom": "2026-12-09",
+  "Fremont": "2026-12-09",
+  "La Jolla": "2026-12-09",
+  "Long Beach": "2026-12-09",
+  "Los Gatos": "2026-12-09",
+  "Modesto": "2026-12-09",
+  "Palo Alto": "2026-12-09"
  },
  "records": [
   {
@@ -920,6 +926,69 @@
     "https://animalcare.saccounty.gov/us/en/vaccination-clinics-and-microchipping.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "(650) 424-1901",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Spay/neuter: Santa Clara County resident, age 18 or older, animal free of other medical issues that prevent surgery, male dogs with both testicles descended, procedure at a partner clinic.",
+   "checked": "December 2026",
+   "service_area": "Santa Clara County",
+   "booking": "Complete the eligibility check and application on the Palo Alto Humane website.",
+   "city": "Palo Alto",
+   "name": "Palo Alto Humane",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "website": "https://www.paloaltohumane.org/pet-health-assistance/",
+   "run_by": "nonprofit",
+   "about": "Palo Alto Humane runs an emergency veterinary help program that provides financial assistance to people facing unmanageable, urgent veterinary expenses for their pets, paying directly to veterinary clinics. It also funds subsidized spay and neuter for dogs and cats from unhoused and low-income households, and says it has funded over 600 procedures so far in 2025. It is not a veterinary clinic or shelter. Spay and neuter must be done at one of its partner veterinary clinics, and applicants must be Santa Clara County residents aged 18 or older.",
+   "services": [
+    "emergency veterinary financial assistance paid directly to clinics",
+    "subsidized spay and neuter at partner veterinary clinics"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.paloaltohumane.org/pet-health-assistance/",
+    "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Residents of the City of Long Beach, Cerritos and Signal Hill; residents elsewhere should contact their local jurisdiction.",
+   "checked": "December 2026",
+   "service_area": "Long Beach, Cerritos and Signal Hill",
+   "booking": "Apply for a voucher, then call a participating clinic to schedule; call ahead for pricing.",
+   "city": "Long Beach",
+   "name": "City of Long Beach Animal Care Services Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "website": "https://www.longbeach.gov/acs/programs-services/spay-and-neuter/",
+   "run_by": "city animal care services",
+   "about": "Long Beach Animal Care Services gives spay and neuter vouchers to residents of the City of Long Beach and its contract cities of Cerritos and Signal Hill. Owners receive the voucher by email or mail, book an appointment at a participating veterinarian, hand the voucher to the clinic and pay the remaining balance. Vouchers are distributed first come, first served and cannot be issued early. Participating providers listed by the city include Fix Long Beach and Golden State Humane Society, and availability and pricing vary by clinic.",
+   "services": [
+    "spay and neuter vouchers",
+    "list of participating veterinary clinics"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.longbeach.gov/acs/programs-services/spay-and-neuter/",
+    "https://www.longbeach.gov/acs/resources/i-need-help-with-my-pet/spayneuter-clinics/"
+   ]
   }
  ]
 }
