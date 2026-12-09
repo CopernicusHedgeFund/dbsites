@@ -31,7 +31,13 @@
   "Pensacola": "2026-12-09",
   "Pine Ridge": "2026-12-09",
   "Plantation": "2026-12-09",
-  "Wellington": "2026-12-09"
+  "Wellington": "2026-12-09",
+  "Coral Springs": "2026-12-09",
+  "Daytona Beach": "2026-12-09",
+  "Estero": "2026-12-09",
+  "Kissimmee": "2026-12-09",
+  "North Miami Beach": "2026-12-09",
+  "Palm Bay": "2026-12-09"
  },
  "records": [
   {
@@ -807,6 +813,115 @@
    "species": "dogs and cats",
    "src": [
     "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Brevard Humane Society Spay/Neuter & Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cocoa",
+   "street": "1020 Cox Rd",
+   "zip": "32926",
+   "phone": "(321) 636-3343 x206",
+   "website": "https://brevardhumanesociety.org/health-wellness",
+   "service_area": "Brevard County, including Palm Bay; the clinic says it is open to all area residents",
+   "run_by": "nonprofit humane society",
+   "about": "Brevard Humane Society has run a low-cost spay/neuter and wellness clinic since 2009, in a building behind its Cocoa adoption center. Licensed veterinary staff provide surgery, exams, vaccines, microchips, preventive medicine and nail trims, and the clinic says it is open to all area residents. Surgery runs Tuesday to Thursday, while Friday and Saturday are for wellness visits only. A grant program may help qualifying Brevard County residents with spay or neuter costs, using a 2026 application sent by email.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "dog and cat vaccines",
+    "heartworm and FeLV/FIV testing",
+    "microchipping",
+    "wellness exams",
+    "deworming and fecal exams",
+    "nail trims"
+   ],
+   "eligibility": "Open to all area residents; the Spay/Neuter Grant Program is for qualifying Brevard County residents who submit the 2026 application.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$53.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$38.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs",
+     "price": "$78.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs",
+     "price": "$68.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 25.1-40 lbs",
+     "price": "$88.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 25.1-40 lbs",
+     "price": "$78.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 85.1-100 lbs",
+     "price": "$135.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 85.1-100 lbs",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$21.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic exam",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "biohazard disposal fee",
+     "price": "$3.25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (321) 636-3343 x206 to schedule; last appointment is one hour before closing. Grant application goes to clinic.office@brevardhumanesociety.org.",
+   "hours": "Tue 8am-5pm, Wed 8am-6pm, Thu 8am-5pm (wellness and spay/neuter); Fri 9am-5pm and Sat 9am-4pm (wellness only); closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://brevardhumanesociety.org/health-wellness"
    ],
    "checked": "December 2026"
   }
