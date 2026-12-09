@@ -43,7 +43,13 @@
   "Bothell": "2026-12-09",
   "Bremerton": "2026-12-09",
   "East Wenatchee": "2026-12-09",
-  "Edgewood": "2026-12-09"
+  "Edgewood": "2026-12-09",
+  "Lake Forest Park": "2026-12-09",
+  "Mill Creek": "2026-12-09",
+  "Newport": "2026-12-09",
+  "Pasco": "2026-12-09",
+  "Port Orchard": "2026-12-09",
+  "Poulsbo": "2026-12-09"
  },
  "records": [
   {
@@ -1265,6 +1271,59 @@
     "https://www.thehumanesociety.org/animal-services/spay-neuter-services/",
     "https://www.thehumanesociety.org/animal-services/pet-food-pantry/",
     "https://www.thehumanesociety.org/animal-services/microchipping-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Feral Cat Spay/Neuter Project",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Lynnwood",
+   "street": "",
+   "zip": "",
+   "phone": "425-673-2287",
+   "website": "https://www.feralcatproject.org/",
+   "service_area": "Snohomish and north King County, including Mill Creek and Lake Forest Park; also operates a clinic in Renton",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "Feral Cat Spay/Neuter Project runs clinics in Lynnwood and Renton that provide free surgery for feral and free-roaming cats and low-cost spay and neuter for pet cats from qualifying households. Extra services such as microchips are offered only at the time of surgery, and the clinic does not do vaccine-only visits. Pet cat appointments open online on the first of each month at 9am, and all cats require a confirmed appointment before trapping or drop-off.",
+   "services": [
+    "free spay and neuter for feral and free-roaming cats",
+    "low-cost spay and neuter for pet cats",
+    "microchip at time of surgery",
+    "trap rental"
+   ],
+   "eligibility": "Pet cats: household income must meet the published guidelines (2025 household income before taxes, based on HUD income limits). No income limit for feral or free-roaming cats. Cats must be at least two months old and two pounds.",
+   "prices": [
+    {
+     "item": "surcharge for purebred owned pet cats",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental deposit (refundable, 30 days)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "carrier sold at clinic",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet cats in Lynnwood: online appointment system, slots open the 1st of each month at 9am (email for 4 or more cats). Feral cats: email details of the situation first. Renton clinic: email.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.feralcatproject.org/",
+    "https://www.feralcatproject.org/prices",
+    "https://www.feralcatproject.org/book-an-appointment",
+    "https://www.feralcatproject.org/bringingacattoourclinics"
    ],
    "checked": "December 2026"
   }
