@@ -1,7 +1,13 @@
 {
  "state": "NM",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Albuquerque": "2026-12-09",
+  "Santa Fe": "2026-12-09",
+  "Belen": "2026-12-09",
+  "Farmington": "2026-12-09",
+  "Las Cruces": "2026-12-09"
+ },
  "records": [
   {
    "state": "NM",
@@ -72,6 +78,65 @@
    "species": "dogs and cats",
    "src": [
     "https://cabq.gov/pets/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Santa Fe Animal Shelter Spay/Neuter & Wellness Clinic and CASA Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Santa Fe",
+   "street": "2570-B Camino Entrada",
+   "zip": "",
+   "phone": "505.474.6422",
+   "website": "https://sfhumanesociety.org/",
+   "service_area": "Santa Fe city and county for CASA assistance; spay/neuter also offered to people outside Santa Fe County",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Santa Fe Animal Shelter runs a low-cost spay and neuter and wellness clinic by appointment with curbside check-in; surgeries are done Tuesday to Thursday and vaccines on Fridays. Its Community Assistance for Santa Fe's Animals (CASA) program is a safety net for guardians in the city or county, offering help with low or no-cost vaccines and spay/neuter, pet food, kennels and more. A CASA food bank provides free food and supplies to qualifying dog and cat guardians.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccines by appointment on Fridays",
+    "microchips at time of surgery",
+    "CASA free pet food bank",
+    "help with vet costs and other pet needs for city and county guardians"
+   ],
+   "eligibility": "CASA help and the food bank are for qualifying guardians living in the City or County of Santa Fe. The clinic also serves people outside Santa Fe County.",
+   "prices": [
+    {
+     "item": "dog neuter (includes rabies, distemper/parvo vaccines, microchip)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (includes rabies, distemper/parvo vaccines, microchip)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter (includes rabies vaccine and microchip)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for spay/neuter booking (non-refundable, may be required)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic: by appointment only, text 505.474.6422 Tue-Fri 7am-5pm. CASA: call 505.983.4309 ext. 1606 or text 505.528.0429 (texts only); food bank questions by email.",
+   "hours": "Clinic appointments Tue-Fri 7am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sfhumanesociety.org/services/veterinary-resources/spay-neuter-wellness-clinic/",
+    "https://sfhumanesociety.org/services/guardian-assistance/"
    ],
    "checked": "December 2026"
   }
