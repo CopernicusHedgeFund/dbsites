@@ -73,7 +73,13 @@
   "Belton": "2026-12-09",
   "Brenham": "2026-12-09",
   "Bryan": "2026-12-09",
-  "Cedar Hill": "2026-12-09"
+  "Cedar Hill": "2026-12-09",
+  "Cleburne": "2026-12-09",
+  "Conroe": "2026-12-09",
+  "Dalworthington Gardens": "2026-12-09",
+  "Elgin": "2026-12-09",
+  "Hurst": "2026-12-09",
+  "Hutto": "2026-12-09"
  },
  "records": [
   {
@@ -1950,6 +1956,37 @@
     "https://aggielandhumane.org/community-pet-pantry/",
     "https://aggielandhumane.org/microchips/",
     "https://aggielandhumane.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Houston Humane Society Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Houston",
+   "street": "14700 Almeda Rd.",
+   "zip": "77053",
+   "phone": "(713) 433-6421",
+   "website": "https://www.houstonhumane.org/about-us/pet-pantry",
+   "service_area": "Greater Houston area, including drive-through events at partner sites",
+   "run_by": "nonprofit humane society",
+   "about": "Houston Humane Society's Pet Pantry gives free dog and cat food and supplies to owners who are struggling. It holds public drive-through distribution events at changing locations around Greater Houston, and runs an application-based Monthly Assistance Program for households that need longer help. Everything is donated, so brands and types are not guaranteed, and food goes out first come, first served until supplies run out. Dry cat food is packed in 4 lb bags and dry dog food in 10 lb bags, with wet food on request depending on availability.",
+   "services": [
+    "free pet food and supplies at drive-through pantry events",
+    "Monthly Assistance Program with free pet food once a month for up to 6 months",
+    "specialty food requests handled by email when stock allows"
+   ],
+   "eligibility": "Pantry events: stay in your car and fill out a registration form on arrival. Monthly Assistance Program: proof of enrollment in a government assistance program is required and every dog and cat in the household must be spayed or neutered. Food is not guaranteed for more than 3 dogs and 3 cats per household.",
+   "prices": [],
+   "booking": "Check the events calendar on the site for pantry dates and locations; apply for the Monthly Assistance Program through the online application; email petresources@houstonhumane.org for special diet needs.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.houstonhumane.org/about-us/pet-pantry"
    ],
    "checked": "December 2026"
   }
