@@ -3,7 +3,12 @@
  "state_done": true,
  "cities": {
   "Las Vegas": "2026-12-09",
-  "Reno": "2026-12-09"
+  "Reno": "2026-12-09",
+  "Henderson": "2026-12-09",
+  "Carson City": "2026-12-09",
+  "North Las Vegas": "2026-12-09",
+  "Sparks": "2026-12-09",
+  "Spring Valley": "2026-12-09"
  },
  "records": [
   {
@@ -172,6 +177,138 @@
    "src": [
     "https://animalfoundation.com/get-pet-help/pet-medical-assistance",
     "https://animalfoundation.com/pet-care-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada Humane Society Low-Cost Vaccine, Microchip and Spay/Neuter Clinic (Reno)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Reno",
+   "street": "2825 Longley Lane, Suite B",
+   "zip": "89502",
+   "phone": "775-856-2000",
+   "website": "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/",
+   "service_area": "Reno and Sparks; spay/neuter for Washoe County residents (residency verified before booking)",
+   "run_by": "nonprofit humane society",
+   "about": "Nevada Humane Society runs a public clinic at its Reno campus offering inexpensive vaccines and microchips by appointment, plus a spay/neuter program for owned dogs and cats that bundles the surgery with needed vaccines and a microchip. The society says it sets no income requirement, so any Washoe County pet owner can book. Exams and shots happen in a shared clinic room rather than private rooms. It does not offer emergency veterinary care and points owners to local emergency hospitals instead.",
+   "services": [
+    "rabies, DHPP and FVRCP vaccines",
+    "Bordetella and canine influenza vaccines",
+    "dewormer",
+    "microchips",
+    "spay and neuter for owned dogs and cats"
+   ],
+   "eligibility": "No income requirement. Spay/neuter is for Washoe County residents; pets must be at least 2 months old, weigh at least 2 pounds and not be nursing a litter.",
+   "prices": [
+    {
+     "item": "dewormer",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, DHPP or FVRCP vaccine (each)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza (CIV) vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments are required for each pet and booked online. Vaccine clinics run Sundays 1:00-3:00 pm and Wednesdays 9:30-11:30 am. Spay/neuter slots are limited and open on the 4th Tuesday of the month for the following month. Help desk: 775-856-2000.",
+   "hours": "Vaccine clinic: Sun 1-3pm, Wed 9:30-11:30am (appointment only)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada Humane Society Carson City Vaccine and Microchip Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Carson City",
+   "street": "549 Airport Road",
+   "zip": "89701",
+   "phone": "775-887-2171",
+   "website": "https://nevadahumanesociety.org/who-we-are/carson-city/",
+   "service_area": "Carson City and nearby",
+   "run_by": "nonprofit humane society",
+   "about": "The Carson City campus of Nevada Humane Society, which also manages the city's animal control services, holds a weekly low-cost vaccine and microchip clinic on Wednesday afternoons. Visits are by appointment only, with one appointment needed per pet, and can be booked online through the society's clinic scheduler or by phone. The society publishes one price list for its public vaccine clinics, covering rabies, distemper combination, feline combination, Bordetella and canine influenza shots, plus microchips. Dogs and cats are served.",
+   "services": [
+    "low-cost pet vaccines",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies, DHPP or FVRCP vaccine (each)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza (CIV) vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment required for each pet; book online through the society's clinic scheduler or call 775-856-2000 ext. 312.",
+   "hours": "Vaccine clinic Wednesdays 1:00-3:00 pm; adoption center Tue-Sat 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nevadahumanesociety.org/who-we-are/carson-city/",
+    "https://nevadahumanesociety.org/insights/carson-city-vaccine-clinics/",
+    "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/"
    ],
    "checked": "December 2026"
   }
