@@ -1,0 +1,301 @@
+{
+ "state": "IL",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "IL",
+   "name": "University of Illinois Community Medicine Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Urbana",
+   "street": "2100 S Goodwin Ave",
+   "zip": "61801",
+   "phone": "217-244-2555",
+   "website": "https://vetmed.illinois.edu/hospital/shelter-medicine/",
+   "service_area": "East central Illinois; clinics held in seven partner shelter communities (Champaign, Coles, DeWitt, Iroquois, McLean and Vermilion counties)",
+   "run_by": "University of Illinois College of Veterinary Medicine",
+   "about": "The veterinary college's Community Medicine service offers low-cost spay and neuter surgery for shelter animals and privately owned pets, aided by a PetSmart Charities grant. A mobile surgical unit visits seven east central Illinois communities and is staffed by veterinary students under a supervising veterinarian. Pet owners do not book with the college: each partner shelter decides who is eligible and schedules the visit. Extra services such as vaccines, microchips, ear cleaning and nail trims may be offered.",
+   "services": [
+    "low-cost spay and neuter surgery on a mobile surgical unit",
+    "vaccinations (may be available)",
+    "microchip placement (may be available)",
+    "ear cleaning and nail trims (may be available)"
+   ],
+   "eligibility": "Animals must be at least 2 lb and 8 weeks old. The partner shelter nearest you sets eligibility criteria and schedules the appointment.",
+   "prices": [],
+   "booking": "Contact the nearest partner shelter: Champaign County Animal Control 217-384-3798, Coles County Animal Shelter 217-345-4112, DeWitt County Animal Control 217-935-3033, Iroquois County Animal Rescue (ICARE) 815-429-4028, Pet Central Helps in Normal 309-846-9534, Vermilion County Animal Regulation 217-431-2661.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetmed.illinois.edu/hospital/shelter-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Anti-Cruelty Society Spay/Neuter and Care Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chicago",
+   "street": "157 West Grand Ave",
+   "zip": "60654",
+   "phone": "312-644-8338",
+   "website": "https://anticruelty.org/spay-neuter",
+   "service_area": "Chicago and the Chicagoland area",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Anti-Cruelty Society runs a spay/neuter clinic that it says offers surgery at a greatly reduced price, funded by donors, plus an appointment-only Care Clinic for routine primary care and surgery for dogs and cats. The Care Clinic cannot treat emergencies and sends walk-ins to other clinics. A non-refundable $40 scheduling fee confirms a Care Clinic booking and is credited to the final bill. Proof of rabies vaccination is required for clinic services. Published prices cover vaccines, tests, microchips and parasite prevention.",
+   "services": [
+    "spay and neuter surgery",
+    "core vaccinations",
+    "microchips",
+    "heartworm and fecal tests",
+    "flea, tick and heartworm preventives",
+    "nail trims and ear cleaning"
+   ],
+   "eligibility": "Public spay/neuter patients must be at least 3 months old and 3 pounds. Rabies vaccination or proof of current rabies vaccine is required for Care Clinic services.",
+   "prices": [
+    {
+     "item": "dog heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies 1-year vaccine with Cook County tag",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, dog under 50 lbs",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Care Clinic scheduling fee (credited to invoice)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, booked online (spay/neuter via the appointment page, Care Clinic via its online scheduling link). Walk-ins are referred elsewhere.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://anticruelty.org/spay-neuter",
+    "https://anticruelty.org/careclinic",
+    "https://anticruelty.org/clinic-faq"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "PAWS Chicago Lurie Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Chicago",
+   "street": "3516 W. 26th St.",
+   "zip": "60623",
+   "phone": "",
+   "website": "https://www.pawschicago.org/our-work/spayneuter/lurie-clinic/",
+   "service_area": "Chicago, with focus on underserved neighborhoods such as Little Village",
+   "run_by": "nonprofit shelter (PAWS Chicago)",
+   "about": "PAWS Chicago opened the Lurie Clinic in 2000 to offer spay and neuter surgery free or at reduced cost, with tiered pricing so that cost is not a barrier. The clinic is in the Little Village neighborhood and describes itself as the only spay/neuter clinic of its kind in and serving Chicago's underserved communities. It is by appointment only. Through December 2026 it advertises a $25 dog spay/neuter for select pets, and a free spay/neuter option for people who qualify by benefits card and ZIP code.",
+   "services": [
+    "low-cost and free spay and neuter surgery",
+    "pre-surgical exam",
+    "pre-surgical blood panel for pets over six years old"
+   ],
+   "eligibility": "Pets must weigh at least two pounds, be at least eight weeks old, pass a vet checkup, and have a presurgical blood panel if over six years old. The clinic cannot operate on Bulldogs (English, British, French) and Pugs, and may decline brachycephalic-looking mixes. The $25 dog offer (through December 2026) is for dogs over 40 lbs or pit bulls, owners with a Medicaid or County Care card, living in listed South and West Side ZIP codes. Free spay/neuter also requires a Medicaid or County Care card and a listed ZIP code.",
+   "prices": [
+    {
+     "item": "dog spay/neuter, qualifying limited-time offer",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment through the clinic's online scheduling; see its pricing page.",
+   "hours": "Mon-Fri 6:45 AM - 5:00 PM, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pawschicago.org/our-work/spayneuter/lurie-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "A.D.O.P.T. Community Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "bill_help"
+   ],
+   "city": "Naperville",
+   "street": "425 Industrial Drive",
+   "zip": "60563",
+   "phone": "630-355-2299 ext. 201",
+   "website": "https://adoptpetshelter.org/clinic/",
+   "service_area": "Chicago suburbs",
+   "run_by": "nonprofit shelter (A.D.O.P.T.)",
+   "about": "The community clinic of the A.D.O.P.T. shelter in Naperville offers affordable wellness exams, vaccinations and spay/neuter surgery for pets across the Chicago suburbs. Surgery includes a pre-surgical exam, and basic vaccines and blood tests can be added on request. It runs Saturday vaccine clinics on listed dates through December 19, 2026. The clinic has special pricing for veterans and for people receiving disability, Social Security or LINK benefits, and takes part in a program from Lizzy's Fund that helps veterans pay for senior-dog care.",
+   "services": [
+    "spay and neuter surgery for all pets",
+    "wellness exams",
+    "vaccination clinics",
+    "microchips with registration",
+    "blood and heartworm tests on request"
+   ],
+   "eligibility": "Special pricing is for veterans and people receiving disability, Social Security or LINK benefits. The Two Hands, One Heart program is for U.S. veterans with dogs age 7 or older.",
+   "prices": [
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter booking deposit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Two Hands, One Heart veteran senior-dog assistance, maximum",
+     "price": "up to $500",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 630-355-2299 ext. 201 or email scheduling@adoptpetshelter.org; a $25 deposit is required to book surgery. Cats must be in carriers and dogs leashed. For the veterans' program call (331) 226-4023.",
+   "hours": "Community clinic open Tuesday, Thursday and Friday by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://adoptpetshelter.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Fox Valley Animal Welfare League Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "dental"
+   ],
+   "city": "North Aurora",
+   "street": "",
+   "zip": "60542",
+   "phone": "630-800-2254",
+   "website": "https://www.fvawl.org/sn-clinic",
+   "service_area": "Fox Valley area, Illinois",
+   "run_by": "nonprofit animal welfare league",
+   "about": "The Fox Valley Animal Welfare League runs a clinic that offers affordable spay and neuter surgery, routine dental cleanings and preventive care for cats and dogs. Surgeries are normally done Monday through Thursday, and vaccination clinics are usually held on Saturdays and some weekdays by appointment. Other surgeries such as growth removals are available, and a price sheet is on the site. Appointments must be made by phone or in person, not by email. Dental care has a waiting list joined by emailing the clinic.",
+   "services": [
+    "spay and neuter surgery",
+    "routine dental cleanings (waiting list)",
+    "vaccinations and exams",
+    "flea, tick and heartworm preventives",
+    "fecal, blood panel and urinalysis tests",
+    "growth removals and other elective outpatient surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Schedule surgery or vaccine visits by phone or in person; required forms must be completed. Join the dental waiting list by emailing the clinic.",
+   "hours": "Hours are 10-2 on days when surgeries are not being performed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fvawl.org/sn-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "DuPage County Animal Services Low Income Spay/Neuter Voucher and Microchips",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Wheaton",
+   "street": "421 N. County Farm Road",
+   "zip": "60187",
+   "phone": "630-407-2800",
+   "website": "https://dupageco.org/government/departments/animal_services/services/affordable_vet_care.php",
+   "service_area": "DuPage County, Illinois",
+   "run_by": "county government animal services",
+   "about": "DuPage County Animal Services gives a voucher for a one-time spay or neuter, vaccines and a microchip at no cost to county residents who receive LINK and/or Social Security Disability Insurance benefits. Applications are made online. The department also microchips pets of DuPage residents for $20 by appointment at the shelter and lists five nonprofit clinics in the region that offer spay/neuter and vaccines, with pricing set by each clinic.",
+   "services": [
+    "free spay/neuter voucher with vaccines and microchip",
+    "low-cost microchipping",
+    "referral list of nonprofit spay/neuter and vaccine clinics"
+   ],
+   "eligibility": "DuPage County residents who receive LINK and/or Social Security Disability Insurance benefits (voucher).",
+   "prices": [
+    {
+     "item": "microchip at DCAS for DuPage residents",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Voucher: complete the online application on the county page. Microchip: call the shelter at 630-407-2800 for an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dupageco.org/government/departments/animal_services/services/affordable_vet_care.php"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
