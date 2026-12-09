@@ -3,7 +3,11 @@
  "state_done": true,
  "cities": {
   "Ann Arbor": "2026-12-09",
-  "Detroit": "2026-12-09"
+  "Detroit": "2026-12-09",
+  "Traverse City": "2026-12-09",
+  "Kalamazoo": "2026-12-09",
+  "Grand Rapids": "2026-12-09",
+  "Troy": "2026-12-09"
  },
  "records": [
   {
@@ -248,12 +252,12 @@
    "state": "MI",
    "name": "Humane Society of Huron Valley Veterinary Clinic",
    "kinds": [
-    "low_cost_vet",
-    "vaccines",
-    "spay_neuter",
-    "microchip",
     "dental",
-    "euthanasia"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Ann Arbor",
    "street": "3100 Cherry Hill Rd",
@@ -313,16 +317,67 @@
      "item": "microchip at vaccine clinic",
      "price": "Free",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay under 6 months at clinic",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay 6 months+ at clinic",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter under 6 months at clinic",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter 6 months+ at clinic",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 6 months at clinic",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 6 months+ at clinic",
+     "price": "$330",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 6 months at clinic",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 6 months+ at clinic",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at clinic",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only in clinic, cat",
+     "price": "$160",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Appointments only, no walk-ins; vaccine clinic slots open 3 weeks before each date (Wednesdays 2-6 p.m., Saturdays 9 a.m.-3 p.m.); spay/neuter booked online, drop-off at 8 a.m.",
    "hours": "Mon-Fri 9am-7pm; Sat-Sun 9am-4pm",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "CareCredit and Scratchpay accepted for all services.",
    "species": "dogs and cats",
    "src": [
     "https://www.hshv.org/clinic/",
-    "https://hshv.org/vaccineclinic"
+    "https://hshv.org/vaccineclinic",
+    "https://www.hshv.org/vet-clinic/services-fees"
    ],
    "checked": "December 2026"
   },
