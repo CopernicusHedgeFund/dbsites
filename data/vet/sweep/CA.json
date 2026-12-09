@@ -67,7 +67,13 @@
   "Hollister": "2026-12-09",
   "La Crescenta-Montrose": "2026-12-09",
   "Laguna Niguel": "2026-12-09",
-  "Lawndale": "2026-12-09"
+  "Lawndale": "2026-12-09",
+  "Lincoln": "2026-12-09",
+  "Morgan Hill": "2026-12-09",
+  "Pacific Grove": "2026-12-09",
+  "Petaluma": "2026-12-09",
+  "Riverside": "2026-12-09",
+  "Rocklin": "2026-12-09"
  },
  "records": [
   {
@@ -1140,6 +1146,377 @@
    "src": [
     "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
     "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "FieldHaven Feline Center",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lincoln",
+   "street": "590 McBean Park Drive",
+   "zip": "95648",
+   "phone": "(916) 434-6022",
+   "website": "https://fieldhaven.com/",
+   "service_area": "Lincoln and Citrus Heights; greater Sacramento area for cats",
+   "run_by": "nonprofit cat welfare organization",
+   "about": "FieldHaven Feline Center is a nonprofit cat shelter in Lincoln that also runs affordable cat spay and neuter and monthly vaccine and microchip clinics. Its Spay/Neuter Assistance Program, running since 2005, operates from the Citrus Heights Spay/Neuter Clinic, which opened on September 21, 2026 at 7569 Old Auburn Road. Surgeries are done on Mondays, Wednesdays, Thursdays and Fridays, and appointments must be prepaid. Separate vaccine and microchip clinics for cats and dogs are held each month in Lincoln and Citrus Heights, with pricing that varies by event.",
+   "services": [
+    "spay and neuter for owned and community cats",
+    "rabies and FVRCP vaccines",
+    "microchips",
+    "monthly low-cost vaccine and microchip clinics for cats and dogs in Lincoln and Citrus Heights",
+    "trap-neuter-return support for feral colonies"
+   ],
+   "eligibility": "Spay/neuter is for cats: owned cats, community or feral cats, and rescue groups with proof of current 501c3 status (special rescue rates by email).",
+   "prices": [
+    {
+     "item": "owned cat spay or neuter package (no ear tip; includes rabies, FVRCP, microchip)",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community or feral cat spay or neuter package (ear tip; includes rabies, FVRCP, microchip)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email or call to book a spay/neuter appointment and prepay online; the clinic keeps a waitlist and a standby list. Drop-off is 8:00 AM to 8:30 AM and pick-up 4:00 PM to 4:30 PM. Vaccine and microchip clinic dates are on the FieldHaven events calendar.",
+   "hours": "Spay/neuter surgeries Mon, Wed, Thu, Fri (Citrus Heights clinic)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (spay/neuter); cats and dogs (vaccine and microchip clinics)",
+   "src": [
+    "https://fieldhaven.com/programs/snap/",
+    "https://fieldhaven.com/hathaway-clinic/",
+    "https://fieldhaven.com/programs/vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Placer SPCA Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Roseville",
+   "street": "150 Tahoe Avenue",
+   "zip": "95678",
+   "phone": "(916) 773-1015",
+   "website": "https://placerspca.org/community-vet-clinic/",
+   "service_area": "Placer County, including Rocklin, Lincoln, Roseville and Auburn",
+   "run_by": "nonprofit SPCA",
+   "about": "The Placer SPCA runs a Community Veterinary Clinic at its Veterinary and Foster Care Center in Roseville for pets owned by Placer County residents. The clinic offers wellness exams, rechecks, labs and diagnostics, flea, tick and heartworm prevention, dentals, spay and neuter, vaccines, microchips and end-of-life services. Every visit is by appointment, Monday through Friday. Fees are set lower for eligible owners who receive public benefits or live on a fixed income, and the organization says fees can be cut further or waived in hardship cases. It does not provide emergency care and lists nearby emergency hospitals instead.",
+   "services": [
+    "wellness exams and rechecks",
+    "spay and neuter for dogs and cats",
+    "vaccinations (monthly clinic on the first Friday)",
+    "microchips (monthly clinic on the first Friday)",
+    "dental cleanings and extractions",
+    "flea, tick and heartworm prevention",
+    "labs and diagnostics"
+   ],
+   "eligibility": "Dogs and cats owned by Placer County residents. Placer County residents on CalFresh (SNAP), Medi-Cal, SSI, SSDI, unemployment or other local, state or federal assistance, or living on a fixed income or Social Security, qualify for reduced fees. Further reductions or waivers may be possible for hardship through the Helping Paws Community Pet Fund, subject to funding. No emergency services.",
+   "prices": [
+    {
+     "item": "DVM medical examination (base / with financial assistance $42.00)",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "RVT wellness examination (with financial assistance $24.50)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (with financial assistance $85.00)",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (with financial assistance $135.00)",
+     "price": "$190.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay or neuter including ear tip, core vaccines and microchip",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 30 lb or less (with financial assistance $158.90)",
+     "price": "$227.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 30 lb or less (with financial assistance $192.50)",
+     "price": "$275.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, DHPP or FVRCP vaccine each (with financial assistance $14.00)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (with financial assistance $10.50)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental level 1 preventive cleaning (with financial assistance $315.00)",
+     "price": "$450.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only: book online through the Placer SPCA appointment page, or email vetclinic@placerspca.org or call (916) 782-7815. Payment is collected when the appointment is confirmed and is non-refundable.",
+   "hours": "Mon-Fri by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Payment collected at booking; financial assistance tier for eligible residents.",
+   "species": "dogs and cats",
+   "src": [
+    "https://placerspca.org/community-vet-clinic/",
+    "https://placerspca.org/spay-neuter/",
+    "https://placerspca.org/vaccinations/",
+    "https://placerspca.org/microchip/",
+    "https://placerspca.org/locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Placer SPCA Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Roseville",
+   "street": "150 Corporation Yard Road",
+   "zip": "95678",
+   "phone": "(916) 782-7722",
+   "website": "https://placerspca.org/pet-food-assistance/",
+   "service_area": "Placer County, including Rocklin and Lincoln",
+   "run_by": "nonprofit SPCA",
+   "about": "The Placer SPCA gives temporary pet food help to Placer County residents who are struggling financially. Food is handed out every 30 days when supplies allow, with no appointment needed, at the organization's Intake Center in Roseville. Supplies come from donations, so brands and amounts vary and depend on pet size. Households sign up once, have their eligibility checked and reapply every year. Help covers up to three approved animals per household.",
+   "services": [
+    "free dog and cat food every 30 days when available",
+    "walk-in distribution at the Intake Center",
+    "help for up to three animals per household"
+   ],
+   "eligibility": "Must be 18 or older and a Placer County resident with a valid California driver's license or state-issued ID; complete a Pet Food Assistance Program application; reapply annually; limit of three animals.",
+   "prices": [],
+   "booking": "No appointment: visit the Intake Center with ID and complete the application. Questions: guestservices@placerspca.org.",
+   "hours": "Tue-Sun 11:00 am-4:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://placerspca.org/pet-food-assistance/",
+    "https://placerspca.org/locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Placer SPCA SOS Financial Assistance Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Roseville",
+   "street": "",
+   "zip": "",
+   "phone": "(916) 872-6170",
+   "website": "https://placerspca.org/financial-assistance/",
+   "service_area": "Placer County, including Rocklin and Lincoln",
+   "run_by": "nonprofit SPCA",
+   "about": "The Placer SPCA's SOS Program provides one-time financial assistance to Placer County residents facing pet-related hardships, including unforeseen veterinary bills and rental pet deposits or temporary boarding. Help typically does not exceed $500, though special circumstances may be considered. Veterinary funding is limited to cases with a good prognosis, and the pet must be spayed or neutered at the time of treatment if the veterinarian recommends it. Cosmetic procedures, chronic conditions needing ongoing care and animals with significant behavior problems are not eligible. Approval takes time, so the program may not fit emergencies.",
+   "services": [
+    "one-time help with unexpected veterinary expenses",
+    "help with rental pet deposits",
+    "help with temporary boarding costs"
+   ],
+   "eligibility": "Placer County residents; veterinary funding limited to cases with a good prognosis; animal must be spayed or neutered at time of treatment if recommended; cosmetic procedures, chronic conditions and animals with significant behavior issues are not eligible.",
+   "prices": [],
+   "booking": "Submit the request form on the financial assistance page, or email sos@placerspca.org; boarding and deposit help needs the downloadable application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Typically up to $500 per case.",
+   "species": "pets",
+   "src": [
+    "https://placerspca.org/financial-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of Sonoma County Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Santa Rosa",
+   "street": "5345 Highway 12 West",
+   "zip": "95407",
+   "phone": "(707) 284-3499",
+   "website": "https://humanesocietysoco.org/medical-programs/spay-neuter-clinic/",
+   "service_area": "Sonoma County, including Petaluma",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Sonoma County runs a grant- and donor-funded low-cost spay and neuter clinic at its Santa Rosa campus for low- to moderate-income families. Surgery is by appointment only and the listed price covers the exam, surgery, post-op pain medication, microchip, nail trim and e-collar. Vaccines and some other items can be added for a small extra fee. Financial assistance is available: book first, then contact the clinic. The organization also runs a shelter in Petaluma.",
+   "services": [
+    "dog and cat spay and neuter",
+    "microchip included with surgery",
+    "add-on vaccines (rabies, DAPP, FVRCP, leptospirosis, bordetella, FeLV)",
+    "heartworm and FeLV/FIV testing"
+   ],
+   "eligibility": "Intended for low- to moderate-income families; no income limit is stated.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (add-on)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (add-on)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only; request one online or call and leave a message at (707) 284-3499; email spayneuter@humanesocietysoco.org. Walk-ins not accepted.",
+   "hours": "By appointment",
+   "open_24h_confirmed": false,
+   "payment": "Financial assistance available on request after booking.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietysoco.org/medical-programs/spay-neuter-clinic/",
+    "https://humanesocietysoco.org/about/hours-locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of Sonoma County Pet Food Pantry (Petaluma)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Petaluma",
+   "street": "840 Hopper St",
+   "zip": "94952",
+   "phone": "(707) 789-5750",
+   "website": "https://humanesocietysoco.org/owner-support/petfoodpantry/",
+   "service_area": "Sonoma County; also Santa Rosa and Healdsburg campuses and monthly public distributions",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Sonoma County's Pet Food Pantry gives free dog and cat food to local pet owners who need extra help. It is supplied only by donations. Food can be picked up at the Petaluma Shelter on Hopper Street during its Wednesday through Saturday hours, which the organization says are subject to change. The Santa Rosa shelter distributes on Tuesdays and Thursdays and the Healdsburg shelter on Mondays and Wednesdays, and the organization lists additional public distribution days at partner sites around the county.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "public pet food distributions at partner sites around Sonoma County"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during pantry hours; call the Petaluma shelter to confirm.",
+   "hours": "Petaluma: Wed-Sat 10 a.m.-5 p.m. (subject to change)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietysoco.org/owner-support/petfoodpantry/",
+    "https://humanesocietysoco.org/about/hours-locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sonoma County Animal Services Love Me Fix Me Spay and Neuter Programs",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Santa Rosa",
+   "street": "1247 Century Ct",
+   "zip": "95403",
+   "phone": "(707) 565-7100",
+   "website": "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/spay-and-neuter",
+   "service_area": "Santa Rosa and unincorporated Sonoma County (not other cities)",
+   "run_by": "county animal services",
+   "about": "Sonoma County Animal Services runs four Love Me Fix Me programs for residents of Santa Rosa and unincorporated Sonoma County: low-cost vouchers for low-income owners, a Pit Fix program, a Mama Fix program that spays an adult dog or cat for free when a litter is surrendered, and a no-cost Community Cats program. The voucher covers surgery, a microchip and vaccinations for dogs and cats under 6 years old, with up to two vouchers per household every 12 months and an application required. Processing times are currently longer than normal.",
+   "services": [
+    "low-cost spay and neuter vouchers",
+    "pit bull spay and neuter program",
+    "free spay for mother pets when a litter is surrendered",
+    "no-cost community cat spay and neuter (three cats per household per 12 months)",
+    "microchip and vaccines with voucher surgery"
+   ],
+   "eligibility": "Residents of Santa Rosa or unincorporated Sonoma County; voucher for qualifying low-income owners, dogs and cats under 6 years old, up to two vouchers per household per 12 months; Pit Fix dogs must be under 6 years and licensed by surgery day.",
+   "prices": [
+    {
+     "item": "Pit Fix dog spay, 2-30 lb",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix dog spay, 31-75 lb",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix dog spay, 76+ lb",
+     "price": "$225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix dog neuter, 2-30 lb",
+     "price": "$145.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix dog neuter, 31-75 lb",
+     "price": "$170.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix dog neuter, 76+ lb",
+     "price": "$195.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Voucher: apply with the county application. Pit Fix: call (707) 565-7100, 9:00am to 5pm, on the first of the month (first Tuesday if the first is a Sunday or Monday). Mama Fix: call during shelter hours.",
+   "hours": "Phone Tue-Sat 9am-5:30pm; office Tue-Sat 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check and most credit cards accepted for Pit Fix co-pay, due at surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/spay-and-neuter"
    ],
    "checked": "December 2026"
   }
