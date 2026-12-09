@@ -13,7 +13,13 @@
   "Clayton": "2026-12-09",
   "High Point": "2026-12-09",
   "Winston-Salem": "2026-12-09",
-  "Garner": "2026-12-09"
+  "Garner": "2026-12-09",
+  "Hendersonville": "2026-12-09",
+  "Matthews": "2026-12-09",
+  "Boone": "2026-12-09",
+  "Chapel Hill": "2026-12-09",
+  "Concord": "2026-12-09",
+  "Hickory": "2026-12-09"
  },
  "records": [
   {
@@ -668,6 +674,261 @@
    "booking": "Call (336) 896-0902 or come in.",
    "src": [
     "https://www.winston-salem.carolinavet.com/site/emergency-care"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [
+    {
+     "item": "appointment fee to schedule surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "Animal Services Center: Mon-Fri 12:00-4:30 p.m., Sat 11:00 a.m.-2:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Henderson County, NC residents, with documents proving residency and a completed application on file with the SNIP coordinator.",
+   "name": "Henderson County Spay & Neuter Incentive Program (SNIP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Hendersonville",
+   "street": "828 Stoney Mountain Rd",
+   "zip": "28791",
+   "phone": "(828) 698-4481",
+   "website": "https://www.hendersoncountync.gov/animalservices/page/spay-neuter-incentive-program",
+   "service_area": "Henderson County",
+   "run_by": "county government with Blue Ridge Humane Society",
+   "about": "A county program, run in partnership with Blue Ridge Humane Society, that pays for spay or neuter surgery for pets owned by Henderson County residents. The program covers the surgery itself, including anesthesia, medication and veterinary services, plus a rabies vaccine. Owners pay a $10 appointment fee and are responsible for the cost of any other vaccines or services. A completed application must be on file with the program coordinator, and the director may limit or refuse service even to otherwise eligible people.",
+   "services": [
+    "spay or neuter surgery with anesthesia and medication",
+    "rabies vaccine included"
+   ],
+   "booking": "Call (828) 698-4481 for the application and scheduling.",
+   "src": [
+    "https://www.hendersoncountync.gov/animalservices/page/spay-neuter-incentive-program"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [
+    {
+     "item": "exam fee",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$120 - $175 (by weight)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$150 - $175 (by weight)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia and FIV test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "Not open nights or weekends",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Priority goes to those most in need; no income test is stated on the page.",
+   "name": "Orange County Community Animal Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chapel Hill",
+   "street": "1601 Eubanks Road",
+   "zip": "27516",
+   "phone": "919-942-7387",
+   "website": "https://orangecountync.gov/3802/Animal-Clinic",
+   "service_area": "Orange County",
+   "run_by": "county animal services",
+   "about": "The community clinic run by Orange County Animal Services for affordable vet care, spay/neuter and urgent treatment, with priority for those most in need. Because of high demand it has paused routine wellness visits for healthy pets. It is still seeing sick or injured pets, stable urgent cases and healthy pets needing spay/neuter case by case, and 1-year rabies shots are available walk-in. It runs low-cost vaccine clinics through the year and is closed nights and weekends, so it cannot handle all emergencies.",
+   "services": [
+    "spay and neuter",
+    "exams for sick or injured pets",
+    "1-year and 3-year rabies vaccines",
+    "DHPP, FVRCP and bordetella vaccines",
+    "heartworm and FeLV/FIV tests",
+    "microchips",
+    "flea/tick prevention and dewormer"
+   ],
+   "booking": "Fill out the online pet clinic inquiry form (replies can take several business days) or email petclinic@orangecountync.gov; rabies shots are walk-in.",
+   "src": [
+    "https://orangecountync.gov/3802/Animal-Clinic"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Orange County, NC residents who are DSS clients or qualify by income.",
+   "name": "Orange County Animal Services Spay/Neuter Voucher Assistance",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Chapel Hill",
+   "street": "1601 Eubanks Road",
+   "zip": "27516",
+   "phone": "919-942-7387",
+   "website": "https://orangecountync.gov/360/Spay-Neuter",
+   "service_area": "Orange County",
+   "run_by": "county animal services",
+   "about": "Orange County Animal Services gives no-cost spay/neuter vouchers to DSS clients and to residents who qualify by income, redeemable at partner clinics, and points others to low-cost options. Residents start with an online inquiry form, and because of high volume it can take up to two months to issue vouchers. The county also runs a community cat spay/neuter program for free-roaming, mostly unsocialized cats, which usually needs a caretaker who can help trap and a refundable deposit.",
+   "services": [
+    "no-cost spay/neuter vouchers for qualifying residents",
+    "community cat spay/neuter program"
+   ],
+   "booking": "Complete the spay/neuter assistance inquiry form on the county website and wait to be contacted.",
+   "src": [
+    "https://orangecountync.gov/360/Spay-Neuter"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Orange County, NC residents facing financial hardship.",
+   "name": "Orange County Animal Services Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Chapel Hill",
+   "street": "1601 Eubanks Road",
+   "zip": "27516",
+   "phone": "919-942-7387",
+   "website": "https://orangecountync.gov/2414/Pet-Food-Assistance",
+   "service_area": "Orange County residents",
+   "run_by": "county animal services",
+   "about": "Orange County Animal Services helps county residents who are having financial trouble feeding their pets. Owners stop by the shelter during operating hours and ask at the front desk, or call first to see whether food is in stock. Food comes from donors and is given out only to Orange County residents while supplies last. The county page also lists local pet pantries, including one in Mebane and a human and pet food pantry in Hillsborough.",
+   "services": [
+    "pet food for residents in financial hardship",
+    "referrals to local pet food pantries"
+   ],
+   "booking": "Visit the front desk during operating hours or call 919-942-7387, option 2 or 3.",
+   "src": [
+    "https://orangecountync.gov/2414/Pet-Food-Assistance"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "Food pick-up Tue-Sat 11:00 a.m.-5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Catawba County residents; photo ID, proof of residence, and proof of WIC, Medicaid or SNAP in the applicant's own name.",
+   "name": "Catawba County Animal Services Pet Food Assistance Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Newton",
+   "street": "201 Government Services Drive",
+   "zip": "28658",
+   "phone": "",
+   "website": "https://catawbacountync.gov/county-services/emergency-services/animal-services/request-pet-food-assistance/",
+   "service_area": "Catawba County (includes Hickory area residents)",
+   "run_by": "county animal services",
+   "about": "A county program that gives temporary pet food help to Catawba County residents who struggle to feed their pets. Aid depends on what has been donated, so specific brands or special diets cannot be promised. A household may receive food once every 30 days. Owners apply online with photo ID, proof of county residence and proof of benefits, and approved applicants collect food at the county animal shelter in Newton Tuesday through Saturday, 11 a.m. to 5 p.m.",
+   "services": [
+    "temporary pet food assistance",
+    "one pickup per household every 30 days"
+   ],
+   "booking": "Complete the online application with documents; approved applicants pick up food Tue-Sat 11 a.m.-5 p.m. at the shelter.",
+   "src": [
+    "https://catawbacountync.gov/county-services/emergency-services/animal-services/request-pet-food-assistance/"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "",
+   "name": "Carolina Veterinary Specialists Matthews Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Matthews",
+   "street": "4099 Campus Ridge Rd",
+   "zip": "28104",
+   "phone": "(704) 815-3939",
+   "website": "https://www.matthews.carolinavet.com/",
+   "service_area": "Matthews and east Charlotte area",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "An emergency and specialty animal hospital in Matthews. Its site lists 24 hours for every day of the week and says it provides 24/7 emergency and urgent care for dogs and cats, with specialty services by appointment. The site advises owners to call ahead before arriving so staff can prepare, stay calm with an injured pet, and follow first-aid instructions given over the phone.",
+   "services": [
+    "24/7 emergency and urgent care for dogs and cats",
+    "specialty services by appointment"
+   ],
+   "booking": "Call (704) 815-3939 ahead of arrival.",
+   "src": [
+    "https://www.matthews.carolinavet.com/site/lp2a1-emergency-vet"
    ]
   }
  ]
