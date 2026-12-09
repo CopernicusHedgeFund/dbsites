@@ -7,7 +7,13 @@
   "Fort Collins": "2026-12-09",
   "Aurora": "2026-12-09",
   "Boulder": "2026-12-09",
-  "Grand Junction": "2026-12-09"
+  "Grand Junction": "2026-12-09",
+  "Lakewood": "2026-12-09",
+  "Parker": "2026-12-09",
+  "Westminster": "2026-12-09",
+  "Longmont": "2026-12-09",
+  "Loveland": "2026-12-09",
+  "Highlands Ranch": "2026-12-09"
  },
  "records": [
   {
@@ -446,6 +452,85 @@
    "src": [
     "https://www.mesacounty.us/news/animal-services/community-spayneuter-clinic-coming-mesa-county-next-month",
     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/News/2025/2025-Spay-A-Thon"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Longmont Humane Society Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Longmont",
+   "street": "9595 Nelson Road",
+   "zip": "80501",
+   "phone": "(303) 651-0610",
+   "website": "https://www.longmonthumane.org/",
+   "service_area": "Longmont and Boulder County area",
+   "run_by": "nonprofit humane society",
+   "about": "The Longmont Humane Society runs a veterinary clinic at its Nelson Road campus that advertises low-cost spay and neuter surgery, wellness exams, vaccines and microchips for dogs and cats. Surgery fees are a flat rate, except for dogs 75 lbs or over, and include pain medication. Clients with low incomes can ask about discounts through the society's Partnering for Animal Care (PAC) program by submitting an application. Appointments are required, and payment is due at service, with CareCredit payment plans suggested.",
+   "services": [
+    "low-cost spay and neuter surgery",
+    "wellness exams",
+    "vaccine-only appointments",
+    "microchips for dogs and cats",
+    "dental and other surgery by exam",
+    "Partnering for Animal Care (PAC) discount program"
+   ],
+   "eligibility": "PAC discounts are for low-income clients who submit an application. Dogs and cats must be current on rabies and DA2PP (dogs) or FVRCP (cats) at surgery, or vaccines are given and billed.",
+   "prices": [
+    {
+     "item": "feline neuter",
+     "price": "$104",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$172",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter",
+     "price": "$193",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay",
+     "price": "$267",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "doctor visit / wellness exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine only appointment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies, dogs and cats",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, dogs and cats",
+     "price": "$44",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment; call (303) 651-0610 or email vetservices@longmonthumane.org. A $50 deposit is required for spay/neuter.",
+   "hours": "Clinic by appointment, Mon-Fri 9:00 a.m. to noon and 1:30 p.m. to 5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Payment at time of service; CareCredit payment plans suggested; PAC discount application for low-income clients.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.longmonthumane.org/?p=875",
+    "https://www.longmonthumane.org/?p=196"
    ],
    "checked": "December 2026"
   }
