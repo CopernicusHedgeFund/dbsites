@@ -25,7 +25,13 @@
   "Pasadena": "2026-12-09",
   "Sunnyvale": "2026-12-09",
   "Tustin": "2026-12-09",
-  "Ventura": "2026-12-09"
+  "Ventura": "2026-12-09",
+  "Irvine": "2026-12-09",
+  "Livermore": "2026-12-09",
+  "Orange": "2026-12-09",
+  "Pleasanton": "2026-12-09",
+  "Santa Cruz": "2026-12-09",
+  "Temecula": "2026-12-09"
  },
  "records": [
   {
@@ -638,6 +644,143 @@
    "species": "dogs and cats",
    "src": [
     "https://www.hsvc.org/wecare"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [
+    {
+     "item": "rabies vaccine, 1 year (PureVax)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year",
+     "price": "$72",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip including registration",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test, initial",
+     "price": "$64",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test, follow-up",
+     "price": "$44",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "$10 discount for veterans and active U.S. military with valid ID.",
+   "eligibility": "Mobile clinics are open to pet owners from any city. Safe Haven program: homelessness in Orange County or U.S. veteran residing in Orange County, working with a case worker or health professional, extreme financial hardship, pet spayed or neutered (if over 6 months).",
+   "checked": "December 2026",
+   "service_area": "Orange County and nearby; open to pet owners from any city",
+   "booking": "Check the HEART calendar for clinic dates and reserve a spot; Safe Haven applications by email or fax.",
+   "city": "Irvine",
+   "name": "HEART (Healthcare & Emergency Animal Rescue Team)",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "low_cost_vet",
+    "free_vet"
+   ],
+   "website": "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "HEART is a nonprofit that uses a mobile unit to bring affordable vaccines and microchips to communities in Orange County. Monthly dog and cat clinics are held at sites including the Irvine Animal Care Center, OC Animal Care, and parks and community buildings, with most clinics by reservation. Services include cursory exams, vaccinations, microchips, parasite control, fecal tests and nail trims. HEART also runs a Safe Haven for Pets and Packs program offering free boarding and health care for pets of Orange County residents experiencing homelessness and veterans while they get treatment.",
+   "services": [
+    "low-cost vaccines at mobile clinics",
+    "microchips with prepaid lifetime AVID registration",
+    "fecal tests and parasite control",
+    "free boarding and health care through the Safe Haven for Pets and Packs program"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
+    "https://heart4pets.org/safe-haven-program/",
+    "https://heart4pets.org/microchip-information-prices/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "3670 Nevada St",
+   "zip": "94566",
+   "phone": "",
+   "prices": [],
+   "hours": "Office Tues-Fri 7:30 am-5 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "AniMeals: animals must live with you; one person per household may sign up.",
+   "checked": "December 2026",
+   "service_area": "Pleasanton, Livermore and the Tri-Valley",
+   "booking": "Book vaccine and spay/neuter appointments through the forms on the website; no walk-in vaccines.",
+   "city": "Pleasanton",
+   "name": "Valley Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "website": "https://valleyhumane.org/",
+   "run_by": "501(c)(3) nonprofit humane society",
+   "about": "Valley Humane Society in Pleasanton runs the Phil Scholz Veterinary Surgery Center at 120 Spring St., which offers affordable spay and neuter for cats and dogs, and a vaccine and microchip clinic by appointment only with no walk-ins. Dog options are DAPP, rabies and bordetella; cat options are FVRCP and rabies. Its AniMeals program helps low-income pet guardians keep their animals at home, with pet food distribution at the Robert Livermore Community Center on the first and third Wednesday of the month. It is not funded by national humane organizations or tax dollars.",
+   "services": [
+    "affordable spay and neuter at the Phil Scholz Veterinary Surgery Center",
+    "vaccine and microchip appointments",
+    "AniMeals pet food program for low-income guardians"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://valleyhumane.org/vaccine-clinic/",
+    "https://valleyhumane.org/get-help/get-pet-food-from-animeals/",
+    "https://valleyhumane.org/programs/about-animeals/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "1001 Rodriguez St.",
+   "zip": "95062",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Healthy Pets for All is free to county pet owners who qualify for other public assistance. Spay/neuter events: Santa Cruz County residents only; pets healthy, 2 months to 8 years old, 2 to 80 lbs; flat-faced breeds and pets with medical issues need a full-service clinic.",
+   "checked": "December 2026",
+   "service_area": "Santa Cruz County",
+   "booking": "Appointments for Animal Balance spay/neuter events; the next event is February 19-21, 2027 (the November 2026 event is fully booked).",
+   "city": "Santa Cruz",
+   "name": "Santa Cruz County Animal Shelter Healthy Pets for All and Planned Pethood",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter",
+    "low_cost_vet",
+    "free_vet"
+   ],
+   "website": "https://scanimalshelter.org/",
+   "run_by": "county animal shelter",
+   "about": "The Santa Cruz County Animal Shelter runs Healthy Pets for All, an outreach program where veterinary technicians give rabies and other core vaccinations, microchips and parasite control to pets of financially struggling Santa Cruz County owners; clinics are free for those who qualify for other forms of public assistance. Its Planned Pethood initiative subsidizes spay and neuter for residents, including Animal Balance clinics that spay and neuter 33 cats and 34 dogs per day at the shelter's Annex, with core vaccines and a microchip at subsidized rates.",
+   "services": [
+    "free vaccinations and microchips through Healthy Pets for All",
+    "subsidized spay/neuter events with Animal Balance",
+    "donated supplies for pets of struggling owners"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.scanimalshelter.org/healthy-pets-for-all/",
+    "https://www.scanimalshelter.org/upcoming-spay_neuter_event/",
+    "https://www.scanimalshelter.org/planned-pethood/"
    ]
   }
  ]
