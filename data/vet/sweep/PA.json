@@ -1,0 +1,69 @@
+{
+ "state": "PA",
+ "state_done": false,
+ "cities": {},
+ "records": [
+  {
+   "state": "PA",
+   "name": "City of Pittsburgh Spay and Neuter Programs",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Pittsburgh",
+   "street": "414 Grant Street",
+   "zip": "15219",
+   "phone": "412-255-2621",
+   "website": "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program",
+   "service_area": "City of Pittsburgh residents only",
+   "run_by": "City of Pittsburgh government, with Humane Animal Rescue of Pittsburgh doing the surgeries",
+   "about": "The City of Pittsburgh funds two spay and neuter programs for 2026, one for owned pets and one for community cats, carried out at the Humane Animal Rescue of Pittsburgh shelter. Each program has a fixed yearly budget, and once it is used up no more applications are approved that calendar year. Applicants must be verified city residents and upload documents with an online application. Dogs face stricter requirements than cats, including vaccinations, a city dog license and proof of financial need.",
+   "services": [
+    "spay and neuter for owned dogs and cats",
+    "spay and neuter for community cats trapped in the city and returned",
+    "pre-surgical exams and bloodwork for older or high-risk pets through the shelter"
+   ],
+   "eligibility": "City of Pittsburgh residents. Two recent bills or mailings showing name, city address and date, plus government ID with a city address. Dogs also need proof of financial need (a recent MyCompass account summary, other proof of low income may be accepted case by case), a current city dog license, and full Rabies, DHPP and Bordetella vaccination before surgery. Each resident may apply for two pets per calendar year, no more than five pets in five years. Community cat trappers must live in the city, trap within city limits and may apply for up to 30 cats a year.",
+   "prices": [],
+   "booking": "Apply online through the program application, then schedule surgery with Humane Animal Rescue of Pittsburgh once approved. Questions: spayneuter@pittsburghpa.gov.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Spike's Pet Food Pantry (Humane Pennsylvania)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Reading",
+   "street": "1350 Schuylkill Avenue",
+   "zip": "19601",
+   "phone": "(484) 869-5126",
+   "website": "https://humanepa.org/spikes-pet-pantry/",
+   "service_area": "Berks County and Lancaster County residents",
+   "run_by": "nonprofit humane society (Humane Pennsylvania)",
+   "about": "Humane Pennsylvania runs a pet food pantry for enrolled residents of Berks and Lancaster counties so that owners can keep their pets when money for food is short. Members get pet food, litter and other supplies. Enrollment is done in person with a photo ID showing a current address at one of three pantry sites in Reading and Lancaster. Each household gets one membership and members must pick up their own supplies. The pantry also accepts donations of unopened food and used supplies.",
+   "services": [
+    "pet food pantry",
+    "cat litter and pet supplies",
+    "disaster response pet food distribution"
+   ],
+   "eligibility": "Berks or Lancaster County residents; enroll in person with photo ID showing current address, arriving at least 30 minutes before closing. One membership per household; members pick up their own items.",
+   "prices": [],
+   "booking": "Walk in to enroll and receive a membership card the same day, then shop for supplies. Email spp@humanepa.org with questions.",
+   "hours": "Community Resource Center, Reading: Mon 12:30-5 PM, Tue 2-6 PM, Thu 2-6 PM. Freedom Center, Reading (1801 N 11th Street, (610) 921-2348) and Lancaster adoption center (2195 Lincoln Highway East, (717) 393-6551): daily 10 AM-4:30 PM.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://humanepa.org/spikes-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
