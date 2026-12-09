@@ -1,0 +1,82 @@
+{
+ "state": "LA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "LA",
+   "name": "Louisiana SPCA Community Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "New Orleans",
+   "street": "1700 Mardi Gras Blvd.",
+   "zip": "70114",
+   "phone": "504-368-5191",
+   "website": "https://www.la-spca.org/",
+   "service_area": "New Orleans; Pets for Life outreach focuses on ZIP 70126 in New Orleans East",
+   "run_by": "nonprofit SPCA (501(c)(3))",
+   "about": "The Louisiana SPCA runs a community clinic at its Mardi Gras Boulevard campus for pet owners who need affordable veterinary care. It offers spay and neuter surgery, annual wellness exams, vaccinations, heartworm prevention and treatment, dental care, skin and ear care, end-of-life care and an on-site pharmacy. The SPCA says these services are offered year-round at reduced cost, and that grants and special programs sometimes let it provide them for free. It also runs a pet food pantry that gives struggling owners pet food, litter and supplies, which must be picked up at the New Orleans campus.",
+   "services": [
+    "spay and neuter",
+    "annual wellness exams",
+    "vaccinations",
+    "heartworm prevention and treatment",
+    "dental services",
+    "skin and ear services",
+    "end-of-life care",
+    "pharmacy",
+    "pet food pantry (food, litter, leashes and collars)",
+    "trap-neuter-vaccinate-return for feral cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book an appointment online or call 504-368-5191; drop-off and walk-in appointments are available. Pantry items are picked up at the New Orleans campus.",
+   "hours": "Tuesday-Saturday 8:00am-4:30pm; closed Sunday and Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.la-spca.org/wellness",
+    "https://www.la-spca.org/surrender/resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Louisiana Pet Overpopulation Advisory Council (Animal Friendly license plate spay/neuter grants)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "http://louisianapetoverpopulation.org/",
+   "service_area": "Statewide Louisiana",
+   "run_by": "state advisory council created by R.S. 47:463.60",
+   "about": "Created by Louisiana law in 2002, this state council distributes money raised by the Animal Friendly prestige license plate (a 35 dollar annual royalty fee) as grants for low-cost pet sterilization. Licensed Louisiana veterinarians, veterinary hospitals and 501(c)(3) organizations can apply for grants, which are used only for low-cost sterilizations by licensed veterinarians. The council is chaired by a representative of the Humane Society of Louisiana and also includes state agency, legislative, veterinary and shelter representatives.",
+   "services": [
+    "grants for low-cost pet sterilization by licensed veterinarians",
+    "low-cost sterilization for owners on public assistance"
+   ],
+   "eligibility": "Under the law, indigent pet owners on public assistance (such as food stamps, Supplemental Security Income or TANF) qualify for the low-cost services.",
+   "prices": [],
+   "booking": "Veterinarians and nonprofits apply to the council for grants; owners should ask participating clinics about the low-cost program.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.legis.la.gov/Legis/Law.aspx?d=102214",
+    "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/viewBoard.cfm?board=331"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
