@@ -19,7 +19,13 @@
   "Federal Way": "2026-12-09",
   "Issaquah": "2026-12-09",
   "Kent": "2026-12-09",
-  "Mount Vernon": "2026-12-09"
+  "Mount Vernon": "2026-12-09",
+  "Ellensburg": "2026-12-09",
+  "Fircrest": "2026-12-09",
+  "Maple Valley": "2026-12-09",
+  "Auburn": "2026-12-09",
+  "Edmonds": "2026-12-09",
+  "Lakewood": "2026-12-09"
  },
  "records": [
   {
@@ -561,6 +567,227 @@
     "https://auburnvalleyhs.org/surgery-services/",
     "https://auburnvalleyhs.org/wellness-services/",
     "https://auburnvalleyhs.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Auburn Valley Humane Society Wellness Services (Northwest Spay & Neuter Center)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tacoma",
+   "street": "6401 Pacific Ave",
+   "zip": "98408",
+   "phone": "(253) 627-7729",
+   "website": "https://auburnvalleyhs.org/wellness-services/",
+   "service_area": "Pierce and King counties; serves Auburn and Lakewood-area households that qualify by income",
+   "run_by": "nonprofit humane society",
+   "about": "Auburn Valley Humane Society runs a nonprofit wellness clinic at its Tacoma spay and neuter center. Licensed veterinarians and registered support staff give exams, vaccines, microchips, deworming and flea treatment to households that qualify by income. It is not a full-service hospital and does not treat sick or injured pets, including chronic disease, infections, coughing, vomiting, diarrhea or wounds. Wellness visits are separate from surgery appointments.",
+   "services": [
+    "wellness exams",
+    "dog and cat vaccines",
+    "rabies vaccine",
+    "microchips",
+    "deworming",
+    "nail trims",
+    "ear cleaning",
+    "heartworm antigen test",
+    "FeLV/FIV test"
+   ],
+   "eligibility": "Households qualified by income. Healthy pets only; sick or injured pets are not treated.",
+   "prices": [
+    {
+     "item": "wellness exam (cat or dog)",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 or 3 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm antigen test (dog)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online; for same-day appointments call 253-627-7729.",
+   "hours": "Monday-Friday 10 AM-12 PM and 1 PM-5 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://auburnvalleyhs.org/wellness-services/",
+    "https://auburnvalleyhs.org/nwsn/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Tacoma & Pierce County Pet Food & Supply Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Tacoma",
+   "street": "2608 Center Street",
+   "zip": "98409",
+   "phone": "",
+   "website": "https://www.thehumanesociety.org/services-resources/pet-food-pantry/",
+   "service_area": "Pierce County; satellite pantry at Tillicum Community Center in Lakewood",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society for Tacoma & Pierce County gives donated pet food and basic supplies at no cost to owners who need temporary help. The main pantry is at the shelter, entered through Entrance A on the west side, and runs Wednesdays and Saturdays. Satellite pantries operate through partner sites, including the Tillicum Community Center at 14916 Washington Ave SW in Lakewood, Comprehensive Life Resources and Tacoma Rescue Mission in Tacoma, and several housing sites for residents only. Supplies are donated, so brands and special diets may not be available. The site says it distributed over 140,000 pounds of pet food in 2025.",
+   "services": [
+    "free pet food",
+    "free basic pet supplies",
+    "satellite pantry sites"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during pantry hours; no application. Pierce County residents who cannot travel can email the shelter team.",
+   "hours": "Wednesdays and Saturdays, noon-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thehumanesociety.org/services-resources/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Regional Animal Services of King County Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Kent",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-program",
+   "service_area": "King County",
+   "run_by": "county government (Regional Animal Services of King County)",
+   "about": "For pet owners facing economic hardship, Regional Animal Services of King County keeps a community pet food bank outside the main doors of its Pet Adoption Center in Kent. Dry dog and cat kibble is always stocked, and cat litter, canned food, supplies and toys appear depending on donations. The county page also points owners to Seattle Humane and to regional food banks that stock pet food.",
+   "services": [
+    "free dog and cat kibble",
+    "cat litter and canned food when donated"
+   ],
+   "eligibility": "For pet owners experiencing economic hardship.",
+   "prices": [],
+   "booking": "Walk in during open hours.",
+   "hours": "Every Sunday, 1-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Yakima Humane Society Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Yakima",
+   "street": "106 S 6th Ave",
+   "zip": "98902",
+   "phone": "509-426-2460",
+   "website": "https://yakimahumane.org/spay-and-neuter/pricing/",
+   "service_area": "Yakima and Kittitas counties area; low-income owners of privately owned pets",
+   "run_by": "nonprofit humane society",
+   "about": "Yakima Humane Society, a 501(c)(3), is authorized by Washington State to offer low-cost spay and neuter for privately owned pets whose owners are low-income. Every dog and cat surgery package is a flat price and includes a rabies vaccine, a core combination vaccine, a microchip and an e-collar. Add-on vaccines, flea treatment, deworming and pre-anesthetic bloodwork are priced separately. The same organization runs the Ellensburg Humane Society shelter.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies and core vaccines",
+    "microchips",
+    "flea and tick treatment",
+    "deworming",
+    "pre-anesthetic bloodwork"
+   ],
+   "eligibility": "Household income at or below: 1 person $53,100; 2 $60,700; 3 $68,300; 4 $75,850; 5 $81,950; 6 $88,000; 7 $94,100; 8 $100,150.",
+   "prices": [
+    {
+     "item": "dog spay or neuter package (any size)",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter package",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-anesthetic bloodwork",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule an appointment through the clinic's scheduling page or call 509-426-2460.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://yakimahumane.org/spay-and-neuter/pricing/",
+    "https://yakimahumane.org/locations/ellensburg/"
    ],
    "checked": "December 2026"
   }
