@@ -23,7 +23,13 @@
   "Gahanna": "2026-12-09",
   "Grandview Heights": "2026-12-09",
   "Grove City": "2026-12-09",
-  "Huber Heights": "2026-12-09"
+  "Huber Heights": "2026-12-09",
+  "North Canton": "2026-12-09",
+  "Parma": "2026-12-09",
+  "Reynoldsburg": "2026-12-09",
+  "Canal Winchester": "2026-12-09",
+  "Cleveland Heights": "2026-12-09",
+  "Medina": "2026-12-09"
  },
  "records": [
   {
@@ -1391,6 +1397,300 @@
    "src": [
     "https://www.capitalcityspayandneuter.com/",
     "https://www.capitalcityspayandneuter.com/contact.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "PetFix Northeast Ohio",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Euclid",
+   "street": "885 E. 222nd St.",
+   "zip": "44123",
+   "phone": "(216) 732-7040",
+   "website": "https://www.petfixnortheastohio.org/",
+   "service_area": "Northeast Ohio; clinics in Euclid and Garfield Heights serving Cleveland, Cleveland Heights, Parma and surrounding areas",
+   "run_by": "nonprofit spay/neuter organization",
+   "about": "PetFix Northeast Ohio is a nonprofit that performs affordable spay and neuter surgery for cats and dogs at clinics in Euclid and Garfield Heights, and says it has altered more than 140,000 animals since 2006. It serves pet owners, feral cat caregivers, shelters and rescues. It does not offer wellness or vaccine-only visits, only vaccines, microchips and a few extras on surgery day. Pets must be over 8 weeks old and at least 2 pounds. Owners who receive government assistance may qualify for a reduced surgery fee through limited grant funding. Feral and community cats need an appointment and an ear tip.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral and community cat spay/neuter with ear tip",
+    "vaccines on surgery day",
+    "microchipping",
+    "trap rental",
+    "transport services"
+   ],
+   "eligibility": "Cats and dogs over 8 weeks old and at least 2 lbs. Government-assistance recipients should say so when booking to ask about a reduced fee.",
+   "prices": [
+    {
+     "item": "female dog spay, under 30 pounds",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 31-80 pounds",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, under 30 pounds",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 31-80 pounds",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter with ear tip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with surgery",
+     "price": "$6",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP vaccine with surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with free registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (216) 732-7040 or book online at the Euclid or Garfield Heights clinic; trapped community cats must have an appointment and arrive 7:30-8:00am.",
+   "hours": "Mon-Fri 7:30am-3:30pm; closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MC and Discover accepted at pick-up (community cat program).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petfixnortheastohio.org/",
+    "https://www.petfixnortheastohio.org/services-and-fees",
+    "https://www.petfixnortheastohio.org/community-cat-program",
+    "https://www.petfixnortheastohio.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Neighborhood Pets Outreach and Resource Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Cleveland",
+   "street": "3711 E 65th St",
+   "zip": "44105",
+   "phone": "(216) 505-5853",
+   "website": "https://www.neighborhoodpetscle.org/",
+   "service_area": "Cleveland and East Cleveland; spay/neuter program limited to those residents",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Neighborhood Pets is a Cleveland nonprofit that helps families keep their pets through a free pet food pantry, low-cost walk-in wellness services, scheduled low-cost wellness clinics, and a spay/neuter program. Most services are for members. The food pantry gives dry food for up to 2 owned pets, up to 12 times a rolling year. Walk-in hours at the resource center are Tuesday and Thursday noon to 4pm and Saturday 10am to 2pm. Spay/neuter requires residence in Cleveland or East Cleveland plus proof of active SNAP or Medicaid, or gross income at or below 150% of the Federal Poverty Guidelines.",
+   "services": [
+    "free pet food pantry",
+    "puppy and kitten vaccines",
+    "scheduled low-cost wellness clinics",
+    "microchips",
+    "spay/neuter program",
+    "flea treatment and dewormer",
+    "engraved ID tags"
+   ],
+   "eligibility": "Members only for most services. Spay/neuter: live in Cleveland or East Cleveland; show active SNAP or Medicaid, or gross income not above 150% of Federal Poverty Guidelines; pets at least 8 weeks and 2 lbs. Pantry: owned pets only, not stray or feral cats.",
+   "prices": [
+    {
+     "item": "microchip, members (walk-in)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten vaccination DHPP, DHLPP or FVRCP, members",
+     "price": "$13",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment per dose, members",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduled clinic vaccines (DHPP, DHLPP, FVRCP, Rabies, Bordetella, Lepto), members",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test at scheduled clinic, members",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter copay for cats",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter copay for dogs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet food pantry",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in at the resource center during hours; scheduled wellness clinics and spay/neuter surgeries need an appointment (call 216-505-5853); $5 non-refundable deposit holds a wellness clinic appointment.",
+   "hours": "Resource center walk-ins Tue and Thu 12-4pm, Sat 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.neighborhoodpetscle.org/",
+    "https://www.neighborhoodpetscle.org/pricing.html",
+    "https://www.neighborhoodpetscle.org/petfoodpantry.html",
+    "https://www.neighborhoodpetscle.org/spayneuter.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Cleveland",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cleveland",
+   "street": "20400 Emerald Pkwy",
+   "zip": "44135",
+   "phone": "216.362.6000",
+   "website": "https://www.medvet.com/location/cleveland/",
+   "service_area": "Cleveland area including Parma and Cleveland Heights, Ohio",
+   "run_by": "MedVet (private emergency and specialty animal hospital network)",
+   "about": "MedVet Cleveland is an emergency and specialty animal hospital that lists its ER as open 24/7 on its own location page. It acts as an extension of family veterinarians, offering emergency care along with board-certified specialty services. It is a full-price private hospital, not a reduced-fee clinic, listed here for owners who need round-the-clock emergency care. Call 216.362.6000 if your pet is in distress.",
+   "services": [
+    "emergency medicine",
+    "critical care",
+    "urgent care",
+    "specialty referral care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care available around the clock; call the hospital.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/cleveland/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Mission Possible Animal Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Medina",
+   "street": "901 Lafayette Road",
+   "zip": "",
+   "phone": "330-952-1800",
+   "website": "https://www.missionpossiblemedina.com/",
+   "service_area": "Medina County and beyond, Ohio",
+   "run_by": "private animal hospital (LLC) with a published low-cost spay/neuter and wellness price list",
+   "about": "Mission Possible Animal Hospital in Medina labels its published price page as low-cost and runs spay and neuter surgery Monday through Thursday, with a Friday wellness day. It lists fixed prices for dogs by weight and flat prices for cats, including a cheaper feral cat rate, with a complimentary exam before surgery. Wellness items such as vaccines, testing, microchips and basic exams are also priced on the site. Cats must weigh at least 3 pounds for surgery, and female dogs over 70 pounds are not accepted. Surgery can be booked online; wellness visits by phone or email.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral cat spay/neuter",
+    "wellness exams",
+    "vaccinations",
+    "microchips",
+    "heartworm and FeLV/FIV testing"
+   ],
+   "eligibility": "Cats must weigh at least 3 lbs on surgery day; no female dogs over 70 lbs; female dogs 50 lbs and over must be booked by phone or email.",
+   "prices": [
+    {
+     "item": "female dog spay, 1-20 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 21-40 lbs",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 1-20 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 21-40 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic wellness exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule spay/neuter online; wellness appointments by calling 330-952-1800 or emailing the front office.",
+   "hours": "Mon-Thu 8am-5pm (surgery days); Fri 9am-3pm (wellness day)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.missionpossiblemedina.com/"
    ],
    "checked": "December 2026"
   }
