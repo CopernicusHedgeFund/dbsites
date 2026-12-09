@@ -1,7 +1,14 @@
 {
  "state": "TX",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "San Antonio": "2026-12-09",
+  "Austin": "2026-12-09",
+  "Dallas": "2026-12-09",
+  "Houston": "2026-12-09",
+  "Frisco": "2026-12-09",
+  "Plano": "2026-12-09"
+ },
  "records": [
   {
    "state": "TX",
@@ -158,6 +165,242 @@
    "src": [
     "https://daisycares.com/",
     "https://safoodbank.org/pets/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SPCA of Texas Myron K. Martin Spay/Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Dallas",
+   "street": "2400 Lone Star Dr",
+   "zip": "75212",
+   "phone": "214-742-7722",
+   "service_area": "Dallas area",
+   "run_by": "nonprofit humane society (SPCA of Texas)",
+   "website": "https://spca.org/resources/clinic/",
+   "about": "A nonprofit clinic in Dallas that offers discounted basic veterinary care to pet owners who may otherwise be unable to pay, funded by donors and sponsors. Services include spay and neuter surgery, wellness exams, vaccinations, microchipping and heartworm testing and prevention. Wellness visits are by appointment, with limited walk-ins that are not guaranteed. A $35 booking deposit is required for wellness and surgery appointments and is applied to the bill. The clinic cannot currently operate on pets over 10 years old, and certain vaccines are required before surgery. A mobile community wellness program also visits neighborhoods.",
+   "services": [
+    "dog and cat spay and neuter",
+    "wellness exams",
+    "vaccinations",
+    "microchips",
+    "heartworm testing and prevention",
+    "mobile community wellness events"
+   ],
+   "eligibility": "Open to the public; no income limit stated. Surgeries are not offered for pets older than 10 years.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 3-29 lb",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 3-29 lb",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$14",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit (applied to bill)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Create an account and book online, or call 214-742-7722. Spay/neuter drop-off Mon-Fri 7:30-8:30 a.m., pick-up 3:30-4:30 p.m.",
+   "hours": "Wellness: Mon-Fri 8:30am-3:30pm, Sat 9am-2:30pm; walk-ins Mon-Thu 9am-2pm (not guaranteed)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spca.org/resources/clinic/clinic-services/",
+    "https://spca.org/resources/clinic/clinic-locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Levander Loop Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Austin",
+   "street": "7201 Levander Loop, Building I",
+   "zip": "78702",
+   "phone": "512-587-7729",
+   "service_area": "Austin area",
+   "run_by": "nonprofit (Emancipet)",
+   "website": "https://emancipet.org/clinics/levander-loop/",
+   "about": "Emancipet's first clinic, in East Austin near the Austin Animal Center. It is a low-cost preventive and surgical clinic, not a full-service hospital: it does not treat sick or injured pets. Spay and neuter surgeries need an appointment. Healthy pet services such as vaccines, microchips and deworming are first-come, first-served during open hours, with weekday-afternoon appointments also available. A $20 office visit fee applies to healthy pet services. Emancipet also runs other Austin-area clinics and mobile clinics, including free-day and regional low-cost events.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccines",
+    "microchips",
+    "dental cleaning",
+    "heartworm testing",
+    "simple soft-tissue surgery"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for healthy pet services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or call 512-587-7729; healthy pet services are walk-in or by weekday-afternoon appointment; Saturdays walk-in only.",
+   "hours": "Mon-Sat 10am-6pm, closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/levander-loop/",
+    "https://emancipet.org/mobile"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Wayside Drive Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Houston",
+   "street": "910 South Wayside Dr #100",
+   "zip": "77023",
+   "phone": "713-321-2713",
+   "service_area": "Houston area",
+   "run_by": "nonprofit (Emancipet)",
+   "website": "https://emancipet.org/clinics/wayside-drive/",
+   "about": "A low-cost Emancipet clinic in Houston offering vaccines, spay and neuter surgeries and heartworm treatment. Like the other Emancipet clinics it is not a full-service hospital and does not treat sick or injured pets, though urgent pyometra and dystocia surgeries may be available if you call first. Spay and neuter surgery requires an appointment, bookable online. Emancipet also operates Northwest Freeway and Monroe Plaza clinics in Houston.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccines",
+    "microchips",
+    "heartworm treatment",
+    "dental services"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call 713-321-2713; spay/neuter requires an appointment.",
+   "hours": "Tue-Sat 10am-6pm, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/wayside-drive/",
+    "https://emancipet.org/mobile"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Houston Humane Society Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Houston",
+   "street": "3100 W Fuqua St",
+   "zip": "77045",
+   "phone": "713-433-6421",
+   "service_area": "Greater Houston and Sugar Land",
+   "run_by": "nonprofit humane society",
+   "website": "https://www.houstonhumane.org/clinic",
+   "about": "The Houston Humane Society runs a veterinary clinic that offers affordable care for dogs and cats, with proceeds supporting shelter animals. Services include wellness exams, vaccinations, microchipping, dental care, preventive care and spay and neuter surgery. Exams and surgeries are by appointment only; routine vaccinations and some services are walk-in. A non-refundable exam fee applies when scheduling. Clients should arrive before 3:30 PM for walk-in care. The clinic moved to the Fuqua Street location from the main campus.",
+   "services": [
+    "spay and neuter",
+    "vaccinations (walk-in)",
+    "microchips",
+    "wellness exams",
+    "dental care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or text 713-433-6421 or book online; spay/neuter by appointment request form.",
+   "hours": "Mon-Sat 9am-4pm (exams and surgery by appointment; vaccinations walk-in)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.houstonhumane.org/clinic",
+    "https://www.houstonhumane.org/clinic/about-our-clinic"
    ],
    "checked": "December 2026"
   }
