@@ -1,7 +1,14 @@
 {
  "state": "AZ",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Mesa": "2026-12-09",
+  "Tucson": "2026-12-09",
+  "Phoenix": "2026-12-09",
+  "Gilbert": "2026-12-09",
+  "Chandler": "2026-12-09",
+  "Scottsdale": "2026-12-09"
+ },
  "records": [
   {
    "state": "AZ",
@@ -291,6 +298,175 @@
    "species": "dogs and cats",
    "src": [
     "https://www.homefurgood.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Friends Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Tucson",
+   "street": "2661 N 1st Ave",
+   "zip": "",
+   "phone": "",
+   "website": "https://content.govdelivery.com/accounts/AZPIMA/bulletins/3e69261",
+   "service_area": "Pima County; Tucson area",
+   "run_by": "nonprofit (Friends of Pima Animal Care Center)",
+   "about": "The Friends Pet Clinic, formally the Friends of PACC Community Pet Clinic, is a nonprofit low-cost veterinary clinic in Tucson that opened to patients in March 2025 and held its grand opening on June 24, 2025. It offers low-cost veterinary care for animals adopted from Pima Animal Care Center and low-cost spay/neuter for vulnerable pets and families, and it reserves dozens of appointments each week for families helped through the shelter's Pet Support Center.",
+   "services": [
+    "low-cost veterinary care for pets adopted from PACC",
+    "low-cost spay and neuter",
+    "appointments for families assisted by the PACC Pet Support Center"
+   ],
+   "eligibility": "Low-cost vet care is for animals adopted from Pima Animal Care Center; spay/neuter is for vulnerable pets and families; some appointments are reserved for families receiving help through PACC's Pet Support Center.",
+   "prices": [],
+   "booking": "",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://content.govdelivery.com/accounts/AZPIMA/bulletins/3e69261"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Chuck Waggin Pet Food Pantry",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Phoenix",
+   "street": "",
+   "zip": "",
+   "phone": "602-730-5044",
+   "website": "https://pacc911.org/chuck-waggin",
+   "service_area": "Phoenix area (limited delivery area; pickup at a central Phoenix location)",
+   "run_by": "nonprofit (PACC911)",
+   "about": "Chuck Waggin is a pet food program run by PACC911 that gives pet food, and spay/neuter assistance for up to two animals per household, to families facing financial hardship so pets can stay at home. Accepted households receive food once every five weeks for a total of five times and may reapply no sooner than six months later. Food is picked up in person in central Phoenix after calling or texting ahead.",
+   "services": [
+    "pet food assistance",
+    "spay/neuter assistance for up to two animals per household"
+   ],
+   "eligibility": "Families in financial hardship. One application per household, assistance for a total of 5 animals, no P.O. box addresses, all animals must be spayed/neutered with proof (assistance available for up to two animals), feral cats not counted or fed. ID required at pickup.",
+   "prices": [],
+   "booking": "Apply online through the Get Help form; after approval call or text 602-730-5044 two days before each pickup to confirm.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pacc911.org/chuck-waggin"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Dr. Kelly's Surgical Unit",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental"
+   ],
+   "city": "Phoenix",
+   "street": "4727 E Bell Rd #11",
+   "zip": "85032",
+   "phone": "602-909-5383",
+   "website": "https://www.drkellysvet.com/",
+   "service_area": "Phoenix, Peoria, Mesa, Queen Creek, Tucson and Flagstaff clinics",
+   "run_by": "private practice describing its mission as affordable care",
+   "about": "Dr. Kelly's Surgical Unit says its mission is affordable surgical and preventive care for dogs, cats and rabbits. It performs low-cost spay and neuter, dental cleaning and extractions, and other surgeries such as mass removals and hernia repair. It has clinics in North Phoenix, Peoria, two in Mesa, Queen Creek, Tucson and Flagstaff, and offers free estimates and online booking.",
+   "services": [
+    "low-cost spay and neuter",
+    "low-cost dental care",
+    "low-cost pet surgery",
+    "vaccinations",
+    "free estimates"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online or request an appointment on the website; free estimates available.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.drkellysvet.com/",
+    "https://www.maricopa.gov/6345"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Low Cost Veterinary Surgery Clinic of Scottsdale",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Scottsdale",
+   "street": "",
+   "zip": "",
+   "phone": "(480) 874-3647",
+   "website": "https://www.azspay.com/",
+   "service_area": "Scottsdale and Phoenix area",
+   "run_by": "private clinic offering low-cost services",
+   "about": "This Scottsdale clinic advertises affordable spay and neuter along with other low-cost services including pet dental care, vaccines, microchipping, tick removal and nail trims, plus feral cat spay and neuter. It lists a walk-in vaccine clinic from 8 to 9am on weekdays and is open Monday to Friday, 7:30am to 4:30pm. Appointments can be requested online, and CareCredit is mentioned on its site.",
+   "services": [
+    "spay and neuter",
+    "feral cat spay and neuter",
+    "dental care",
+    "vaccines",
+    "microchipping",
+    "nail trims",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Request an appointment online or call; walk-in vaccine clinic 8-9am Monday-Friday.",
+   "hours": "Mon-Fri 7:30am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.azspay.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Cause4Paws Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Scottsdale",
+   "street": "",
+   "zip": "",
+   "phone": "480-577-6777",
+   "website": "https://cause4pawsaz.org/home.html",
+   "service_area": "Phoenix area; delivered through Meals on Wheels",
+   "run_by": "nonprofit (501c3)",
+   "about": "Cause4Paws Pet Food Bank buys pet food with donations and has it delivered to the homes of low-income seniors and veterans so their companion animals can stay with them rather than being surrendered. The program is a registered 501(c)(3) nonprofit based in the Scottsdale and Phoenix area, and it states that many seniors and veterans share their only meal of the day with their pets.",
+   "services": [
+    "pet food purchased with donations",
+    "home delivery to low-income seniors and veterans via Meals on Wheels"
+   ],
+   "eligibility": "Low-income seniors and veterans.",
+   "prices": [],
+   "booking": "Contact the organization by phone; see the website contact page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cause4pawsaz.org/home.html",
+    "https://www.maricopa.gov/6341"
    ],
    "checked": "December 2026"
   }
