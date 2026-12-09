@@ -7,7 +7,13 @@
   "Burnsville": "2026-12-09",
   "Apple Valley": "2026-12-09",
   "Bloomington": "2026-12-09",
-  "Bemidji": "2026-12-09"
+  "Bemidji": "2026-12-09",
+  "Eagan": "2026-12-09",
+  "Maple Grove": "2026-12-09",
+  "St. Paul": "2026-12-09",
+  "Blaine": "2026-12-09",
+  "Duluth": "2026-12-09",
+  "Minnetonka Mills": "2026-12-09"
  },
  "records": [
   {
@@ -391,6 +397,74 @@
    "species": "pets (dogs and cats; rabies vaccine)",
    "src": [
     "https://www.olmstedcounty.gov/government/county-news-events/county-news/2026-rabies-vaccine-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Animal Humane Society Free Pop-Up Wellness Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Minneapolis",
+   "website": "https://www.animalhumanesociety.org/resource/pop-wellness-clinics",
+   "service_area": "Residents of Hennepin, Ramsey, Dakota, Anoka and Washington counties",
+   "run_by": "nonprofit humane society",
+   "about": "Animal Humane Society periodically hosts free pop-up wellness clinics at community sites in Minneapolis and St. Paul, such as apartment buildings, community service centers and its St. Paul pet clinic. Each pet gets a veterinarian's exam to confirm baseline health and then core vaccines, with flea and tick preventatives for healthy pets while supplies last. It is a vaccine-only clinic, so medical concerns are referred to AHS Pet Clinics. Pre-registration is advised; walk-ins are first come, first served with an estimated wait of one to two hours.",
+   "services": [
+    "veterinarian exam to qualify for vaccines",
+    "core vaccinations (rabies, Bordetella, DAPP, feline PRC)",
+    "flea and tick preventatives while supplies last"
+   ],
+   "eligibility": "Residents of Hennepin, Ramsey, Dakota, Anoka or Washington County; limit two animals per household; vaccines only, no medical concerns, nail trims or microchips.",
+   "prices": [
+    {
+     "item": "pop-up clinic exam and vaccines",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pre-register online for the next clinic (registration opens the day after the previous one); walk-ins accepted until capacity.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "phone": "",
+   "street": "",
+   "zip": "",
+   "src": [
+    "https://www.animalhumanesociety.org/resource/pop-wellness-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "BluePearl Pet Hospital Arden Hills Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Arden Hills",
+   "street": "1285 Grey Fox Rd. Ste. 100",
+   "zip": "55112",
+   "phone": "763.754.5000",
+   "website": "https://bluepearlvet.com/hospital/arden-hills-mn/specialties-services/emergency-medicine/",
+   "service_area": "Twin Cities north metro",
+   "run_by": "BluePearl Pet Hospital (private emergency and specialty hospital)",
+   "about": "BluePearl Pet Hospital in Arden Hills is a private emergency and referral hospital that lists emergency care as available 24/7 at 1285 Grey Fox Rd. The site asks owners to call before arriving. Referral appointments are separate and run Monday through Friday from 9 am to 3 pm by appointment. It is listed here as a 24-hour option for after-hours pet emergencies; it is not a low-cost provider and the page read does not state prices.",
+   "services": [
+    "24/7 emergency medicine",
+    "specialty referral by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 763.754.5000 before arriving.",
+   "hours": "Emergency: 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/arden-hills-mn/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
   }
