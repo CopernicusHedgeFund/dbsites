@@ -21,7 +21,9 @@
   "Bensonhurst": "2026-12-09",
   "Liverpool": "2026-12-09",
   "Springville": "2026-12-09",
-  "Tonawanda": "2026-12-09"
+  "Tonawanda": "2026-12-09",
+  "Albany": "2026-12-09",
+  "Amherst": "2026-12-09"
  },
  "records": [
   {
@@ -1114,6 +1116,74 @@
    "src": [
     "https://www.spcaonline.com/spay-neuter",
     "https://www.spcaonline.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Erie County Department of Health Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Buffalo",
+   "street": "503 Kensington Avenue",
+   "zip": "14214",
+   "phone": "716-961-6800",
+   "website": "https://www3.erie.gov/health/rabies-vaccination-clinics-pet-health",
+   "service_area": "Erie County, New York",
+   "run_by": "Erie County Department of Health, Division of Environmental Health (government)",
+   "about": "The Erie County Department of Health holds free rabies vaccination clinics for cats, ferrets and dogs, typically in January, May and September, with details posted on its website for each upcoming clinic. Pets must be at least 3 months old and up to three pets are accepted per appointment. Owners who bring proof of an earlier rabies vaccination receive a three-year certificate; otherwise a one-year certificate is given. Residents without internet access can register by phone. Partners include the Trocaire Vet Technology Program, Niagara Frontier Veterinary Society, SPCA Serving Erie County and the Erie County Medical Reserve Corps.",
+   "services": [
+    "free rabies vaccination for cats, ferrets and dogs",
+    "one-year or three-year rabies certificate"
+   ],
+   "eligibility": "Dogs, cats and ferrets aged 3 months and older; up to three pets per appointment. Pets on a carrier or collar with a short non-retractable leash.",
+   "prices": [
+    {
+     "item": "rabies vaccination at county clinic",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online registration for the posted clinic; call (716) 961-6800 if no internet access.",
+   "hours": "Clinics typically held in January, May and September; see page for dates",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www3.erie.gov/health/rabies-vaccination-clinics-pet-health"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Animal Protective Foundation Pet Wellness Clinics",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "service_area": "Capital Region, New York; held quarterly at partner locations",
+   "website": "https://secure.qgiv.com/for/animalprotectivefoundation/event/wellnessclinics",
+   "run_by": "Animal Protective Foundation (nonprofit shelter)",
+   "about": "The Animal Protective Foundation holds quarterly pet wellness clinics at partner locations around the Capital Region for financially struggling pet owners, offering free and low-cost preventative services on a first-come, first-served basis. A veterinarian does a brief exam and recommends vaccines and preventative care. Services include rabies vaccines, DA2PP for dogs, FVRCP for cats and microchips as an add-on with a vaccine. The foundation says it is a shelter, not a full-service clinic, so the clinics cannot treat chronic medical problems. At the time of reading, registration was closed and 2027 clinics were not yet posted.",
+   "services": [
+    "rabies vaccine (1-year and 3-year)",
+    "DA2PP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "microchip add-on",
+    "brief wellness exam"
+   ],
+   "eligibility": "Intended for pets owned by low-income, homeless or financially struggling individuals.",
+   "prices": [],
+   "booking": "Register through the clinic page when a clinic is open; first-come, first-served on the day.",
+   "hours": "Quarterly; 2027 dates to be announced",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://secure.qgiv.com/for/animalprotectivefoundation/event/wellnessclinics"
    ],
    "checked": "December 2026"
   }
