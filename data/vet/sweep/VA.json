@@ -5,7 +5,8 @@
   "Virginia Beach": "2026-12-09",
   "Richmond": "2026-12-09",
   "Alexandria": "2026-12-09",
-  "Woodbridge": "2026-12-09"
+  "Woodbridge": "2026-12-09",
+  "Fairfax": "2026-12-09"
  },
  "records": [
   {
@@ -552,6 +553,105 @@
     "https://anicira.org/services/primary-and-preventive-care-manassas/",
     "https://anicira.org/financial-help-manassas/",
     "https://anicira.org/locations/anicira-manassas/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fairfax County Animal Services Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lorton",
+   "street": "8875 Lorton Rd",
+   "zip": "22079",
+   "phone": "703-324-0299",
+   "website": "https://www.fairfaxcounty.gov/animalservices/petresources/vaccine-and-microchip-clinic",
+   "service_area": "Fairfax County residents; held monthly at the Lorton shelter campus and at Fairfax Center Fire Station 40, 4621 Legato Rd, Fairfax",
+   "run_by": "county animal services (Fairfax County)",
+   "about": "Fairfax County's Pet Resource Center holds monthly walk-up clinics that give low-cost vaccinations and microchips to county residents without the cost of a full veterinary exam. Clinics run on scheduled days at the Lorton campus or Fairfax Center Fire Station 40, from 9 to 11 a.m., first come first served with no appointments. Payment is cash only. Dogs need fixed leashes and cats need carriers, and prior vaccine records are needed to get three-year vaccines.",
+   "services": [
+    "rabies vaccine",
+    "dog distemper combination vaccine",
+    "cat distemper combination vaccine",
+    "microchips",
+    "dog licenses"
+   ],
+   "eligibility": "Offered to Fairfax County residents; bring prior vaccination records for 3-year vaccines.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPPi (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog license",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up only, no pre-registration; check the county events page for the monthly schedule.",
+   "hours": "Clinic days 9am-11am",
+   "open_24h_confirmed": false,
+   "payment": "Cash only",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fairfaxcounty.gov/animalservices/petresources/vaccine-and-microchip-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fairfax County Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Fairfax",
+   "phone": "703-324-0299",
+   "website": "https://www.fairfaxcounty.gov/animalservices/spay-and-neuter-voucher-program",
+   "service_area": "Fairfax County residents; surgery at partner clinics in Manassas, Annandale, Falls Church and Lorton",
+   "run_by": "county animal services (Fairfax County)",
+   "about": "Fairfax County partners with local veterinary practices to sell income-based spay/neuter vouchers to county residents. Residents apply online or in person at the Fairfax or Lorton shelters, wait 5 to 7 business days for approval, then buy the voucher and book surgery directly with a partner clinic within 60 days. Vouchers are limited each month and the application closes when they sell out. The cost covers routine post-surgery care and, at the owner's choice, vaccines or a microchip.",
+   "services": [
+    "subsidized spay and neuter vouchers for cats and dogs",
+    "vaccines and microchip with surgery"
+   ],
+   "eligibility": "Fairfax County residents who receive services such as WIC, Medicaid, TANF, SNAP, Social Security or unemployment benefits, or whose household income is under limits such as $34,572 for 1 person, $47,608 for 2, $60,104 for 3 and $72,600 for 4 (effective May 2026).",
+   "prices": [
+    {
+     "item": "cat spay/neuter voucher",
+     "price": "$90 to $130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter voucher",
+     "price": "$180 to $210",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online or in person at the Fairfax or Lorton shelter; after approval buy by phone or in person (cash, Visa or Mastercard); redeem within 60 days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard for the voucher",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fairfaxcounty.gov/animalservices/spay-and-neuter-voucher-program"
    ],
    "checked": "December 2026"
   }
