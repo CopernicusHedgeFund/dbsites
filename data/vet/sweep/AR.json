@@ -1,0 +1,115 @@
+{
+ "state": "AR",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "AR",
+   "name": "Spay Arkansas",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Springdale",
+   "street": "1909 W. Huntsville Ave",
+   "zip": "72762",
+   "phone": "(479) 756-1100",
+   "website": "https://www.spayarkansas.org/",
+   "service_area": "Northwest Arkansas; serves pet owners in need",
+   "run_by": "501(c)(3) nonprofit charity",
+   "about": "Spay Arkansas is a nonprofit clinic in Springdale, founded in 2007 and open as a clinic since 2011, that reports more than 85,000 surgeries. It offers affordable spay and neuter surgery by appointment, a monthly Saturday vaccine and microchip clinic, and donor-funded subsidy funds for veterans, bully breeds, stray cats and Chihuahuas. It does not provide full-service veterinary care.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay and neuter with ear tip, no appointment needed",
+    "monthly vaccine clinic (rabies, DHPPL, kennel cough, feline RCCP)",
+    "microchips",
+    "heartworm and FeLV/FIV tests at surgery",
+    "flea and tick preventatives",
+    "subsidy funds (veterans, bully breeds, stray cats, Chihuahuas)"
+   ],
+   "eligibility": "Surgery appointments are for pet owners in need. No income restrictions for feral cat services. Cats must weigh at least 3 lbs and dogs must be at least 4 months old; no surgery on pets older than 7 years. All adult pets must be spayed or neutered to use the vaccine clinic. Pets must pass a physical exam before surgery.",
+   "prices": [
+    {
+     "item": "friendly cat spay or neuter",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$65, plus $1 per pound over 40 lbs",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterans fund: cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterans fund: dog",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bully breed dog spay or neuter (Payton's Bully Fund)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year (dogs and cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPPL vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine kennel cough vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline RCCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with free lifetime registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat snap test (heartworm, FeLV, FIV)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine 4DX heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter by appointment only (trapped feral cats need none). Vaccine clinic appointments are booked online and usually open about 10 days before each monthly Saturday clinic; a non-refundable deposit is applied to services.",
+   "hours": "Surgery most Tuesdays, Wednesdays and Thursdays 7:30am-4:30pm; vaccine clinic once monthly on a Saturday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spayarkansas.org/",
+    "https://www.spayarkansas.org/spayandneuter",
+    "https://www.spayarkansas.org/vaccineclinic",
+    "https://www.spayarkansas.org/programs",
+    "https://www.spayarkansas.org/about-us"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
