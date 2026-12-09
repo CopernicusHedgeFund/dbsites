@@ -1,0 +1,83 @@
+{
+ "state": "WY",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "WY",
+   "name": "Cheyenne Animal Shelter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "euthanasia"
+   ],
+   "city": "Cheyenne",
+   "street": "800 Southwest Dr.",
+   "zip": "82007",
+   "phone": "(307) 632-6655",
+   "website": "https://www.cheyenneanimalshelter.org/",
+   "service_area": "Cheyenne and Laramie County; public clinics open to pet owners",
+   "run_by": "nonprofit animal shelter",
+   "about": "Cheyenne Animal Shelter runs community programs alongside adoptions: public low-cost spay and neuter days and vaccine clinics (795 pets served in 2024), a free pet food pantry with no application, a community cat program for trapped outdoor cats, free temporary boarding during crises, and low-cost end-of-life care and cremation. Spay days and vaccine clinics are each held once or twice a month with limited online registration.",
+   "services": [
+    "low-cost spay and neuter days",
+    "vaccine clinics",
+    "microchips",
+    "free pet food pantry (dry cat and dog kibble)",
+    "community cat spay/neuter, vaccines and testing",
+    "free temporary boarding (Crisis Care and Safety Net)",
+    "euthanasia and cremation"
+   ],
+   "eligibility": "Food pantry: anyone in need, no application or eligibility requirements. Community Cat Program: trapped outdoor community cats only, not indoor or pet cats; the caller must trap the cat. Safety Net boarding requires enrollment with COMEA or Community Action of Laramie County.",
+   "prices": [
+    {
+     "item": "public spay/neuter days and vaccine clinics, range depending on species, services and sponsorships",
+     "price": "$0-200+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter with rabies and FVRCP vaccines",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat FIV/FeLV test (optional)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (community cat program, optional)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drop-off appointment euthanasia",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-present appointment euthanasia",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay days need online registration, open 5-14 days ahead; vaccine clinics take online registration and walk-ins. Pantry: visit during business hours. Owner-present euthanasia by appointment by phone.",
+   "hours": "Mon, Tue, Thu-Sun 8am-6pm; Wed 4pm-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cheyenneanimalshelter.org/communityservices",
+    "https://www.cheyenneanimalshelter.org/veterinary-services",
+    "https://www.cheyenneanimalshelter.org/pet-food-pantry",
+    "https://www.cheyenneanimalshelter.org/community-cat-program",
+    "https://www.cheyenneanimalshelter.org/end-of-life-care",
+    "https://www.cheyenneanimalshelter.org/crisis-care-program"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
