@@ -13,7 +13,8 @@
   "Holladay": "2026-12-09",
   "Orem": "2026-12-09",
   "Provo": "2026-12-09",
-  "Sandy": "2026-12-09"
+  "Sandy": "2026-12-09",
+  "West Jordan": "2026-12-09"
  },
  "records": [
   {
@@ -208,6 +209,38 @@
    "src": [
     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
     "https://saltlakecounty.gov/animal-services/programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "West Jordan Animal Services Trap, Neuter and Release Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "West Jordan",
+   "street": "5982 W New Bingham Hwy",
+   "zip": "84084",
+   "phone": "801-282-3951",
+   "website": "https://westjordan.utah.gov/animalservices",
+   "service_area": "City of West Jordan",
+   "run_by": "city animal services",
+   "about": "West Jordan Animal Services runs a Trap, Neuter and Release program for feral and community cats in the city. Residents who want to take part pick up a humane cat trap at the West Jordan Animal Shelter and set it on their own property. A captured cat can be brought to the shelter by the resident or collected by an animal services officer, who impounds the cat and leaves the trap at the site. The cats are spayed or neutered, vaccinated and released where they were trapped. The shelter says it has no veterinarian on staff and does not offer spay, neuter or vaccines for owned pets.",
+   "services": [
+    "humane cat trap pickup for residents",
+    "spay or neuter of trapped feral cats",
+    "vaccination of trapped feral cats",
+    "return of cats to the original location"
+   ],
+   "eligibility": "West Jordan residents trapping feral or community cats; owned pets are not served.",
+   "prices": [],
+   "booking": "Pick up a trap at the shelter during business hours; bring the trapped cat to the shelter or have an animal services officer collect it.",
+   "hours": "Mon-Fri 10 a.m.-6 p.m., closed state and federal holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral and community cats",
+   "src": [
+    "https://westjordan.utah.gov/animalservices"
    ],
    "checked": "December 2026"
   }
