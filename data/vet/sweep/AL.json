@@ -7,7 +7,13 @@
   "Huntsville": "2026-12-09",
   "Hoover": "2026-12-09",
   "Mobile": "2026-12-09",
-  "Athens": "2026-12-09"
+  "Athens": "2026-12-09",
+  "Birmingham": "2026-12-09",
+  "Northport": "2026-12-09",
+  "Opelika": "2026-12-09",
+  "Tuscaloosa": "2026-12-09",
+  "Anniston": "2026-12-09",
+  "Gadsden": "2026-12-09"
  },
  "records": [
   {
@@ -248,6 +254,47 @@
    "species": "dogs and cats",
    "src": [
     "https://www.huntsvilleal.gov/environment/animal-services/pet-services/spay-and-neuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Greater Birmingham Humane Society Free Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Birmingham",
+   "street": "300 Snow Drive",
+   "zip": "35209",
+   "phone": "205-942-1211",
+   "website": "https://gbhs.org/",
+   "service_area": "Greater Birmingham area; clinics rotate among community locations",
+   "run_by": "501(c)(3) humane society",
+   "about": "The humane society holds recurring Pet Wellness Clinics where owners can get free vaccines for dogs and cats at changing community sites. Past events were drive-through, with a four-animal limit per vehicle, dogs on leashes and cats in carriers, and limited supplies of vaccines. Dogs get rabies, DA2PPV and Bordetella; cats get rabies and FVRCP. The next listed clinic is Saturday, December 19, 2026, 10:00 AM to 2:00 PM at Lakeside Park, with no appointment needed and service first come, first served. Owners who cannot attend are pointed to its pet resources page or a pet pantry email address.",
+   "services": [
+    "free rabies vaccine for dogs and cats",
+    "free DA2PPV and Bordetella vaccines for dogs",
+    "free FVRCP vaccine for cats",
+    "drive-through wellness clinics"
+   ],
+   "eligibility": "No income requirement stated. Past clinics limited vaccines to the first 100 dogs and 25 cats; per vehicle limit of four animals; dogs on a leash and cats in a carrier.",
+   "prices": [
+    {
+     "item": "vaccines at the clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment necessary for the Dec 19, 2026 clinic; first come, first served. Pet resources: gbhs.org/PetResources or PetPantry@gbhs.org.",
+   "hours": "Next clinic: Sat, Dec 19, 2026, 10:00 AM-2:00 PM at Lakeside Park; adoption center Tue-Sat 1pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.gbhs.org/events",
+    "https://gbhs.org/events/2025/12/2/december-free-vaccine-clinic",
+    "https://www.gbhs.org/resources"
    ],
    "checked": "December 2026"
   }
