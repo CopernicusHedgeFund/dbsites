@@ -202,6 +202,47 @@
     "https://www.calhouncounty.org/animal/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "City of Huntsville Fixin' Alabama Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Huntsville",
+   "street": "4950 Triana Blvd SW",
+   "zip": "35805",
+   "phone": "256-883-3782",
+   "website": "https://www.huntsvilleal.gov/environment/animal-services/pet-services/spay-and-neuter-assistance/",
+   "service_area": "City of Huntsville",
+   "run_by": "City of Huntsville Animal Services",
+   "about": "Huntsville Animal Services runs the Fixin' Alabama spay/neuter program, which lets pet owners on state or federal assistance or with low income get surgery for $5. Owners contact a participating vet office, say they qualify and show proof, and the office sets the appointment. Participating offices on the page include Apollo Animal Hospital (dogs under 50 pounds), Huntsville Animal Clinic and North Alabama Spay Neuter Clinic, which requires a $20 copay. The earlier Fix 'Em For Free program for 35805 residents is closed.",
+   "services": [
+    "$5 spay/neuter through participating veterinary offices",
+    "pointer to Spay/Neuter Action Project (SNAP) assistance"
+   ],
+   "eligibility": "Pet owners on state or federal subsidized assistance or low income, for example Medicaid, Disability, EBT, WIC, or tax documents showing adjusted gross income of $35,000 or less. Proof is required. Apollo Animal Hospital: dogs must be under 50 pounds.",
+   "prices": [
+    {
+     "item": "Fixin' Alabama spay/neuter",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "North Alabama Spay Neuter Clinic copay",
+     "price": "$20 (Huntsville Animal Services clients get a $15 credit on day of surgery)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call a participating vet office directly (Apollo Animal Hospital 256-881-4862, Huntsville Animal Clinic 256-534-5581, North Alabama Spay Neuter Clinic 256-489-0418), say you qualify and have proof.",
+   "hours": "Shelter: Mon, Wed, Thu, Fri 9 a.m.-5 p.m.; Tue 9 a.m.-6 p.m.; Sat 9 a.m.-3 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.huntsvilleal.gov/environment/animal-services/pet-services/spay-and-neuter-assistance/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
