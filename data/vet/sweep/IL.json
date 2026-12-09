@@ -20,7 +20,13 @@
   "Loves Park": "2026-12-09",
   "Morton": "2026-12-09",
   "North Aurora": "2026-12-09",
-  "Oak Park": "2026-12-09"
+  "Oak Park": "2026-12-09",
+  "Palatine": "2026-12-09",
+  "Quincy": "2026-12-09",
+  "Savoy": "2026-12-09",
+  "Schaumburg": "2026-12-09",
+  "Algonquin": "2026-12-09",
+  "Belleville": "2026-12-09"
  },
  "records": [
   {
@@ -802,6 +808,107 @@
    "species": "",
    "src": [
     "https://animalcontrol.aurora.il.us/Services/Affordable-Care"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Quincy Humane Society Spay/Neuter and Vaccination Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Quincy",
+   "street": "1705 N. 36th St.",
+   "zip": "62305",
+   "phone": "(217) 223-8786",
+   "website": "https://www.quincyhumanesociety.org/programs-services/spay-neuter-clinic/",
+   "service_area": "Quincy and Adams County, Illinois; open to the general public",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Quincy Humane Society runs a high-volume spay and neuter clinic on the Humane Alliance model, with all services provided by a licensed veterinarian, and is a member of the National Spay/Neuter Response Team. It also holds a low-cost vaccination clinic once a month that is open to the general public, whether or not the pet was adopted there. Both services need an appointment by phone; walk-ins are not accepted. Surgery pets are dropped off at 7:00 am and picked up the next morning at 6:30 am, and late pickup carries a boarding fee. Cash and major credit cards are accepted, but not checks.",
+   "services": [
+    "dog and cat spay/neuter",
+    "TNR cat spay/neuter",
+    "monthly vaccination clinic with exam",
+    "rabies, DHPP and FVRCP vaccines",
+    "heartworm and FeLV/FIV testing",
+    "bordetella vaccine",
+    "microchipping"
+   ],
+   "eligibility": "Open to the public; appointment required. Vaccine clinic prices shown are for altered animals only; unaltered animals pay a higher annual exam and vaccine price. Surgery fees do not include vaccines, and proof of rabies vaccination is needed at surgery.",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR cats",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies + DHPPC + exam (altered)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies + FVRCP + exam (altered)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual exam and vaccinations, unaltered animal (plus rabies tag fee)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 217-223-8786 for an appointment; no walk-ins. Surgery drop-off 7:00 am, pickup next morning 6:30 am; cats in hard-cover carriers (rental with $20 cash deposit), dogs on leash.",
+   "hours": "Shelter Mon-Sat 12:00-5:00, closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Discover, American Express, Visa and Mastercard; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.quincyhumanesociety.org/programs-services/spay-neuter-clinic/",
+    "https://www.quincyhumanesociety.org/programs-services/vaccination-clinic/",
+    "https://www.quincyhumanesociety.org"
    ],
    "checked": "December 2026"
   }
