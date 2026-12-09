@@ -1,0 +1,172 @@
+{
+ "state": "CT",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "CT",
+   "name": "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Hartford",
+   "street": "450 Columbus Blvd., Suite 702",
+   "zip": "06103",
+   "phone": "860-713-2500",
+   "website": "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+   "service_area": "Statewide, Connecticut residents only",
+   "run_by": "state government (Connecticut Department of Agriculture)",
+   "about": "The Animal Population Control Program is Connecticut's state-run voucher program for dog and cat sterilization and vaccination. Its Low-Income Program gives electronic vouchers, valid 60 days, to Connecticut residents who receive qualifying state benefits; applications were closed for fiscal year 2026 and the department announced the program will reopen in January 2027. A separate Municipal Pound Pet Program gives a spay/neuter/vaccine voucher to people who adopt from a municipal pound for a $45 fee, and a Feral Cat Grant Program helps nonprofit rescues. Vouchers can be used only at participating veterinary practices.",
+   "services": [
+    "low-income spay/neuter and vaccination vouchers",
+    "municipal pound adoption voucher",
+    "feral cat grant program for nonprofit rescues"
+   ],
+   "eligibility": "Low-Income Program: Connecticut residents receiving SNAP, Husky A/C/D (Medicaid), SAGA, TFA or State Supplement at time of application. Municipal Pound Pet Program: residents adopting a dog or cat from a municipal pound. Vouchers redeemable at participating veterinary practices only; owner pays any difference.",
+   "prices": [
+    {
+     "item": "low-income voucher, female dog sterilization benefit",
+     "price": "$200",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "low-income voucher, male dog sterilization benefit",
+     "price": "$180",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "low-income voucher, female cat sterilization benefit",
+     "price": "$120",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "low-income voucher, male cat sterilization benefit",
+     "price": "$80",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "municipal pound pet voucher fee paid at adoption",
+     "price": "$45.00",
+     "as_shown": "July 2026"
+    }
+   ],
+   "booking": "Register an account at apcp.ct.gov; low-income applications reopen January 2027 (announcement one week before); then book with a participating veterinarian within the 60-day voucher period.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+    "https://portal.ct.gov/doag/agency-press-release-results-page/2026/november/apcp-low-income-program-to-open-january-2027",
+    "https://portal.ct.gov/DOAG/Regulatory/Regulatory/Animal-Population-Control-Program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut Humane Society Veterinary Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Newington",
+   "street": "701 Russell Road",
+   "zip": "06111",
+   "phone": "860-594-4500",
+   "website": "https://cthumane.org/veterinary-care/clinic-basics/",
+   "service_area": "Connecticut; clinics in Newington (Fox Memorial Clinic) and Wilton",
+   "run_by": "nonprofit humane society (Connecticut Humane Society)",
+   "about": "The Connecticut Humane Society offers reduced-fee veterinary care to the public at its Fox Memorial Clinic in Newington and a second clinic at 863 Danbury Road in Wilton. Donor support lets it charge typically 20 to 30 percent less than many local clinics, according to its site. Services include wellness exams, vaccinations, parasite prevention, diagnostics, microchips, radiology, lab work, limited surgery and end-of-life care. All visits are by appointment only, availability is described as extremely limited, and spay/neuter is currently limited to existing clients. The clinics do not handle emergencies, boarding or grooming.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "parasite control",
+    "microchipping",
+    "X-rays and lab tests",
+    "limited surgery",
+    "compassionate euthanasia"
+   ],
+   "eligibility": "Spay/neuter surgeries currently available on a limited basis to existing clients only.",
+   "prices": [],
+   "booking": "Appointment only, no walk-ins; the clinic calls to confirm and unconfirmed appointments may be canceled with deposit forfeited. Newington 860-594-4500; Wilton 800-452-0114.",
+   "hours": "Newington Mon-Fri by appointment 9am-3:30pm (closed 1-2pm); Wilton Tue-Sat by appointment 9am-4pm (closed 12-1pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://cthumane.org/veterinary-care/clinic-basics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Nutmeg Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Stratford",
+   "street": "626 Surf Avenue",
+   "zip": "06615",
+   "phone": "",
+   "website": "https://www.nutmegclinic.org/",
+   "service_area": "Connecticut and beyond; began in Fairfield County",
+   "run_by": "nonprofit 501(c)(3) spay/neuter clinic",
+   "about": "Nutmeg Spay/Neuter Clinic in Stratford is a nonprofit that offers reduced-cost spay and neuter surgery and wellness care for cats and dogs throughout Connecticut and beyond. It grew from an all-volunteer feral cat group founded in 2006 and has operated a permanent weekday clinic since 2012, reporting over 55,000 surgeries. Surgery is at reduced rates for all clients, with discounted bundled wellness packages, and the clinic supports rescue groups, feral colony caregivers and a Pets for Life program serving underserved households. Appointments are booked online.",
+   "services": [
+    "reduced-cost cat and dog spay/neuter",
+    "wellness care and bundled packages",
+    "feral cat spay/neuter",
+    "Pets for Life program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book an appointment online through the clinic's site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nutmegclinic.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "TEAM Mobile Feline Spay/Neuter Clinic",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Westbrook",
+   "street": "",
+   "zip": "06498",
+   "phone": "860-399-5569",
+   "website": "https://everyanimalmatters.org/",
+   "service_area": "Communities throughout Connecticut",
+   "run_by": "nonprofit (TEAM, Tait's Every Animal Matters)",
+   "about": "TEAM runs what it describes as Connecticut's first and only mobile spay/neuter and vaccination clinic for cats, travelling to communities around the state. Any Connecticut cat, domestic or feral, is welcome, and its veterinarians report sterilizing and vaccinating more than 225,000 cats since 1997. The group's single aim is to make cat sterilization affordable and accessible to reduce feline overpopulation. Call 860-399-5569 or 1-888-FOR-TEAM to get the schedule and book, or write to the Westbrook post office box listed on its site.",
+   "services": [
+    "cat spay and neuter",
+    "cat vaccinations",
+    "feral cat and TNR surgery"
+   ],
+   "eligibility": "Cats only; any Connecticut cat welcome.",
+   "prices": [],
+   "booking": "Call 860-399-5569 or 1-888-367-8326 for the schedule and information.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://everyanimalmatters.org/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
