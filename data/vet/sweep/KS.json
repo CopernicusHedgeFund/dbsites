@@ -1,7 +1,14 @@
 {
  "state": "KS",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Wichita": "2026-12-09",
+  "Overland Park": "2026-12-09",
+  "Topeka": "2026-12-09",
+  "Olathe": "2026-12-09",
+  "Lenexa": "2026-12-09",
+  "Manhattan": "2026-12-09"
+ },
  "records": [
   {
    "state": "KS",
@@ -107,6 +114,274 @@
    "src": [
     "https://www.hhhstopeka.org/spay-neuter/",
     "https://www.hhhstopeka.org/education/microchipping/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas Humane Society Community Pet Health Clinic and Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Wichita",
+   "street": "3313 N Hillside",
+   "zip": "67219",
+   "phone": "(316) 524-9196",
+   "website": "https://kshumane.org/services/community-clinic/",
+   "service_area": "Wichita area; the site does not state a county limit",
+   "run_by": "nonprofit humane society",
+   "about": "Wichita's Kansas Humane Society runs two reduced-cost programs for families who may struggle to pay for care elsewhere. A community pet health clinic gives dogs and cats preventive care by appointment (exams, vaccines, microchips, heartworm and fecal tests, deworming, monthly preventives). It does not treat sick or injured pets. A separate spay/neuter program, funded in part by a foundation grant, serves low-income families with set surgery fees and same-day pickup.",
+   "services": [
+    "preventive care exams",
+    "vaccine booster exams",
+    "dog and cat vaccines",
+    "rabies vaccine",
+    "microchips",
+    "heartworm testing",
+    "fecal testing",
+    "deworming",
+    "flea, tick and heartworm preventives",
+    "spay and neuter for dogs and cats",
+    "feral cat spay and neuter"
+   ],
+   "eligibility": "Clinic is for families who may face financial barriers to veterinary care elsewhere; EBT cardholders can get reduced vaccine pricing with EBT card and matching ID. Spay/neuter is for low-income families (income qualification does not apply to feral cats). Clinic sees dogs and cats only, and no sick or injured pets.",
+   "prices": [
+    {
+     "item": "preventative care exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccination booster exam",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DA2PP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic exams by appointment only, booked online (a $30 or $15 non-refundable deposit counts toward the bill); spay/neuter booked online, check-in 7:30am with same-afternoon pickup 4:00-4:30pm.",
+   "hours": "Clinic Mon-Fri 12:00pm-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Clinic accepts debit or credit card only (no cash or check).",
+   "species": "dogs and cats",
+   "src": [
+    "https://kshumane.org/services/community-clinic/",
+    "https://kshumane.org/spay-and-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas Humane Society Free Microchip and Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Wichita",
+   "phone": "(316) 524-9196",
+   "website": "https://kshumane.org/event/free-microchip-vaccine-clinic-4/",
+   "service_area": "Wichita; held at a Wichita high school",
+   "run_by": "nonprofit humane society",
+   "about": "The Kansas Humane Society has held free walk-up vaccine and microchip clinics for dogs and cats in Wichita, with vaccines donated by Petco Love. The latest posted event, on May 9, covered DHPP and bordetella for dogs, FVRCP for cats, rabies shots and microchips, first come first served for the first 200 animals. No registration was needed. Check the society's calendar for the next date.",
+   "services": [
+    "free dog DHPP and bordetella vaccines",
+    "free cat FVRCP vaccine",
+    "free rabies shots",
+    "free microchips"
+   ],
+   "eligibility": "Open to anyone; kittens at least 6 weeks old and puppies at least 2 months old; dogs leashed, cats in carriers, one handler per pet.",
+   "prices": [
+    {
+     "item": "vaccines and microchips at the May 9 clinic",
+     "price": "Free",
+     "as_shown": "May event page, read December 2026"
+    }
+   ],
+   "booking": "Walk-up, no registration; first come first served.",
+   "hours": "May 9 event: 10am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://kshumane.org/event/free-microchip-vaccine-clinic-4/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Great Plains SPCA Low Cost Public Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Merriam",
+   "street": "5428 Antioch Dr",
+   "zip": "66202",
+   "phone": "(913) 808-3347",
+   "website": "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+   "service_area": "Kansas City metro, including Overland Park, Olathe and Lenexa",
+   "run_by": "nonprofit SPCA",
+   "about": "Great Plains SPCA in Merriam offers low-cost spay and neuter surgery for friendly indoor pets of the public (feral cats go through its separate TNR page). Owners reserve online with a $20 non-refundable fee, pay the surgery price at pickup, and may add vaccines. Packages include a one-year rabies vaccine for pets over 3 months and a microchip. Pets go home the same day. The program serves about 7,000 pets a year in the metro.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine included",
+    "microchip included",
+    "add-on DA2PP, bordetella and FVRCP vaccines",
+    "microchipping through intake"
+   ],
+   "eligibility": "Friendly indoor pets; pets over 2.5 lbs and at least 2 months old. No income test stated.",
+   "prices": [
+    {
+     "item": "reservation fee (not applied to surgery)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small dog under 25 lbs",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medium dog 25-49 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog over 50 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "X-large dog over 100 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "add-on vaccine DA2PP, FVRCP or bordetella",
+     "price": "$12 plus tax",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve online when appointment releases open (the page said the next release was Nov 23 at 7am); staff then confirm the date. Surgery Monday to Friday; pickup 4:00-5:00pm same day.",
+   "hours": "Admissions Sun-Mon 9am-6pm, Tue-Sat 8am-7pm",
+   "open_24h_confirmed": false,
+   "payment": "Full payment due at pickup.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "BluePearl Pet Hospital Overland Park",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Overland Park",
+   "street": "11950 W 110th St",
+   "zip": "66210",
+   "phone": "913.642.9563",
+   "website": "https://bluepearlvet.com/hospital/overland-park-ks/specialties-services/emergency-medicine/",
+   "service_area": "Kansas City metro",
+   "run_by": "private specialty and emergency hospital group",
+   "about": "BluePearl's Overland Park hospital lists emergency care as available 24/7, with specialty services seen by appointment. Its emergency team handles trauma and injuries, bleeding, bloat, collapse, difficulty breathing, ingestion of poisons or objects, seizures, straining to urinate, and vomiting or diarrhea. The hospital site links to a CareCredit payment option. It is a full-price referral and emergency hospital, listed here only so owners know where overnight emergency care is open in the Kansas City area.",
+   "services": [
+    "24/7 emergency care",
+    "trauma and injury",
+    "poisoning and ingestion",
+    "seizures",
+    "breathing difficulty",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or use the online intake form.",
+   "hours": "Emergency 24/7",
+   "open_24h_confirmed": true,
+   "payment": "Pay with CareCredit link on the site.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/overland-park-ks/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
   }
