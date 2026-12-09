@@ -23,7 +23,13 @@
   "Springville": "2026-12-09",
   "Tonawanda": "2026-12-09",
   "Albany": "2026-12-09",
-  "Amherst": "2026-12-09"
+  "Amherst": "2026-12-09",
+  "Bloomfield": "2026-12-09",
+  "Victor": "2026-12-09",
+  "White Plains": "2026-12-09",
+  "Ballston Spa": "2026-12-09",
+  "Binghamton": "2026-12-09",
+  "Bronx": "2026-12-09"
  },
  "records": [
   {
@@ -1184,6 +1190,149 @@
    "species": "dogs and cats",
    "src": [
     "https://secure.qgiv.com/for/animalprotectivefoundation/event/wellnessclinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "SPCA Westchester Cody's Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Briarcliff Manor",
+   "street": "590 North State Road",
+   "zip": "10510",
+   "phone": "(914) 941-2896",
+   "website": "https://spcawestchester.org/programs-and-services/low-cost-clinic",
+   "service_area": "Westchester County, including White Plains",
+   "run_by": "nonprofit SPCA (humane society)",
+   "about": "Cody's Clinic is the low-cost clinic run by SPCA Westchester at its Briarcliff Manor shelter. It provides affordable spay and neuter surgery for dogs and cats, plus exams, vaccinations, disease testing, blood work and preventatives. Every service is by appointment only and the clinic does not treat sick or injured animals. Owners who receive government assistance may qualify for the shelter's separate Community Care Program. The clinic also spays and neuters feral cats for municipalities and cat rescues through its trap-neuter-vaccinate-return program, which is not offered to the public.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "examinations",
+    "vaccinations",
+    "disease testing",
+    "blood work",
+    "parasite preventatives"
+   ],
+   "eligibility": "Open by appointment to dog and cat owners; people who receive a form of government assistance may qualify for the SPCA's Community Care Program. Sick or injured animals are not treated.",
+   "prices": [
+    {
+     "item": "deposit for any spay or neuter appointment",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only: book spay/neuter and wellness visits through the online link on the clinic page, or call (914) 941-2896 ext. 110 or email the clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcawestchester.org/programs-and-services/low-cost-clinic",
+    "https://spca914.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Saratoga County Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Ballston Spa",
+   "street": "556 Middle Line Road",
+   "zip": "12020",
+   "phone": "(518) 885-4113",
+   "website": "https://saratogacountyanimalshelter.com/rabies-clinics/",
+   "service_area": "Saratoga County residents",
+   "run_by": "Saratoga County (via the county animal shelter's website)",
+   "about": "Saratoga County offers free rabies vaccines for dogs, cats and ferrets several times a year to county residents. The clinics are held at the 4-H Training Center on Middle Line Road in Ballston Spa, not at the animal shelter. Appointments are required, and registration opens three weeks before each clinic on the county website. The shelter itself is at 6010 County Farm Road in Ballston Spa and is open Monday through Saturday, 10am to 4pm, and closed Sundays and holidays; its resources page also lists low-cost spay and neuter organizations.",
+   "services": [
+    "free rabies vaccine for dogs",
+    "free rabies vaccine for cats",
+    "free rabies vaccine for ferrets"
+   ],
+   "eligibility": "Saratoga County residents.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; registration opens 3 weeks before each clinic at the county's rabies page (SaratogaCountyNY.Gov/Rabies).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://saratogacountyanimalshelter.com/rabies-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Ontario County Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Canandaigua",
+   "website": "https://www.lollypop.org/resources/vaccination-clinics/",
+   "service_area": "Ontario County, including Victor and Bloomfield; residents of a county may attend any of that county's clinics",
+   "run_by": "county health department (clinic list published by Lollypop Farm)",
+   "about": "Lollypop Farm's vaccination page explains that the county Department of Health hosts free rabies vaccination clinics for dogs, cats and domestic ferrets, which New York law requires. Residents may attend any clinic in their county, not only the one in their own town. The 2026 Ontario County list shows clinics at Ontario County Public Works on April 25, June 6, September 12, October 24 and December 5. Vaccination records should be shared with your own veterinarian.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats",
+    "free rabies vaccination for domestic ferrets"
+   ],
+   "eligibility": "County residents; any clinic in your county may be attended.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "See the 2026 calendar linked on the Lollypop Farm vaccination page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www.lollypop.org/resources/vaccination-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ACC Community Pets Pet Food Pantry (Bronx Resource Center)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bronx",
+   "website": "https://animalalliancenyc.org/need-help/food",
+   "service_area": "New York City residents",
+   "run_by": "Animal Care Centers of NYC",
+   "about": "Animal Care Centers of NYC runs a pet food pantry through its Community Pets Program at its Bronx Resource Center. The Mayor's Alliance for NYC's Animals directs owners who need food and supplies for their pets to contact ACC for the pantry's location, hours and other details. The same page also links a map of pet food pantries across the five boroughs. Some New York City food pantries also stock pet food, and Food Bank For New York City sometimes has pet food available at its pantries depending on donations, according to the same page.",
+   "services": [
+    "pet food pantry",
+    "link to a map of community pet food pantries in all five boroughs"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email CommunityPets@NYCACC.org for location, hours and details.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://animalalliancenyc.org/need-help/food"
    ],
    "checked": "December 2026"
   }
