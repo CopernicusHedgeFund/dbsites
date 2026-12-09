@@ -4,7 +4,9 @@
  "cities": {
   "Wilmington": "2026-12-09",
   "Newark": "2026-12-09",
-  "Hockessin": "2026-12-09"
+  "Hockessin": "2026-12-09",
+  "Middletown": "2026-12-09",
+  "Dover": "2026-12-09"
  },
  "records": [
   {
@@ -218,6 +220,47 @@
    "src": [
     "https://faithfulfriends.us/veterinary-care/",
     "https://faithfulfriends.us/faithful-friends-food-delivery/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "First State Animal Center and SPCA Veterinary & Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Camden",
+   "street": "32 Shelter Cir",
+   "zip": "19934",
+   "phone": "(302) 990-3170",
+   "website": "https://fsac-spca.org/veterinary-clinic/",
+   "service_area": "Kent County, Delaware (Camden and Harrington clinics)",
+   "run_by": "nonprofit animal shelter and SPCA",
+   "about": "First State Animal Center and SPCA operates a non-profit veterinary and wellness clinic with locations in Camden and Harrington. Its site says non-profit status lets it offer lower-cost services without cutting quality of care. Services listed include exams for healthy and sick pets, spay and neuter, microchips, vaccinations, dental cleanings, blood work, X-rays, surgery, anal glands, cremation and an in-house pharmacy. Most major forms of payment are accepted, including CareCredit. In September 2026 the town of Camden also hosted a limited free rabies vaccine clinic with the shelter.",
+   "services": [
+    "healthy and sick exams",
+    "spay and neuter",
+    "microchips",
+    "vaccinations",
+    "dental cleaning",
+    "blood work and X-rays",
+    "in-house pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email wellness@fsac-spca.org or call (302) 990-3170.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Most major forms of payment accepted, including CareCredit.",
+   "species": "",
+   "src": [
+    "https://fsac-spca.org/veterinary-clinic/",
+    "https://www.fsac-spca.org/",
+    "https://camden.delaware.gov/events/free-rabies-vaccine-clinic/"
    ],
    "checked": "December 2026"
   }
