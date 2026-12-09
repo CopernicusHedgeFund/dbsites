@@ -1,0 +1,70 @@
+{
+ "state": "TN",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "TN",
+   "name": "Tennessee Department of Agriculture Animal Friendly Spay and Neuter Grants",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Nashville",
+   "phone": "615-837-5120",
+   "website": "https://www.tn.gov/agriculture/animals/veterinary-resources/spay---neuter-resources.html",
+   "service_area": "Statewide, with priority for distressed counties",
+   "run_by": "state government (Tennessee Department of Agriculture, Animal Health Division)",
+   "about": "The state agriculture department pays for low-cost spay and neuter work across Tennessee through its Animal Friendly grants. The money comes from sales of the Animal Friendly - Spay and Neuter Saves Lives specialty license plate, with each $35 plate adding to the fund. Municipal shelters and nonprofit groups that offer low-cost spay and neuter can apply, and awards favor groups with more animals treated and wider reach, with priority for distressed counties. Grant money may only pay for spay and neuter surgeries done by licensed Tennessee veterinarians. Pet owners do not apply to the state directly; they use a funded shelter or nonprofit program.",
+   "services": [
+    "grants to shelters and nonprofits for low-cost spay and neuter",
+    "specialty license plate fundraising for spay and neuter"
+   ],
+   "eligibility": "Grants go to municipal shelters and nonprofit groups providing low-cost spay and neuter; owners are served through those groups.",
+   "prices": [
+    {
+     "item": "Animal Friendly license plate",
+     "price": "$35",
+     "as_shown": "April 2025"
+    }
+   ],
+   "booking": "Organizations apply through the state agriculture department; questions to animal.friendlygrants@tn.gov or 615-837-5120.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.tn.gov/agriculture/news/2025/4/23/tennessee-animal-shelters-encouraged-to-apply-for-grants.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Nashville Humane Association Darcy Lashinsky Memorial Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Nashville",
+   "street": "213 Oceola Avenue",
+   "zip": "37209",
+   "website": "https://nashvillehumane.org/",
+   "service_area": "Davidson County residents",
+   "run_by": "nonprofit humane association",
+   "about": "Nashville Humane runs a drive-thru pet food bank every Wednesday at its shelter, paid for by donations. Households can use it every other week, up to twice a month, and receive supplemental food for as many as five pets, not a long-term supply. The brands and types on hand vary with donations, and the program cannot fill requests outside its Wednesday window or deliver food. Residents who need delivery are pointed to Metro Animal Care and Control. The shelter also lists other pet food banks across Middle Tennessee.",
+   "services": [
+    "drive-thru pet food distribution",
+    "referrals to other Middle Tennessee pet food banks"
+   ],
+   "eligibility": "Davidson County residents 18 or older, maximum of five pets per household, twice per month.",
+   "prices": [],
+   "booking": "No appointment stated; drive through at the shelter Wednesdays 12:00-2:00 PM.",
+   "hours": "Wednesday 12:00-2:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pet food for dogs and cats",
+   "src": [
+    "https://nashvillehumane.org/?p=44"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
