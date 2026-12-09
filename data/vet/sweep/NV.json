@@ -1,7 +1,9 @@
 {
  "state": "NV",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Las Vegas": "2026-12-09"
+ },
  "records": [
   {
    "state": "NV",
@@ -81,6 +83,9 @@
     "pet_food"
    ],
    "city": "Las Vegas",
+   "street": "655 North Mojave Rd",
+   "zip": "89101",
+   "phone": "702.955.5932",
    "website": "https://animalfoundation.com/get-pet-help/pet-food-pantry",
    "service_area": "Las Vegas area",
    "run_by": "nonprofit animal shelter",
@@ -99,6 +104,72 @@
    "species": "dogs and cats",
    "src": [
     "https://animalfoundation.com/get-pet-help/pet-food-pantry",
+    "https://animalfoundation.com/pet-care-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "The Animal Foundation Low-Cost Vet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Las Vegas",
+   "street": "655 North Mojave Rd",
+   "zip": "89101",
+   "phone": "702.955.5932",
+   "website": "https://animalfoundation.com/low-cost-vet-clinic/",
+   "service_area": "Las Vegas and surrounding areas",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Foundation, the Las Vegas shelter, runs a Low-Cost Vet Clinic for owned dogs and cats. It is deliberately narrow: core vaccines, microchipping and owner-requested euthanasia. The clinic says it is not a full-service veterinary practice and cannot give medical care outside those services. The shelter campus on North Mojave Road is open to the public Tuesday through Sunday.",
+   "services": [
+    "low-cost dog and cat core vaccines",
+    "microchipping",
+    "owner-requested humane euthanasia"
+   ],
+   "eligibility": "Owned pets (dogs and cats).",
+   "prices": [],
+   "booking": "Call 702.955.5932 or see the clinic pages on the website for scheduling.",
+   "hours": "Campus open to the public Tue-Sun 11am-7pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalfoundation.com/low-cost-vet-clinic/",
+    "https://animalfoundation.com/location-hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "The Animal Foundation KEPPT Pet Medical Assistance",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Las Vegas",
+   "street": "655 North Mojave Rd",
+   "zip": "89101",
+   "phone": "702.955.5932",
+   "website": "https://animalfoundation.com/get-pet-help/pet-medical-assistance",
+   "service_area": "Las Vegas pet owners",
+   "run_by": "nonprofit animal shelter",
+   "about": "KEPPT (Keeping Every Person and Pet Together) is The Animal Foundation's program that gives financial help to Las Vegas pet owners for minor, non-emergency medical costs, including spay or neuter and vaccinations. It does not cover extensive surgeries, recurring treatments, late-stage cancer or anything needing a specialist. Owners apply online with a vet estimate and a pet photo, and the team says it follows up within 72 to 96 hours.",
+   "services": [
+    "financial help for minor non-emergency vet care",
+    "help with spay/neuter and vaccinations"
+   ],
+   "eligibility": "Pet owners in need in the Las Vegas area; application needs owner and pet details, current medications, an estimate from an accredited veterinarian and a photo of the pet. Not for extensive surgery, recurring treatment, late-stage cancer or specialist care.",
+   "prices": [],
+   "booking": "Complete the online application; staff contact applicants within 72-96 hours with next steps.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://animalfoundation.com/get-pet-help/pet-medical-assistance",
     "https://animalfoundation.com/pet-care-assistance/"
    ],
    "checked": "December 2026"
