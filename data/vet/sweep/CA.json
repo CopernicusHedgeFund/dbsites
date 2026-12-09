@@ -127,7 +127,13 @@
   "Salinas": "2026-12-09",
   "San Bernardino": "2026-12-09",
   "San Mateo": "2026-12-09",
-  "San Rafael": "2026-12-09"
+  "San Rafael": "2026-12-09",
+  "Santa Ana": "2026-12-09",
+  "Santa Clarita": "2026-12-09",
+  "South Pasadena": "2026-12-09",
+  "Stockton": "2026-12-09",
+  "Tracy": "2026-12-09",
+  "Turlock": "2026-12-09"
  },
  "records": [
   {
@@ -2601,6 +2607,138 @@
    "species": "dogs and cats",
    "src": [
     "https://animalcare.sbcounty.gov/animal-sterilization-assistance-program/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "City of Santa Ana Low-Cost Pet Vaccination Clinics with Vet Care Pet Clinic",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Santa Ana",
+   "street": "3rd St and Birch St (corner)",
+   "zip": "",
+   "phone": "",
+   "website": "https://santa-ana.org/low-cost-pet-vaccination-clinics",
+   "service_area": "Santa Ana",
+   "run_by": "city partnership with a private clinic",
+   "about": "The City of Santa Ana partners with Vet Care Pet Clinic and Vaccination Services to hold low-cost pet vaccine clinics on a weekly schedule. Clinics run every Saturday from 8:00 am to 11:00 am and on Sundays from 12:00 pm to 2:00 pm at the corner of 3rd Street and Birch Street. The city page does not list vaccine prices, and it points visitors to the Vet Care website for details. The city also links to OC Animal Care's list of low-cost spay, neuter and vaccine clinics for the rest of the county.",
+   "services": [
+    "weekly low-cost pet vaccine clinics",
+    "link to OC Animal Care low-cost spay/neuter and vaccine clinic list"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the Vet Care Pet Clinic website linked from the city page.",
+   "hours": "Saturdays 8:00-11:00 am; Sundays 12:00-2:00 pm",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://santa-ana.org/low-cost-pet-vaccination-clinics"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "HEART Low-Cost Mobile Spay and Neuter Clinics at Santa Ana Zoo",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Santa Ana",
+   "street": "",
+   "zip": "",
+   "phone": "(714) 993-9193",
+   "website": "https://www.santa-ana.org/low-cost-pets-spay-neuter-clinics",
+   "service_area": "Santa Ana and qualifying Orange County census tracts",
+   "run_by": "city partnership with nonprofit HEART (Healthcare & Emergency Animal Rescue Team)",
+   "about": "The City of Santa Ana partnered with the nonprofit Healthcare and Emergency Animal Rescue Team, known as HEART, to bring low-cost mobile spay and neuter clinics for dogs and cats to the Santa Ana Zoo. The discounted prices are only offered to people who live in qualifying census tracts or meet other qualifications, and pets must be current on vaccinations. Owners check eligibility and book through the HEART spay and neuter page or by phone. The city's spay and neuter page also lists other Orange County programs, including income-based discounts, free surgery and help paying for sterilization.",
+   "services": [
+    "mobile dog and cat spay and neuter clinic at Santa Ana Zoo",
+    "income-based discounted or free surgery",
+    "list of other Orange County spay/neuter resources"
+   ],
+   "eligibility": "Discounted prices only for residents of qualified census tracts or others who meet HEART's qualifications; pets must be current on vaccinations.",
+   "prices": [],
+   "booking": "Check qualifications and book at heart4pets.org/spay-neuter or call (714) 993-9193.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.santa-ana.org/low-cost-pets-spay-neuter-clinics",
+    "https://www.santa-ana.org/spay-neuter-program"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "Santa Clarita Newhall Mobile Spay and Neuter Clinic with Simi Valley Non-Profit Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Newhall",
+   "street": "22421 Market Street (Newhall Community Center parking lot)",
+   "zip": "",
+   "phone": "(805) 584-3823",
+   "website": "https://santaclarita.gov/animalcare",
+   "service_area": "Santa Clarita",
+   "run_by": "city of Santa Clarita with LA County Animal Care and Control and a nonprofit clinic",
+   "about": "The City of Santa Clarita works with Los Angeles County Animal Care and Control and the Simi Valley Non-Profit Spay and Neuter Clinic to offer low-cost spay and neuter for pet owners in financial need. A mobile clinic is stationed every Monday in the Newhall Community Center parking lot on Market Street. Owners call the clinic's phone line, leave a voicemail and say they are asking about the Santa Clarita program, giving details on their pets. The city also notes that the county department handles pet licensing, low-cost vaccinations, microchipping and spay and neuter referrals.",
+   "services": [
+    "low-cost mobile spay and neuter every Monday",
+    "referral to county low-cost vaccinations and microchips"
+   ],
+   "eligibility": "Pet owners in financial need.",
+   "prices": [],
+   "booking": "Call (805) 584-3823 and leave a voicemail naming the Santa Clarita program with pet details.",
+   "hours": "Mobile clinic every Monday",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://santaclarita.gov/animalcare",
+    "https://santaclarita.gov/blog/2025/03/06/changing-lives-one-paw-at-a-time/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "City of Stockton Animal Services Low-Cost Spay Neuter, Vaccines and Microchips",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Stockton",
+   "street": "1575 S Lincoln Street",
+   "zip": "95206",
+   "phone": "(209) 937-7445",
+   "website": "https://stocktonca.gov/services/animal_services/",
+   "service_area": "Stockton",
+   "run_by": "city animal services",
+   "about": "Stockton Animal Services runs the city shelter and says it provides low-cost spay and neuter clinics aimed at curbing the community cat population, along with low-cost rabies, DHPP, FVRCP and Bordetella vaccines and microchipping. The shelter takes in roughly 8,000 animals a year and is open Tuesday through Sunday from 12 to 5 pm, closed Mondays. An answering service takes questions every day from 8 am to 5 pm. Specific prices and clinic dates are not stated on the main page, so callers should ask the shelter.",
+   "services": [
+    "low-cost community cat spay and neuter clinics",
+    "low-cost rabies, DHPP, FVRCP and Bordetella vaccines",
+    "microchipping"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (209) 937-7445 for details.",
+   "hours": "Shelter Tue-Sun 12:00-5:00 pm; closed Monday",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stocktonca.gov/services/animal_services/"
    ],
    "state": "CA",
    "open_24h_confirmed": false,
