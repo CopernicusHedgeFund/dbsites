@@ -1,7 +1,14 @@
 {
  "state": "CO",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Denver": "2026-12-09",
+  "Colorado Springs": "2026-12-09",
+  "Fort Collins": "2026-12-09",
+  "Aurora": "2026-12-09",
+  "Boulder": "2026-12-09",
+  "Grand Junction": "2026-12-09"
+ },
  "records": [
   {
    "state": "CO",
@@ -172,6 +179,273 @@
    "species": "dogs, cats, rabbits and potbelly pigs",
    "src": [
     "https://www.mesacounty.us/departments-and-services/animal-services/shelter-services/spay-and-neuter-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Denver Animal Protection Community Engagement Program",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Denver",
+   "street": "1241 W. Bayaud Ave.",
+   "zip": "80223",
+   "phone": "303-910-0875",
+   "website": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Programs/Community-Engagement",
+   "service_area": "Denver",
+   "run_by": "city animal protection division (Denver Animal Shelter)",
+   "about": "Denver Animal Protection runs a Community Engagement program for Denver pet owners who need extra support. The city says it provides free veterinary services including vaccinations, spay/neuter surgery and microchipping, along with medical support, medical grooming, pet licenses, collars, leashes, pet food, educational resources and referrals, as supplies and resources allow. The program says it has helped spay or neuter more than 3,500 animals and works directly with people in underserved communities. It is funded by donations and volunteers, and demand is high, with a waiting list noted by the city in 2025.",
+   "services": [
+    "free spay/neuter surgery",
+    "free vaccinations",
+    "free microchips",
+    "medical support and medical grooming",
+    "pet licenses",
+    "pet food and supplies as available",
+    "referrals"
+   ],
+   "eligibility": "For Denver pet owners in need of assistance; services are offered as supplies and resources allow. The city did not publish income limits on the page read.",
+   "prices": [],
+   "booking": "Email dap.outreach@denvergov.org or call 303-910-0875.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Programs/Community-Engagement",
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/News/2025/2025-Spay-A-Thon"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Society of the Pikes Peak Region Veterinary Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Colorado Springs",
+   "street": "610 Abbot Lane",
+   "zip": "80905",
+   "phone": "719.302.8795",
+   "website": "https://hsppr.org/",
+   "service_area": "Pikes Peak Region (Colorado Springs and Pueblo mobile clinics)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the Pikes Peak Region runs a veterinary wellness clinic at its Colorado Springs campus offering low-cost vaccines, wellness exams and spay/neuter surgery for dogs and cats. Its Wellness Waggin' mobile clinic holds low-cost vaccine events around Colorado Springs and Pueblo and serves clients on an honor system, asking people who can afford a regular vet to use one. The wellness clinic is open Wednesday through Saturday, spay/neuter slots open one day at a time 30 days ahead, and surgery packages bundle vaccines, microchip and license.",
+   "services": [
+    "healthy and sick pet exams",
+    "low-cost dog and cat vaccines",
+    "spay and neuter surgery packages",
+    "microchipping",
+    "heartworm and FeLV/FIV testing",
+    "Wellness Waggin' mobile vaccine clinics in Colorado Springs and Pueblo"
+   ],
+   "eligibility": "Dogs and cats only. Wellness Waggin' asks people who can otherwise afford care to use a private veterinarian; no documents required. Spay/neuter: pets at least 8 weeks old and 2 lbs; rabies proof required from 16 weeks.",
+   "prices": [
+    {
+     "item": "healthy pet exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick pet exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter package (Feline Fine) male / female",
+     "price": "$120 / $180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter package (Careful Canine) male / female",
+     "price": "$230 / $270",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic page; spay/neuter slots open each morning 7-8 am, 30 days ahead. Questions: 719.302.8795.",
+   "hours": "Wellness clinic Wednesday-Saturday",
+   "open_24h_confirmed": false,
+   "payment": "Cash, MasterCard, Visa and Discover for exams (no checks); spay/neuter also accepts CareCredit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsppr.org/services/veterinary-services/colorado-springs-clinic",
+    "https://www.hsppr.org/services/veterinary-services/cos-spay-neuter/",
+    "https://www.hsppr.org/services/veterinary-services/mobile-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Society of Boulder Valley Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Boulder",
+   "street": "2323 55th Street",
+   "zip": "80301",
+   "phone": "303.442.4030",
+   "website": "https://www.boulderhumane.org/",
+   "service_area": "Boulder and Broomfield counties for the SHARE discount program",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Boulder Valley runs a full-service veterinary hospital whose revenue supports care for shelter animals. It offers spay and neuter surgery with published prices, and its SHARE Safety Net program gives clients who qualify as low-income 45% off listed spay/neuter prices and other medical care. SHARE is limited to families living in Boulder or Broomfield counties, who bring proof of residence and income to the hospital. Payment in full is due at service, with CareCredit and Scratch Pay accepted.",
+   "services": [
+    "spay and neuter surgery for dogs, cats and small animals",
+    "preventive exams and vaccinations",
+    "SHARE Safety Net discounts for income-limited families",
+    "trap-neuter-return for feral cats",
+    "dentistry and euthanasia"
+   ],
+   "eligibility": "SHARE discount: low-income families living in Boulder or Broomfield counties; bring proof of residence and income to the hospital during business hours. Dogs and cats must be at least four months old and current on rabies and distemper for surgery.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$115",
+     "as_shown": "pricing effective October 2023, page read December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$160",
+     "as_shown": "pricing effective October 2023, page read December 2026"
+    },
+    {
+     "item": "dog neuter under 20 lbs",
+     "price": "$250",
+     "as_shown": "pricing effective October 2023, page read December 2026"
+    },
+    {
+     "item": "dog spay under 20 lbs",
+     "price": "$275",
+     "as_shown": "pricing effective October 2023, page read December 2026"
+    }
+   ],
+   "booking": "Complete the online spay/neuter registration form (reply within three business days) or call 303-442-4030, option 2.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, checks, CareCredit, Scratch Pay and major credit cards; payment in full at time of service.",
+   "species": "dogs, cats, rabbits and small animals",
+   "src": [
+    "https://www.boulderhumane.org/spay-neuter-information/",
+    "https://boulderhumane.org/veterinary-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Friends Alliance",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Fort Collins",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.fortcollinscatrescue.org/",
+   "service_area": "Northern Colorado",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Animal Friends Alliance is a Northern Colorado animal welfare nonprofit that aims to keep pets with the families who already love them. Its community resources include a community veterinary clinic offering sick care at a subsidized cost, a spay/neuter clinic for local owners, the Kibble Supply Pet Food Pantry for owners facing financial insecurity, a Prevent a Litter Plus program that provides financial help for under-resourced owners to get pets spayed or neutered and vaccinated, and a community cat program with trap-neuter-return.",
+   "services": [
+    "subsidized community veterinary clinic for sick care",
+    "spay/neuter clinic",
+    "Kibble Supply Pet Food Pantry",
+    "Prevent a Litter Plus (PAL+) financial assistance for spay/neuter and vaccines",
+    "community cat trap-neuter-return program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the organization's Veterinary Services and Community Clinic pages.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fortcollinscatrescue.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "CSU Veterinary Teaching Hospital Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fort Collins",
+   "street": "300 W. Drake Rd.",
+   "zip": "80523",
+   "phone": "(970) 297-5000",
+   "website": "https://vetmedbiosci.colostate.edu/",
+   "service_area": "",
+   "run_by": "university veterinary teaching hospital (Colorado State University)",
+   "about": "Colorado State University's veterinary hospital runs an emergency and critical care service for cats and dogs that it says is open 24 hours a day, 7 days a week, year round including holidays. The hospital describes itself as the only veterinary trauma center in Colorado and sees pets the same day with no appointment needed. It asks owners to call ahead at (970) 297-5000 so the team can prepare for arrival. Primary care and other services are student-supervised by faculty.",
+   "services": [
+    "24/7 emergency and critical care for cats and dogs",
+    "veterinary trauma center",
+    "same-day walk-in emergency visits",
+    "call-ahead triage line"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in without an appointment; call ahead at (970) 297-5000.",
+   "hours": "Open 24/7, year round including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetmedbiosci.colostate.edu/vth/services/emergency/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Bergen Spay & Neuter Alliance",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "Denver",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://bergenspayandneuter.org/",
+   "service_area": "Underserved communities across Colorado (mobile surgical unit)",
+   "run_by": "nonprofit",
+   "about": "Bergen Spay & Neuter Alliance is a Denver-based nonprofit that operates a mobile surgical unit delivering low-cost spay and neuter surgery in underserved Colorado communities. Per a 2025 City of Denver release it had sterilized nearly 15,500 animals in 25 Colorado communities and Clovis, New Mexico since June 2019. It partners with local governments on multi-day clinics, such as Mesa County Fairgrounds in August 2025 with reduced rates for pets and free trap-neuter-return surgery for feral cats.",
+   "services": [
+    "low-cost spay and neuter surgery for cats and dogs on a mobile surgical unit",
+    "free spay/neuter for feral cats (ear-tipped, in humane traps, pre-registered)",
+    "multi-day community clinics with government partners"
+   ],
+   "eligibility": "Pet owners register online for each clinic; feral cats must be pre-registered, arrive in a humane trap and be ear tipped.",
+   "prices": [],
+   "booking": "Register for a specific clinic on the organization's website; schedules are announced by local partners.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mesacounty.us/news/animal-services/community-spayneuter-clinic-coming-mesa-county-next-month",
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/News/2025/2025-Spay-A-Thon"
    ],
    "checked": "December 2026"
   }
