@@ -1,7 +1,14 @@
 {
  "state": "FL",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Miami": "2026-12-09",
+  "Tampa": "2026-12-09",
+  "Jacksonville": "2026-12-09",
+  "Tallahassee": "2026-12-09",
+  "Orlando": "2026-12-09",
+  "Fort Myers": "2026-12-09"
+ },
  "records": [
   {
    "state": "FL",
@@ -99,6 +106,330 @@
    "species": "dogs and cats",
    "src": [
     "https://www.humanesocietyncfl.org/?p=60"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Greater Miami Wags & Wellness Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "North Miami Beach",
+   "phone": "(305) 696-0800",
+   "website": "https://www.humanesocietymiami.org/",
+   "service_area": "Miami-Dade County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Greater Miami runs a clinic in North Miami Beach that describes itself as a low-cost spay/neuter and preventive health care clinic. It offers exams, vaccinations, heartworm and FIV/FeLV tests, flea and heartworm prevention, Miami-Dade rabies tags, bloodwork and heartworm treatment. It does not diagnose, treat or manage sick or injured animals. Package pricing is posted for kitten, puppy and adult wellness visits. Walk-ins are welcome, and a non-refundable deposit is required to book an appointment. Financing options are listed on the site.",
+   "services": [
+    "annual veterinarian exams",
+    "vaccinations",
+    "heartworm, FIV and FeLV testing",
+    "heartworm and flea prevention",
+    "Miami-Dade rabies tags",
+    "bloodwork",
+    "heartworm treatment",
+    "spay/neuter surgery"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "DVM exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in DVM exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tech exam (anal glands, nail trim, ear cleaning)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "healthy adult cat essentials package",
+     "price": "$142",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "healthy adult dog basic package",
+     "price": "$113",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic feline wellness bloodwork",
+     "price": "$139",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online (non-refundable $25 deposit) or walk in. Enter through the shelter main doors and check in at the front counter; dogs on leash, cats in carriers. Spay/neuter appointments are booked separately.",
+   "hours": "Tuesday-Saturday 8:00 AM-12:00 PM and 1:00 PM-4:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Clinic financing options page listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietymiami.org/?p=2004685"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "ASPCA Community Veterinary Clinic in Liberty City",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Miami",
+   "street": "1320 NW 62nd St",
+   "zip": "33147",
+   "phone": "(844) 692-7722",
+   "website": "https://clinic.aspca.org/clinics/miami/liberty-city",
+   "service_area": "Miami-Dade County residents",
+   "run_by": "ASPCA (national nonprofit)",
+   "about": "The ASPCA operates a community veterinary clinic in Miami's Liberty City neighborhood that offers basic, preventive and spay/neuter care at discounted prices to Miami-Dade County cat and dog owners with limited financial means. Clients qualify by bringing documentation of public assistance. The clinic uses three pricing tiers; the site lists the most requested services and links to a full price list. Eligibility can be checked through an online form. Rescue organizations may contact the clinic about spay/neuter services.",
+   "services": [
+    "physical exams",
+    "vaccinations",
+    "spay/neuter surgery for cats and dogs",
+    "microchips",
+    "preventive care"
+   ],
+   "eligibility": "Miami-Dade County residents only, 18 or older. Bring documentation of one of: Public Housing, SSI, Disability/SSD, Medicaid, Welfare, TANF, Food Stamps, WIC, Food and Nutrition Services, or Jackson Memorial Hospital Clinic Care.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations",
+     "price": "$20-25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (844) 692-7722 or use the online clinic eligibility form.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://clinic.aspca.org/clinics/miami/liberty-city"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "SPCA Tampa Bay Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Largo",
+   "street": "9099 130th Ave N",
+   "zip": "33773",
+   "phone": "727-586-3591",
+   "website": "https://spcatampabay.org/pet-vaccine-clinics/",
+   "service_area": "Tampa Bay area",
+   "run_by": "nonprofit SPCA",
+   "about": "SPCA Tampa Bay holds regular community vaccine clinics on its Largo shelter campus, offering low fixed-price vaccines and microchips for dogs and cats. Fees are waived with proof of government assistance. Pet owners register online for each clinic, and a text-alert signup tells people when the next clinic opens for registration. At the time of the page, registration was open for a Saturday, December 12 clinic. The SPCA also publishes a 2026 list of affordable veterinary services in the Tampa Bay area.",
+   "services": [
+    "dog rabies and DAPPL vaccines",
+    "cat rabies and FVRCP vaccines",
+    "microchips for dogs and cats"
+   ],
+   "eligibility": "Fees waived with proof of government assistance.",
+   "prices": [
+    {
+     "item": "dog rabies",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPL",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for each clinic; sign up for text alerts for when registration opens.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcatampabay.org/pet-vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Orange County Animal Services Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Orlando",
+   "website": "https://ocnetpets.com/ProgramsServices/SpayNeuter.aspx",
+   "service_area": "Orange County residents",
+   "run_by": "county government animal services",
+   "about": "Orange County Animal Services offers a voucher program that gives low-income Orange County residents free spay or neuter surgery for their pets. Vouchers are used at three partner clinics: Pet Alliance of Greater Orlando, Snip-It and Spay N Save. The voucher covers the surgery and a rabies vaccine if needed; other care is not covered. A December 1, 2026 update said vouchers were available, and the site advises checking at the start of each month because vouchers are replenished. Two free surgeries are allowed per household.",
+   "services": [
+    "free spay/neuter voucher",
+    "rabies vaccine if the pet needs one",
+    "partner clinic appointments"
+   ],
+   "eligibility": "Orange County residents at or below 200% of the federal poverty level, or receiving Medicaid, or with an ACCESS EBT card. Bring tax return, proof of Medicaid or the EBT card, plus ID showing residency, to check-in.",
+   "prices": [
+    {
+     "item": "spay/neuter with voucher (up to two pets per household)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Get a voucher from the shelter, then schedule at a partner clinic within 90 days; surgery must be done within 180 days of issue.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ocnetpets.com/ProgramsServices/SpayNeuter.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Spay Jax (City of Jacksonville free spay/neuter program)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jacksonville",
+   "phone": "904-425-0005",
+   "website": "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/jacksonville-pet-parent-s-guide/spay-neuter-programs",
+   "service_area": "Duval County",
+   "run_by": "City of Jacksonville with EveryPet (nonprofit)",
+   "about": "Spay Jax is a free spay and neuter program funded by the City of Jacksonville and run in partnership with EveryPet, formerly First Coast No More Homeless Pets. Duval County residents who meet the program qualifications may be eligible to have up to six pets spayed or neutered at no charge. To schedule, call EveryPet and mention the Spay Jax program. The city's animal care department publishes the program on its pet parent's guide.",
+   "services": [
+    "free spay surgery",
+    "free neuter surgery",
+    "up to six pets per eligible household"
+   ],
+   "eligibility": "Duval County residents who meet program qualifications (specific criteria not stated on the city page).",
+   "prices": [
+    {
+     "item": "spay/neuter, up to six pets",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call EveryPet at 904-425-0005 and mention Spay Jax.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/jacksonville-pet-parent-s-guide/spay-neuter-programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Tallahassee Animal Services",
+   "kinds": [
+    "microchip",
+    "euthanasia",
+    "spay_neuter"
+   ],
+   "city": "Tallahassee",
+   "phone": "850-891-2950",
+   "website": "https://www.talgov.com/animals/asc-id",
+   "service_area": "Leon County",
+   "run_by": "City of Tallahassee",
+   "about": "Tallahassee Animal Services offers microchipping to all pet owners for a flat fee, by appointment Monday through Saturday, and humane euthanasia for owned pets by appointment during business hours. Its page also points owners needing spay or neuter help to Tally Spay, a nonprofit low-cost clinic run by the Animal Shelter Foundation, and to Be the Solution vouchers for participating vet clinics. Tally Spay prices and hours are listed on the city page. Foundation vouchers are no longer available.",
+   "services": [
+    "microchip appointments",
+    "humane euthanasia for owned pets",
+    "referral to Tally Spay low-cost spay/neuter",
+    "referral to Be the Solution vouchers"
+   ],
+   "eligibility": "Euthanasia: bring government photo ID and a request form and the vet's diagnosis.",
+   "prices": [
+    {
+     "item": "microchip per pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tally Spay cat spay (female)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tally Spay cat neuter (male)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tally Spay dog spay (female)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tally Spay dog neuter (male)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Microchips: call 850-891-2950, ext. 0, Monday-Saturday 10:00am-5:00pm. Euthanasia: call to schedule.",
+   "hours": "Microchip appointments Monday-Saturday 10:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card for microchips; cash, check or credit card for euthanasia.",
+   "species": "cats, dogs, rabbits and ferrets (microchips)",
+   "src": [
+    "https://www.talgov.com/animals/asc-id"
    ],
    "checked": "December 2026"
   }
