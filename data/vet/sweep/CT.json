@@ -19,7 +19,10 @@
   "New Haven": "2026-12-09",
   "Plainville": "2026-12-09",
   "Ridgefield": "2026-12-09",
-  "Wallingford": "2026-12-09"
+  "Wallingford": "2026-12-09",
+  "Waterbury": "2026-12-09",
+  "West Hartford": "2026-12-09",
+  "Windsor": "2026-12-09"
  },
  "records": [
   {
@@ -428,6 +431,40 @@
    "species": "cats and dogs",
    "src": [
     "https://www.helpforpetsinc.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut Humane Society Pop-Up Pet Wellness Clinics",
+   "kinds": [
+    "mobile_clinic",
+    "vaccines"
+   ],
+   "city": "Newington",
+   "street": "701 Russell Road",
+   "zip": "06111",
+   "phone": "860-594-4500",
+   "website": "https://cthumane.org/veterinary-care/",
+   "service_area": "One-day events in high-need Connecticut communities, including Waterbury",
+   "run_by": "nonprofit humane society (Connecticut Humane Society)",
+   "about": "The Connecticut Humane Society holds free one-day Pop-Up Pet Wellness Clinics in communities where pet owners have trouble reaching affordable veterinary care. At these events pets can get a basic exam, vaccinations and parasite prevention, and families can pick up pet food. Waterbury has been one of the host communities. Event dates and places change, so owners should check the society's veterinary care page or call before travelling.",
+   "services": [
+    "free basic pet exams",
+    "free vaccinations",
+    "parasite prevention",
+    "free pet food at events"
+   ],
+   "eligibility": "Pet owners in the host community; see the society's page for each event's details.",
+   "prices": [],
+   "booking": "Check cthumane.org for upcoming event dates or call 860-594-4500.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cthumane.org/veterinary-care/",
+    "https://cthumane.org/about-chs/wellness-clinic-wrapup/"
    ],
    "checked": "December 2026"
   }
