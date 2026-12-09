@@ -1,7 +1,10 @@
 {
  "state": "WA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Seattle": "2026-12-09",
+  "Vancouver": "2026-12-09"
+ },
  "records": [
   {
    "state": "WA",
@@ -112,6 +115,224 @@
    "species": "dogs and cats",
    "src": [
     "https://seattle.gov/animal-shelter/resources/pet-food-bank"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Humane Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Bellevue",
+   "street": "13212 SE Eastgate Way",
+   "zip": "98005",
+   "phone": "(425) 641-0080",
+   "website": "https://www.seattlehumane.org/",
+   "service_area": "Seattle and Eastside area; low-income households",
+   "run_by": "nonprofit humane society",
+   "about": "Seattle Humane runs a reduced-cost spay and neuter clinic at its Bellevue campus for dogs and cats owned by low-income families. Surgery prices are set by weight for dogs and a flat rate for cats, with surcharges for pregnancy, pyometra, cryptorchid animals and a few other conditions. Certain breeds and older pets need a pre-operative exam first, and some animals such as greyhounds and sight hounds are not accepted. Appointments open online on the fourth Monday of each month for the following month. No government ID or documentation is required to use the services.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "pre-operative exams through the community clinic"
+   ],
+   "eligibility": "Household income must be under: 1 person $81,700; 2 people $93,350; 3 people $105,000; 4 people $116,650; 5 people $126,000. Income must be met to schedule. No government ID required. No spay surgery for dogs over 90 pounds.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 0-24.9 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 25-49.9 lb",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 50-74.9 lb",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 75-89.9 lb",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 90+ lb",
+     "price": "$390",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments open online on the fourth Monday of each month for the following month; questions to intake@seattlehumane.org or (425) 649-7561.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.seattlehumane.org/?p=63"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Oogie's Ohana Pet Food Bank at Seattle Humane",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bellevue",
+   "street": "13212 SE Eastgate Way",
+   "zip": "98005",
+   "phone": "(425) 641-0080",
+   "website": "https://www.seattlehumane.org/services/pet-food-bank/",
+   "service_area": "Seattle and Eastside area",
+   "run_by": "nonprofit humane society",
+   "about": "Seattle Humane operates a pet food bank at its Bellevue campus that collects donated pet food and gives it to pet owners in the community and to food banks around the region. Walk-up hours need no appointment, and timed pickup appointments are offered once a month. Supplies depend on donations, so brands and amounts can vary and the site posts weekly stock updates for dry and canned dog and cat food and litter. Clients stay outside while orders are filled, and a friend or family member may pick up food on their behalf. No government ID is required.",
+   "services": [
+    "dry and canned dog food",
+    "dry and canned cat food",
+    "cat litter",
+    "timed pickup appointments"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk up during open hours, or sign up on the website for timed pickup on the last Friday of the month. Arrive no earlier than 9:00 a.m.",
+   "hours": "Walk-up: first and third Thursday and Saturday of each month (posted December 2026 hours 9 a.m. to 3 p.m.); timed pickup last Friday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.seattlehumane.org/services/pet-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Animal Shelter Free Pet Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Seattle",
+   "street": "6310 NE 74th St",
+   "zip": "98115",
+   "phone": "(206) 386-7387",
+   "website": "https://seattle.gov/animal-shelter/resources/pet-vaccination-clinics",
+   "service_area": "Seattle",
+   "run_by": "City of Seattle",
+   "about": "The Seattle Animal Shelter holds monthly free drop-in vaccination clinics for pets at Warren G. Magnuson Park, Hangar 30. Shelter staff give free dog and cat vaccines, deworming, flea treatment and microchipping, and also provide pet licensing and cat and dog food and supplies. Clinics are first-come, first-served, so arriving early is advised. The listed dates run from September 2026 through May 2027, always at 10:00 a.m.",
+   "services": [
+    "free dog and cat vaccines",
+    "deworming",
+    "flea treatment",
+    "microchipping",
+    "pet licensing",
+    "dog and cat food and supplies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Drop in, first come first served.",
+   "hours": "10:00 a.m. on Dec 16 2026, Jan 20, Feb 17, Mar 17, Apr 21 and May 19 2027",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs and cats",
+   "src": [
+    "https://seattle.gov/animal-shelter/resources/pet-vaccination-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Southwest Washington Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "dental",
+    "microchip"
+   ],
+   "city": "Vancouver",
+   "street": "10501 NE Highway 99, Suite 31",
+   "zip": "",
+   "phone": "360.984.6070",
+   "website": "https://southwesthumane.org/services/community-medicine/",
+   "service_area": "Clark and Cowlitz counties",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society for Southwest Washington runs a Community Veterinary Clinic in Hazel Dell (Vancouver), a Longview campus clinic and a mobile clinic for income-qualified families. Services include spay and neuter, vaccines and preventive care, sick visits and dental consults, with the offering varying by site. The clinics do not treat urgent or emergency cases and walk-ins are not accepted. New appointments are released online on the 15th of each month for the following month, and payment is due in advance for spay and neuter slots.",
+   "services": [
+    "cat and dog spay and neuter (dog surgery at Hazel Dell only)",
+    "vaccines and preventive care",
+    "sick visits (Hazel Dell only)",
+    "dental consults (Hazel Dell only)",
+    "microchips",
+    "mobile clinic cat spay and neuter at Battle Ground, Washougal and Woodland library sites",
+    "Longview campus at 909 Columbia Blvd"
+   ],
+   "eligibility": "Income-qualified families only. Clark County limits: 1 person $71,900; 2 $82,150; 3 $92,400; 4 $102,650; 5 $110,900; 6 $119,100. Cowlitz County: 1 $58,350; 2 $66,700; 3 $75,050; 4 $83,350; 5 $90,050; 6 $96,700. Enrollment in SNAP, SSI or SSDI, Medicaid/Apple Health, WIC, TANF, Section 8 or Veterans Pension can also qualify.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (Hazel Dell only)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (Hazel Dell only)",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine/preventive visit with exam and rabies vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "each additional vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consult",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick visit deposit",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointments only, released on the 15th of each month; call or text 360.984.6070 for help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment required in advance for spay/neuter appointments.",
+   "species": "dogs and cats",
+   "src": [
+    "https://southwesthumane.org/services/community-medicine/veterinary-services",
+    "https://southwesthumane.org/cvc"
    ],
    "checked": "December 2026"
   }
