@@ -5,7 +5,8 @@
   "Cincinnati": "2026-12-09",
   "Columbus": "2026-12-09",
   "Cleveland": "2026-12-09",
-  "Toledo": "2026-12-09"
+  "Toledo": "2026-12-09",
+  "Hilliard": "2026-12-09"
  },
  "records": [
   {
@@ -413,6 +414,224 @@
    "src": [
     "https://hsdayton.org/veterinary-care/spay-and-neuter",
     "https://hsdayton.org/veterinary-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Akron",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Akron",
+   "street": "1321 Centerview Circle",
+   "zip": "44321",
+   "phone": "330.665.4996",
+   "website": "https://www.medvet.com/location/akron/",
+   "service_area": "Akron and Summit County, Ohio",
+   "run_by": "MedVet (private emergency and specialty animal hospital network)",
+   "about": "MedVet Akron is an emergency and specialty animal hospital that lists its emergency room as open 24/7 on its own location page. It works alongside family veterinarians, handling urgent and critical cases outside regular clinic hours, and has board-certified specialists on site for follow-up care. It is a full-price private hospital, not a reduced-fee clinic, so it is listed here for owners who need round-the-clock emergency care. Call ahead on 330.665.4996 if your pet is in distress.",
+   "services": [
+    "emergency medicine",
+    "urgent care",
+    "internal medicine",
+    "surgery",
+    "medical oncology",
+    "neurology and neurosurgery",
+    "radiology",
+    "integrative medicine"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care is available around the clock; call the hospital or use the Schedule Urgent Care option on its page for urgent visits.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/akron/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Dayton",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "West Moraine",
+   "street": "2714 Springboro West",
+   "zip": "45439",
+   "phone": "937.293.2714",
+   "website": "https://www.medvet.com/location/dayton/",
+   "service_area": "Dayton area including Beavercreek and Centerville, Ohio",
+   "run_by": "MedVet (private emergency and specialty animal hospital network)",
+   "about": "MedVet Dayton is an emergency and specialty animal hospital that lists its emergency room as open 24/7 on its own location page. It works alongside family veterinarians, handling urgent and critical cases outside regular clinic hours, and has board-certified specialists on site for follow-up care. It is a full-price private hospital, not a reduced-fee clinic, so it is listed here for owners who need round-the-clock emergency care. Call ahead on 937.293.2714 if your pet is in distress.",
+   "services": [
+    "emergency medicine",
+    "urgent care",
+    "internal medicine",
+    "surgery",
+    "medical oncology",
+    "ophthalmology",
+    "radiology",
+    "rehabilitation"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care is available around the clock; call the hospital or use the Schedule Urgent Care option on its page for urgent visits.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/dayton/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Columbus",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Worthington",
+   "street": "300 E. Wilson Bridge Rd.",
+   "zip": "43085",
+   "phone": "614.846.5800",
+   "website": "https://medvet.com/location/columbus/",
+   "service_area": "Columbus area including Hilliard, Ohio",
+   "run_by": "MedVet (private emergency and specialty animal hospital network)",
+   "about": "MedVet Columbus is an emergency and specialty animal hospital that lists its emergency room as open 24/7 on its own location page. It works alongside family veterinarians, handling urgent and critical cases outside regular clinic hours, and has board-certified specialists on site for follow-up care. It is a full-price private hospital, not a reduced-fee clinic, so it is listed here for owners who need round-the-clock emergency care. Call ahead on 614.846.5800 if your pet is in distress.",
+   "services": [
+    "emergency medicine",
+    "critical care",
+    "cardiology",
+    "dermatology",
+    "internal medicine",
+    "interventional radiology",
+    "medical oncology",
+    "anesthesia and pain management"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care is available around the clock; call the hospital or use the Schedule Urgent Care option on its page for urgent visits.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://medvet.com/location/columbus/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Dayton Humane Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Dayton",
+   "street": "1661 Nicholas Road",
+   "zip": "45417",
+   "phone": "(937) 965-4399",
+   "website": "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
+   "service_area": "Dayton region including Beavercreek and Centerville; the humane society says it serves pet owners across the region regardless of zip code",
+   "run_by": "nonprofit humane society (Humane Society of Greater Dayton)",
+   "about": "The Dayton Humane Veterinary Hospital sits on the Humane Society of Greater Dayton campus and describes its services as low-cost. It sees dogs and cats by appointment for exams, vaccinations, microchips, lab work, X-rays, surgery and dental care, and it also runs an in-home program called Healthier at Home. It is not set up for critical care and refers emergencies to MedVet or the Care Center. Financial assistance options and payment plans are available through the hospital's customer service team, and a social-work-led One Health Program helps clients facing issues such as housing insecurity.",
+   "services": [
+    "physical exams",
+    "vaccinations for dogs and cats",
+    "microchipping",
+    "in-house laboratory testing",
+    "X-rays",
+    "general surgery",
+    "dental cleanings and extractions",
+    "in-home veterinary visits (Healthier at Home)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Appointments only: call (937) 965-4399 or fill out the online schedule form.",
+   "hours": "Mon-Thu 8am-5:30pm, Fri 8am-5pm; closed Sat, Sun and daily 12-1pm for lunch",
+   "open_24h_confirmed": false,
+   "payment": "Financial assistance and flexible payment plans; accepts CareCredit and Varidi, major credit cards and cash (no checks).",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsdayton.org/veterinary-care/",
+    "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
+    "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital/vaccinations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Summit County MABEL Mobile Veterinary Clinic",
+   "kinds": [
+    "mobile_clinic",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Akron",
+   "street": "752 West Portage Trail",
+   "zip": "44313",
+   "phone": "(330) 487-0333",
+   "website": "https://summithumane.org/resources/mabel/",
+   "service_area": "Low-income neighborhoods in Summit County, Ohio (clinic travels to partner locations)",
+   "run_by": "nonprofit humane society (Humane Society of Summit County)",
+   "about": "MABEL, short for Making Animals Better and Enriching Lives, is a 28-foot mobile veterinary clinic run by the Humane Society of Summit County. Since an April 2025 redesign it focuses on families who receive government assistance, bringing spay and neuter surgery and vaccinations, plus wellness exams, to partner locations around Summit County about three days a week. Appointments are required and a $25 deposit applies, which is lost if the client no-shows or cancels with under 24 hours' notice. Owners must show valid ID and proof of assistance matching the person who booked.",
+   "services": [
+    "low-cost spay and neuter surgery",
+    "vaccinations",
+    "wellness exams",
+    "flea, tick and heartworm prevention for existing patients"
+   ],
+   "eligibility": "Must be a Summit County resident enrolled in SNAP, WIC, Medicaid or TANF. Valid ID, proof of government assistance and the name of the person who scheduled the appointment must all match.",
+   "prices": [],
+   "booking": "Appointments required; complete the online scheduling form on the MABEL page.",
+   "hours": "Mobile clinic days at partner locations; administrative office Mon-Fri 9:30am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "$25 appointment deposit (forfeited on missed or late-cancelled appointments).",
+   "species": "cats and small dogs housed on the unit",
+   "src": [
+    "https://summithumane.org/resources/mabel/",
+    "https://summithumane.org/2025/12/01/mabel-relaunch-serves-the-most-vulnerable/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Greater Dayton Pets for Life",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Dayton",
+   "street": "1661 Nicholas Road",
+   "zip": "45417",
+   "phone": "(937) 965-4400",
+   "website": "https://hsdayton.org/programs-services/pets-for-life/",
+   "service_area": "Door-to-door outreach in zip codes 45417 and 45439",
+   "run_by": "nonprofit humane society (Humane Society of Greater Dayton)",
+   "about": "Pets for Life is a community outreach program of the Humane Society of Greater Dayton, funded by a three-year Humane World for Animals mentorship grant. Staff go door to door in zip codes 45417 and 45439 to help owners who struggle to reach veterinary care. The program offers free or low-cost spay and neuter surgery, microchipping, essential pet supplies and one-on-one education, with the aim of keeping pets in the homes they already have. Contact the Pets for Life coordinator through the program page.",
+   "services": [
+    "free or low-cost spay and neuter surgery",
+    "microchipping",
+    "essential pet supplies",
+    "personal education and resources"
+   ],
+   "eligibility": "Outreach currently covers zip codes 45417 and 45439.",
+   "prices": [],
+   "booking": "Reached through door-to-door outreach or by emailing the Pets for Life coordinator from the program page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://hsdayton.org/programs-services/pets-for-life/"
    ],
    "checked": "December 2026"
   }
