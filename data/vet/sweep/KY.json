@@ -6,7 +6,11 @@
   "Florence": "2026-12-09",
   "Elizabethtown": "2026-12-09",
   "Frankfort": "2026-12-09",
-  "Lexington": "2026-12-09"
+  "Lexington": "2026-12-09",
+  "Bellevue": "2026-12-09",
+  "Bowling Green": "2026-12-09",
+  "Franklin": "2026-12-09",
+  "Lebanon": "2026-12-09"
  },
  "records": [
   {
@@ -110,6 +114,82 @@
    "src": [
     "https://www.kyhumane.org/pet-food-bank-2/",
     "https://www.kyhumane.org/services/petretention-2/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Hotaling Spay/Neuter Clinic at Bowling Green/Warren County Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Bowling Green",
+   "street": "1924 Louisville Road",
+   "zip": "42101",
+   "phone": "270-745-8646",
+   "website": "https://www.bgshelterpets.com/clinic.html",
+   "service_area": "Warren County and surrounding counties as openings allow",
+   "run_by": "nonprofit humane society, with BISSELL Pet Foundation Fix the Future grant funding",
+   "about": "The Hotaling Spay/Neuter Clinic sits at the Bowling Green/Warren County Humane Society and offers grant-supported low-cost spay and neuter surgery, walk-in vaccines and tests, microchipping and basic wellness exams. Surgery fees must be paid before an appointment is made, and the clinic books about a month out, so visiting in person is the quickest way to apply. The surgery price covers a free microchip if needed, and pain medication is optional but recommended. Walk-in vet services depend on when the vet is in, so owners are told to call ahead.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "walk-in vaccines (DA2PPV, FVRCP, rabies, bordetella)",
+    "heartworm, lyme and FeLV/FIV tests",
+    "microchipping",
+    "walk-in wellness exams",
+    "nail trims and ear cleaning"
+   ],
+   "eligibility": "Not limited to Warren County residents; surrounding counties are served as openings are available. Grant-funded pricing lasts only while funds last.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 80 lbs and under",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, over 80 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in DA2PPV vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (walk-in)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in wellness exam",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply for surgery online or in person (in person is fastest) and pre-pay before a date is set; vaccines are walk-in with no appointment.",
+   "hours": "Mon, Tue, Thu, Fri 10am-4:30pm; vet services generally Tue and Thu 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Surgery must be pre-paid.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bgshelterpets.com/clinic.html",
+    "https://www.bgshelterpets.com/25.html",
+    "https://www.bgshelterpets.com/walk-in-vaccines.html",
+    "https://www.bgshelterpets.com/microchip.html"
    ],
    "checked": "December 2026"
   }
