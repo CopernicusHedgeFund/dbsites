@@ -7,7 +7,13 @@
   "Eugene": "2026-12-09",
   "Bend": "2026-12-09",
   "Salem": "2026-12-09",
-  "Hillsboro": "2026-12-09"
+  "Hillsboro": "2026-12-09",
+  "Medford": "2026-12-09",
+  "Corvallis": "2026-12-09",
+  "Clackamas": "2026-12-09",
+  "Lake Oswego": "2026-12-09",
+  "Tigard": "2026-12-09",
+  "Springfield": "2026-12-09"
  },
  "records": [
   {
@@ -443,6 +449,213 @@
    "species": "dogs and cats",
    "src": [
     "https://lanecounty.hosted.civiclive.com/government/county_departments/public_works/general_services/animal_services/spay_neuter_voucher_program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FOTAS Community Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Medford",
+   "street": "3265 Biddle Rd",
+   "zip": "97504",
+   "phone": "541-200-2525",
+   "website": "https://fotasclinic.org/",
+   "service_area": "Southern Oregon (Jackson County and nearby)",
+   "run_by": "nonprofit (Friends of the Animals, FOTAS)",
+   "about": "The clinic, run by Friends of the Animals on Biddle Road in Medford, does dog and cat spay and neuter surgery by appointment, and clinic days and hours vary through the month. Vaccines and a microchip can be bundled at the surgery visit. Income-qualified families can apply to the Family Pet Assistance Fund for a sliding-scale reduced cost with a minimum contribution; priority goes to mixed-breed, adopted and rescued pets. The clinic also handles feral cats under a separate policy.",
+   "services": [
+    "dog and cat spay and neuter",
+    "wellness package (rabies, distemper, microchip) at surgery",
+    "a la carte vaccines",
+    "microchip with lifetime registration",
+    "flea, ear mite and heartworm prevention",
+    "nail trim and ear cleaning"
+   ],
+   "eligibility": "Cats at least 10 weeks old and 2.5 lbs; dogs at least 8 weeks old and 2.5 lbs. Family Pet Assistance Fund requires an application and income verification and is not guaranteed; pets bought from breeders are generally not eligible. Surcharges apply for some conditions (for example senior, brachycephalic or obese pets).",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter or spay up to 49 lbs",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter or spay 50-79 lbs",
+     "price": "$420",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness package (rabies, distemper, microchip) for a cat or dog",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the clinic website or email the scheduling address listed there. Services such as vaccines are available only with a surgery appointment.",
+   "hours": "Days and hours vary; see the monthly schedule on the site",
+   "open_24h_confirmed": false,
+   "payment": "Family Pet Assistance Fund offers a sliding scale for income-qualified families.",
+   "species": "dogs and cats",
+   "src": [
+    "https://fotasclinic.org/",
+    "https://fotasclinic.org/services/",
+    "https://fotasclinic.org/family-pet-assistance-fund-information/",
+    "https://fotasclinic.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FOTAS Low-Cost Vaccination and Microchip Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Talent",
+   "street": "",
+   "zip": "",
+   "phone": "541-200-2525",
+   "website": "https://www.fotas.org/event/low-cost-vaccination-and-microchip-clinic-10/",
+   "service_area": "Rogue Valley, Southern Oregon",
+   "run_by": "nonprofit (Friends of the Animals, FOTAS)",
+   "about": "Friends of the Animals holds a monthly by-appointment drive-through vaccine and microchip clinic in Talent, Oregon, for both cats and dogs. The exact address is given when an appointment is booked. Owners wait in their car and should expect about an hour. Dog owners who get a rabies shot there can license the dog on site with the county shelter.",
+   "services": [
+    "rabies vaccine for cats and dogs",
+    "distemper/parvo/upper respiratory vaccine",
+    "bordetella vaccine for dogs",
+    "feline leukemia vaccine",
+    "microchip",
+    "on-site dog licensing with rabies vaccination"
+   ],
+   "eligibility": "One appointment per animal. Cats in sturdy carriers, dogs on leash. Pets that are ill, on antibiotics, in heat or on cortisone products cannot be vaccinated.",
+   "prices": [
+    {
+     "item": "rabies vaccination, cat or dog",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper/parvo/upper respiratory vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper/panleuk/upper respiratory vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only through the FOTAS events page; the Talent address is sent with the booking.",
+   "hours": "Monthly on posted dates (December 6 shown)",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards only; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fotas.org/event/low-cost-vaccination-and-microchip-clinic-10/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Heartland Humane Pawsitive Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Corvallis",
+   "street": "398 SW Twin Oaks Cir",
+   "zip": "97333",
+   "phone": "(541) 757-9000",
+   "website": "https://www.heartlandhumane.org/pawsitive-care-clinic",
+   "service_area": "Corvallis and Benton County area; no residency limit stated",
+   "run_by": "nonprofit humane shelter (Heartland Humane Shelter & Care)",
+   "about": "Heartland Humane's Pawsitive Care Clinic offers affordable preventive care by appointment on Monday afternoons: a short physical exam, one-year vaccines, microchipping and flea, tick and worm treatments from the clinic's veterinarian. Cat spay and neuter surgery is booked separately on Tuesday mornings. Pets must be handleable, cats must come in carriers, and one appointment per pet is needed. The clinic does not treat other health problems and refers those to a full-service vet.",
+   "services": [
+    "brief wellness exam",
+    "vaccines (one-year)",
+    "microchip",
+    "deworming",
+    "flea and tick treatment",
+    "cat spay and neuter"
+   ],
+   "eligibility": "Pets must be handleable. Rabies vaccine needs a pet at least 4 months old; 3-year vaccines need proof of prior vaccination. Cat surgery: healthy cats over 2 lbs.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "each vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming treatment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea/tick treatment, 3 months",
+     "price": "$50-$75 by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book one online appointment per pet for the Monday clinic or the Tuesday cat surgery; surgery is prepaid and other services are paid at the appointment.",
+   "hours": "Clinic Mondays 2-5pm; cat spay/neuter Tuesday mornings; shelter Mon-Fri 12-6pm, Sat-Sun 12-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment accepted at the time of the appointment; cat surgery is pre-paid.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.heartlandhumane.org/pawsitive-care-clinic",
+    "https://www.heartlandhumane.org/contact-us"
    ],
    "checked": "December 2026"
   }
