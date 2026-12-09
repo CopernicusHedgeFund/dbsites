@@ -6,7 +6,12 @@
   "Columbus": "2026-12-09",
   "Cleveland": "2026-12-09",
   "Toledo": "2026-12-09",
-  "Hilliard": "2026-12-09"
+  "Hilliard": "2026-12-09",
+  "Akron": "2026-12-09",
+  "Zanesville": "2026-12-09",
+  "Boardman": "2026-12-09",
+  "Beavercreek": "2026-12-09",
+  "Centerville": "2026-12-09"
  },
  "records": [
   {
@@ -632,6 +637,203 @@
    "species": "",
    "src": [
     "https://hsdayton.org/programs-services/pets-for-life/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "PetGuards Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Cuyahoga Falls",
+   "street": "",
+   "zip": "",
+   "phone": "330-929-0007",
+   "website": "https://petguardsclinic.com/",
+   "service_area": "Summit County and northeast Ohio, including Akron",
+   "run_by": "Pet Guards Inc. (clinic describing itself as a low-cost spay-neuter vaccination clinic)",
+   "about": "PetGuards Clinic in Cuyahoga Falls calls itself a low-cost spay, neuter and vaccination clinic and says it is not a full-service veterinary hospital. Vaccinations and wellcare are walk-in with no appointment, and a monthly vaccination clinic runs on the third Saturday from 10am to 2pm. Spay, neuter and dental surgeries are by appointment only, with dogs priced by weight and age and cats at flat rates. Its published price list also covers rabies shots, puppy and kitten vaccines, heartworm tests and FIV/FeLV tests. A one-time $32 initiation fee applies to new patients.",
+   "services": [
+    "dog and cat spay and neuter",
+    "dog and cat vaccinations",
+    "rabies vaccines",
+    "heartworm and FIV/FeLV testing",
+    "dental care",
+    "walk-in wellcare"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 4-25 lbs, 6 months or younger",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 4-25 lbs, over 6 months",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 4-25 lbs, 6 months or younger",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 4-25 lbs, over 6 months",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog and cat rabies vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine, cat or dog",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPV 1-year shot",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat HCP 1-year shot",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new patient facilities initiation fee",
+     "price": "$32.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgeries by appointment (330-573-8999, surgery drop-off 9-10am); vaccinations and wellcare walk-in with no appointment.",
+   "hours": "Vaccination clinic every 3rd Saturday 10am-2pm; see site for regular hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://petguardsclinic.com/services/",
+    "https://www.petguardsclinic.com/",
+    "https://www.petguardsclinic.com/vaccinations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Steel Valley Spay Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Girard",
+   "street": "405 State Street",
+   "zip": "44420",
+   "phone": "330-545-2255",
+   "website": "https://spayneuterclinics.net/",
+   "service_area": "Mahoning Valley, including Youngstown and Boardman",
+   "run_by": "independently owned low-cost spay and neuter clinic",
+   "about": "Steel Valley Spay Neuter Clinic in Girard describes itself as the Mahoning Valley's independently owned low-cost spay and neuter clinic. It handles only spay and neuter surgery, with no sick-animal or emergency work, which it says keeps prices affordable. Surgery is fixed-price for cats regardless of weight, while dog prices depend on weight, and all cats are tested for FeLV and FIV. Add-on wellness services include vaccines, microchips, heartworm testing and prevention, flea and tick treatment and nail trims. Feral cat surgery is often available the next business day.",
+   "services": [
+    "dog and cat spay and neuter",
+    "pediatric spay and neuter",
+    "feral cat spay and neuter",
+    "vaccinations",
+    "microchipping",
+    "heartworm testing and prevention",
+    "FeLV/FIV testing"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 330-545-2255 to schedule; the site also has pre-surgical information pages.",
+   "hours": "Mon-Fri 7am-4pm; closed Sat, Sun and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cash accepted; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuterclinics.net/",
+    "https://spayneuterclinics.net/services/spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "PAWS of Muskingum County",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Zanesville",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.pawsofmuskingum.org/",
+   "service_area": "Muskingum County, Ohio",
+   "run_by": "volunteer nonprofit (501(c)(3))",
+   "about": "PAWS of Muskingum County is a volunteer-run nonprofit that arranges low-cost spaying and neutering of dogs and cats for Muskingum County residents. It focuses on the pets of seniors, veterans, disabled people and low-income households, schedules mobile spay/neuter clinics in the area and transports animals to other area clinics when owners lack mobility. It also loans live traps and advises people trapping feral cats, and keeps adoptable cats at the Zanesville PetSmart. The group says it has facilitated surgeries for over 2,300 pets in a single year.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "mobile spay/neuter clinics",
+    "transport to spay/neuter appointments",
+    "feral cat trap loans"
+   ],
+   "eligibility": "Services are aimed at seniors, veterans, disabled people and low-income households in Muskingum County.",
+   "prices": [],
+   "booking": "See the Inquiries page of the site to ask about spay/neuter help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pawsofmuskingum.org/",
+    "https://www.pawsofmuskingum.org/what-we-do"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Summit County Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Akron",
+   "street": "752 West Portage Trail",
+   "zip": "44313",
+   "phone": "(330) 487-0333",
+   "website": "https://summithumane.org/resources/pet-food-assistance/",
+   "service_area": "Summit County, Ohio",
+   "run_by": "nonprofit humane society (Humane Society of Summit County)",
+   "about": "The Humane Society of Summit County supplies pet food to partner food pantries around the county so that pet owners can pick it up where they already get groceries. Its page lists seven pantry partners in Akron, Barberton, Cuyahoga Falls and Northfield, each with its own phone number. Supplies depend on availability, and each location sets its own eligibility rules and hours, so the society advises calling ahead. It says over 50,000 pounds of pet food moved through the program in the past year, and donated dry dog and cat food can be dropped at the shelter.",
+   "services": [
+    "pet food through partner food pantries in Summit County",
+    "pet food donation drop-off at the shelter"
+   ],
+   "eligibility": "Set by each partner pantry; call ahead.",
+   "prices": [],
+   "booking": "Call the pantry you plan to visit (list on the society's page).",
+   "hours": "Hours vary by pantry; shelter office Mon-Fri 9:30am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://summithumane.org/resources/pet-food-assistance/"
    ],
    "checked": "December 2026"
   }
