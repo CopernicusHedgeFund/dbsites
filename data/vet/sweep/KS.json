@@ -37,7 +37,13 @@
   "Independence": "2026-12-09",
   "Lansing": "2026-12-09",
   "Maize": "2026-12-09",
-  "Merriam": "2026-12-09"
+  "Merriam": "2026-12-09",
+  "Mission Hills": "2026-12-09",
+  "Ottawa": "2026-12-09",
+  "Pittsburg": "2026-12-09",
+  "Rose Hill": "2026-12-09",
+  "Spring Hill": "2026-12-09",
+  "Tonganoxie": "2026-12-09"
  },
  "records": [
   {
@@ -596,6 +602,55 @@
     "https://www.prairiepaws.org/emporia-spay-neuter",
     "https://www.prairiepaws.org/mobile-spay-neuter-1",
     "https://www.prairiepaws.org/spayneuter",
+    "https://www.prairiepaws.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Prairie Paws Ottawa Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Ottawa",
+   "street": "3173 Hwy K68",
+   "zip": "66067",
+   "phone": "785-242-2967",
+   "website": "https://www.prairiepaws.org/ottawaspayneuter",
+   "service_area": "Ottawa and Franklin County area; the site does not state a residency limit",
+   "run_by": "nonprofit animal shelter (Prairie Paws)",
+   "about": "Prairie Paws runs scheduled low-cost spay and neuter clinics at its Ottawa shelter. Owners submit an online application (up to five pets per application), and once approved they prepay by card a week before the clinic. The flat package covers surgery, a rabies vaccine, a free microchip and a core vaccine, and pets go home the same day with three days of pain medication. Owners who cannot afford the fee are pointed to a free spay/neuter option through a priority pet helpline.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies vaccine",
+    "DAPPV vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "microchip",
+    "three days of pain medication at pick-up"
+   ],
+   "eligibility": "Application must be approved; digital application only. Microchip and vaccines are given unless proof of vaccination or an existing microchip is shown. Owners in urgent need who cannot afford the fee may qualify for free surgery through the priority pet helpline. No income test stated for the paid clinic.",
+   "prices": [
+    {
+     "item": "dog spay or neuter package (effective 1/1/26)",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter package (effective 1/1/26)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online application and surgical consent for an Ottawa clinic date, then prepay by credit or debit card by the deadline in the approval email (one week before the clinic). Drop-off is in the morning; pick-up cats 2-3pm, dogs 3-4pm.",
+   "hours": "Shelter Mon-Sat 9am-6pm, Sun 1-5pm; clinic dates are set by the sign-up page",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment by credit or debit card is required one week before the clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.prairiepaws.org/ottawaspayneuter",
     "https://www.prairiepaws.org/contact-us"
    ],
    "checked": "December 2026"
