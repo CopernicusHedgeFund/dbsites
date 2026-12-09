@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Check and save one batch of vet sweep findings.
+python3 tools/vet_add.py <ST> /tmp/batch.json
+batch.json: {"done_cities": ["City", ...], "state_done": false, "records": [ {...}, ... ]}
+Bad records are refused with the reason (fix and re-run; good ones are saved either way). Duplicates are merged."""
+import json, re, sys, datetime
+from pathlib import Path
+D = Path(__file__).resolve().parent.parent / "data" / "vet" / "sweep"
+KINDS = {"low_cost_vet", "free_vet", "spay_neuter", "vaccines", "emergency_24h", "bill_help", "pet_food", "mobile_clinic",
+         "dental", "euthanasia", "microchip"}
+BAD_HOST = re.compile(r"facebook\.com|instagram\.com|yelp\.com|google\.|petfinder|adoptapet|bestfriends\.org|nextdoor|mapquest|yellowpages", re.I)
+
+
+def words(s):
+    return len(re.findall(r"[A-Za-z0-9$']+", s or ""))
+
+
+def why_not(r, st):
+    if r.get("state") not in (st, "US"): return "state must be " + st
+    if not (r.get("name") or "").strip(): return "no name"
+    k = r.get("kinds") or []
+    if not k or not set(k) <= KINDS: return "kinds must be a list from " + ", ".join(sorted(KINDS))
+    if not (r.get("website") or "").startswith("http") or BAD_HOST.search(r["website"]): return "website must be the organization's own site"
+    src = r.get("src") or []
+    if not src or any(BAD_HOST.search(u) for u in src): return "src must list the own-site or government pages the facts came from"
+    if not (r.get("city") or r.get("service_area")): return "needs a city or a service_area"
+    if words(r.get("about")) < 60: return "about must be 60+ words in our own words, facts only"
+    if len([s for s in (r.get("services") or []) if s.strip()]) < 2: return "list at least 2 services"
+    for p in r.get("prices") or []:
+        if not (p.get("item") and p.get("price") and p.get("as_shown")): return "each price needs item, price and as_shown (month year)"
+    if "emergency_24h" in k and not r.get("open_24h_confirmed"): return "emergency_24h needs open_24h_confirmed: true (own site says 24 hours)"
+    if not r.get("checked"): return "needs checked (e.g. December 2026)"
+    return ""
+
+
+def key(r):
+    return (re.sub(r"[^a-z0-9]", "", r["name"].lower()), (r.get("city") or "").lower())
+
+
+def main():
+    st, batch = sys.argv[1], json.loads(Path(sys.argv[2]).read_text())
+    f = D / f"{st}.json"
+    s = json.loads(f.read_text()) if f.exists() else {"state": st, "state_done": False, "cities": {}, "records": []}
+    have = {key(r): i for i, r in enumerate(s["records"])}
+    added = merged = 0
+    refused = []
+    for r in batch.get("records", []):
+        w = why_not(r, st)
+        if w:
+            refused.append(f'{r.get("name")}: {w}'); continue
+        if key(r) in have:
+            old = s["records"][have[key(r)]]
+            r["kinds"] = sorted(set(old.get("kinds", [])) | set(r["kinds"]))
+            r["src"] = list(dict.fromkeys(old.get("src", []) + r["src"]))
+            if words(old.get("about")) > words(r.get("about")): r["about"] = old["about"]
+            s["records"][have[key(r)]] = r; merged += 1
+        else:
+            have[key(r)] = len(s["records"]); s["records"].append(r); added += 1
+    today = datetime.date.today().isoformat()
+    for c in batch.get("done_cities", []):
+        s["cities"].setdefault(c, today)
+    if batch.get("state_done"): s["state_done"] = True
+    f.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+    print(f"{st}: +{added} new, {merged} merged, {len(refused)} refused; file now has {len(s['records'])} records, {len(s['cities'])} cities done")
+    for x in refused: print("  REFUSED", x)
+
+
+if __name__ == "__main__":
+    main()

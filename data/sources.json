@@ -292,5 +292,15 @@
   "checked": "December 6, 2026",
   "terms_url": "https://creativecommons.org/licenses/by/4.0/",
   "note": "Peer-reviewed studies of UK veterinary records, published open access in Canine Genetics and Epidemiology under the Creative Commons Attribution 4.0 International License, which allows reuse and adaptation with credit. Each article's own license statement was read on the article page. We credit the authors, link the article and the license on every page that uses it, and say that the wording and selection are ours. Each figure was read twice, from two copies of the article."
+ },
+ "org_own_sites": {
+  "name": "Each listed organization's own website, and government program pages",
+  "sites": [
+   "vet"
+  ],
+  "verdict": "cleared",
+  "checked": "December 9, 2026",
+  "terms_url": "",
+  "note": "Facts only (names, addresses, phone numbers, hours, services, published prices and eligibility rules), written in our own words with a link to the organization. Read one page at a time by tools/vet_reader.py, which obeys robots.txt, paces requests, refuses directory and social sites and skips bot-check pages. An organization that asks to be removed is removed."
  }
 }
