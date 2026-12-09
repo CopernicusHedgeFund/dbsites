@@ -1,7 +1,11 @@
 {
  "state": "OH",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Cincinnati": "2026-12-09",
+  "Columbus": "2026-12-09",
+  "Cleveland": "2026-12-09"
+ },
  "records": [
   {
    "state": "OH",
@@ -62,6 +66,259 @@
    "species": "dogs and cats",
    "src": [
     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "United Coalition for Animals (UCAN) Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cincinnati",
+   "street": "2830 Colerain Avenue",
+   "zip": "45225",
+   "phone": "513-721-7387",
+   "website": "https://ucancincinnati.org/",
+   "service_area": "Greater Cincinnati: Boone, Bracken, Brown, Butler, Campbell, Clermont, Dearborn, Franklin, Gallatin, Grant, Hamilton, Kenton, Ohio, Pendleton and Warren counties",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "United Coalition for Animals, founded in 2001, runs a high-volume low-cost spay/neuter clinic in Cincinnati modeled on the ASPCA Spay/Neuter Alliance approach. It also holds a Friday vaccine clinic with low-cost core vaccines, microchips with lifetime registration, heartworm testing and parasite care. Community (unowned) cats are sterilized free if trapped and eartipped, and financial assistance is available for owners who need help. Surgeries and vaccine visits are by appointment only, and the vaccine clinic does not treat sick or injured pets.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "Friday low-cost vaccine clinic",
+    "microchips with lifetime registration",
+    "heartworm and FeLV/FIV testing",
+    "free trap-neuter-return surgery for community cats"
+   ],
+   "eligibility": "Serves the listed Greater Cincinnati counties; healthy pets only for surgery; proof of current rabies vaccine required or a 1-year rabies shot is given for $10; financial assistance available on request.",
+   "prices": [
+    {
+     "item": "owned cat spay/neuter",
+     "price": "$55 (rising to $60 in 2027)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter (trapped, eartipped)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$100 (rising to $120 in 2027)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay",
+     "price": "$125 (rising to $160 in 2027)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 100 lbs surcharge",
+     "price": "+$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine without proof",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required for surgery and for the Friday vaccine clinic, booked online; check-in for surgery starts at 8:00 a.m.; phone answered 9:30 a.m.-2:30 p.m.; urgent vaccine needs by email.",
+   "hours": "Mon-Thu 7:30 am-3:30 pm; Fri 7:30 am-2:00 pm; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards accepted; checks and CareCredit not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ucancincinnati.org/about-us/",
+    "https://ucancincinnati.org/services-pricing-spay-neuter/",
+    "https://ucancincinnati.org/services-and-pricing-wellness/",
+    "https://ucancincinnati.org/vaccine-clinic-appointments/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Columbus Humane Essential Care Center Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Columbus",
+   "street": "3772 South High Street",
+   "zip": "43207",
+   "phone": "614-602-6700",
+   "website": "https://columbushumane.org/checcvet",
+   "service_area": "Columbus and Central Ohio",
+   "run_by": "nonprofit humane society (Columbus Humane)",
+   "about": "The Essential Care Center is a subsidized veterinary clinic run by Columbus Humane for families facing financial challenges and limited access to veterinary care. Fees are fixed and often at or below cost. Friday walk-ins cover healthy-pet wellness and vaccines, Monday walk-ins cover sick pets, and surgery is by appointment released each Monday. It does not see emergencies. It is a separate site from the Hilliard shelter.",
+   "services": [
+    "wellness exams and vaccinations",
+    "spay and neuter surgery",
+    "walk-in sick visits on Mondays",
+    "microchipping",
+    "heartworm testing and treatment"
+   ],
+   "eligibility": "Intended for families facing financial challenges with limited access to veterinary care; people who can reach a private practice are asked to keep using it.",
+   "prices": [
+    {
+     "item": "cat wellness exam with FVRCP and rabies vaccines",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog wellness exam with vaccines and heartworm test",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter under 65 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 65-100 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 100+ lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery consultation",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick walk-in exam",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in wellness Fridays 8AM-3PM; walk-in sick Mondays 8AM-3PM; surgery by appointment (new slots every Monday at 9:00AM for up to 2 weeks ahead).",
+   "hours": "Wellness walk-ins Fri 8AM-3PM; sick walk-ins Mon 8AM-3PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://columbushumane.org/checcvet",
+    "https://www.columbushumane.org/lowcostvaccineclinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Cleveland APL Community Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "dental"
+   ],
+   "city": "Cleveland",
+   "street": "1729 Willey Ave",
+   "zip": "44113",
+   "phone": "216-255-5022",
+   "website": "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
+   "service_area": "Cleveland and East Cleveland residents on assistance; qualifying Cuyahoga County residents",
+   "run_by": "nonprofit (Cleveland Animal Protective League)",
+   "about": "The Cleveland APL's Community Pet Clinic provides veterinary care for pets of qualifying owners, aiming to remove cost barriers so families can keep their pets. Qualifying members get extra discounts on vaccines, microchips, flea treatment, worming and spay/neuter, and access to free pet food. It offers routine care, spay/neuter, dentistry, general surgery, lab work, radiology, euthanasia and cremation. The APL says it does not believe pets should be euthanized solely for economic reasons.",
+   "services": [
+    "vaccines and exams",
+    "spay and neuter for cats, dogs and rabbits",
+    "microchipping",
+    "dentistry and general surgery",
+    "euthanasia and cremation"
+   ],
+   "eligibility": "Pets of Cleveland and East Cleveland residents on financial assistance (SNAP, Medicaid, CHIP, subsidized housing, SSI, TANF, EITC and similar) or unable to access care due to hardship; Cuyahoga County residents seeking euthanasia, living in shelters or public housing, or referred by clinics or agencies; 44113 Neighborhood Pass holders; adopters of APL animals.",
+   "prices": [
+    {
+     "item": "veterinarian exam and consultation",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 or 3 year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 45 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 45 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, cat",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or email the clinic to schedule.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Mentions that declined CareCredit or Scratchpay applications can show hardship for eligibility.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
+    "https://clevelandapl.org/community-pet-clinic/veterinary-services/"
    ],
    "checked": "December 2026"
   }
