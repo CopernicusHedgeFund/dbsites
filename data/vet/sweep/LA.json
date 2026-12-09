@@ -7,7 +7,9 @@
   "Kenner": "2026-12-09",
   "New Orleans": "2026-12-09",
   "Lafayette": "2026-12-09",
-  "Lake Charles": "2026-12-09"
+  "Lake Charles": "2026-12-09",
+  "Ruston": "2026-12-09",
+  "Shreveport": "2026-12-09"
  },
  "records": [
   {
@@ -262,6 +264,98 @@
    "species": "",
    "src": [
     "https://www.medvet.com/?p=479"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Robinson's Rescue Low Cost Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Shreveport",
+   "street": "2515 Line Avenue",
+   "zip": "71104",
+   "phone": "318-221-0017",
+   "website": "https://robinsonsrescue.org/",
+   "service_area": "Northwest Louisiana; free program for residents of Bossier, Caddo, DeSoto, Natchitoches, Sabine and Webster Parishes",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "Robinson's Rescue opened in 2008 as a high-volume, low-cost spay and neuter clinic in Shreveport and says it was the first of its kind in Louisiana. It is not a full-service vet clinic or a shelter: it provides spay and neuter surgery plus a rabies vaccine at the time of surgery. Low-cost surgery is open to any pet owner regardless of income. A second program, SSNIP, gives free spay/neuter and rabies vaccination to pets of lower-income residents of six parishes. Surgery is by appointment only, with curbside check-in at 8:00am to 8:30am and pick-up at 7:30am.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay/neuter",
+    "rabies vaccination at time of surgery",
+    "microchip at time of surgery",
+    "free spay/neuter through SSNIP"
+   ],
+   "eligibility": "Low-cost surgery: open to any pet owner. Free SSNIP program: residents of Bossier, Caddo, DeSoto, Natchitoches, Sabine or Webster Parish who take home $2,100 or less per month, or $3,100 or less per month as a married couple; proof of income (such as a pay stub, Social Security document, food stamps summary or tax return) and a confirmed appointment are required.",
+   "prices": [
+    {
+     "item": "neuter male cat",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay female cat",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter male dog",
+     "price": "$58",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay female dog",
+     "price": "$68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine if not up to date",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge, dog 60 lbs or more",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge, dog 100 lbs or more",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter male feral cat, with rabies vaccine",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay female feral cat, with rabies vaccine",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at time of surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery requires an appointment, scheduled online; paperwork is filled in digitally before noon the day before. SSNIP applicants email or text the application and proof of income before the appointment.",
+   "hours": "Office phone hours Monday-Thursday 9am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "Credit cards only, with a $3 service fee",
+   "species": "dogs and cats",
+   "src": [
+    "https://robinsonsrescue.org/prices/",
+    "https://robinsonsrescue.org/prices/financial-assistance/",
+    "https://robinsonsrescue.org/contact-us/",
+    "https://robinsonsrescue.org/about-robinsons-rescue/",
+    "https://robinsonsrescue.org/prices/pre-post-surgery-info/"
    ],
    "checked": "December 2026"
   }
