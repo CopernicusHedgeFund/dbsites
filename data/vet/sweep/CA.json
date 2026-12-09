@@ -7,7 +7,13 @@
   "San Francisco": "2026-12-09",
   "Fresno": "2026-12-09",
   "Westwood, Los Angeles": "2026-12-09",
-  "Campbell": "2026-12-09"
+  "Campbell": "2026-12-09",
+  "Los Angeles": "2026-12-09",
+  "Simi Valley": "2026-12-09",
+  "Santa Barbara": "2026-12-09",
+  "Mountain View": "2026-12-09",
+  "Poway": "2026-12-09",
+  "Roseville": "2026-12-09"
  },
  "records": [
   {
@@ -252,6 +258,146 @@
    "species": "dogs and cats",
    "src": [
     "https://ccspca.com/?p=24496"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "1850 West 60th Street",
+   "zip": "90047",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Residents of listed zip codes are eligible (for example 90262 and 90746 through December 31, 2026 for the mobile clinic); other City of Los Angeles residents may qualify with a spay/neuter voucher from the city's Free or Discounted Spay & Neuter Certificate program. A maximum of two pets per waitlist entry.",
+   "checked": "December 2026",
+   "service_area": "City of Los Angeles (South Los Angeles and mobile clinic zip codes)",
+   "booking": "Complete the eligibility survey online and join the virtual waitlist; mobile clinic waitlist opens at 6 a.m. on clinic day; no walk-ins; a text message calls you to the clinic.",
+   "name": "ASPCA Spay/Neuter Clinic South Los Angeles",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "mobile_clinic"
+   ],
+   "city": "Los Angeles",
+   "website": "https://clinic.aspca.org/clinics/los-angeles/south-la",
+   "run_by": "national nonprofit (ASPCA)",
+   "about": "The ASPCA operates a spay and neuter clinic on West 60th Street in South Los Angeles and a Los Angeles County mobile spay and neuter clinic. Services are by waitlist rather than walk-in: owners take a short eligibility survey and may add up to two pets to the waitlist, which is not an appointment or a guarantee. For the mobile clinic, the virtual waitlist opens at 6 a.m. on the morning of each clinic and the exact location is shared after acceptance. The ASPCA notes demand is high and capacity is limited.",
+   "services": [
+    "spay and neuter surgery for pets of eligible residents",
+    "mobile spay/neuter clinic across Los Angeles County",
+    "virtual waitlist sign-up after an eligibility survey"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://clinic.aspca.org/clinics/los-angeles/south-la",
+    "https://clinic.aspca.org/clinics/los-angeles/los-angeles-mobile-spay-and-neuter"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Los Angeles; focus on historically excluded areas",
+   "booking": "",
+   "name": "CAMP LA (Community Animal Medicine Project)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Los Angeles",
+   "website": "https://www.snpla.org/",
+   "run_by": "501(c)(3) nonprofit, formerly Spay Neuter Project of Los Angeles",
+   "about": "CAMP, the Community Animal Medicine Project, is a Los Angeles nonprofit formerly known as the Spay Neuter Project of Los Angeles. It provides access to affordable veterinary services in historically excluded areas so pets stay with their families rather than being turned in to shelters. The organization says it has spayed and neutered more than 350,000 cats and dogs and helped cut the euthanasia rate in half at Los Angeles city shelters. Its tagline is low-cost, high quality veterinary care accessible to all.",
+   "services": [
+    "low-cost spay and neuter",
+    "affordable veterinary services in underserved Los Angeles communities"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snpla.org/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Santa Barbara and Santa Maria campuses",
+   "booking": "Use the Make a Veterinary Appointment option on sbhumane.org.",
+   "name": "Santa Barbara Humane",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Santa Barbara",
+   "website": "https://www.sbhumane.org/",
+   "run_by": "501(c)(3) nonprofit humane society founded in 1887",
+   "about": "Santa Barbara Humane is a nonprofit founded in 1887 with campuses in Santa Barbara and Santa Maria. It provides low-cost veterinary care, vaccines and spay and neuter, along with dog training classes, adoption and rehoming services. The organization says it is a local community group not funded by any national agency and relies on community donations. Its website lists veterinary services and appointment booking.",
+   "services": [
+    "low-cost veterinary care",
+    "vaccines",
+    "spay and neuter"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sbhumane.org/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [
+    {
+     "item": "Winter Fix spay/neuter surgery at mobile clinics (through January 31)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "California Central Coast (mobile clinics; Oceano clinic)",
+   "booking": "Use the Inquire about an appointment form on care4paws.org.",
+   "name": "C.A.R.E.4Paws",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "mobile_clinic",
+    "pet_food"
+   ],
+   "city": "Santa Maria",
+   "website": "https://www.care4paws.org/",
+   "run_by": "nonprofit",
+   "about": "C.A.R.E.4Paws supports pet families on California's Central Coast, with a safety net of services for low-income, senior, disabled and unhoused community members. It offers assistance with veterinary care and pet food, support for domestic violence survivors, and mobile clinics for spay and neuter and basic care. Its Winter Fix special offers $25 spay and neuter surgeries at its mobile clinics through January 31, including surgery, post-surgery pain medication, a recovery cone, nail trimming and a rabies vaccine if due.",
+   "services": [
+    "mobile spay/neuter clinics",
+    "vet care and pet food assistance",
+    "support for domestic violence survivors with pets",
+    "vaccines and wellness visits at the Oceano clinic"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.care4paws.org/"
    ]
   }
  ]
