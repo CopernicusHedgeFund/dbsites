@@ -1,7 +1,14 @@
 {
  "state": "IN",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Indianapolis": "2026-12-09",
+  "Carmel": "2026-12-09",
+  "Fort Wayne": "2026-12-09",
+  "Evansville": "2026-12-09",
+  "Fishers": "2026-12-09",
+  "Bloomington": "2026-12-09"
+ },
  "records": [
   {
    "state": "IN",
@@ -145,6 +152,252 @@
    "species": "dogs and cats",
    "src": [
     "https://www.columbus.in.gov/animal-care-services/furry-friends-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Fort Wayne Spay/Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Fort Wayne",
+   "street": "1333 Maycrest Drive",
+   "zip": "46805",
+   "phone": "260-420-7729",
+   "website": "https://humanefw.org/clinic/",
+   "service_area": "Fort Wayne and Allen County; open to the public",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Humane Fort Wayne runs a high-volume, low-cost spay/neuter clinic and a walk-in wellness clinic at its Maycrest Drive site, calling itself Northeast Indiana's only such spay/neuter clinic. The wellness clinic gives non-emergency care, vaccinations and low-cost heartworm and flea prevention on a first-come basis. A separate Clinic Plus location handles ear and skin problems, mild sedated exams and euthanasia. Sick, injured and emergency pets are not seen. Financial assistance applications are available to Allen County residents.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in wellness care and vaccinations",
+    "low-cost heartworm and flea prevention",
+    "community cat package",
+    "Clinic Plus ear, skin and euthanasia services (901 St. Francis Drive)",
+    "online pharmacy"
+   ],
+   "eligibility": "Open to the public. Discounted dog and cat surgery prices apply to clients in ZIP codes 46802, 46803, 46805, 46806, 46808 and 46774. Vet wellness and spay/neuter financial assistance requires Allen County residency and proof of income; one approved application per household per year. Pets must be 3 months and at least 3 pounds for surgery.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, listed ZIP codes",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, listed ZIP codes",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "outdoor community cat package",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery appointment deposit",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or leave a voicemail at 260-420-7729; a $40 deposit holds the appointment. Surgery drop-off is 7:30 AM. Community cat surgeries are walk-in Monday to Thursday, and the site says community cat packages are free for Allen County residents while funding lasts. Wellness is walk-in.",
+   "hours": "Walk-in wellness Tue-Fri 10AM-6PM, Sat 8AM-4PM, closed Sun and Mon; business hours Mon-Fri 8AM-5PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash in person (no personal checks) or online credit/debit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanefw.org/clinic/",
+    "https://humanefw.org/spay-neuter/",
+    "https://humanefw.org/wellness/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Fort Wayne Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fort Wayne",
+   "street": "4914 S. Hanna Street",
+   "zip": "46806",
+   "phone": "260-744-0454",
+   "website": "https://humanefw.org/pet-food-pantry/",
+   "service_area": "Fort Wayne, New Haven and Huntertown (Allen County)",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Fort Wayne Pet Food Pantry has given no-cost pet food to neighbors in need since 2010 and is run by Humane Fort Wayne. It aims to keep pets in loving homes and cut shelter intake. Free distributions are held at several sites each week or month, and no ID is required. Homebound pet owners can ask for delivery through a request form.",
+   "services": [
+    "free pet food distributions at five sites",
+    "pet food delivery for homebound owners"
+   ],
+   "eligibility": "No ID required. Homebound owners apply with the delivery request form.",
+   "prices": [],
+   "booking": "Walk up at a site. Hanna Street (4914 S. Hanna St.): every Saturday 9-11AM. Waynedale Methodist Church (2501 Church St.): every Tuesday 4:30-5:30PM. New Haven Community Center (7500 IN 930): 4th Tuesday 10-11AM. Trinity English Lutheran Church (450 W. Washington Blvd.): first Thursday 10-11AM. Life House Church Huntertown (16021 Lima Rd.): second Tuesday and last Saturday 9-11AM.",
+   "hours": "See distribution schedule",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanefw.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Monroe County Humane Association Nonprofit Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Bloomington",
+   "street": "791 S Fieldstone Blvd",
+   "zip": "47403",
+   "phone": "812-333-6242",
+   "website": "https://monroehumane.org/nonprofit-veterinary-clinic/",
+   "service_area": "Monroe County and surrounding area",
+   "run_by": "nonprofit humane association",
+   "about": "The Monroe County Humane Association operates a nonprofit veterinary clinic at its Animal Care Campus in Bloomington. It treats injuries, illnesses and general wellness for dogs and cats using a tiered, low-cost price list, with a lower subsidized price for clients who show proof of hardship or government assistance. Exam fees are prepaid when booking. The clinic also offers digital X-ray, bloodwork, humane euthanasia and cremation, and it states it is not a free service.",
+   "services": [
+    "wellness and sick exams",
+    "vaccines, preventives and tests",
+    "digital X-ray and bloodwork",
+    "routine parasite diagnostics",
+    "microchips",
+    "humane euthanasia and cremation"
+   ],
+   "eligibility": "Open to all; subsidized prices need proof of financial hardship or participation in a government assistance program (bank statement, government document or equivalent).",
+   "prices": [
+    {
+     "item": "wellness exam (subsidized)",
+     "price": "$50 ($20)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick exam (subsidized)",
+     "price": "$60 ($30)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (subsidized)",
+     "price": "$25 ($15)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DAPP (subsidized)",
+     "price": "$22 ($18)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP (subsidized)",
+     "price": "$22 ($18)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (subsidized)",
+     "price": "$18 ($15)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (subsidized)",
+     "price": "$25 ($15)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 812-333-6242 or email reception@monroehumane.org; exam fee must be prepaid at scheduling under the policy effective October 20, 2026.",
+   "hours": "Campus Mon 10am-4pm, Tue-Thu 10am-6pm; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment by phone, online form or in person.",
+   "species": "dogs and cats",
+   "src": [
+    "https://monroehumane.org/nonprofit-veterinary-clinic/",
+    "https://monroehumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Monroe County Humane Association Pet Food and Supply Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bloomington",
+   "street": "791 S Fieldstone Blvd",
+   "zip": "47403",
+   "phone": "812-333-6242",
+   "website": "https://monroehumane.org/pet-food-supply-pantry/",
+   "service_area": "Monroe County residents",
+   "run_by": "nonprofit humane association",
+   "about": "The pantry gives monthly extra pet food and supplies to Monroe County families facing temporary financial hardship; it is meant as a supplement, not a pet's only food. Approval lasts six months and needs proof of hardship, current rabies vaccination and proof of spay/neuter within four months. Allotments depend on pet size and donations, and support covers up to three animals per household.",
+   "services": [
+    "dry and wet pet food by pet size",
+    "specialty items such as wheelchairs, ramps and pads when available"
+   ],
+   "eligibility": "Monroe County residents only, one applicant per household, proof of financial hardship (renewed every six months), current rabies vaccines, proof of spay/neuter within four months unless medically inadvisable.",
+   "prices": [],
+   "booking": "Download and submit the application on the pantry page; pickup at the Animal Care Campus.",
+   "hours": "Mon 10 AM-4 PM; Tue-Thu 10 AM-6 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://monroehumane.org/pet-food-supply-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Monroe County Humane Association Spay/Neuter Vouchers",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Bloomington",
+   "street": "791 S Fieldstone Blvd",
+   "zip": "47403",
+   "phone": "812-333-6242",
+   "website": "https://monroehumane.org/spay-neuter-assistance/",
+   "service_area": "Monroe, Greene, Owen and Lawrence counties",
+   "run_by": "nonprofit humane association",
+   "about": "The Monroe County Humane Association gives spay and neuter vouchers to people who take part in a government assistance program. Each voucher is worth a fixed amount toward surgery and can be used at PetsAlive or any clinic that agrees to accept it. Households are limited in how many vouchers they can hold, and vouchers expire after three months, though staff can reissue them. Owners outside the four counties are sent to Pet Friendly Services of Indiana.",
+   "services": [
+    "spay/neuter vouchers for cats ($30) and dogs ($50)",
+    "voucher redeemable at PetsAlive or other participating clinics"
+   ],
+   "eligibility": "Participation in a government assistance program (benefit and income qualifiers on the site); residents of Monroe, Greene, Owen or Lawrence counties; pets must be current on rabies. Maximum 3 vouchers per household.",
+   "prices": [
+    {
+     "item": "cat voucher value",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog voucher value",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a voucher on the site, call 812-333-6242 or email receptionist@monroehumane.org; confirm the clinic accepts it before booking.",
+   "hours": "Mon 10am-4pm, Tue-Thu 10am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://monroehumane.org/spay-neuter-assistance/"
    ],
    "checked": "December 2026"
   }
