@@ -4,7 +4,8 @@
  "cities": {
   "Atlanta": "2026-12-09",
   "Marietta": "2026-12-09",
-  "Savannah": "2026-12-09"
+  "Savannah": "2026-12-09",
+  "Cumming": "2026-12-09"
  },
  "records": [
   {
@@ -287,6 +288,108 @@
    "species": "dogs and cats",
    "src": [
     "https://www.medvet.com/?p=52650"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Forsyth County Affordable Pet Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental"
+   ],
+   "city": "Cumming",
+   "street": "4440 Keith Bridge Road",
+   "zip": "30041",
+   "phone": "(770) 887-6480",
+   "website": "https://www.forsythpets.org/affordable-pet-wellness-clinic/",
+   "service_area": "Forsyth County and surrounding area; open to everyone",
+   "run_by": "Humane Society of Forsyth County (nonprofit no-kill shelter)",
+   "about": "Appointment-only preventive care clinic run by the Humane Society of Forsyth County. It is open to everyone, with no need to have adopted from the shelter or to meet financial requirements. It covers exams, vaccines, tests, microchips, deworming, dental cleaning, heartworm treatment and spay/neuter surgery, which are done on Tuesday through Thursday. It does not handle emergencies, advanced diagnostics, hospitalization or orthopedic surgery, so serious illness needs a full-service vet.",
+   "services": [
+    "wellness exams",
+    "dog and cat vaccines",
+    "microchip implant and registration",
+    "heartworm and feline combo tests",
+    "heartworm treatment",
+    "dental cleaning",
+    "spay and neuter surgery",
+    "fecal tests and deworming"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical exam",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 yr rabies vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3 yr rabies vaccine (proof of previous rabies vaccine required)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP vaccine",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implant and registration",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter",
+     "price": "$220.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay",
+     "price": "$260.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$140.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$27.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required: schedule online or call (770) 887-6480. Surgeries Tuesday through Thursday by appointment; dogs leashed, cats in carriers, feral cats in humane traps.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Apple Pay and major credit cards; no checks or CareCredit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.forsythpets.org/affordable-pet-wellness-clinic/",
+    "https://www.forsythpets.org/spay-neuter-surgeries/"
    ],
    "checked": "December 2026"
   }
