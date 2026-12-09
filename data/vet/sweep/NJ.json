@@ -7,7 +7,13 @@
   "Hoboken": "2026-12-09",
   "Montclair": "2026-12-09",
   "Cherry Hill": "2026-12-09",
-  "Paramus": "2026-12-09"
+  "Paramus": "2026-12-09",
+  "Camden": "2026-12-09",
+  "Clifton": "2026-12-09",
+  "East Brunswick": "2026-12-09",
+  "Edgewater": "2026-12-09",
+  "Edison": "2026-12-09",
+  "Hackettstown": "2026-12-09"
  },
  "records": [
   {
@@ -201,6 +207,36 @@
    "species": "dogs and cats",
    "src": [
     "https://bergencountynj.gov/?p=777"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Passaic County SPCA Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Hawthorne",
+   "street": "794 Lafayette Avenue",
+   "zip": "",
+   "phone": "973-773-0459",
+   "website": "https://pc-spca.org/pet-pantry",
+   "service_area": "Passaic County residents, including Clifton and Wayne",
+   "run_by": "volunteer nonprofit SPCA",
+   "about": "The Passaic County SPCA runs a pet pantry from its headquarters in Hawthorne, open one afternoon a month for county residents in financial need. Clients fill out a form and bring photo ID and proof of residency and income. Food and treats, mostly for dogs and cats, go out first come, first served. Pickup is contactless: clients wait in their cars, phone the volunteer, and collect bagged food from the front porch. Clients must resubmit their information every six months.",
+   "services": [
+    "monthly pet food and treat distribution",
+    "contactless car-side pickup"
+   ],
+   "eligibility": "Passaic County residents in need. Bring a valid photo ID, proof of county residency (a utility bill), proof of income (pay stub, tax return or current Families First Card), and proof of pet spay/neuter or willingness to have it done. Information is resubmitted every six months.",
+   "prices": [],
+   "booking": "Come on pantry day, complete the application form (downloadable in advance), park, stay in the vehicle and call 973-773-0459 with your full name; volunteers call back when the bags are ready.",
+   "hours": "First Saturday of each month, 1pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats mainly",
+   "src": [
+    "https://pc-spca.org/pet-pantry"
    ],
    "checked": "December 2026"
   }
