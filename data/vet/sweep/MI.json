@@ -37,7 +37,13 @@
   "Dearborn": "2026-12-09",
   "East Grand Rapids": "2026-12-09",
   "Ferndale": "2026-12-09",
-  "Hastings": "2026-12-09"
+  "Hastings": "2026-12-09",
+  "Jackson": "2026-12-09",
+  "Muskegon": "2026-12-09",
+  "Roosevelt Park": "2026-12-09",
+  "Saginaw": "2026-12-09",
+  "Southfield": "2026-12-09",
+  "Southgate": "2026-12-09"
  },
  "records": [
   {
@@ -676,6 +682,75 @@
    "species": "dogs and cats",
    "src": [
     "https://ac.ingham.org/community_outreach/community_outreach_center.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Big Lake Community Animal Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Muskegon",
+   "street": "1827 W. Sherman Blvd.",
+   "zip": "49441",
+   "phone": "(231) 799-1074",
+   "website": "https://biglakehumane.org/services/",
+   "service_area": "Muskegon area and West Michigan",
+   "run_by": "nonprofit humane society clinic",
+   "about": "Big Lake Community Animal Clinic is the nonprofit clinic of Big Lake Humane Society in Muskegon. It describes itself as non-profit, low-cost and available to everyone, offering wellness care, spay and neuter, general surgery and pet dental services for owned and shelter pets. Visits are by appointment, plus monthly walk-in vaccine events in 2026 that include free canine DHPP and feline HCP vaccines. It is a wellness clinic, not an emergency clinic.",
+   "services": [
+    "wellness care",
+    "spay and neuter",
+    "general surgery",
+    "pet dental services",
+    "walk-in vaccine events with free DHPP and feline HCP vaccines",
+    "online pharmacy"
+   ],
+   "eligibility": "Available to everyone. Pets must be healthy to receive vaccines at walk-in events.",
+   "prices": [],
+   "booking": "Appointment only, call (231) 799-1074 (also for spay/neuter pricing and openings). Walk-in vaccine events in 2026: Apr 25, May 9, Jun 13 (Saturdays, 10am-12pm) and Jul 10, Aug 7, Sep 4, Oct 2, Nov 13 (Fridays, 1-4pm) at the clinic address.",
+   "hours": "Mon-Fri 9am-4pm, closed 12pm-1pm for lunch; hours can vary while part-time vets are used",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://biglakehumane.org/services/",
+    "https://biglakehumane.org/connect-with-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Saginaw County",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Saginaw",
+   "phone": "989-501-8672",
+   "website": "https://www.humanesocietyofsaginawcounty.org/",
+   "service_area": "Saginaw County",
+   "run_by": "independent volunteer-run nonprofit humane society",
+   "about": "The Humane Society of Saginaw County is an independent 501(c)(3), funded by donations and run by unpaid volunteers with no office or shelter; it is not county animal control. It offers low or no-cost subsidized spay and neuter for owned pets and trap-neuter-return help for community cats through applications on its site, and gives free pet food and supplies to households in financial hardship. It states there is currently a waitlist for spay and neuter.",
+   "services": [
+    "subsidized spay/neuter for owned dogs and cats",
+    "trap-neuter-return for community cats",
+    "free pet food and supplies for households in hardship"
+   ],
+   "eligibility": "Saginaw County residents in need; apply through the online assistance forms.",
+   "prices": [],
+   "booking": "Apply using the Fix Your Dog, Fix Your Cat, TNR Help or Need Pet Food application links on the Applications For Assistance page; phone 989-501-8672. A spay/neuter waitlist is in place.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietyofsaginawcounty.org/",
+    "https://www.humanesocietyofsaginawcounty.org/services-4"
    ],
    "checked": "December 2026"
   }
