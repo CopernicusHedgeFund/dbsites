@@ -409,6 +409,73 @@
     "https://alexandriaanimals.org/other-community-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Loudoun County Animal Services Low-Cost Clinics",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Leesburg",
+   "street": "42225 Adoption Dr",
+   "zip": "20175",
+   "phone": "703-777-0406",
+   "website": "https://www.loudoun.gov/3906",
+   "service_area": "Loudoun County",
+   "run_by": "county animal services (Loudoun County)",
+   "about": "Loudoun County Animal Services holds recurring low-cost vaccine and microchip drive-through clinics at its Leesburg shelter, plus income-qualified spay/neuter clinics for county residents and separate clinics for outdoor, feral and barn cats. Pet owners register for surgery spots online, bring proof of residency and, for the income-qualified clinic, proof of benefits or income. Payment is due at drop-off, and the county accepts cash, check and major cards.",
+   "services": [
+    "low-cost rabies, DHPP and FVRCP vaccine clinics",
+    "microchips",
+    "income-qualified spay/neuter for cats and dogs",
+    "barn and outdoor cat spay/neuter clinics",
+    "dog licenses"
+   ],
+   "eligibility": "Spay/neuter: proof of Loudoun residency and income qualification, such as WIC, Medicaid, TANF, SNAP, free school lunch or Social Security benefits, or income at 50% of area median. Barn and outdoor cat clinic: Loudoun residency and registration; cats arrive in a humane trap. Vaccine clinics: limit four pets per family per clinic.",
+   "prices": [
+    {
+     "item": "rabies vaccine, cat or dog",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine, dogs",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cats",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15, free for Loudoun County residents",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "income-qualified spay/neuter, cats",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "income-qualified spay/neuter, dogs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: sign up online for a reserved spot (links open on the morning of the month before the clinic). Vaccine clinics: drive up at posted dates; next listed Thursday December 17, 2026, 9-11am.",
+   "hours": "Vaccine clinic Thursday Dec 17, 2026, 9am-11am",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check, Visa, Mastercard, Discover, American Express, Apple Pay",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.loudoun.gov/3906"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
