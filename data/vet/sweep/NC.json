@@ -19,7 +19,13 @@
   "Boone": "2026-12-09",
   "Chapel Hill": "2026-12-09",
   "Concord": "2026-12-09",
-  "Hickory": "2026-12-09"
+  "Hickory": "2026-12-09",
+  "Jamestown": "2026-12-09",
+  "Mooresville": "2026-12-09",
+  "Sanford": "2026-12-09",
+  "Wake Forest": "2026-12-09",
+  "Apex": "2026-12-09",
+  "Morrisville": "2026-12-09"
  },
  "records": [
   {
@@ -930,6 +936,48 @@
    "src": [
     "https://www.matthews.carolinavet.com/site/lp2a1-emergency-vet"
    ]
+  },
+  {
+   "state": "NC",
+   "name": "SPCA of Wake County Vaccine Clinics and Pet Food Assistance",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Raleigh",
+   "street": "300 Petfinder Lane",
+   "zip": "27603",
+   "phone": "919-772-0211",
+   "website": "https://spcawake.org/services/",
+   "service_area": "Wake County (Raleigh, Cary, Apex, Morrisville, Wake Forest and surrounding towns)",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA of Wake County runs community programs beyond its spay/neuter clinic. Its low-cost vaccine and microchip clinics offer vaccines, microchips, collars and ID tags for $10 and under. The society also gives free pet food and supplies to owners facing hardship, and its AniMeals program delivers food to low-income homebound seniors. A free Pet Helpline links people to local resources for vet care, food, behavior and rehoming, and a trap-rental and community cat program supports outdoor cat caretakers.",
+   "services": [
+    "low-cost vaccine and microchip clinics",
+    "free pet food and supplies for owners in hardship",
+    "AniMeals food delivery for low-income homebound seniors",
+    "free Pet Helpline",
+    "community cat support with trap rentals"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "vaccines, microchips, collars and ID tags at community clinics",
+     "price": "$10 and under",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the Pet Helpline or see the SPCA Wake website for clinic dates and food assistance requests.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcawake.org/services/",
+    "https://spcawake.org/?p=8305"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
