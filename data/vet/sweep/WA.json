@@ -13,7 +13,13 @@
   "Lacey": "2026-12-09",
   "Lynnwood": "2026-12-09",
   "Puyallup": "2026-12-09",
-  "Redmond": "2026-12-09"
+  "Redmond": "2026-12-09",
+  "Tacoma": "2026-12-09",
+  "Bellevue": "2026-12-09",
+  "Federal Way": "2026-12-09",
+  "Issaquah": "2026-12-09",
+  "Kent": "2026-12-09",
+  "Mount Vernon": "2026-12-09"
  },
  "records": [
   {
@@ -515,6 +521,46 @@
    "src": [
     "https://www.thehumanesociety.org/services/spay-neuter/",
     "https://www.thehumanesociety.org/mvu/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Northwest Spay & Neuter Center",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tacoma",
+   "street": "6401 Pacific Ave",
+   "zip": "98408",
+   "phone": "(253) 627-7729",
+   "website": "https://auburnvalleyhs.org/nwsnc/",
+   "service_area": "Pierce and King counties; income-qualified households",
+   "run_by": "nonprofit (Auburn Valley Humane Society)",
+   "about": "Northwest Spay & Neuter Center in Tacoma is a nonprofit wellness and surgery clinic run by Auburn Valley Humane Society for income-qualified households. It performs spay and neuter surgery for healthy dogs and cats over eight weeks old and at least two pounds, with every surgery including a veterinarian exam, sedation, pain medicine, general anesthesia and an abdominal tattoo. Separate wellness visits cover vaccines, microchips, deworming and flea treatment. It is not a full-service clinic and does not treat sick or injured pets. A Responsi-Bull program supports spay, neuter and microchip services for pit bull type dogs, and a Community Cats program offers separate pricing. Appointments are requested online.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccinations",
+    "microchipping",
+    "deworming and flea treatment",
+    "community cat spay/neuter program",
+    "Responsi-Bull program for pit bull type dogs"
+   ],
+   "eligibility": "Services are for households qualified by income; healthy cats and dogs over 8 weeks and at least 2 pounds. Does not treat sick or injured pets.",
+   "prices": [],
+   "booking": "Request an appointment online; for same-day wellness appointments call 253-627-7729.",
+   "hours": "Monday-Friday 10 AM-12 PM and 1 PM-5 PM (closed for lunch)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://auburnvalleyhs.org/nwsnc/",
+    "https://auburnvalleyhs.org/surgery-services/",
+    "https://auburnvalleyhs.org/wellness-services/",
+    "https://auburnvalleyhs.org/pet-food-pantry/"
    ],
    "checked": "December 2026"
   }
