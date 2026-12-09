@@ -9,7 +9,12 @@
   "Fairfax": "2026-12-09",
   "Charlottesville": "2026-12-09",
   "Fredericksburg": "2026-12-09",
-  "Leesburg": "2026-12-09"
+  "Leesburg": "2026-12-09",
+  "Arlington": "2026-12-09",
+  "Manassas": "2026-12-09",
+  "Mechanicsville": "2026-12-09",
+  "Brandermill": "2026-12-09",
+  "Falls Church": "2026-12-09"
  },
  "records": [
   {
@@ -729,6 +734,75 @@
     "https://www.caspca.org/microchip-and-vaccine-clinics",
     "https://www.caspca.org/compassionate-care-clinics",
     "https://www.caspca.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Richmond SPCA Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Richmond",
+   "street": "2519 Hermitage Rd",
+   "zip": "23220",
+   "phone": "804-521-1300",
+   "website": "https://richmondspca.org/pet-help/pet-pantry/",
+   "service_area": "Richmond area; additional partner pantries across the community",
+   "run_by": "nonprofit SPCA",
+   "about": "The Richmond SPCA operates a free pet pantry that provides food and supplies so financial hardship does not force a pet out of its home. The pantry is hosted in a free-standing shed near the main entrance of the humane center and can be visited whenever the center is open. Supply levels can be checked by phone before visiting. The page also links a map of additional pet pantries hosted around the community, and the pantry runs on donated unopened cat and dog food.",
+   "services": [
+    "free cat and dog food",
+    "pet supplies",
+    "map of other community pet pantries"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Visit during humane center open hours; call the front desk to check supply levels.",
+   "hours": "Humane center hours: Sun-Mon noon-5pm; Tue-Fri noon-7pm; Sat 11am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://richmondspca.org/pet-help/pet-pantry/",
+    "https://richmondspca.org/pet-help/veterinary-services/full-service-hospital/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Animal Welfare League of Arlington Low-Cost Pet Services",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Arlington",
+   "street": "2650 S Arlington Mill Dr",
+   "phone": "(703) 931-9241",
+   "website": "https://www.awla.org/services/for-pets/",
+   "service_area": "Arlington County and Northern Virginia",
+   "run_by": "nonprofit animal welfare league",
+   "about": "The Animal Welfare League of Arlington offers rabies and distemper vaccines and microchips at low-cost clinics held through the year, Community Care Clinics that provide pet care alongside human wellness resources, low-cost spay/neuter vouchers redeemed at partner veterinarians, and a Veterinary Assistance Program that helps owners who cannot afford emergency veterinary care. Its event calendar lists recurring vaccine and microchip sessions at the shelter. It also runs a pet pantry for local families.",
+   "services": [
+    "low-cost rabies and distemper vaccines",
+    "microchipping",
+    "Community Care Clinics",
+    "spay/neuter vouchers",
+    "Veterinary Assistance Program for emergency care",
+    "pet pantry"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the events page for vaccine and microchip dates; call the front desk at (703) 931-9241 about vouchers and assistance.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.awla.org/services/for-pets/",
+    "https://www.awla.org/event"
    ],
    "checked": "December 2026"
   }
