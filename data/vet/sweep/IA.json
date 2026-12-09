@@ -7,7 +7,13 @@
   "West Des Moines": "2026-12-09",
   "Ankeny": "2026-12-09",
   "Clive": "2026-12-09",
-  "Urbandale": "2026-12-09"
+  "Urbandale": "2026-12-09",
+  "Cedar Falls": "2026-12-09",
+  "Davenport": "2026-12-09",
+  "Dubuque": "2026-12-09",
+  "Iowa City": "2026-12-09",
+  "Sioux City": "2026-12-09",
+  "Ames": "2026-12-09"
  },
  "records": [
   {
@@ -157,6 +163,50 @@
    "species": "",
    "src": [
     "https://bluepearlvet.com/hospital/des-moines/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Siouxland Humane Society",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Sioux City",
+   "street": "1015 Tri View Avenue",
+   "zip": "51103",
+   "phone": "(712) 252-2614",
+   "website": "https://www.siouxlandhumanesociety.org/",
+   "service_area": "Sioux City and the Siouxland area",
+   "run_by": "nonprofit humane society",
+   "about": "Siouxland Humane Society in Sioux City runs several assistance programs for pet owners. A funding program pays the initial exam fee for sick or injured pets and helps with unaffordable emergency veterinary costs, and spay and neuter assistance includes a Spay the Mom Cat program for people who surrender a litter. The pet food bank gives temporary dry food help, subject to donations. Microchips with lifetime registration are sold without an appointment. Applicants for the funded programs must complete an application and meet its guidelines.",
+   "services": [
+    "vet bill assistance for exams and emergency treatment",
+    "spay/neuter assistance programs including Spay the Mom Cat",
+    "temporary dry pet food bank",
+    "microchipping with lifetime registration"
+   ],
+   "eligibility": "Vet assistance and spay/neuter assistance require an application and meeting the shelter's established guidelines. Pet food bank: for owners in temporary hardship; dry food only, no custom orders, and availability depends on donations.",
+   "prices": [
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (712) 252-2614 ext. 0 to request an application. Microchips: no appointment needed.",
+   "hours": "Tue-Fri 11:00am-5:00pm; microchipping Tue-Fri 11am-5pm, Sat 10am-5pm, Sun noon-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.siouxlandhumanesociety.org/services/vet-assistance/",
+    "https://www.siouxlandhumanesociety.org/services/spayneuter-assistance/",
+    "https://www.siouxlandhumanesociety.org/services/pet-food-bank/",
+    "https://www.siouxlandhumanesociety.org/services/microchipping/"
    ],
    "checked": "December 2026"
   }
