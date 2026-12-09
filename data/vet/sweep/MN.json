@@ -19,7 +19,13 @@
   "Eden Prairie": "2026-12-09",
   "Edina": "2026-12-09",
   "Minnetonka": "2026-12-09",
-  "New Hope": "2026-12-09"
+  "New Hope": "2026-12-09",
+  "Oakdale": "2026-12-09",
+  "Prior Lake": "2026-12-09",
+  "Richfield": "2026-12-09",
+  "Roseville": "2026-12-09",
+  "Savage": "2026-12-09",
+  "Brooklyn Park": "2026-12-09"
  },
  "records": [
   {
@@ -508,6 +514,78 @@
    "src": [
     "https://www.animalhumanesociety.org/resource/pet-food-pantry-pop-ups",
     "https://www.animalhumanesociety.org/outreach/community-outreach-pet-food-distribution-locations"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "MARS Veterinary Services (Midwest Animal Rescue & Services)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Brooklyn Park",
+   "street": "4112 83rd Ave N",
+   "zip": "55443",
+   "phone": "763-463-9391",
+   "website": "https://www.midwestanimalrescue.org/our-services",
+   "service_area": "Twin Cities",
+   "run_by": "nonprofit veterinary clinic of a nonprofit rescue",
+   "about": "MARS Veterinary Services is a nonprofit clinic in Brooklyn Park run by Midwest Animal Rescue & Services. It cares for dogs and cats, including rescue animals and community pets, and says it offers affordable, transparent pricing, with visits helping fund the rescue's work. Services run from wellness exams and vaccines to spay and neuter surgery, dental care, diagnostics, chronic condition management and microchipping. Appointments are required for every visit, and it is not an emergency hospital.",
+   "services": [
+    "annual exams and wellness visits",
+    "core and lifestyle vaccines",
+    "spay and neuter surgery",
+    "dental cleanings and extractions",
+    "diagnostics and heartworm and parasite testing",
+    "chronic condition management",
+    "microchipping"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "basic exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay",
+     "price": "starting at $425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter",
+     "price": "starting at $375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping",
+     "price": "$48",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required: call 763-463-9391 or email the clinic through its contact page.",
+   "hours": "Wednesday-Friday 8 a.m.-6 p.m.; alternating Tuesdays 8 a.m.-6 p.m. and Saturdays 8 a.m.-12 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.midwestanimalrescue.org/our-services",
+    "https://www.midwestanimalrescue.org/vet-clinic-contact",
+    "https://www.midwestanimalrescue.org/about-our-clinic"
    ],
    "checked": "December 2026"
   }
