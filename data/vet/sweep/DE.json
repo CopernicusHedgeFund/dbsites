@@ -1,7 +1,11 @@
 {
  "state": "DE",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Wilmington": "2026-12-09",
+  "Newark": "2026-12-09",
+  "Hockessin": "2026-12-09"
+ },
  "records": [
   {
    "state": "DE",
@@ -69,6 +73,151 @@
    "species": "",
    "src": [
     "https://dhss.delaware.gov/dph/petfoodbank.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Humane Animal Partners Low-Cost Wellness, Spay/Neuter and Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Wilmington",
+   "street": "701 A. St.",
+   "zip": "19801",
+   "phone": "(302) 571-0111",
+   "website": "https://www.humaneanimalpartners.org/services/vet-care/",
+   "service_area": "New Castle County (Wilmington and Stanton/Christiana); Rehoboth location for southern Delaware",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Animal Partners runs low-cost services at its Wilmington and Stanton/Christiana centers, with a Rehoboth location for the south. Walk-in wellness exams are offered Wednesdays 9AM to 12PM at Wilmington, other wellness visits are by appointment, and spay/neuter runs on set weekdays. Separate monthly vaccine clinics need no appointment or exam fee. Its pet food pantry hands out food during business hours, limited to one visit per month. Interest-free payment plans are available through Cherry.",
+   "services": [
+    "wellness exams",
+    "spay and neuter surgery for dogs and cats",
+    "vaccines and microchips",
+    "walk-in vaccine clinics",
+    "pet food pantry"
+   ],
+   "eligibility": "Spay/neuter for dogs and cats only, over 3 months old (cats at least 3 lbs, dogs at least 5 lbs); pet food pantry is for family pets only, once per month.",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "express exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 or 3 yr)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, 0-30 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, 0-30 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic rabies",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic DHPP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wilmington (302) 571-0111; Stanton/Christiana (302) 998-2281; Rehoboth (302) 200-7159. Vaccine clinics are first come, first served (about 9am-11am on listed Saturdays).",
+   "hours": "Wednesday walk-in wellness 9AM-12PM at Wilmington",
+   "open_24h_confirmed": false,
+   "payment": "Interest-free payment plans through Cherry; non-refundable booking deposit applied to the final total.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humaneanimalpartners.org/services/vet-care/",
+    "https://www.humaneanimalpartners.org/services/spay-neuter/",
+    "https://www.humaneanimalpartners.org/services/vaccination-clinics/",
+    "https://www.humaneanimalpartners.org/services/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Faithful Friends Animal Society Community Veterinary Care and Pet Food Bank",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "New Castle",
+   "street": "165 Airport Rd",
+   "zip": "19720",
+   "phone": "(302) 792-7387",
+   "website": "https://faithfulfriends.us/veterinary-care/",
+   "service_area": "New Castle County, Delaware",
+   "run_by": "nonprofit animal shelter",
+   "about": "Faithful Friends Animal Society operates a community veterinary clinic at its New Castle shelter campus offering low-cost spay/neuter, vaccinations and routine exams by appointment only, with outpatient care only and no X-rays or emergency services. Owners on public assistance may qualify for Delaware's subsidized spay/neuter program. The shelter also keeps a free pet food and supply bank and offers pet food delivery on the first Saturday of each month to people who cannot drive.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccinations",
+    "routine exams",
+    "community cat TNR by appointment",
+    "free pet food and supply bank",
+    "monthly pet food delivery"
+   ],
+   "eligibility": "Clinic by appointment only; food delivery is for people unable to leave home or without transportation within New Castle County.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$160-$240",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Text or call (302) 792-PETS (7387) to schedule; food delivery sign-up form closes the Wednesday before delivery.",
+   "hours": "Clinic Mon & Fri 9:00a.m.-5:00p.m.; Tue-Thu 9:00a.m.-6:00p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://faithfulfriends.us/veterinary-care/",
+    "https://faithfulfriends.us/faithful-friends-food-delivery/"
    ],
    "checked": "December 2026"
   }
