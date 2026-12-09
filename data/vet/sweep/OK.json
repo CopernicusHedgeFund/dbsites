@@ -1,6 +1,6 @@
 {
  "state": "OK",
- "state_done": false,
+ "state_done": true,
  "cities": {},
  "records": [
   {
@@ -147,6 +147,40 @@
    "species": "",
    "src": [
     "https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources/Free-and-Low-Cost-Pet-Food-and-Supplies"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Bella SPCA Non-Profit Veterinary Hospital and Veterinary Assistance Program",
+   "kinds": [
+    "low_cost_vet",
+    "bill_help"
+   ],
+   "city": "Oklahoma City",
+   "street": "9101 S. Western Ave. #120",
+   "zip": "73139",
+   "phone": "405-286-2827",
+   "website": "https://www.bellaspca.org/",
+   "service_area": "Oklahoma; hospital in Oklahoma City, open to the public",
+   "run_by": "nonprofit 501(c)(3) founded in 2006",
+   "about": "Bella SPCA runs a nonprofit veterinary hospital in southwest Oklahoma City that is open to the public and says its prices are lower than most clinics in the city. Its Veterinary Assistance Program pays for treatment of sick or injured pets for owners who are low-income, elderly or have a terminally ill pet. Based on income, owners pay all, some or none of the cost. Treatment funded by the program is done only at the Bella hospital, which is not an emergency facility.",
+   "services": [
+    "nonprofit veterinary hospital open to the public",
+    "funded treatment for sick or injured pets",
+    "online appointment booking"
+   ],
+   "eligibility": "Veterinary Assistance Program: owner 18 or older, living in Oklahoma, with valid photo ID; current proof of income or benefits (pay stub, unemployment letter, SSI or disability letter, SNAP, housing assistance or Soonercare letter) for every adult in the household. Not covered: routine wellness exams, vaccines, flea/tick and heartworm preventatives, spay/neuter, basic dental cleaning, long-term care, strays, ferals, fostered pets, or care already performed. One funding instance per household per 12 months. Cats must live indoors.",
+   "prices": [],
+   "booking": "Hospital appointments by phone or online booking. For assistance, submit an application first and wait for approval; do not book your own appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.bellaspca.org/",
+    "https://www.bellaspca.org/veterinary-assistance",
+    "https://www.bellaspca.org/about-our-cause-1"
    ],
    "checked": "December 2026"
   }
