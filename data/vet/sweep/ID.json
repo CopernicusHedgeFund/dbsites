@@ -1,0 +1,160 @@
+{
+ "state": "ID",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "ID",
+   "name": "Idaho Humane Society Veterinary Medical Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "dental"
+   ],
+   "city": "Boise",
+   "phone": "(208) 342-3599",
+   "service_area": "Treasure Valley; open to the public; feral cat clinic limited to Ada County",
+   "run_by": "nonprofit humane society",
+   "website": "https://idahohumanesociety.org/veterinary/hospital-price-list/",
+   "about": "The Idaho Humane Society runs a general-practice veterinary hospital that offers affordable spay/neuter, wellness exams, vaccines, microchips, dental work, mass removals and other surgeries to the public, with a stated focus on owners who could not otherwise afford care. It performs nearly 10,000 spay/neuter surgeries a year by appointment. Staffing is tight, so some services vary. Exam fees are paid in advance, and financing is offered through ScratchPay and CareCredit. Texting 208-361-1799 gets faster replies than calling.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "wellness and comprehensive exams",
+    "vaccines",
+    "microchips",
+    "dental procedures",
+    "soft-tissue and orthopedic surgery",
+    "drop-off euthanasia",
+    "feral cat spay/neuter clinic"
+   ],
+   "eligibility": "Medical and surgical services are open to any pet owner regardless of income. Ada County residents only for the feral cat clinic; cats must come in a humane trap and be ear-tipped. Pets 8 years and older need a pre-surgery exam, bloodwork and IV catheter.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, DA2PP, leptospirosis or bordetella vaccine (dogs), each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, FVRCP or feline leukemia vaccine (cats), each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 30 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-75 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 30 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-75 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter, Ada County",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter, outside Ada County",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or dog euthanasia, owner not present",
+     "price": "$80",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (208) 342-3599 or text 208-361-1799 for an appointment; feral cat clinic: call 208-331-3985.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Exam fees paid in advance; ScratchPay and CareCredit accepted; in-house financing may be available",
+   "species": "dogs and cats",
+   "src": [
+    "https://idahohumanesociety.org/veterinary/hospital-price-list/",
+    "https://idahohumanesociety.org/veterinary/spay-neuter/",
+    "https://idahohumanesociety.org/veterinary/",
+    "https://idahohumanesociety.org/feral-cat-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Boise",
+   "service_area": "Treasure Valley",
+   "run_by": "nonprofit humane society",
+   "website": "https://idahohumanesociety.org/programs/pet-food-pantry/",
+   "about": "A monthly pet food distribution held at the Idaho Humane Society's Dorman campus for households facing hardship. A household can receive food for up to four spayed or neutered animals for up to six months. Members agree not to add or breed animals, and every pet must be altered within three months of joining. Reduced-fee surgery through the society's hospital is offered to members who need it. The program also supplies food to homebound seniors through a Meals on Wheels partnership and to shelter foster animals.",
+   "services": [
+    "monthly pet food distribution",
+    "subsidized spay/neuter for members",
+    "pet food delivery to homebound seniors via Meals on Wheels"
+   ],
+   "eligibility": "Proof of need (latest tax return or paystub, or proof of unemployment or hardship from the state health and welfare department, a shelter or a food bank). Pets must have been in the household at least 6 months. Up to four pets.",
+   "prices": [
+    {
+     "item": "subsidized dog spay/neuter for pantry members",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "subsidized cat spay/neuter for pantry members",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pick up an application at the shelter or apply online; questions to pfp@idahohumanesociety.org.",
+   "hours": "Monthly distribution; dates on the program page",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://idahohumanesociety.org/programs/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
