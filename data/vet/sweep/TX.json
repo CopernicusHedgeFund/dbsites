@@ -7,7 +7,13 @@
   "Dallas": "2026-12-09",
   "Houston": "2026-12-09",
   "Frisco": "2026-12-09",
-  "Plano": "2026-12-09"
+  "Plano": "2026-12-09",
+  "Fort Worth": "2026-12-09",
+  "Amarillo": "2026-12-09",
+  "Lubbock": "2026-12-09",
+  "Georgetown": "2026-12-09",
+  "Richardson": "2026-12-09",
+  "Addison": "2026-12-09"
  },
  "records": [
   {
@@ -401,6 +407,75 @@
    "src": [
     "https://www.houstonhumane.org/clinic",
     "https://www.houstonhumane.org/clinic/about-our-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Fort Worth Animal Care & Control Chip & Snip Community Pet Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Fort Worth",
+   "service_area": "Select Fort Worth neighborhoods, eligibility based on residential ZIP code",
+   "run_by": "City of Fort Worth Animal Care & Control (city government)",
+   "website": "https://www.fortworthtexas.gov/departments/code-compliance/animals/Chip-and-Snip",
+   "about": "A mobile veterinary trailer run by Fort Worth Animal Care and Control that provides free spay and neuter surgery, microchipping and core vaccinations for dogs and cats owned by Fort Worth residents. The trailer visits chosen neighborhoods during the year, focusing on areas with more strays and owner surrenders. Owners register online to request an appointment; eligibility depends on the home ZIP code and the clinic scheduled. Pets are dropped off at their appointment time and picked up later the same day. The city page says registration is temporarily closed and owners can submit a request to join the list.",
+   "services": [
+    "free spay and neuter surgery",
+    "free microchipping",
+    "free core vaccinations",
+    "mobile neighborhood clinic"
+   ],
+   "eligibility": "Eligibility is based on the owner's residential ZIP code and the clinic location scheduled by Fort Worth Animal Care and Control. Registration was temporarily closed when checked; owners can request to be put on the list.",
+   "prices": [],
+   "booking": "Register online to request an appointment; drop off at the scheduled time and pick up the same day.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fortworthtexas.gov/departments/code-compliance/animals/Chip-and-Snip",
+    "https://www.fortworthtexas.gov/departments/code-compliance/animals/pet-resources/low-cost-help-for-pet-owners"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "BARC Houston Low-Cost Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "3200 Carr St",
+   "zip": "77026",
+   "phone": "832.395.9084",
+   "service_area": "Houston",
+   "run_by": "City of Houston BARC Animal Shelter and Adoptions (city government)",
+   "website": "https://www.houstontx.gov/barc/wellnesscenter.html",
+   "about": "The City of Houston animal shelter operates a low-cost wellness center down the street from its adoption center. It offers affordable microchipping, core vaccinations, rabies vaccines, heartworm testing, flea and tick prevention and wellness packages for dogs and cats. The clinic works by appointment only, booked online or by phone. Established clients may be eligible for pick-up appointments for flea or heartworm prevention, and a separate foster clinic serves only pets in BARC foster care.",
+   "services": [
+    "core vaccinations",
+    "rabies vaccines",
+    "microchipping",
+    "heartworm testing",
+    "flea and heartworm prevention",
+    "wellness packages"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Appointment only; schedule online or call 832.395.9084; email BARCwellness@houstontx.gov.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.houstontx.gov/barc/wellnesscenter.html"
    ],
    "checked": "December 2026"
   }
