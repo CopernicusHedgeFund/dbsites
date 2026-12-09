@@ -1,0 +1,76 @@
+{
+ "state": "DE",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "DE",
+   "name": "Delaware Spay & Neuter Program (Office of Animal Welfare)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "302-255-9040",
+   "website": "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/spay-neuter/",
+   "service_area": "Delaware statewide",
+   "run_by": "state government (Delaware Division of Public Health, Office of Animal Welfare)",
+   "about": "The State of Delaware's Spay & Neuter Program, run by the Division of Public Health's Office of Animal Welfare, provides low-cost spay and neuter services for cats and dogs of income-eligible applicants. Eligible individuals may have pets spayed or neutered each fiscal year for $20. The state page links the eligibility requirements and application, a list of other low-cost spay and neuter providers across Delaware, and forms for participating veterinarians. Brandywine Valley SPCA, Humane Animal Partners, Faithful Friends and First State Animal Center are among the listed providers.",
+   "services": [
+    "state-subsidized spay and neuter surgery for cats",
+    "state-subsidized spay and neuter surgery for dogs",
+    "list of other low-cost spay/neuter providers statewide"
+   ],
+   "eligibility": "Income-eligible applicants; see the eligibility requirements and application linked on the state page.",
+   "prices": [
+    {
+     "item": "spay or neuter per pet (income-eligible, each fiscal year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply using the eligibility requirements and application linked on the state page; Office of Animal Welfare general information 302-255-9040.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/spay-neuter/",
+    "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/spay-neuter/spay-neuter-other-programs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Delaware Office of Animal Welfare Pet Food Bank Directory",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "302-255-9040",
+   "website": "https://dhss.delaware.gov/dph/petfoodbank.html",
+   "service_area": "Delaware statewide",
+   "run_by": "state government directory of shelter and rescue pet pantries",
+   "about": "Delaware's Office of Animal Welfare publishes a list of shelters and rescues that run a pet pantry or food bank for struggling pet owners. Listed organizations include Brandywine Valley SPCA in New Castle and Georgetown, Humane Animal Partners in Wilmington and Newark, Faithful Friends Animal Society and First State Animal Center and SPCA. The state notes that supplies and availability vary and depend on donations, and that additional pet food banks may be available locally.",
+   "services": [
+    "directory of shelter pet pantries across Delaware",
+    "pet food assistance through listed shelters"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the listed shelter for pantry hours; state office 302-255-9040.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://dhss.delaware.gov/dph/petfoodbank.html"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
