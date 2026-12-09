@@ -4,7 +4,9 @@
  "cities": {
   "Kansas City": "2026-12-09",
   "Columbia": "2026-12-09",
-  "Saint Louis": "2026-12-09"
+  "Saint Louis": "2026-12-09",
+  "Lee's Summit": "2026-12-09",
+  "Blue Springs": "2026-12-09"
  },
  "records": [
   {
@@ -488,6 +490,82 @@
     "https://stlspayneuter.org/stl/",
     "https://stlspayneuter.org/spay-neuter-services/",
     "https://www.stlspayneuter.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Independence Animal Services",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Independence",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://independencemo.gov/government/city-departments/animal-services/spayneuter-options",
+   "service_area": "Independence and unincorporated Jackson County, Missouri",
+   "run_by": "city government animal services",
+   "about": "Independence Animal Services, a city department, offers two spay and neuter routes for residents of Independence and unincorporated Jackson County. Community cats can be altered at its trap-neuter-return clinic for a flat fee that covers surgery, ear tip, tattoo, rabies and FVRCP vaccines and parasite treatment. Owned pets of qualifying households can get low-cost surgery through Operation Litterless when funds are available. The department says it cannot provide vet services for most owned animals and refers people to other Kansas City area low-cost clinics.",
+   "services": [
+    "community cat trap-neuter-return clinic",
+    "Operation Litterless low-cost spay/neuter for owned pets",
+    "referrals to Kansas City area low-cost clinics"
+   ],
+   "eligibility": "Operation Litterless: residents of Independence or unincorporated Jackson County receiving EBT/SNAP, MO HealthNet (Medicaid) or SSI, or with income at or below 300% of the federal poverty level. TNR: community cats from Independence and unincorporated Jackson County, in a humane live trap with a completed TNR Surgical Consent Form.",
+   "prices": [
+    {
+     "item": "TNR for community cats (surgery, eartip, tattoo, rabies and FVRCP vaccines, parasite treatment)",
+     "price": "$25 per cat",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Operation Litterless spay/neuter donation",
+     "price": "$25 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "TNR: email the city vet clinic to schedule; cats are dropped off and picked up the same day. Operation Litterless: email the animal services address to sign up.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://independencemo.gov/government/city-departments/animal-services/spayneuter-options",
+    "https://www.independencemo.gov/government/city-departments/animal-services/trap-neuter-release-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Fix'em KC",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Lee's Summit",
+   "street": "923 NE Woods Chapel Rd Suite 264",
+   "zip": "64064",
+   "phone": "",
+   "website": "https://www.fixemkc.org/",
+   "service_area": "Jackson, Clay, Platte and Cass counties in Missouri and Johnson, Wyandotte, Leavenworth and Miami counties in Kansas",
+   "run_by": "volunteer-run 501(c)(3) charity",
+   "about": "Fix'em KC is a volunteer-run charity that helps Kansas City area pet owners who struggle with the cost of spay and neuter surgery by paying part of the fee at participating clinics. It also assists community cat caregivers and trappers with trap-neuter-return costs. Applications are separate for owned pets, concerned citizens with feral cats and trappers. The group advises owners to try the area's low-cost clinics first, lists several, and says to contact it if help is still needed to bridge the cost. It also advises the Spay Neuter Collaborative of KC, which holds free spay/neuter events each quarter.",
+   "services": [
+    "spay/neuter cost assistance for owned pets",
+    "help with trap-neuter-return costs for community cats",
+    "applications for trappers and concerned citizens",
+    "list of low-cost spay/neuter clinics"
+   ],
+   "eligibility": "For struggling pet owners and community cat caregivers in its eight-county service area; apply through the online application forms.",
+   "prices": [],
+   "booking": "Submit the Application for Assistance With Owned Pets, the concerned-citizens form for feral cats, or the trapper application on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fixemkc.org/"
    ],
    "checked": "December 2026"
   }
