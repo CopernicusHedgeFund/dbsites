@@ -1,7 +1,14 @@
 {
  "state": "SC",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Columbia": "2026-12-09",
+  "Greenville": "2026-12-09",
+  "Charleston": "2026-12-09",
+  "Mount Pleasant": "2026-12-09",
+  "Florence": "2026-12-09",
+  "Greer": "2026-12-09"
+ },
  "records": [
   {
    "state": "SC",
@@ -132,6 +139,195 @@
    "species": "",
    "src": [
     "https://scav.memberclicks.net/senior-pets-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Greenville Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Greenville",
+   "street": "307 Airport Rd",
+   "zip": "29607",
+   "phone": "864-263-5611",
+   "website": "https://greenvillehumane.com/",
+   "service_area": "Greenville and the Upstate; open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "Greenville Humane Society runs two public clinics on Airport Road. The Vaccine Clinic offers low-cost vaccines, tests, deworming and microchipping, with some vaccines starting at $10, and takes walk-ins on weekdays or appointments. The Public Spay & Neuter Clinic next door performs high-volume surgeries by appointment, with next month's appointments opening in the last week of the prior month. The society says it receives no government funding and runs on donations. Seniors 65 and older, active military and veterans get 10% off spay and neuter.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "rabies and core vaccines",
+    "deworming",
+    "microchipping",
+    "heartworm antigen test",
+    "feline leukemia and FIV testing",
+    "flea, tick and heartworm preventives",
+    "feral cat spay/neuter without appointment"
+   ],
+   "eligibility": "Spay/neuter requires proof of current vaccinations (rabies for animals 12 weeks and older, and distemper); if not current, vaccines can be given at the surgery appointment. 10% discount for ages 65+, active military and veterans. Walk-ins limited to 2 animals and not open to rescue groups.",
+   "prices": [
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year DHPP distemper/parvo vaccine (dog)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20 + tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm antigen test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (over 2 lbs)",
+     "price": "$90",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "cat neuter (over 2 lbs)",
+     "price": "$70",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "dog spay under 40 lbs",
+     "price": "$160",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "dog neuter under 40 lbs",
+     "price": "$120",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "dog spay over 40 lbs",
+     "price": "$180",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "dog neuter over 40 lbs",
+     "price": "$160",
+     "as_shown": "prices effective April 1, 2025"
+    }
+   ],
+   "booking": "Vaccine clinic: walk-ins Monday to Friday 10am to 3pm with a $10 walk-in convenience fee, or schedule an appointment online. Spay/neuter clinic at 300 Airport Rd (864-263-5612): appointments required, request online; surgery drop-off 7:30 am to 9:00 am; trapped feral cats need no appointment.",
+   "hours": "Vaccine clinic appointments Mon-Fri 8am-5pm and 1st Saturday of each month 9am-12pm; spay/neuter drop-off Mon-Fri 7:30-9:00am, pick-up 4:00-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://greenvillehumane.com/vaccine-clinic",
+    "https://greenvillehumane.com/spay-neuter",
+    "https://greenvillehumane.com/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Greenville County Animal Care Clinic",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "low_cost_vet"
+   ],
+   "city": "Greenville",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx",
+   "service_area": "Greenville County, SC residents only",
+   "run_by": "county animal care department",
+   "about": "Greenville County Animal Care runs a spay and neuter clinic for pets of county residents. Several programs are free: outdoor community cat TNR with no income limit, a public-assistance program for low-income residents, a Fix-A-Pit program for pit bull type dogs with no income limit, and a program for county veterans. Everyone else can book low-cost surgery. All free surgeries include core vaccines. Because of demand, the clinic no longer serves owners who live outside Greenville County.",
+   "services": [
+    "free community cat TNR",
+    "free spay/neuter for low-income residents",
+    "free spay/neuter for pit bull and pit bull mix dogs",
+    "free spay/neuter for veterans",
+    "low-cost spay/neuter",
+    "core vaccines with free surgeries"
+   ],
+   "eligibility": "Greenville County residents only. Public-assistance program requires meeting low-income standards listed on the county site. Veterans must show a Veteran ID card, DoD ID card or a driver's license with veteran designation. Fix-A-Pit and community cat TNR have no income restrictions.",
+   "prices": [
+    {
+     "item": "low-cost spay/neuter, cats and kittens",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost spay/neuter, dogs up to 80 pounds",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost spay/neuter, dogs over 80 pounds",
+     "price": "$250",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments are requested online (cats check in 7:45-8:15 AM, dogs 8:15-8:45 AM); community cat TNR is first-come, first-served without an appointment. Check-out 3:00-4:00 PM.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "BluePearl Pet Hospital Mount Pleasant",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Mount Pleasant",
+   "street": "985 Johnnie Dodds Blvd",
+   "zip": "29464",
+   "phone": "843.216.7554",
+   "website": "https://bluepearlvet.com/hospital/mount-pleasant-sc/",
+   "service_area": "Greater Charleston and nearby islands",
+   "run_by": "BluePearl Pet Hospital (private hospital chain)",
+   "about": "BluePearl Pet Hospital in Mount Pleasant is an emergency and specialty hospital serving greater Charleston. Its own page says the emergency service is open 24 hours a day, 7 days a week, 365 days a year, with no appointment needed, though calling ahead is requested. Specialty care is by referral on weekdays. It is a full-price hospital rather than a low-cost clinic, and it lists CareCredit among its payment options.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed for emergencies; call 843.216.7554 to let the team know you are coming.",
+   "hours": "Emergency 24/7; specialty Mon-Fri 8 am-5 pm",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit (pay link on site)",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/mount-pleasant-sc/"
    ],
    "checked": "December 2026"
   }
