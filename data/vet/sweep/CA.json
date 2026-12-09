@@ -133,7 +133,13 @@
   "South Pasadena": "2026-12-09",
   "Stockton": "2026-12-09",
   "Tracy": "2026-12-09",
-  "Turlock": "2026-12-09"
+  "Turlock": "2026-12-09",
+  "Ukiah": "2026-12-09",
+  "Upland": "2026-12-09",
+  "Vallejo": "2026-12-09",
+  "Van Nuys": "2026-12-09",
+  "Visalia": "2026-12-09",
+  "Waldon": "2026-12-09"
  },
  "records": [
   {
@@ -2742,6 +2748,45 @@
    ],
    "state": "CA",
    "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Valley Oak SPCA Affordable Spay Neuter and Vaccination Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Visalia",
+   "street": "9405 W Goshen Avenue",
+   "zip": "93291",
+   "phone": "(559)741-1121",
+   "website": "https://vospca.org/",
+   "service_area": "Visalia and Tulare County",
+   "run_by": "nonprofit no-kill SPCA",
+   "about": "Valley Oak SPCA is a no-kill nonprofit in Visalia that runs a veterinary clinic on West Goshen Avenue offering affordable spay and neuter surgery and vaccinations. Appointments are required for both and are scheduled online. A booking fee is charged when a surgery is scheduled and is credited toward the final cost. Surgery prices depend on the pet's weight and sex, and extra fees can apply for health issues. The clinic describes itself as high volume and is typically booked about two months out. Vaccinations start as low as $25 depending on the number and type given. The SPCA also partners with the Visalia Feral Cat Coalition for affordable surgery on stray cats.",
+   "services": [
+    "affordable dog and cat spay and neuter by appointment",
+    "vaccinations by appointment",
+    "affordable spay and neuter for stray and feral cats through the Visalia Feral Cat Coalition partnership"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "vaccinations, starting price",
+     "price": "as low as $25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online at vospca.org/vetappts or email clinic@vospca.org; a booking fee applies to surgeries and counts toward the final cost. No food after midnight before surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vospca.squarespace.com/faqs"
+   ],
    "checked": "December 2026"
   }
  ]
