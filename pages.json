@@ -1,0 +1,43 @@
+[
+ {
+  "url": "https://www.vtcan.org/",
+  "ok": false,
+  "why": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+ },
+ {
+  "url": "https://vtcan.org/",
+  "ok": false,
+  "why": "<urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "url": "https://www.bevs.com/",
+  "final": "https://www.bevs.com/",
+  "ok": true,
+  "text": "",
+  "tel_links": [],
+  "links": []
+ },
+ {
+  "url": "https://bevs.com/",
+  "final": "https://bevs.com/",
+  "ok": true,
+  "text": "",
+  "tel_links": [],
+  "links": []
+ },
+ {
+  "url": "https://www.hsccvt.org/community-pet-clinic",
+  "ok": false,
+  "why": "<urlopen error timed out>"
+ },
+ {
+  "url": "https://hsccvt.org/community-pet-clinic/",
+  "ok": false,
+  "why": "<urlopen error timed out>"
+ },
+ {
+  "url": "https://www.chittendenhumane.org/",
+  "ok": false,
+  "why": "<urlopen error timed out>"
+ }
+]
