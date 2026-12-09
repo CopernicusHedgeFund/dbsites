@@ -1,0 +1,106 @@
+{
+ "state": "FL",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "FL",
+   "name": "Hillsborough County Spay & Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Tampa",
+   "street": "440 N Falkenburg Rd",
+   "zip": "33619",
+   "phone": "(813) 301-7387",
+   "website": "https://hcfl.gov/en/residents/animals-and-pets/pet-ownership/action-folder/apply-for-a-spay-and-neuter-voucher",
+   "service_area": "Hillsborough County residents",
+   "run_by": "county government (Pet Resources)",
+   "about": "Hillsborough County Pet Resources runs a voucher program that helps income-qualifying residents pay for spay or neuter surgery for their dogs and cats. Residents apply with the county's Pet Resource Center, and approved applicants receive a list of participating veterinary clinics, then book surgery at one of those clinics within 45 days. The surgery itself is not done at the Pet Resource Center. The voucher requires a small co-pay per animal that also covers a rabies shot and an updated county pet registration tag.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "rabies vaccination included with the co-pay",
+    "county pet registration tag included with the co-pay"
+   ],
+   "eligibility": "Must be a Hillsborough County resident who takes part in one of these: Food Stamps, Hillsborough Health Care Plan, Medicaid, Section 8 Housing, SSI, TANF, or WIC, or meets low-income guidelines (income cannot be higher than 185 percent of the poverty level). Application needs a driver's license plus a benefit card, proof of public assistance, or last year's tax filing.",
+   "prices": [
+    {
+     "item": "co-pay per animal (covers rabies shot and county pet registration tag)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Download the English or Spanish application (or request one by mail or pick one up at the Pet Resource Center), mail or hand deliver it with ID and proof of eligibility. After approval, choose a participating clinic and book within 45 days.",
+   "hours": "Pet Resource Center: Monday through Saturday, 10 a.m. - 5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hcfl.gov/en/residents/animals-and-pets/pet-ownership/action-folder/apply-for-a-spay-and-neuter-voucher"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "SPCA Tampa Bay Pet Food Banks",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Largo",
+   "street": "9099 130th Ave N",
+   "zip": "33773",
+   "phone": "(727) 324-4999",
+   "website": "https://spcatampabay.org/pet-food-banks/",
+   "service_area": "Pinellas County residents",
+   "run_by": "nonprofit SPCA",
+   "about": "SPCA Tampa Bay gives free dog and cat food to Pinellas County pet owners in need. The Pebbles Food Bank operates at the Largo shelter on Tuesday afternoons, and the SPCA also supplies pet food to partner human food pantries in Pasadena, Clearwater and St. Petersburg, each with its own schedule. Some partner sites require registering with the human food pantry and showing photo ID. Owners of pets other than dogs and cats can ask when they call. The SPCA also lists other Pinellas County pet food banks.",
+   "services": [
+    "free dog and cat food at the Largo shelter",
+    "free pet food at partner food pantries in St. Petersburg and Clearwater",
+    "pet food for other species on request when available"
+   ],
+   "eligibility": "Pinellas County residents in need. Partner sites: register with the church or pantry's human food pantry and present a photo ID; Hope Villages of America site allows pet food assistance once per month.",
+   "prices": [],
+   "booking": "Largo: Tuesdays 2-4 p.m., call ahead to confirm availability. Pasadena Community Church, 227 70th Street South, St. Petersburg: 2nd and 4th Thursdays 9:30-11:30 a.m. Hope Villages of America, 700 Druid Rd, Clearwater: 1st and 2nd Tuesdays and Thursdays 12:30-2:00 p.m. Positive Impact St. Pete, 1770 22nd St S: 4th Saturday 8-11 a.m.",
+   "hours": "Largo food bank: Tuesdays 2-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcatampabay.org/pet-food-banks/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of North Central Florida Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Gainesville",
+   "street": "4205 NW 6th St",
+   "zip": "32609",
+   "phone": "352.373.5855",
+   "website": "https://www.humanesocietyncfl.org/?p=60",
+   "service_area": "North Central Florida",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of North Central Florida runs a pet food pantry that provides dog and cat food to individuals and families facing temporary financial hardship, with the aim of keeping pets in their homes. The society says its resources are limited. Visitors can stop by during regular hours. The same organization also lists a vaccine and wellness clinic and a spay/neuter service on its site, both by appointment only.",
+   "services": [
+    "free dog and cat food from the pet food pantry",
+    "vaccine and wellness clinic by appointment",
+    "spay/neuter by appointment"
+   ],
+   "eligibility": "People facing temporary financial challenges; no formal criteria listed.",
+   "prices": [],
+   "booking": "Stop by during regular hours; no appointment stated for the food pantry.",
+   "hours": "Monday through Saturday, 9:30 a.m. to 4:45 p.m. (closed 12-1 p.m.)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietyncfl.org/?p=60"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
