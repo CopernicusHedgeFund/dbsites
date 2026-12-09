@@ -108,6 +108,84 @@
     "https://hsmo.org/?p=20640"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Pet Resource Center of Kansas City",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Kansas City",
+   "street": "1116 E. 59th Street",
+   "zip": "64110",
+   "phone": "816-353-0940",
+   "website": "https://prckc.org/",
+   "service_area": "Kansas City, Missouri area; mobile clinics around the city",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "The Pet Resource Center of Kansas City is a nonprofit that offers affordable spay and neuter surgery, vaccinations, prevention, microchipping, heartworm tests, dental exams, urgent care and a pet food pantry. Its spay/neuter program says ability to pay is not a restriction and that financial aid is discussed at the appointment. Spay/neuter and vaccine visits require appointments, while urgent care is walk-in only on Monday through Wednesday until daily capacity is reached. It also runs mobile vaccine clinics and drive-thru events, and advises owners to expect waits of an hour or longer.",
+   "services": [
+    "affordable spay/neuter",
+    "vaccinations, flea/tick and heartworm prevention",
+    "microchipping and heartworm tests",
+    "dental exams",
+    "walk-in urgent care for non-emergency illness",
+    "mobile vaccination clinics and drive-thrus",
+    "pet food pantry",
+    "online pharmacy"
+   ],
+   "eligibility": "Spay/neuter: pets 8 weeks or older and at least 2 lbs; pre-op bloodwork required for pets 7 to 10 years old, exam required over 10; pit bull-type dogs in Kansas City, MO city limits must be spayed or neutered. Pet food pantry requires an application and pets must be spayed/neutered with current rabies shot. Urgent care is not an emergency facility.",
+   "prices": [],
+   "booking": "Spay/neuter and vaccine visits by appointment (online booking); urgent care is walk-in Monday-Wednesday from 8am at 5829 Troost Ave, phone 816-353-0940 ext. 3. Financial aid for spay/neuter is discussed at the appointment.",
+   "hours": "Main clinic Tuesday-Friday 7:30am-5pm; spay/neuter drop-off Tuesday-Friday 7:10am-10am; vaccine clinic Tuesday-Friday 10am-12pm and 1pm-3:45pm; urgent care Monday-Wednesday from 8am until capacity",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://prckc.org/affordable-spay-neuter/",
+    "https://prckc.org/pet-vaccinations/",
+    "https://prckc.org/urgent-pet-care/",
+    "https://prckc.org/pet-resources/pet-food-pantry/",
+    "https://prckc.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Bi-State Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "St. Louis",
+   "street": "4950 Connecticut Street",
+   "zip": "63139",
+   "phone": "314-596-2128",
+   "website": "https://www.bistatepetfoodpantry.org/",
+   "service_area": "St. Louis, Missouri and the Illinois side of the metro area (Bi-State)",
+   "run_by": "nonprofit pet food pantry",
+   "about": "Bi-State Pet Food Pantry's mission is to keep animals and their guardians together during financially difficult times by providing emergency pet food. It reports helping more than 2,000 pets and distributing over 155,000 pounds of food in a year. Owners in financial difficulty apply for help; the group gives enough food for about one month per animal, up to 40 pounds per animal, no more than once a month, and food is first come, first served. Recipients must be the pet owner, age 18 or older, and present in person because there is no delivery.",
+   "services": [
+    "emergency dog and cat food assistance",
+    "distribution events on posted dates",
+    "application for assistance"
+   ],
+   "eligibility": "Applicants must be the pet owner and at least 18 years old, one person per household, and have had the pet for 6 months. Food once per month, maximum 40 lbs per animal; no delivery; not available to breeders, feral feeding groups, rescue foster parents; pets must not be kept outside tethered or chained 24/7.",
+   "prices": [],
+   "booking": "Submit the application for assistance on the website and see the distribution information page for dates and times; contact 314-596-2128 or the email on the site.",
+   "hours": "See distribution dates and times",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bistatepetfoodpantry.org/",
+    "https://www.bistatepetfoodpantry.org/need-help/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
