@@ -11,7 +11,13 @@
   "Zanesville": "2026-12-09",
   "Boardman": "2026-12-09",
   "Beavercreek": "2026-12-09",
-  "Centerville": "2026-12-09"
+  "Centerville": "2026-12-09",
+  "Lancaster": "2026-12-09",
+  "Worthington": "2026-12-09",
+  "Canton": "2026-12-09",
+  "Dayton": "2026-12-09",
+  "Westerville": "2026-12-09",
+  "Batavia": "2026-12-09"
  },
  "records": [
   {
@@ -834,6 +840,301 @@
    "species": "dogs and cats",
    "src": [
     "https://summithumane.org/resources/pet-food-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "AlterClinic Animal Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental",
+    "vaccines"
+   ],
+   "city": "Canton",
+   "street": "2302 Fulton Rd NW",
+   "zip": "44709",
+   "phone": "234-804-3064",
+   "website": "https://www.alterclinicac.com/",
+   "service_area": "Stark County and Northeast Ohio",
+   "run_by": "nonprofit 501(c)(3) spay/neuter clinic",
+   "about": "AlterClinic Animal Care is a Canton nonprofit whose stated mission is safe, affordable spay and neuter for companion pets, with limited low-cost wellness care. Dogs are priced by weight and cats at flat rates, and all surgery patients need a current rabies vaccine or must take one on the day for a fee. A community cat program accepts up to 50 trapped feral or stray cats per day at a package price, with ear-tipping required, and the clinic loans traps. It also offers low-cost dental cleanings for animals that are already fixed or have proof of surgery, plus wellness services and a payment-plan option.",
+   "services": [
+    "dog and cat spay and neuter",
+    "trap-neuter-return for community cats",
+    "trap loan program",
+    "low-cost dental cleaning",
+    "wellness and vaccination services",
+    "transport clinics"
+   ],
+   "eligibility": "Dental work requires the pet to be spayed or neutered or have proof of previous surgery. Community cat pricing requires cats to arrive in a humane trap and be ear-tipped. Dogs and cats must be at least 3 months old; cats at least 3 lbs.",
+   "prices": [
+    {
+     "item": "male dog neuter, under 20 lb",
+     "price": "$132",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 21-40 lbs",
+     "price": "$148",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 41-60 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, under 20 lbs",
+     "price": "$156",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 21-40 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 41-60 lbs",
+     "price": "$191",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned female cat spay",
+     "price": "$83",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned male cat neuter",
+     "price": "$73",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat package (spay/neuter, rabies, FVRCP, flea prevention, ear tip)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine given on surgery day without proof",
+     "price": "$21",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or call 234-804-3064; trapped community cats can be dropped off Mon-Wed 7:30am-3pm and Thu 7:30am-12pm, no appointment needed (online booking reserves a spot until 10am).",
+   "hours": "Cats admitted 7:30am, dogs 8:00am on surgery days",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through Cherry listed on site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.alterclinicac.com/",
+    "https://www.alterclinicac.com/spay-neuter-services",
+    "https://www.alterclinicac.com/tnr-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Fairfield Area Humane Society Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Lancaster",
+   "street": "",
+   "zip": "",
+   "phone": "740-687-0627",
+   "website": "https://www.fairhumane.org/FAHS-Wellness-Vet-Clinic.html",
+   "service_area": "Fairfield County, Ohio",
+   "run_by": "nonprofit humane society (Fairfield Area Humane Society)",
+   "about": "The Fairfield Area Humane Society runs an affordable wellness clinic in Lancaster for preventive care, minor illness and injury visits, chronic condition monitoring and lab work. It sells dog and cat vaccine and parasite-prevention packages and does in-house spay and neuter at fixed prices, with dog dental cleanings priced in four tiers after a pre-surgery consult. It also hosts the Rascal Unit mobile clinic for low-cost sterilization and offers free trap-neuter-return for unowned feral and stray cats of Fairfield County residents.",
+   "services": [
+    "wellness exams",
+    "vaccine and prevention packages for dogs, cats, puppies and kittens",
+    "in-house spay and neuter",
+    "dog dental cleaning",
+    "Rascal Unit mobile spay/neuter clinic",
+    "free TNR for feral and stray cats",
+    "laser therapy"
+   ],
+   "eligibility": "Spots at hosted spay/neuter clinics may be limited to Fairfield County residents; free TNR is for Fairfield County residents.",
+   "prices": [
+    {
+     "item": "in-house spay/neuter, dogs up to 40 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "in-house spay/neuter, dogs 41-65 lb",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "in-house spay/neuter, cats",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rascal Unit clinic, any cat",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rascal Unit clinic, dogs up to 100 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgery dental consult",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning, tier 1",
+     "price": "$300-$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgery bloodwork for dogs 6 years and older",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 740-687-0627; Rascal Unit clinic appointments are booked and paid at the shelter during business hours.",
+   "hours": "Appointments Mon, Tue, Wed, Fri 9:00am-3:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card to book Rascal Unit clinics (no refunds).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fairhumane.org/FAHS-Wellness-Vet-Clinic.html",
+    "https://www.fairhumane.org/FAHS-Spay-Neuter-Clinic.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "League for Animal Welfare Sis & Dick Miller Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Batavia",
+   "street": "4193 Taylor Road",
+   "zip": "45103",
+   "phone": "513-735-2299",
+   "website": "https://www.lfaw.org/clinic/coming-soon/",
+   "service_area": "Clermont County, Ohio (vaccine clinics open to all counties)",
+   "run_by": "nonprofit animal welfare organization (League for Animal Welfare)",
+   "about": "The League for Animal Welfare's wellness clinic in Batavia offers affordable spay and neuter for cats and dogs, low-cost walk-in vaccine clinics on Fridays, and a public wellness clinic for sick, injured and senior pets. It says it serves more than 5,000 local families a year and cannot handle emergencies. Spay/neuter and public wellness visits are limited to Clermont County residents, and trap-neuter-return for free-roaming cats is free for area residents. Prices are published and income-qualified residents may get a reduced exam fee.",
+   "services": [
+    "dog and cat spay and neuter",
+    "walk-in vaccine clinic",
+    "microchipping",
+    "basic bloodwork and X-rays",
+    "public wellness exams for sick, injured and senior pets",
+    "free TNR for community cats"
+   ],
+   "eligibility": "Spay/neuter, TNR and public wellness visits: Clermont County residents only. Friday vaccine clinic is not limited by county.",
+   "prices": [
+    {
+     "item": "dog spay/neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "most vaccines",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea preventative",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm preventative",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet exam, public wellness clinic",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet exam, income-qualified Clermont County residents",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic bloodwork (CBC + Chem)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "X-rays",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 513-735-2299 for spay/neuter, TNR and wellness appointments; Friday vaccine clinic is walk-in.",
+   "hours": "Spay/neuter Mon-Thu by appointment; vaccine clinic Fri 10am-1pm (inside by 12:40pm); public wellness Mon and Wed 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lfaw.org/clinic/coming-soon/",
+    "https://www.lfaw.org/clinic/prices/",
+    "https://www.lfaw.org/clinic/tnr/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Stark County Veterinary Emergency Clinic",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Canton",
+   "street": "4303 Whipple Ave. NW",
+   "zip": "44708",
+   "phone": "(330) 452-5116",
+   "website": "https://starkervet.com/",
+   "service_area": "Canton, Akron and surrounding area",
+   "run_by": "private emergency veterinary clinic",
+   "about": "Stark County Veterinary Emergency Clinic in Canton states that it is open 24 hours a day, 7 days a week, 365 days a year, and treats pets when the family veterinarian is unavailable. Its services include emergency exams, trauma care, critical care, pain management, oxygen therapy, hospitalization with an isolation ward, digital X-rays, ultrasound, in-house lab work, IV fluids, blood transfusions and soft tissue emergency surgery. Critical patients are seen first. It is a full-price private emergency hospital rather than a reduced-fee clinic.",
+   "services": [
+    "emergency and trauma care",
+    "critical care and hospitalization",
+    "digital X-rays and ultrasound",
+    "in-house laboratory testing",
+    "emergency surgery",
+    "blood transfusions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call (330) 452-5116; critical patients are seen first.",
+   "hours": "Open 24 hours a day, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://starkervet.com/",
+    "https://starkervet.com/contact-us/"
    ],
    "checked": "December 2026"
   }
