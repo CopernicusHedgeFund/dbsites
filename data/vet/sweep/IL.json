@@ -38,7 +38,13 @@
   "Joliet": "2026-12-09",
   "Lincolnwood": "2026-12-09",
   "Lombard": "2026-12-09",
-  "Normal": "2026-12-09"
+  "Normal": "2026-12-09",
+  "O'Fallon": "2026-12-09",
+  "Oak Lawn": "2026-12-09",
+  "Orland Park": "2026-12-09",
+  "Pekin": "2026-12-09",
+  "South Elgin": "2026-12-09",
+  "St. Charles": "2026-12-09"
  },
  "records": [
   {
@@ -1088,6 +1094,97 @@
    "species": "",
    "src": [
     "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Paws for a Cause Vet Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Naperville",
+   "street": "1620 Bond Street",
+   "zip": "60563",
+   "phone": "630-961-8000",
+   "website": "https://pcvetcare.org/",
+   "service_area": "Naperville and surrounding DuPage, Will and Kane County communities; open to the public",
+   "run_by": "nonprofit veterinary clinic (formerly Spay Illinois)",
+   "about": "Paws for a Cause Vet Care is a nonprofit veterinary clinic, formerly called Spay Illinois, that says it runs a community pet access model and sets its fees 40 percent or more below the average market price in its service area. It offers spay and neuter surgery on Monday through Thursday, wellness and vaccine packages, a Friday and Saturday vaccine visit, heartworm and parasite care, dental services, end-of-life care and a pharmacy. It also accepts local voucher programs and offers payment plan options for owners who need to spread out costs.",
+   "services": [
+    "dog and cat spay/neuter",
+    "dog and cat wellness and vaccine packages",
+    "Friday and Saturday vaccine visits",
+    "microchips",
+    "heartworm testing and prevention",
+    "dental services",
+    "end-of-life care",
+    "pet pharmacy",
+    "feral cat spay/neuter"
+   ],
+   "eligibility": "Open to the public. Some pets may be ineligible for spay/neuter or incur additional fees; brachycephalic dogs, exotic cats and giant breeds have separate requirements. Booking guidelines with a deposit and no-show policy took effect October 2026.",
+   "prices": [
+    {
+     "item": "female dog spay (starting price)",
+     "price": "$250+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter (starting price)",
+     "price": "$200+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog wellness pack, 7 months and older",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat wellness pack, 4 months and older",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine, dog (tag extra)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, dog",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "comprehensive exam, dog",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine-only exam, dog",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter surgeries are Monday-Thursday; call 630-961-8000 and leave a voicemail if no answer. Vaccine visits can be booked online for Fridays and Saturdays.",
+   "hours": "Spay/neuter surgeries Monday-Thursday; vaccine visits Friday and Saturday",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and major credit cards; no checks or American Express. Payment plans through Cherry, Scratch Pay and VetBilling.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pcvetcare.org/services/spay-neuter/",
+    "https://pcvetcare.org/services/pet-vaccinations/",
+    "https://pcvetcare.org/about/payment-options/",
+    "https://www.spayillinois.org"
    ],
    "checked": "December 2026"
   }
