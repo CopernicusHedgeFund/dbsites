@@ -1,0 +1,119 @@
+{
+ "state": "WA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "WA",
+   "name": "Seattle Animal Shelter Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Seattle",
+   "street": "2061 15th Ave W",
+   "zip": "98119",
+   "phone": "(206) 386-7387",
+   "website": "https://www.seattle.gov/animal-shelter/",
+   "service_area": "Seattle and surrounding area; income-qualified households",
+   "run_by": "City of Seattle",
+   "about": "The City of Seattle runs a low-cost spay and neuter clinic at the Seattle Animal Shelter for dogs and cats owned by income-qualified households. Qualification is based on household size and a ceiling of 80 percent of area median income. Surgery fees are set by dog weight and by sex for dogs and cats, with extra charges for conditions such as pregnancy or an in-heat animal. Vaccinations and microchips can be added at the time of surgery. People who cannot afford the fees can ask for help from the Pet Population Control Fund when booking an appointment. Payment is due at pickup.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccinations at time of surgery",
+    "microchip implantation",
+    "hernia repair"
+   ],
+   "eligibility": "Household income must be below 80% of Area Median Income: 1 person $84,850; 2 people $96,950; 3 people $109,050; 4 people $121,150; 5 people $130,850; 6 people $140,550; 7 people $150,250; 8 people $159,950. Seattle city residents must buy an altered Seattle pet license at surgery.",
+   "prices": [
+    {
+     "item": "dog neuter under 4 months",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 50 lb (male or female)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 50-80 lb male / female",
+     "price": "$170 / $190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 80 lb male / female",
+     "price": "$190 / $210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat male / female",
+     "price": "$115 / $140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP or Bordetella (dog)",
+     "price": "$15 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FvRCP (cat)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Make an appointment through the shelter's online scheduling or call the shelter; ask about Pet Population Control Fund help when booking.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check, Visa, Mastercard and debit cards; Pet Population Control Fund help available for those who cannot afford fees.",
+   "species": "dogs and cats",
+   "src": [
+    "https://seattle.gov/animal-shelter/spay-and-neuter/spaying-and-neutering-fees",
+    "https://www.seattle.gov/animal-shelter/resources/low-cost-pet-services-and-support"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Animal Shelter Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Seattle",
+   "street": "2061 15th Ave W",
+   "zip": "98119",
+   "phone": "(206) 386-7387",
+   "website": "https://seattle.gov/animal-shelter/resources/pet-food-bank",
+   "service_area": "Seattle",
+   "run_by": "City of Seattle",
+   "about": "The Seattle Animal Shelter holds a pet food bank on the first Saturday of every month. Appointments are no longer required. Cat and dog food is available, though brands and flavors vary, and the food bank cannot give out prescription diets. People who cannot come to the shelter are pointed to the Seattle Humane pet food bank, and the page also refers visitors to Regional Animal Services of King County for other distribution sites around Seattle and King County.",
+   "services": [
+    "dog food",
+    "cat food"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in; no appointment needed.",
+   "hours": "First Saturday of every month, 10 a.m. to noon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://seattle.gov/animal-shelter/resources/pet-food-bank"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
