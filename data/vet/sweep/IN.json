@@ -19,7 +19,13 @@
   "West Lafayette": "2026-12-09",
   "Anderson": "2026-12-09",
   "Columbia City": "2026-12-09",
-  "Crown Point": "2026-12-09"
+  "Crown Point": "2026-12-09",
+  "Gary": "2026-12-09",
+  "Hammond": "2026-12-09",
+  "Mishawaka": "2026-12-09",
+  "Muncie": "2026-12-09",
+  "Newburgh": "2026-12-09",
+  "Seymour": "2026-12-09"
  },
  "records": [
   {
@@ -614,6 +620,55 @@
    "species": "dogs and cats",
    "src": [
     "https://www.humaneindiana.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Animal Rescue Fund (ARF) Muncie Cat Spay/Neuter Packages",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Muncie",
+   "street": "1209 W Riggin Road",
+   "zip": "47303",
+   "phone": "765-282-2733",
+   "website": "https://www.munciearf.com/about-2",
+   "service_area": "Muncie and Delaware County",
+   "run_by": "nonprofit animal rescue",
+   "about": "Animal Rescue Fund in Muncie offers cat spay/neuter packages when it has spare surgery space on its clinic days. It says it has no full-time veterinarian, so space goes first to people helping stray or community cats and to members of the public overwhelmed by trying to fix their own cats. Packages bundle surgery with vaccines or a microchip. It cannot help stray dogs or dogs owned by the public, who are referred to other shelters.",
+   "services": [
+    "cat spay/neuter packages for barn, feral and indoor cats",
+    "rabies and distemper vaccines with indoor cat packages",
+    "microchip with indoor cat packages",
+    "FeLV/FIV testing and flea medication a la carte"
+   ],
+   "eligibility": "Cats only; no medical assistance for dogs. Subject to available surgery space.",
+   "prices": [
+    {
+     "item": "barn/feral/outside cat spay/neuter with rabies vaccine and ear tip",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "indoor male cat neuter with rabies, distemper and microchip",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "indoor female cat spay with rabies, distemper and microchip",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the spay/neuter request form on the site to ask for space on the surgery schedule; phone 765-282-2733.",
+   "hours": "Business office Mon-Fri 10-4, Sat 12-3",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.munciearf.com/about-2",
+    "https://www.munciearf.com/"
    ],
    "checked": "December 2026"
   }
