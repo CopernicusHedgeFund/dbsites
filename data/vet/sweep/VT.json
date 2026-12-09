@@ -1,0 +1,180 @@
+{
+ "state": "VT",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "VT",
+   "name": "Vermont Spay Neuter Incentive Program (VSNIP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Waterbury",
+   "street": "280 State Drive",
+   "zip": "05671",
+   "phone": "",
+   "website": "https://dcf.vermont.gov/benefits/vsnip",
+   "service_area": "Statewide; Vermont residents only; participating veterinarians across Vermont",
+   "run_by": "state government (Vermont Department for Children and Families, Economic Services Division)",
+   "about": "VSNIP is Vermont's state voucher program that helps eligible residents get dogs and cats spayed or neutered for a small copay. It is paid for only by a $4 fee added to each dog license, so the money is limited and a waitlist can apply. Approved applicants receive vouchers by mail and book with a participating veterinarian. The copay covers the surgery, a pre-surgical exam, pain management during surgery, pre-surgical immunizations and suture removal.",
+   "services": [
+    "spay/neuter vouchers for dogs and cats",
+    "pre-surgical exam and immunizations covered",
+    "overnight stay if needed covered"
+   ],
+   "eligibility": "Must live in Vermont, have acquired the pet for free or a small fee, and receive certain public benefits or have household income at or below 185% of the Federal Poverty Guidelines. Application is not approved until the voucher arrives in the mail.",
+   "prices": [
+    {
+     "item": "copay per animal with approved voucher",
+     "price": "$27",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Print or save the application and send it by mail to the Application & Document Processing Center, 280 State Drive, Waterbury, VT 05671-1500, or use the online uploader. Processed within 30 days if complete. Once the voucher arrives, book with a participating vet; vouchers must be used within 42 days. Email AHS.DCFESDVSNIPADMIN@vermont.gov for questions or a paper application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Copay of $27 due at the vet's office on or before the day of surgery; not covered: post-surgery pain management, optional blood panels, complication procedures.",
+   "species": "dogs and cats",
+   "src": [
+    "https://dcf.vermont.gov/benefits/vsnip"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VT",
+   "name": "Windham County Humane Society Wellness Clinic and Pet Care Assistance",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "Brattleboro",
+   "street": "916 West River Rd.",
+   "zip": "05301",
+   "phone": "802-254-2232",
+   "website": "https://www.windhamcountyhumane.org/",
+   "service_area": "Spay/neuter open to residents of VT, NH, MA and CT; Pet Care Assistance for Windham County residents",
+   "run_by": "nonprofit humane society",
+   "about": "Windham County Humane Society runs a part-time wellness clinic and a spay/neuter clinic next to its Brattleboro shelter. It offers scheduled vaccine, nail trim and microchip appointments open to anyone, and spay/neuter for dogs, cats and rabbits for residents of four New England states. Windham County residents with limited income can apply for Pet Care Assistance, which gives tiered discounts, lower surgery prices and access to a donation-fed pet food pantry. VSNIP vouchers are accepted.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "vaccine clinics",
+    "nail trims",
+    "microchips",
+    "heartworm testing",
+    "flea and tick preventatives",
+    "cremation",
+    "pet food pantry for assistance clients",
+    "accepts VSNIP vouchers"
+   ],
+   "eligibility": "Pet Care Assistance: proof of Windham County residency, proof of limited or fixed income (such as SSI/disability or a pay stub), agreement to spay/neuter all family pets and not acquire more pets while assisted. Wellness services are open to anyone. Not a full-service or emergency clinic.",
+   "prices": [
+    {
+     "item": "spay/neuter only, female dog",
+     "price": "$495",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter only, male dog",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter only, female cat",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter only, male cat",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter only, rabbit",
+     "price": "$198",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "most other vaccines and routine tests such as heartworm",
+     "price": "$18 to $28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "over-the-counter flea/tick treatment, per dose",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for wellness and spay/neuter appointments; surgery slots open as they become available and full payment is due at booking. Call 802-254-2232 or email petwellness@windhamcountyhumane.org for Pet Care Assistance.",
+   "hours": "Wellness center Mon-Fri by appointment; shelter visits Tue-Sun 12pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Full payment due when booking spay/neuter; sliding-scale discounts through Pet Care Assistance.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.windhamcountyhumane.org/spay-neuter",
+    "https://www.windhamcountyhumane.org/pet-care-assistance",
+    "https://www.windhamcountyhumane.org/health-visits",
+    "https://www.windhamcountyhumane.org/location-hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VT",
+   "name": "PAWSitive Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Waitsfield",
+   "street": "",
+   "zip": "05673",
+   "phone": "(978) 239-2090",
+   "website": "https://pawsitivepantry.org/",
+   "service_area": "Vermont and Massachusetts, through partner food pantries",
+   "run_by": "nonprofit pet food shelf (501(c)(3))",
+   "about": "PAWSitive Pantry is a nonprofit that supplies dog and cat food to families who have fallen on hard times, mainly through food pantries and sites in Vermont and Massachusetts. It says it provides roughly 4,500 dog meals and 8,100 cat meals each month and, since a 2020 partnership with the Pet Food Task Force in Massachusetts, has delivered more than 400,000 pounds of food. Its site lists pantry locations and advises checking ahead for stock.",
+   "services": [
+    "dog and cat food for families in need",
+    "food supplied to partner pantries"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Use the Find Pet Food page to see pantry locations and check ahead to confirm inventory.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "free",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawsitivepantry.org/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
