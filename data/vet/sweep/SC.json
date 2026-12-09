@@ -25,7 +25,12 @@
   "Conway": "2026-12-09",
   "Easley": "2026-12-09",
   "Fort Mill": "2026-12-09",
-  "Mauldin": "2026-12-09"
+  "Mauldin": "2026-12-09",
+  "North Charleston": "2026-12-09",
+  "Seven Oaks": "2026-12-09",
+  "Sumter": "2026-12-09",
+  "Surfside Beach": "2026-12-09",
+  "Woodfield": "2026-12-09"
  },
  "records": [
   {
@@ -383,6 +388,68 @@
     "https://www.pethelpers.org/food-bank/",
     "https://www.pethelpers.org/contact/",
     "https://www.pethelpers.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "VEG Mount Pleasant (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Mount Pleasant",
+   "street": "2183 N Hwy 17",
+   "zip": "29466",
+   "phone": "(843) 865-6474",
+   "website": "https://www.veg.com/lp/mount-pleasant",
+   "service_area": "Mount Pleasant, Charleston County and the surrounding area",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "VEG Mount Pleasant is a walk-in emergency room and urgent care clinic for pets on North Highway 17. Its own page describes it as open 24 hours a day, 7 days a week, and as a 24/7 emergency clinic for any kind of pet, including exotics. Owners can call to speak with a veterinarian before coming in. It treats problems from accident wounds and vomiting to complex surgeries. It is a full-price emergency hospital rather than a low-cost clinic.",
+   "services": [
+    "24/7 walk-in emergency care",
+    "urgent care for pets",
+    "surgery",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in, or call to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/mount-pleasant"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "BluePearl Pet Hospital Summerville",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Summerville",
+   "street": "319 E 3rd N St",
+   "zip": "29483",
+   "phone": "843.216.1331",
+   "website": "https://bluepearlvet.com/hospital/summerville-sc",
+   "service_area": "Summerville and the greater Charleston area",
+   "run_by": "BluePearl Pet Hospital (private hospital chain)",
+   "about": "BluePearl Pet Hospital in Summerville is an emergency and specialty hospital in the greater Charleston area. Its own page lists emergency care as available 24/7, with specialty care Monday to Friday 8 am to 5 pm by appointment. The page lists a sister hospital in Mount Pleasant. It is a full-price hospital rather than a low-cost clinic, and the site links to CareCredit for payment.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 843.216.1331 or request an appointment for specialty care.",
+   "hours": "Emergency 24/7; specialty Mon-Fri 8 am-5 pm by appointment",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/summerville-sc"
    ],
    "checked": "December 2026"
   }
