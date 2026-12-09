@@ -13,7 +13,13 @@
   "East Brunswick": "2026-12-09",
   "Edgewater": "2026-12-09",
   "Edison": "2026-12-09",
-  "Hackettstown": "2026-12-09"
+  "Hackettstown": "2026-12-09",
+  "Jersey City": "2026-12-09",
+  "Morristown": "2026-12-09",
+  "Mount Laurel": "2026-12-09",
+  "Newark": "2026-12-09",
+  "Paterson": "2026-12-09",
+  "Phillipsburg": "2026-12-09"
  },
  "records": [
   {
@@ -237,6 +243,82 @@
    "species": "dogs and cats mainly",
    "src": [
     "https://pc-spca.org/pet-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Associated Humane Societies Newark Community Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "spay_neuter"
+   ],
+   "city": "Newark",
+   "street": "124 Evergreen Ave",
+   "zip": "07114",
+   "phone": "(973) 824-7080",
+   "website": "https://ahscares.org/newark-wellness/",
+   "service_area": "Essex County and surrounding area; open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "The Associated Humane Societies' Newark shelter runs a community pet clinic that describes its wellness care as affordable. It is the only AHS location with a medical clinic. Visits are by appointment only, with a deposit that counts toward the bill. The clinic lists exams, vaccines, diagnostic tests, deworming, microchips, euthanasia with optional cremation and male cat neuters, with further surgeries planned. It has no walk-ins, no emergency care and no overnight hospitalization.",
+   "services": [
+    "wellness and sick-pet exams",
+    "dog and cat vaccines including rabies",
+    "diagnostic tests and bloodwork",
+    "microchipping",
+    "male cat neuter",
+    "euthanasia with group or private cremation",
+    "prescriptions ordered online"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (vaccines not included)",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick visit",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with group cremation",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call; a $35 deposit is required and applied to the bill, non-refundable for no-shows or cancellations within 24 hours. No walk-ins or emergencies; other AHS shelters have no medical clinics.",
+   "hours": "By appointment Mon-Wed 8am-6pm; Thursday closed to appointments (surgery day); closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and credit accepted, no checks; a credit card service fee may apply.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ahscares.org/newark-wellness/",
+    "https://ahscares.org/wellness-clinics/"
    ],
    "checked": "December 2026"
   }
