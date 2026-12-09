@@ -55,7 +55,9 @@
   "Silverdale": "2026-12-09",
   "Smokey Point": "2026-12-09",
   "Snohomish": "2026-12-09",
-  "South Hill": "2026-12-09"
+  "South Hill": "2026-12-09",
+  "West Pasco": "2026-12-09",
+  "Yelm": "2026-12-09"
  },
  "records": [
   {
@@ -1336,6 +1338,96 @@
    "species": "dogs and cats",
    "src": [
     "https://preventhomelesspets.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pasado's Safe Haven Spay Station",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/",
+   "service_area": "Mobile clinics in Thurston County (including Yelm) about once a month, Pierce County vaccine clinics twice a month, plus Puget Sound-area stops",
+   "run_by": "nonprofit animal welfare organization (501(c)(3))",
+   "about": "Pasado's Safe Haven runs mobile Spay Stations that bring low-cost spay and neuter surgery to income-qualified pet owners. In Thurston County the station visits monthly for spay, neuter and vaccines, with separate waitlists for dogs under and over 25 pounds. It also holds vaccine clinics in Pierce County twice a month. Surgery prices include pain medication and an e-collar for dogs and female cats, and clinics can be cancelled at short notice for mechanical or weather problems.",
+   "services": [
+    "mobile spay and neuter for dogs and cats",
+    "free community cat spay/neuter with ear tip",
+    "rabies and other vaccines",
+    "dewormer"
+   ],
+   "eligibility": "Household income must be within published limits; pets must be at least 2 months old or 2 lb (3 lb for Thurston County appointments); no nursing mothers in Thurston County.",
+   "prices": [
+    {
+     "item": "community cat spay/neuter (includes ear tip)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 70 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam after owner noncompliance with post-op instructions",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Confirm income, then request an appointment online; Thurston County uses a waitlist. 48-hour notice required for cancellations; up to 2 pets per household per clinic. Voucher partners can help cover cost if secured before booking.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "No CareCredit, checks or Amex.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/",
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/thurston-county-spay-neuter-and-vaccines/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "WSU Healthy People + Healthy Pets Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Spokane",
+   "street": "",
+   "zip": "",
+   "phone": "509-335-9515",
+   "website": "https://vetmed.wsu.edu/departments/veterinary-clinical-sciences/healthy-people-healthy-pets/",
+   "service_area": "Spokane",
+   "run_by": "Washington State University College of Veterinary Medicine with College of Nursing",
+   "about": "An annual free clinic in Spokane where veterinary and nursing students, supervised by faculty, give routine vaccinations, immunizations, health screenings and simple treatments to people and their pets at no cost. It is for low-income people and people experiencing homelessness. The next clinic is listed for March 3, 2027, from 9:00 AM to 3:00 PM. The program is a yearly partnership between the university's veterinary and nursing colleges, and staff note that care is limited to basic preventive services rather than full treatment.",
+   "services": [
+    "free pet vaccinations",
+    "free pet health screenings",
+    "simple treatments",
+    "free health care for owners"
+   ],
+   "eligibility": "Low-income people or people experiencing homelessness and their pets.",
+   "prices": [],
+   "booking": "See the program page for details.",
+   "hours": "March 3, 2027, 9:00 AM to 3:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vetmed.wsu.edu/departments/veterinary-clinical-sciences/healthy-people-healthy-pets/"
    ],
    "checked": "December 2026"
   }
