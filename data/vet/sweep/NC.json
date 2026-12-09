@@ -1,7 +1,14 @@
 {
  "state": "NC",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Charlotte": "2026-12-09",
+  "Cary": "2026-12-09",
+  "Greensboro": "2026-12-09",
+  "Raleigh": "2026-12-09",
+  "Durham": "2026-12-09",
+  "Wilmington": "2026-12-09"
+ },
  "records": [
   {
    "state": "NC",
@@ -105,6 +112,437 @@
     "https://humanesocietyofcharlotte.org/pfb/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "name": "Humane Society of Charlotte Clinic (Spay/Neuter and Essential Care)",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Charlotte",
+   "street": "1348 Parker Drive",
+   "zip": "28208",
+   "phone": "704-333-4130",
+   "website": "https://humanesocietyofcharlotte.org/health-wellness/spay-neuter/",
+   "service_area": "Charlotte area",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Charlotte has run spay and neuter surgery since 1982 and says its clinic was the first low-cost clinic in the Southeast. Today the Parker Drive site offers scheduled spay/neuter surgery and an Essential Care wellness clinic for vaccines and microchips. Surgery needs a $50 deposit that counts toward the bill, and the wellness clinic takes a $25 deposit. The wellness clinic does not treat sick or injured pets. The society says financial assistance may be available when booking by phone, and gives 10% discounts to seniors 65 and over and to military with ID.",
+   "services": [
+    "dog and cat spay and neuter",
+    "trap-neuter-return cat surgery",
+    "rabies, distemper, parvo, bordetella, leptospirosis and feline leukemia vaccines",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "deworming and fecal testing",
+    "wellness vaccine clinic by appointment (no sick-pet care)"
+   ],
+   "eligibility": "Open to the public; the page states no income test. French Bulldogs, English Bulldogs, Pugs, Boston Terriers and Pekingese need a pre-surgical exam first.",
+   "prices": [
+    {
+     "item": "dog spay (female)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (male)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNVR cat spay/neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper/parvo (DHPP) vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper (FVRCP) vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (with surgery)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or call 704-333-4130; wellness clinic visits are by appointment Monday to Friday through the website.",
+   "hours": "Spay/neuter check-in 8am, pick-up 3pm, clinic closes 4pm; wellness clinic Mon-Fri by appointment",
+   "payment": "Financial assistance may be available when booking by phone; dogs 50-75 lbs add $25, 75 lbs and up add $50; pets 7 and older need blood work at $75-$95.",
+   "src": [
+    "https://humanesocietyofcharlotte.org/health-wellness/spay-neuter/",
+    "https://humanesocietyofcharlotte.org/health-wellness/vaccines-microchips/"
+   ],
+   "state": "NC",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "SPCA of Wake County Saving Lives Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Raleigh",
+   "street": "300 Petfinder Lane",
+   "zip": "27603",
+   "phone": "919-772-0211",
+   "website": "https://spcawake.org/fix",
+   "service_area": "Wake County and surrounding area; no residency requirement",
+   "run_by": "nonprofit SPCA",
+   "about": "A low-cost spay and neuter clinic that is part of the SPCA of Wake County, in the society's Resource Center. Reduced prices are made possible by public donations. It works by appointment only, including for feral and community cats, and payment is due in advance when booking. It does not accept CareCredit, checks or spay/neuter vouchers. Pets must be healthy, at least 4 months old and at least 3 pounds. Vaccines, microchips and tests are offered at reduced fees alongside surgery.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral and community cat surgery",
+    "vaccines, microchip and tests with surgery"
+   ],
+   "eligibility": "No residency or income requirements. Healthy cats and dogs only, at least 4 months old and at least 3 lbs; nursing females must be 8 weeks post-partum.",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral/community cat spay/neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter up to 59 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 60-99 lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Use the online self-scheduling form or call 919-772-0211 (voicemail, returned as time allows); pay in advance.",
+   "hours": "Surgery days limited, Monday-Friday; cat drop-off 8:00-8:30am, dog drop-off 8:30-9:00am, pick-up 3:00-4:00pm",
+   "payment": "Prepayment required at booking; no CareCredit, checks or vouchers.",
+   "src": [
+    "https://spcawake.org/fix"
+   ],
+   "state": "NC",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "Carolina Veterinary Specialists Charlotte Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Charlotte",
+   "street": "2225 Township Rd",
+   "zip": "28273",
+   "phone": "(704) 504-9608",
+   "website": "https://www.charlotte.carolinavet.com/",
+   "service_area": "Charlotte area",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "An animal emergency and specialty hospital in southwest Charlotte. Its site states it provides emergency care 24 hours a day on every day of the week, including Saturdays and Sundays, and lists 24 hours for each weekday. It accepts all clients for emergency care, while its specialty services take new clients by referral only. The page lists its financing options under a separate section of the site.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty care by referral"
+   ],
+   "eligibility": "Emergency service accepts all clients; specialty services by referral.",
+   "booking": "Call (704) 504-9608 or come in; emergency walk-ins.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "src": [
+    "https://www.charlotte.carolinavet.com/site/emergency-care"
+   ],
+   "state": "NC",
+   "prices": [],
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "SPCA of Wake County Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Raleigh",
+   "street": "300 Petfinder Lane",
+   "zip": "27603",
+   "phone": "",
+   "website": "https://spcawake.org/vouchers/",
+   "service_area": "Participating veterinarians in Wake County (one in Durham County)",
+   "run_by": "nonprofit SPCA",
+   "about": "A voucher program from the SPCA of Wake County for owners who cannot afford the one-time cost of spay or neuter surgery. Owners buy a voucher online, print the emailed receipt, and redeem it for a discount on the surgical fee at a participating local veterinarian. Other charges such as bloodwork, vaccines or heat fees are extra and vary by vet. The SPCA says its own Saving Lives clinic is the lowest-priced option and is separate from this program.",
+   "services": [
+    "discounted spay/neuter surgery fee through participating vets",
+    "vouchers bought online by the owner"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male cat voucher",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat voucher",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog voucher",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog voucher",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy a voucher on the SPCA Wake website, print the emailed voucher and take it to a participating vet; questions to vouchers@spcawake.org.",
+   "src": [
+    "https://spcawake.org/vouchers/"
+   ],
+   "state": "NC",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "Carolina Veterinary Specialists Greensboro Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Greensboro",
+   "street": "501 Nicholas Rd",
+   "zip": "27409",
+   "phone": "(336) 632-0605",
+   "website": "https://www.greensboro.carolinavet.com/",
+   "service_area": "Greensboro and the Triad",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "An emergency and specialty animal hospital in Greensboro. Its site says the emergency clinic is open around the clock, every day of the year, including weekends, with board-certified criticalists on its emergency team. Emergency care is open to all clients, and specialty services accept new clients by referral. The hospital sits on Nicholas Road, and its site lists the phone number for emergencies, a page on what counts as an emergency such as severe bleeding, heavy vomiting or refusing water for a day, and a link for new patient forms.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty care by referral"
+   ],
+   "eligibility": "Emergency service accepts all clients; specialty services by referral.",
+   "booking": "Call (336) 632-0605 or come in.",
+   "hours": "Open 24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "src": [
+    "https://www.greensboro.carolinavet.com/site/emergency-care"
+   ],
+   "state": "NC",
+   "prices": [],
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "BluePearl Pet Hospital Raleigh",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Raleigh",
+   "street": "4640 Paragon Park Rd.",
+   "zip": "27616",
+   "phone": "919.861.0109",
+   "website": "https://bluepearlvet.com/hospital/raleigh-nc/",
+   "service_area": "Raleigh and Wake County",
+   "run_by": "private emergency and specialty hospital",
+   "about": "A BluePearl hospital in Raleigh that its site describes as open 24 hours a day, 7 days a week and 365 days a year for pets with urgent medical needs. Specialty care is by appointment. The site also lists nearby BluePearl hospitals in Cary and Durham. The hospital is on Paragon Park Road in north Raleigh and publishes an emergency phone line and a medical history form for owners who plan to bring a pet in. Some imaging such as CT and MRI is listed for the Cary hospital rather than this one.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "booking": "Call 919.861.0109 or walk in for emergencies.",
+   "hours": "Emergency 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "src": [
+    "https://bluepearlvet.com/hospital/raleigh-nc/"
+   ],
+   "state": "NC",
+   "prices": [],
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "BluePearl Pet Hospital Durham",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Durham",
+   "street": "7015 NC Hwy. 751",
+   "zip": "27707",
+   "phone": "919.600.6600",
+   "website": "https://bluepearlvet.com/hospital/durham-nc",
+   "service_area": "Durham and surrounding area",
+   "run_by": "private emergency and specialty hospital",
+   "about": "A BluePearl hospital in Durham whose site lists emergency care as available 24 hours a day, 7 days a week, 365 days a year, including holidays, and asks owners to call ahead before visiting. Specialty services are by appointment, and other BluePearl locations in Cary and Raleigh are listed on the page. The hospital is on NC Highway 751 and lists a phone line and a medical history form for owners. Imaging such as CT and MRI is listed at the Cary hospital rather than here, and owners are told to ask the team any questions before arriving.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "booking": "Call 919.600.6600 before visiting.",
+   "hours": "Emergency 24/7 (call ahead); specialty by appointment",
+   "open_24h_confirmed": true,
+   "src": [
+    "https://bluepearlvet.com/hospital/durham-nc"
+   ],
+   "state": "NC",
+   "prices": [],
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "species": "dogs and cats"
+  },
+  {
+   "name": "Senior Resources of Guilford Pets Eat Too! pet food program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Greensboro",
+   "street": "1401 Benjamin Parkway",
+   "zip": "27408",
+   "phone": "336.373.4816",
+   "website": "https://www.senior-resources-guilford.org/pets-eat-too",
+   "service_area": "Guilford County",
+   "run_by": "nonprofit senior services agency",
+   "about": "A pet food program run by Senior Resources of Guilford for older adults who receive Meals on Wheels in Guilford County. Volunteers deliver dry and wet cat food and dry dog food to client homes monthly. The agency says it has served 61 pets, 43 cats and 18 dogs, since July 2025. The program depends on grants and donations of money and pet food, and volunteers are welcome.",
+   "services": [
+    "monthly pet food delivery for Meals on Wheels clients",
+    "dry and wet cat food and dry dog food"
+   ],
+   "eligibility": "Meals on Wheels participants in Guilford County.",
+   "booking": "Contact the agency's nutrition services at 336.373.4816, extension 243.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.senior-resources-guilford.org/pets-eat-too"
+   ],
+   "state": "NC",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "Rabies drive-thru clinic 8:00-10:45 a.m. on listed Saturdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Charlotte-Mecklenburg Animal Care & Control free spay/neuter and rabies clinics",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Charlotte",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.charlottenc.gov/Animal-Care-and-Control/services/Spay-Neuter",
+   "service_area": "Mecklenburg County",
+   "run_by": "city/county animal care and control",
+   "about": "Charlotte's Animal Care & Control offers free spay and neuter surgery for family pets owned by qualifying Mecklenburg County residents, and says clinic space is limited with an extended wait for the free surgeries. Free surgeries come with a rabies vaccine and microchip. Community cat surgeries and low-cost surgeries are not offered at this time. The agency also holds free drive-thru rabies vaccine clinics on one Saturday a month at the Charlotte Vehicle Operations Center on Beam Road, for county residents with ID, no appointment needed.",
+   "services": [
+    "free spay/neuter for qualifying owners of family pets",
+    "free rabies vaccine and microchip with surgery",
+    "free monthly drive-thru rabies vaccine clinic"
+   ],
+   "eligibility": "Mecklenburg County residents with income at or below 200% of the Federal Poverty Level (per NCDHHS) or eligible for other government benefits; proof of income or benefits and proof of Mecklenburg residency required. Brachycephalic breeds such as French and English Bulldogs are not eligible. Rabies clinics: Mecklenburg County residents only, valid driver's license or government ID.",
+   "booking": "Apply online for free surgery (wait list; limited space). Drive-thru rabies clinics need no appointment: 2725 Beam Road, Charlotte, NC 28217, 8:00-10:45 a.m.; 2026 dates include Dec 12.",
+   "src": [
+    "https://www.charlottenc.gov/Animal-Care-and-Control/services/Spay-Neuter",
+    "https://www.charlottenc.gov/Animal-Care-and-Control/services/Rabies-Vaccinations"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Animal Protection Society of Durham Community Spay and Neuter Assistance Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Durham",
+   "street": "",
+   "zip": "",
+   "phone": "919-560-0640",
+   "website": "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
+   "service_area": "Durham County",
+   "run_by": "nonprofit animal protection society",
+   "about": "The Animal Protection Society of Durham runs a community spay and neuter assistance program that gives Durham County residents access to reduced-cost surgery they might not otherwise afford. A limited number of appointments are open each month, and owners apply online to be considered and are contacted with a date if one can be scheduled. Reduced-cost vouchers are funded partly by a grant from the Margaret T. Petrie Spaying and Neutering Foundation. The society also points owners to financing and aid lists on its Safety Net page.",
+   "services": [
+    "monthly community spay/neuter clinics by application",
+    "reduced-cost spay/neuter vouchers"
+   ],
+   "eligibility": "Durham County residents; apply for the limited monthly appointments. The shelter's home page notes other restrictions apply.",
+   "booking": "Fill out the online application on the spay/neuter page; staff reach out with a date if one can be scheduled. Questions: 919-560-0640.",
+   "src": [
+    "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
+    "https://www.apsofdurham.org/",
+    "https://www.apsofdurham.org/pet-owner-resources/safety-net/"
+   ]
   }
  ]
 }
