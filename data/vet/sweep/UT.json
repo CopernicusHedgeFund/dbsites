@@ -1,7 +1,14 @@
 {
  "state": "UT",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Salt Lake City": "2026-12-09",
+  "Saint George": "2026-12-09",
+  "South Salt Lake": "2026-12-09",
+  "Taylorsville": "2026-12-09",
+  "Layton": "2026-12-09",
+  "Ogden": "2026-12-09"
+ },
  "records": [
   {
    "state": "UT",
@@ -109,6 +116,50 @@
    "species": "dogs and cats",
    "src": [
     "https://www.utahhumane.org/clinic-locations/st-george-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Salt Lake County Animal Services",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Salt Lake City",
+   "street": "511 West 3900 South",
+   "zip": "84123",
+   "phone": "385-468-7387",
+   "website": "https://saltlakecounty.gov/animal-services/clinic-services",
+   "service_area": "Salt Lake County residents; mobile clinic visits every city in the county",
+   "run_by": "county animal services",
+   "about": "Salt Lake County Animal Services runs several pet health programs for county residents. The Feline Fix offers cat spay/neuter, vaccines and a microchip for $100 on a bimonthly schedule with limited space. The P.A.W.S. (Pet Assistance on Wheels) mobile clinic offers free spay and neuter for owned pets by appointment and now also takes vaccine-only appointments. The shelter clinic offers vaccines for dogs, cats and ferrets, and every pet in the county qualifies for a free microchip with proof of a current license.",
+   "services": [
+    "Feline Fix cat spay/neuter with vaccines and microchip",
+    "free mobile spay and neuter clinic (P.A.W.S.)",
+    "vaccine appointments for dogs, cats and ferrets",
+    "free microchips with a current pet license",
+    "deworming"
+   ],
+   "eligibility": "Salt Lake County residents. Mobile clinic: owned pets only, by appointment, no walk-ins; dogs ideally under 40 lbs (larger needs pre-approval); puppies and kittens at least 2 lbs and 8 weeks old; cats and dogs under 7 years old and in good health. Free microchip requires proof of a current pet license.",
+   "prices": [
+    {
+     "item": "Feline Fix cat spay/neuter with vaccinations and microchip",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Feline Fix and clinic vaccines: book online through the county scheduler. Mobile clinic: appointment only, no walk-ins. Microchips: walk-in during open hours.",
+   "hours": "Tuesday-Saturday 10:00 AM-6:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://saltlakecounty.gov/animal-services/clinic-services",
+    "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/"
    ],
    "checked": "December 2026"
   }
