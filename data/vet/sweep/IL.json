@@ -8,7 +8,13 @@
   "Naperville": "2026-12-09",
   "Peoria": "2026-12-09",
   "Skokie": "2026-12-09",
-  "Evanston": "2026-12-09"
+  "Evanston": "2026-12-09",
+  "Rockford": "2026-12-09",
+  "Bloomington": "2026-12-09",
+  "Buffalo Grove": "2026-12-09",
+  "Champaign": "2026-12-09",
+  "Decatur": "2026-12-09",
+  "Elgin": "2026-12-09"
  },
  "records": [
   {
@@ -549,6 +555,127 @@
    "src": [
     "https://www.cookcountyil.gov/service/low-cost-rabies-clinic",
     "https://www.cookcountyil.gov/events/free-vaccine-and-microchip-clinic-pets-12"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Lake County Animal Care and Control Spay/Neuter Assistance and Pet Vaccines",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Libertyville",
+   "street": "18736 West Peterson Road",
+   "zip": "",
+   "phone": "847-377-4700",
+   "website": "https://www.lakecountyil.gov/AnimalCare",
+   "service_area": "Lake County, Illinois (includes Buffalo Grove, Waukegan, Libertyville and other Lake County towns)",
+   "run_by": "county health department program",
+   "about": "Lake County Animal Care and Control, part of the Lake County Health Department, helps control the unwanted pet population by offering spay and neuter assistance to qualified low-income Lake County pet owners, who apply with a downloadable form in English or Spanish. The program also offers low-cost rabies and distemper vaccinations and microchips on a limited basis at its Libertyville site, by appointment only. The county states that its public pet vaccination clinics are paused until further notice and keeps a waitlist, and it lists other low-cost vaccine clinics in the county. Pre- or post-surgical expenses may still apply.",
+   "services": [
+    "spay and neuter assistance for qualified low-income residents",
+    "1-year rabies vaccine with Lake County registration",
+    "canine and feline distemper vaccines",
+    "microchips",
+    "waitlist for resumed vaccine clinics"
+   ],
+   "eligibility": "Spay/neuter assistance is for qualified Lake County pet owners who complete and submit the application; pre- or post-surgical expenses may be incurred. Vaccines are for Lake County residents, by appointment on a limited basis. Seniors age 55 and older get a $10 discount on rabies.",
+   "prices": [
+    {
+     "item": "1-year rabies and Lake County registration, altered animal",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies and Lake County registration, intact animal",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper (DAPPv+L4)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper (HCP)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: submit the application (English or Spanish form on the county page). Vaccines: call 847-377-4700 for an appointment or to join the waitlist for resumed clinics.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or debit/credit card accepted for vaccine fees.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lakecountyil.gov/AnimalCare",
+    "https://www.lakecountyil.gov/2486/Pet-Clinics-Costs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "CATsNAP Spay/Neuter Referral Service and Feral Cat Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Champaign",
+   "street": "1713 South State Suite 104",
+   "zip": "61820",
+   "phone": "",
+   "website": "https://catsnap.org/spay-neuter-information/",
+   "service_area": "Champaign area, Illinois",
+   "run_by": "nonprofit cat rescue",
+   "about": "CATsNAP, the Champaign Area Trap Spay Neuter and Adoption Program, runs a spay and neuter referral service for pet cats. It is not a full-service clinic: it sends clients to area veterinarians, owners drop off and pick up the cat the same day and handle aftercare, and no declawing or other elective procedures are offered. A separate feral cat program accepts community cats for sterilization, ear-tipping and vaccination for a suggested minimum donation, and the group may assist low-income recipients at a lower cost after verification. The page also explains how to apply for Champaign County Animal Control spay/neuter help.",
+   "services": [
+    "cat spay and neuter referral to area veterinarians",
+    "rabies vaccine included with referral surgery",
+    "optional FVRCP vaccine",
+    "feral cat trap-neuter program with ear-tipping"
+   ],
+   "eligibility": "Referral service is for pet cat owners; the full fee must be covered or cleared before surgery. Low-income feral cat help is available at a lower cost after verification.",
+   "prices": [
+    {
+     "item": "referral surgery, male cat (includes rabies)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "referral surgery, female cat (includes rabies)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine add-on",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat program, male (suggested minimum donation)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat program, female (suggested minimum donation)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email catsnap@catsnap.org for the pet referral service or catsnap.tnr@catsnap.org for the feral cat program.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://catsnap.org/spay-neuter-information/"
    ],
    "checked": "December 2026"
   }
