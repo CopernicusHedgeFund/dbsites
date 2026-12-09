@@ -1,0 +1,188 @@
+{
+ "state": "NH",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NH",
+   "name": "New Hampshire SPCA Vet Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Stratham",
+   "street": "104 Portsmouth Ave",
+   "zip": "03885",
+   "phone": "603-772-2921",
+   "website": "https://nhspca.org/",
+   "service_area": "NH Seacoast; community wellness clinics held in affordable housing and retirement communities on the seacoast",
+   "run_by": "nonprofit SPCA",
+   "about": "The New Hampshire SPCA runs a veterinary center at its Stratham campus that offers a low-cost spay and neuter clinic for dogs, cats and rabbits, aimed at owners with financial need such as low income, state or federal benefits, veterans benefits or a severe temporary hardship. A community wellness program prioritizes owners facing economic hardship with exams and vaccines at set low prices, and a Food Share Program helps owners keep their pets fed through a tight patch. The vet center works by appointment Monday to Friday.",
+   "services": [
+    "low-cost spay and neuter for cats, dogs and rabbits",
+    "rabies and core vaccines",
+    "community wellness exams",
+    "microchipping with every spay or neuter",
+    "pet food share program",
+    "heartworm, FeLV/FIV and tick-disease tests"
+   ],
+   "eligibility": "Spay/neuter clinic space is limited to owners who could not otherwise afford surgery, such as low income, state or federal financial support, veteran's benefits or severe temporary hardship. Dogs and cats must be 3 months to 7 years old, rabbits over 6 months, cats at least 2 pounds, with current rabies certificate (tag or invoice not accepted). Dogs over 80 lbs book by phone or email and pay a $100 size surcharge.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam (required per animal)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bloodwork (CBC, Chem, T4)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online through the NHSPCA site; call 603-772-2921 ext. 114 or email clinic@nhspca.org for dogs over 80 lbs or if you are a case worker or need further financial help. Pet food: complete the Food Share Request Form.",
+   "hours": "Vet Center Monday-Friday by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Surgery fee due when the appointment is booked; $35 cancellation fee deducted from refunds.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://nhspca.org/veterinary-care/spay-neuter-clinics/",
+    "https://nhspca.org/veterinary-care/vaccinations-wellness-care/",
+    "https://nhspca.org/veterinary-care/financial-assistance/",
+    "https://nhspca.org/veterinary-care/food-share-program/",
+    "https://nhspca.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "New Hampshire Humane Society My Best Friend Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Laconia",
+   "street": "1305 Meredith Center Rd",
+   "zip": "03246",
+   "phone": "",
+   "website": "https://www.nhhumane.org/",
+   "service_area": "Laconia and the Lakes Region; public program",
+   "run_by": "nonprofit humane society",
+   "about": "My Best Friend is a public pet care program run by the New Hampshire Humane Society in Laconia, created because of the shortage of accessible veterinary care. It offers affordable wellness exams, vaccines, microchips, nail and ear care, fecal, heartworm and FeLV/FIV tests, end-of-life care and spay/neuter surgery packages for healthy pets. It is not a full-service hospital: sick-pet visits, follow-up and long-term care are declined, and there is no after-hours or emergency care.",
+   "services": [
+    "spay and neuter packages",
+    "basic wellness exams",
+    "rabies, DHPP/FVRCP and Bordetella vaccines",
+    "microchip implants",
+    "heartworm and FeLV/FIV tests",
+    "end of life care"
+   ],
+   "eligibility": "Healthy pets only with no ongoing medical concerns. Surgery is not offered for pets over 7 years, dogs over 80 pounds, obese pets or highly aggressive pets.",
+   "prices": [
+    {
+     "item": "cat neuter or spay package",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter package",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay package",
+     "price": "$350",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online from the Clinic page of the site; questions to bestfriend@nhhumane.org. Spay/neuter packages include rabies vaccine, microchip, tattoo, nail trim, e-collar and pain medication.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nhhumane.org/bestfriend"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "NH Pet Aid",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Dover",
+   "street": "",
+   "zip": "03821",
+   "phone": "",
+   "website": "https://www.nhpetaid.org/",
+   "service_area": "Residents of Belknap, Rockingham and Strafford counties, NH",
+   "run_by": "volunteer 501(c)(3) nonprofit founded in 2021",
+   "about": "NH Pet Aid is a volunteer-run nonprofit that gives one-time grants of up to $600 toward urgent veterinary care for cats and dogs whose owners cannot afford the full cost. It currently accepts applications only from Belknap, Rockingham and Strafford county residents and hopes to expand statewide as funding allows. Decisions are usually made within a few hours by a volunteer board, and the group has no staff or office.",
+   "services": [
+    "grants up to $600 for urgent veterinary care",
+    "one-time grant per family",
+    "vet-estimate based approval"
+   ],
+   "eligibility": "Cats and dogs only, with an urgent, treatable condition with favorable prognosis. Applicants are asked about assistance programs such as SSDI, SSI, Medicaid, TANF, unemployment, SNAP/WIC or housing aid. Needs a vet treatment plan or estimate and proof of residency. Does not fund spay/neuter, wellness, vaccines, flea/tick, routine dental, euthanasia, chronic disease care, breeding issues or bills already incurred.",
+   "prices": [],
+   "booking": "Apply on the NH Pet Aid website with your vet's estimate; no approvals by phone. Mail: PO Box 34, Dover, NH 03821.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nhpetaid.org/how-to-apply",
+    "https://www.nhpetaid.org/faq",
+    "https://www.nhpetaid.org/about",
+    "https://www.nhpetaid.org/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
