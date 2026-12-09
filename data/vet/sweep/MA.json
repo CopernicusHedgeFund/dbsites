@@ -1,0 +1,331 @@
+{
+ "state": "MA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic Boston (Larson Kelly Community Clinic)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Boston",
+   "service_area": "Greater Boston; applicants outside the service area are referred to other clinics",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/programs-resources/boston-mspca-spay-neuter-programs/",
+   "about": "Subsidized one-day spay/neuter and vaccination packages for dogs and cats owned by qualifying people in the greater Boston area, run by the MSPCA-Angell. Applicants who live outside the service area are sent to another clinic because of limited capacity. The clinic also takes Massachusetts Animal Fund vouchers, and a grant-funded $25 cat price exists for residents of Dorchester, Roxbury and Lynn. It also lists low-cost outpatient surgery for urgent conditions for qualifying owners on a separate page, and it is not an emergency facility.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccination package with surgery",
+    "Massachusetts Animal Fund voucher appointments"
+   ],
+   "eligibility": "Households receiving SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC qualify. State medical insurance, SSI, VA assistance, unemployment or student status alone does not qualify. Applicants not on public assistance can explain their financial need in the application. The $25 cat price requires financial qualification and proof of residency in Dorchester, Roxbury or Lynn.",
+   "prices": [
+    {
+     "item": "dog spay/neuter",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, Dorchester, Roxbury or Lynn residents",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online through the MSPCA page. Appointments were being scheduled 4-6 months out. Voucher holders email clinic@mspca.org with a photo of the voucher.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/boston-mspca-spay-neuter-programs/",
+    "https://www.mspca.org/spay-neuter-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic at Nevins Farm",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Methuen",
+   "service_area": "Merrimack Valley communities",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/programs-resources/mspca-angell-clinic-at-nevins-farm/",
+   "about": "The MSPCA-Angell clinic at Nevins Farm offers one-day spay/neuter packages for dogs and cats owned by low-income Merrimack Valley residents. The package covers the surgery, rabies and distemper vaccines, a nail trim and a microchip. Puppies must be at least 12 weeks old and kittens at least 8 weeks. More than one pet can be put on one application. It also offers low-cost outpatient surgery for certain urgent conditions to qualifying owners. It is not an emergency facility and cannot hospitalize pets.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies and distemper vaccines in the surgery package",
+    "nail trim",
+    "microchip",
+    "outpatient urgent surgery for qualifying owners (mass removal, foreign body surgery)"
+   ],
+   "eligibility": "Households on SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC qualify. SSI, VA assistance, state medical insurance or unemployment alone does not. Others may explain financial need in the application. The $25 cat package requires proof of residency in Lawrence or Lynn.",
+   "prices": [
+    {
+     "item": "dog spay/neuter package",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter package",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat package, Lawrence and Lynn residents",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online application. Appointments Monday to Saturday, booked 2-4 months out at the time of reading. Voucher holders email methuenspay@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/mspca-angell-clinic-at-nevins-farm/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic Cape Cod",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Centerville",
+   "service_area": "Cape Cod and South Shore",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/programs-resources/mspca-angell-clinic-cape-cod/",
+   "about": "One-day subsidized spay/neuter and vaccination packages for dogs and cats of qualifying low-income owners, run by the MSPCA-Angell in Centerville. The package covers surgery, rabies and distemper vaccines, a nail trim and a microchip. Puppies must be 12 weeks and kittens 8 weeks. Urgent outpatient surgeries need a referral from the pet's own veterinarian. It is not an emergency facility and cannot hospitalize.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies and distemper vaccines in the package",
+    "nail trim",
+    "microchip",
+    "referred urgent outpatient surgery"
+   ],
+   "eligibility": "Households on SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC qualify. SSI, VA assistance, state medical insurance or unemployment alone does not. Others may explain financial need in the application.",
+   "prices": [
+    {
+     "item": "dog spay/neuter package",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter package",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online application. Appointments Monday to Friday, booked 2-4 months out at the time of reading. Voucher holders email capeclinic@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/mspca-angell-clinic-cape-cod/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Tufts at Tech Community Veterinary Clinic",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Worcester",
+   "service_area": "Greater Worcester; Massachusetts residents who qualify",
+   "phone": "508-751-7670",
+   "run_by": "Tufts University Cummings School of Veterinary Medicine with Worcester Technical High School",
+   "website": "https://vet.tufts.edu/tufts-tech/hospitals-clinics/locations/tufts-tech",
+   "about": "A student-run community clinic where final-year Tufts veterinary students and Worcester Technical High School veterinary assisting students, supervised by veterinarians and technicians, give subsidized primary care to dogs and cats of qualifying low-income families. Care includes wellness visits, chronic illness management, stable urgent care, diagnostics, surgery and dentistry. Visits take about two hours and the owner of record must attend.",
+   "services": [
+    "vaccinations and parasite prevention",
+    "chronic illness management",
+    "stable urgent care",
+    "bloodwork, radiographs and ultrasound",
+    "spay/neuter and other surgery",
+    "dental radiographs and extractions"
+   ],
+   "eligibility": "Photo ID plus one of: WIC card, SNAP card, Worcester Housing Authority resident card, or Worcester Technical High School student card.",
+   "prices": [],
+   "booking": "Call 508-751-7670. Month-to-month scheduling, booked at least one month ahead.",
+   "hours": "Business hours Mon-Fri 8:00 am-4:00 pm; appointments 9:00 am-1:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit/debit only; checks and CareCredit not accepted. Payment due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://vet.tufts.edu/tufts-tech/hospitals-clinics/locations/tufts-tech",
+    "https://vet.tufts.edu/tufts-tech/about-tufts-tech"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Pet Care Assistance Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Boston",
+   "service_area": "Care at Angell Animal Medical Center, Boston",
+   "phone": "617-541-5028",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/payments-financial-assistance/",
+   "about": "A donor-funded program that helps owners with limited income pay for care at Angell Animal Medical Center in Boston. Awards follow set income guidelines, and the pet's prognosis can affect approval. A household can receive assistance once. Dependents are counted only when a US tax return is supplied. Angell is a specialty hospital that says it is open 24 hours a day, 365 days a year, and it accepts CareCredit.",
+   "services": [
+    "financial assistance applications",
+    "deferred payment of the emergency exam fee"
+   ],
+   "eligibility": "Must meet income guidelines; one award per household; prognosis considered.",
+   "prices": [
+    {
+     "item": "emergency exam fee",
+     "price": "$252",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Ask for an application; email it with supporting documents to financialoffice@mspca.org or deliver it to the Angell Boston Admitting Office; questions 617-541-5028.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, major cards, checks from established clients under $1,000, CareCredit",
+   "species": "",
+   "src": [
+    "https://www.mspca.org/payments-financial-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic Northeast",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Salem",
+   "service_area": "Lynn and Salem residents only",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/programs-resources/mspca-angell-clinic-northeast/",
+   "about": "Low-cost one-day spay/neuter and vaccination packages for dogs and cats owned by qualifying residents of Lynn and Salem, funded by grants. Appointments are required and requested through an online application. Applicants outside Lynn and Salem are directed to other MSPCA clinics. Massachusetts Animal Fund vouchers are accepted. The service area is limited to Lynn and Salem, and the clinic asks people elsewhere to look at the other MSPCA clinic locations. Nobody is booked by phone; every request goes through the online form, and the clinic notes that waits for surgery dates run many months.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccination package with surgery"
+   ],
+   "eligibility": "Lynn or Salem residents with proof of residency who receive SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC. State medical insurance, SSI, VA assistance, unemployment or student status alone does not qualify. Others may explain financial need.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online application required. Appointments were 6-7 months out. Voucher holders email neasoutreach@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/mspca-angell-clinic-northeast/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Clinic at TJO Springfield",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Springfield",
+   "service_area": "Springfield, Holyoke and Chicopee residents only",
+   "run_by": "nonprofit (MSPCA-Angell with Thomas J. O'Connor Animal Control and Adoption Center)",
+   "website": "https://www.mspca.org/programs-resources/mspca-springfield-spay-neuter/",
+   "about": "Low-cost one-day spay/neuter and vaccination packages for cats of qualifying residents of Springfield, Holyoke and Chicopee, run with the Thomas J. O'Connor Animal Control and Adoption Center. Appointments are required and requested through an online application. Massachusetts Animal Fund vouchers are accepted. The service area is limited to the three cities named, and residents elsewhere are pointed to other low-cost clinic locations. The page lists cats only, with no dog price shown. Surgery dates were being booked one to two months ahead when the page was read.",
+   "services": [
+    "cat spay and neuter",
+    "vaccination package with surgery"
+   ],
+   "eligibility": "Financial qualification and proof of residency required. Households on SNAP, rental and housing assistance, fuel assistance, TAFDC, EAEDC or WIC qualify. State medical insurance, unemployment or student status alone does not. Others may explain financial need.",
+   "prices": [
+    {
+     "item": "cat spay/neuter package",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online application. Appointments were 1-2 months out. Voucher holders email SpringfieldOutreach@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/mspca-springfield-spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Luke and Lily Lerner Clinic at Tufts",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "North Grafton",
+   "street": "200 Westboro Road",
+   "zip": "01536",
+   "service_area": "Massachusetts; shelters and low-income owners",
+   "run_by": "Tufts University Cummings School of Veterinary Medicine",
+   "website": "https://vet.tufts.edu/lerner-spay-neuter-clinic/about",
+   "about": "A teaching spay/neuter clinic at Tufts' veterinary school that serves shelters and low-income private owners. It is an approved provider for the Massachusetts Animal Fund voucher program, which can pay for spay/neuter and vaccines for qualifying owners. It also holds about one monthly clinic for community cats. The clinic was opened in 2003 with the Massachusetts Animal Coalition, which still works with it through its license plate grant. Its address is the Cummings School campus in North Grafton, and veterinary students use the surgeries for training.",
+   "services": [
+    "spay and neuter",
+    "vaccination services for voucher animals",
+    "monthly community cat spay/neuter clinic",
+    "Massachusetts Animal Fund voucher surgeries"
+   ],
+   "eligibility": "Voucher: eligibility for government assistance such as SNAP, WIC, SSI, TAFDC or VS; apply through the local animal control officer. The site warns the voucher wait list can exceed 12 months.",
+   "prices": [
+    {
+     "item": "community cat clinic (exam, vaccinations, spay/neuter, ear tip), per cat",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Community cat clinic: email communitycats@tufts.edu. Voucher holders complete the owner part of the voucher and present it at morning drop-off.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vet.tufts.edu/lerner-spay-neuter-clinic/about",
+    "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
