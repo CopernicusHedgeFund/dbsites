@@ -7,7 +7,13 @@
   "South Salt Lake": "2026-12-09",
   "Taylorsville": "2026-12-09",
   "Layton": "2026-12-09",
-  "Ogden": "2026-12-09"
+  "Ogden": "2026-12-09",
+  "Cottonwood Heights": "2026-12-09",
+  "Herriman": "2026-12-09",
+  "Holladay": "2026-12-09",
+  "Orem": "2026-12-09",
+  "Provo": "2026-12-09",
+  "Sandy": "2026-12-09"
  },
  "records": [
   {
@@ -160,6 +166,48 @@
    "src": [
     "https://saltlakecounty.gov/animal-services/clinic-services",
     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Salt Lake City",
+   "service_area": "Salt Lake County; the mobile clinic is planned to visit every city in the county",
+   "phone": "385-468-7387",
+   "website": "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+   "run_by": "county government animal services",
+   "about": "P.A.W.S. (Pet Assistance on Wheels Service) is a mobile clinic run by Salt Lake County Animal Services. Salt Lake County residents can book free spay and neuter surgery for their owned pets, and the program also takes appointments that are for pet vaccines only. Every surgery visit includes the operation, vaccinations, nail trimming and a microchip. The county says the clinic will travel to every city in the county. It works by appointment only and does not accept walk-ins.",
+   "services": [
+    "free spay and neuter for owned dogs and cats",
+    "pet vaccines-only appointments",
+    "vaccinations with surgery",
+    "nail trimming",
+    "microchipping with surgery"
+   ],
+   "eligibility": "Salt Lake County residents with owned pets. Dogs ideally under 40 lbs (over 40 lbs needs preapproval). Puppies and kittens at least 8 weeks old and at least 2 lbs. Cats and dogs must be under 7 years old and in good health.",
+   "prices": [
+    {
+     "item": "spay or neuter surgery",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only, no walk-ins; contact P.A.W.S. through Salt Lake County Animal Services.",
+   "hours": "By appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+    "https://saltlakecounty.gov/animal-services/programs"
    ],
    "checked": "December 2026"
   }
