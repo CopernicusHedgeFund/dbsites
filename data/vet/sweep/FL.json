@@ -55,7 +55,13 @@
   "Fort Pierce": "2026-12-09",
   "Hialeah": "2026-12-09",
   "Homestead": "2026-12-09",
-  "June Park": "2026-12-09"
+  "June Park": "2026-12-09",
+  "Jupiter": "2026-12-09",
+  "Lake Mary": "2026-12-09",
+  "Lake Worth": "2026-12-09",
+  "Largo": "2026-12-09",
+  "Lehigh Acres": "2026-12-09",
+  "Lutz": "2026-12-09"
  },
  "records": [
   {
@@ -1101,6 +1107,85 @@
    "species": "dogs and cats",
    "src": [
     "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Spay-and-Neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Spay N Save",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Longwood",
+   "street": "988 N Ronald Reagan Blvd",
+   "zip": "32750",
+   "phone": "407-920-4894",
+   "website": "https://www.spaynsave.org/services.html",
+   "service_area": "Seminole County and Central Florida, including Lake Mary",
+   "run_by": "nonprofit 501(c)(3) clinic",
+   "about": "Spay N Save is a nonprofit clinic in Longwood that says it was the first in Seminole County devoted only to low-cost spay and neuter surgery, and it has operated since July 2012 under the Humane Alliance mentoring program. It is not a full-service vet and treats no sick or injured animals. Besides surgery it offers Healthy Pet wellness visits on Tuesdays and Thursdays by appointment, plus microchips with free registration. Booking is online around the clock, with deposits paid at booking.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "community cat sterilization",
+    "Healthy Pet wellness visits by appointment",
+    "microchipping with free registration",
+    "heartworm and flea medications"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness visit exam fee",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness visit with a technician instead of a veterinarian",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit, wellness visit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit, spay/neuter of a domestic cat",
+     "price": "$77",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booking deposit, spay/neuter of a dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "senior bloodwork required for pets 8 years and older having surgery",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for flat-faced (brachycephalic) pets having surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "unaltered-pet fee per wellness visit for pets 4 months or older",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online 24 hours a day or call 407-920-4894 Mon-Fri 9 a.m.-4 p.m.; a deposit is required and is not refunded for no-shows or cancellations under 48 business hours. Rabies vaccine is free with surgery unless a current certificate is shown. Dogs over 90 lbs: call. Surgery slots can be booked 2-3 months ahead.",
+   "hours": "Operating hours Mon-Fri 8 a.m.-5:15 p.m.; wellness visits Tue and Thu 9:30-4:00 by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Deposits by credit or debit card.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spaynsave.org/services.html",
+    "https://www.spaynsave.org/book-your-appointment.html",
+    "https://www.spaynsave.org/about-our-clinic.html"
    ],
    "checked": "December 2026"
   }
