@@ -73,7 +73,13 @@
   "Pompano Beach": "2026-12-09",
   "Port Charlotte": "2026-12-09",
   "Port Saint Lucie": "2026-12-09",
-  "Punta Gorda": "2026-12-09"
+  "Punta Gorda": "2026-12-09",
+  "Riverview": "2026-12-09",
+  "Royal Palm Beach": "2026-12-09",
+  "Saint Cloud": "2026-12-09",
+  "Sebring": "2026-12-09",
+  "Seminole": "2026-12-09",
+  "South Patrick Shores": "2026-12-09"
  },
  "records": [
   {
@@ -1434,6 +1440,133 @@
    "species": "cats and small dogs",
    "src": [
     "http://www.petpopulationcontrol.com/surgery.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "SPOT Low Cost Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Pinellas Park",
+   "street": "4403 62nd Ave",
+   "zip": "33781",
+   "phone": "727-329-8657",
+   "website": "http://www.spotusa.org/",
+   "service_area": "Pinellas County, including Seminole and Largo",
+   "run_by": "nonprofit 501(c)(3) clinic, no government funds",
+   "about": "SPOT is a nonprofit spay and neuter clinic in Pinellas Park that works by appointment only and takes no government funding. Surgery is for small pets: dogs must be five years old or younger, males up to 30 lbs and females up to 20 lbs, and flat-faced pets and exotic cats are not accepted. Vaccine and wellness visits run on set days with the vet in from 9 am to 2:30 pm. The site lists a December holiday special of $25 male cat neuters, and puppy and kitten packages at $35.",
+   "services": [
+    "cat and small dog spay and neuter",
+    "vaccine and wellness visits by appointment",
+    "puppy and kitten packages",
+    "heartworm tests, fecals and deworming",
+    "trap-neuter-release for community cats"
+   ],
+   "eligibility": "Dogs: 5 years old or younger, males up to 30 lbs, females up to 20 lbs and not in heat. Dogs 6 months or older need a current heartworm test and prevention. Proof of rabies, distemper, deworming and fecal is required for all pets.",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 5-30 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 5-20 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "December holiday special, male cat neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy or kitten package up to 3 months old",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat prescreen surgery package",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog routine exam",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 727-329-8657 to schedule; a non-refundable deposit is needed for surgery. Vaccine and wellness days posted on the site for late 2026.",
+   "hours": "Appointment only; vet in 9 am-2:30 pm on posted clinic days",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://www.spotusa.org/",
+    "http://www.spotusa.org/Spay_and_Neuter.html",
+    "http://www.spotusa.org/DogPhotos1.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Highlands County Low Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Sebring",
+   "street": "7421 Haywood Taylor Blvd",
+   "zip": "33876",
+   "phone": "(863) 655-1522",
+   "website": "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic",
+   "service_area": "Highlands County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Highlands County, a no-kill-for-space nonprofit in Sebring, runs a low-cost spay and neuter clinic. Spay and neuter appointments are booked by phone, with separate dog and cat application forms on the site. Every Monday it offers low-cost vaccinations, heartworm and feline leukemia testing and deworming with no appointment needed. The society says it is funded only by donations.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "low-cost vaccinations on Mondays, no appointment",
+    "heartworm and feline leukemia testing",
+    "deworming"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (863) 655-1522 for spay/neuter appointments; complete the dog or cat application on the site. Monday vaccine clinic is walk-in.",
+   "hours": "Tue 10am-5:30pm; Wed-Sun 10am-4pm; low-cost vaccinations Mon 10am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic"
    ],
    "checked": "December 2026"
   }
