@@ -1,7 +1,14 @@
 {
  "state": "IA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Cedar Rapids": "2026-12-09",
+  "Des Moines": "2026-12-09",
+  "West Des Moines": "2026-12-09",
+  "Ankeny": "2026-12-09",
+  "Clive": "2026-12-09",
+  "Urbandale": "2026-12-09"
+ },
  "records": [
   {
    "state": "IA",
@@ -120,6 +127,36 @@
     "https://iowahumanealliance.org/services-and-fees",
     "https://iowahumanealliance.org/common-questions",
     "https://www.iowahumanealliance.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "BluePearl Pet Hospital Des Moines",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Des Moines",
+   "street": "4631 Merle Hay Rd.",
+   "zip": "50322",
+   "phone": "515.727.4872",
+   "website": "https://bluepearlvet.com/hospital/des-moines/",
+   "service_area": "Central Iowa, including Urbandale, Clive, West Des Moines and Ankeny",
+   "run_by": "BluePearl Pet Hospital (private emergency and specialty hospital)",
+   "about": "BluePearl Pet Hospital in Des Moines states that it provides emergency care 24 hours a day, every day, with no appointment needed for emergency visits; owners are asked to call ahead. The hospital also has specialty services open Monday to Friday from 7 am to 5 pm, usually by referral from a primary care vet. It is located in Des Moines near Meredith Drive and serves central Iowa. The hospital's site mentions payment through CareCredit.",
+   "services": [
+    "24-hour emergency care",
+    "veterinary specialty care by referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency: call ahead, no appointment needed. Specialty: appointment, usually by referral.",
+   "hours": "Emergency 24/7; specialty Mon-Fri 7am-5pm",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit accepted (listed on the hospital's site).",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/des-moines/"
    ],
    "checked": "December 2026"
   }
