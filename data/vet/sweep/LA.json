@@ -1,27 +1,34 @@
 {
  "state": "LA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Baton Rouge": "2026-12-09",
+  "Metairie": "2026-12-09",
+  "Kenner": "2026-12-09",
+  "New Orleans": "2026-12-09",
+  "Lafayette": "2026-12-09",
+  "Lake Charles": "2026-12-09"
+ },
  "records": [
   {
    "state": "LA",
    "name": "Louisiana SPCA Community Clinic",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "dental",
     "euthanasia",
-    "pet_food"
+    "low_cost_vet",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "New Orleans",
    "street": "1700 Mardi Gras Blvd.",
    "zip": "70114",
    "phone": "504-368-5191",
    "website": "https://www.la-spca.org/",
-   "service_area": "New Orleans; Pets for Life outreach focuses on ZIP 70126 in New Orleans East",
+   "service_area": "Orleans and Plaquemines Parishes; low-cost spay/neuter transports for St. Charles Parish and Terrebonne Parish; Pets for Life outreach in ZIP 70126",
    "run_by": "nonprofit SPCA (501(c)(3))",
-   "about": "The Louisiana SPCA runs a community clinic at its Mardi Gras Boulevard campus for pet owners who need affordable veterinary care. It offers spay and neuter surgery, annual wellness exams, vaccinations, heartworm prevention and treatment, dental care, skin and ear care, end-of-life care and an on-site pharmacy. The SPCA says these services are offered year-round at reduced cost, and that grants and special programs sometimes let it provide them for free. It also runs a pet food pantry that gives struggling owners pet food, litter and supplies, which must be picked up at the New Orleans campus.",
+   "about": "The Louisiana SPCA runs a community clinic at its Mardi Gras Boulevard campus for pet owners who need affordable veterinary care. It offers spay and neuter surgery, annual wellness exams, vaccinations, heartworm prevention and treatment, dental care, skin and ear care, end-of-life care and an on-site pharmacy. The SPCA says these services are offered year-round at reduced cost, and that grants and special programs sometimes let it provide them for free. Spay and neuter is a same-day procedure: pets are dropped off at 7:30am and picked up at 3:45pm. A pet food pantry gives struggling owners food, litter and supplies, to be picked up at the New Orleans campus.",
    "services": [
     "spay and neuter",
     "annual wellness exams",
@@ -35,15 +42,43 @@
     "trap-neuter-vaccinate-return for feral cats"
    ],
    "eligibility": "",
-   "prices": [],
-   "booking": "Book an appointment online or call 504-368-5191; drop-off and walk-in appointments are available. Pantry items are picked up at the New Orleans campus.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, 5-90 lbs",
+     "price": "$180",
+     "as_shown": "pricing as of January 1, 2026"
+    },
+    {
+     "item": "dog spay or neuter, 91 lbs and over",
+     "price": "$230",
+     "as_shown": "pricing as of January 1, 2026"
+    },
+    {
+     "item": "cat spay or neuter, over 3 lbs",
+     "price": "$115",
+     "as_shown": "pricing as of January 1, 2026"
+    },
+    {
+     "item": "feral cat spay or neuter (TNVR)",
+     "price": "$50",
+     "as_shown": "pricing as of January 1, 2026"
+    },
+    {
+     "item": "pre-op bloodwork (required for pets 7 years or older)",
+     "price": "$75",
+     "as_shown": "pricing as of January 1, 2026"
+    }
+   ],
+   "booking": "Book online or call 504-368-5191 to schedule; drop-off and walk-in appointments available. Pantry items are picked up at the New Orleans campus.",
    "hours": "Tuesday-Saturday 8:00am-4:30pm; closed Sunday and Monday",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.la-spca.org/wellness",
-    "https://www.la-spca.org/surrender/resources"
+    "https://www.la-spca.org/surrender/resources",
+    "https://www.la-spca.org/spay-and-neuter",
+    "https://www.la-spca.org/clinic"
    ],
    "checked": "December 2026"
   },
@@ -75,6 +110,158 @@
    "src": [
     "https://www.legis.la.gov/Legis/Law.aspx?d=102214",
     "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/viewBoard.cfm?board=331"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Spay Baton Rouge",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Baton Rouge",
+   "street": "",
+   "zip": "",
+   "phone": "(225) 775-0101",
+   "website": "https://www.spaybatonrouge.org/",
+   "service_area": "East Baton Rouge Parish",
+   "run_by": "nonprofit",
+   "about": "Spay Baton Rouge helps qualified owners and caretakers in East Baton Rouge Parish pay for spay and neuter surgery for their cats and dogs. It works through a small group of partner veterinary clinics and charges a client co-pay on a sliding scale based on income and need. The program covers spay and neuter only. It accepts healthy young animals from about two months old if they weigh at least two pounds. Applications are made online; the group lists other low-cost clinics for people who do not qualify.",
+   "services": [
+    "income-based spay and neuter co-pay program",
+    "referral to partner veterinary clinics"
+   ],
+   "eligibility": "People on a fixed income who own a cat or dog, or care for a stray or feral cat or dog, in East Baton Rouge Parish; sliding scale by income and need.",
+   "prices": [
+    {
+     "item": "suggested co-pay, cat",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "suggested co-pay, dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online (response usually within 48 hours); without internet, call (225) 775-0101 and leave name, phone, parish, ZIP, household size, income and whether the animal is owned, stray or feral.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Sliding-scale co-pay based on income",
+   "species": "dogs and cats",
+   "src": [
+    "https://sandra-ditusa.squarespace.com/low-cost-spay-neuter",
+    "https://sandra-ditusa.squarespace.com/faq",
+    "https://sandra-ditusa.squarespace.com/participating-vets"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Companion Animal Alliance Pets for Life",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Baton Rouge",
+   "street": "2550 Gourrier Avenue",
+   "zip": "70820",
+   "phone": "(225) 954-0786",
+   "website": "https://www.caabr.org/",
+   "service_area": "East Baton Rouge Parish",
+   "run_by": "nonprofit animal shelter (Companion Animal Alliance)",
+   "about": "Pets for Life is the access-to-care program of Companion Animal Alliance, the Baton Rouge animal shelter. Started in 2017 and modeled on the Humane Society of the United States program, it brings veterinary services, spay and neuter surgery, medications, pet food and supplies to pet owners in underserved parts of East Baton Rouge Parish. Since 2024 it is no longer limited to certain ZIP codes. The program reports over 1,600 spay/neuter surgeries and more than 5,000 pets served over its lifetime.",
+   "services": [
+    "spay and neuter surgery",
+    "veterinary services and medications",
+    "animal care supplies",
+    "pet food assistance"
+   ],
+   "eligibility": "Owners in underserved communities in East Baton Rouge Parish who qualify; contact the program team to find out.",
+   "prices": [],
+   "booking": "Email accesstocare@caabr.org or leave a voicemail at (225) 954-0786.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://caabr.squarespace.com/pfl"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "SpayNation for Dogs & Cats",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Lafayette",
+   "street": "1640 N. Bertrand Drive",
+   "zip": "",
+   "phone": "337-264-1088",
+   "website": "https://www.spaynation.net/",
+   "service_area": "Lafayette, Louisiana; serves dog and cat owners, rescue groups and feral cat caretakers",
+   "run_by": "nonprofit spay/neuter center",
+   "about": "SpayNation is a Lafayette spay and neuter center that offers low-cost surgery for dog and cat owners, animal welfare and rescue groups and feral cat caretakers. It reports fixing 10,238 pets in 2025. It also offers walk-in microchipping for pets, and has held occasional free spay/neuter days, such as a one-day event for pit bulls and pit bull mixes on November 12, 2026. Its Faith's Pets program provides medical and wellness services at no cost for pets of domestic violence victims staying at Faith House of Acadiana.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "feral cat spay/neuter",
+    "microchipping with registration",
+    "free medical services for pets of domestic violence victims (Faith's Pets)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 337-264-1088; microchips are walk-in, no appointment necessary.",
+   "hours": "Microchips and rechecks Monday-Thursday 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spaynation.net/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "MedVet New Orleans",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Metairie",
+   "street": "2315 N. Causeway Blvd.",
+   "zip": "70001",
+   "phone": "504.835.8508",
+   "website": "https://www.medvet.com/",
+   "service_area": "New Orleans area",
+   "run_by": "MedVet (private emergency and specialty hospital)",
+   "about": "MedVet New Orleans is an emergency, critical care and specialty animal hospital located in Metairie, serving the New Orleans area. Its own site says the emergency room is open 24 hours a day, 365 days a year, and that pets in an emergency can come straight in without an appointment. Specialty services listed on the site include cardiology, dermatology, emergency medicine, integrative medicine, internal medicine, medical oncology, radiology, rehabilitation, surgery and urgent care. It is a full-price private hospital and does not advertise reduced fees.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "urgent care",
+    "internal medicine",
+    "surgery",
+    "cardiology",
+    "oncology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies; no appointment needed.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/?p=479"
    ],
    "checked": "December 2026"
   }
