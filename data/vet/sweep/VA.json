@@ -19,7 +19,8 @@
   "York County": "2026-12-09",
   "Ashburn": "2026-12-09",
   "Short Pump": "2026-12-09",
-  "Suffolk": "2026-12-09"
+  "Suffolk": "2026-12-09",
+  "Chesapeake": "2026-12-09"
  },
  "records": [
   {
@@ -808,6 +809,58 @@
    "src": [
     "https://www.awla.org/services/for-pets/",
     "https://www.awla.org/event"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Chesapeake Humane Society Veterinary Clinic and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Chesapeake",
+   "street": "312 N Battlefield Blvd",
+   "zip": "23320",
+   "phone": "757-546-5355",
+   "website": "https://chesapeakehumane.org/clinic/",
+   "service_area": "Chesapeake and Hampton Roads",
+   "run_by": "nonprofit humane society",
+   "about": "The Chesapeake Humane Society runs a low-cost veterinary clinic on Battlefield Boulevard offering spay/neuter surgery, a vaccine clinic with no income requirement, and illness appointments for minor skin, ear and eye problems for households at $100,000 or less in annual income. It says it has altered more than 64,000 animals since 2008. Income-based discounts need a current 1040 or proof of government assistance. Its separate pet food pantry helps families feed pets, and requires pets to be spayed or neutered and rabies vaccinated. Dental services were paused as of January 2026.",
+   "services": [
+    "low-cost spay/neuter",
+    "vaccine clinic",
+    "illness appointments for minor problems",
+    "microchips with appointments",
+    "soft tissue surgery and heartworm treatment by request",
+    "pet food pantry"
+   ],
+   "eligibility": "Vaccine clinic: no income qualification. Illness appointments: annual income of $100,000 or less (tax document or letter of request) and pet spayed/neutered or scheduled for surgery. Income-based discounts: current 1040 or proof of government assistance. Pets must be current on rabies, heartworm test and prevention, or the clinic provides them. Pantry: pets must be spayed/neutered and rabies vaccinated.",
+   "prices": [
+    {
+     "item": "clinic appointment deposit (exams, vaccines)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery deposit",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointment request form or call 757-546-5355; responses can take 2-4 weeks; surgeries are scheduled about a month ahead. Pantry: submit the pantry assistance form on the site. Not an emergency clinic.",
+   "hours": "Clinic Tue-Fri 8am-4pm, by appointment only; closed Sat-Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://chesapeakehumane.org/clinic/",
+    "https://chesapeakehumane.org/spay-neuter/",
+    "https://chesapeakehumane.org/pet-food-pantry/",
+    "https://chesapeakehumane.org/contact/"
    ],
    "checked": "December 2026"
   }
