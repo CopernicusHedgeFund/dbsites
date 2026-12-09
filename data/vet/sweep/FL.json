@@ -7,7 +7,13 @@
   "Jacksonville": "2026-12-09",
   "Tallahassee": "2026-12-09",
   "Orlando": "2026-12-09",
-  "Fort Myers": "2026-12-09"
+  "Fort Myers": "2026-12-09",
+  "Saint Petersburg": "2026-12-09",
+  "Vero Beach": "2026-12-09",
+  "Fruit Cove": "2026-12-09",
+  "Naples": "2026-12-09",
+  "Clearwater": "2026-12-09",
+  "Lakeland": "2026-12-09"
  },
  "records": [
   {
@@ -430,6 +436,40 @@
    "species": "cats, dogs, rabbits and ferrets (microchips)",
    "src": [
     "https://www.talgov.com/animals/asc-id"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pinellas County Animal Services",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Largo",
+   "street": "12450 Ulmerton Road",
+   "zip": "33774",
+   "phone": "(727) 582-2600",
+   "website": "https://pinellas.gov/pinellas-county-community-resources/",
+   "service_area": "Pinellas County",
+   "run_by": "county government animal services",
+   "about": "Pinellas County Animal Services offers low-cost rabies vaccines and microchips on Wednesday afternoons by appointment, and keeps a pet food bank for cats and dogs near the front entrance of its Largo shelter when stock is available. Its community pet resources page also lists vouchers for disabled or low-income veterans, reduced-cost veterinary providers across the county, and other pet food banks. Owners should call ahead to confirm the food is in stock.",
+   "services": [
+    "low-cost rabies vaccines",
+    "low-cost microchips",
+    "pet food bank for cats and dogs",
+    "referrals to reduced-cost veterinary providers"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Vaccines and microchips: appointment required, every Wednesday 1 PM to 3 PM. Pet food: call ahead to make sure food is available.",
+   "hours": "Customer service phone Monday-Friday 9 a.m. to 5:30 p.m.; adoption center and reclaim Monday-Saturday 11 a.m. to 6 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pinellas.gov/pinellas-county-community-resources/"
    ],
    "checked": "December 2026"
   }
