@@ -35,7 +35,13 @@
   "Euclid": "2026-12-09",
   "Kent": "2026-12-09",
   "Kettering": "2026-12-09",
-  "Fairfax": "2026-12-09"
+  "Fairfax": "2026-12-09",
+  "Landen": "2026-12-09",
+  "Lima": "2026-12-09",
+  "Logan": "2026-12-09",
+  "Loveland": "2026-12-09",
+  "Mansfield": "2026-12-09",
+  "Milford": "2026-12-09"
  },
  "records": [
   {
@@ -1899,6 +1905,45 @@
    "species": "dogs and cats",
    "src": [
     "https://standrewselyria.org/mbr-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Association of Warren County Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Lebanon",
+   "street": "230 Cook Rd",
+   "zip": "45036",
+   "phone": "513.695.1176",
+   "website": "https://www.homelesspets.org/clinic",
+   "service_area": "Warren County, Ohio",
+   "run_by": "nonprofit humane association (Humane Association of Warren County)",
+   "about": "The Humane Association of Warren County runs a newly expanded veterinary clinic at its Lebanon campus. Its on-site surgical suite offers affordable spay and neuter to help manage the local pet population, along with microchipping, and the clinic lists dental and hygiene care as coming in 2026. A lower-income payment program lets qualifying clients pay only a $35 deposit when scheduling, with documentation of low-income status shown at the appointment. Visits are booked through the online scheduling tool on the clinic page.",
+   "services": [
+    "affordable spay and neuter",
+    "microchipping",
+    "dental and hygiene care (listed as coming 2026)"
+   ],
+   "eligibility": "Low-income spay/neuter pricing requires documentation proving low-income status at the appointment.",
+   "prices": [
+    {
+     "item": "deposit when scheduling under the lower-income payment program",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Use the scheduling tool on the clinic page or use the contact form.",
+   "hours": "Shelter hours Mon-Sat 11AM-6PM; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.homelesspets.org/clinic"
    ],
    "checked": "December 2026"
   }
