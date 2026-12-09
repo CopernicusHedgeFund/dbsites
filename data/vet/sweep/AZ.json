@@ -7,7 +7,13 @@
   "Phoenix": "2026-12-09",
   "Gilbert": "2026-12-09",
   "Chandler": "2026-12-09",
-  "Scottsdale": "2026-12-09"
+  "Scottsdale": "2026-12-09",
+  "Glendale": "2026-12-09",
+  "Peoria": "2026-12-09",
+  "Queen Creek": "2026-12-09",
+  "Carefree": "2026-12-09",
+  "Guadalupe": "2026-12-09",
+  "Tempe": "2026-12-09"
  },
  "records": [
   {
@@ -467,6 +473,51 @@
    "src": [
     "https://cause4pawsaz.org/home.html",
     "https://www.maricopa.gov/6341"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Maricopa County Animal Care and Control Care on the Go",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "microchip",
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Glendale",
+   "street": "1 Cardinals Dr",
+   "zip": "85305",
+   "phone": "602-506-3011",
+   "website": "https://www.maricopa.gov/215",
+   "service_area": "Maricopa County residents; drive-through events at State Farm Stadium in Glendale",
+   "run_by": "county animal care agency with nonprofit partners",
+   "about": "Maricopa County Animal Care and Control hosts large Care on the Go drive-through events with partner groups, giving dog owners free rabies and DA2PP vaccines, licensing and microchips. The most recent event listed was November 21, 2026 at State Farm Stadium, with 2,200 appointments; registrants could also opt to be contacted about free spay/neuter through partner clinics. Dogs only, registration online, no walk-ups. The county also microchips owned dogs for $25 at its shelters.",
+   "services": [
+    "free rabies vaccine with licensing",
+    "free DA2PP vaccine",
+    "free microchips for dogs",
+    "free spay/neuter referral through partners",
+    "owned-dog microchipping at county shelters"
+   ],
+   "eligibility": "Maricopa County residents; dogs only; one appointment per dog and a limit of two appointments per person; no walk-ups.",
+   "prices": [
+    {
+     "item": "microchip at county shelters (owned dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online ahead of each event; check Maricopa.gov/COTG for the next date. Shelter microchips: walk-in at the East and West shelters during business hours.",
+   "hours": "Nov 21, 2026 event ran 7am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://www.maricopa.gov/CivicAlerts.aspx?AID=3842",
+    "https://www.maricopa.gov/CivicAlerts.aspx?AID=3495&ARC=5776",
+    "https://www.maricopa.gov/215"
    ],
    "checked": "December 2026"
   }
