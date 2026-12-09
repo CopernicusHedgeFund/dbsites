@@ -37,7 +37,13 @@
   "Estero": "2026-12-09",
   "Kissimmee": "2026-12-09",
   "North Miami Beach": "2026-12-09",
-  "Palm Bay": "2026-12-09"
+  "Palm Bay": "2026-12-09",
+  "South Daytona": "2026-12-09",
+  "Sebastian": "2026-12-09",
+  "Trinity": "2026-12-09",
+  "Vineyards": "2026-12-09",
+  "Aventura": "2026-12-09",
+  "Bellair-Meadowbrook Terrace": "2026-12-09"
  },
  "records": [
   {
@@ -922,6 +928,93 @@
    "species": "dogs and cats",
    "src": [
     "https://brevardhumanesociety.org/health-wellness"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Volusia County Animal Care Clinic (low-cost spay/neuter)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Daytona Beach",
+   "street": "1250 Indian Lake Rd",
+   "zip": "",
+   "phone": "386-248-1790",
+   "website": "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
+   "service_area": "Volusia County residents, including Daytona Beach, South Daytona and surrounding cities",
+   "run_by": "county animal services department",
+   "about": "Volusia County Animal Services runs a low-cost spay and neuter clinic at 1250 Indian Lake Rd in Daytona Beach for lower-income Volusia County households. Surgery packages include rabies and distemper vaccines and a microchip unless the owner shows proof of current vaccines. Appointments are required and open about 45 days ahead, and a household may book up to two a day. A separate community-cat trap-neuter-return program runs on Tuesdays without appointments. The clinic is closed on the first Tuesday of each month.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "rabies and distemper vaccines included in surgery packages",
+    "microchip included in surgery packages",
+    "trap-neuter-return for community cats with ear-tipping"
+   ],
+   "eligibility": "Volusia County residents with household income at or below: 1 person $46,400; 2 $53,000; 3 $59,650; 4 $66,250; 5 $71,550; 6 $76,850; 7 $82,150; 8 $87,450. TNR cats must be in a trap and weigh 3 lbs.",
+   "prices": [
+    {
+     "item": "female dog 0-50 lbs spay",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog 51-100 lbs spay",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog over 100 lbs spay",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog 0-50 lbs neuter",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog 51-100 lbs neuter",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog over 100 lbs neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR surgery, unincorporated county residents",
+     "price": "$0.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR surgery, residents of Port Orange, DeLand, Ponce Inlet, Daytona Beach Shores, Edgewater, Debary and Daytona Beach, per cat",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the county's appointment page; if none show, new slots open at noon on the 15th of each month (the prior Friday if the 15th is a weekend). TNR Tuesdays: drop-off 7:30-8:30 a.m., first come, first served, no appointment. Email VCACC@volusia.gov.",
+   "hours": "By appointment; TNR drop-off Tuesdays 7:30-8:30 a.m.; clinic closed the first Tuesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
+    "https://www.volusia.org/animalservices"
    ],
    "checked": "December 2026"
   }
