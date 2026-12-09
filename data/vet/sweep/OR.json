@@ -1,7 +1,14 @@
 {
  "state": "OR",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Portland": "2026-12-09",
+  "Beaverton": "2026-12-09",
+  "Eugene": "2026-12-09",
+  "Bend": "2026-12-09",
+  "Salem": "2026-12-09",
+  "Hillsboro": "2026-12-09"
+ },
  "records": [
   {
    "state": "OR",
@@ -238,6 +245,204 @@
    "src": [
     "https://www.dovelewis.org/",
     "https://www.dovelewis.org/pet-owners/costs-financial-aid"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FIXbend by The Rawley Project",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Bend",
+   "street": "413 NW Hill St",
+   "zip": "97703",
+   "phone": "",
+   "website": "https://www.therawleyproject.org/fixbend",
+   "service_area": "Central Oregon and beyond",
+   "run_by": "nonprofit (The Rawley Project)",
+   "about": "FIXbend is the Bend program of The Rawley Project. It runs monthly spay and neuter clinics with online registration that opens three weeks ahead (dog slots go within minutes), plus walk-in vaccine and microchip clinics from 9am to noon on set dates. Prices are listed by dog weight, with a 15% cat discount for proof of government assistance, a Spay it Forward hardship option for dogs, and 50% off for Warm Springs Reservation residents. A flat-fee dental service is offered by application. Prepayment confirms each appointment.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccines (rabies, DAPP, leptospirosis, bordetella, canine influenza, FVRCP, FeLV)",
+    "microchip",
+    "pre-surgical bloodwork and exam",
+    "dental procedures by application"
+   ],
+   "eligibility": "Cats must be house cats; barn or feral cats are not accepted. Pre-surgical bloodwork required for pets 7 and older. Cat discount of 15% requires proof of government assistance (OHP card, Oregon Trail card or Social Security award letter). Dog hardship help through Spay it Forward is requested between the 1st and 3rd of each month. Warm Springs Reservation residents with proof of residency get 50% off surgery.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter with government assistance proof",
+     "price": "$68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay with government assistance proof",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-39 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 40-74 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 2-39 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 40-74 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental procedure, flat fee",
+     "price": "$450",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for a spay/neuter clinic when registration opens (3 weeks before the clinic, 9:00am); a quote and payment link are emailed and prepayment confirms the slot. Vaccine and microchip clinics are walk-in 9am-noon on posted dates. A cancellation wait list is available.",
+   "hours": "Spay/neuter and vaccine clinics on scheduled dates; walk-in vaccine clinics 9:00am-noon",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment required to confirm surgery appointments.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.therawleyproject.org/fixbend",
+    "https://www.therawleyproject.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Cat Adoption Team Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Sherwood",
+   "street": "14175 SW Galbreath Dr",
+   "zip": "97140",
+   "phone": "(503) 925-8903",
+   "website": "https://catadoptionteam.org/services/spay-neuter-clinic/",
+   "service_area": "Portland metro; Spay & Save covers Multnomah, Marion, Washington, Clackamas, Yamhill and Clark counties",
+   "run_by": "nonprofit cat shelter",
+   "about": "Cat Adoption Team's clinic in Sherwood offers spay and neuter surgery for owned pet cats only (feral, stray or barn cats are referred elsewhere), Tuesday to Friday by online booking. It asks owners who can afford a regular veterinarian to use one. Owners on listed assistance programs get a reduced Spay & Save price, and add-ons such as vaccines, microchip and flea treatment can be done at the surgery visit, with 20% off when three or more are bought.",
+   "services": [
+    "cat spay and neuter",
+    "rabies vaccine",
+    "FVRCP vaccine",
+    "FeLV vaccine",
+    "microchip with registration",
+    "flea, worm and ear mite treatment"
+   ],
+   "eligibility": "Owned pet cats only. Reduced Spay & Save rate requires proof (photo upload at booking) of Medicaid, WIC, SNAP, SSI, Section 8, TANF, Oregon Health Plan or Apple Health, Meals on Wheels, or subsidized school lunch, or meeting the income thresholds on the page.",
+   "prices": [
+    {
+     "item": "cat spay (female)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Spay & Save cat spay or neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccination",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for Tuesday-Friday surgery appointments. Upload proof of eligibility when booking to receive the reduced rate.",
+   "hours": "Surgery appointments Tue-Fri",
+   "open_24h_confirmed": false,
+   "payment": "A Keeping Cats in Homes fund offers limited extra help for owners in significant hardship.",
+   "species": "cats",
+   "src": [
+    "https://catadoptionteam.org/services/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Lane County Animal Services Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Eugene",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://lanecounty.hosted.civiclive.com/government/county_departments/public_works/general_services/animal_services/spay_neuter_voucher_program",
+   "service_area": "Unincorporated areas of Lane County (outside city limits)",
+   "run_by": "county animal services",
+   "about": "Lane County Animal Services gives $100 vouchers toward spay or neuter surgery at participating veterinary clinics when funds are available. Owners fill out the application at a participating clinic, which processes it and schedules surgery. Households may receive up to one voucher for a dog and one for a cat per year, and dog owners get a free one-year dog license after surgery. Feral cats are not covered.",
+   "services": [
+    "$100 spay/neuter vouchers for dogs and cats",
+    "free one-year dog license after surgery"
+   ],
+   "eligibility": "Must live in the unincorporated areas of Lane County and own the pet. Gross household income must not exceed twice the poverty guidelines; proof of income is not required. A dog without current rabies proof at surgery must provide it within 90 days. No feral cats.",
+   "prices": [
+    {
+     "item": "voucher value toward surgery",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact a participating veterinary clinic (list and application on the county site) to fill out the application and schedule surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Voucher reimburses the clinic; owner pays the balance.",
+   "species": "dogs and cats",
+   "src": [
+    "https://lanecounty.hosted.civiclive.com/government/county_departments/public_works/general_services/animal_services/spay_neuter_voucher_program"
    ],
    "checked": "December 2026"
   }
