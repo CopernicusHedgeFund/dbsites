@@ -31,7 +31,13 @@
   "Orange": "2026-12-09",
   "Pleasanton": "2026-12-09",
   "Santa Cruz": "2026-12-09",
-  "Temecula": "2026-12-09"
+  "Temecula": "2026-12-09",
+  "Citrus Heights": "2026-12-09",
+  "Costa Mesa": "2026-12-09",
+  "Dublin": "2026-12-09",
+  "El Cajon": "2026-12-09",
+  "La Mesa": "2026-12-09",
+  "Milpitas": "2026-12-09"
  },
  "records": [
   {
@@ -782,6 +788,37 @@
     "https://www.scanimalshelter.org/upcoming-spay_neuter_event/",
     "https://www.scanimalshelter.org/planned-pethood/"
    ]
+  },
+  {
+   "state": "CA",
+   "name": "Rancho Coastal Humane Society Brock's Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Encinitas",
+   "street": "",
+   "zip": "",
+   "phone": "(760) 753-6413",
+   "website": "https://rchumanesociety.org/pet-food-bank/",
+   "service_area": "Encinitas and San Diego North County",
+   "run_by": "nonprofit humane society",
+   "about": "Brock's Community Pet Food Bank, run by Rancho Coastal Humane Society, gives out supplemental pet food and pet care supplies for companion cats and dogs. It is open every Saturday from 9 AM to 11 AM at the society's main campus, with no appointment necessary and no questions asked. Beyond the main campus, the humane society helps stock the food pantries at St. Andrew's Episcopal Church and the Encinitas Community Resource Center, both in Encinitas. It accepts donations of new, unopened and unexpired dog or cat food, and groups can host pet food drives.",
+   "services": [
+    "free supplemental dog and cat food on Saturdays",
+    "pet care supplies",
+    "stocking of partner food pantries in Encinitas"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed; just come during open hours.",
+   "hours": "Saturday 9AM-11AM (main campus)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://rchumanesociety.org/pet-food-bank/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
