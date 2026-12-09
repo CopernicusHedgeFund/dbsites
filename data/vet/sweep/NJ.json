@@ -1,7 +1,14 @@
 {
  "state": "NJ",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Wayne": "2026-12-09",
+  "Bayonne": "2026-12-09",
+  "Hoboken": "2026-12-09",
+  "Montclair": "2026-12-09",
+  "Cherry Hill": "2026-12-09",
+  "Paramus": "2026-12-09"
+ },
  "records": [
   {
    "state": "NJ",
@@ -162,6 +169,38 @@
    "species": "dogs, cats and other companion animals",
    "src": [
     "https://www.awanj.org/community-outreach/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Bergen County Animal Shelter Free Rabies Vaccination Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Teterboro",
+   "street": "100 United Lane",
+   "zip": "07608",
+   "phone": "201-229-4600",
+   "website": "https://bergencountynj.gov/?p=777",
+   "service_area": "Bergen County; open to New Jersey residents",
+   "run_by": "county government animal shelter",
+   "about": "The Bergen County Animal Shelter and Adoption Center in Teterboro gives free rabies shots to New Jersey residents at clinics held twice a month, every other Wednesday afternoon. Visits are by appointment only, booked through an online pre-registration form or by phone. Anyone registered is told if bad weather forces a reschedule. The county shelter also keeps a page of assistance resources for pet owners.",
+   "services": [
+    "free rabies vaccination for dogs and cats",
+    "online pre-registration",
+    "phone booking"
+   ],
+   "eligibility": "New Jersey residents.",
+   "prices": [],
+   "booking": "Pre-register online through the county vaccine clinic page or call 201-229-4600; arrive at your scheduled time.",
+   "hours": "Every other Wednesday 2:00pm-4:00pm, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs and cats",
+   "src": [
+    "https://bergencountynj.gov/?p=777"
    ],
    "checked": "December 2026"
   }
