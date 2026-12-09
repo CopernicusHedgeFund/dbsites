@@ -306,6 +306,71 @@
    "open_24h_confirmed": false,
    "checked": "December 2026",
    "service_area": "nationwide"
+  },
+  {
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Assistance is for medical costs beyond routine care such as vaccination, spay/neuter, food and routine visits; see the Pet Fund application for details.",
+   "checked": "December 2026",
+   "service_area": "nationwide",
+   "name": "The Pet Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "website": "https://www.thepetfund.com/",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "The Pet Fund is a registered nonprofit that provides financial assistance to owners of domestic animals in the United States who need veterinary care. Its mission statement says it works toward a future where decisions about companion animal medical care are not made on the basis of cost, and that it helps owners cover medical costs beyond the normal expenses of vaccination, spay and neuter surgery, food and routine veterinary care. The site also offers owners information on preventive care and a list of financial resources and clinical studies.",
+   "services": [
+    "financial assistance toward non-routine veterinary medical care",
+    "directory of additional links for help",
+    "information on clinical studies and preventive care"
+   ],
+   "booking": "Apply through The Pet Fund Application link on thepetfund.com.",
+   "species": "domestic animals",
+   "src": [
+    "https://www.thepetfund.com/",
+    "https://www.thepetfund.com/about-us/mission-statement"
+   ]
+  },
+  {
+   "state": "US",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Veterans who adopted a pet through the Pets for Patriots program; the group says it cannot help the general public or veterans who did not adopt through it.",
+   "checked": "December 2026",
+   "service_area": "nationwide",
+   "name": "Pets for Patriots",
+   "kinds": [
+    "bill_help",
+    "low_cost_vet"
+   ],
+   "website": "https://www.petsforpatriots.org/",
+   "run_by": "national nonprofit",
+   "about": "Pets for Patriots is a national nonprofit that helps U.S. military veterans adopt shelter pets and then makes pet ownership more affordable for them. Its Hero program helps veterans with pet medical bills they cannot afford, and a hardship program assists veterans in crisis. Adopters also get discounted care at partner veterinary practices, savings at VIP PetCare walk-in clinics and 20 percent off the first year of Vetster Plus telehealth. The group states it cannot help with vet costs for the general public or for veterans who did not adopt through its program.",
+   "services": [
+    "Hero program help with veterans' pet medical bills",
+    "hardship program for veterans in crisis",
+    "discounted care at partner veterinary practices",
+    "discounts at VIP PetCare walk-in clinics"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://petsforpatriots.org/help-with-pet-veterinary-costs/",
+    "https://www.petsforpatriots.org/about-us/"
+   ]
   }
  ]
 }
