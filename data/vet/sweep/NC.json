@@ -31,7 +31,13 @@
   "Fuquay-Varina": "2026-12-09",
   "Gastonia": "2026-12-09",
   "Green Level": "2026-12-09",
-  "Greenville": "2026-12-09"
+  "Greenville": "2026-12-09",
+  "Holly Springs": "2026-12-09",
+  "Lumberton": "2026-12-09",
+  "West Raleigh": "2026-12-09",
+  "Belmont": "2026-12-09",
+  "Carrboro": "2026-12-09",
+  "Clemmons": "2026-12-09"
  },
  "records": [
   {
@@ -1019,6 +1025,188 @@
    "species": "dogs and cats",
    "src": [
     "https://www.pittcountync.gov/RabiesClinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Spay Neuter Veterinary Clinic of the Sandhills",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Fayetteville",
+   "street": "2709 Bragg Blvd",
+   "zip": "28303",
+   "phone": "910-400-7682",
+   "website": "https://spayneutervet.org/",
+   "service_area": "Cumberland, Harnett and Robeson counties and surrounding counties; satellite surgery office in Lumberton (1400 Linkhaw Rd, by appointment only)",
+   "run_by": "veterinary clinic working with the nonprofit Spay Neuter Initiative Program (SNIP)",
+   "about": "A high-volume, low-cost spay and neuter clinic in Fayetteville that also runs a mobile surgical clinic, community vaccination clinics in counties around Cumberland, and a satellite office in Lumberton that is open by appointment only. It does spay and neuter for cats and dogs, vaccines, microchips, heartworm tests and basic wellness exams. Surgery is paid in full when booked. Owners on government assistance can apply to the SNIP fund for a lower rate, and the clinic does not handle complex medical cases or injured pets.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "cryptorchid neutering",
+    "canine and feline vaccines",
+    "microchipping",
+    "umbilical hernia repair",
+    "wellness exams, heartworm tests and fecal tests",
+    "mobile spay neuter clinic and community vaccination clinics"
+   ],
+   "eligibility": "Financial assistance (SNIP fund) is for owners receiving governmental assistance such as food stamps, WIC or Medicaid, with a photo of proof attached to the application. The Lumberton office takes cats and dogs under 65 lbs only.",
+   "prices": [
+    {
+     "item": "wellness exam booking fee",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery appointment deposit on SNIP assistance form",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "additional surgery fee for brachycephalic dogs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "additional fee for pets with a previous C-section",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online; surgery requires payment in full at booking and wellness visits require the $25 exam fee. Financial assistance needs an application with proof, and processing can take 2-3 weeks.",
+   "hours": "Mon-Thurs 7am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa and Mastercard accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneutervet.org/",
+    "https://spayneutervet.org/fayetteville-nc-veterinary-services/",
+    "https://spayneutervet.org/pet-spay-and-neuter-fayetteville/",
+    "https://spayneutervet.org/spay-neuter-initiative-program/",
+    "https://form.jotform.com/230068431807150"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Central Spay Neuter & Wellness Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Kernersville",
+   "street": "2780 West Mountain St",
+   "zip": "27284",
+   "phone": "336-723-7550",
+   "website": "https://www.centralspay.com/",
+   "service_area": "",
+   "run_by": "veterinary clinic focused on low-cost spay and neuter",
+   "about": "A high-volume, low-cost spay and neuter clinic in Kernersville that says it has performed over 250,000 surgeries. It sells vaccine packages for puppies, kittens, dogs and cats, plus heartworm and combo testing, bloodwork and in-house parasite preventatives. Appointments are required with no walk-ins, and the clinic cannot see sick or injured pets. Surgery is limited to healthy pets between 4 months and 6 years old, and English and French Bulldogs are not accepted.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccine packages for dogs, puppies, cats and kittens",
+    "heartworm and combo testing",
+    "bloodwork",
+    "in-house flea, tick and heartworm preventatives",
+    "feral cat spay and neuter by appointment"
+   ],
+   "eligibility": "Surgery only for healthy pets aged 4 months to 6 years (age exceptions possible with approved pre-operative bloodwork); no English or French Bulldogs; other flat-faced breeds need a pre-surgical exam. Rabies vaccine current or given on surgery day.",
+   "prices": [
+    {
+     "item": "new pet dog vaccine package (6+ months)",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic puppy package (8 weeks-5 months)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic dog package (6+ months)",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "yearly update package, dog",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new pet cat package (6+ months)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic kitten package (9 weeks-5 months)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic cat package (6+ months)",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "yearly update package, cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment request form on the website; by appointment only, no walk-ins. Drop-off for surgery is 7:30am-8:00am.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Visa, Mastercard, American Express, Discover and cash; checks, CareCredit and Scratchpay are not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.centralspay.com/",
+    "https://www.centralspay.com/vaccine-packages",
+    "https://www.centralspay.com/surgical-faq",
+    "https://www.centralspay.com/feral-sterilization-information"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Wake County Animal Center no-cost pet euthanasia",
+   "kinds": [
+    "euthanasia",
+    "free_vet"
+   ],
+   "city": "Raleigh",
+   "street": "",
+   "zip": "",
+   "phone": "919-212-7387",
+   "website": "https://www.wake.gov/departments-government/animal-services/pet-owners",
+   "service_area": "Wake County residents",
+   "run_by": "county government animal services",
+   "about": "Wake County Animal Services offers end-of-life care at no cost to residents of Wake County through the Wake County Animal Center. Owners schedule by appointment and describe the pet's current situation to staff beforehand so they can be helped properly. Individual cremation is not included; owners who want it must arrange it with a separate company, and the county page lists several. The same county page also links to lists of spay and neuter clinics, pet food pantries and emergency veterinary clinics.",
+   "services": [
+    "no-cost pet euthanasia by appointment",
+    "referral lists for spay and neuter clinics, pet food pantries and emergency clinics"
+   ],
+   "eligibility": "Residents of Wake County.",
+   "prices": [
+    {
+     "item": "pet euthanasia",
+     "price": "$0",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 919-212-7387 or email animalcenter@wake.gov to schedule an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.wake.gov/departments-government/animal-services/pet-owners"
    ],
    "checked": "December 2026"
   }
