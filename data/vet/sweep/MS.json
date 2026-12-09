@@ -1,0 +1,150 @@
+{
+ "state": "MS",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MS",
+   "name": "Humane Society of South Mississippi Community Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "dental"
+   ],
+   "city": "Gulfport",
+   "street": "2615 25th Ave",
+   "zip": "39501",
+   "phone": "228-822-3829",
+   "website": "https://www.hssm.org/",
+   "service_area": "Mississippi Gulf Coast",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of South Mississippi runs a Community Pet Clinic in Gulfport that aims to make spay/neuter, wellness and dental care affordable on the Gulf Coast. It does low-cost spay and neuter surgery by posted weight-based prices, annual exams and vaccines, microchips, heartworm and flea prevention, and owner-requested euthanasia for $60. A sliding-scale discount on wellness services is available through a financial assistance application. A separate walk-in veterinary urgent care handles non-emergency after-hours needs.",
+   "services": [
+    "low-cost spay and neuter",
+    "annual exams and vaccines",
+    "microchipping",
+    "heartworm and flea prevention",
+    "dental cleanings",
+    "owner-requested euthanasia",
+    "after-hours veterinary urgent care (walk-in)"
+   ],
+   "eligibility": "Spay/neuter pets must be at least 3 months old and 3 pounds; pets age 6 or older need pre-surgical bloodwork. Sliding-scale discount of 20%-60% on wellness services for those who qualify through the Financial Assistance Application.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 3-39 lbs",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 40-60 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 61-80 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 100 lbs+",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual exam with vaccines (dog or cat)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with tag",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent care exam fee",
+     "price": "$95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 228-822-3829 or 228-822-3830, email appointments@hssm.org, or book online on the Wellness and Spay/Neuter pages; urgent care is walk-in only.",
+   "hours": "Clinic Mon-Fri 7:30am-4pm; Urgent care Wed-Fri 5pm-12 midnight, Sat-Sun 12noon-8pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit or credit card; no personal checks. Sliding-scale discount available.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssm.org/wellness",
+    "https://www.hssm.org/spayneuter",
+    "https://www.hssm.org/clinicfaq",
+    "https://www.hssm.org/ownerrequestedeuthanasia",
+    "https://www.hssm.org/urgentcare"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MS",
+   "name": "Mississippi Spay & Neuter (MS SPAN) Big Fix Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Richland",
+   "street": "657 Hwy 49 South",
+   "zip": "",
+   "phone": "601-420-2438",
+   "website": "https://www.msspan.org/",
+   "service_area": "Central Mississippi; also lists spay/neuter resources for every Mississippi county",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Mississippi Spay & Neuter, known as MS SPAN, operates the Big Fix Clinic in Richland, offering affordable spay and neuter surgery for cats and dogs three to four days a week. A second location, Elaine's Basic Care & Wellness Center, gives wellness care to pets that are already fixed. Vaccines, microchips, dewormer and nail trims can be added at surgery. A $10 deposit holds an appointment, and the site publishes a county-by-county Locate Services list of other low-cost programs across Mississippi.",
+   "services": [
+    "low-cost spay and neuter for cats and dogs",
+    "vaccinations",
+    "microchipping",
+    "wellness care for fixed pets at Elaine's Basic Care & Wellness Center",
+    "county-by-county directory of low-cost spay/neuter options"
+   ],
+   "eligibility": "Pets must be at least 3 months old and weigh at least 3 pounds; pets 6 years or older need pre-surgical bloodwork ($100 here or at your own vet).",
+   "prices": [],
+   "booking": "Request an appointment on the site with a $10 deposit; if none are open online, text 601-420-2438. Allow up to 3 business days for a response.",
+   "hours": "Typically Tue-Fri; surgery drop-off 7:30-8:15 am, pick-up 4:30-5:15 pm, closes 5:30 pm; by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.msspan.org/faq",
+    "https://www.msspan.org/",
+    "https://www.msspan.org/locate-services"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
