@@ -1,0 +1,109 @@
+{
+ "state": "VA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "VA",
+   "name": "Anicira Harrisonburg Pet Food Pantry and Financial Help",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Harrisonburg",
+   "street": "206 South Ave",
+   "zip": "22801",
+   "website": "https://anicira.org/financial-help-virginia/",
+   "service_area": "Harrisonburg, Rockingham County; financial help also Manassas, Manassas Park and Prince William County",
+   "run_by": "nonprofit veterinary organization (Anicira)",
+   "about": "Anicira runs a free cat and dog food pantry in Harrisonburg for households in hardship, mainly in Harrisonburg and Rockingham County. It also offers financial assistance for veterinary care to residents of Harrisonburg, Rockingham County, Manassas, Manassas Park and Prince William County, plus a limited grant for sick or injured cats in Augusta County, Staunton and Waynesboro, and a Pit Fix spay/neuter program for pit bull type dogs.",
+   "services": [
+    "free cat and dog food pantry",
+    "financial assistance for veterinary care",
+    "Pit Fix spay/neuter for pit bulls and mixes",
+    "payment plans through Cherry, Scratchpay, Varidi and CareCredit"
+   ],
+   "eligibility": "Financial help: residents of the listed areas in hardship, especially those on SNAP/EBT, Medicaid, WIC, SSI, TANF, VA benefits or public housing, or with household income at or below 150% of the federal poverty level, with documents such as tax returns or benefit cards. Pantry: new clients complete an application and waiver; pets must have proof of spay/neuter and be up to date on vaccinations; one visit per household per month.",
+   "prices": [
+    {
+     "item": "Pit Fix spay/neuter for pit bulls and pit bull mixes",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: drop in during set weekly hours, no appointment, application required for new clients. Financial help: contact Anicira to discuss; funding is limited.",
+   "hours": "Pantry: Tue 3pm-6pm; Thu 9am-12pm and 3pm-6pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans via Cherry, Scratchpay, Varidi and CareCredit",
+   "species": "dogs and cats",
+   "src": [
+    "https://anicira.org/financial-help-virginia/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia Beach SPCA Pet Pantry and Clinic",
+   "kinds": [
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "Virginia Beach",
+   "street": "3040 Holland Rd",
+   "zip": "23453",
+   "phone": "(757) 427-0070",
+   "website": "https://vbspca.com/petpantry/",
+   "service_area": "Virginia Beach, Suffolk and Portsmouth residents (pantry)",
+   "run_by": "nonprofit SPCA",
+   "about": "The Virginia Beach SPCA operates a pet pantry that gives donation-based pet food to qualifying households, and a clinic described as offering low-cost services so pets can stay in their homes. Its financial resources page lists local and national groups that help with vet bills and notes CareCredit is accepted at its clinic. The pantry serves only residents of three cities and asks for photo ID, proof of income or assistance, and proof that pets are fixed and vaccinated for rabies. Amounts depend on pet size, the number of pets and supply, and food may not be resold. The shelter and clinic share one campus on Holland Road.",
+   "services": [
+    "pet pantry food",
+    "low-cost clinic services",
+    "list of financial assistance resources"
+   ],
+   "eligibility": "Pantry: age 18 or older; photo ID with a current address in Virginia Beach, Suffolk or Portsmouth; proof of government assistance or household income of $35,000 or less; list of household members over 18; proof pets are spayed/neutered and current on rabies vaccine.",
+   "prices": [],
+   "booking": "Pantry application required; food picked up during regular business hours with a Pet Pantry card. Clinic phone (757) 427-0071.",
+   "hours": "Clinic: Mon-Fri 9am-5pm, Sat 9am-1pm; surgery drop-off 8am-8:45am",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit accepted",
+   "species": "dogs and cats",
+   "src": [
+    "https://vbspca.com/petpantry/",
+    "https://vbspca.com/financial-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "PETA Hampton Roads Mobile Spay/Neuter Clinics",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "Norfolk",
+   "phone": "757-622-7382",
+   "website": "https://www.peta.org/spayneuter",
+   "service_area": "Hampton Roads region; free surgeries for Norfolk residents at a monthly clinic",
+   "run_by": "nonprofit (PETA)",
+   "about": "PETA runs four mobile clinics that travel daily through the Hampton Roads region doing spay and neuter surgery for dogs and cats by appointment. With Friends of Norfolk Animal Care Center it also offers Norfolk residents free sterilization surgery with rabies vaccine and microchip for surgical patients on the second Wednesday of each month, by appointment. Cash or credit card is the only payment accepted, and each animal needs a booked appointment. A fee sheet, post-operative instructions and surgery guidelines are published on the page, and PETA points owners of excluded breeds to private hospitals or its low-cost options sheet.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "free sterilization for Norfolk residents (monthly clinic)",
+    "rabies vaccine and microchip for those surgical patients"
+   ],
+   "eligibility": "Appointment required. Does not accept Doberman pinschers, Rottweilers or bulldogs; no surgery on cryptorchid dogs over 25 pounds; acceptance at the attending veterinarian's discretion. Free clinic is for Norfolk residents.",
+   "prices": [],
+   "booking": "Online appointment request form or call 757-622-7382 (option 3).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card only",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.peta.org/spayneuter"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
