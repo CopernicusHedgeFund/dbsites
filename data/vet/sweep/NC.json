@@ -43,7 +43,13 @@
   "Harrisburg": "2026-12-09",
   "Jacksonville": "2026-12-09",
   "Kinston": "2026-12-09",
-  "Knightdale": "2026-12-09"
+  "Knightdale": "2026-12-09",
+  "Lexington": "2026-12-09",
+  "Marion": "2026-12-09",
+  "Pineville": "2026-12-09",
+  "Salisbury": "2026-12-09",
+  "Southern Pines": "2026-12-09",
+  "Summerfield": "2026-12-09"
  },
  "records": [
   {
@@ -1213,6 +1219,78 @@
    "species": "",
    "src": [
     "https://www.wake.gov/departments-government/animal-services/pet-owners"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Rowan County Animal Services Low-Cost Rabies Vaccination Program",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Salisbury",
+   "phone": "(704) 216-7768",
+   "website": "https://www.rowancountync.gov/2025/Rabies-Vaccination-Program",
+   "service_area": "Rowan County residents (Salisbury, China Grove, Kannapolis area, Spencer and the rest of the county)",
+   "run_by": "county government animal services",
+   "about": "Rowan County Animal Services runs an ongoing low-cost rabies vaccination service for the public. Residents book by phone, bring a pet that is at least four months old, and pay a flat fee per shot. The county gives the one-year vaccine only, so owners who want a three-year rabies vaccine are told to see a full-service veterinarian once the current shot expires. Dogs must be on a secure leash and each cat must come in its own carrier. The county can refuse service if an animal's behavior or condition is a risk to staff or to the animal.",
+   "services": [
+    "one-year rabies vaccine for dogs, cats and ferrets",
+    "appointment-based public vaccination service"
+   ],
+   "eligibility": "Rowan County residents. Dogs, cats and ferrets four months of age or older. Owners must show a valid ID such as a driver's license.",
+   "prices": [
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$10 per vaccine",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; call (704) 216-7768 and choose option 1.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www.rowancountync.gov/2025/Rabies-Vaccination-Program",
+    "https://www.rowancountync.gov/2062/Cat-Resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Moore County Sheriff's Office Animal Services Local Spay Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Carthage",
+   "street": "5235 U.S.-15 501 Highway",
+   "zip": "28327",
+   "phone": "910-947-2858",
+   "website": "https://moorecountync.gov/467/SpayNeuter",
+   "service_area": "Moore County, including Southern Pines, Pinehurst, Aberdeen and Vass",
+   "run_by": "county sheriff's office animal services",
+   "about": "Moore County Animal Services offers financial help for spaying and neutering pets owned by county residents. The program is paid for by state funding, grant money and a community donation fund. Owners fill out a short application and pay a $10 fee at the Animal Services office in Carthage before going to the Vass Spay/Neuter Clinic for the surgery. Residents who want more details are asked to call the office.",
+   "services": [
+    "financial assistance for spay and neuter surgery",
+    "application processing at the Carthage animal services office"
+   ],
+   "eligibility": "Moore County pet owners who complete the program application; the page does not give income limits.",
+   "prices": [
+    {
+     "item": "program application fee",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 910-947-2858, complete the Local Spay Neuter Assistance Program application and pay the $10 fee at the Carthage office, then go to the Vass Spay/Neuter Clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://moorecountync.gov/467/SpayNeuter"
    ],
    "checked": "December 2026"
   }
