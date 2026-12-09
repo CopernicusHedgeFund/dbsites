@@ -1,0 +1,127 @@
+{
+ "state": "IA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "IA",
+   "name": "Humane Society of Northeast Iowa Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Decorah",
+   "street": "2345 Millennium Rd",
+   "zip": "52101",
+   "phone": "(563) 382-0500",
+   "website": "https://www.hsnei.org/",
+   "service_area": "Allamakee, Clayton, Fayette, Howard and Winneshiek counties, Iowa",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Humane Society of Northeast Iowa runs an affordable wellness and surgery program from its Decorah center for residents of five northeast Iowa counties. It lists set prices for wellness exams, vaccines, microchips and spay and neuter surgeries, and offers free distemper vaccines funded by Petco Love. It also holds microchip and nail trim clinics in neighborhoods across its five-county area and has an assistance program for community cat spay and neuter. Visits are by appointment only.",
+   "services": [
+    "wellness exams",
+    "spay and neuter for dogs and cats",
+    "community cat spay/neuter package",
+    "rabies, Bordetella and leptospirosis vaccines",
+    "free DHPP and FVRCP vaccines through Petco Love",
+    "heartworm testing",
+    "microchips",
+    "neighborhood microchip and nail trim clinics"
+   ],
+   "eligibility": "Spay/neuter and wellness services are for residents of Allamakee, Clayton, Fayette, Howard and Winneshiek counties.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$110-140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$120-175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat package (ear tip, rabies, FVRCP)",
+     "price": "$60/90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (Petco Love)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; contact the center by phone or email.",
+   "hours": "By appointment, scheduled 7 days a week",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsnei.org/wellness-center-services",
+    "https://www.hsnei.org/spay-neuter-initiative",
+    "https://www.hsnei.org/pet-services",
+    "https://www.hsnei.org/spay-neuter-surgical-procedures"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa Humane Alliance Regional Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cedar Rapids",
+   "street": "6540 6th St SW",
+   "zip": "52404",
+   "phone": "(319) 363-1225",
+   "website": "https://www.iowahumanealliance.org/",
+   "service_area": "Eastern Iowa",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "Iowa Humane Alliance operates a high-volume regional spay and neuter clinic in Cedar Rapids whose stated mission is affordable, high-quality surgery to end companion animal overpopulation in Eastern Iowa. Healthy cats and dogs at least 8 weeks old and 2 pounds are eligible, and an appointment is required for every animal. Vaccines, microchips and a few other services are offered only at the time of surgery, and the clinic says it is not a full-service veterinary clinic. A community cat package covers feral and outdoor cats.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat package with rabies and FVRCP vaccines and ear tip",
+    "vaccines and microchips at time of surgery",
+    "free rechecks after surgery"
+   ],
+   "eligibility": "Healthy cats and dogs over 8 weeks old and at least 2 pounds.",
+   "prices": [],
+   "booking": "Appointment required; book online through the clinic's scheduling page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit or debit; $2.00 service fee on card payments; full payment due at pick-up.",
+   "species": "dogs and cats",
+   "src": [
+    "https://iowahumanealliance.org/services-and-fees",
+    "https://iowahumanealliance.org/common-questions",
+    "https://www.iowahumanealliance.org/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
