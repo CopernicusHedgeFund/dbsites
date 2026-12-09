@@ -49,7 +49,13 @@
   "Corpus Christi": "2026-12-09",
   "Forney": "2026-12-09",
   "Kerrville": "2026-12-09",
-  "San Angelo": "2026-12-09"
+  "San Angelo": "2026-12-09",
+  "University Park": "2026-12-09",
+  "Waco": "2026-12-09",
+  "Garland": "2026-12-09",
+  "Helotes": "2026-12-09",
+  "Hunters Creek Village": "2026-12-09",
+  "Kyle": "2026-12-09"
  },
  "records": [
   {
@@ -1145,6 +1151,471 @@
    "species": "dogs and cats",
    "src": [
     "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Spay Neuter Network Dallas Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Dallas",
+   "street": "2247 S Buckner Blvd, Ste 110",
+   "zip": "75227",
+   "phone": "(972) 472-3500",
+   "service_area": "Dallas area; surgery transport and mobile clinic locations across North Texas",
+   "run_by": "nonprofit (Spay Neuter Network)",
+   "website": "https://spayneuternet.org/",
+   "about": "A location of Spay Neuter Network, a nonprofit whose mission is to make spay/neuter and preventive care available to every pet owner in North Texas and San Antonio. Clinics are staffed by licensed veterinarians and technicians but are not full-service veterinary providers. Surgery is by appointment, with an optional climate-controlled shuttle from community pickup sites for a transport fee. Vaccines and wellness services are first-come, first-served with no appointment and waits that can run an hour or more. Surgery is not offered for animals under 10 weeks or 7 years and older, or for certain large and flat-faced breeds.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "fecal exams and nail trims",
+    "surgery transport shuttle",
+    "mobile clinic"
+   ],
+   "eligibility": "Open to the public. No surgery for animals under 10 weeks or 7 years and older, dogs 100 pounds and above, or Great Danes, Dobermans, English and French Bulldogs, Whippets and Greyhounds; flat-faced pets should call first. Free spay/neuter for Dallas dogs is offered through a separate program.",
+   "prices": [
+    {
+     "item": "dog spay (2-39.9 lbs)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (2-39.9 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per pet during wellness hours",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery transport fee",
+     "price": "$15 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (972) 472-3500 or book online for surgery; vaccines are first-come, first-served with no appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternet.org/all-services?pet=dog",
+    "https://spayneuternet.org/all-services?pet=cat",
+    "https://spayneuternet.org/services",
+    "https://spayneuternet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Spay Neuter Network Fort Worth Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Fort Worth",
+   "street": "3117 E Seminary Dr",
+   "zip": "76119",
+   "phone": "(972) 472-3500",
+   "service_area": "Fort Worth area; surgery transport and mobile clinic locations across North Texas",
+   "run_by": "nonprofit (Spay Neuter Network)",
+   "website": "https://spayneuternet.org/",
+   "about": "A location of Spay Neuter Network, a nonprofit whose mission is to make spay/neuter and preventive care available to every pet owner in North Texas and San Antonio. Clinics are staffed by licensed veterinarians and technicians but are not full-service veterinary providers. Surgery is by appointment, with an optional climate-controlled shuttle from community pickup sites for a transport fee. Vaccines and wellness services are first-come, first-served with no appointment and waits that can run an hour or more. Surgery is not offered for animals under 10 weeks or 7 years and older, or for certain large and flat-faced breeds.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "fecal exams and nail trims",
+    "surgery transport shuttle",
+    "mobile clinic"
+   ],
+   "eligibility": "Open to the public. No surgery for animals under 10 weeks or 7 years and older, dogs 100 pounds and above, or Great Danes, Dobermans, English and French Bulldogs, Whippets and Greyhounds; flat-faced pets should call first. Free spay/neuter for Dallas dogs is offered through a separate program.",
+   "prices": [
+    {
+     "item": "dog spay (2-39.9 lbs)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (2-39.9 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per pet during wellness hours",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery transport fee",
+     "price": "$15 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (972) 472-3500 or book online for surgery; vaccines are first-come, first-served with no appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternet.org/all-services?pet=dog",
+    "https://spayneuternet.org/all-services?pet=cat",
+    "https://spayneuternet.org/services",
+    "https://spayneuternet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Spay Neuter Network Crandall Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Crandall",
+   "street": "102 East Trunk Street",
+   "zip": "75114",
+   "phone": "(972) 472-3500",
+   "service_area": "Crandall and East Dallas area; surgery transport locations across North Texas",
+   "run_by": "nonprofit (Spay Neuter Network)",
+   "website": "https://spayneuternet.org/",
+   "about": "A location of Spay Neuter Network, a nonprofit whose mission is to make spay/neuter and preventive care available to every pet owner in North Texas and San Antonio. Clinics are staffed by licensed veterinarians and technicians but are not full-service veterinary providers. Surgery is by appointment, with an optional climate-controlled shuttle from community pickup sites for a transport fee. Vaccines and wellness services are first-come, first-served with no appointment and waits that can run an hour or more. Surgery is not offered for animals under 10 weeks or 7 years and older, or for certain large and flat-faced breeds.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "fecal exams and nail trims",
+    "surgery transport shuttle",
+    "mobile clinic"
+   ],
+   "eligibility": "Open to the public. No surgery for animals under 10 weeks or 7 years and older, dogs 100 pounds and above, or Great Danes, Dobermans, English and French Bulldogs, Whippets and Greyhounds; flat-faced pets should call first. Free spay/neuter for Dallas dogs is offered through a separate program.",
+   "prices": [
+    {
+     "item": "dog spay (2-39.9 lbs)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (2-39.9 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per pet during wellness hours",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery transport fee",
+     "price": "$15 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (972) 472-3500 or book online for surgery; vaccines are first-come, first-served with no appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternet.org/all-services?pet=dog",
+    "https://spayneuternet.org/all-services?pet=cat",
+    "https://spayneuternet.org/services",
+    "https://spayneuternet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Spay Neuter Network San Antonio Central Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "San Antonio",
+   "street": "210 Tuleta Dr #3",
+   "zip": "78212",
+   "phone": "(972) 472-3500",
+   "service_area": "San Antonio area; surgery transport locations",
+   "run_by": "nonprofit (Spay Neuter Network)",
+   "website": "https://spayneuternet.org/",
+   "about": "A location of Spay Neuter Network, a nonprofit whose mission is to make spay/neuter and preventive care available to every pet owner in North Texas and San Antonio. Clinics are staffed by licensed veterinarians and technicians but are not full-service veterinary providers. Surgery is by appointment, with an optional climate-controlled shuttle from community pickup sites for a transport fee. Vaccines and wellness services are first-come, first-served with no appointment and waits that can run an hour or more. Surgery is not offered for animals under 10 weeks or 7 years and older, or for certain large and flat-faced breeds.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "fecal exams and nail trims",
+    "surgery transport shuttle",
+    "mobile clinic"
+   ],
+   "eligibility": "Open to the public. No surgery for animals under 10 weeks or 7 years and older, dogs 100 pounds and above, or Great Danes, Dobermans, English and French Bulldogs, Whippets and Greyhounds; flat-faced pets should call first. Free spay/neuter for Dallas dogs is offered through a separate program.",
+   "prices": [
+    {
+     "item": "dog spay (2-39.9 lbs)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (2-39.9 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per pet during wellness hours",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery transport fee",
+     "price": "$15 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (972) 472-3500 or book online for surgery; vaccines are first-come, first-served with no appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternet.org/all-services?pet=dog",
+    "https://spayneuternet.org/all-services?pet=cat",
+    "https://spayneuternet.org/services",
+    "https://spayneuternet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Spay Neuter Network San Antonio East Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "San Antonio",
+   "street": "1608 S New Braunfels Ave, Ste 100",
+   "zip": "78210",
+   "phone": "(972) 472-3500",
+   "service_area": "San Antonio area; surgery transport locations",
+   "run_by": "nonprofit (Spay Neuter Network)",
+   "website": "https://spayneuternet.org/",
+   "about": "A location of Spay Neuter Network, a nonprofit whose mission is to make spay/neuter and preventive care available to every pet owner in North Texas and San Antonio. Clinics are staffed by licensed veterinarians and technicians but are not full-service veterinary providers. Surgery is by appointment, with an optional climate-controlled shuttle from community pickup sites for a transport fee. Vaccines and wellness services are first-come, first-served with no appointment and waits that can run an hour or more. Surgery is not offered for animals under 10 weeks or 7 years and older, or for certain large and flat-faced breeds.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "fecal exams and nail trims",
+    "surgery transport shuttle",
+    "mobile clinic"
+   ],
+   "eligibility": "Open to the public. No surgery for animals under 10 weeks or 7 years and older, dogs 100 pounds and above, or Great Danes, Dobermans, English and French Bulldogs, Whippets and Greyhounds; flat-faced pets should call first. Free spay/neuter for Dallas dogs is offered through a separate program.",
+   "prices": [
+    {
+     "item": "dog spay (2-39.9 lbs)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (2-39.9 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per pet during wellness hours",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery transport fee",
+     "price": "$15 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (972) 472-3500 or book online for surgery; vaccines are first-come, first-served with no appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternet.org/all-services?pet=dog",
+    "https://spayneuternet.org/all-services?pet=cat",
+    "https://spayneuternet.org/services",
+    "https://spayneuternet.org/"
    ],
    "checked": "December 2026"
   }
