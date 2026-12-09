@@ -19,7 +19,13 @@
   "Berkeley": "2026-12-09",
   "Culver City": "2026-12-09",
   "Elk Grove": "2026-12-09",
-  "Lake Forest": "2026-12-09"
+  "Lake Forest": "2026-12-09",
+  "Merced": "2026-12-09",
+  "Oakland": "2026-12-09",
+  "Pasadena": "2026-12-09",
+  "Sunnyvale": "2026-12-09",
+  "Tustin": "2026-12-09",
+  "Ventura": "2026-12-09"
  },
  "records": [
   {
@@ -503,6 +509,135 @@
    "src": [
     "https://berkeleyhumane.org/low-cost-spay-neuter-surgeries/",
     "https://berkeleyhumane.org/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [
+    {
+     "item": "spay/neuter, cat (2 lbs and up)",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, small dog (2-30 lbs)",
+     "price": "$305",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, medium dog (31-50 lbs)",
+     "price": "$365",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, large dog (51-75 lbs)",
+     "price": "$425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, extra large dog (76+ lbs)",
+     "price": "$485",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Vaccine appointments are for residents of Pasadena Humane's service cities; proof of residence is required. Pets with a history of aggression, vaccine reactions or seizures may not be accepted for surgery or vaccines.",
+   "checked": "December 2026",
+   "service_area": "Pasadena Humane's animal care and control service cities including Altadena, Arcadia, Monrovia, San Marino and Sierra Madre",
+   "booking": "Spay/neuter via the clinic page; vaccine appointments booked online with the scheduling tool, opening the third week of each month for the next month.",
+   "city": "Pasadena",
+   "name": "Pasadena Humane Low-Cost Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "website": "https://pasadenahumane.org/pet-care/service-area/pasadena-ca/",
+   "run_by": "nonprofit humane society",
+   "about": "Pasadena Humane offers a low-cost public clinic for spay and neuter surgery for dogs and cats, with a dedicated technician or veterinarian monitoring each animal and free post-op rechecks for spay or neuter concerns. It also runs an affordable vaccine clinic with low-cost vaccines, including rabies, and microchips for dogs and cats in its service cities. Vaccine appointments are limited, require proof of residence, allow a maximum of two pets per person per day, and open online in the third week of the month for the following month.",
+   "services": [
+    "low-cost spay and neuter surgery for dogs and cats",
+    "low-cost vaccines including rabies",
+    "microchips",
+    "free post-surgery rechecks"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://pasadenahumane.org/pet-care/service-area/pasadena-ca/",
+    "https://pasadenahumane.org/services/affordable-vaccine-clinic"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "8323 Baldwin Street",
+   "zip": "94621",
+   "phone": "510-569-1606",
+   "prices": [],
+   "hours": "Mon-Fri 7:30 a.m.-5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Oakland and the East Bay",
+   "booking": "Call 510-569-1606 or email clinic@eastbayspca.org; spay/neuter at (510) 639-7387 or spay@eastbayspca.org.",
+   "city": "Oakland",
+   "name": "East Bay SPCA Theodore B. Travers Family Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "website": "https://eastbayspca.org/vet-clinic",
+   "run_by": "nonprofit SPCA",
+   "about": "The East Bay SPCA operates the Theodore B. Travers Family Veterinary Clinic on Baldwin Street in Oakland and an Oakland Spay/Neuter Surgery Center that provides low-cost sterilization for cats and dogs to reduce pet overpopulation. Appointments are required for all services. The clinic is open Monday through Friday, and the spay and neuter center can be reached by phone or by email. The East Bay SPCA also lists nearby emergency veterinary hospitals for after-hours needs.",
+   "services": [
+    "veterinary clinic care by appointment",
+    "low-cost spay and neuter surgery"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://eastbayspca.org/vet-clinic"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "Ventura County",
+   "booking": "",
+   "city": "",
+   "name": "Humane Society of Ventura County HSVC Cares",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "mobile_clinic",
+    "free_vet"
+   ],
+   "website": "https://www.hsvc.org/wecare",
+   "run_by": "private nonprofit humane society",
+   "about": "HSVC Cares is the outreach program of the Humane Society of Ventura County, providing accessible and affordable pet wellness services in the community. Its Pantry 4 Paws distributes free pet food, and it frequently hosts free pet vaccination clinics at the shelter and at remote locations in Ventura County, including free DHPP vaccines for dogs through Petco Love. The shelter's on-site spay and neuter clinic partners with HSVC Cares for low-to-no-cost surgery, and a mobile Pet Wellness Clinic travels to underserved communities for spay/neuter, vaccines and wellness services.",
+   "services": [
+    "free pet food through Pantry 4 Paws",
+    "free pet vaccination clinics",
+    "low-to-no-cost spay and neuter",
+    "mobile pet wellness clinic for underserved communities"
+   ],
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsvc.org/wecare"
    ]
   }
  ]
