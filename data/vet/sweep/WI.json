@@ -1,0 +1,99 @@
+{
+ "state": "WI",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "WI",
+   "name": "Humane Society of Southern Wisconsin",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Janesville",
+   "street": "4700 S County Road G",
+   "zip": "53546",
+   "phone": "608-752-5622",
+   "website": "https://www.petsgohome.org/",
+   "service_area": "Rock County and surrounding southern Wisconsin communities",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Southern Wisconsin is an independent community shelter in Janesville, descended from the Rock County Humane Society founded in 1910. Alongside adoptions it runs a low-cost spay and neuter surgery program by appointment only, a wellness and vaccine clinic, and a community pet pantry that hands out donated food and supplies every day during business hours.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "outdoor cat spay/neuter package with ear tip",
+    "rabies and core vaccines",
+    "microchips",
+    "heartworm and fecal tests",
+    "blood panels",
+    "flea and heartworm preventives",
+    "community pet pantry"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$123",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "outdoor cat package (spay/neuter, rabies, FVRCP, Revolution, ear tip)",
+     "price": "$112",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 year)",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (3 year, proof of current rabies vaccination required)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "intranasal Bordetella vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter is by appointment only through the online scheduler; all slots for the next month open at 12pm on the third Monday of each month. A deposit is charged at booking and deducted from the total (non-refundable). Other surgeries: email or call the surgery team. Pet pantry: call the shelter to check stock and arrange pickup.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard, Discover and CareCredit; a processing fee applies to card payments.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsgohome.org/veterinary-services/spay-and-neuter/",
+    "https://www.petsgohome.org/wt8i"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
