@@ -1,0 +1,169 @@
+{
+ "state": "MT",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MT",
+   "name": "Spay Montana",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Helena",
+   "phone": "406-200-0857",
+   "website": "https://tan-duck-rhk6.squarespace.com/",
+   "service_area": "Statewide rotating clinics: Anaconda, Billings, Browning, Chinook, Crow Agency, Dillon, Drummond, Ennis, Great Falls, Havre, Helena, Libby, Northern Cheyenne, Pryor and Ronan",
+   "run_by": "statewide volunteer-driven 501(c)(3) nonprofit, in operation since 2008",
+   "about": "Spay Montana is a statewide nonprofit based in Helena that runs affordable or free spay and neuter clinics for cats and dogs in towns across Montana. Clinics rotate locations several times a month, and appointments are required because space is limited. Its clinics are meant for low-income Montana families and people who cannot afford local veterinary care. The standard package covers surgery, pain medication and a brief health check, and vaccinations or microchipping may be offered at some clinics. Most locations keep a waiting list.",
+   "services": [
+    "low-cost or free spay and neuter for cats and dogs",
+    "pain medication and brief health check with surgery",
+    "vaccinations or microchipping at some clinics"
+   ],
+   "eligibility": "Clinics are for low-income Montana families earning less than $50,000 per year; a coordinator confirms eligibility before an appointment is set. Clinics are not held on holiday weekends.",
+   "prices": [],
+   "booking": "Pick a clinic on the clinics calendar and submit the online appointment request form; a request does not guarantee an appointment and most locations have a waiting list.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://tan-duck-rhk6.squarespace.com/",
+    "https://tan-duck-rhk6.squarespace.com/appointments",
+    "https://tan-duck-rhk6.squarespace.com/faqs",
+    "https://tan-duck-rhk6.squarespace.com/calendar"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Humane Society of Western Montana",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Missoula",
+   "street": "5930 Highway 93 S",
+   "zip": "59804",
+   "phone": "(406) 549-3934",
+   "website": "https://www.myhswm.org/",
+   "service_area": "Missoula and western Montana; the assistance fund is mostly limited to pets in or near the Missoula area",
+   "run_by": "nonprofit humane society, no government funding",
+   "about": "The Humane Society of Western Montana in Missoula runs a clinic with spay and neuter surgery when staffing allows, walk-in vaccine clinics announced on its calendar, walk-in microchipping, a pet food pantry for people in need and for feral cat colony caregivers, and the Nandi & Friends fund that gives one-time partial help with a vet bill. Spay and neuter pricing is a flat package that includes vaccines, a microchip and a nail trim, and payment is required to book. Pets are dropped off in the morning and go home the same day.",
+   "services": [
+    "spay and neuter clinic",
+    "walk-in vaccine clinics",
+    "walk-in microchipping",
+    "pet food pantry",
+    "vet bill assistance fund",
+    "trap-neuter-return help for feral cat colonies"
+   ],
+   "eligibility": "Pantry open to community members in need and feral cat colony caregivers. The assistance fund needs an application and a vet estimate, pays only to veterinarians, and is often limited to pets in or near Missoula; it does not cover ongoing maintenance care.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (includes vaccines, microchip, nail trim)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the clinic calendar for open spay and neuter slots and register online, or call (406) 549-3934; the pantry is a knock-or-call visit during open hours.",
+   "hours": "Wed-Sun 1-6pm; closed Mon, Tue and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "Payment required to book spay and neuter; the site lists CareCredit and Scratchpay as outside options.",
+   "species": "dogs and cats",
+   "src": [
+    "https://myhswm.org/spay-neuter-services/",
+    "https://myhswm.org/vaccinations/",
+    "https://myhswm.org/microchipping/",
+    "https://myhswm.org/pet-food-pantry/",
+    "https://myhswm.org/veterinary-financial-assistance/",
+    "https://myhswm.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Mission Valley Animal Shelter",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Polson",
+   "street": "36251 North Reservoir Road",
+   "zip": "59860",
+   "phone": "406-883-5312",
+   "website": "https://missionvalleyanimalshelter.squarespace.com/",
+   "service_area": "Mission Valley, Lake County",
+   "run_by": "nonprofit animal shelter",
+   "about": "Mission Valley Animal Shelter between Polson and Pablo offers discounted spay and neuter certificates, a free monthly vaccine clinic, a pet food pantry and microchipping. A limited number of certificates go on sale on the first of each month, 40 for cats and 30 for dogs, and are used at six participating clinics in Polson and Ronan. The free vaccine clinic runs the last Saturday of each month. Rabies shots are not given. The pantry asks no proof of need and runs on the honor system.",
+   "services": [
+    "discount spay and neuter certificates",
+    "free monthly vaccine clinic",
+    "pet food pantry",
+    "microchipping"
+   ],
+   "eligibility": "Spay and neuter certificates need proof of SNAP, TANF, reduced or free school lunches, WIC, LIEAP, Medicaid or a disability award letter, and Lake County residency. Pantry and vaccine clinic list no requirements.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter for a certificate on the first of the month, schedule surgery at least 24 hours before buying it; the vaccine clinic is walk-in.",
+   "hours": "Tue-Sun 11am-6pm; vaccine clinic last Saturday of the month 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://missionvalleyanimalshelter.squarespace.com/services",
+    "https://missionvalleyanimalshelter.squarespace.com/vaccine-clinic-1",
+    "https://missionvalleyanimalshelter.squarespace.com/pet-food-pantry",
+    "https://missionvalleyanimalshelter.squarespace.com/contact-us"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
