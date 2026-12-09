@@ -1,0 +1,130 @@
+{
+ "state": "AK",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "AK",
+   "name": "Alaska PAWS (formerly Alaska SPCA) Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Anchorage",
+   "street": "3710 Woodland Dr. Suite 1200",
+   "zip": "99517",
+   "phone": "907-562-2999",
+   "website": "https://www.alaskaspca.org/clinic",
+   "service_area": "Anchorage and Alaska statewide",
+   "run_by": "independent nonprofit (formerly the Alaska SPCA), donor-supported",
+   "about": "Alaska PAWS runs a donor-supported nonprofit veterinary clinic in Anchorage focused on spay and neuter surgery for dogs, cats and rabbits, with limited exams, dentals and surgeries and a vaccine clinic. It says donations let it keep prices low, but services are not free and payment is due at the time of service. With Friends of Pets it offers a free spay and neuter clinic each month for low-income pet families, with proof of eligibility required. It is not an emergency clinic and sends emergencies to 24-hour hospitals. Pets are not kept overnight.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "vaccine clinic",
+    "microchipping",
+    "diagnostic exams",
+    "free monthly spay and neuter clinic for low-income families with Friends of Pets"
+   ],
+   "eligibility": "Free monthly spay and neuter clinic is for low-income pet families and needs proof of eligibility. Other services are open to the public.",
+   "prices": [
+    {
+     "item": "dog rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat distemper vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for dogs and cats",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "diagnostic exam (45 min)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule through the PetDesk online system or request an appointment; for the free low-income clinic request a Low-Income S/N appointment. Vaccine walk-ins are limited, end at 4:00 pm and carry an extra $20 per pet.",
+   "hours": "Clinic Mon-Fri 8am-6pm, Sat 8am-5:45pm (surgery drop-off 7-7:45am)",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of service; cash and major cards (3% convenience fee on cards); no personal checks or CareCredit; payment plans through ScratchPay; surgery deposit required.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.alaskaspca.org/services-prices",
+    "https://www.alaskaspca.org/payment-options",
+    "https://www.alaskaspca.org/fop-spay-neuter-clinic-application",
+    "https://www.alaskaspca.org/clinic",
+    "https://www.alaskaspca.org/vaccine-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AK",
+   "name": "Alaska Rural Veterinary Outreach (ARVO)",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet",
+    "euthanasia"
+   ],
+   "city": "",
+   "website": "https://www.akrvo.org/",
+   "service_area": "Rural and remote Alaska villages, mostly off the road system",
+   "run_by": "all-volunteer 501(c)(3) nonprofit",
+   "about": "Alaska Rural Veterinary Outreach sends volunteer veterinary teams to remote Alaskan villages, usually over a weekend in a school or community building, mostly in spring, summer and fall. Teams focus on spay and neuter for dogs and cats, plus vaccines, deworming, limited wellness checks and humane euthanasia. A small fee is charged in most places to cover travel and supplies, and the group says it will not turn anyone away for lack of funds. For a sick or injured rural pet, owners can email for help including transport to Anchorage.",
+   "services": [
+    "spay and neuter surgery in villages",
+    "vaccines and deworming",
+    "limited medical and wellness checks",
+    "humane euthanasia",
+    "help with transport and travel crates for sick or injured pets"
+   ],
+   "eligibility": "Rural Alaska pet owners; clinics are scheduled where a village, city or tribe arranges space and logistics. A person over 18 must sign treatment permission.",
+   "prices": [],
+   "booking": "Check the clinic schedule on the website and sign up online, or email info@akrvo.org or clinics@akrvo.org to request a clinic or help; sick or injured pet: email info@akrvo.org with details and a phone number.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Small fee in most locations; no one turned away for lack of funds. For help with vet costs the site lists outside grant programs.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.akrvo.org/",
+    "https://www.akrvo.org/our-work/rural-clinics/",
+    "https://www.akrvo.org/our-work/helping-hand/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
