@@ -7,7 +7,8 @@
   "Long Island City": "2026-12-09",
   "New York City": "2026-12-09",
   "Manhattan": "2026-12-09",
-  "Rochester": "2026-12-09"
+  "Rochester": "2026-12-09",
+  "Buffalo": "2026-12-09"
  },
  "records": [
   {
@@ -463,6 +464,271 @@
    "src": [
     "https://bluepearlvet.com/hospital/downtown-nyc/specialties-services/emergency-care/",
     "https://bluepearlvet.com/hospital/downtown-nyc/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "SPCA Serving Erie County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "West Seneca",
+   "street": "300 Harlem Road",
+   "zip": "14224",
+   "phone": "(716) 875-7360 ext. 204",
+   "website": "https://yourspca.org/petfoodpantry/",
+   "service_area": "Erie County and the Buffalo area",
+   "run_by": "SPCA Serving Erie County (nonprofit)",
+   "about": "The SPCA Serving Erie County runs a pet food pantry at its West Seneca campus that gives temporary help to people who would otherwise have to choose between feeding themselves and their pets. Anyone 18 or older can use it, and no proof of hardship is required. Households may visit once every 30 days, by appointment on most weekdays or without one on Walk-In Wednesdays, the first Wednesday of each month. Stock changes daily and often includes cat litter, leashes, toys and treats. It serves household pets only, not breeding pets or outdoor cat colonies.",
+   "services": [
+    "dog and cat food",
+    "cat litter, leashes, toys and treats when available",
+    "Walk-In Wednesday monthly distribution",
+    "emergency pantry outside the building",
+    "Saturday pickup by arrangement"
+   ],
+   "eligibility": "Open to anyone 18 or older; no proof of hardship required. Household pets only (no breeding pets or community cat colonies). One visit per household every 30 days.",
+   "prices": [],
+   "booking": "Online appointment form or call (716) 875-7360 ext. 204; walk in on the first Wednesday of each month.",
+   "hours": "Appointments: Mon 10am-noon and 1-3pm; Tue 1-3pm; Thu 1-3pm; Fri 10am-noon and 1-3pm; Walk-In Wednesday first Wednesday of month 11am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs and cats",
+   "src": [
+    "https://yourspca.org/petfoodpantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "SPCA Serving Erie County Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Buffalo",
+   "website": "https://yourspca.org/communityclinics/",
+   "service_area": "Erie County community sites (dates and locations vary)",
+   "run_by": "SPCA Serving Erie County (nonprofit)",
+   "about": "The SPCA Serving Erie County partners with community organizations to hold affordable pop-up vaccine and microchip clinics at sites around Erie County. A $10 per-pet registration fee is credited toward the services chosen. Bundles for dogs, cats, puppies and kittens combine vaccines, flea treatment, dewormer and a registered microchip, and DHPP for dogs and HCP for cats are free on their own. Appointments are encouraged but walk-ups are accommodated when possible. Payment can be cash, card, PayPal or Venmo.",
+   "services": [
+    "rabies vaccine",
+    "DHPP vaccine for dogs",
+    "HCP vaccine for cats",
+    "leptospirosis vaccine",
+    "flea treatment",
+    "dewormer",
+    "microchip with registration"
+   ],
+   "eligibility": "Open to all pet owners; proof of a previous rabies vaccine needed for the 3-year rabies shot; government ID for microchips.",
+   "prices": [
+    {
+     "item": "Whole Shebark dog bundle",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy baby bundle (6-12 weeks)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Whole Kittencaboodle cat bundle",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten baby bundle (6-12 weeks)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies (1 or 3 year)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP (dog)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HCP (cat)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer (pyrantel)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment (1 month)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "registration fee per pet (credited to services)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for the clinic date; call 716-875-7360 ext. 241 for upcoming dates.",
+   "hours": "Clinic dates vary; example listed: 10am-1pm at the Jefferson Avenue Apartments Community Center, 1140 Jefferson Avenue, Buffalo",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit card, PayPal or Venmo",
+   "species": "dogs and cats",
+   "src": [
+    "https://yourspca.org/communityclinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Lipsey Veterinary Clinic at the SPCA Serving Erie County",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "West Seneca",
+   "street": "300 Harlem Rd.",
+   "zip": "14224",
+   "phone": "716-531-4700",
+   "website": "https://yourspca.org/what-we-do/lipsey-clinic/",
+   "service_area": "Erie County",
+   "run_by": "SPCA Serving Erie County (nonprofit)",
+   "about": "The Lipsey Veterinary Clinic is a clinic on the SPCA Serving Erie County campus that offers non-emergency veterinary care described as affordable, aimed at families who need it most and meant to keep pets out of the shelter. It handles diagnostic services, wellness exams, vaccines and basic preventatives. It does not treat serious illness or injury that needs extensive care or hospitalization, and complicated cases may be referred to a specialist. Appointments are required, an annual physical exam must be on file, cats must be in carriers and dogs leashed.",
+   "services": [
+    "wellness examinations",
+    "vaccines",
+    "diagnostic services",
+    "basic preventatives"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Appointments required: call (716) 531-4700 or email the clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://yourspca.org/what-we-do/lipsey-clinic/",
+    "https://yourspca.org/assistance-with-veterinary-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Mohawk Hudson Humane Society Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Menands",
+   "street": "3 Oakland Avenue",
+   "phone": "518.434.8128",
+   "website": "https://mohawkhumane.org/node/61",
+   "service_area": "Capital Region; spay/neuter for New York State residents on public assistance",
+   "run_by": "Mohawk Hudson Humane Society (nonprofit)",
+   "about": "The Mohawk Hudson Humane Society offers affordable vaccination and microchipping to all pet owners and low-cost humane euthanasia on a limited basis. Its Loved for Life program provides free and low-cost spay/neuter, vaccines and preventatives for low-income owners. Spay/neuter is limited to New York State residents who receive public assistance and requires a prepaid pre-surgical exam. It does not diagnose or treat illness, cannot do emergency euthanasia, and cannot spay or neuter dogs over 90 pounds. Services are prepaid and need 48 hours notice to cancel.",
+   "services": [
+    "rabies and core vaccines",
+    "microchipping",
+    "income-qualified spay and neuter",
+    "low-cost humane euthanasia",
+    "pre-surgical exam"
+   ],
+   "eligibility": "Spay/neuter: New York State resident receiving nutritional assistance, SSI, disability, housing assistance, family assistance, safety net assistance or medical assistance; proof of residency and income needed; dogs under 90 pounds.",
+   "prices": [
+    {
+     "item": "tech exam (required before services)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter (income-qualified)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter (income-qualified)",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge per complicating condition",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online (bookings up to 60 days ahead); spay/neuter needs a pre-surgical exam first.",
+   "hours": "Open Mon-Fri 12-6 pm, Sat 10 am-4 pm, closed Sundays",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment in full at scheduling",
+   "species": "cats and dogs",
+   "src": [
+    "https://mohawkhumane.org/node/61",
+    "https://mohawkhumane.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Mohawk Hudson Humane Society Furry Friends Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Menands",
+   "street": "3 Oakland Avenue",
+   "phone": "518.434.8128",
+   "website": "https://mohawkhumane.org/pet-food-pantry",
+   "service_area": "Capital Region",
+   "run_by": "Mohawk Hudson Humane Society (nonprofit)",
+   "about": "The Furry Friends Pet Food Pantry at the Mohawk Hudson Humane Society gives cat and dog food and limited supplies to anyone who needs help caring for their animals. It is part of the society's Loved for Life programs, which aim to keep pets in homes where they are loved. Pickup is in person at the shelter's Lisa Mitzen Animal Care Center in Menands, and the pantry cannot hand food to a friend or relative on someone's behalf. Delivery is offered only to people who are homebound or unable to come in.",
+   "services": [
+    "dog food",
+    "cat food",
+    "limited pet supplies"
+   ],
+   "eligibility": "Anyone needing help caring for their animals; must pick up in person (delivery only if homebound).",
+   "prices": [],
+   "booking": "Visit the shelter during open hours (use 193 Broadway for GPS).",
+   "hours": "Mon-Fri 12-6 pm, Sat 10 am-4 pm, closed Sundays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mohawkhumane.org/pet-food-pantry"
    ],
    "checked": "December 2026"
   }
