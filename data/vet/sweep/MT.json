@@ -1,7 +1,14 @@
 {
  "state": "MT",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Billings": "2026-12-09",
+  "Bozeman": "2026-12-09",
+  "Hamilton": "2026-12-09",
+  "Helena": "2026-12-09",
+  "Orchard Homes": "2026-12-09",
+  "Great Falls": "2026-12-09"
+ },
  "records": [
   {
    "state": "MT",
@@ -162,6 +169,186 @@
     "https://missionvalleyanimalshelter.squarespace.com/vaccine-clinic-1",
     "https://missionvalleyanimalshelter.squarespace.com/pet-food-pantry",
     "https://missionvalleyanimalshelter.squarespace.com/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Yellowstone Valley Animal Shelter Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Billings",
+   "street": "5056 Jellison Rd",
+   "zip": "59101",
+   "phone": "(406) 294-7387",
+   "website": "https://yvas.org/veterinary-services/",
+   "service_area": "Billings and Yellowstone County",
+   "run_by": "nonprofit animal shelter",
+   "about": "Yellowstone Valley Animal Shelter in Billings offers low-cost veterinary services as a safety net for owners who truly cannot afford care, not as a discount for routine visits. It runs limited low-cost spay and neuter for owned dogs, cats and rabbits at the shelter, pre-registered low-cost vaccination clinics, walk-in microchipping, free community cat trap-neuter-return clinics, and a Single Mama Special for mother pets with litters. A senior and veteran program called PALS is paused and not taking applications.",
+   "services": [
+    "low-cost spay and neuter for dogs, cats and rabbits",
+    "low-cost vaccination clinics by pre-registration",
+    "walk-in microchipping with registration",
+    "free trap-neuter-return community cat clinics",
+    "Single Mama Special",
+    "end of life services"
+   ],
+   "eligibility": "Low-cost appointments are for people who cannot afford a regular clinic. Surgery: dogs at least 3 lbs and 8 weeks, cats at least 2 lbs and 8 weeks, rabbits at least 1 lb and 8 weeks, in good general health. TNR is for feral and community cats in Yellowstone County. PALS (age 65 or older, or U.S. military veteran) is not accepting applications at this time.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine (DAPP or FVRCP)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dogs)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Single Mama Special for a mother cat",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Single Mama Special for a mother dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay and neuter and vaccine appointments through the shelter's online appointment lists (vaccine clinics need pre-registration, no walk-ins); call (406) 294-7387 for the Single Mama Special.",
+   "hours": "Mon-Tue and Thu-Fri 12pm-7pm; Wed closed; Sat-Sun 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://yvas.org/veterinary-services/",
+    "https://yvas.org/community-resources/spay-neuter/",
+    "https://yvas.org/community-resources/vaccinations/",
+    "https://yvas.org/community-resources/pals-program/",
+    "https://yvas.org/community-resources/id-tags-microchipping/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Animal Clinic of Billings 24-Hour Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Billings",
+   "phone": "(406) 252-9499",
+   "website": "https://www.animalclinicofbillings.com/services/24-hour-emergency-pet-care/",
+   "service_area": "Billings and surrounding area",
+   "run_by": "private veterinary hospital",
+   "about": "Animal Clinic of Billings is a private veterinary hospital whose own site says its veterinarians provide emergency care 24 hours a day, 7 days a week, 365 days a year, and asks owners with a life-threatening emergency to call immediately. Regular office hours are weekdays and Saturday. Its site also lists a discounted spay and neuter service, but publishes no prices, so it is recorded here only as an emergency option. It is a full-price hospital, not a reduced-fee clinic.",
+   "services": [
+    "24/7/365 emergency care",
+    "surgery",
+    "affordable spay and neuter (call for pricing)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (406) 252-9499 immediately in an emergency.",
+   "hours": "Emergency 24/7/365; office Mon-Fri 7:30am-6pm, Sat 9am-5pm",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalclinicofbillings.com/services/24-hour-emergency-pet-care/",
+    "https://www.animalclinicofbillings.com/24-hour-emergency-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Bitter Root Humane Association",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Hamilton",
+   "street": "262 Fairgrounds Road",
+   "zip": "59840",
+   "phone": "(406) 363-5311",
+   "website": "https://bitterroothumane.org/services/",
+   "service_area": "Bitterroot Valley, Ravalli County",
+   "run_by": "nonprofit animal shelter serving the Bitterroot Valley since 1972",
+   "about": "Bitter Root Humane Association in Hamilton is the animal shelter for the Bitterroot Valley. Beyond adoptions it runs a community pet pantry in its lobby that gives pet food and sometimes supplies to people who need a bit of help keeping their pets, low-cost spay and neuter clinics funded through grants and special programs, and free core vaccines with no appointment during open hours. Rabies vaccine is not always available, so owners should call ahead. Microchips and ID tags are also offered, with free microchip events announced at times.",
+   "services": [
+    "community pet food pantry",
+    "low-cost spay and neuter clinics",
+    "free core vaccines, walk-in",
+    "microchipping and ID tags",
+    "pet cremation"
+   ],
+   "eligibility": "Pantry is for community members needing assistance; clinic availability is limited, call to ask.",
+   "prices": [],
+   "booking": "Call (406) 363-5311 for spay and neuter availability; vaccines are walk-in during open hours.",
+   "hours": "Sun 12-6; Mon-Fri 1-6; Sat 12-6",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bitterroothumane.org/services/",
+    "https://www.bitterroothumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Heart of the Valley Animal Shelter SNAP Spay and Neuter Assistance",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Bozeman",
+   "street": "1549 E. Cameron Bridge Rd",
+   "zip": "59718",
+   "phone": "(406) 388-9399",
+   "website": "https://www.heartofthevalleyshelter.org/programs-and-services/",
+   "service_area": "Gallatin and Madison counties",
+   "run_by": "nonprofit animal shelter",
+   "about": "Heart of the Valley Animal Shelter in Bozeman runs its Spay and Neuter Assistance Program, called SNAP. Cat surgeries are offered to residents on financial assistance in Madison and Gallatin counties, and dog surgeries to guardians who meet its low-income criteria as funding allows. There is no fee for the surgery, though donations are welcome. Discounted vaccines and microchipping can be added for a nominal fee at surgery time. Applications are reviewed first and do not guarantee an appointment. The shelter also rents live traps for trap-neuter-return.",
+   "services": [
+    "no-fee spay and neuter for qualifying households",
+    "discounted vaccines and microchipping at surgery",
+    "live trap rental for trap-neuter-return"
+   ],
+   "eligibility": "Cat program: residents on financial assistance in Madison and Gallatin counties. Dog program: guardians meeting the low-income criteria, as funding allows. An application is required and reviewed before scheduling.",
+   "prices": [],
+   "booking": "Submit a SNAP application online; for help call (406) 388-9399 ext. 204.",
+   "hours": "Tue-Sun 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.heartofthevalleyshelter.org/programs-and-services/",
+    "https://www.heartofthevalleyshelter.org/"
    ],
    "checked": "December 2026"
   }
