@@ -23,7 +23,13 @@
   "Decatur": "2026-12-09",
   "McDonough": "2026-12-09",
   "Sandy Springs": "2026-12-09",
-  "Snellville": "2026-12-09"
+  "Snellville": "2026-12-09",
+  "Valdosta": "2026-12-09",
+  "Conyers": "2026-12-09",
+  "Douglasville": "2026-12-09",
+  "Druid Hills": "2026-12-09",
+  "Evans": "2026-12-09",
+  "Gainesville": "2026-12-09"
  },
  "records": [
   {
@@ -705,6 +711,240 @@
     "https://bluepearlvet.com/sandy-springs-ga/",
     "https://bluepearlvet.com/hospital/sandy-springs-ga/specialties-services/emergency-medicine/",
     "https://bluepearlvet.com/hospital/sandy-springs-ga/specialties-services/emergency-medicine/what-to-expect-sandy-springs-emergency-vet-visit/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Northeast Georgia Healthy Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Gainesville",
+   "phone": "",
+   "website": "https://humanesocietyofnortheastgeorgia.org/",
+   "service_area": "Gainesville and the surrounding northeast Georgia region",
+   "run_by": "nonprofit humane society",
+   "about": "The humane society runs a veterinary center called the Christian-David Healthy Pet Clinic, which it describes as affordable care for animals and owners across the region. Ongoing services include annual vaccinations, heartworm testing and discounted preventive medication, plus a separate spay and neuter center. It is not a full-service clinic and sends emergencies to the owner's regular vet. The clinic also holds community vaccination outreach clinics that its site describes as free. A December 9, 2026 notice said its phone and internet were down that day.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "annual dog and cat wellness packages",
+    "annual vaccinations",
+    "heartworm testing",
+    "discounted preventive medication",
+    "free community vaccination clinics with exam, parasite treatment and microchip",
+    "pre-surgical bloodwork"
+   ],
+   "eligibility": "No income requirement stated. Rabies vaccination within the past year required for surgery. Surgery not offered for brachycephalic dog breeds (such as bulldogs, pugs, boxers, shih tzus) or exotic and purebred cats. Surgery for animals at least 8 weeks old; kittens at least 2 lb, puppies at least 3 lb. Bloodwork required for animals 7 years or older.",
+   "prices": [
+    {
+     "item": "dog spay under 50 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 50 lb",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 50-100 lb",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 50-100 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 100 lb and over",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 100 lb and over",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical bloodwork",
+     "price": "$130 - 150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online booking for clinic visits and spay/neuter surgery; the clinic is by appointment only. Surgery drop-off at 8:00 am (no later than 8:30 am), pickup from 3 PM. Community vaccination clinics are listed on the events calendar.",
+   "hours": "Healthy Pet Clinic Tue-Sat 9 a.m.-4:30 p.m. (closed 12:30-1:30 p.m. daily), by appointment; spay/neuter surgeries Tue-Fri",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietyofnortheastgeorgia.org/healthy-pet-clinic",
+    "https://humanesocietyofnortheastgeorgia.org/spay-neuter-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Atlanta Humane Society Low-Cost Spay and Neuter",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Atlanta",
+   "street": "1551 Perry Blvd NW",
+   "zip": "30318",
+   "phone": "",
+   "website": "https://atlantahumane.org/resources/affordable-spay-neuter",
+   "service_area": "Metro Atlanta; second location in Marietta (cats only)",
+   "run_by": "nonprofit humane society",
+   "about": "Atlanta Humane offers low-cost spay and neuter for cats and dogs at the Arthur M. Blank Family Animal Center in Atlanta and at a Marietta site that takes cats only. Prices are the same at both and each surgery package includes the needed vaccinations and a microchip if the pet has none. Appointments are required, requested online, and full payment is due at booking. The site says requests are reviewed over a few business days and confirmed by email.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "vaccinations included with surgery",
+    "microchip included if pet has none"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 5 to 40 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 41 to 80 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 81 lbs or more",
+     "price": "$300",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Choose Atlanta or Marietta, submit an online appointment request, pay when prompted, then wait for emailed approval and confirmation.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Full payment due at time of booking.",
+   "species": "dogs and cats (Marietta: cats only)",
+   "src": [
+    "https://atlantahumane.org/resources/affordable-spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Remedy Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Atlanta",
+   "street": "1843 Memorial Drive SE",
+   "zip": "30317",
+   "phone": "404-875-6420",
+   "website": "https://remedyvet.com/",
+   "service_area": "Atlanta (near Druid Hills and east Atlanta)",
+   "run_by": "operated by the Atlanta Humane Society",
+   "about": "Remedy is a community veterinary clinic run by the Atlanta Humane Society that says it provides pet care at cost, without profit, so that care is affordable. Visits are by appointment only, booked by phone or through its online scheduling partner. The clinic also has a Remedy Relief Fund for families who have run out of options for urgent care.",
+   "services": [
+    "annual check-ups for dogs and cats",
+    "veterinary care at cost",
+    "Remedy Relief Fund for urgent need"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "By appointment only: call 404-875-6420 or book online through the clinic's scheduling partner.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://remedyvet.com/",
+    "https://atlantahumane.org/?p=23727"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Douglas County Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Douglasville",
+   "phone": "678-838-9123",
+   "website": "https://www.dchsociety.com/",
+   "service_area": "Douglas County residents",
+   "run_by": "volunteer-based nonprofit humane society",
+   "about": "A volunteer-run outreach group that helps Douglas County residents pay part of spay and neuter surgery by paying a portion directly to West Georgia Spay Neuter Clinic. It also pays for surgery, rabies vaccine and ear tip for feral cats of county residents under its guidelines, and runs a pet food pantry. It does not adopt, house or take in animals. Requests are handled by email by volunteers.",
+   "services": [
+    "spay/neuter assistance paid to West Georgia Spay Neuter Clinic",
+    "feral cat sterilization help",
+    "pet food pantry",
+    "heartworm treatment help for dogs adopted from the county shelter"
+   ],
+   "eligibility": "Douglas County residents. Pet food pantry: temporary help not to exceed 3 months, limited to 2 pets, and the pantry must not be the only source of food.",
+   "prices": [],
+   "booking": "Apply for assistance through the forms on the website; pantry food is distributed on the 1st and 3rd Saturdays of each month, 9-11 AM, at the Douglas County Animal Shelter, with an application for assistance.",
+   "hours": "Pantry: 1st and 3rd Saturdays 9-11 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://triceratops-ruby-82n3.squarespace.com/services",
+    "https://triceratops-ruby-82n3.squarespace.com/spayneuterfund",
+    "https://triceratops-ruby-82n3.squarespace.com/pet-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "West Georgia Spay Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Douglasville",
+   "street": "5971 Sutton Drive",
+   "phone": "678-840-8072",
+   "website": "https://www.westgeorgiaspayneuter.com/",
+   "service_area": "Douglasville and west Georgia",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "A stand-alone, high-volume spay and neuter clinic in Douglasville operating since 2007, off Hwy 5. It performs spay and neuter surgery and offers affordable vaccines and periodic vaccine clinics. It does not see sick or injured animals or offer euthanasia and is not affiliated with other clinics or shelters. Appointments are booked by phone only. Its site lists a financial help page and a feral cat package, and notes a 3% surcharge on credit cards.",
+   "services": [
+    "spay and neuter",
+    "affordable vaccines",
+    "vaccine clinics",
+    "feral cat package"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Phone only: 678-840-8072.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "3% surcharge when paying by credit card; cash or debit encouraged.",
+   "species": "",
+   "src": [
+    "https://www.westgeorgiaspayneuter.com/"
    ],
    "checked": "December 2026"
   }
