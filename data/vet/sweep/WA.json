@@ -31,7 +31,13 @@
   "Des Moines": "2026-12-09",
   "Everett": "2026-12-09",
   "Fairwood": "2026-12-09",
-  "Gig Harbor": "2026-12-09"
+  "Gig Harbor": "2026-12-09",
+  "Kennewick": "2026-12-09",
+  "Marysville": "2026-12-09",
+  "Monroe": "2026-12-09",
+  "Salmon Creek": "2026-12-09",
+  "Spokane Valley": "2026-12-09",
+  "Walla Walla": "2026-12-09"
  },
  "records": [
   {
@@ -956,6 +962,76 @@
    "species": "dogs and cats",
    "src": [
     "https://www.kitsap-humane.org/vet-services/low-cost-spayneuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Blue Mountain Humane Society Spay/Neuter and Preventative Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Walla Walla",
+   "street": "7 East George Street",
+   "zip": "99362",
+   "phone": "509-525-2452",
+   "website": "https://bluemountainhumane.org/",
+   "service_area": "Walla Walla Valley; income-qualified households",
+   "run_by": "nonprofit humane society",
+   "about": "Blue Mountain Humane Society runs two income-based clinics. The spay/neuter clinic books surgeries online with no waitlist; a surgery price covers exam, anesthesia, pain medication, a free microchip, tattoo and e-collar, and rabies vaccination is required. The Preventative Care Clinic gives vaccines, deworming, flea prevention, microchips and nail trims, with a yearly exam on file. Neither clinic treats sick or emergency pets. Owners receiving public assistance such as SNAP, Medicaid, WIC, TANF, Section 8 or free/reduced school lunch may qualify for additional discounts.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines",
+    "microchips",
+    "deworming",
+    "flea and tick prevention",
+    "nail trims",
+    "anal gland expression"
+   ],
+   "eligibility": "Income-qualified households only, as Washington law requires for spay/neuter; preventative care is for income-qualified residents of the Walla Walla Valley. No emergency or sick-pet care. Brachycephalic breeds are not routinely accepted for surgery.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$120-$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$310-$335",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine (rabies, DAPPV, bordetella, FVRCP)",
+     "price": "$25 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (preventative clinic)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam, unaltered pet",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam, spayed or neutered pet",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request appointments online; $30 deposit for preventative care. Surgery drop-off is 7:45 a.m. Call 509-525-2452 or email the veterinary services team for scheduling help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Surgery paid in full at drop-off by cash, debit or credit card; deposits by card.",
+   "species": "dogs and cats",
+   "src": [
+    "https://edit-bmhs.squarespace.com/spay-and-neuter",
+    "https://edit-bmhs.squarespace.com/preventative-care-clinic-faqs"
    ],
    "checked": "December 2026"
   }
