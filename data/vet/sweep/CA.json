@@ -43,7 +43,13 @@
   "Redding": "2026-12-09",
   "San Leandro": "2026-12-09",
   "Thousand Oaks": "2026-12-09",
-  "Woodland Hills": "2026-12-09"
+  "Woodland Hills": "2026-12-09",
+  "Coronado": "2026-12-09",
+  "Danville": "2026-12-09",
+  "Encinitas": "2026-12-09",
+  "Escondido": "2026-12-09",
+  "Fairbanks Ranch": "2026-12-09",
+  "Folsom": "2026-12-09"
  },
  "records": [
   {
@@ -856,6 +862,62 @@
    "src": [
     "https://www.havenhumane.org/",
     "https://www.tehama.gov/?p=7918"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sacramento County Animal Care Low-Cost Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "free_vet"
+   ],
+   "city": "Sacramento",
+   "street": "3839 Bradshaw Rd",
+   "zip": "",
+   "phone": "",
+   "website": "https://animalcare.saccounty.gov/us/en/vaccination-clinics-and-microchipping.html",
+   "service_area": "Sacramento County",
+   "run_by": "county animal care agency",
+   "about": "Sacramento County Animal Care runs the Bradshaw Low-Cost Vaccine Clinic on Bradshaw Road, where its posted prices are $15 for rabies, $10 for FVRCP, $10 for DHPP and $15 for bordetella. Appointments open 14 days in advance and are first come, first served. The county also lists free mobile and low-income clinics: the PAWS Mobile Clinic offers vaccines, spay and neuter, microchips and supplies for unhoused pet owners, and the BAAT Clinic offers low-cost vaccines, microchips, collars and deworming for eligible low-income residents.",
+   "services": [
+    "low-cost vaccines at the Bradshaw clinic",
+    "microchips",
+    "PAWS Mobile Clinic for unhoused pet owners",
+    "BAAT Clinic for eligible low-income residents"
+   ],
+   "eligibility": "BAAT Clinic is for eligible low-income residents; PAWS Mobile Clinic serves unhoused pet owners.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; appointments open 14 days ahead. BAAT Clinic: call 916-875-BAAT.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.saccounty.gov/us/en/vaccination-clinics-and-microchipping.html"
    ],
    "checked": "December 2026"
   }
