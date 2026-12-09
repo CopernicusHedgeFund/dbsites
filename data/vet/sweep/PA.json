@@ -47,7 +47,8 @@
   "Scranton": "2026-12-09",
   "Shrewsbury": "2026-12-09",
   "Stroudsburg": "2026-12-09",
-  "Tamaqua": "2026-12-09"
+  "Tamaqua": "2026-12-09",
+  "Wilkes Barre": "2026-12-09"
  },
  "records": [
   {
@@ -1518,6 +1519,94 @@
    "src": [
     "https://indraloka.org/nepa-rescue-vet-clinic/",
     "https://safdn.org/community-impact/nepaawc/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "SPCA of Luzerne County Spay/Neuter Assistance Program (SNAP) for Cats",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Wilkes-Barre",
+   "street": "524 East Main Street",
+   "zip": "18702",
+   "phone": "570-824-4172",
+   "website": "https://www.spcaluzernecounty.org/our-services/spay-neuter/assistance-program.html",
+   "service_area": "Luzerne County, PA residents",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA of Luzerne County runs a spay and neuter assistance program that helps low-income Luzerne County residents pay for fixing their indoor house cats; dogs are not covered. Applicants call the program administrator to register their cats, then mail proof of assistance and a money order for their share of the cost. They then receive a certificate and a list of participating veterinarians where they book the surgery, and the SPCA pays the remaining balance. The shelter says the program fixes more than 500 cats each year.",
+   "services": [
+    "subsidized spay and neuter for indoor house cats",
+    "rabies vaccine add-on",
+    "certificate redeemed at participating veterinarians"
+   ],
+   "eligibility": "Low-income Luzerne County residents with indoor house cats. Proof of assistance required: dated Access card award letter, LIHEAP utility receipt, SSD/SSI award letter, PACE card, WIC card, Medicaid card, or proof of income and household size. Dogs are not covered.",
+   "prices": [
+    {
+     "item": "cat spay (owner share)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (owner share)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine add-on",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 570-824-4172 between 9:00 AM and 5:00 PM to register, mail proof of assistance with a money order, then book with a participating veterinarian using the certificate.",
+   "hours": "Program phone line 9:00 AM-5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Money order for the owner share.",
+   "species": "cats",
+   "src": [
+    "https://www.spcaluzernecounty.org/our-services/spay-neuter/assistance-program.html",
+    "https://www.spcaluzernecounty.org/about-us/hours-location-directions.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "SPCA of Luzerne County Angel Fund",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Wilkes-Barre",
+   "street": "524 East Main Street",
+   "zip": "18702",
+   "phone": "570-825-4111",
+   "website": "https://www.spcaluzernecounty.org/our-services/angel-fund.html",
+   "service_area": "Luzerne County, PA residents",
+   "run_by": "nonprofit SPCA",
+   "about": "The Angel Fund is a donor-supported program of the SPCA of Luzerne County meant to keep pets in their homes when owners hit financial trouble. The shelter says about a fifth of the more than 750 pets surrendered to it each year are given up for financial reasons. The fund can supply food or litter, pay part of an emergency veterinary bill, or buy items such as ramps and wheelchairs for senior pets. Help depends on available funds and staff may require proof of financial status.",
+   "services": [
+    "pet food or litter for up to 4 months in a year",
+    "emergency veterinary care help up to half the bill",
+    "mobility items such as ramps and wheelchairs for senior pets"
+   ],
+   "eligibility": "Luzerne County residents only; pet and owner recommended by SPCA staff or a veterinarian; proof of an established relationship with a primary care veterinarian; pet has a good prognosis; no history of neglect or abuse; pet current on state-required vaccines; owner has exhausted other payment options such as credit cards and CareCredit; owner agrees to let the SPCA share the story (identity may stay anonymous).",
+   "prices": [
+    {
+     "item": "emergency vet care help (maximum)",
+     "price": "up to half the bill, limit $500",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the Angel Fund application on the website; questions to the front desk at 570-825-4111 ext 110 (non-emergency line).",
+   "hours": "Front office Mon, Tue, Thu 10AM-7PM; Fri-Sun 10AM-4PM; closed Wed and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other companion animals",
+   "src": [
+    "https://www.spcaluzernecounty.org/our-services/angel-fund.html",
+    "https://www.spcaluzernecounty.org/about-us/hours-location-directions.html"
    ],
    "checked": "December 2026"
   }
