@@ -73,7 +73,13 @@
   "Pacific Grove": "2026-12-09",
   "Petaluma": "2026-12-09",
   "Riverside": "2026-12-09",
-  "Rocklin": "2026-12-09"
+  "Rocklin": "2026-12-09",
+  "San Clemente": "2026-12-09",
+  "San Luis Obispo": "2026-12-09",
+  "San Pedro": "2026-12-09",
+  "Santa Clara": "2026-12-09",
+  "Santa Rosa": "2026-12-09",
+  "Sutter Creek": "2026-12-09"
  },
  "records": [
   {
@@ -1517,6 +1523,145 @@
    "species": "dogs and cats",
    "src": [
     "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/spay-and-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society Silicon Valley Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Milpitas",
+   "street": "1116 Wrigley Way",
+   "zip": "95035",
+   "phone": "(408) 262-2133 ext. 110",
+   "website": "https://www.hssv.org/pet-pantry/",
+   "service_area": "Santa Clara County",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Society Silicon Valley runs a Pet Pantry that gives dry, non-prescription pet food to Santa Clara County residents who are having financial trouble, so families do not have to give up animals because they cannot feed them. It is meant as a short-term safety net rather than a main food source. Food comes from donations and the pantry can only give out what it has. Clients sign up in person at the Milpitas warehouse with photo ID and can return every 30 days. The amount given is set from the initial application.",
+   "services": [
+    "free dry dog and cat food",
+    "pickup every 30 days",
+    "in-person sign-up at the Milpitas warehouse"
+   ],
+   "eligibility": "All Santa Clara County residents experiencing financial hardship; bring photo ID; cat colony clients are not accepted at this time.",
+   "prices": [],
+   "booking": "Visit the warehouse during open hours to sign up in person; questions to petpantry@hssv.org.",
+   "hours": "Thu-Sun 12:00 p.m.-3:30 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssv.org/pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society Silicon Valley Essential Care Clinic",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "San Jose",
+   "street": "3463 McKee Road",
+   "zip": "95127",
+   "phone": "(408) 942-3005",
+   "website": "https://www.hssv.org/essential-care-clinic/",
+   "service_area": "Santa Clara County and Silicon Valley",
+   "run_by": "nonprofit humane society",
+   "about": "The Essential Care Clinic is a weekly appointment clinic run by Humane Society Silicon Valley at the Community Pet Clinic in San Jose. It offers a physical exam and limited treatment of common, non-urgent illnesses and injuries in cats and dogs for families facing financial hardship. It treats cold symptoms, urinary problems, minor wounds, skin and ear problems, and vomiting or diarrhea. It does not offer orthopedic or oral surgery, advanced diagnostics, chronic condition treatment or emergency and overnight care. Same-day openings may be available by calling early on Wednesday.",
+   "services": [
+    "physical exam",
+    "treatment of common non-urgent illnesses and injuries",
+    "basic diagnostics and medications"
+   ],
+   "eligibility": "Designed for families facing financial hardship; no income limit is stated. Not for emergencies.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "additional treatments (estimate given at visit)",
+     "price": "$50-$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; call (408) 942-3005. Same-day openings may be available; call early Wednesday.",
+   "hours": "Wed 9:00 a.m.-4:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssv.org/essential-care-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society Silicon Valley Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Milpitas",
+   "street": "901 Ames Avenue",
+   "zip": "95035",
+   "phone": "(408) 262-2133 ext. 108",
+   "website": "https://www.hssv.org/vaccine-and-wellness/",
+   "service_area": "Santa Clara County (neighborhood clinics in San Jose); onsite Milpitas clinic open to people outside the county",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Society Silicon Valley offers affordable vaccines, microchips, dewormer and flea and tick treatment for dogs and cats. Appointment-only clinics run on Wednesdays, Fridays and Saturdays at its Milpitas Animal Community Center. Separate walk-in Neighborhood Vaccine Clinics, first come and first served, are held at parks and community centers in San Jose, usually on Tuesdays and Thursdays, for Santa Clara County residents in areas with limited access to affordable care. Prices at the neighborhood clinics are lower than at the Milpitas site.",
+   "services": [
+    "dog and cat vaccines",
+    "microchips",
+    "dewormer",
+    "flea and tick treatment",
+    "walk-in neighborhood vaccine clinics in San Jose"
+   ],
+   "eligibility": "Neighborhood clinics are exclusively for Santa Clara County residents; the Milpitas onsite clinic is open to people outside the county.",
+   "prices": [
+    {
+     "item": "Milpitas clinic: dog DA2PP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Milpitas clinic: dog or cat rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Milpitas clinic: cat FVRCP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Milpitas clinic: microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Neighborhood clinic: dog DA2PP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Neighborhood clinic: rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Milpitas: appointments required, request by call or online; Neighborhood clinics: walk-in, first come first served.",
+   "hours": "Milpitas clinic Wed, Fri, Sat 9:00 am-3:45 pm; neighborhood clinics typically Tue and Thu 9:30 AM-3:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssv.org/vaccine-and-wellness/"
    ],
    "checked": "December 2026"
   }
