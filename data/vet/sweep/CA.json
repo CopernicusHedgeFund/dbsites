@@ -85,7 +85,13 @@
   "Agoura": "2026-12-09",
   "Anaheim": "2026-12-09",
   "Atwater": "2026-12-09",
-  "Bakersfield": "2026-12-09"
+  "Bakersfield": "2026-12-09",
+  "Burbank": "2026-12-09",
+  "Carlsbad": "2026-12-09",
+  "Castro Valley": "2026-12-09",
+  "Chula Vista": "2026-12-09",
+  "Concord": "2026-12-09",
+  "Corona": "2026-12-09"
  },
  "records": [
   {
@@ -1725,6 +1731,127 @@
    "species": "dogs and cats",
    "src": [
     "https://clinic.aspca.org/clinics/los-angeles/south-bay"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Burbank Animal Shelter Spay and Neuter Rebate Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Burbank",
+   "street": "1150 N Victory Pl",
+   "zip": "91502",
+   "phone": "",
+   "website": "https://burbankca.gov/web/parks-recreation/resources-for-pet-owners",
+   "service_area": "City of Burbank residents",
+   "run_by": "city animal shelter (City of Burbank Parks and Recreation)",
+   "about": "The City of Burbank's animal shelter pays residents a rebate after they have a dog, cat or rabbit spayed or neutered by a licensed veterinarian of their own choosing. The program launched on August 1, 2024. The shelter's announcement lists a $100 rebate for dogs and a $50 rebate for cats, and the current resources page describes $100 rebates for dogs and cats and $50 for cats, so the amount should be confirmed with the shelter. Funding is limited and first come, first served. Applications go in by email, mail or hand delivery to the shelter within 60 days of surgery.",
+   "services": [
+    "spay and neuter rebate paid after surgery",
+    "application forms in English, Spanish and Armenian"
+   ],
+   "eligibility": "Full-time Burbank residents only; organizations are not eligible; limit of 4 pets per household on the current page (2 in the 2024 announcement); surgery must be done by a licensed veterinary practitioner and the application postmarked or delivered within 60 calendar days.",
+   "prices": [
+    {
+     "item": "rebate for a dog (per announcement)",
+     "price": "$100",
+     "as_shown": "August 2024"
+    },
+    {
+     "item": "rebate for a cat (per announcement)",
+     "price": "$50",
+     "as_shown": "August 2024"
+    }
+   ],
+   "booking": "Download the application from the shelter page; submit by email, mail to Burbank Animal Shelter Spay/Neuter Rebate Program at the shelter address, or hand deliver during business hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Rebate reimburses part of the cost after surgery; funds limited.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://burbankca.gov/web/parks-recreation/resources-for-pet-owners",
+    "https://burbankca.gov/newsroom/-/newsdetail/20124/burbank-animal-shelter-launches-spay-neuter-rebate-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "East Bay SPCA Humane Advocacy Pet Care Financial Assistance",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "Oakland",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://eastbayspca.org/resources/pet-care-financial-assistance",
+   "service_area": "Alameda County and Contra Costa County (limited funding for Contra Costa)",
+   "run_by": "nonprofit SPCA",
+   "about": "East Bay SPCA's Humane Advocacy team runs two assistance programs through its Theodore B. Travers Family Veterinary Clinic and Oakland Spay/Neuter Surgery Center. One helps owners with veterinary conditions other than spay or neuter, using grant funding decided after an exam. The other is a monthly spay and neuter voucher. Applications for the voucher open on the first day of each month and close once 60 submissions arrive. A case manager schedules the appointment after an application is reviewed. Submitting an application does not guarantee help.",
+   "services": [
+    "grant help for veterinary conditions (non spay/neuter)",
+    "spay and neuter vouchers",
+    "case management for appointments and funding"
+   ],
+   "eligibility": "Veterinary assistance: live in Alameda or Contra Costa County, show proof of pet ownership for at least 30 days, commit to spay/neuter; no help with ongoing, specialty, emergency, cosmetic or general wellness care and the vet must confirm a good prognosis. Spay/neuter voucher: Alameda or Contra Costa County, proof of ownership 30 days, dogs 6 months to 6 years, cats 4 months to 6 years, all pets 4 to 120 pounds, healthy with no underlying conditions.",
+   "prices": [
+    {
+     "item": "deposit for veterinary assistance exam (applied to the appointment)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for spay/neuter voucher surgery",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the Veterinary Assistance Questionnaire or the Spay/Neuter Voucher Form on the East Bay SPCA site; a Humane Advocacy case manager then calls to schedule. Questions: humaneadvocate@eastbayspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Deposit paid when the appointment is booked.",
+   "species": "dogs and cats",
+   "src": [
+    "https://eastbayspca.org/resources/pet-care-financial-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "City of Chula Vista Rabies Vaccine Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Chula Vista",
+   "street": "",
+   "zip": "",
+   "phone": "(619) 691-5123",
+   "website": "https://www.chulavistaca.gov/departments/animal-care",
+   "service_area": "Chula Vista and nearby San Diego County communities",
+   "run_by": "city animal care",
+   "about": "The City of Chula Vista runs a weekly rabies vaccine clinic through its animal care program. According to the City of Lemon Grove's animal services page, which refers residents to it, the clinic is held every Wednesday during two sessions and costs $10 per rabies vaccination. Dogs must be on a leash and cats must arrive in a carrier. Call the city's animal care phone line to confirm the location and any changes before going.",
+   "services": [
+    "rabies vaccination for dogs and cats",
+    "weekly walk-up clinic"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up clinic; dogs on a leash and cats in a carrier. Call (619) 691-5123 for details.",
+   "hours": "Wed 10:00 a.m.-11:30 a.m. and 1:00 p.m.-4:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lemongrove.ca.gov/living-in-lemon-grove/animal-services/vaccination-clinic"
    ],
    "checked": "December 2026"
   }
