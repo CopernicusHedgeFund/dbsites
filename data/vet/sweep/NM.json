@@ -37,6 +37,43 @@
     "https://animalhumanenm.org/spay-neuter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "City of Albuquerque Animal Welfare Department Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Albuquerque",
+   "street": "10500 Copper NE, Suite B",
+   "zip": "87123",
+   "phone": "",
+   "website": "https://cabq.gov/pets/spay-neuter",
+   "service_area": "Albuquerque and surrounding areas",
+   "run_by": "city government (Albuquerque Animal Welfare Department)",
+   "about": "The City of Albuquerque's Animal Welfare Department offers a free to low-cost spay and neuter program for low- and moderate-income residents of Albuquerque and surrounding areas. City residents who meet the income guidelines can use the service free of charge, though some fees may apply at the time of service. Surgeries take place at the department's Preventative Care Clinic on Copper NE, which does not take strays or surrenders. Sign-ups are accepted all year and are filled in order of registration.",
+   "services": [
+    "free to low-cost spay and neuter for dogs and cats",
+    "surgery at the department's Preventative Care Clinic"
+   ],
+   "eligibility": "Low- and moderate-income residents of Albuquerque and surrounding areas; proof of address and qualification is shown at the time of service. Albuquerque city residents who meet the guidelines get the service free.",
+   "prices": [
+    {
+     "item": "surcharge for brachycephalic breeds",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online for the program; one sign-up slot per pet; selected owners are contacted by phone or email and have 1 week to respond.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Fees, if any, due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://cabq.gov/pets/spay-neuter"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
