@@ -7,7 +7,13 @@
   "Bridgeport": "2026-12-09",
   "East Hartford": "2026-12-09",
   "Fairfield": "2026-12-09",
-  "Guilford": "2026-12-09"
+  "Guilford": "2026-12-09",
+  "North Haven": "2026-12-09",
+  "Greenwich": "2026-12-09",
+  "Stratford": "2026-12-09",
+  "Berlin": "2026-12-09",
+  "Hartford": "2026-12-09",
+  "Kensington": "2026-12-09"
  },
  "records": [
   {
@@ -118,7 +124,7 @@
    "city": "Stratford",
    "street": "626 Surf Avenue",
    "zip": "06615",
-   "phone": "",
+   "phone": "(203) 690-1550",
    "website": "https://www.nutmegclinic.org/",
    "service_area": "Connecticut and beyond; began in Fairfield County",
    "run_by": "nonprofit 501(c)(3) spay/neuter clinic",
@@ -130,14 +136,57 @@
     "Pets for Life program"
    ],
    "eligibility": "",
-   "prices": [],
+   "prices": [
+    {
+     "item": "cat neuter (includes $25 pre-surgical exam)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (includes $25 pre-surgical exam)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 3-24 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 3-24 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 25-49 lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 25-49 lbs",
+     "price": "$425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic add-on package (rabies and distemper vaccines)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "gold add-on package for cats (vaccines, parasite treatment, nail trim, FeLV/FIV test, microchip)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
    "booking": "Book an appointment online through the clinic's site.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.nutmegclinic.org/"
+    "https://www.nutmegclinic.org/",
+    "https://www.nutmegclinic.org/pricing/",
+    "https://www.nutmegclinic.org/contact/"
    ],
    "checked": "December 2026"
   },
