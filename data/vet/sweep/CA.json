@@ -79,7 +79,13 @@
   "San Pedro": "2026-12-09",
   "Santa Clara": "2026-12-09",
   "Santa Rosa": "2026-12-09",
-  "Sutter Creek": "2026-12-09"
+  "Sutter Creek": "2026-12-09",
+  "Torrance": "2026-12-09",
+  "Walnut Creek": "2026-12-09",
+  "Agoura": "2026-12-09",
+  "Anaheim": "2026-12-09",
+  "Atwater": "2026-12-09",
+  "Bakersfield": "2026-12-09"
  },
  "records": [
   {
@@ -1662,6 +1668,63 @@
    "species": "dogs and cats",
    "src": [
     "https://www.hssv.org/vaccine-and-wellness/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "ASPCA Community Veterinary Clinic South Bay",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://clinic.aspca.org/clinics/los-angeles/south-bay",
+   "service_area": "South Bay and nearby Los Angeles County ZIP codes 90059, 90061, 90220, 90221, 90222, 90247, 90248, 90262, 90746, 90747",
+   "run_by": "national nonprofit (ASPCA)",
+   "about": "The ASPCA runs a community veterinary clinic in the South Bay area of Los Angeles County for pet owners with limited income. Eligible cat and dog owners receive basic services such as physical exams, vaccines, in-house diagnostics and medications free of charge, along with free spay and neuter surgery. Services are by appointment, and some services may carry a fee that is discussed at the visit. Clients attest to a household income at or below the limit and bring proof of residence in an eligible ZIP code. Owners who can comfortably use a private clinic are asked to do so.",
+   "services": [
+    "physical exams",
+    "vaccinations",
+    "spay and neuter surgery",
+    "microchips",
+    "in-house diagnostics and medications"
+   ],
+   "eligibility": "Must live in one of the eligible ZIP codes (90059, 90061, 90220, 90221, 90222, 90247, 90248, 90262, 90746, 90747) and attest to total annual household income of $50,000 or less. Bring proof of residence (government photo ID, utility bill or lease showing an eligible ZIP code).",
+   "prices": [
+    {
+     "item": "physical exam (eligible clients)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery (eligible clients)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations (eligible clients)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check eligibility through the clinic's online eligibility form, then book an appointment; visiting during business hours to ask a team member is also allowed.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://clinic.aspca.org/clinics/los-angeles/south-bay"
    ],
    "checked": "December 2026"
   }
