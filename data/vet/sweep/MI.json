@@ -1,7 +1,10 @@
 {
  "state": "MI",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Ann Arbor": "2026-12-09",
+  "Detroit": "2026-12-09"
+ },
  "records": [
   {
    "state": "MI",
@@ -118,11 +121,11 @@
    "state": "MI",
    "name": "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
    "kinds": [
+    "dental",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "dental"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Detroit",
    "street": "7887 Chrysler Drive",
@@ -131,27 +134,45 @@
    "website": "https://michiganhumane.org/vet-care/",
    "service_area": "Metro Detroit: clinics in Detroit, Westland and Rochester Hills plus pop-up vaccine clinics",
    "run_by": "nonprofit humane society",
-   "about": "Michigan Humane, described on its site as the state's oldest and largest animal welfare organization, runs veterinary clinics in Detroit, Westland and Rochester Hills offering wellness exams, vaccines, dental care, surgery and spay/neuter, including low-cost spay/neuter that is also available for rabbits. Its One Health Vaccination Clinics hold pop-up and community events with low-cost vaccines, microchipping and basic wellness checks. Spay/neuter and dental appointments need a non-refundable deposit paid by card over the phone when booking.",
+   "about": "Michigan Humane, described on its site as the state's oldest and largest animal welfare organization, runs veterinary clinics in Detroit, Westland and Rochester Hills offering wellness exams, vaccines, dental care, surgery and spay/neuter, including low-cost spay/neuter that is also available for rabbits. The Detroit Grosfeld Veterinary Clinic also offers same-day or next-day urgent (not emergency) appointments. Its One Health Vaccination Clinics hold pop-up and community events with low-cost vaccines, microchipping and basic wellness checks. Spay/neuter and wellness appointments need a non-refundable deposit paid by card over the phone.",
    "services": [
     "low-cost spay/neuter for dogs, cats and rabbits",
     "low-cost vaccinations at One Health pop-up clinics",
     "microchipping",
     "wellness exams",
     "dental cleanings",
+    "urgent care at the Detroit clinic",
     "soft tissue surgery"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Call 866-648-6263; online scheduling was announced as coming in January; a deposit is required for spay/neuter and dental.",
-   "hours": "",
+   "eligibility": "Detroit clinic spay/neuter breed restrictions: Oriental, Savannah, Sphynx and Egyptian Mau cats; French and English bulldogs. Pets 10+ years referred to other Michigan Humane clinics.",
+   "prices": [
+    {
+     "item": "Detroit clinic dog spay/neuter surgery deposit (cost of surgery before add-ons)",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Detroit clinic cat spay/neuter surgery deposit (cost of surgery before add-ons)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Detroit clinic wellness visit deposit",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 866-648-6263; deposit required to schedule spay/neuter, dental and wellness visits.",
+   "hours": "Detroit clinic Mon-Fri 8:00 a.m. to 6:00 p.m.",
    "open_24h_confirmed": false,
-   "payment": "Deposit by debit or credit card over the phone for spay/neuter and dental.",
+   "payment": "Deposit by debit or credit card over the phone.",
    "species": "dogs, cats and rabbits",
    "src": [
     "https://michiganhumane.org/vet-care/",
     "https://michiganhumane.org/veterinary-services-locations/",
     "https://michiganhumane.org/one-health-michigan/",
-    "https://michiganhumane.org/locations-and-hours/"
+    "https://michiganhumane.org/locations-and-hours/",
+    "https://michiganhumane.org/detroit-veterinary-clinic/"
    ],
    "checked": "December 2026"
   },
@@ -220,6 +241,124 @@
    "species": "dogs and cats",
    "src": [
     "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Huron Valley Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Ann Arbor",
+   "street": "3100 Cherry Hill Rd",
+   "zip": "48105",
+   "phone": "734.662.4365",
+   "website": "https://www.hshv.org/clinic/",
+   "service_area": "Ann Arbor area; open to the public, with house calls within a 20-mile driving radius of the clinic",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Huron Valley runs a public veterinary clinic on its shelter campus in Ann Arbor, describing it as affordable care whose revenue goes back into helping shelter animals. It treats dogs and cats by appointment only, whether or not they were adopted from the shelter, with spay/neuter, surgery, dental care, microchipping and end-of-life services. Twice a month it holds Low Cost Vaccine Clinics on Wednesdays and Saturdays; appointments open three weeks ahead and are required. House calls are offered for specific services.",
+   "services": [
+    "spay and neuter surgery",
+    "low-cost vaccine clinics twice monthly",
+    "free microchip at vaccine clinics",
+    "dental care",
+    "end-of-life services",
+    "house calls",
+    "heartworm and FeLV/FIV testing at vaccine clinics"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog rabies and distemper combo at vaccine clinic",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies only at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test at vaccine clinic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies (1 yr) and distemper combo at vaccine clinic",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper (FVRCP) only at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test at vaccine clinic",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at vaccine clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, no walk-ins; vaccine clinic slots open 3 weeks before each date (Wednesdays 2-6 p.m., Saturdays 9 a.m.-3 p.m.); spay/neuter booked online, drop-off at 8 a.m.",
+   "hours": "Mon-Fri 9am-7pm; Sat-Sun 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hshv.org/clinic/",
+    "https://hshv.org/vaccineclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Huron Valley Bountiful Bowls Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Ann Arbor",
+   "street": "3100 Cherry Hill Rd",
+   "zip": "48105",
+   "phone": "",
+   "website": "https://www.hshv.org/bountifulbowls",
+   "service_area": "Washtenaw County and Plymouth",
+   "run_by": "nonprofit humane society",
+   "about": "Bountiful Bowls is the pet food pantry of the Humane Society of Huron Valley in Ann Arbor. Enrolled households receive cat or dog food for up to five pets, handed out in a bucket at a monthly pickup at the shelter. Help is meant to be temporary and supplemental, lasting up to six months, after which owners can apply for an extension if their circumstances have not changed. It is for household pets only; feral cat support is handled through a separate email contact. Applicants enroll online and are notified by email.",
+   "services": [
+    "monthly cat and dog food for up to 5 pets",
+    "emergency food requests by email"
+   ],
+   "eligibility": "Must live in Washtenaw County or Plymouth and upload proof of residency; all participating pets (maximum 5) must be spayed or neutered (HSHV can help); no new pets acquired and no HSHV adoptions while enrolled.",
+   "prices": [
+    {
+     "item": "replacement of lost or damaged food bucket",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online; enrollment confirmed by email; pickup Sundays 12-3 pm at the Bountiful Bowls barn.",
+   "hours": "Pickup Sundays 12-3 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hshv.org/bountifulbowls"
    ],
    "checked": "December 2026"
   }
