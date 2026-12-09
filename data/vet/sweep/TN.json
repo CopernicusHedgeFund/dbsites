@@ -1,7 +1,14 @@
 {
  "state": "TN",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Knoxville": "2026-12-09",
+  "Chattanooga": "2026-12-09",
+  "Farragut": "2026-12-09",
+  "Murfreesboro": "2026-12-09",
+  "Clarksville": "2026-12-09",
+  "Cookeville": "2026-12-09"
+ },
  "records": [
   {
    "state": "TN",
@@ -63,6 +70,156 @@
    "species": "pet food for dogs and cats",
    "src": [
     "https://nashvillehumane.org/?p=44"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Young-Williams Animal Center Spay/Neuter Solutions",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Knoxville",
+   "street": "6400 Kingston Pike",
+   "zip": "37919",
+   "phone": "865.433.3499",
+   "website": "https://www.young-williams.org/spayneuter/",
+   "service_area": "Knox County and East Tennessee",
+   "run_by": "nonprofit animal center (Knox County's shelter)",
+   "about": "Young-Williams Animal Center runs a spay and neuter clinic at its Animal Village on Kingston Pike. Surgery is by appointment only, scheduled in advance online, with a deposit due when booking. Dogs are dropped off at 8 a.m. and picked up at 4 p.m.; cats are dropped off at 8:30 a.m. and picked up at 4:30 p.m. Pain medication and e-collars are included at the vet's discretion and post-op re-checks are free. Add-on vaccines, a microchip and a heartworm or feline leukemia test can be done on surgery day only. Knox County residents who can show proof of government assistance are told to call for help. Feral and community cats must arrive in humane live traps.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "rabies, DHPP, bordetella and FVRCP vaccines on surgery day",
+    "microchipping on surgery day",
+    "heartworm and feline leukemia tests",
+    "feral and community cat spay and neuter",
+    "spay shuttle"
+   ],
+   "eligibility": "Open to the public. Knox County residents with proof of government assistance should call 865.433.3499 for assistance.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test with surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online in advance; a deposit is required when scheduling. Call 865.433.3499 for the government-assistance option.",
+   "hours": "Mon-Fri 8am-5pm, closed 12-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.young-williams.org/spayneuter/",
+    "https://www.young-williams.org/events/category/vaccine-clinic/list/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Humane Educational Society Community Spay/Neuter and Vaccine Clinics",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chattanooga",
+   "street": "4155 Randolph Circle",
+   "zip": "37406",
+   "phone": "423-624-5302",
+   "website": "https://www.heschatt.org/spayandneuter",
+   "service_area": "Hamilton County and surrounding area; spay/neuter open regardless of residence or jurisdiction",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Educational Society in Chattanooga runs a community spay and neuter clinic open to people from any jurisdiction, with surgery Tuesday to Friday by appointment only. The program gets no government subsidies and sets prices to pay for itself. It also holds first-come, first-served low-cost vaccine clinics, on the fourth Monday of most months at its Randolph Circle site, with Saturday clinics at varying Hamilton County locations starting spring 2027. Clients stay with their pets in the car, dogs must be leashed and cats carried. Capacity is about 80 to 100 pets per clinic.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "rabies, DHPP, bordetella and FVRCP vaccines",
+    "microchipping",
+    "pet licenses at vaccine clinics",
+    "heartworm and FeLV/FIV tests",
+    "dewormer, nail trim and ear cleaning at vaccine clinics"
+   ],
+   "eligibility": "Spay/neuter open to the community regardless of residence. Rabies vaccine required for animals 12 weeks and older. Rescues and shelters without vets can ask about volume pricing.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$158",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$158",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$78",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at vaccine clinic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by online appointment Tuesday-Friday only; appointment confirmed by email from staff. Vaccine clinics are first come, first served with no appointment.",
+   "hours": "Spay/neuter Tue-Fri by appointment; vaccine clinic 4th Monday 9-11am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.heschatt.org/spayandneuter",
+    "https://www.heschatt.org/vaccineclinic"
    ],
    "checked": "December 2026"
   }
