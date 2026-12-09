@@ -35,7 +35,13 @@
   "Peachtree City": "2026-12-09",
   "Remerton": "2026-12-09",
   "Stone Mountain": "2026-12-09",
-  "Suwanee": "2026-12-09"
+  "Suwanee": "2026-12-09",
+  "Warner Robins": "2026-12-09",
+  "Acworth": "2026-12-09",
+  "Albany": "2026-12-09",
+  "Brunswick": "2026-12-09",
+  "Calhoun": "2026-12-09",
+  "Cedartown": "2026-12-09"
  },
  "records": [
   {
@@ -951,6 +957,101 @@
    "species": "",
    "src": [
     "https://www.westgeorgiaspayneuter.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of South Coastal Georgia Low-Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Brunswick",
+   "street": "4627 US HWY 17 North",
+   "zip": "31525",
+   "phone": "912.264.6246",
+   "website": "https://hsscg.org/",
+   "service_area": "South coastal Georgia, including Brunswick and St. Simons Island",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The humane society runs a public low-cost spay and neuter clinic, with same-day surgery on select Tuesdays: pets arrive between 8:15 and 8:45 am and go home between 3:00 and 4:00 pm with instructions and pain medication. Appointments are limited and a $50 deposit secures one; dogs over 100 pounds are not accepted. The same clinic sells rabies vaccines and microchips by appointment. Separately, a pet food bank assists local owners in need, with donation bins in Brunswick and on St. Simons Island.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies vaccination with surgery",
+    "1-year and 3-year rabies vaccination",
+    "microchipping with 24PetWatch chips",
+    "pet food bank"
+   ],
+   "eligibility": "Dogs up to 100 pounds. Pets must be 12 weeks or older for rabies vaccine or microchip. Bring written proof of a previous rabies vaccine to get a 3-year rabies vaccine. For the pet food bank, owners in need are asked to call the adoption and community center.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$275.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$215.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$131.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with surgery",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccination",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccination",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with 1-year rabies",
+     "price": "$55.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with 3-year rabies",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge if cat is pregnant or in heat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online, fill out the appointment request form, call 912-264-6246 ext. 111, or email the clinic. Staff confirm each appointment; a $50 deposit is required for surgery.",
+   "hours": "Shelter and community center Tue-Sat 11 am-4 pm; surgeries on select Tuesdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsscg.org/low-cost-spay-neuter-clinic/",
+    "https://hsscg.org/microchip-rabies-vaccinations/",
+    "https://hsscg.org/clinic/",
+    "https://hsscg.org/pet-food-bank/"
    ],
    "checked": "December 2026"
   }
