@@ -79,7 +79,13 @@
   "Dalworthington Gardens": "2026-12-09",
   "Elgin": "2026-12-09",
   "Hurst": "2026-12-09",
-  "Hutto": "2026-12-09"
+  "Hutto": "2026-12-09",
+  "Joshua": "2026-12-09",
+  "Katy": "2026-12-09",
+  "Keller": "2026-12-09",
+  "Kingwood": "2026-12-09",
+  "Laredo": "2026-12-09",
+  "Liberty Hill": "2026-12-09"
  },
  "records": [
   {
@@ -1987,6 +1993,57 @@
    "species": "dogs and cats",
    "src": [
     "https://www.houstonhumane.org/about-us/pet-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Citizens for Animal Protection Cornelius Wellness Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Houston",
+   "street": "17555 Katy Fwy",
+   "zip": "77094",
+   "phone": "(281) 600-8500",
+   "website": "https://www.cap4pets.org/programs/vaccination-clinic",
+   "service_area": "West Houston and Katy area",
+   "run_by": "nonprofit animal shelter (Citizens for Animal Protection)",
+   "about": "Citizens for Animal Protection, a nonprofit shelter on the Katy Freeway in west Houston, runs an affordable vaccination and wellness clinic in a separate building southwest of the main shelter, open Thursday through Saturday by appointment. Each visit includes a basic exam by the veterinarian, vaccines, heartworm tests for dogs, HomeAgain microchips, nail trims and preventive medication. It does not treat sick, heartworm-positive or injured animals. Separately, its Feral Cat Assistance Program provides free spay or neuter for feral cats, with a mandatory ear tip and rabies vaccine, and loans humane traps.",
+   "services": [
+    "vaccinations for dogs, puppies, cats and kittens",
+    "basic exam by the veterinarian",
+    "heartworm test for dogs 6 months and older",
+    "HomeAgain microchip",
+    "nail trimming",
+    "preventative heartworm, flea and tick medication",
+    "free spay/neuter for feral cats",
+    "feral cat trap loans"
+   ],
+   "eligibility": "Clinic does not treat sick, heartworm-positive or injured animals. Free surgery is only for feral cats that will be returned outdoors, not for personal pets or friendly outdoor cats. New clients should send prior vaccination records before the appointment.",
+   "prices": [
+    {
+     "item": "feral cat spay/neuter with ear tip and rabies vaccine",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat trap rental if not returned within 10 days",
+     "price": "$75 per trap",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (281) 600-8500 or email to reserve a wellness appointment (appointment only). Feral cat surgery days are reserved through the Surgery Reservations page on the site.",
+   "hours": "Thu, Fri, Sat 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Credit/debit cards, Tap Pay and cash; no checks. 10% off for active or veteran military with proof.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cap4pets.org/programs/vaccination-clinic",
+    "https://www.cap4pets.org/programs/feral-cats",
+    "https://www.cap4pets.org/about-us/map-hours"
    ],
    "checked": "December 2026"
   }
