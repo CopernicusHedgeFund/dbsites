@@ -37,7 +37,13 @@
   "Dublin": "2026-12-09",
   "El Cajon": "2026-12-09",
   "La Mesa": "2026-12-09",
-  "Milpitas": "2026-12-09"
+  "Milpitas": "2026-12-09",
+  "Mission Viejo": "2026-12-09",
+  "Piedmont": "2026-12-09",
+  "Redding": "2026-12-09",
+  "San Leandro": "2026-12-09",
+  "Thousand Oaks": "2026-12-09",
+  "Woodland Hills": "2026-12-09"
  },
  "records": [
   {
@@ -817,6 +823,39 @@
    "species": "dogs and cats",
    "src": [
     "https://rchumanesociety.org/pet-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Haven Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Redding",
+   "street": "7449 Eastside Rd",
+   "zip": "96007",
+   "phone": "(530) 241-1653",
+   "website": "https://www.havenhumane.org/",
+   "service_area": "Redding, Anderson and Shasta County",
+   "run_by": "nonprofit humane society",
+   "about": "Haven Humane Society operates an animal shelter and adoption center at 7449 Eastside Road near Redding and Anderson and advertises free or low-cost spay and neuter for any cat or dog. Its website lists a separate line for its veterinary hospital at (530) 241-1658. Tehama County's list of low-cost veterinary resources also says Haven offers low-cost spay and neuter plus wellness care for low-income clients. Animal control and regulation is reached at a different number, (530) 241-2550.",
+   "services": [
+    "free or low-cost spay and neuter for cats and dogs",
+    "veterinary hospital",
+    "wellness care for low-income clients"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the main line (530) 241-1653 or the veterinary hospital at (530) 241-1658.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.havenhumane.org/",
+    "https://www.tehama.gov/?p=7918"
    ],
    "checked": "December 2026"
   }
