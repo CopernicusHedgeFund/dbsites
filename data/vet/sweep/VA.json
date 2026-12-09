@@ -6,7 +6,10 @@
   "Richmond": "2026-12-09",
   "Alexandria": "2026-12-09",
   "Woodbridge": "2026-12-09",
-  "Fairfax": "2026-12-09"
+  "Fairfax": "2026-12-09",
+  "Charlottesville": "2026-12-09",
+  "Fredericksburg": "2026-12-09",
+  "Leesburg": "2026-12-09"
  },
  "records": [
   {
@@ -652,6 +655,80 @@
    "species": "dogs and cats",
    "src": [
     "https://www.fairfaxcounty.gov/animalservices/spay-and-neuter-voucher-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Charlottesville-Albemarle SPCA Low-Cost Clinics and Pet Food Pantry",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet",
+    "pet_food"
+   ],
+   "city": "Charlottesville",
+   "street": "3355 Berkmar Dr",
+   "website": "https://www.caspca.org/spay-and-neuter-services",
+   "service_area": "Charlottesville and Albemarle County (Compassionate Care Clinics); pantry open to anyone",
+   "run_by": "nonprofit SPCA",
+   "about": "The Charlottesville-Albemarle SPCA offers low-cost spay/neuter with reduced prices for people on public assistance, appointment-only microchip and core vaccine clinics, and Compassionate Care Clinics on select weekdays that give wellness exams and routine care at reduced cost to Albemarle County and Charlottesville residents receiving public assistance. Junior's Pet Food Pantry gives free pet food to anyone, with no ID or proof of assistance needed.",
+   "services": [
+    "spay and neuter",
+    "microchip and core vaccine clinics",
+    "wellness exams at Compassionate Care Clinics",
+    "heartworm and 4DX tests",
+    "free pet food pantry"
+   ],
+   "eligibility": "Reduced prices need proof of public assistance such as SNAP, WIC, Medicaid, EBT, disability or unemployment. Compassionate Care Clinics: residents of Albemarle County or Charlottesville City with proof of assistance. Pantry: open to anyone, no ID needed; 1-2 weeks of food for up to 4 pets at a time.",
+   "prices": [
+    {
+     "item": "cat spay, general public / with public assistance",
+     "price": "$195 / $85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, general public / with public assistance",
+     "price": "$150 / $75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, general public / with public assistance",
+     "price": "$325 / $150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 2-49.9 lbs, general public / with public assistance",
+     "price": "$300 / $130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, standard / with public assistance",
+     "price": "$30 / $25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, standard / with public assistance",
+     "price": "$25 / $18.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic wellness exam at Compassionate Care Clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: online application or email spay-neuter@caspca.org. Microchip and vaccine clinics are appointment only (waiting list via clinic@caspca.org). Compassionate Care Clinics: online application. Pantry: register, then pick up.",
+   "hours": "Pantry: Sun 12pm-4pm; Wed-Fri 2pm-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter payable at drop-off by cash, card or check; CareCredit not accepted at vaccine clinics",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.caspca.org/spay-and-neuter-services",
+    "https://www.caspca.org/microchip-and-vaccine-clinics",
+    "https://www.caspca.org/compassionate-care-clinics",
+    "https://www.caspca.org/pet-food-pantry"
    ],
    "checked": "December 2026"
   }
