@@ -1,0 +1,116 @@
+{
+ "state": "UT",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "UT",
+   "name": "Humane Society of Utah Murray Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Murray",
+   "street": "4242 S 300 W",
+   "zip": "84107",
+   "phone": "(801) 261-2919 ext. 230",
+   "website": "https://www.utahhumane.org/clinic-locations/murray-clinic",
+   "service_area": "Salt Lake Valley and northern Utah",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Utah's Murray Clinic offers affordable preventive care and surgery. It takes walk-ins on Monday to Saturday for vaccinations, microchips and canine heartworm tests, and books wellness exams with a veterinarian and spay and neuter surgery for dogs, cats and rabbits by appointment. A separate CATNIP program sterilizes and vaccinates community cats for $25 per cat. The clinic says it is not a full-service veterinary hospital and that all fees are due at time of service, with no payment arrangements.",
+   "services": [
+    "walk-in vaccinations",
+    "microchip implants",
+    "canine heartworm testing",
+    "wellness exams by appointment",
+    "spay and neuter for dogs, cats and rabbits",
+    "CATNIP community cat spay/neuter and vaccines",
+    "low-income discounted euthanasia through the admissions department"
+   ],
+   "eligibility": "Dog spay/neuter: ages 4 months to 7 years (older needs wellness exam and bloodwork), 4 to 90 lbs, current on rabies, DA2PP and Bordetella. CATNIP is for community (unowned, free-roaming) cats only, at least 2 lbs, in a humane trap. Dogs with heart murmurs or seizure history are referred to full-service clinics.",
+   "prices": [
+    {
+     "item": "dog spay/neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "CATNIP community cat spay/neuter with rabies and feline distemper vaccines",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines, microchips and heartworm tests: walk in, no appointment; sign-in closes at 5:45 PM Mon-Fri and 3:45 PM Sat. Wellness exams and spay/neuter: book online. Rabbit vaccines by phone.",
+   "hours": "Walk-in Mon-Fri 9-5:45 PM, Sat 9-3:45 PM, Sun closed; wellness exams Tue-Fri 9-11:30 am",
+   "open_24h_confirmed": false,
+   "payment": "All fees due at time of service; no payment arrangements.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.utahhumane.org/clinic-locations/murray-clinic",
+    "https://www.utahhumane.org/clinic-locations/murray-clinic/vaccinations",
+    "https://www.utahhumane.org/clinic-locations/murray-clinic/spay-neuter",
+    "https://www.utahhumane.org/clinic-locations/murray-clinic/wellness-clinic",
+    "https://www.utahhumane.org/programs-services/catnip",
+    "https://www.utahhumane.org/programs-services/end-of-life-euthanasia"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Humane Society of Utah St. George Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "St. George",
+   "street": "1192 W. Sunset Blvd, Ste 2",
+   "zip": "84770",
+   "phone": "(435) 216-7960",
+   "website": "https://www.utahhumane.org/clinic-locations/st-george-clinic",
+   "service_area": "St. George and southern Utah",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Utah runs a spay, neuter and vaccine clinic in St. George with full-time licensed veterinarians. Vaccines are available as walk-ins or by appointment, while spay/neuter and dental cleanings are by appointment only. It now offers dental services. The clinic says it is not a full-service veterinary hospital, does not take CareCredit to keep prices low, and requires payment at the time of service. At the time of reading it was not offering euthanasia, Lyme vaccine or heartworm testing.",
+   "services": [
+    "vaccinations (walk-in or scheduled)",
+    "spay and neuter for dogs and cats",
+    "dental cleanings by appointment"
+   ],
+   "eligibility": "Cats must be at least 2 months old and dogs at least 3 months old to be sterilized; animals over age 6 need a bloodwork appointment at least two business days before surgery; rabies vaccination is required at 3 months and older.",
+   "prices": [],
+   "booking": "Vaccine appointments recommended but not required; spay/neuter and dental by appointment; surgery check-in 7:45 a.m. for dogs and 8 a.m. for cats.",
+   "hours": "Spay/neuter Mon-Fri 7:45 a.m.-5 p.m. (closed 12:30-1:30); vaccine clinic Mon-Fri 9 a.m.-4 p.m., limited Saturdays",
+   "open_24h_confirmed": false,
+   "payment": "All fees due at time of service; credit cards encouraged; CareCredit not accepted; no payment arrangements.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.utahhumane.org/clinic-locations/st-george-clinic"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
