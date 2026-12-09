@@ -14,7 +14,13 @@
   "Buffalo Grove": "2026-12-09",
   "Champaign": "2026-12-09",
   "Decatur": "2026-12-09",
-  "Elgin": "2026-12-09"
+  "Elgin": "2026-12-09",
+  "Plainfield": "2026-12-09",
+  "Aurora": "2026-12-09",
+  "Loves Park": "2026-12-09",
+  "Morton": "2026-12-09",
+  "North Aurora": "2026-12-09",
+  "Oak Park": "2026-12-09"
  },
  "records": [
   {
@@ -676,6 +682,126 @@
    "species": "cats",
    "src": [
     "https://catsnap.org/spay-neuter-information/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Animal Care League Chatka Ruggiero Low Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Oak Park",
+   "street": "1011 Garfield Street",
+   "zip": "60302",
+   "phone": "708-848-8155",
+   "website": "https://www.animalcareleague.org/clinic",
+   "service_area": "Oak Park and the Chicago area; open to all members of the community",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Care League in Oak Park runs a low-cost community clinic that offers spay and neuter surgery, microchips and vaccines, open to anyone. Appointments are required. Dog spay/neuter may be free or reduced for people in three listed zip codes or with proof of financial need, arranged by phone. Vaccine clinics are first come, first served from 8am and the clinic takes electronic payment only. The shelter also runs a Pets and People Support Program that lets owners request a pet supply package, and its website lists other local pet food pantries.",
+   "services": [
+    "cat and dog spay/neuter",
+    "1-year rabies, distemper and bordetella vaccines",
+    "microchips",
+    "FIV/FeLV and heartworm testing",
+    "pet supply packages through the Pets and People Support Program"
+   ],
+   "eligibility": "Open to all. Free or reduced dog spay/neuter for residents of zip codes 60644, 60804 or 60160, or with proof of financial need (call 708-628-3406). Spay/neuter pets must be 8 weeks or older, at least 2 pounds and no more than 100 pounds; pets 8 years or older need pre-surgical bloodwork; listed bulldog, bully, boxer, pug, greyhound and similar breeds, wolf hybrids and exotic or some purebred cats are not operated on.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV combo test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only, scheduled online; for free or reduced dog spay/neuter call 708-628-3406. Vaccine clinic: line up outside 1009 Garfield; dogs leashed, cats in carriers.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Electronic payment only at the vaccine clinic (no cash); Discover card not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalcareleague.org/clinic",
+    "https://www.animalcareleague.org/spayneuter",
+    "https://www.animalcareleague.org/vaccines",
+    "https://www.animalcareleague.org/food-and-supplies"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Aurora Animal Care and Control Free Microchips and Owner-Requested Euthanasia",
+   "kinds": [
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Aurora",
+   "street": "",
+   "zip": "",
+   "phone": "630-256-3630",
+   "website": "https://animalcontrol.aurora.il.us/Services/Affordable-Care",
+   "service_area": "Aurora, Illinois",
+   "run_by": "city animal care and control",
+   "about": "Aurora Animal Care and Control, the city's animal shelter and control agency, lists an Affordable Care page. Thanks to a $2,500 grant from Petco Love it offers free microchipping by appointment, requested by emailing a completed waiver. The agency also provides owner-requested euthanasia by appointment through a questionnaire emailed to staff, and can dispose of deceased animals for a small fee. The same page lists nearby low-cost spay/neuter clinics and low-cost vaccination and vet care providers, including DuPage and Kendall County voucher programs.",
+   "services": [
+    "free microchipping by appointment",
+    "owner-requested euthanasia by appointment",
+    "disposal of deceased animals for a small fee",
+    "referral list of low-cost spay/neuter and vaccine clinics"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchipping (Petco Love grant funded)",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email the completed microchip waiver or euthanasia questionnaire to adopt@aurora.il.us; staff then call to schedule. Questions: 630-256-3630.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://animalcontrol.aurora.il.us/Services/Affordable-Care"
    ],
    "checked": "December 2026"
   }
