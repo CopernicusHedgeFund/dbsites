@@ -13,7 +13,13 @@
   "Lubbock": "2026-12-09",
   "Georgetown": "2026-12-09",
   "Richardson": "2026-12-09",
-  "Addison": "2026-12-09"
+  "Addison": "2026-12-09",
+  "Cedar Park": "2026-12-09",
+  "McKinney": "2026-12-09",
+  "Allen": "2026-12-09",
+  "Denton": "2026-12-09",
+  "Lewisville": "2026-12-09",
+  "Spring": "2026-12-09"
  },
  "records": [
   {
@@ -476,6 +482,95 @@
    "species": "dogs and cats",
    "src": [
     "https://www.houstontx.gov/barc/wellnesscenter.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Humane Heroes Low-Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Leander",
+   "street": "10930 E. Crystal Falls Parkway",
+   "zip": "78641",
+   "phone": "(512) 260-3602",
+   "service_area": "Leander, Cedar Park and Williamson County area; open to the public",
+   "run_by": "nonprofit humane society",
+   "website": "https://humaneheroes.org/low-cost-clinics/",
+   "about": "Texas Humane Heroes runs a limited-service, high-volume low-cost clinic at its Animal Care and Adoption Center in Leander. It offers dog and cat vaccinations, spay and neuter, heartworm treatment, microchips and a list of surgeries such as mass removal, cherry eye repair and gastropexy. It is not equipped for urgent or critical cases and takes no walk-in emergencies. Spay and neuter needs a $30 non-refundable deposit that counts toward the surgery, and every patient is tattooed. Weekend vaccination clinics run 8:30-10:30am on posted dates. The clinic does not accept CareCredit or checks.",
+   "services": [
+    "dog and cat vaccinations",
+    "spay and neuter",
+    "heartworm testing and treatment",
+    "microchips",
+    "low-cost surgeries",
+    "end of life care by consultation",
+    "vet tech checks for vaccines"
+   ],
+   "eligibility": "Open to the public. Spay/neuter has a 3 lb minimum; pets over 7 sign a high-risk waiver; pets over 65 lbs are scheduled by email. Other surgeries require the pet to be spayed or neutered with a valid rabies certificate.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1-year (dog or cat)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vet tech check appointment fee",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter appointment deposit",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by online appointment with deposit; drop-off 8:15-9:00am, pick-up 3:30-4:30pm. Vet tech checks by appointment Tue-Fri; weekend vaccination clinics on posted dates (December 5, 2026 listed). Email clinic@txhh.org.",
+   "hours": "Clinic Tue-Fri 9:30am-5pm, closed Sat-Mon",
+   "open_24h_confirmed": false,
+   "payment": "Does not accept CareCredit or checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humaneheroes.org/low-cost-clinics/",
+    "https://humaneheroes.org/low-cost-clinics/dog-and-cat-vaccinations/",
+    "https://humaneheroes.org/spay-and-neuter-clinics/",
+    "https://humaneheroes.org/low-cost-clinics/clinic-services/",
+    "https://humaneheroes.org/about/leander-location/"
    ],
    "checked": "December 2026"
   }
