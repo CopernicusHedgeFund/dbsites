@@ -32,7 +32,13 @@
   "DeKalb": "2026-12-09",
   "Des Plaines": "2026-12-09",
   "East Saint Louis": "2026-12-09",
-  "Edwardsville": "2026-12-09"
+  "Edwardsville": "2026-12-09",
+  "Glenview": "2026-12-09",
+  "Gurnee": "2026-12-09",
+  "Joliet": "2026-12-09",
+  "Lincolnwood": "2026-12-09",
+  "Lombard": "2026-12-09",
+  "Normal": "2026-12-09"
  },
  "records": [
   {
@@ -1051,6 +1057,37 @@
    "species": "dogs and cats",
    "src": [
     "https://southsuburbanhumane.org/low-cost-spayneuter-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Will County Animal Protection Services SNIP Society Low-Cost Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Joliet",
+   "street": "22452 Cherry Hill Rd",
+   "zip": "60433",
+   "phone": "(815)630-4411",
+   "website": "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services",
+   "service_area": "Will County, Illinois",
+   "run_by": "county animal protection services with SNIP Society",
+   "about": "Will County Animal Protection Services in Joliet hosts a low-cost clinic run by the SNIP Society once a month, on the third Saturday from 10 a.m. to 1 p.m. The county lists it as its low-cost vaccination clinic. Visits are by appointment only, booked by calling SNIP Society or emailing, and the county notes that clinics fill quickly so early registration is encouraged. The next date shown on the county page is December 19, 2026. The same county page also lists nearby clinics, pet food pantries and crisis foster programs for Will County pet owners.",
+   "services": [
+    "monthly low-cost vaccination clinic hosted at the county animal shelter",
+    "appointment registration by phone or email with SNIP Society",
+    "list of nearby low-cost spay/neuter clinics and pet food pantries"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call SNIP Society at (815)630-4411 or email the address on the county page; appointment only. Held on the third Saturday of each month, 10 a.m.-1 p.m. (next date shown: 12/19/2026).",
+   "hours": "Third Saturday of the month, 10 a.m.-1 p.m., by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services"
    ],
    "checked": "December 2026"
   }
