@@ -47,7 +47,12 @@
   "Dahlonega": "2026-12-09",
   "Dawsonville": "2026-12-09",
   "Duluth": "2026-12-09",
-  "Dunwoody": "2026-12-09"
+  "Dunwoody": "2026-12-09",
+  "Martinez": "2026-12-09",
+  "Milledgeville": "2026-12-09",
+  "Pooler": "2026-12-09",
+  "Statesboro": "2026-12-09",
+  "Thomasville": "2026-12-09"
  },
  "records": [
   {
@@ -1094,6 +1099,117 @@
    "src": [
     "https://fcpga.org/clinic",
     "https://fcpga.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "South Georgia Low Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Thomasville",
+   "street": "425 Covington Ave",
+   "phone": "",
+   "website": "https://www.sgaspayneuterclinic.org/",
+   "service_area": "Thomasville, Thomas County and the surrounding south Georgia area",
+   "run_by": "clinic housed at Miss Kitty Feline Sanctuary, a no-kill volunteer cat sanctuary",
+   "about": "A spay and neuter clinic located at Miss Kitty Feline Sanctuary in Thomasville, with separate dog and cat entrances. It lists flat prices for cat and dog surgery, a free pre-surgical exam, and low-cost vaccines and microchips. Feral cats are accepted through its trap-neuter-return page, and it also advertises periodic wellness days. A $30 non-refundable deposit is required to book surgery and is applied to services on the day of the appointment.",
+   "services": [
+    "cat spay and neuter, owned or feral",
+    "dog spay and neuter",
+    "microchip",
+    "rabies vaccine",
+    "feline distemper vaccine",
+    "canine distemper/parvo vaccine",
+    "kennel cough vaccine",
+    "free pre-surgical exam",
+    "nail trim",
+    "trap-neuter-return",
+    "wellness days"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay or neuter (owned or feral)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$90 to $135 by weight (under 40 lbs, 41-90 lbs, 91 lbs and up)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines (rabies, FVRCP/HCPcH, DA2PP, Bordetella)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical exam",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Capstar",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Book Now button; a $30 non-refundable deposit is required for surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sgaspayneuterclinic.org",
+    "https://avocado-dolphin-g8bp.squarespace.com/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Fixing the Boro",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Statesboro",
+   "phone": "",
+   "website": "https://www.fixingtheboro.com/",
+   "service_area": "Bulloch County and surrounding counties",
+   "run_by": "501(c)(3) nonprofit funded by private donations and grants",
+   "about": "A Statesboro nonprofit whose site describes it as a low-cost spay/neuter clinic and animal rescue working to reduce the overpopulation of dogs, cats and other small animals in Bulloch and surrounding counties. It runs a SNIP Clinic and an assistance program and also rescues animals pulled from community owners and the county shelter. It also distributes pet food. Prices were not on the page that was read.",
+   "services": [
+    "spay and neuter through its SNIP Clinic",
+    "pet food distribution",
+    "rescue and adoption"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the SNIP Clinic and schedule links on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other small animals",
+   "src": [
+    "https://www.fixingtheboro.com"
    ],
    "checked": "December 2026"
   }
