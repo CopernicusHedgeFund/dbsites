@@ -49,7 +49,13 @@
   "Cypress Gardens": "2026-12-09",
   "Davie": "2026-12-09",
   "Delray Beach": "2026-12-09",
-  "Deltona": "2026-12-09"
+  "Deltona": "2026-12-09",
+  "Dunnellon": "2026-12-09",
+  "Forest City": "2026-12-09",
+  "Fort Pierce": "2026-12-09",
+  "Hialeah": "2026-12-09",
+  "Homestead": "2026-12-09",
+  "June Park": "2026-12-09"
  },
  "records": [
   {
@@ -1057,6 +1063,44 @@
    "src": [
     "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/schedule-a-free-pet-clinic-appointment",
     "https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/animal-welfare-division-posts/2026/06/10/manatee-county-to-open-animal-welfare-resource-center--expanding-access-to-community-pet-care"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Port St. Lucie Animal Control Low-Income Spay/Neuter Program (Operation SOS)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Port St. Lucie",
+   "street": "",
+   "zip": "",
+   "phone": "772-871-5000",
+   "website": "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Spay-and-Neuter",
+   "service_area": "City of Port St. Lucie residents; surgeries held at Fort Pierce Tractor Supply, Palm City Tractor Supply and Okeechobee Animal Control",
+   "run_by": "city animal control in partnership with a nonprofit spay/neuter outreach group",
+   "about": "Port St. Lucie Animal Control partners with Operation Sterilization Outreach Services (Operation SOS) to offer spay and neuter surgery to low-income pet owners who live in the city. The listed price is $50 per dog or cat and includes the surgery, a nail trim, the city pet license and a rabies vaccination. Surgeries are held at set locations, including the Tractor Supply store in Fort Pierce, and owners pick a date and site that fits the pet's species, sex and weight. Size, health, age or temperament can limit eligibility.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "nail trim",
+    "city pet license",
+    "rabies vaccination"
+   ],
+   "eligibility": "Low-income pet owners living within the City of Port St. Lucie. Restrictions may apply based on the pet's size, health, age or temperament.",
+   "prices": [
+    {
+     "item": "dog or cat spay/neuter package (surgery, nail trim, city license, rabies vaccine)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply through Operation SOS (operationsos.net); choose an available location and date for the pet's species, sex and weight. City non-emergency line: 772-871-5000.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Spay-and-Neuter"
    ],
    "checked": "December 2026"
   }
