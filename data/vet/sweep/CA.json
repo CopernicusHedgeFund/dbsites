@@ -109,7 +109,13 @@
   "Lancaster": "2026-12-09",
   "Los Altos": "2026-12-09",
   "Manteca": "2026-12-09",
-  "Menifee": "2026-12-09"
+  "Menifee": "2026-12-09",
+  "Moreno Valley": "2026-12-09",
+  "Murrieta": "2026-12-09",
+  "Newman": "2026-12-09",
+  "Newport Beach": "2026-12-09",
+  "North Hollywood": "2026-12-09",
+  "Northridge": "2026-12-09"
  },
  "records": [
   {
@@ -2051,6 +2057,118 @@
    "src": [
     "https://hayward-ca.gov/documents/low-cost-spay-neuter-vouchers",
     "https://hayward-ca.gov/services/city-services/spay-or-neuter-your-pet"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Moreno Valley Animal Services Free Microchips and Low Cost Spay and Neuter",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Moreno Valley",
+   "street": "14041 Elsworth Street",
+   "zip": "92553",
+   "phone": "951.413.3790",
+   "website": "https://moval.gov/resident_services/animal/index-animal.html",
+   "service_area": "City of Moreno Valley; microchips also available to non-residents",
+   "run_by": "city animal services",
+   "about": "Moreno Valley Animal Services is the city's shelter and animal welfare agency. Its home page promotes a Low Cost Spay and Neuter program and a Free Microchips perk for residents, and it runs a trap-neuter-release program for feral cats that has operated since 2015. Microchips are free to Moreno Valley residents and cost $16 with registration for non-residents. A community vet clinic on the shelter grounds is open to the public for vaccines and routine care, by appointment. Hours, fees and events can change, so the city asks people to call the shelter before visiting.",
+   "services": [
+    "free microchips for Moreno Valley residents",
+    "low cost spay and neuter program",
+    "trap-neuter-release program for feral cats",
+    "public clinic for vaccines and routine care by appointment (Moreno Valley Community Vet Care, 951.257.9311)"
+   ],
+   "eligibility": "Microchips are free to Moreno Valley residents; non-residents pay $16 including registration.",
+   "prices": [
+    {
+     "item": "microchip with registration (non-resident)",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (Moreno Valley resident)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter at 951.413.3790. The community vet clinic is by appointment only at 951.257.9311.",
+   "hours": "Shelter: Tues-Fri 9:30 a.m.-6 p.m., Sat 10 a.m.-4 p.m.; closed Monday, Sunday and city holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://moval.gov/resident_services/animal/index-animal.html",
+    "https://moval.gov/resident_services/animal/clinic.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "OC Animal Care Spay Neuter, Vaccination and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "",
+   "service_area": "Orange County; free microchip clinic limited to OC Animal Care contract cities and unincorporated areas",
+   "phone": "",
+   "website": "https://animalcare.oc.gov/education-resources/spayneuter-vaccination-clinics",
+   "run_by": "county animal care agency",
+   "about": "OC Animal Care, the Orange County animal services agency, lists low-cost vaccination clinics for pet owners across the county and hosts some at its shelter. A mobile pet vaccine and wellness clinic from H.E.A.R.T. visits the shelter on the first Tuesday and third Thursday of every month, and Vet Care Pet Clinic holds an affordable vaccine and microchip clinic there on select Sundays. Mission Viejo Animal Services runs its own clinics for nearby cities. The agency also posts a low-cost spay and neuter list and sponsors an annual free microchip clinic.",
+   "services": [
+    "mobile vaccine and wellness clinic at the shelter, first Tuesday and third Thursday monthly",
+    "affordable vaccine and microchip clinic on select Sundays",
+    "annual free microchip clinic for the first 100 dogs and cats",
+    "county list of low-cost spay and neuter providers"
+   ],
+   "eligibility": "Free microchip clinic: residents of OC Animal Care contract cities (Anaheim, Brea, Cypress, Fountain Valley, Fullerton, Huntington Beach, Lake Forest, Los Alamitos, Orange, Placentia, San Juan Capistrano, Santa Ana, Tustin, Villa Park, Yorba Linda) or county unincorporated areas; photo ID plus proof of residency; limit 2 pets per household, pets 8 weeks or older.",
+   "prices": [],
+   "booking": "See the clinic partners' flyers linked from the county page; the free microchip clinic date is announced on the county site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.oc.gov/education-resources/spayneuter-vaccination-clinics",
+    "https://animalcare.oc.gov/education-resources/microchip-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
+   "kinds": [
+    "vaccines",
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "",
+   "service_area": "Unincorporated Los Angeles County and participating cities served by the department",
+   "phone": "",
+   "website": "https://animalcare.lacounty.gov/vaccinations",
+   "run_by": "county animal care and control department",
+   "about": "The Los Angeles County Department of Animal Care and Control offers low-cost vaccinations for dogs and cats and runs mobile vaccination and microchip clinics year-round in the communities it serves, with partner organizations CAMP, Vaccine Vets and Shop Spot Mobile. It also operates a spay and neuter voucher program for residents of participating cities, which include Agoura Hills, Carson, Compton, Inglewood, Lancaster, Palmdale, Santa Clarita, Torrance, West Covina and Whittier among others. Vouchers are requested through an online pet voucher application.",
+   "services": [
+    "low-cost dog and cat vaccinations",
+    "year-round mobile vaccination and microchip clinics",
+    "spay and neuter vouchers via online application",
+    "referrals to Spay4LA and a Simi Valley nonprofit spay and neuter clinic"
+   ],
+   "eligibility": "Spay and neuter vouchers are for residents of participating cities and unincorporated county areas; the list of cities is on the spay and neuter page.",
+   "prices": [],
+   "booking": "Apply for a voucher through the department's online pet voucher application; vaccine clinic dates are listed on the DACC low cost vaccine clinics page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.lacounty.gov/vaccinations",
+    "https://animalcare.lacounty.gov/spay-and-neuter"
    ],
    "checked": "December 2026"
   }
