@@ -41,7 +41,13 @@
   "Albany": "2026-12-09",
   "Brunswick": "2026-12-09",
   "Calhoun": "2026-12-09",
-  "Cedartown": "2026-12-09"
+  "Cedartown": "2026-12-09",
+  "Covington": "2026-12-09",
+  "Dacula": "2026-12-09",
+  "Dahlonega": "2026-12-09",
+  "Dawsonville": "2026-12-09",
+  "Duluth": "2026-12-09",
+  "Dunwoody": "2026-12-09"
  },
  "records": [
   {
@@ -1052,6 +1058,42 @@
     "https://hsscg.org/microchip-rabies-vaccinations/",
     "https://hsscg.org/clinic/",
     "https://hsscg.org/pet-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Feral Cat Program of Georgia Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Dahlonega",
+   "phone": "",
+   "website": "https://fcpga.org/clinic/",
+   "service_area": "Dahlonega and surrounding north Georgia; the program also holds cat adoption events in Alpharetta, Cumming and Dawsonville",
+   "run_by": "nonprofit (501(c)3) cat rescue and trap-neuter-return program",
+   "about": "A cat rescue nonprofit founded in 2004 that holds a monthly low-cost vaccine and microchip clinic for dogs and cats, with proceeds going to homeless cats in the community. Vaccines offered include rabies, Bordetella, DHPP, FVRCP and FeLV, plus microchipping and nail trims. Through Petco Love's free-vaccine commitment, dogs get a free DHPP and cats a free FVRCP vaccine. Appointments are required and slots fill quickly. The site lists clinic dates through December 2027.",
+   "services": [
+    "rabies vaccine",
+    "Bordetella vaccine",
+    "DHPP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "FeLV vaccine",
+    "microchipping",
+    "nail trimming",
+    "free DHPP for dogs and FVRCP for cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Appointments required through the online scheduler linked on the clinic page; questions to the clinic email address on the site.",
+   "hours": "Monthly clinic dates: Jan 9, Feb 6, Mar 6, Apr 3, May 1, Jun 5, Jul 10, Aug 7, Sep 4, Oct 2, Nov 6 and Dec 4, 2027 (Dec 5, 2026 listed as most recent)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fcpga.org/clinic",
+    "https://fcpga.org/"
    ],
    "checked": "December 2026"
   }
