@@ -32,7 +32,13 @@
   "Glen Allen": "2026-12-09",
   "Henrico": "2026-12-09",
   "Herndon": "2026-12-09",
-  "Norfolk": "2026-12-09"
+  "Norfolk": "2026-12-09",
+  "Hampton": "2026-12-09",
+  "Hayes": "2026-12-09",
+  "Lorton": "2026-12-09",
+  "McLean": "2026-12-09",
+  "Newport News": "2026-12-09",
+  "Portsmouth": "2026-12-09"
  },
  "records": [
   {
@@ -991,6 +997,194 @@
     "https://www.norfolk.gov/5041/Free-Pet-Food-Pantry",
     "https://norfolk.gov/6397",
     "https://norfolk.gov/Calendar.aspx?EID=15267"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Peninsula SPCA Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental"
+   ],
+   "city": "Newport News",
+   "street": "523 J. Clyde Morris Blvd",
+   "zip": "23601",
+   "phone": "757-595-1399",
+   "website": "https://peninsulaspca.org/",
+   "service_area": "Newport News and the Virginia Peninsula; open to the public",
+   "run_by": "nonprofit SPCA",
+   "about": "The Peninsula SPCA runs a small veterinary clinic inside its Newport News shelter. It gives basic preventive care to the public: vaccines, parasite control, heartworm and feline leukemia tests, microchips, dental work, and spay or neuter surgery. The clinic opens only on select days each month and works by appointment, with vaccine visits held curbside. It does not diagnose or treat sick pets, and clinic income supports the shelter animals.",
+   "services": [
+    "curbside vaccine clinics by appointment",
+    "spay and neuter surgery for dogs and cats",
+    "microchipping as an add-on to vaccine visits",
+    "heartworm and FeLV/FIV testing",
+    "dental cleaning",
+    "flea, tick and heartworm preventives"
+   ],
+   "eligibility": "Pets must be healthy; pregnant, ill, feverish animals or those with a vaccine-reaction history are not vaccinated. Surgery patients must be at least 4 months old and show proof of current rabies vaccination. Dogs must be leashed and cats carried.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "required mini health exam at vaccine visits",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with basic registration (add-on)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 50 pounds",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 50 pounds",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$225",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine visits: call 757-595-1399 ext. 112 and leave a message (calls returned in 24 to 48 hours) or use the online scheduler; a $35 non-refundable deposit per pet holds the slot and no walk-ins are taken. Spay and neuter must be booked by phone, not online.",
+   "hours": "Clinic open various days each month, by appointment only; shelter Mon-Sat 11am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment due in full at the visit by cash, Visa, MasterCard, Discover or American Express; personal checks not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://peninsulaspca.org/about-the-clinic/",
+    "https://peninsulaspca.org/services/",
+    "https://peninsulaspca.org/schedule-a-visit/",
+    "https://peninsulaspca.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fixin' to Save Spay & Neuter Clinic (Gloucester-Mathews Humane Society)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Hayes",
+   "street": "4926 George Washington Memorial Hwy",
+   "zip": "23072",
+   "phone": "804-694-0349",
+   "website": "https://gmhumanesociety.org/fixin-to-save/",
+   "service_area": "Gloucester, Mathews and nearby Middle Peninsula; open to all",
+   "run_by": "nonprofit humane society clinic",
+   "about": "Fixin' to Save is the nonprofit spay and neuter clinic of the Gloucester-Mathews Humane Society, located in the White Marsh Shopping Center in Hayes. Opened in 2008, it does only surgeries plus a short list of add-on services given on the surgery day, which is how it keeps fees below full-service practices. Appointments are required, and a reduced-cost package exists for feral cats brought in traps. Financial aid may be available to qualifying families.",
+   "services": [
+    "dog and cat spay and neuter",
+    "reduced-cost feral cat package with ear tip",
+    "rabies and combination vaccines at time of surgery",
+    "microchips",
+    "heartworm and feline leukemia/FIV tests",
+    "flea treatment and nail trims"
+   ],
+   "eligibility": "Open to all. Animals must be 4 months to under 10 years old, 3 to 100 pounds, and healthy; seniors, dogs in heat and animals with certain medical conditions are not accepted. Bloodwork required at 7 years and over.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$200.00",
+     "as_shown": "fees effective November 1, 2024"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$90.00",
+     "as_shown": "fees effective November 1, 2024"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$65.00",
+     "as_shown": "fees effective November 1, 2024"
+    },
+    {
+     "item": "feral cat package",
+     "price": "$60.00",
+     "as_shown": "fees effective November 1, 2024"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15.00",
+     "as_shown": "fees effective November 1, 2024"
+    },
+    {
+     "item": "microchip",
+     "price": "$30.00",
+     "as_shown": "fees effective November 1, 2024"
+    }
+   ],
+   "booking": "Request an appointment online; a $25 non-refundable deposit applied to the bill is taken by phone to confirm. Owned pets are not booked by phone; feral cats by phone or email only. A waitlist exists when dates are full.",
+   "hours": "Mon-Wed 7:30am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "$25 deposit applied to the surgery cost; financial aid may be available for qualifying families, ask the clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://gmhumanesociety.org/fixin-to-save/",
+    "https://gmhumanesociety.org/spay-neuter-services/",
+    "https://gmhumanesociety.org/request-an-appointment/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Gloucester-Mathews Humane Society Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Gloucester",
+   "street": "6620 Jackson Lane",
+   "zip": "23061",
+   "phone": "804-693-5520",
+   "website": "https://gmhumanesociety.org/pet-pantry/",
+   "service_area": "Gloucester County and Mathews area, including Hayes and Dutton",
+   "run_by": "nonprofit humane society",
+   "about": "The Gloucester-Mathews Humane Society pet pantry gives donated pet food to individuals and families who need help feeding their animals, which helps keep pets out of shelters for financial reasons. Since February 1, 2026 it distributes at three places each month: the shelter lobby, a food pantry in Gloucester and a church in Dutton. Food is handed out while supplies last, as temporary help.",
+   "services": [
+    "free pet food distribution",
+    "three monthly pickup locations",
+    "temporary assistance for families in need"
+   ],
+   "eligibility": "For individuals and families in need; no income limit is listed.",
+   "prices": [],
+   "booking": "Walk up at a distribution: shelter lobby, 6620 Jackson Lane, second Saturday monthly 11am-2pm; Bread for Life Food Pantry, 7840 John Clayton Memorial Hwy, Gloucester, third Monday monthly 11am-2pm; Living Waters Church, 2061 Windsor Rd, Dutton, last Saturday monthly 9-11am (Nov 21 and Dec 19 in 2026). Questions: 804-693-5520.",
+   "hours": "Shelter Tue-Sun 12pm-5pm; pantry times as listed under booking",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats and other pets",
+   "src": [
+    "https://gmhumanesociety.org/pet-pantry/"
    ],
    "checked": "December 2026"
   }
