@@ -1,0 +1,107 @@
+{
+ "state": "NV",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NV",
+   "name": "SPCA of Northern Nevada Spay/Neuter (SNYPS) and Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Reno",
+   "street": "4950 Spectrum Blvd",
+   "website": "https://spcanevada.org/services/spay-neuter/",
+   "service_area": "Northern Nevada: Washoe, Humboldt, Elko, Pershing, Lander, Eureka, White Pine, Storey, Lyon, Churchill, Douglas, Mineral and northern Nye counties",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA of Northern Nevada offers income-qualified residents affordable spay and neuter in two ways: surgery at its own clinic on Spectrum Blvd (the SNYPS program) and vouchers redeemed at partner veterinary clinics in rural counties. Appointments and voucher applications open once a month and fill first come, first served. The program is for individuals, not breeders or rescues, and pets must be 12 years or younger.",
+   "services": [
+    "in-house spay and neuter surgery (SNYPS)",
+    "spay/neuter vouchers for partner rural clinics",
+    "monthly appointment and voucher release"
+   ],
+   "eligibility": "Permanent resident of a listed northern Nevada county; combined household income of $60,000 or less; legal owner of the pet; pet 12 years or younger. Dogs over 99 lbs not accepted; proof of DAPP (dogs) or FVRCP (cats) vaccine at check-in. Vouchers: Humboldt, Elko, Eureka, Pershing, Lander, Lyon or Churchill county residents; one pet per application, three vouchers per household per year; you must be able to pay for the surgery.",
+   "prices": [
+    {
+     "item": "dog spay/neuter at SNYPS clinic",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter at SNYPS clinic",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "SNYPS appointments and voucher applications open monthly; the voucher form opens at 8:00am on the second Tuesday of each month. Vouchers are emailed within about 7 days and redeemed at Lahontan Valley, The Ranch, Elko or Eureka veterinary clinics, with full payment due at check-in.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Voucher clinics require full payment at check-in.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcanevada.org/services/spay-neuter/",
+    "https://spcanevada.org/services/spay-neuter-voucher-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada Humane Society Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Reno",
+   "street": "2825 Longley Lane",
+   "website": "https://nevadahumanesociety.org/get-help/pet-pantry/",
+   "service_area": "Washoe County and Carson City",
+   "run_by": "nonprofit humane society",
+   "about": "The Nevada Humane Society's pet pantry gives free monthly supplemental pet food to families in Washoe County and Carson City who are struggling to feed their pets, and registered community cat caretakers can also get help. The group says it handed out 199,080 pounds of food in 2024. People apply at the Reno campus or the Carson City campus at 549 Airport Road during business hours, then get registered for monthly pickup.",
+   "services": [
+    "free monthly pet food",
+    "supplemental food for community cat colony caretakers",
+    "two campuses: Reno and Carson City"
+   ],
+   "eligibility": "Residents of Washoe County or Carson City who need supplemental pet food; cat colony caretakers register through the Community Cats page.",
+   "prices": [],
+   "booking": "Visit the Reno (2825 Longley Lane) or Carson City (549 Airport Road) campus during business hours and complete the pantry application to register.",
+   "hours": "Business hours at each campus",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://nevadahumanesociety.org/get-help/pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "The Animal Foundation Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Las Vegas",
+   "website": "https://animalfoundation.com/get-pet-help/pet-food-pantry",
+   "service_area": "Las Vegas area",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Foundation in Las Vegas runs a donation-based community pet food pantry as part of its KEPPT (Keep Every Person and Pet Together) program. It gives free pet food, treats and enrichment items to people in need, who may visit once a month. Appointments are offered on set days, and in an emergency a person can ask staff in the adoption lobby for food any day it is open except Monday.",
+   "services": [
+    "free pet food, treats and enrichment items",
+    "monthly pickup by appointment",
+    "emergency pet food at the adoption lobby"
+   ],
+   "eligibility": "Community members in need; one visit per month.",
+   "prices": [],
+   "booking": "Schedule an appointment online for pantry hours; for emergencies come to the adoption lobby 11am-7pm, closed Mondays, and tell staff you need food. Questions: KEPPT@animalfoundation.com.",
+   "hours": "Pantry Sun, Wed and Thu 11am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalfoundation.com/get-pet-help/pet-food-pantry",
+    "https://animalfoundation.com/pet-care-assistance/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
