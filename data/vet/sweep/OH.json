@@ -1,0 +1,69 @@
+{
+ "state": "OH",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "OH",
+   "name": "Columbus Humane Essential Care Center Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Columbus",
+   "street": "3772 South High Street",
+   "zip": "43207",
+   "phone": "614-602-6700",
+   "website": "https://columbushumane.org/petfood",
+   "service_area": "Central Ohio; local residents who struggle to afford pet food",
+   "run_by": "nonprofit humane society (Columbus Humane)",
+   "about": "Columbus Humane runs a pet food pantry at its Essential Care Center on South High Street for local households that struggle to pay for pet food. It is meant as occasional supplemental help, not a household's main supply. Visits are by appointment only, booked online, and the center serves dogs and domestic indoor cats. Food comes from donations, so brands and amounts vary, and prescription food may be available with a veterinary prescription. Households may return 30 days after their last visit.",
+   "services": [
+    "free dry dog food, dry and wet cat food and cat litter by appointment",
+    "occasional pet supplies such as beds, crates, toys, collars and leashes",
+    "prescription pet food with a veterinary prescription"
+   ],
+   "eligibility": "Local residents struggling to afford pet food; proof of identity may be requested at visits (driver's license, passport, birth certificate or other government ID); one visit per household every 30 days; dogs and domestic cats; items may not be resold.",
+   "prices": [],
+   "booking": "Appointments required, booked online through the Make Appointment button on the pantry page; new appointments are posted most weekday mornings by 10:00 AM for the next business day(s); drive-thru check-in on arrival.",
+   "hours": "Appointments Monday-Friday; closed Saturday and Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://columbushumane.org/petfood"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Franklin County Dog Shelter Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Columbus",
+   "street": "4340 Tamarack Blvd.",
+   "zip": "43229",
+   "phone": "",
+   "website": "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry",
+   "service_area": "Franklin County, Ohio residents",
+   "run_by": "county government (Franklin County Dog Shelter)",
+   "about": "The Franklin County Dog Shelter operates a community pet food pantry for county pet owners facing temporary financial hardship who need help feeding their pets. Dog and cat food is given out during set pantry hours on four days of the week. Separately, a self-serve supply shed outside the shelter offers free supplemental pet supplies around the clock, with no appointment, registration or staff help needed. Donations of dog and cat food and supplies are accepted and redistributed.",
+   "services": [
+    "community pet food pantry with dog and cat food",
+    "self-serve free pet supply shed open 24 hours, 7 days a week",
+    "donation drop-off of pet food and supplies"
+   ],
+   "eligibility": "Pantry is for Franklin County pet owners experiencing temporary financial hardship; the self-serve supply shed needs no appointment or registration.",
+   "prices": [],
+   "booking": "No appointment is mentioned; visit during pantry hours. Supply shed is self-serve.",
+   "hours": "Pantry: Mon, Tue, Sat and Sun 11:00 a.m.-4:00 p.m.; supply shed 24 hours daily",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
