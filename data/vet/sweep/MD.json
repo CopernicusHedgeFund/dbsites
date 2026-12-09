@@ -1,7 +1,14 @@
 {
  "state": "MD",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Baltimore": "2026-12-09",
+  "Frederick": "2026-12-09",
+  "Bel Air": "2026-12-09",
+  "Rockville": "2026-12-09",
+  "Columbia": "2026-12-09",
+  "Ellicott City": "2026-12-09"
+ },
  "records": [
   {
    "state": "MD",
@@ -161,6 +168,196 @@
    "src": [
     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
     "https://mda.maryland.gov/spay_neuter_program/Pages/default.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "BARCS Low-Cost Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Baltimore",
+   "street": "1500 Washington Blvd",
+   "zip": "21230",
+   "service_area": "Baltimore City residents only",
+   "run_by": "nonprofit shelter (Baltimore Animal Rescue and Care Shelter)",
+   "website": "https://www.barcs.org/clinic",
+   "about": "Baltimore Animal Rescue and Care Shelter has run low-cost vaccine and microchip clinics since 2005 for Baltimore City pet owners with limited income, serving more than 3,000 pets a year. Clinics are held outdoors at Carroll Park, start at 9 a.m. and run until capacity, and waits can last several hours. Pets must be leashed or crated. Owners can also buy or renew a city pet license on site. Those who cannot pay can email ahead to discuss options.",
+   "services": [
+    "rabies vaccine",
+    "distemper vaccine",
+    "microchip",
+    "Baltimore City pet licenses"
+   ],
+   "eligibility": "Baltimore City resident pet owners only; proof of residence may be requested. Rabies needs pets at least 12 weeks old and 3 lbs; distemper at least 8 weeks and 1 lb.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$6",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual pet license",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual license for owners 65+",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual license, unaltered pet",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lifetime license (altered pets)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up at Carroll Park (Washington Blvd entrance, between S. Monroe and Bayard streets); email resource@barcs.org for payment help.",
+   "hours": "Starts 9 a.m. on clinic dates until capacity",
+   "open_24h_confirmed": false,
+   "payment": "Cash preferred; credit card, PayPal and Venmo accepted",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.barcs.org/clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Hanna's Clinic at Montgomery County Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Rockville",
+   "street": "601 S. Stonestreet Ave.",
+   "zip": "20850",
+   "service_area": "Montgomery County and nearby; no residency rule stated",
+   "run_by": "nonprofit humane society",
+   "website": "https://www.mchumane.org/low-cost-clinic",
+   "about": "The Montgomery County Humane Society's clinic in Rockville offers priced-by-weight spay and neuter surgery, vaccinations, microchips and tests, all by online appointment only. Appointments are scheduled up to 60 days ahead and fill quickly. A deposit is due when booking ($85 for surgery, $20 for vaccines) and counts toward the bill. Surgeries run Monday to Wednesday with morning drop-off and afternoon pick-up. E-collars and take-home medications are charged separately.",
+   "services": [
+    "dog and cat spay and neuter",
+    "core and optional vaccines",
+    "microchips",
+    "heartworm/tick test",
+    "flea/tick and heartworm preventives for sale"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay up to 30 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-50 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-70 lbs",
+     "price": "$395",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-70 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP/DHPP or FVRCP distemper vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4dx combo test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule and pay the deposit online; no phone booking stated.",
+   "hours": "Mon-Thu 7:30 am-5 pm",
+   "open_24h_confirmed": false,
+   "payment": "Deposit due at booking; non-refundable for no-shows or cancellations under 7 days",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mchumane.org/low-cost-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Animal Emergency Hospital of Bel Air",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Bel Air",
+   "phone": "410-420-7297",
+   "service_area": "Harford, Cecil and Baltimore counties",
+   "run_by": "private emergency hospital",
+   "website": "https://www.marylandpetemergency.com",
+   "about": "An emergency and critical care hospital in Bel Air whose own site says it is open 24/7 and treats the sickest patients first. It has an on-site lab, digital radiology, ultrasound, endoscopy, surgery and round-the-clock monitoring and hospitalization. The site includes pages on payment options such as credit cards, insurance and financing. It states that it serves Harford, Cecil and Baltimore counties and has served the area for well over 16 years.",
+   "services": [
+    "24-hour emergency and critical care",
+    "on-site laboratory and digital radiology",
+    "ultrasound and endoscopy",
+    "emergency surgery",
+    "hospitalization with round-the-clock monitoring"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in directly to the hospital in an emergency.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "Site lists a page on credit cards, insurance and financing options",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.marylandpetemergency.com"
    ],
    "checked": "December 2026"
   }
