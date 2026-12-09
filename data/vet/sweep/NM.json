@@ -1,0 +1,42 @@
+{
+ "state": "NM",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NM",
+   "name": "Animal Humane New Mexico Donor-Subsidized Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental"
+   ],
+   "city": "Albuquerque",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://animalhumanenm.org/",
+   "service_area": "Albuquerque and New Mexico",
+   "run_by": "nonprofit animal welfare organization (501(c)(3))",
+   "about": "Animal Humane New Mexico runs a donor-subsidized veterinary clinic that offers reduced-price preventive care and needs-based spay and neuter to qualified clients. It says clearly that this is not a free clinic: fees apply and payment is due at the time of service. The clinic is open Monday to Thursday. At the time it was checked, new general appointment requests were temporarily paused, while spay, neuter, dental and other surgical appointments were still being scheduled.",
+   "services": [
+    "needs-based spay and neuter",
+    "dental and other surgical procedures",
+    "preventive care for qualified clients",
+    "vaccine and microchip clinics"
+   ],
+   "eligibility": "Clients must meet specific needs-based criteria listed by the clinic. All pets must have a current rabies vaccine or receive one at the visit. Pets over 5 years old may need bloodwork before surgery.",
+   "prices": [],
+   "booking": "Request a spay/neuter appointment through the clinic's online form; general new appointment requests were temporarily unavailable in December 2026; email ClinicInfo@AnimalHumaneNM.org.",
+   "hours": "Mon-Thu",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalhumanenm.org/veterinary-clinic",
+    "https://animalhumanenm.org/spay-neuter"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
