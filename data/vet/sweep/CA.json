@@ -121,7 +121,13 @@
   "Oxnard": "2026-12-09",
   "Palmdale": "2026-12-09",
   "Pedley": "2026-12-09",
-  "Pleasant Hill": "2026-12-09"
+  "Pleasant Hill": "2026-12-09",
+  "Redwood City": "2026-12-09",
+  "Richmond": "2026-12-09",
+  "Salinas": "2026-12-09",
+  "San Bernardino": "2026-12-09",
+  "San Mateo": "2026-12-09",
+  "San Rafael": "2026-12-09"
  },
  "records": [
   {
@@ -2309,6 +2315,295 @@
    "src": [
     "https://www.hsvc.org/wecare"
    ],
+   "checked": "December 2026"
+  },
+  {
+   "name": "SPCA Monterey County Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Salinas",
+   "street": "1002 Monterey-Salinas Highway",
+   "zip": "93908",
+   "phone": "831-264-5400",
+   "website": "https://www.spcamc.org/for-pet-owners/veterinary-services/spay-neuter.html",
+   "service_area": "Monterey County residents",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA for Monterey County runs a veterinary clinic at its Salinas campus that has provided affordable spay and neuter surgery since 1976. It says it has sterilized more than 195,000 animals, including 8,258 last year, of which over 1,600 were free feral cat surgeries. Surgeries are by appointment only with drop-off between 7 and 8 am, and the full surgery fee is paid in advance to hold the slot. Pets must be at least 8 weeks old, over 2 pounds and under 7 years. Low-cost vaccines are given by appointment every weekday with no office fee, and free microchip and vaccine events are held in the community.",
+   "services": [
+    "dog and cat spay and neuter by appointment",
+    "free feral cat spay and neuter",
+    "vaccines by appointment every weekday",
+    "microchips",
+    "low-cost mobile spay and neuter clinics around the county"
+   ],
+   "eligibility": "Pets must be 8 weeks or older, over 2 pounds and under 7 years of age. Monterey County residents only for the mobile clinics and community events. Brachycephalic dogs and cats carry an additional $100 fee.",
+   "prices": [
+    {
+     "item": "vaccine (each), by appointment weekdays",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic breed surcharge, dogs and cats",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "aggressive handling fee for dogs, as needed",
+     "price": "$25-$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer at community clinic",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay and neuter, vaccines and microchips online; call 831-264-5400 with questions. Surgery slots are often booked out two months.",
+   "hours": "Vaccines: every weekday by appointment",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcamc.org/for-pet-owners/veterinary-services/spay-neuter.html",
+    "https://www.spcamc.org/for-pet-owners/veterinary-services/free-vaccination-clinics.html"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "SPCA Monterey County Mobile Spay and Neuter Clinic",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Salinas",
+   "street": "1002 Monterey-Salinas Highway",
+   "zip": "93908",
+   "phone": "831-264-5400",
+   "website": "https://www.spcamc.org/for-pet-owners/veterinary-services/mobile-spay-neuter.html",
+   "service_area": "Monterey County; recent stops in King City and Greenfield",
+   "run_by": "nonprofit SPCA",
+   "about": "SPCA Monterey County brings a low-cost mobile spay and neuter clinic to towns around the county, funded by donors, in addition to the surgeries it performs at its Salinas clinic five days a week. The price includes the surgery and a rabies vaccination. Appointments are required and the service is limited to Monterey County residents. Stops published for fall 2026 included the King City Recreation Center on October 22 and November 12 and the Greenfield Cultural Arts Center on November 4 and December 3.",
+   "services": [
+    "mobile spay and neuter surgery",
+    "rabies vaccination included with surgery"
+   ],
+   "eligibility": "Monterey County residents only. Pets 2 months to 6 years old and 2 to 30 lbs.",
+   "prices": [
+    {
+     "item": "dog or puppy spay/neuter with rabies vaccine",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or kitten spay/neuter with rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required; book online through the SPCA mobile clinic page.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcamc.org/for-pet-owners/veterinary-services/mobile-spay-neuter.html"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "SPCA Monterey County Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Salinas",
+   "street": "1002 Monterey-Salinas Highway",
+   "zip": "93908",
+   "phone": "831-373-2631",
+   "website": "https://www.spcamc.org/for-pet-owners/help-caring-for-your-pet/pet-food-bank.html",
+   "service_area": "Monterey County",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA Pet Food Bank gives away pet food free to people struggling to feed their animals, thanks to donor support. It operates as a drive-up on Saturdays at the SPCA campus across from Laguna Seca, where visitors pass the Adoption Center and are greeted. Each order is limited to one bag of food and no more than two families per car. Canned food and litter are offered only when donors supply them. Feral cat caretakers may receive one 15 to 20 pound bag of cat food. Visitors who still have food from earlier weeks are asked to skip.",
+   "services": [
+    "free dry pet food, one bag per order",
+    "canned food and litter when donated",
+    "food for feral cat caretakers, one 15-20 lb bag"
+   ],
+   "eligibility": "Intended for people in need; one bag per order, up to 2 families per car.",
+   "prices": [],
+   "booking": "Drive up; no appointment stated.",
+   "hours": "Saturdays 9:30 am-10:30 am",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcamc.org/for-pet-owners/help-caring-for-your-pet/pet-food-bank.html"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "Peninsula Humane Society and SPCA Low-Cost Vaccination and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "San Mateo",
+   "street": "12 Airport Blvd",
+   "zip": "",
+   "phone": "650-340-7022",
+   "website": "https://phs-spca.org/vaccination-clinics/",
+   "service_area": "San Mateo County and Peninsula",
+   "run_by": "nonprofit humane society",
+   "about": "Peninsula Humane Society and SPCA runs low-cost vaccination and microchip clinics at its Coyote Point shelter in San Mateo on the 1st and 3rd Saturday of each month from 9:00 to 10:50 am and on the 2nd Wednesday from 6:00 to 7:50 pm. The clinics are by appointment only for cats and dogs of all ages and offer rabies, FeLV, FVRCP and DHPP vaccines at a flat price per vaccine. Dog and cat licenses can be bought at the clinics. Animals can also be microchipped at the shelter during open hours. People who cannot get a slot can call to be waitlisted.",
+   "services": [
+    "rabies, FeLV, FVRCP and DHPP vaccines",
+    "microchipping",
+    "dog and cat licenses",
+    "waitlist for full clinic days"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "each vaccine (rabies, FeLV, FVRCP, DHPP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for appointments; if full, call 650-340-7022 ext. 332 to join a waitlist.",
+   "hours": "Clinics 1st and 3rd Saturday 9:00-10:50 am; 2nd Wednesday 6:00-7:50 pm. Shelter Mon-Fri 11 am-7 pm, weekends 11 am-6 pm",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://phs-spca.org/vaccination-clinics/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "Peninsula Humane Society and SPCA Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "San Mateo",
+   "street": "12 Airport Blvd",
+   "zip": "",
+   "phone": "650-340-7015",
+   "website": "https://phs-spca.org/spayneuter/",
+   "service_area": "San Mateo County residents first; others on the 16th onward",
+   "run_by": "nonprofit humane society",
+   "about": "The Peninsula Humane Society and SPCA operates a spay and neuter clinic booked online one month ahead. Appointments from the 1st to the 15th of each month go only to San Mateo County residents, and proof of residency is checked at check-in. A $25 non-refundable deposit is applied to the fee. Dogs and cats must be at least 4 months old and current on distemper or FVRCP and rabies vaccines, which can be given at check-in for an added cost. The clinic does not operate on brachycephalic dogs and cats, and rabbit surgery is limited to five Bay Area counties.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabbit spay and neuter for residents of five Bay Area counties",
+    "vaccines at check-in for an added cost"
+   ],
+   "eligibility": "Appointments on the 1st-15th of the month are for San Mateo County residents only. Dogs and cats at least 4 months; male rabbits 6 months, female rabbits 1 year. No brachycephalic breeds. Bloodwork required for dogs over 7.5 and cats over 9.5 years at added cost.",
+   "prices": [
+    {
+     "item": "deposit to book surgery (applied to fee)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; slots open one month ahead at midnight. Up to 2 appointments per day.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://phs-spca.org/spayneuter/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "Peninsula Humane Society and SPCA Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "San Mateo",
+   "street": "12 Airport Blvd",
+   "zip": "",
+   "phone": "650-340-7022",
+   "website": "https://phs-spca.org/foodbank/",
+   "service_area": "San Mateo County",
+   "run_by": "nonprofit humane society",
+   "about": "The Pet Food Bank at Peninsula Humane Society and SPCA helps low-income San Mateo County residents keep feeding their pets. Participants register in advance and self-certify low income or financial hardship, with no income or health verification required. Members must show address verification, attend in person, use the food only for their own companion animals and enroll no more than three pets. The food is supplemental, and brands vary with donations. The page says the food bank is currently at capacity and invites people to join a waitlist.",
+   "services": [
+    "free pet food for low-income households",
+    "waitlist when at capacity",
+    "donation drop-off of unopened pet food and litter"
+   ],
+   "eligibility": "San Mateo County residents experiencing financial hardship; register in advance; max three pets per household; address verification required.",
+   "prices": [],
+   "booking": "Join the waitlist online; food bank at capacity as of December 2026.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://phs-spca.org/foodbank/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
+   "checked": "December 2026"
+  },
+  {
+   "name": "San Bernardino County Animal Sterilization Assistance Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://animalcare.sbcounty.gov/animal-sterilization-assistance-program/",
+   "service_area": "Unincorporated San Bernardino County and the contract city of Big Bear Lake",
+   "run_by": "county animal care agency",
+   "about": "San Bernardino County Animal Care funds spay and neuter vouchers for residents of unincorporated parts of the county and Big Bear Lake through its Animal Sterilization Assistance Program. The Board of Supervisors set aside $180,000 each year. Through July 1, 2026 the vouchers covered $200 for dogs and $100 for cats. They go out first-come, first-served while funds last and are redeemed at pre-approved clinics across the desert, mountain and valley regions. Owned pets must live in the eligible service areas, with a limit of four pets per household, and community cats trapped in those areas also qualify.",
+   "services": [
+    "spay and neuter vouchers for owned pets",
+    "vouchers for community cats",
+    "redeemable at participating veterinary clinics"
+   ],
+   "eligibility": "Owned pets must live in eligible unincorporated service areas or Big Bear Lake (see county map); limit of 4 owned pets per household. Community cats must be trapped in an eligible area.",
+   "prices": [
+    {
+     "item": "voucher value for dogs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher value for cats",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a voucher online, then book with a participating clinic when the voucher arrives by mail.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.sbcounty.gov/animal-sterilization-assistance-program/"
+   ],
+   "state": "CA",
+   "open_24h_confirmed": false,
    "checked": "December 2026"
   }
  ]
