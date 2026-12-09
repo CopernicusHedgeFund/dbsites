@@ -7,7 +7,13 @@
   "Charleston": "2026-12-09",
   "Mount Pleasant": "2026-12-09",
   "Florence": "2026-12-09",
-  "Greer": "2026-12-09"
+  "Greer": "2026-12-09",
+  "Summerville": "2026-12-09",
+  "Goose Creek": "2026-12-09",
+  "Myrtle Beach": "2026-12-09",
+  "Rock Hill": "2026-12-09",
+  "Spartanburg": "2026-12-09",
+  "Taylors": "2026-12-09"
  },
  "records": [
   {
@@ -328,6 +334,43 @@
    "species": "",
    "src": [
     "https://bluepearlvet.com/hospital/mount-pleasant-sc/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Pet Helpers Adoption Center and Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Charleston",
+   "street": "1447 Folly Road",
+   "zip": "29412",
+   "phone": "(843) 302-0556",
+   "website": "https://www.pethelpers.org/",
+   "service_area": "Charleston and the Lowcountry",
+   "run_by": "nonprofit no-kill shelter",
+   "about": "Pet Helpers is a no-kill shelter on Folly Road in Charleston that also runs a small, shelter-based spay and neuter clinic using a high-volume, high-quality model, with the stated aim of making sterilization affordable for any family regardless of income or location. Vaccines, microchips and heartworm and flea preventives can be added at the time of surgery. Its free pet food bank gives households in hardship a once-monthly pickup of donated dog and cat food. Its vaccine clinic, TNR program and income-based SNAP assistance were listed as temporarily paused when the pages were read.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "vaccinations and microchips added at surgery",
+    "heartworm and flea preventives",
+    "free pet food bank with monthly pickup"
+   ],
+   "eligibility": "Food bank is for households in hardship; call the shelter at 843-795-1110 option 2 or visit during shelter hours. Spay/neuter clinic animals must be safely handled by staff; aggressive animals cannot be treated.",
+   "prices": [],
+   "booking": "Spay/neuter appointments are limited and required: email spay@pethelpers.org or call (843) 302-0556.",
+   "hours": "Shelter daily 12pm-5pm (temporary hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pethelpers.org/spay-neuter",
+    "https://www.pethelpers.org/food-bank/",
+    "https://www.pethelpers.org/contact/",
+    "https://www.pethelpers.org/clinic/"
    ],
    "checked": "December 2026"
   }
