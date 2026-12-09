@@ -7,7 +7,13 @@
   "Fort Wayne": "2026-12-09",
   "Evansville": "2026-12-09",
   "Fishers": "2026-12-09",
-  "Bloomington": "2026-12-09"
+  "Bloomington": "2026-12-09",
+  "Lafayette": "2026-12-09",
+  "Georgetown": "2026-12-09",
+  "Jeffersonville": "2026-12-09",
+  "Terre Haute": "2026-12-09",
+  "Greenwood": "2026-12-09",
+  "Kokomo": "2026-12-09"
  },
  "records": [
   {
@@ -398,6 +404,93 @@
    "species": "dogs and cats",
    "src": [
     "https://monroehumane.org/spay-neuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Kokomo Humane Society Pet Assistance Programs",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Kokomo",
+   "phone": "765-452-6224",
+   "website": "https://kokomohumane.org/extraservices/",
+   "service_area": "Howard County; Love Bus clinics travel to event sites",
+   "run_by": "nonprofit humane society",
+   "about": "Kokomo Humane Society serves Howard County and runs several pet assistance services. A pet food pantry helps owners who are temporarily unable to feed their animals, limited to one bag per household. Its Love Bus, a mobile adoption and wellness vehicle, offers free canine and feline vaccines, free flea medication, free digital ID tags and $10 microchips at events. The shelter also provides owner-requested euthanasia by appointment and cremation through a partner.",
+   "services": [
+    "pet food pantry (one bag per household)",
+    "Love Bus free DAPPV and HCP vaccines",
+    "Love Bus free flea medication and digital ID tags",
+    "microchips",
+    "owner-requested euthanasia by appointment",
+    "pet cremation through Trusted Journey"
+   ],
+   "eligibility": "Pantry for community pet owners temporarily unable to feed their animals. Digital ID tags are $5 out of county.",
+   "prices": [
+    {
+     "item": "microchip (Love Bus)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cremation",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: Tuesday to Friday 12 PM to 5 PM. Euthanasia by appointment at 765-452-6224. Love Bus events: fill out the event request form or call 765-452-6224 ext. 3.",
+   "hours": "Pet food pantry Tue-Fri 12 PM-5 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://kokomohumane.org/extraservices/",
+    "https://kokomohumane.org/love-bus/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Jeffersonville Animal Shelter Spay/Neuter Voucher",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jeffersonville",
+   "street": "201 Willinger Lane",
+   "phone": "(812) 282-0071",
+   "website": "https://cityofjeff.net/animals/",
+   "service_area": "Clark County residents",
+   "run_by": "city animal shelter",
+   "about": "The City of Jeffersonville's animal shelter gives spay and neuter assistance to Clark County residents. People apply in person at the shelter during business hours with current ID and receive a voucher that takes a fixed amount off surgery for a cat or dog. The voucher must be shown when the animal is dropped off at an approved vet. The shelter also serves other parts of Clark County through interlocal agreements.",
+   "services": [
+    "spay/neuter voucher for cats and dogs",
+    "animal shelter services for Clark County"
+   ],
+   "eligibility": "Clark County residents; bring current ID to apply.",
+   "prices": [
+    {
+     "item": "voucher value toward cat or dog spay/neuter",
+     "price": "up to $50 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit the shelter during normal hours with your current ID to apply; present the voucher at an approved vet at drop-off.",
+   "hours": "Mon, Tue, Thu, Fri 11am-5:30pm; Sat 11am-3pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cityofjeff.net/animals/"
    ],
    "checked": "December 2026"
   }
