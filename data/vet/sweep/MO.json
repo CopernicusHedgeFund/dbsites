@@ -1,7 +1,11 @@
 {
  "state": "MO",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Kansas City": "2026-12-09",
+  "Columbia": "2026-12-09",
+  "Saint Louis": "2026-12-09"
+ },
  "records": [
   {
    "state": "MO",
@@ -113,45 +117,102 @@
    "state": "MO",
    "name": "Pet Resource Center of Kansas City",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
     "dental",
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
     "pet_food",
-    "mobile_clinic"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Kansas City",
    "street": "1116 E. 59th Street",
    "zip": "64110",
    "phone": "816-353-0940",
    "website": "https://prckc.org/",
-   "service_area": "Kansas City, Missouri area; mobile clinics around the city",
-   "run_by": "nonprofit veterinary clinic",
-   "about": "The Pet Resource Center of Kansas City is a nonprofit that offers affordable spay and neuter surgery, vaccinations, prevention, microchipping, heartworm tests, dental exams, urgent care and a pet food pantry. Its spay/neuter program says ability to pay is not a restriction and that financial aid is discussed at the appointment. Spay/neuter and vaccine visits require appointments, while urgent care is walk-in only on Monday through Wednesday until daily capacity is reached. It also runs mobile vaccine clinics and drive-thru events, and advises owners to expect waits of an hour or longer.",
+   "service_area": "Kansas City metro; pet food pantry has no geographic restriction",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Pet Resource Center of Kansas City is a nonprofit clinic on E. 59th Street that has run for 23 years with the stated aim of keeping pets and people together. It offers spay and neuter surgery, a vaccination and wellness department, walk-in urgent care for minor problems, dental exams, microchips and a pet food pantry. Spay and neuter pricing is set in bundles, and owners who need financial aid can ask for it when they book. Drive-thru vaccination events at discounted bundle prices are held around the metro. The clinic accepts cash and credit or debit cards only.",
    "services": [
-    "affordable spay/neuter",
-    "vaccinations, flea/tick and heartworm prevention",
-    "microchipping and heartworm tests",
+    "spay and neuter for dogs and cats",
+    "vaccination bundles for dogs and cats",
+    "microchips",
+    "heartworm tests and flea, tick and heartworm prevention",
+    "walk-in urgent care (Monday to Wednesday)",
     "dental exams",
-    "walk-in urgent care for non-emergency illness",
-    "mobile vaccination clinics and drive-thrus",
+    "euthanasia (Monday to Wednesday)",
     "pet food pantry",
-    "online pharmacy"
+    "drive-thru vaccination clinics"
    ],
-   "eligibility": "Spay/neuter: pets 8 weeks or older and at least 2 lbs; pre-op bloodwork required for pets 7 to 10 years old, exam required over 10; pit bull-type dogs in Kansas City, MO city limits must be spayed or neutered. Pet food pantry requires an application and pets must be spayed/neutered with current rabies shot. Urgent care is not an emergency facility.",
-   "prices": [],
-   "booking": "Spay/neuter and vaccine visits by appointment (online booking); urgent care is walk-in Monday-Wednesday from 8am at 5829 Troost Ave, phone 816-353-0940 ext. 3. Financial aid for spay/neuter is discussed at the appointment.",
-   "hours": "Main clinic Tuesday-Friday 7:30am-5pm; spay/neuter drop-off Tuesday-Friday 7:10am-10am; vaccine clinic Tuesday-Friday 10am-12pm and 1pm-3:45pm; urgent care Monday-Wednesday from 8am until capacity",
+   "eligibility": "Spay/neuter: pets 8 weeks to 10 years old and at least 2 lbs; bloodwork required for pets 7 and older; feral cats must arrive in a live humane trap. Pet food pantry: application required; pets must be spayed or neutered with current rabies vaccine and records provided; no geographic restriction. Urgent care is not an emergency hospital and sees a limited number of patients per day.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, Bronze Bones Bundle (up to 90 lbs)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, Bronze Bones Bundle (90.1+ lbs)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter, Bronze Whiskers Bundle",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter reservation deposit (applied to cost)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru adult dog bundle (rabies, DA2PP+Lepto, Bordetella, microchip)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru adult cat bundle",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru puppy or kitten bundle",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "clinic Basic Dog Wellness Package (2-100 lbs)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "clinic Basic Cat Wellness Package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter and vaccinations are by online appointment; urgent care is walk-in only on Mondays to Wednesdays from 8am until daily capacity is reached (5829 Troost Ave.). Drive-thru vaccination events need no appointment. Pantry applications are emailed with pet records.",
+   "hours": "Main clinic Tue-Fri 7:30am-5pm; Monday dentals and urgent care only; spay/neuter drop-off Tue-Fri 7:10-10am; vaccination clinic Tue-Fri 10am-12pm and 1-3:45pm",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Cash and credit/debit cards only; Apple Pay and CareCredit are not accepted.",
    "species": "dogs and cats",
    "src": [
     "https://prckc.org/affordable-spay-neuter/",
     "https://prckc.org/pet-vaccinations/",
     "https://prckc.org/urgent-pet-care/",
     "https://prckc.org/pet-resources/pet-food-pantry/",
-    "https://prckc.org/contact/"
+    "https://prckc.org/contact/",
+    "https://prckc.org/",
+    "https://prckc.org/affordable-spay-neuter/spay-neuter-appointments/",
+    "https://prckc.org/pet-vaccinations/drive-thru-mobile-vaccinations/",
+    "https://prckc.org/pet-vaccinations/mobile-pet-vaccinations/"
    ],
    "checked": "December 2026"
   },
@@ -165,25 +226,268 @@
    "street": "4950 Connecticut Street",
    "zip": "63139",
    "phone": "314-596-2128",
-   "website": "https://www.bistatepetfoodpantry.org/",
-   "service_area": "St. Louis, Missouri and the Illinois side of the metro area (Bi-State)",
-   "run_by": "nonprofit pet food pantry",
+   "website": "https://bi-statepetfoodpantry.org/",
+   "service_area": "St. Louis area, Missouri and Illinois",
+   "run_by": "nonprofit",
    "about": "Bi-State Pet Food Pantry's mission is to keep animals and their guardians together during financially difficult times by providing emergency pet food. It reports helping more than 2,000 pets and distributing over 155,000 pounds of food in a year. Owners in financial difficulty apply for help; the group gives enough food for about one month per animal, up to 40 pounds per animal, no more than once a month, and food is first come, first served. Recipients must be the pet owner, age 18 or older, and present in person because there is no delivery.",
    "services": [
-    "emergency dog and cat food assistance",
-    "distribution events on posted dates",
-    "application for assistance"
+    "emergency pet food distribution",
+    "application for assistance",
+    "distribution events"
    ],
-   "eligibility": "Applicants must be the pet owner and at least 18 years old, one person per household, and have had the pet for 6 months. Food once per month, maximum 40 lbs per animal; no delivery; not available to breeders, feral feeding groups, rescue foster parents; pets must not be kept outside tethered or chained 24/7.",
+   "eligibility": "",
    "prices": [],
-   "booking": "Submit the application for assistance on the website and see the distribution information page for dates and times; contact 314-596-2128 or the email on the site.",
-   "hours": "See distribution dates and times",
+   "booking": "Fill out the Application for Assistance on the website and check the Distribution Information page for dates and times.",
+   "hours": "See posted distribution dates and times",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.bistatepetfoodpantry.org/",
+    "https://www.bistatepetfoodpantry.org/need-help/",
+    "https://bi-statepetfoodpantry.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Wayside Waifs",
+   "kinds": [
+    "vaccines",
+    "pet_food",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Kansas City",
+   "street": "3901 Martha Truman Road",
+   "zip": "64137",
+   "phone": "816-761-8151",
+   "website": "https://waysidewaifs.org/",
+   "service_area": "Kansas City metro",
+   "run_by": "nonprofit animal shelter",
+   "about": "Wayside Waifs is a Kansas City animal shelter that runs an affordable vaccination program for pet owners facing financial challenges. Clinics are held at the shelter and in neighborhoods that lack accessible care, all by appointment, and many take place outdoors with owners staying in their cars. Bundles cover core vaccines and dewormer, with microchips and flea, tick and heartworm prevention sold separately. The shelter also runs a pet food pantry with monthly resource events and mobile pantry delivery. The vaccination clinics do not provide follow-up or emergency care.",
+   "services": [
+    "adult dog and cat vaccination bundles",
+    "puppy and kitten bundles",
+    "individual vaccines",
+    "microchips",
+    "flea, tick and heartworm prevention",
+    "pet food pantry and mobile pantry delivery",
+    "community vaccination clinics"
+   ],
+   "eligibility": "Vaccination program is meant for owners who struggle to access care; up to three animals per appointment slot; puppy and kitten bundles for animals under 4 months. Pet food pantry requires an application and signed conduct waiver, allow 2-3 weeks for processing; pantry use is limited to once a month.",
+   "prices": [
+    {
+     "item": "adult dog bundle (rabies, DA2PP, Bordetella, dewormer)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult cat bundle (rabies, FVRCP, dewormer)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten bundle",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual vaccination (DA2PP, Bordetella, FVRCP or rabies)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "All vaccination clinics are appointment based; dates and sign-up are posted on the vaccination clinics page and fill quickly. Pet food pantry: submit the online application.",
+   "hours": "Shelter adoption hours Tue-Fri 11am-7pm, Sat-Sun 10am-5pm, closed Monday",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.bistatepetfoodpantry.org/",
-    "https://www.bistatepetfoodpantry.org/need-help/"
+    "https://waysidewaifs.org/Vaccination_Clinics/",
+    "https://waysidewaifs.org/vaccination-clinic-faq/",
+    "https://waysidewaifs.org/programs-services/outreach_program/pet_food_pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "The Spay Neuter Project (No Kill Columbia)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Columbia",
+   "street": "206 Austin Ave., Suite A",
+   "zip": "65203",
+   "phone": "(573) 397-6443",
+   "website": "https://spayneuterprojectmo.org/",
+   "service_area": "Columbia and mid-Missouri",
+   "run_by": "nonprofit",
+   "about": "The Spay Neuter Project is a high-volume, low-cost clinic in Columbia that reports more than 39,000 surgeries since 2015. It provides spay and neuter surgery, core vaccines, heartworm and feline leukemia testing and microchips, all by appointment. Dog surgery has a published base price with listed add-ons, and feral cats are handled through a flat package when trapped. Owners in financial hardship can apply to its Spay It Forward Fund. Check-in is early in the morning and late arrivals can be charged a fee or asked to reschedule.",
+   "services": [
+    "dog spay and neuter (3-80 lbs)",
+    "feral cat spay/neuter package",
+    "canine and feline vaccines",
+    "heartworm and FeLV/FIV testing",
+    "microchips",
+    "Spay It Forward Fund financial assistance"
+   ],
+   "eligibility": "Dogs 3-80 lbs; proof of rabies vaccine needed at or before surgery or one is given for $20; pre-surgery lab panel required for pets 5 years and older; feral cats must come in humane live traps.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, base (3-80 lbs)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (spay/neuter, rabies, pain injection, ear tip, tattoo)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4Dx heartworm/Lyme/Ehrlichia/Anaplasma test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery by appointment through the online scheduler; feral cats by phone message or email only; wellness appointments are requested by email.",
+   "hours": "Surgery check-in 7:30-8:00am; lobby open 8:30am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "See the clinic's payment policy page; financial hardship help through the Spay It Forward Fund.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuterprojectmo.org/",
+    "https://www.spayneuterprojectmo.org/spay-neuter",
+    "https://www.spayneuterprojectmo.org/wellness"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Central Missouri Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Columbia",
+   "street": "616 Big Bear Blvd.",
+   "zip": "65202",
+   "phone": "573 443 7387",
+   "website": "https://cmhspets.org/",
+   "service_area": "Boone County",
+   "run_by": "nonprofit humane society",
+   "about": "Central Missouri Humane Society in Columbia runs a limited low-cost clinic alongside its shelter. It offers spay and neuter for the public by appointment, core vaccines and microchips at the time of surgery, and a quarterly voucher program for Boone County residents who need financial help. It also operates a community cat program for feral and free-roaming cats and a pet food bank for Boone County households. The shelter says its clinic is not a replacement for a full-service veterinarian.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies, DHPP, Bordetella and FVRCP vaccines at surgery",
+    "microchips",
+    "spay/neuter voucher program",
+    "community cat trap-neuter-return",
+    "pet food bank"
+   ],
+   "eligibility": "Female dogs under 80 lbs and male dogs under 100 lbs. Vouchers: Boone County residents, one per household per year, 20 dog and 30 cat vouchers each quarter first come first served. Food bank: Boone County residents, pets must be spayed or neutered, bring ID.",
+   "prices": [
+    {
+     "item": "dog spay or neuter (includes e-collar)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine or microchip added at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointments for dog or cat surgery (new dates added monthly); voucher application online; call the shelter in the morning to check food availability.",
+   "hours": "Shelter Mon-Fri 12-6, Sat 12-5, Sun 12-3; food pickup 10am-1pm Tue and Thu and first Saturday of the month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cmhspets.org/veterinary-services/",
+    "https://cmhspets.org/pet-food-bank/",
+    "https://www.cmhspets.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Carol House Quick Fix Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "St. Louis",
+   "street": "1218 S. Jefferson Ave.",
+   "zip": "63104",
+   "phone": "314-771-7387",
+   "website": "https://stlspayneuter.org/",
+   "service_area": "St. Louis metro; second clinic in Rolla",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Carol House Quick Fix Pet Clinic is a not-for-profit spay and neuter clinic in south St. Louis that says it has performed over 160,000 surgeries since opening in 2012. It offers subsidized spay and neuter by appointment, plus wellness services such as vaccines, heartworm and flea prevention, microchips, nail trims and heartworm, FIV and feline leukemia testing on a walk-in or reserved-place basis. Feral cats are accepted in traps with arrangements made by phone or email. The clinic does not see sick or injured pets and asks about income-based programs.",
+   "services": [
+    "subsidized spay and neuter",
+    "feral cat spay/neuter",
+    "vaccinations",
+    "heartworm and flea prevention",
+    "microchips",
+    "nail trims",
+    "heartworm and FIV/FeLV testing"
+   ],
+   "eligibility": "The clinic says to ask about income-based programs. Cats must be in hard-sided carriers, one per carrier; ferals in size-appropriate traps. Sick or injured pets are not seen.",
+   "prices": [],
+   "booking": "Spay/neuter by appointment only: call 314-771-PETS (7387) or book online; wellness by place-holder reservation or walk-in on posted calendar days.",
+   "hours": "Mon 8:00am-5:00pm, Tue-Fri 7:30am-5:00pm, closed weekends",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit, Visa or MasterCard only; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://stlspayneuter.org/stl/",
+    "https://stlspayneuter.org/spay-neuter-services/",
+    "https://www.stlspayneuter.org/"
    ],
    "checked": "December 2026"
   }
