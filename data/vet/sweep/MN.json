@@ -1,0 +1,355 @@
+{
+ "state": "MN",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards and tap to pay accepted at check-in.",
+   "hours": "",
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 29.9 lbs and under",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 30 to 49.9 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 50 lbs and over",
+     "price": "$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register for surgery online on the MN SNAP site; check the clinic calendar for mobile clinic stops, or call (612) 720-8236.",
+   "species": "dogs and cats",
+   "service_area": "Minnesota; mobile surgery clinic travels to a pre-scheduled destination every day of the week",
+   "phone": "(612) 720-8236",
+   "street": "2822 N Washington Ave",
+   "zip": "55411",
+   "checked": "December 2026",
+   "name": "Minnesota Spay Neuter Assistance Program (MN SNAP)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Minneapolis",
+   "website": "https://mnsnap.org/",
+   "run_by": "nonprofit-style spay/neuter clinic (professional corporation) with a year-round mobile unit",
+   "about": "MN SNAP provides low-cost spay and neuter surgery for cats and dogs at a Minneapolis clinic and through a mobile surgery clinic that travels to a different pre-scheduled destination each day of the week. Patients get an exam before surgery, are anesthetized and operated on the same day, and go home that day. Rescues and shelters use it too. Core vaccines and microchips are sold only to surgery patients on the day of surgery. Payment is taken at check-in by cash, card or tap to pay.",
+   "services": [
+    "spay and neuter surgery for cats and dogs",
+    "rabies and core vaccines for surgery patients",
+    "microchips with registration",
+    "flea, tick and dewormer treatments",
+    "mobile surgery clinic"
+   ],
+   "src": [
+    "https://mnsnap.org/",
+    "https://mnsnap.org/pricing/",
+    "https://mnsnap.org/our-mobile-clinic/"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "Payment plan options available through Cherry.",
+   "hours": "Both clinics: Monday-Friday, 7:30 AM - 4:30 PM",
+   "eligibility": "Open to everyone; additional discounts are based on income.",
+   "prices": [],
+   "booking": "Request an exam or schedule a surgery online, or call 763-489-7729.",
+   "species": "cats and dogs",
+   "service_area": "Twin Cities metro; services open to everyone",
+   "phone": "763-489-7729",
+   "street": "845 Meadow Lane N",
+   "zip": "55422",
+   "checked": "December 2026",
+   "name": "Animal Humane Society Pet Clinics (Golden Valley and St. Paul)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Golden Valley",
+   "website": "https://www.animalhumanesociety.org/vetcenters",
+   "run_by": "nonprofit humane society",
+   "about": "Animal Humane Society runs two pet clinics, one in Golden Valley and one at 1159 University Avenue W in Saint Paul. They offer exams and preventative visits, spay and neuter surgery, dental cleanings and extractions, and some specialty surgeries for cats and dogs. Standard fees are described as affordable, with additional discounts based on income, and a payment plan option through Cherry is now available. Current clients can use an online pharmacy for prescribed medications.",
+   "services": [
+    "veterinary exams and preventative visits",
+    "spay and neuter surgery",
+    "dental cleanings and extractions",
+    "specialty surgeries such as eye removal and medically necessary amputations",
+    "online pharmacy for clients"
+   ],
+   "src": [
+    "https://www.animalhumanesociety.org/vetcenters",
+    "https://www.animalhumanesociety.org/veterinary-assistance"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "Cash or card.",
+   "hours": "3rd Sunday of each month, 8 AM - 12 PM",
+   "eligibility": "Limit of 2 animals per household per clinic; animals with medical concerns cannot be seen.",
+   "prices": [
+    {
+     "item": "physical exam (core vaccines free with exam)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointments; first come, first served. Check the clinic calendar on the site for dates.",
+   "species": "dogs and cats",
+   "service_area": "Minneapolis area; no residency rule stated",
+   "phone": "",
+   "street": "2501 Minnehaha Ave",
+   "zip": "55404",
+   "checked": "December 2026",
+   "name": "The Bond Between Low Cost Community Pet Clinics",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Minneapolis",
+   "website": "https://www.thebondbetween.org/community-engagement/community-pet-clinics",
+   "run_by": "nonprofit animal organization",
+   "about": "The Bond Between hosts a low-cost community pet clinic every month on the third Sunday from 8 AM to 12 PM at its Minneapolis food shelf location. It is first come, first served with no appointments, and people are told to expect a long wait. It covers vaccines, microchips and nail trims only, not medical concerns. Core vaccines (rabies and the cat or dog combo) are free with a physical exam, and free spay/neuter vouchers are available on request. Limit two animals per household.",
+   "services": [
+    "core vaccines",
+    "physical exams",
+    "microchips",
+    "nail trims",
+    "dewormer and ear cleaning kits",
+    "free spay/neuter vouchers on request"
+   ],
+   "src": [
+    "https://www.thebondbetween.org/community-engagement/community-pet-clinics"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "Monday 11am-2pm; Tuesday 5:30-7:45pm; Thursday 5:30-7:45pm; Saturday 9:30am-1:45pm",
+   "eligibility": "Residents within Minneapolis city limits; outside the city, one visit every six months. Intended as an emergency resource.",
+   "prices": [],
+   "booking": "",
+   "species": "",
+   "service_area": "Minneapolis residents; others may shop once every six months",
+   "phone": "",
+   "street": "2501 Minnehaha Ave",
+   "zip": "55404",
+   "checked": "December 2026",
+   "name": "The Bond Between Pet Food Shelf",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Minneapolis",
+   "website": "https://www.thebondbetween.org/pet-food-shelf",
+   "run_by": "nonprofit animal organization",
+   "about": "The Bond Between runs a pet food shelf at its Minneapolis location that supplies dog food, cat food and cat litter to families who cannot afford it. It reports distributing over 526,000 pounds in 2025 and feeding an average of 2,300 animals a month. The shelf is meant as an emergency supplement to other resources. It serves people who live inside Minneapolis city limits, while people outside the city may shop once every six months.",
+   "services": [
+    "dog food",
+    "cat food",
+    "cat litter"
+   ],
+   "src": [
+    "https://www.thebondbetween.org/pet-food-shelf"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "",
+   "eligibility": "Minnesota resident meeting income and household size requirements; animal must be yours and live with you; animals 6 months or older must be spayed or neutered with proof; no grants for breeders; no further grant if household already received $1,000 in grant funds.",
+   "prices": [
+    {
+     "item": "maximum grant (society pays 75% of charges)",
+     "price": "$1,000",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply through the online grant application; allow up to 5 business days for review. Inquiries are not processed after 4:30 p.m., on weekends or holidays.",
+   "species": "cats, dogs and other companion animals",
+   "service_area": "Minnesota residents",
+   "phone": "",
+   "street": "",
+   "zip": "",
+   "checked": "December 2026",
+   "name": "Minnesota Humane Society Veterinary Assistance Grant",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "",
+   "website": "https://mnhumane.org/vet-expense/",
+   "run_by": "independent nonprofit (Minnesota Humane Society)",
+   "about": "The Minnesota Humane Society gives grants to qualified Minnesota residents for veterinary treatment of an injury or illness in a cat, dog or other companion animal. Grants are not given for preventive care such as spay/neuter or vaccinations. The animal must live with the applicant, and the household must meet income and household size requirements. Recipients pay 25 percent of charges and the society pays 75 percent up to $1,000. Grants stay active for six months, and it is not an emergency program.",
+   "services": [
+    "veterinary treatment grants for injury or illness",
+    "list of lower-cost clinics for applicants"
+   ],
+   "src": [
+    "https://mnhumane.org/vet-expense/"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans listed on the site.",
+   "hours": "Daily 8am - 5:30pm (as shown on home page)",
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book appointments online; urgent care is walk-in and surgery is not bookable online. Phone 952-938-1237.",
+   "species": "",
+   "service_area": "Twin Cities metro (Eden Prairie)",
+   "phone": "952-938-1237",
+   "street": "10100 Viking Drive Suite 150",
+   "zip": "55344",
+   "checked": "December 2026",
+   "name": "Mission Animal Hospital",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Eden Prairie",
+   "website": "https://www.missionah.org/",
+   "run_by": "501(c)(3) nonprofit veterinary hospital",
+   "about": "Mission Animal Hospital is a nonprofit veterinary hospital in Eden Prairie whose stated mission is to make high-quality veterinary care accessible to families regardless of financial circumstances. Starting January 15, 2026, it uses a three-tier, donor-subsidized pricing model for families with different financial needs. The site lists appointments with online booking, walk-in urgent care, general and specialty surgery, payment plans, financial resources for pet owners and an online pharmacy. Online booking is not available for urgent care or surgery.",
+   "services": [
+    "appointments with online booking",
+    "walk-in urgent care",
+    "general surgery",
+    "specialty surgery",
+    "online pharmacy",
+    "financial resources for pet owners"
+   ],
+   "src": [
+    "https://www.missionah.org/",
+    "https://vetouch.umn.edu/other-services"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "",
+   "eligibility": "Owned pets only, not animals in other rescues' care; pets must be handleable.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine approval exam",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "whole pet package, cat",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "whole pet package, dog",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Registration opens online ahead of each clinic; $10 per-pet booking fee. Follow the organization's announcements for dates.",
+   "species": "cats and dogs",
+   "service_area": "Twin Cities",
+   "phone": "",
+   "street": "2900 Rice Street #250",
+   "zip": "55113",
+   "checked": "December 2026",
+   "name": "Bitty Kitty Brigade Low-Cost Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Little Canada",
+   "website": "https://bittykittybrigade.org/clinic/",
+   "run_by": "nonprofit cat rescue",
+   "about": "Bitty Kitty Brigade holds a one-day community clinic roughly every two to three months at its Little Canada headquarters, offering discounted vaccines, FIV/FeLV/heartworm tests, microchips and nail trims for owned cats and dogs. The services are available only during the pre-scheduled clinic, and each pet needs a vaccine approval exam. Appointments require a $10 per-pet booking fee. It cannot address other medical concerns and does not serve animals in the care of other rescues.",
+   "services": [
+    "cat and dog vaccines",
+    "FIV/FeLV/HW test",
+    "microchips",
+    "nail trims",
+    "whole pet package"
+   ],
+   "src": [
+    "https://bittykittybrigade.org/clinic/"
+   ]
+  },
+  {
+   "state": "MN",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "",
+   "eligibility": "Pet owners who are seniors or have disabilities (as described on the site).",
+   "prices": [],
+   "booking": "",
+   "species": "",
+   "service_area": "Minnesota",
+   "phone": "",
+   "street": "",
+   "zip": "",
+   "checked": "December 2026",
+   "name": "Animal Care Foundation of Minnesota",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "",
+   "website": "http://animalcarefoundation.org/",
+   "run_by": "nonprofit foundation",
+   "about": "The Animal Care Foundation of Minnesota helps seniors and people with disabilities keep their pets by bridging veterinary costs. It partners with veterinary clinics that contribute pro bono care and steps in with financial aid for treatment, wellness checks, vaccines and blood work. Its site describes help for older adults and people with disabilities living on limited incomes. Specific grant amounts and application rules were not shown on the page read.",
+   "services": [
+    "financial aid for veterinary care for seniors and people with disabilities",
+    "partner clinics donating pro bono care"
+   ],
+   "src": [
+    "http://animalcarefoundation.org/"
+   ]
+  }
+ ]
+}
