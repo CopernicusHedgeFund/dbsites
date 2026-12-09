@@ -67,7 +67,13 @@
   "North Port": "2026-12-09",
   "Odessa": "2026-12-09",
   "Orange Park": "2026-12-09",
-  "Palm Harbor": "2026-12-09"
+  "Palm Harbor": "2026-12-09",
+  "Pinellas Park": "2026-12-09",
+  "Plant City": "2026-12-09",
+  "Pompano Beach": "2026-12-09",
+  "Port Charlotte": "2026-12-09",
+  "Port Saint Lucie": "2026-12-09",
+  "Punta Gorda": "2026-12-09"
  },
  "records": [
   {
@@ -1311,6 +1317,123 @@
     "https://www.arcsrq.org/spay-neuter",
     "https://www.arcsrq.org/wellness-clinic",
     "https://www.arcsrq.org/whats-happening/december-wellness-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Southwest Florida Spay Neuter Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Port Charlotte",
+   "street": "941 Tamiami Trail, Suite D",
+   "zip": "33953",
+   "phone": "941-889-6777",
+   "website": "https://swflspay.org/",
+   "service_area": "Southwest Florida; Port Charlotte clinic plus a mobile clinic; no zip code or income requirement",
+   "run_by": "nonprofit 501(c)(3) clinic",
+   "about": "Southwest Florida Spay Neuter Services is a nonprofit high-volume spay and neuter clinic in Port Charlotte that opened in July 2024 and says it has done over 17,000 surgeries. It serves dogs, cats and rabbits, along with rescues and feral cat groups, and also runs a mobile clinic. The clinic says there is no zip code or income qualification, though extra grant money may be available for some areas or types of pets. It does not see weekday wellness visits; vaccines and tests are given at surgery or at quarterly vaccine clinics.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "vaccines at the time of surgery",
+    "heartworm and FeLV/FIV testing",
+    "microchipping",
+    "pre-anesthetic bloodwork",
+    "mobile clinic",
+    "feral cat program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online for the Port Charlotte clinic or the mobile clinic from the home page; phone 941-889-6777 or info@swflspay.org. Wellness visits are not offered on weekdays; vaccines are given at surgery or at quarterly vaccine clinics.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://swflspay.org/",
+    "https://www.awlshelter.org/low-cost-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pet Population Control (PPC)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pompano Beach",
+   "street": "",
+   "zip": "",
+   "phone": "1-305-902-8556",
+   "website": "http://www.petpopulationcontrol.com/surgery.html",
+   "service_area": "Broward County area",
+   "run_by": "spay/neuter clinic",
+   "about": "Pet Population Control is a spay and neuter clinic that sells vaccines, microchips and tests only as add-ons to a surgery; it does not offer them as stand-alone visits. Indoor cats are booked online, while outdoor and feral cats are taken without appointment between 8:30 and 9 am on a first-come basis, up to three cats per person per surgery day. Its price list was updated on November 1, 2026. Voucher programs and surgeries for dogs over 25 lbs were marked not available at that time.",
+   "services": [
+    "cat spay and neuter",
+    "feral cat spay/neuter with ear notch and rabies vaccine",
+    "add-on rabies, FVRCP and FIV/FeLV services",
+    "microchipping",
+    "spay and neuter for small dogs under 20 lbs"
+   ],
+   "eligibility": "Outdoor cats must come in a hard carrier no taller than 12 inches or a humane trap; the clinic is not accepting vouchers.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter, ear notch, rabies, pain meds and ivermectin injection",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$31.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$42.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP booster",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$31.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Inside cats: book online from the surgery page. Outdoor cats: no appointment, drop off 8:30-9 am. Dogs: email petspopulationcontrol@gmail.com or text 305-902-8556 with weight, age and preferred day; a $100 prepaid deposit is required.",
+   "hours": "Outdoor cat drop-off 8:30-9:00 am on surgery days",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and small dogs",
+   "src": [
+    "http://www.petpopulationcontrol.com/surgery.html"
    ],
    "checked": "December 2026"
   }
