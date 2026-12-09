@@ -71,20 +71,82 @@
    "website": "https://www.normanok.gov/residents-visitors/animal-welfare/spay-and-neuter-assistance-program",
    "service_area": "Norman city limits",
    "run_by": "city animal welfare",
-   "about": "The City of Norman sets aside limited funds to pay for spay and neuter surgery for Norman residents who meet low-income guidelines. Applicants must live inside the Norman city limits and satisfy every qualification listed on the application form. People can fill out the application online, print it, or ask the city to mail one. Because the money is limited, funding is not guaranteed. Questions can be answered by phone or text at the program number.",
+   "about": "The City of Norman sets aside limited funds for spay and neuter surgeries for residents who meet low-income guidelines. Applications can be filed online, printed, or mailed on request. Norman residents who want help should review the application first, since it lists all of the qualification rules. The program covers the cost only for people who qualify, and because the money is limited, applying does not guarantee funding. Questions can be sent by call or text to the number listed on the city's animal welfare page for Norman.",
    "services": [
-    "subsidized spay and neuter surgery",
-    "online or mailed application"
+    "funded spay and neuter for qualifying residents",
+    "online, printable or mailed application"
    ],
-   "eligibility": "Must live within Norman city limits and meet the low-income guidelines on the application.",
+   "eligibility": "Must live within Norman city limits and meet the income guidelines in the application. Funds are limited.",
    "prices": [],
-   "booking": "Apply online, print the application, or request one by mail; call or text 405-854-7330.",
+   "booking": "Apply online, print an application, or request one by mail. Call or text 405-854-7330.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "",
    "src": [
     "https://www.normanok.gov/residents-visitors/animal-welfare/spay-and-neuter-assistance-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma City Animal Welfare Free Spay and Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Oklahoma City",
+   "phone": "(405) 313-1469",
+   "website": "https://www.okc.gov/AnimalWelfare",
+   "service_area": "Oklahoma City residents",
+   "run_by": "city animal welfare department",
+   "about": "The City of Oklahoma City's animal welfare department offers spay and neuter surgery at no charge to people who live in Oklahoma City. Residents book by phone. The city also publishes flyers for dog and cat surgery and a list of other metro organizations that offer free or low-cost sterilization. The program is run by a municipal department, not a private clinic, and it is aimed at keeping pet numbers down in the city. The page also explains that sterilization lowers cancer risks and reduces roaming, marking and fighting, and it notes that every adoptable pet at the city shelter is already fixed before going home.",
+   "services": [
+    "free spay and neuter surgery for dogs and cats",
+    "spay and neuter flyers and a list of other metro low-cost providers"
+   ],
+   "eligibility": "Oklahoma City residents.",
+   "prices": [
+    {
+     "item": "spay or neuter surgery",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (405) 313-1469 to make an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.okc.gov/Services/Animal-Welfare/Spaying-and-Neutering"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma City Animal Welfare Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Oklahoma City",
+   "phone": "405-297-3100",
+   "website": "https://www.okc.gov/AnimalWelfare",
+   "service_area": "City of Oklahoma City residents",
+   "run_by": "city animal welfare department",
+   "about": "The city animal shelter runs a Pet Food Bank for Oklahoma City residents in financial crisis who cannot afford pet food. Applicants fill out an online application, then visit the shelter so staff can confirm eligibility and hand out supplies if approved. Stock depends on community donations, and items go out as they become available. The program is run by a municipal animal welfare department and is supported entirely by community donations rather than city tax money, so the amount on hand changes. Residents outside the city limits are not described as eligible, and the page asks anyone with large donations of over 600 pounds to call ahead to arrange a drop-off or pickup.",
+   "services": [
+    "pet food and supplies for residents in financial crisis",
+    "online application for pet supplies"
+   ],
+   "eligibility": "City of Oklahoma City residents in financial crisis who can't afford pet food; eligibility confirmed in person at the shelter after applying.",
+   "prices": [],
+   "booking": "Complete the online application, then visit the shelter to be approved and receive supplies. Donations accepted at the shelter Tuesday through Friday from noon to 5 p.m.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources/Free-and-Low-Cost-Pet-Food-and-Supplies"
    ],
    "checked": "December 2026"
   }
