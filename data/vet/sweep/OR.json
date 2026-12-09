@@ -13,7 +13,13 @@
   "Clackamas": "2026-12-09",
   "Lake Oswego": "2026-12-09",
   "Tigard": "2026-12-09",
-  "Springfield": "2026-12-09"
+  "Springfield": "2026-12-09",
+  "Ashland": "2026-12-09",
+  "Central Point": "2026-12-09",
+  "Redmond": "2026-12-09",
+  "Albany": "2026-12-09",
+  "Grants Pass": "2026-12-09",
+  "Happy Valley": "2026-12-09"
  },
  "records": [
   {
@@ -656,6 +662,133 @@
    "src": [
     "https://www.heartlandhumane.org/pawsitive-care-clinic",
     "https://www.heartlandhumane.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "SafeHaven Humane Society Low-Cost Clinics and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Tangent",
+   "street": "32220 Old Hwy 34",
+   "zip": "97389",
+   "phone": "541-928-2789",
+   "website": "https://safehavenhumane.org/resources-to-help-you-keep-your-pet/",
+   "service_area": "Linn County and the Albany area; no residency rule stated",
+   "run_by": "nonprofit humane society",
+   "about": "SafeHaven Humane Society, between Albany and Tangent, offers low-cost spay and neuter surgery for community pets when space allows, a monthly low-cost wellness clinic on the first Friday of each month, and a pet food pantry on the second and fourth Wednesday mornings. It also partners with Meals on Wheels to supply pet food to seniors and runs a Pets Are Family Fund grant that can help with spay/neuter and necessary veterinary care. Veterinary services are by appointment only.",
+   "services": [
+    "cat and dog spay and neuter",
+    "monthly wellness clinic (vaccines, deworming, flea control, microchip)",
+    "pet food pantry (cat and dog food)",
+    "Meals on Wheels pet food program",
+    "Pets Are Family Fund grants"
+   ],
+   "eligibility": "Spay/neuter pets must be at least 2 months old, 2 lbs or more, and pass a pre-surgical exam. Wellness clinic pets must be handleable; no feral cats; appointments required. Food pantry needs no appointment.",
+   "prices": [
+    {
+     "item": "cat neuter or spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 75 lbs neuter",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 75 lbs spay",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 75 lbs neuter",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 75 lbs spay",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "each vaccine at wellness clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming at wellness clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at wellness clinic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and wellness clinic visits online through the SafeHaven site. Surgery drop-off is 7:30-8:00am with pick-up mostly 1-3pm; give 48 hours' notice to cancel. The food pantry is walk-up in the back parking lot.",
+   "hours": "Pet food pantry 2nd and 4th Wednesday 9-11am; wellness clinic first Friday monthly; adoption hours daily 12-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Discover and Mastercard; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://safehavenhumane.org/resources-to-help-you-keep-your-pet/",
+    "https://safehavenhumane.org/spay-neuter-services/",
+    "https://safehavenhumane.org/services/pet-wellness-clinic/",
+    "https://safehavenhumane.org/hours-and-locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Rogue Valley Humane Society Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Grants Pass",
+   "street": "429 NW Scenic Dr",
+   "zip": "97526",
+   "phone": "541-479-5154",
+   "website": "https://roguevalleyhumanesociety.org/spay-neuter-clinic/",
+   "service_area": "Rogue Valley and Josephine County area; open to the public since mid-2024",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Rogue Valley Humane Society opened its in-house spay and neuter clinic in 2018 and began serving the public in mid-2024. The donation-funded clinic offers high-volume, low-cost surgery with exam, anesthesia with pain management, a tattoo for owned pets, pain medication to take home and a nail trim. Products and services are available only with a surgery. It accepts spay/neuter vouchers, limited to one voucher per pet per visit, and points owners to financial assistance contacts on its site.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral cat surgery with ear tip",
+    "nail trim",
+    "accepts spay/neuter vouchers"
+   ],
+   "eligibility": "Mandatory tattoo for owned pets and ear tip for feral cats. One voucher per pet per visit.",
+   "prices": [
+    {
+     "item": "non-refundable deposit to secure a cat appointment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit to secure a dog appointment",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit an appointment request with a signed consent form and the non-refundable deposit; staff contact you, and if you hear nothing within 5 days check spam.",
+   "hours": "Adoption center Mon-Sat 12-4pm; clinic days by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Deposit is credited to the owner's account.",
+   "species": "dogs and cats",
+   "src": [
+    "https://roguevalleyhumanesociety.org/spay-neuter-clinic/",
+    "https://roguevalleyhumanesociety.org/contact-us/"
    ],
    "checked": "December 2026"
   }
