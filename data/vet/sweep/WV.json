@@ -1,0 +1,187 @@
+{
+ "state": "WV",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "WV",
+   "name": "West Virginia Spay and Neuter Assistance Program (WVSNP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "service_area": "Statewide, West Virginia",
+   "run_by": "West Virginia Department of Agriculture (state program)",
+   "website": "https://agriculture.wv.gov/divisions/animal-health/west-virginia-spay-and-neuter-assistance-program/",
+   "about": "The West Virginia Spay Neuter Assistance Program is a state program created by law and run by the West Virginia Department of Agriculture. It does not serve pet owners directly. Instead it pays reimbursement grants to county and city governments and 501(c)(3) groups, and those local grantees work with owners to cover spay or neuter surgery plus an accompanying rabies vaccine, sometimes through vouchers. The money comes from registration fees paid by pet food companies selling in the state, not from taxes. The department says the program has funded the sterilization of over 98,180 dogs and cats from 2018 through 2025.",
+   "services": [
+    "grants to local groups that fund dog and cat spay and neuter",
+    "rabies vaccine paired with the surgery",
+    "vouchers issued by local grantees"
+   ],
+   "eligibility": "Owners cannot apply to the state. They must contact an agency on the program's current grantee list, which sets its own rules.",
+   "prices": [],
+   "booking": "Pick a participating agency from the department's grantee list and call it to arrange the procedure. General program questions go to spayneuter@wvda.us.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://agriculture.wv.gov/divisions/animal-health/west-virginia-spay-and-neuter-assistance-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "Help For Animals Low Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Barboursville",
+   "street": "1 Humane Way",
+   "zip": "25504",
+   "phone": "(304) 736-8555",
+   "service_area": "Tri-state area of West Virginia, Ohio and Kentucky",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "http://www.helpforanimals.net/",
+   "about": "Help For Animals is a nonprofit, high-volume, low-cost spay and neuter clinic in Barboursville that says it has done at least 180,000 surgeries since opening in 1974. It serves West Virginia, Ohio and Kentucky pet owners. Beyond surgery it offers wellness visits, vaccinations, parasite control, dental care, soft tissue surgery, laser therapy and radiology at prices it describes as lower than nearby clinics. It also runs a monthly shot clinic with the office visit waived, and works with trap-neuter-return groups for feral cats. It is not an emergency clinic and takes no walk-in emergencies.",
+   "services": [
+    "spay and neuter for dogs, cats, rabbits and pot-belly or teacup pigs",
+    "wellness exams and vaccinations",
+    "monthly shot clinic with office visit waived",
+    "dental care",
+    "parasite control",
+    "trap-neuter-return program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Request an appointment through the website or call. Call before coming in for any urgent problem; walk-in emergencies are not taken. A current price list is posted on the site as a PDF.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa or Mastercard, due at the time of service; written estimates available on request.",
+   "species": "dogs, cats, rabbits, pot-belly and teacup pigs",
+   "src": [
+    "http://www.helpforanimals.net/",
+    "https://www.helpforanimals.net/services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "The Fix'Em Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Charleston",
+   "street": "102 Dee Drive",
+   "zip": "25311",
+   "phone": "866-349-3698",
+   "service_area": "Open to everyone regardless of income or residency",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "http://FixEmClinic.org/",
+   "about": "The Fix'Em Clinic in Charleston is a nonprofit, Humane Alliance and ASPCA approved clinic whose main job is affordable spay and neuter surgery. It states it is open to everyone regardless of income or where the owner lives. During surgery visits, and during daily walk-in wellness hours, it can also provide routine preventive services such as flea, tick and heartworm products. A separate Feral Fix program offers trap-neuter-return surgery for community cats, advertised from as low as $20 while grant funding lasts. Appointments for surgery are booked online.",
+   "services": [
+    "low-cost spay and neuter",
+    "daily walk-in wellness hours",
+    "flea, tick and heartworm prevention",
+    "Feral Fix community cat surgery"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "feral and stray community cat spay or neuter (Feral Fix, while grant funding lasts)",
+     "price": "as low as $20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a spay or neuter appointment online through the clinic website; walk-in wellness is offered daily.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and credit cards accepted, with a $2 transaction fee on cards and a $4 medical waste fee added to prices. CareCredit and personal checks are not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "http://FixEmClinic.org/",
+    "https://www.fixemclinic.org/pricingandservices"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "Spay Today (National Humane Education Society)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Charles Town",
+   "street": "3731 Berryville Pike, Suite 100",
+   "zip": "25414",
+   "phone": "(304) 728-8330",
+   "service_area": "Participating veterinary clinics in West Virginia, Maryland and Virginia",
+   "run_by": "program of the National Humane Education Society, a nonprofit",
+   "website": "https://spay-today.org/",
+   "about": "Spay Today is a reduced-cost spay and neuter program that has partnered with veterinarians in West Virginia, Maryland and Virginia since 1994. Pet owners call the office, learn which participating clinics are nearby and what each charges, and the staff books the surgery. The owner then pays the vet's reduced fee plus a small administrative fee per appointment. There is no income requirement and no residency requirement. It covers dogs, cats, rabbits, guinea pigs, rats and ferrets, and also feral and community cats, and it lends humane traps for trap-neuter-return.",
+   "services": [
+    "reduced-cost spay and neuter through partner veterinarians",
+    "appointment scheduling by phone",
+    "humane trap rental for community cats"
+   ],
+   "eligibility": "None. Open to everyone regardless of income or where they live.",
+   "prices": [
+    {
+     "item": "administrative fee per appointment, cash, check or money order",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply by phone, Tuesday to Friday, 10 a.m. to 4 p.m. There is no online application; walk-ins at the office are not seen without an appointment.",
+   "hours": "Tue-Fri 10am-4pm; closed Sat-Mon",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check or money order with a $5.00 administrative fee; cards add a 3% processing fee. Vet fee is paid to the clinic.",
+   "species": "dogs, cats, rabbits, guinea pigs, rats, ferrets",
+   "src": [
+    "https://spay-today.org/",
+    "https://www.nhes.org/spay-today/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "Kanawha-Charleston Humane Association (Fix Charleston and pet food bank)",
+   "kinds": [
+    "spay_neuter",
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "Charleston",
+   "street": "",
+   "zip": "",
+   "phone": "(304) 342-5660",
+   "service_area": "Kanawha County and the surrounding region",
+   "run_by": "nonprofit humane association",
+   "website": "https://www.adoptcharleston.com/",
+   "about": "Kanawha-Charleston Humane Association is the nonprofit shelter and animal services group for Charleston and Kanawha County. Besides adoption and animal control duties, it says it provides spay and neuter, affordable veterinary services and a pet food bank for pet owners. Its public spay and neuter clinic is called Fix Charleston, reachable at (304) 342-5660, and it also helps with affordable surgery for feral and free-roaming cats under its trap-neuter-return policy. Its 2025 statistics list 2,252 spay and neuter surgeries.",
+   "services": [
+    "public spay and neuter clinic (Fix Charleston)",
+    "affordable veterinary services",
+    "pet food bank",
+    "feral cat trap-neuter-return surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call Fix Charleston at (304) 342-5660 to ask about spay and neuter appointments, including for feral cats.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.adoptcharleston.com/",
+    "https://www.adoptcharleston.com/animal-services"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
