@@ -1,0 +1,70 @@
+{
+ "state": "CA",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "CA",
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Grants are for municipalities and nonprofit organizations in California, not individual pet owners; owners should look for the funded local programs.",
+   "checked": "December 2026",
+   "name": "California Pet Lover's Spay and Neuter Grant Program (CDFA)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "website": "https://www.cdfa.ca.gov/SpayNeuter/",
+   "service_area": "statewide California (grants go to municipalities and nonprofits)",
+   "run_by": "California Department of Food and Agriculture",
+   "about": "The Pet Lover's Spay and Neuter Grant Program is run by the California Department of Food and Agriculture to reduce pet overpopulation. It is funded by the fees from purchasing, renewing and converting Pet Lover's license plates at the DMV, plus voluntary contributions on the state tax return under code 431. Revenue is awarded each year as grants to eligible municipalities and nonprofit organizations that provide spay and neuter services. The 2027 request for grant proposals is due January 11, 2027, and a technical review committee evaluates proposals.",
+   "services": [
+    "annual grants to municipalities and nonprofits for spay/neuter services",
+    "funded by Pet Lover's license plate fees and tax-return donations (code 431)"
+   ],
+   "booking": "Organizations apply during the annual proposal window listed on the CDFA SpayNeuter page.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cdfa.ca.gov/SpayNeuter/"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Covelo",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "prices": [],
+   "hours": "Three times a year, usually spring, summer and fall",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "name": "Covelo Clinic (UC Davis School of Veterinary Medicine)",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "website": "https://aggielife.ucdavis.edu/coveloclinic/home/",
+   "service_area": "Covelo, California",
+   "run_by": "UC Davis School of Veterinary Medicine students with faculty mentors",
+   "about": "The Covelo Clinic is a student-run program of the UC Davis School of Veterinary Medicine that offers free veterinary services to a remote and underserved community in Covelo, California. It takes place three times a year, usually in spring, summer and fall, and is open to dogs and cats only. Veterinary students supervised by faculty mentors provide wellness exams, vaccines and sterilization procedures to pets in need.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "sterilization (spay and neuter) procedures"
+   ],
+   "booking": "See the clinic website for the schedule of the upcoming clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://aggielife.ucdavis.edu/coveloclinic/home/"
+   ]
+  }
+ ]
+}
