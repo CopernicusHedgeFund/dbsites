@@ -4,7 +4,8 @@
  "cities": {
   "Cincinnati": "2026-12-09",
   "Columbus": "2026-12-09",
-  "Cleveland": "2026-12-09"
+  "Cleveland": "2026-12-09",
+  "Toledo": "2026-12-09"
  },
  "records": [
   {
@@ -319,6 +320,99 @@
    "src": [
     "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
     "https://clevelandapl.org/community-pet-clinic/veterinary-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Ohio Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Toledo",
+   "street": "3948 West Alexis Road",
+   "zip": "43623",
+   "phone": "(419) 266-5607",
+   "website": "https://humaneohio.org/",
+   "service_area": "Anyone in the Ohio and Michigan area; transport runs within a 60 mile radius",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Humane Ohio is a Toledo nonprofit that focuses only on low-cost spay and neuter for dogs and cats, performed by licensed veterinarians with technician care and pain medication for every patient. Surgery is by appointment Monday to Friday. Kittens can be fixed from eight weeks and two pounds, puppies from eight weeks. Low-cost vaccines are offered only at the time of surgery. A transport truck carries pets between the clinic and partner humane societies in outlying counties, and the group also supports community cats with trap rentals and TNR training.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccines at the time of surgery only",
+    "spay/neuter transport from partner shelters within 60 miles",
+    "community cat TNR support and live trap rental"
+   ],
+   "eligibility": "Open to owned pets from Ohio and Michigan; current rabies vaccine proof required (a tag alone is not accepted); Oriental, Savannah, Egyptian Mau and Sphynx cats must use a full-service clinic.",
+   "prices": [
+    {
+     "item": "rabies vaccine given at surgery if no proof",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP dog vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment only, Monday-Friday; schedule through the website or phone; transport pickups booked with the partner humane societies.",
+   "hours": "Mon-Fri 7:30 am-5:30 pm (lobby closed 12-1 pm daily)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humaneohio.org/",
+    "https://humaneohio.org/services-prices/",
+    "https://humaneohio.org/spay-neuter-faq/",
+    "https://humaneohio.org/spay-neuter-transport-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Greater Dayton Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Dayton",
+   "street": "1661 Nicholas Road",
+   "zip": "45417",
+   "phone": "(937) 965-4400",
+   "website": "https://hsdayton.org/veterinary-care/spay-and-neuter",
+   "service_area": "Dayton and the Miami Valley region",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Greater Dayton operates a high-volume spay and neuter clinic that provides low-cost surgeries for owned cats and dogs at fixed prices. It reported 9,329 animals sterilized in 2025. A Community Cat Initiative offers free or low-cost surgery for stray and feral cats, trap rentals and training. Its separate veterinary hospital provides financial assistance and accepts CareCredit and Varidi, plus cards and cash but not checks.",
+   "services": [
+    "low-cost spay and neuter for owned dogs and cats",
+    "free or low-cost trap-neuter-return for community cats",
+    "trap rentals and TNR training",
+    "veterinary hospital with financial assistance and microchipping"
+   ],
+   "eligibility": "Serves pet owners across the region regardless of zip code or financial situation; dogs and cats only.",
+   "prices": [],
+   "booking": "Call (937) 965-4400 or use the online form; surgery check-in 8:00-9:00 a.m., pick-up 4:00-5:00 p.m.; community cat appointments through the Community Cat Coordinator.",
+   "hours": "Mon-Fri 8:00 a.m.-5:00 p.m.; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Hospital accepts CareCredit and Varidi, major credit cards and cash (no checks); financial assistance offered at the hospital.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsdayton.org/veterinary-care/spay-and-neuter",
+    "https://hsdayton.org/veterinary-care/"
    ],
    "checked": "December 2026"
   }
