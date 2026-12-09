@@ -23,7 +23,13 @@
   "Lowell": "2026-12-09",
   "Lynn": "2026-12-09",
   "New Bedford": "2026-12-09",
-  "Newton": "2026-12-09"
+  "Newton": "2026-12-09",
+  "Peabody": "2026-12-09",
+  "Quincy": "2026-12-09",
+  "Randolph": "2026-12-09",
+  "Salem": "2026-12-09",
+  "Saugus": "2026-12-09",
+  "Springfield": "2026-12-09"
  },
  "records": [
   {
@@ -684,6 +690,68 @@
    "species": "dogs and cats",
    "src": [
     "https://www.mspca.org/programs-resources/lynn-community-outreach/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Dakin Humane Society Community Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Springfield",
+   "service_area": "Western Massachusetts",
+   "phone": "413-781-4019",
+   "run_by": "nonprofit humane society",
+   "website": "https://dakinhumane.org/about-spay-neuter-surgery-and-our-clinic",
+   "about": "A surgery-only clinic run by Dakin Humane Society that says it is the region's largest spay/neuter provider. It does spay and neuter for dogs, cats and rabbits plus a limited set of vaccines, and uses donations and grants to subsidize the cost. A Moms Fixed Free offer spays a mother dog or cat for free, with rabies and distemper vaccines, if the whole litter is signed over to Dakin for adoption. Pets must be at least 12 weeks and 2 pounds, rabbits at least 4 months.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "rabies and distemper vaccines limited to surgery",
+    "Moms Fixed Free spay for mothers when the litter enters the adoption program"
+   ],
+   "eligibility": "Puppies and kittens at least 12 weeks and 2 lbs; rabbits at least 4 months and no older than 4 years; animals over 7 years need a signed consent form. Moms Fixed Free requires the whole litter to be brought to Dakin.",
+   "prices": [],
+   "booking": "Call 413-781-4019 or email Spay@dakinhumane.org. Moms Fixed Free: call the Adoption Center at 413-781-4000 or email Springfield@dakinhumane.org.",
+   "hours": "Clinic Tue-Fri 8:00 am-3:30 pm; administrative hours Tue-Fri 10:00 am-2:30 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://dakinhumane.org/about-spay-neuter-surgery-and-our-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Springfield Community Outreach",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Springfield",
+   "service_area": "Springfield",
+   "run_by": "nonprofit (MSPCA-Angell, with Thomas J. O'Connor Animal Control and Adoption Center)",
+   "website": "https://www.mspca.org/programs-resources/springfield-community-outreach/",
+   "about": "An MSPCA-Angell outreach program in Springfield that works with local humane service groups. According to its 2025 magazine article, the team ran weekly vaccine and microchip clinics, then weekly surgeries for shelter and community pets by April 2025, plus a monthly high-volume spay/neuter clinic at the Thomas J. O'Connor center. The program page lists free transportation of pets to veterinary visits when available, and owners who need help can email the team.",
+   "services": [
+    "weekly vaccine and microchip clinics (per 2025 article)",
+    "affordable spay/neuter clinics at the TJO center",
+    "free pet transport to vet appointments, subject to availability"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email SpringfieldOutreach@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/springfield-community-outreach/",
+    "https://www.mspca.org/companion/2025-fall/article-care-where-needed.html"
    ],
    "checked": "December 2026"
   }
