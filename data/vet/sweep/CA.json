@@ -1,7 +1,14 @@
 {
  "state": "CA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "San Diego": "2026-12-09",
+  "San Jose": "2026-12-09",
+  "San Francisco": "2026-12-09",
+  "Fresno": "2026-12-09",
+  "Westwood, Los Angeles": "2026-12-09",
+  "Campbell": "2026-12-09"
+ },
  "records": [
   {
    "state": "CA",
@@ -64,6 +71,187 @@
    "species": "dogs and cats",
    "src": [
     "https://aggielife.ucdavis.edu/coveloclinic/home/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "5433 Gaines St.",
+   "zip": "92110",
+   "phone": "858-216-3908",
+   "prices": [
+    {
+     "item": "veterinary exam fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dentistry (exam required first)",
+     "price": "$550-700",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter appointment deposit",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "Clinic by appointment Tuesday-Saturday 8 a.m.-12 p.m. and 1-5 p.m.; Community Pet Pantry open Tuesday-Sunday 10 a.m.-6 p.m. (San Diego campus)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Clinic: household income under $100k/year and/or proof of SSI, SNAP, SSDI, WIC, pay stub, other federal or state assistance or unemployment benefits. Spay/neuter: residence in San Diego or Imperial County, with priority for household incomes under $100k/year.",
+   "checked": "December 2026",
+   "service_area": "San Diego County; spay/neuter open to San Diego and Imperial County residents",
+   "name": "San Diego Humane Society Community Veterinary Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "pet_food"
+   ],
+   "city": "San Diego",
+   "website": "https://sdhumane.org/services/low-cost-veterinary-services/",
+   "run_by": "nonprofit humane society",
+   "about": "San Diego Humane Society runs a Community Veterinary Program that makes low-cost care available to pet families in need. The Community Veterinary Clinic works by appointment and has moved to a temporary location on Gaines Street during construction. The program also offers vaccination and microchip appointments around the county, a Community Spay/Neuter Program at its San Diego, El Cajon, Escondido and Oceanside campuses, and a free Community Pet Pantry where anyone can pick up dog or cat food. The clinic does not provide emergency or urgent care.",
+   "services": [
+    "low-cost exams and general medical care by appointment",
+    "low-cost spay and neuter at four campuses",
+    "vaccinations and microchips by appointment countywide",
+    "dentistry (exam required first)",
+    "free pet food from the Community Pet Pantry"
+   ],
+   "booking": "Call 858-216-3908 during business hours or book online; new clinic appointment slots are released each Tuesday. Spay/neuter appointment requests are made by campus form and confirmed by email; new slots are added Tuesdays.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sdhumane.org/services/low-cost-veterinary-services/",
+    "https://sdhumane.org/services/low-cost-veterinary-services/community-veterinary-clinic/",
+    "https://sdhumane.org/services/low-cost-veterinary-services/spay-neuter/",
+    "https://sdhumane.org/services/community-pet-pantry/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "901 Ames Ave.",
+   "zip": "95035",
+   "phone": "",
+   "prices": [
+    {
+     "item": "pregnant spay, 50 pounds and under (extra charge)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnant spay, 51 pounds and up (extra charge)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic protocol (extra charge)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Spay/neuter: must be a resident of Santa Clara County. Neighborhood vaccine clinics are exclusively for Santa Clara County residents; those outside the county can book at the Milpitas clinic.",
+   "checked": "December 2026",
+   "service_area": "Santa Clara County including San Jose; neighborhood vaccine clinics are for county residents",
+   "name": "Humane Society Silicon Valley Community Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Milpitas",
+   "website": "https://www.hssv.org/what-we-do/medical-services/spay-neuter/",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Society Silicon Valley runs a Community Pet Clinic in Milpitas that offers spay and neuter surgery and low-cost vaccines. Surgery spaces are limited and appointments are released on the second and last Sunday of each month, with walk-ups welcome for cats and dogs under 40 pounds if appointments are open that morning. It also holds walk-in Neighborhood Vaccine Clinics at parks and community centers in San Jose for families with limited access to affordable care, plus microchipping and flea and tick treatment.",
+   "services": [
+    "spay and neuter surgery",
+    "low-cost vaccines at weekly clinics and walk-in neighborhood clinics",
+    "HomeAgain microchips",
+    "flea and tick treatment"
+   ],
+   "booking": "Request a spay/neuter appointment online (drop-off 7-8 a.m. on surgery day); vaccine appointments by request or walk in to neighborhood clinics, first come, first served.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssv.org/what-we-do/medical-services/spay-neuter/",
+    "https://hssv.org/vaccine-and-wellness",
+    "https://www.hssv.org/spay-neuter-appointment/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "",
+   "zip": "",
+   "phone": "(415) 554-3084",
+   "prices": [],
+   "hours": "Community Veterinary Clinic open 8am-6pm, Wednesday-Saturday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "",
+   "checked": "December 2026",
+   "service_area": "San Francisco; clinic is in the Excelsior neighborhood",
+   "name": "San Francisco SPCA Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "San Francisco",
+   "website": "https://www.sfspca.org/",
+   "run_by": "nonprofit SPCA",
+   "about": "The San Francisco SPCA runs a Community Veterinary Clinic in the Excelsior neighborhood that offers affordable preventive care, including vaccines, parasite protection and treatment of minor skin, ear and eye problems or vomiting and diarrhea. It does not provide emergencies, X-rays or lab work, adoptions or health certificates. Spay and neuter consultations are scheduled there, with surgeries at its Mission Campus hospital. The SF SPCA also runs Mobile Vaccine Clinics, now focused on dogs and puppies who have never been vaccinated, and a Spay/Neuter Clinic.",
+   "services": [
+    "affordable preventive care and vaccines",
+    "treatment of minor skin, ear, eye and stomach problems",
+    "spay/neuter clinic and scheduling",
+    "mobile vaccine clinics in San Francisco neighborhoods"
+   ],
+   "booking": "Book online or text (415) 554-3084; mobile vaccine clinic appointments open the Wednesday before each clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sfspca.org/clinic",
+    "https://www.sfspca.org/veterinary-care/mobile-vaccine-clinic",
+    "https://www.sfspca.org/veterinary-care/spay-neuter-clinic/"
+   ]
+  },
+  {
+   "state": "CA",
+   "street": "103 S. Hughes Ave.",
+   "zip": "93706",
+   "phone": "",
+   "prices": [],
+   "hours": "Monthly clinic; dates posted on the organization's social media",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": "Pets must be healthy to receive vaccines.",
+   "checked": "December 2026",
+   "service_area": "Fresno",
+   "name": "Central California SPCA Low Cost Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fresno",
+   "website": "https://ccspca.com/",
+   "run_by": "nonprofit SPCA",
+   "about": "The Central California SPCA in Fresno holds a low cost vaccination clinic once a month at its animal center on South Hughes Avenue. It offers dog and cat vaccines, microchips, flea and tick preventative and deworming, and says its vaccine prices are the lowest in town. Pets must be healthy, eating and drinking normally and free of vomiting, sneezing, coughing or diarrhea to be vaccinated. Cat and kitten essential vaccines are FVRCP and rabies. Dates are posted on its social media pages.",
+   "services": [
+    "dog and cat vaccines",
+    "microchips",
+    "flea and tick preventative",
+    "deworming"
+   ],
+   "booking": "Request an appointment by emailing spayneuter@ccspca.com or schedule online; cash and cards accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ccspca.com/?p=24496"
    ]
   }
  ]
