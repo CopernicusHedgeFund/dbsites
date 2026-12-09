@@ -11,7 +11,13 @@
   "Roswell": "2026-12-09",
   "Alpharetta": "2026-12-09",
   "Kennesaw": "2026-12-09",
-  "Woodstock": "2026-12-09"
+  "Woodstock": "2026-12-09",
+  "Augusta": "2026-12-09",
+  "Smyrna": "2026-12-09",
+  "Lawrenceville": "2026-12-09",
+  "Rome": "2026-12-09",
+  "Canton": "2026-12-09",
+  "Carrollton": "2026-12-09"
  },
  "records": [
   {
@@ -585,6 +591,77 @@
    "species": "dogs and cats",
    "src": [
     "https://www.cobbcounty.org/animal-services/shelter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Gwinnett County Steve and Julie Helman Free Pet Vaccine Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lawrenceville",
+   "street": "884 Winder Highway",
+   "zip": "",
+   "phone": "770-339-3200",
+   "website": "https://www.gwinnettcounty.com/government/departments/community-services/animal-welfare/pet-vaccine-clinics",
+   "service_area": "Gwinnett County residents only",
+   "run_by": "county government animal welfare",
+   "about": "Gwinnett County Animal Welfare and Enforcement hosts free pet vaccine clinics funded by a memorial gift from an estate. Started in October 2026, the clinics were first held at the Bill Atkinson Animal Welfare Center in Lawrenceville, with later clinics planned at other county locations. Dogs can get one-year rabies, Bordetella and DHPP shots and cats get one-year rabies and FVRCP, plus onsite microchipping, and staff answer spay and neuter questions. Households are limited to three animals per clinic.",
+   "services": [
+    "free one-year rabies, Bordetella and DHPP vaccines for dogs",
+    "free one-year rabies and FVRCP vaccines for cats",
+    "onsite microchipping",
+    "spay and neuter resource help"
+   ],
+   "eligibility": "Open to Gwinnett County residents only. Preregistration is required for each clinic; walk-up service is offered while supplies last. Maximum of three animals per household per clinic. Dogs on a non-retractable leash, cats in a carrier.",
+   "prices": [
+    {
+     "item": "clinic vaccines and microchip",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Preregister for each clinic through the county page. All 2026 clinics are full; 2027 clinics at various county locations will be announced. Questions: PetVaccineClinic@GwinnettCounty.com or 770.339.3200.",
+   "hours": "2026 clinics were Wednesdays 4pm-7pm and select Saturdays noon-3pm; 2027 dates not yet posted",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.gwinnettcounty.com/government/departments/community-services/animal-welfare/pet-vaccine-clinics",
+    "https://www.gwinnettcounty.com/-/news-events/news-releases/news-details/gwinnett-county-launches-free-pet-vaccine-clinics-through-legacy-donation-from-the-estate-of-stephen-j.-helman"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Carroll County Animal Shelter Trap Neuter Return Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Carrollton",
+   "phone": "",
+   "website": "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
+   "service_area": "Carroll County, Georgia",
+   "run_by": "county government animal shelter",
+   "about": "The Carroll County Animal Shelter offers a trap neuter return service for feral cats living in the county. Cats are brought to the shelter by appointment only on Tuesdays and Thursdays, dropped off in the morning and collected the same afternoon after being spayed or neutered, vaccinated and ear-tipped. Cats must arrive in a hard or soft cat carrier or in a live trap. Owners of reclaimed pets can also have impound and boarding fees waived when the pet is altered at the shelter.",
+   "services": [
+    "spay and neuter of feral cats",
+    "vaccination of feral cats",
+    "ear-tipping"
+   ],
+   "eligibility": "Feral cats in Carroll County; appointment required. Cats must be in a carrier or live trap.",
+   "prices": [],
+   "booking": "Call the shelter during normal business hours to schedule. Drop-off 8:00-8:30 and pick-up 4:00-4:30 on Tuesdays and Thursdays.",
+   "hours": "Drop-off Tue and Thu 8:00-8:30am, pick-up 4:00-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
+    "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees"
    ],
    "checked": "December 2026"
   }
