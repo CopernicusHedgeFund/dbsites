@@ -1,0 +1,227 @@
+{
+ "state": "MI",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MI",
+   "name": "All About Animals Rescue",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "mobile_clinic"
+   ],
+   "city": "Warren",
+   "street": "23451 Pinewood St",
+   "zip": "48091",
+   "phone": "586-879-1745",
+   "website": "https://allaboutanimalsrescue.org/",
+   "service_area": "Southeast Michigan and Flint area, with transport to its clinics from other counties; the Spay Michigan hotline helps owners statewide",
+   "run_by": "nonprofit animal rescue",
+   "about": "All About Animals Rescue runs high-volume spay and neuter surgery clinics in Warren and Flint, and describes itself as Michigan's largest low-cost spay/neuter organization. It also operates walk-in wellness clinics in Warren, Auburn Hills, Detroit and Flint with low-cost vaccines and microchips, and holds traveling shot clinics. Surgeries are done by licensed veterinarians on pets as young as 8 weeks weighing at least 2 pounds. Community cats can be fixed at a reduced rate through its trap-neuter-return program. It also runs the toll-free Spay Michigan referral line.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in wellness vaccines",
+    "microchips",
+    "heartworm and FIV/FeLV testing",
+    "dental cleanings",
+    "trap-neuter-return for community cats",
+    "traveling shot clinics",
+    "Spay Michigan referral hotline 1-888-577-2943"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter after TNR training workshop",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in vaccine (rabies, distemper combo, bordetella, FeLV), each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at walk-in wellness clinic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dogs)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traveling shot clinic vaccines, each",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or call or text the Warren or Flint clinic; walk-in wellness needs no appointment; traveling shot clinic dates for 2027 not yet posted.",
+   "hours": "Warren walk-in wellness: Tue 10-6, Wed and Thu 1-7, Fri 10-6, Sat 10-3",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard and Discover; CareCredit not accepted; the site invites owners who cannot afford fees to call about help.",
+   "species": "dogs and cats",
+   "src": [
+    "https://allaboutanimalsrescue.org/veterinary-services/all-about-pricing/",
+    "https://allaboutanimalsrescue.org/veterinary-services/wellness-hours/",
+    "https://allaboutanimalsrescue.org/veterinary-services/vet-sub-1/",
+    "https://allaboutanimalsrescue.org/veterinary-services/traveling-shot-clinics/",
+    "https://allaboutanimalsrescue.org/spay-michigan/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Michigan Humane Caplan Family Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Detroit",
+   "street": "",
+   "zip": "",
+   "phone": "866-648-6263",
+   "website": "https://michiganhumane.org/pet-food-access/",
+   "service_area": "Metro Detroit",
+   "run_by": "nonprofit humane society",
+   "about": "Michigan Humane's pet food pantry gives dog and cat food at no charge to owned pets in metro Detroit, with the goal of keeping animals in their current homes. It works with Purina, Greater Good Charities and Forgotten Harvest, and food is handed out at distribution locations that share a line with human food. The organization describes it as a supplementary program, saying one bag is generally not meant to last a month. It also offers free straw bales for outdoor pets from fall through spring, one per household.",
+   "services": [
+    "free dog and cat food for owned pets",
+    "free straw bales for outdoor pets in colder months"
+   ],
+   "eligibility": "Owned pets in metro Detroit; see the pantry guidelines on the site.",
+   "prices": [],
+   "booking": "Call 1-866-648-6263 for distribution locations; call ahead to confirm straw availability.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://michiganhumane.org/pet-food-access/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Detroit",
+   "street": "7887 Chrysler Drive",
+   "zip": "48211",
+   "phone": "866-648-6263",
+   "website": "https://michiganhumane.org/vet-care/",
+   "service_area": "Metro Detroit: clinics in Detroit, Westland and Rochester Hills plus pop-up vaccine clinics",
+   "run_by": "nonprofit humane society",
+   "about": "Michigan Humane, described on its site as the state's oldest and largest animal welfare organization, runs veterinary clinics in Detroit, Westland and Rochester Hills offering wellness exams, vaccines, dental care, surgery and spay/neuter, including low-cost spay/neuter that is also available for rabbits. Its One Health Vaccination Clinics hold pop-up and community events with low-cost vaccines, microchipping and basic wellness checks. Spay/neuter and dental appointments need a non-refundable deposit paid by card over the phone when booking.",
+   "services": [
+    "low-cost spay/neuter for dogs, cats and rabbits",
+    "low-cost vaccinations at One Health pop-up clinics",
+    "microchipping",
+    "wellness exams",
+    "dental cleanings",
+    "soft tissue surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 866-648-6263; online scheduling was announced as coming in January; a deposit is required for spay/neuter and dental.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Deposit by debit or credit card over the phone for spay/neuter and dental.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://michiganhumane.org/vet-care/",
+    "https://michiganhumane.org/veterinary-services-locations/",
+    "https://michiganhumane.org/one-health-michigan/",
+    "https://michiganhumane.org/locations-and-hours/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Livingston County Animal Shelter Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Howell",
+   "street": "418 S. Highlander Way",
+   "zip": "48843",
+   "phone": "(517) 546-2154",
+   "website": "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/",
+   "service_area": "Livingston County households meeting the income guidelines",
+   "run_by": "county animal shelter",
+   "about": "The Livingston County Animal Shelter holds a monthly spay and neuter clinic for low-income households, with the sole goal of reducing pet overpopulation. It does not give routine wellness care, treat sick or injured animals or do other surgeries. Clinics are normally on the second Wednesday of each month, though the date can change, so owners are told to call. Payment is due in person the morning of the surgery, and checks are not accepted. Dog owners must bring proof of rabies vaccination and a Michigan dog license.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies and distemper vaccination at the clinic",
+    "dog licenses"
+   ],
+   "eligibility": "Low-income households; income must be verified with Medicaid, MiWIC, paystub, W-2, 1040 line 7, notarized statement, Bridge Card or unemployment. Annual income limit is $20,665 for 1 person, $27,991 for 2, $35,317 for 3, $42,643 for 4, $49,969 for 5, $57,295 for 6.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies vaccination",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccination",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog license if needed",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (517) 546-2154 or email lcac@livgov.com to make an appointment; pay in advance.",
+   "hours": "Clinic usually 2nd Wednesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "Pay in person the morning of the appointment; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
