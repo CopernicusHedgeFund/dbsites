@@ -43,7 +43,13 @@
   "Trinity": "2026-12-09",
   "Vineyards": "2026-12-09",
   "Aventura": "2026-12-09",
-  "Bellair-Meadowbrook Terrace": "2026-12-09"
+  "Bellair-Meadowbrook Terrace": "2026-12-09",
+  "Bradenton": "2026-12-09",
+  "Brooksville": "2026-12-09",
+  "Cypress Gardens": "2026-12-09",
+  "Davie": "2026-12-09",
+  "Delray Beach": "2026-12-09",
+  "Deltona": "2026-12-09"
  },
  "records": [
   {
@@ -1015,6 +1021,42 @@
    "src": [
     "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
     "https://www.volusia.org/animalservices"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Manatee County Animal Welfare Resource Center (CARE Program and free vaccine clinic)",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Bradenton",
+   "street": "401 17th Ave W",
+   "zip": "34205",
+   "phone": "941-742-5933",
+   "website": "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/schedule-a-free-pet-clinic-appointment",
+   "service_area": "Manatee County residents",
+   "run_by": "county animal welfare division",
+   "about": "Manatee County opened its Animal Welfare Resource Center in Bradenton on June 17, 2026. The center houses the CARE (Community Animal Resource & Enhancement) Program, which the county says will provide spay and neuter surgeries, vaccinations and basic wellness services at affordable or no cost to qualifying residents, rescue groups and high-need animal populations. The county also runs a monthly free pet vaccine clinic. Appointments are required, space is limited, and the vaccine clinic is for Manatee County residents only.",
+   "services": [
+    "free vaccines at a monthly clinic",
+    "spay and neuter surgery through the CARE Program",
+    "basic wellness services for qualifying residents",
+    "services for rescue organizations"
+   ],
+   "eligibility": "Vaccine clinic appointments are for Manatee County residents only. The CARE Program serves qualifying residents; the county pages do not list income limits.",
+   "prices": [],
+   "booking": "Schedule an appointment online through the county's free pet clinic appointment page; appointments are required and space is limited. Bring the pet on a leash or in a carrier and arrive on time. Phone: 941-742-5933 or animal.welfare@mymanatee.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/schedule-a-free-pet-clinic-appointment",
+    "https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/animal-welfare-division-posts/2026/06/10/manatee-county-to-open-animal-welfare-resource-center--expanding-access-to-community-pet-care"
    ],
    "checked": "December 2026"
   }
