@@ -29,7 +29,13 @@
   "Reynoldsburg": "2026-12-09",
   "Canal Winchester": "2026-12-09",
   "Cleveland Heights": "2026-12-09",
-  "Medina": "2026-12-09"
+  "Medina": "2026-12-09",
+  "Cuyahoga Falls": "2026-12-09",
+  "Elyria": "2026-12-09",
+  "Euclid": "2026-12-09",
+  "Kent": "2026-12-09",
+  "Kettering": "2026-12-09",
+  "Fairfax": "2026-12-09"
  },
  "records": [
   {
@@ -1691,6 +1697,208 @@
    "species": "dogs and cats",
    "src": [
     "https://www.missionpossiblemedina.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "The Great Life Vet",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Kent",
+   "street": "4617 Mogadore Rd",
+   "zip": "44240",
+   "phone": "(330) 525-9988",
+   "website": "https://thegreatlifevet.com/",
+   "service_area": "Portage County and surrounding Northeast Ohio, including Kent",
+   "run_by": "veterinary clinic offering published spay/neuter and vaccination clinic services",
+   "about": "The Great Life Vet in Kent runs a spay and neuter service and a vaccination clinic with prices posted online. Spay/neuter surgery is same-day: cats are dropped off between 8 and 8:30am and dogs between 8:30 and 9am, and a $30 booking fee holds a spot. Surgery prices include a presurgical exam, core vaccines, rabies vaccine and pain medication, and may be discounted by up to $30 for pets already up to date on rabies and core shots. Vaccination clinic visits carry a $40 exam fee plus per-vaccine prices. The site also covers trap-neuter-return, dental services and payment options.",
+   "services": [
+    "dog and cat spay and neuter",
+    "trap-neuter-return",
+    "vaccination clinic",
+    "microchipping",
+    "dental services",
+    "rescue group pricing"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, under 25 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 26-50 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, under 25 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 26-50 lbs",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery booking fee",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccination clinic exam fee",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online or call (330) 525-9988; $30 booking fee holds a surgery spot.",
+   "hours": "Mon, Tue, Thu, Fri 8am-5pm; closed Wed, Sat, Sun",
+   "open_24h_confirmed": false,
+   "payment": "Payment options page on site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://thegreatlifevet.com/spay-neuter",
+    "https://thegreatlifevet.com/vaccination-clinic-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Friendship Animal Protective League Low-Cost Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Elyria",
+   "street": "8303 Murray Ridge Road",
+   "zip": "44035",
+   "phone": "440-322-4321",
+   "website": "https://friendshipapl.org/clinic-services/",
+   "service_area": "Lorain County, Ohio",
+   "run_by": "nonprofit humane society (Friendship Animal Protective League of Lorain County)",
+   "about": "Friendship Animal Protective League, the largest animal shelter in Lorain County, holds low-cost vaccine clinics every other month at its Elyria shelter. They run 9am to noon on the posted dates, first come first served with no appointment, and the site advises arriving early because availability can be limited. Dogs can get DAPPV+L, Bordetella and rabies vaccines and heartworm/tick-borne disease testing; cats can get FVRCP and rabies shots and FeLV/FIV tests; both can be microchipped. The league has also announced plans for a low-cost Community Neuter Day.",
+   "services": [
+    "dog vaccines (DAPPV+L, Bordetella, rabies)",
+    "cat vaccines (FVRCP, rabies)",
+    "microchipping",
+    "4DX heartworm and tick-borne disease test",
+    "FeLV/FIV test",
+    "prescription flea, tick and heartworm prevention through Chewy"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog or cat rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPV+L vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 4DX test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during the clinic window, first come first served; no appointment.",
+   "hours": "Clinic days 9:00am-12:00pm (2026 dates listed: 4/18, 6/6, 10/3)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendshipapl.org/clinic-services/",
+    "https://friendshipapl.org/bridging-the-gap-community-neuter-day/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Pet Pantry of Lorain County",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Elyria",
+   "street": "300 3rd St",
+   "zip": "44035",
+   "phone": "440-721-7531",
+   "website": "https://standrewselyria.org/mbr-pet-pantry/",
+   "service_area": "Lorain County, Ohio",
+   "run_by": "volunteer group operating from St. Andrew's Episcopal Church space",
+   "about": "The Pet Pantry of Lorain County gives pet food and cat litter to households in financial need so pets are not given up. It is a separate group that uses space at St. Andrew's Episcopal Church in Elyria for distribution on the third Saturday of each month. Applicants must complete an application that is verified, and are told their pickup time and must bring ID on distribution day. Applicants must be 18 or older, show proof of financial need, have owned their pets at least 6 months, and all pets must be spayed or neutered and receiving adequate care.",
+   "services": [
+    "pet food",
+    "cat litter"
+   ],
+   "eligibility": "Age 18 or older, only one household member applying; proof of financial need; pets owned at least 6 months; all pets spayed or neutered and adequately cared for; application verified and ID required.",
+   "prices": [],
+   "booking": "Apply by email to Thepetpantryofloraincounty@gmail.com or call 440-721-7531; pickup time is assigned.",
+   "hours": "Distribution on the 3rd Saturday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://standrewselyria.org/mbr-pet-pantry/"
    ],
    "checked": "December 2026"
   }
