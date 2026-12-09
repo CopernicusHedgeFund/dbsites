@@ -35,7 +35,13 @@
   "Kennett Square": "2026-12-09",
   "King of Prussia": "2026-12-09",
   "Langhorne": "2026-12-09",
-  "Lehighton": "2026-12-09"
+  "Lehighton": "2026-12-09",
+  "Levittown": "2026-12-09",
+  "Mckeesport": "2026-12-09",
+  "Meadville": "2026-12-09",
+  "New Castle": "2026-12-09",
+  "Newtown Square": "2026-12-09",
+  "Oxford": "2026-12-09"
  },
  "records": [
   {
@@ -1350,6 +1356,122 @@
    "src": [
     "https://www.thebridgeclinic.org/locations",
     "https://www.thebridgeclinic.org/full-pricing"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Brandywine Valley SPCA Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "West Chester",
+   "service_area": "Chester and Delaware counties, PA area; open to any pet owner who books an appointment",
+   "website": "https://bvspca.org/hospital",
+   "run_by": "nonprofit SPCA",
+   "about": "The Brandywine Valley SPCA runs wellness clinics that it describes as full-service veterinary practices charging less than a private practice, with proceeds supporting the thousands of animals entering its shelters each year. Services cover routine wellness exams and vaccines, sick visits, spay and neuter surgery and other surgeries such as blockage or mass removal. Dogs and cats can be booked into discounted puppy, kitten and adult wellness packages, and a published price list covers single vaccines, microchips, parasite prevention and dental work. Appointments are requested through the website or by phone.",
+   "services": [
+    "routine wellness exams",
+    "vaccines including rabies",
+    "sick visits",
+    "spay and neuter",
+    "other surgeries",
+    "microchips",
+    "dental care",
+    "flea tick and heartworm prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "regular exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package (exam, DA2PPv, dewormer)",
+     "price": "$82",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package (exam, FVRCP, dewormer)",
+     "price": "$82",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tech appointment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental (extraction prices vary by tooth)",
+     "price": "$200 & up",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the website or call the clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bvspca.org/hospital",
+    "https://bvspca.org/hospital/spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Brandywine Valley SPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "West Chester",
+   "service_area": "Open at every Brandywine Valley SPCA shelter, including the West Chester campus; serves Chester and Delaware county families",
+   "website": "https://bvspca.org/need-help/pet-food-assistance",
+   "run_by": "nonprofit SPCA",
+   "about": "The Brandywine Valley SPCA operates a free pet food pantry for people who are struggling to feed their pets or a community cat colony, with the goal of keeping families together instead of surrendering pets for financial reasons. The pantry is open at all of the organization's shelters on set days with evening hours on weekdays. The group says it gave out 169,890 pounds of free pet food in 2025 across its whole footprint, and the program relies on donated food from the community and manufacturers. It has also held drive-thru pantry events in Chester and Delaware counties.",
+   "services": [
+    "free pet food pantry",
+    "food for community cat colonies"
+   ],
+   "eligibility": "Open to anyone who is struggling to feed a pet or community cat colony; no income rule is stated on the page.",
+   "prices": [],
+   "booking": "Walk in during pantry hours.",
+   "hours": "Tue-Fri noon-7:00pm; Sat-Sun 11:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bvspca.org/need-help/pet-food-assistance",
+    "https://bvspca.org/pet-food-pantries-in-chester-delaware-counties/"
    ],
    "checked": "December 2026"
   }
