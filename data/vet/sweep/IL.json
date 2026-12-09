@@ -1,7 +1,9 @@
 {
  "state": "IL",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Urbana": "2026-12-09"
+ },
  "records": [
   {
    "state": "IL",
@@ -294,6 +296,99 @@
    "species": "dogs and cats",
    "src": [
     "https://dupageco.org/government/departments/animal_services/services/affordable_vet_care.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Champaign County Animal Control Low Cost Vaccine and Spay/Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Urbana",
+   "street": "210 South Art Bartell Road",
+   "zip": "61802",
+   "phone": "217-384-3798",
+   "website": "https://champaigncountyil.gov/AnimalControl/ACservices.php",
+   "service_area": "Champaign County, Illinois",
+   "run_by": "county government animal control",
+   "about": "Champaign County Animal Control holds low-cost vaccination clinics on most Fridays by phone appointment, with every shot priced at $15. It also runs a reduced-price spay and neuter program for pet owners who receive government aid such as Social Security, Medicaid, SNAP or disability benefits. Applicants fill out a form at the shelter in Urbana and are called when a slot opens; the site says the wait list was closed at the time of reading because of demand. The package can include vaccines, heartworm prevention and a microchip at no extra cost, and feral cats under trap-neuter-vaccinate-return are $0.",
+   "services": [
+    "Friday low-cost vaccine clinics (FVRCP, DAPP, Bordetella, rabies)",
+    "low-cost spay and neuter for owners on government aid",
+    "microchip, vaccines and heartworm prevention optional with surgery",
+    "free spay/neuter for feral cats in TNVR"
+   ],
+   "eligibility": "Low-cost spay/neuter is for owners receiving government aid such as Social Security, Medicaid, SNAP benefits and disability. Rabies vaccination is required with spay/neuter. Wait list was closed when checked.",
+   "prices": [
+    {
+     "item": "FVRCP, DAPP, Bordetella or rabies vaccine (each)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat TNVR spay/neuter",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies tag registration (spayed/neutered)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines: call 217-384-3798 for an appointment. Spay/neuter: apply in person at 210 S. Art Bartell Rd. and wait for a call when a spot opens.",
+   "hours": "Mon-Fri 8:00am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://champaigncountyil.gov/AnimalControl/ACservices.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "MedVet Chicago Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Chicago",
+   "street": "3305 N. California Ave.",
+   "zip": "60618",
+   "phone": "773.281.7110",
+   "website": "https://www.medvet.com/location/chicago/",
+   "service_area": "Chicago and Chicagoland",
+   "run_by": "MedVet (private emergency and specialty hospital group)",
+   "about": "MedVet Chicago is an emergency, critical care and specialty animal hospital that lists its emergency room as open 24/7 and says the team is available for pet emergencies 24 hours a day, 365 days a year. Pets can come straight in with no appointment. Besides emergency medicine it lists specialty services such as cardiology, internal medicine, surgery, oncology, neurology, radiology, rehabilitation, dentistry and oral surgery and a veterinary social work team that supports owners. Prices are not published on the page.",
+   "services": [
+    "24-hour emergency care without appointment",
+    "critical care",
+    "specialty services (cardiology, internal medicine, surgery, neurology, oncology)",
+    "veterinary social work support for owners"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in without an appointment for emergencies, or call 773.281.7110.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.medvet.com/location/chicago/"
    ],
    "checked": "December 2026"
   }
