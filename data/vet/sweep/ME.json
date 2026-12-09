@@ -1,0 +1,134 @@
+{
+ "state": "ME",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "ME",
+   "name": "Help Fix ME Program (Maine Department of Agriculture, Conservation and Forestry)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Augusta",
+   "street": "18 Elkins Lane",
+   "zip": "04333",
+   "phone": "800-367-1317",
+   "website": "https://www1.maine.gov/dacf/ahw/animal_welfare/help-fix-me-program.shtml",
+   "service_area": "Statewide Maine; redeemed at participating veterinarians",
+   "run_by": "state government (Maine DACF Animal Welfare Program)",
+   "about": "Help Fix ME is Maine's state program that gives vouchers for spaying and neutering to owners who cannot afford the surgery. Applicants mail in a form with proof that they receive or qualify for certain public benefits, plus a small copay, and then use the voucher at a participating veterinarian. Dogs are limited to large mixed breeds and pit bull mixes. The state also lists independent spay/neuter clinics around Maine on the same page. As of the page's latest note, new applications are paused while funding is fully committed.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "list of participating veterinarians",
+    "list of low-cost spay/neuter clinics in Maine"
+   ],
+   "eligibility": "Must receive or be eligible for Food Stamps (SNAP), TANF, SSI or Social Security Disability (SSDI); a current benefits letter is required. Dogs: large mixed breed and pit bull mix only; no small, purebred or designer breed dogs.",
+   "prices": [
+    {
+     "item": "copay per cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "copay per dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Download the application and instructions, check the participating veterinarian list, and mail the completed application, copay and benefits letter. The page noted on 9/4/26 that new applications are not being accepted while all current funding is committed; check the page or call before applying.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www1.maine.gov/dacf/ahw/animal_welfare/help-fix-me-program.shtml"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Animal Refuge League of Greater Portland Community Clinic at Baxter",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Westbrook",
+   "street": "449 Stroudwater St",
+   "zip": "04092",
+   "phone": "207-887-1280",
+   "website": "https://arlgp.org/community-clinic-at-baxter/",
+   "service_area": "Greater Portland area; open to the public",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Refuge League of Greater Portland opened this clinic on its Westbrook campus to give pet owners affordable options as vet costs rise. It handles wellness exams, vaccines, microchips, dog and cat neuters, minor injuries and illnesses, and end-of-life care, but it is not an emergency clinic. Low-cost spay and neuter clinics run up to twice a month. Visits are by appointment only and the clinic is open to everyone, with discounts for veterans and people on certain benefits.",
+   "services": [
+    "wellness exams",
+    "dog and cat vaccines",
+    "microchipping",
+    "dog and cat neuters",
+    "low-cost spay and neuter clinics",
+    "minor injuries and illnesses",
+    "euthanasia, hospice and cremation aftercare"
+   ],
+   "eligibility": "Open to the public. Discounts for veterans, Medicare/MaineCare recipients, Social Security/SSDI recipients and students.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper/parvo combo",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper/parvo/lepto combo",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog lepto vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper (FVRCP) vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only: call 207-887-1280 or email the clinic.",
+   "hours": "Tue-Fri 8am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "Accepts CareCredit; personal and business checks not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://arlgp.org/community-clinic-at-baxter/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
