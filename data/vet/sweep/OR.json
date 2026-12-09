@@ -1,0 +1,245 @@
+{
+ "state": "OR",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "OR",
+   "name": "Oregon Humane Community Veterinary Hospital (Portland)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "bill_help"
+   ],
+   "city": "Portland",
+   "street": "7865 NE 14th Pl",
+   "zip": "97211",
+   "phone": "(503) 285-7722",
+   "website": "https://www.oregonhumane.org/services/spay-neuter-assistance/",
+   "service_area": "Portland metro and beyond; Spay & Save serves Multnomah, Washington, Clackamas and Clark counties",
+   "run_by": "nonprofit humane society (Oregon Humane)",
+   "about": "Oregon Humane's Community Veterinary Hospital in northeast Portland offers urgent care, preventative care, dentistry, surgery and dog, cat and rabbit spay/neuter by appointment. Spay/neuter days are Tuesday to Thursday, with online booking about five weeks out; full payment is due up front and unpaid requests are cancelled after 72 hours. Households on listed government assistance or under set income limits can apply for reduced fees, and the Spay & Save partnership gives lower surgery rates to qualifying low-income families.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "preventative care",
+    "urgent care",
+    "dentistry",
+    "surgery",
+    "financial assistance for qualifying households"
+   ],
+   "eligibility": "Reduced fees: household on ERDC, FDPIR, Section 8, Oregon Health Plan, SSDI, SNAP, SSI, TANF or WIC, or gross household income at or below $43,100 a year for 1 person, $49,225 for 2, $55,400 for 3, $61,525 for 4 (limits rise for larger households). Proof is shown at the first visit and renewed yearly. Other discounts, not combinable: animal industry partner 15%, military veteran 15%, age 65+ 10%, student 18+ 10%.",
+   "prices": [
+    {
+     "item": "feline spay (standard)",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter (standard)",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay (standard)",
+     "price": "$600",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter (standard)",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Spay & Save feline spay/neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Spay & Save canine spay/neuter",
+     "price": "$275",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online (dogs and cats) or call (503) 285-7722 (rabbits). A payment link is emailed within about three business days and must be paid within 72 hours. Cancel at least 48 hours ahead or the payment is forfeited.",
+   "hours": "Open daily 7:30am-5:30pm, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Full payment required in advance for spay/neuter.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.oregonhumane.org/services/spay-neuter-assistance/",
+    "https://www.oregonhumane.org/?p=39642"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Oregon Humane Salem Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Salem",
+   "street": "4246 Turner Rd SE",
+   "zip": "97317",
+   "phone": "(503) 285-7722 ext. 329",
+   "website": "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/",
+   "service_area": "Salem and the Mid-Valley",
+   "run_by": "nonprofit humane society (Oregon Humane Salem Campus)",
+   "about": "The Salem campus of Oregon Humane has run a low-cost spay and neuter clinic since 2010. At this time it serves cats only: owned cats, community cats and feral cats. The listed surgery prices include pain medication, a nail trim and an e-collar, and optional wellness packages can be added at the time of surgery. A mobile veterinary clinic for the Mid-Valley is announced for 2027.",
+   "services": [
+    "cat spay and neuter",
+    "FVRCP vaccine",
+    "rabies vaccine",
+    "microchip with registration",
+    "FeLV/FIV blood test",
+    "deworming and flea/ear mite treatment"
+   ],
+   "eligibility": "Cats only at this time. The Spay & Save rate is for community members on government assistance (the page does not list the programs).",
+   "prices": [
+    {
+     "item": "feline spay or neuter, standard rate",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay or neuter, Spay & Save rate",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay or neuter, feral rate",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "parasite package",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "beginner wellness package",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard wellness package",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ultimate wellness package",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV blood test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online; payment is required at the time of booking.",
+   "hours": "Mon-Fri 7:30am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment due when booking.",
+   "species": "cats",
+   "src": [
+    "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Portland Animal Welfare Team (PAW Team)",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Portland",
+   "street": "1718 NE 82nd Ave",
+   "zip": "97220",
+   "phone": "(503) 206-6033",
+   "website": "https://pawteam.org/",
+   "service_area": "Portland area",
+   "run_by": "volunteer-powered nonprofit",
+   "about": "PAW Team gives free and low-cost veterinary care to the pets of people experiencing houselessness or living below the federal poverty line. Care covers wellness exams, vaccinations, parasite prevention, medication and management of some chronic conditions, delivered by volunteer veterinarians, and a pet food and supply bank is run on site. It does not provide emergency or urgent care or financial assistance, does no surgery on site, and its spay/neuter waitlist is limited to pets it has already treated. The clinic closes to the public one week each quarter.",
+   "services": [
+    "wellness exams and vaccines",
+    "parasite prevention and medication",
+    "some chronic condition management",
+    "pet food and supply bank",
+    "referrals to partner spay/neuter resources"
+   ],
+   "eligibility": "Cats and dogs of families experiencing houselessness or living below the federal poverty line.",
+   "prices": [],
+   "booking": "See the Get Help pages on the site or call the clinic. Spay/neuter waitlist is open only to pets already treated at PAW Team.",
+   "hours": "Tue-Thu 10:00am-3:00pm; closed one week each quarter (next: Dec 21 to Jan 4, reopening Jan 5)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://pawteam.org/",
+    "https://www.pawteam.org/our-services",
+    "https://www.pawteam.org/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "DoveLewis Emergency Animal Hospital",
+   "kinds": [
+    "emergency_24h",
+    "low_cost_vet",
+    "euthanasia",
+    "bill_help"
+   ],
+   "city": "Portland",
+   "street": "1945 NW Pettygrove St",
+   "zip": "97209",
+   "phone": "(503) 228-7281",
+   "website": "https://www.dovelewis.org/",
+   "service_area": "Portland metro",
+   "run_by": "nonprofit emergency and specialty animal hospital",
+   "about": "DoveLewis is a nonprofit emergency and specialty animal hospital in northwest Portland that takes walk-in emergencies 24 hours a day, every day. Households that qualify financially can apply for a discounted exam by appointment (Friday to Sunday) and no-cost euthanasia; approval depends on proof of income or government assistance and on fund availability. The discount covers the exam only, not diagnostics, surgery or hospitalization. Other payment routes are Cherry, CareCredit and Scratchpay.",
+   "services": [
+    "24/7 emergency and critical care",
+    "specialty medicine",
+    "discounted exams for qualifying households",
+    "no-cost euthanasia for qualifying households",
+    "financing through Cherry, CareCredit and Scratchpay"
+   ],
+   "eligibility": "Discounted exam and no-cost euthanasia require an approved financial aid application with proof of income or government assistance, subject to approval and fund availability.",
+   "prices": [
+    {
+     "item": "discounted veterinary exam (approved financial aid)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane euthanasia (approved financial aid)",
+     "price": "$0",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Emergencies: walk in any time. Discounted exams: complete the online financial aid application, then book; a 50% deposit holds the appointment.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "Cherry payment plans, CareCredit and Scratchpay accepted as financing partners; 50% deposit for discounted exam appointments.",
+   "species": "",
+   "src": [
+    "https://www.dovelewis.org/",
+    "https://www.dovelewis.org/pet-owners/costs-financial-aid"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
