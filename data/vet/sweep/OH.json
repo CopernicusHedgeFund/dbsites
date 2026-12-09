@@ -41,7 +41,13 @@
   "Logan": "2026-12-09",
   "Loveland": "2026-12-09",
   "Mansfield": "2026-12-09",
-  "Milford": "2026-12-09"
+  "Milford": "2026-12-09",
+  "Mount Gilead": "2026-12-09",
+  "Powell": "2026-12-09",
+  "Springfield": "2026-12-09",
+  "Stow": "2026-12-09",
+  "Warren": "2026-12-09",
+  "Youngstown": "2026-12-09"
  },
  "records": [
   {
@@ -1944,6 +1950,110 @@
    "species": "",
    "src": [
     "https://www.homelesspets.org/clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Delaware County Public Low-Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Delaware",
+   "street": "4920 OH-37",
+   "zip": "43015",
+   "phone": "(740) 369-7387",
+   "website": "https://hsdcohio.org/spay-neuter-dental/",
+   "service_area": "Delaware County, Ohio, including Powell",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Delaware County runs a public low-cost clinic, described on its site as affordable care to combat pet overpopulation and support wellness. Spay and neuter appointments are booked through its online system and are non-refundable, with rescheduling requested at least 48 hours ahead. Drop-off is between 8 and 9 AM on surgery day and pets are typically ready for pickup before 4:30 PM. Cats need individual labeled carriers or pay $10 for a cardboard one, and dogs over 90 pounds are not accepted for spay/neuter. Overnight boarding after 5 PM costs $24.",
+   "services": [
+    "dog and cat spay and neuter",
+    "trap-neuter-return program",
+    "food pantry",
+    "senior pet care program"
+   ],
+   "eligibility": "Dogs over 90 lbs not accepted for spay/neuter surgery; cats must arrive in individual labeled carriers.",
+   "prices": [
+    {
+     "item": "canine neuter (male)",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay (female)",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter or spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cardboard cat carrier",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "overnight boarding fee after 5 PM",
+     "price": "$24",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online through the secure booking system on the clinic page; drop-off 8-9am on surgery day.",
+   "hours": "Drop-off 8:00-9:00 AM on surgery day; pickup typically before 4:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsdcohio.org/spay-neuter-dental/",
+    "https://hsdcohio.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Morrow County Food and Medical Help",
+   "kinds": [
+    "pet_food",
+    "bill_help",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Mount Gilead",
+   "street": "16 S Main St Suite 103",
+   "zip": "43338",
+   "phone": "419-947-5791",
+   "website": "https://www.hsofmc.org/food--medical-help.html",
+   "service_area": "Morrow County, Ohio",
+   "run_by": "nonprofit humane society (Humane Society of Morrow County)",
+   "about": "The Humane Society of Morrow County helps low-income households in the county with pet food, limited pet medical costs and spay/neuter. Families receiving federal, state or local assistance such as SNAP, HEAP, WIC, Medicaid, SSI or SSDI may qualify, as may households with income at or under 185% of the federal poverty guideline. The food pantry is temporary help, by appointment pickup only, and food is not always available. It also hosts cat-only spay/neuter clinics with the Rascal Unit, a low-cost vaccine clinic and rabies and microchip clinics.",
+   "services": [
+    "pet food pantry (appointment pickup)",
+    "limited financial help with pet medical costs",
+    "spay/neuter assistance",
+    "cat-only spay/neuter clinics with the Rascal Unit",
+    "low-cost vaccine, rabies and microchip clinics"
+   ],
+   "eligibility": "Morrow County residency required for spay/neuter assistance. Qualify through assistance such as Ohio Direction Card, HEAP, WIC, Section 8, Medicaid, SSI/SSDI, or income not above 185% of the federal poverty guideline; applicants must not breed pets and must keep pets in healthy condition.",
+   "prices": [
+    {
+     "item": "cat spay/neuter at Rascal Unit clinic, per cat plus $1.50 admin fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 419-947-5791 to discuss pet food or medical help; spay/neuter clinic registration is in person only, about 30 days before each clinic.",
+   "hours": "Dec 2026 outreach hours: Mon 4-5:30pm, Fri 4:30-6pm, some Saturdays 2-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Co-payment asked for spay/neuter assistance when possible.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsofmc.org/food--medical-help.html",
+    "https://www.hsofmc.org/"
    ],
    "checked": "December 2026"
   }
