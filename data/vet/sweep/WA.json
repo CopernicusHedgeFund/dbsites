@@ -37,7 +37,13 @@
   "Monroe": "2026-12-09",
   "Salmon Creek": "2026-12-09",
   "Spokane Valley": "2026-12-09",
-  "Walla Walla": "2026-12-09"
+  "Walla Walla": "2026-12-09",
+  "Woodinville": "2026-12-09",
+  "Yakima": "2026-12-09",
+  "Bothell": "2026-12-09",
+  "Bremerton": "2026-12-09",
+  "East Wenatchee": "2026-12-09",
+  "Edgewood": "2026-12-09"
  },
  "records": [
   {
@@ -738,42 +744,40 @@
    "state": "WA",
    "name": "Yakima Humane Society Spay & Neuter Clinic",
    "kinds": [
-    "spay_neuter",
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Yakima",
    "street": "106 S 6th Ave",
    "zip": "98902",
    "phone": "509-426-2460",
-   "website": "https://yakimahumane.org/spay-and-neuter/pricing/",
-   "service_area": "Yakima and Kittitas counties area; low-income owners of privately owned pets",
-   "run_by": "nonprofit humane society",
-   "about": "Yakima Humane Society, a 501(c)(3), is authorized by Washington State to offer low-cost spay and neuter for privately owned pets whose owners are low-income. Every dog and cat surgery package is a flat price and includes a rabies vaccine, a core combination vaccine, a microchip and an e-collar. Add-on vaccines, flea treatment, deworming and pre-anesthetic bloodwork are priced separately. The same organization runs the Ellensburg Humane Society shelter.",
+   "website": "https://yakimahumane.org/",
+   "service_area": "Yakima and statewide; no geographic restrictions",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Yakima Humane Society runs a high-volume, low-cost spay and neuter clinic in downtown Yakima for privately owned cats and dogs. As a 501(c)(3) nonprofit authorized by Washington State, it serves owners whose household income is at or below published limits. Surgery packages are a flat price and include vaccines, a microchip and an e-collar. Low-cost add-ons such as vaccines, flea treatment and deworming are listed on its price page.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "rabies and core vaccines",
-    "microchips",
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "rabies and DA2PP/HCP vaccines",
+    "Bordetella vaccine",
+    "microchip",
     "flea and tick treatment",
     "deworming",
-    "pre-anesthetic bloodwork"
+    "pre-anesthetic bloodwork",
+    "free altering for owners redeeming a pet from the shelter (Fresh Start Fix)"
    ],
-   "eligibility": "Household income at or below: 1 person $53,100; 2 $60,700; 3 $68,300; 4 $75,850; 5 $81,950; 6 $88,000; 7 $94,100; 8 $100,150.",
+   "eligibility": "Household income must be at or below: 1 person $53,100; 2 people $60,700; 3 people $68,300; 4 people $75,850; 5 people $81,950; 6 people $88,000; 7 people $94,100; 8 people $100,150.",
    "prices": [
     {
-     "item": "dog spay or neuter package (any size)",
+     "item": "dog spay or neuter package (any size, includes rabies, DA2PP, microchip, e-collar)",
      "price": "$99",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat spay or neuter package",
+     "item": "cat spay or neuter package (includes rabies, HCP, microchip, e-collar)",
      "price": "$99",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "DA2PP vaccine (dog)",
-     "price": "$25",
      "as_shown": "December 2026"
     },
     {
@@ -782,8 +786,18 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "DA2PP vaccine (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "microchip",
      "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test (cats)",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
@@ -792,14 +806,17 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule an appointment through the clinic's scheduling page or call 509-426-2460.",
-   "hours": "",
+   "booking": "Email, call 509-426-2460 or visit in person during business hours to schedule.",
+   "hours": "Mon-Thu 8:00am-4:00pm; closed Fri-Sun",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://yakimahumane.org/spay-and-neuter/pricing/",
-    "https://yakimahumane.org/locations/ellensburg/"
+    "https://yakimahumane.org/locations/ellensburg/",
+    "https://www.yakimahumane.org/locations/clinic",
+    "https://yakimahumane.org/spay-and-neuter/scheduling/",
+    "https://yakimahumane.org/services/programs/"
    ],
    "checked": "December 2026"
   },
@@ -1032,6 +1049,222 @@
    "src": [
     "https://edit-bmhs.squarespace.com/spay-and-neuter",
     "https://edit-bmhs.squarespace.com/preventative-care-clinic-faqs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Homeward Pet Adoption Center Public Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Woodinville",
+   "street": "13132 NE 177th Place",
+   "zip": "98072",
+   "phone": "425.488.4444",
+   "website": "https://www.homewardpet.org/",
+   "service_area": "Eastside King County and Snohomish County including Woodinville and Bothell",
+   "run_by": "nonprofit animal shelter",
+   "about": "Homeward Pet in Woodinville runs a public spay and neuter clinic with lower-cost surgery for dogs and cats from households that qualify by yearly income. Surgery packages include vaccines, and appointments open the first Wednesday of each month for the following month. The Last Litter program spays or neuters an owned adult at no cost when an adoptable litter is surrendered.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines included with surgery",
+    "microchip",
+    "Last Litter program"
+   ],
+   "eligibility": "Qualification is based on 2025 taxable household income before deductions, by county and household size.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 3-40 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 41-75 lb",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 75+ lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "24PetWatch microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online form only; slots open the first Wednesday of the month at 3pm for the next month's surgery days; one pet per appointment; no waitlist.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment collected before surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.homewardpet.org/services/public-spay-neuter-clinic/",
+    "https://www.homewardpet.org/services/last-litter-program/",
+    "https://www.homewardpet.org/services/homeward-vet/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Wenatchee Valley Humane Society Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Wenatchee",
+   "street": "",
+   "zip": "",
+   "phone": "509-888-2275",
+   "website": "https://www.wenatcheehumane.org/",
+   "service_area": "Wenatchee Valley, including East Wenatchee",
+   "run_by": "nonprofit humane society",
+   "about": "The Wenatchee Valley Humane Society operates a veterinary clinic for income-qualified pet owners. Households are asked only for a self-attestation that their income falls within the guidelines for their household size; no paystubs or tax returns are required. The society also offers a trap-neuter-return program for community cats. Clinic appointments are by phone and run on weekdays during the day. The society, which also operates the area's animal control and shelter, says many households assume they will not qualify but the income thresholds are higher than expected. Community cat trap-neuter-return appointments are handled through a separate program contact.",
+   "services": [
+    "income-qualified veterinary care",
+    "trap-neuter-return for community cats"
+   ],
+   "eligibility": "Income-qualified households based on household size; income is self-attested, with no paperwork uploads.",
+   "prices": [
+    {
+     "item": "community cat TNR",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the clinic at 509-888-2275 to schedule.",
+   "hours": "Mon-Fri 7:30am-3:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.wenatcheehumane.org/",
+    "https://www.wenatcheehumane.org/veterinary-care",
+    "https://www.wenatcheehumane.org/tnr"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Kitsap Humane Society Veterinary Lifesaving Center and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Silverdale",
+   "street": "9167 Dickey Road NW",
+   "zip": "98383",
+   "phone": "(360) 692-6977",
+   "website": "https://www.kitsap-humane.org/",
+   "service_area": "Kitsap County and Mason County residents (serves Bremerton area)",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Kitsap Humane Society runs a community veterinary clinic in Silverdale for income-qualified households in Kitsap and Mason counties. It covers routine care and minor illness by appointment, low-cost spay and neuter, and a monthly walk-in vaccine and microchip clinic. A separate pet food pantry gives qualifying residents a month of dog or cat food. The clinic is not an urgent care or emergency service and takes no walk-ins, so owners with critical cases are sent to other hospitals in the area. Fees at the clinic are kept low for qualifying families, and some vaccines given at surgery appointments are provided free through a grant.",
+   "services": [
+    "routine exams and minor illness care by appointment",
+    "low-cost spay and neuter",
+    "Last Litter program for owned mother cats and dogs",
+    "monthly walk-in vaccine and microchip clinic",
+    "free dog and cat food from the pet food pantry"
+   ],
+   "eligibility": "Residents of Kitsap or Mason County with household income below 80% of the Kitsap County median: 1 person $69,650; 2 people $79,600; 3 people $89,550; 4 people $99,450; 5 people $107,450; 6 people $123,350; 7 people $131,300. Pantry: residents of Kitsap or Mason County facing hardship; pets must be spayed or neutered or the owner willing to work toward it.",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: rabies, FVRCP, DHPP, Bordetella, lepto or deworming (each)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter appointment deposit (cat)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter appointment deposit (dog)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic: call 360.692.6977 x2023 or email; no walk-ins; spay/neuter booked online with a deposit. Vaccine clinic: walk-in, first come first served. Pantry: walk-in noon-4pm daily, first-time applicants fill in an application.",
+   "hours": "Clinic Mon, Tue, Thu, Fri 8:30am-5pm; pet food pantry daily noon-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kitsap-humane.org/vet-services/vlc/",
+    "https://www.kitsap-humane.org/vet-services/low-cost-spayneuter/",
+    "https://www.kitsap-humane.org/vet-services/vaccination-microchip-clinics/",
+    "https://www.kitsap-humane.org/resources/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Tacoma & Pierce County Vaccine, Spay/Neuter and Pet Food Programs",
+   "kinds": [
+    "vaccines",
+    "spay_neuter",
+    "pet_food",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Tacoma",
+   "street": "2608 Center Street",
+   "zip": "98409",
+   "phone": "(253) 383-2733",
+   "website": "https://www.thehumanesociety.org/",
+   "service_area": "Pierce County, including Edgewood",
+   "run_by": "nonprofit humane society",
+   "about": "Tacoma Humane offers a monthly appointment-only Vaccine & Wellness Clinic with free core DA2PP and FVRCP vaccines and lower-cost rabies vaccines, microchips, flea treatment and deworming for income-qualifying people. It also runs a spay/neuter and wellness voucher program for Pierce County households through participating vets, and a free pet food and supply pantry. The society's adoption center is closed Mondays. Clinics are for basic wellness only and cannot diagnose or treat illness or injury, so sick pets must be rescheduled. Pantry visits need no appointment, and satellite pantry sites operate at partner locations around Pierce County.",
+   "services": [
+    "free DA2PP and FVRCP vaccines at clinic",
+    "low-cost rabies vaccine, microchip, flea treatment, deworming",
+    "spay/neuter and wellness vouchers",
+    "free pet food pantry"
+   ],
+   "eligibility": "Clinic eligibility may depend on household income, residency and funding. Voucher program income limits (annual): 1 person $42,300; 2 people $48,350; 3 people $54,400; 4 people $60,400; 5 people $65,250; 6 people $70,100. Max two pets per household.",
+   "prices": [
+    {
+     "item": "microchip with national registration (income-qualifying, monthly clinic)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic by appointment only, booked online about a week before each monthly Wednesday clinic (next: Dec 16). Voucher applications closed until January 4, 2027 at 10am. Pantry: walk in Wednesdays and Saturdays noon-4pm.",
+   "hours": "Pet food pantry Wed and Sat noon-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Debit, credit and cash; no CareCredit or checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thehumanesociety.org/animal-services/vaccine-wellness-clinic/",
+    "https://www.thehumanesociety.org/animal-services/spay-neuter-services/",
+    "https://www.thehumanesociety.org/animal-services/pet-food-pantry/",
+    "https://www.thehumanesociety.org/animal-services/microchipping-services/"
    ],
    "checked": "December 2026"
   }
