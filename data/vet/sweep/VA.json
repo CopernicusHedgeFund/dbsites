@@ -4,7 +4,8 @@
  "cities": {
   "Virginia Beach": "2026-12-09",
   "Richmond": "2026-12-09",
-  "Alexandria": "2026-12-09"
+  "Alexandria": "2026-12-09",
+  "Woodbridge": "2026-12-09"
  },
  "records": [
   {
@@ -474,6 +475,83 @@
    "species": "dogs and cats",
    "src": [
     "https://www.loudoun.gov/3906"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Anicira Veterinary Center of Manassas",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "bill_help",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Manassas",
+   "street": "9975 Pennsylvania Ave",
+   "website": "https://anicira.org/services/spay-neuter-surgery-manassas/",
+   "service_area": "Manassas, Manassas Park and Prince William County (including Woodbridge); financial help limited to those areas",
+   "run_by": "nonprofit veterinary hospital (Anicira)",
+   "about": "Anicira's Manassas hospital was founded in 2012 to bring affordable spay/neuter to Northern Virginia and has since added vaccines, microchips, dentistry, surgery and end-of-life care. Spay/neuter is offered to everyone at posted prices, with discounted rates for registered animal welfare and rescue groups. At the time of the pages, sick and wellness care was limited to established clients. Residents of Manassas and Prince William County with income at or below 200% of the federal poverty level may get reduced-cost or free spay/neuter, and a Pit Fix program offers $40 surgery for pit bull type dogs.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines and microchips",
+    "wellness and sick visits for established clients",
+    "dentistry and surgery",
+    "end-of-life care",
+    "discounted rescue spay/neuter"
+   ],
+   "eligibility": "Reduced-cost or free spay/neuter for Manassas or Prince William County residents on assistance programs (SNAP, TANF, public housing) or with income at or below 200% of the federal poverty level, shown by documents such as a tax return. Sashi's Fund helps Medicaid-qualified pet families in Manassas, Manassas Park and Prince William County. Pet must be at least 8 weeks old and 2 pounds. Sick and wellness care for established clients only.",
+   "prices": [
+    {
+     "item": "spay, female",
+     "price": "$269",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter, male",
+     "price": "$189",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Fix spay/neuter, pit bull and mixes",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "well office visit",
+     "price": "$61",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick office visit",
+     "price": "$81",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$39",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the hospital to discuss help paying for surgery or to schedule; a deposit is required for surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through Cherry, Scratchpay, Varidi and CareCredit",
+   "species": "dogs and cats",
+   "src": [
+    "https://anicira.org/services/spay-neuter-surgery-manassas/",
+    "https://anicira.org/services/primary-and-preventive-care-manassas/",
+    "https://anicira.org/financial-help-manassas/",
+    "https://anicira.org/locations/anicira-manassas/"
    ],
    "checked": "December 2026"
   }
