@@ -20,7 +20,8 @@
   "Ashburn": "2026-12-09",
   "Short Pump": "2026-12-09",
   "Suffolk": "2026-12-09",
-  "Chesapeake": "2026-12-09"
+  "Chesapeake": "2026-12-09",
+  "Lynchburg": "2026-12-09"
  },
  "records": [
   {
@@ -861,6 +862,90 @@
     "https://chesapeakehumane.org/spay-neuter/",
     "https://chesapeakehumane.org/pet-food-pantry/",
     "https://chesapeakehumane.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Lynchburg Humane Society Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "dental",
+    "free_vet"
+   ],
+   "city": "Evington",
+   "street": "29 Mortimer Dr",
+   "phone": "434-207-2612",
+   "website": "https://lynchburghumane.org/services/spay-neuter-clinic/",
+   "service_area": "Lynchburg and central Virginia; moving to a new regional veterinary center at 1211 Old Graves Mill Rd, Lynchburg after December 17, 2026",
+   "run_by": "nonprofit humane society",
+   "about": "The Lynchburg Humane Society's spay/neuter clinic in Evington describes itself as offering high-quality, low-cost spay/neuter, and says it has fixed more than 91,000 dogs and cats. It also gives free walk-in HCP and DA2PP vaccines for dogs and cats on weekdays, thanks to Petco Love, and sells wellness exams, other vaccines, microchips and dog dental cleanings at posted prices. Outdoor community cats get surgery, rabies vaccine and an ear tip for a set fee. The clinic is moving to a new regional veterinary center on the shelter campus, with appointments limited until December 17.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "free walk-in HCP and DA2PP vaccines",
+    "wellness appointments",
+    "microchips",
+    "dog dental cleanings",
+    "community cat spay/neuter with ear tip"
+   ],
+   "eligibility": "Free vaccines are walk-in with no appointment; only HCP and DA2PP vaccines are free. Unsocial cats must come in a humane trap. Rabies vaccine required unless current proof is shown.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, under 80 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 80 lbs and over",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "outdoor community cat spay/neuter with rabies vaccine and ear tip",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness appointment",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental cleaning",
+     "price": "$355",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling deposit per pet",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call 434-207-2612; non-refundable deposit of $55 per pet applied to the bill. Trapped community cats: up to 2 walk-ins Mon-Wed.",
+   "hours": "Clinic Mon-Thu 6:30am-4pm; free vaccine walk-in 10am-2pm Mon-Thu; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lynchburghumane.org/services/spay-neuter-clinic/"
    ],
    "checked": "December 2026"
   }
