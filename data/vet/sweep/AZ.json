@@ -19,7 +19,10 @@
   "Apache Junction": "2026-12-09",
   "Buckeye": "2026-12-09",
   "Avondale": "2026-12-09",
-  "Goodyear": "2026-12-09"
+  "Goodyear": "2026-12-09",
+  "Tortolita": "2026-12-09",
+  "Anthem": "2026-12-09",
+  "Flagstaff": "2026-12-09"
  },
  "records": [
   {
@@ -576,6 +579,45 @@
    "src": [
     "https://petzplace.com/",
     "https://petzplace.com/dr-ryans-veterinary-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "High Country Humane Low-Cost Clinics and Pet Food Bank",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "euthanasia",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Flagstaff",
+   "street": "11665 N Highway 89",
+   "zip": "86004",
+   "phone": "928-526-0742",
+   "website": "https://highcountryhumane.org/services/",
+   "service_area": "Flagstaff and Coconino County",
+   "run_by": "nonprofit animal shelter",
+   "about": "High Country Humane, the Flagstaff-area animal shelter, offers several low-cost services for local pet owners. A vaccination clinic for dogs and cats runs on the first Saturday of each month at the main campus, first come first served for the first 40 pets. Low-cost spay and neuter surgery is bookable online for Flagstaff and Coconino County residents, a donation-supported pet food bank gives free dog and cat food to qualifying residents, and low-cost euthanasia is available.",
+   "services": [
+    "monthly low-cost vaccination clinic",
+    "low-cost spay and neuter with vaccines and microchips",
+    "pet food bank",
+    "low-cost euthanasia",
+    "community cat TNR"
+   ],
+   "eligibility": "Spay/neuter and pet food bank are for Flagstaff/Coconino County residents; food bank is for qualifying community members. Euthanasia is not offered as an emergency or at-home service.",
+   "prices": [],
+   "booking": "Vaccine clinic: first Saturday of every month at the main campus, no appointment, first 40 pets. Spay/neuter: book online. Call 928-526-0742 for other services.",
+   "hours": "Main campus 11am-5pm Thursday-Tuesday, closed Wednesdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://highcountryhumane.org/",
+    "https://highcountryhumane.org/services/"
    ],
    "checked": "December 2026"
   }
