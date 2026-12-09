@@ -1,7 +1,11 @@
 {
  "state": "VA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Virginia Beach": "2026-12-09",
+  "Richmond": "2026-12-09",
+  "Alexandria": "2026-12-09"
+ },
  "records": [
   {
    "state": "VA",
@@ -47,31 +51,67 @@
    "name": "Virginia Beach SPCA Pet Pantry and Clinic",
    "kinds": [
     "low_cost_vet",
-    "pet_food"
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Virginia Beach",
    "street": "3040 Holland Rd",
    "zip": "23453",
-   "phone": "(757) 427-0070",
-   "website": "https://vbspca.com/petpantry/",
-   "service_area": "Virginia Beach, Suffolk and Portsmouth residents (pantry)",
+   "phone": "(757) 427-0071",
+   "website": "https://vbspca.com/vbspca-clinic/",
+   "service_area": "Virginia Beach and surrounding Hampton Roads; pantry for Virginia Beach, Suffolk and Portsmouth residents",
    "run_by": "nonprofit SPCA",
    "about": "The Virginia Beach SPCA operates a pet pantry that gives donation-based pet food to qualifying households, and a clinic described as offering low-cost services so pets can stay in their homes. Its financial resources page lists local and national groups that help with vet bills and notes CareCredit is accepted at its clinic. The pantry serves only residents of three cities and asks for photo ID, proof of income or assistance, and proof that pets are fixed and vaccinated for rabies. Amounts depend on pet size, the number of pets and supply, and food may not be resold. The shelter and clinic share one campus on Holland Road.",
    "services": [
+    "income-based wellness exams and care",
+    "spay and neuter for dogs and cats",
+    "walk-in vaccine clinics",
     "pet pantry food",
-    "low-cost clinic services",
     "list of financial assistance resources"
    ],
-   "eligibility": "Pantry: age 18 or older; photo ID with a current address in Virginia Beach, Suffolk or Portsmouth; proof of government assistance or household income of $35,000 or less; list of household members over 18; proof pets are spayed/neutered and current on rabies vaccine.",
-   "prices": [],
-   "booking": "Pantry application required; food picked up during regular business hours with a Pet Pantry card. Clinic phone (757) 427-0071.",
-   "hours": "Clinic: Mon-Fri 9am-5pm, Sat 9am-1pm; surgery drop-off 8am-8:45am",
+   "eligibility": "Low-cost pricing: household income under $65,000, active duty military, reservists and dependents, or first responders. Spay/neuter and walk-in vaccine clinics open to all regardless of income. Pantry: age 18+, photo ID with Virginia Beach, Suffolk or Portsmouth address, proof of government assistance or household income of $35,000 or less, proof pets are spayed/neutered and current on rabies.",
+   "prices": [
+    {
+     "item": "canine spay, household under $65,000",
+     "price": "$180-$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, household under $65,000",
+     "price": "$150-$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, household over $65,000",
+     "price": "$280-$355",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, household over $65,000",
+     "price": "$250-$330",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online request form or phone (757) 427-0071; surgical appointments need at least 2 business days notice and a deposit; bring proof of income. Pantry requires an application.",
+   "hours": "Clinic Mon-Fri 9am-5pm, Sat 9am-1pm; surgery drop-off 8am-8:45am",
    "open_24h_confirmed": false,
    "payment": "CareCredit accepted",
    "species": "dogs and cats",
    "src": [
     "https://vbspca.com/petpantry/",
-    "https://vbspca.com/financial-assistance/"
+    "https://vbspca.com/financial-assistance/",
+    "https://vbspca.com/vbspca-clinic/"
    ],
    "checked": "December 2026"
   },
@@ -161,6 +201,212 @@
    "species": "dogs and cats",
    "src": [
     "https://www.loudoun.gov/petpantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia Beach SPCA Wellness Clinic at PetSmart Hilltop",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Virginia Beach",
+   "street": "501 Hilltop Plaza",
+   "zip": "23454",
+   "phone": "(757) 427-0071",
+   "website": "https://vbspca.com/petsmart-vaccine-clinic/",
+   "service_area": "Virginia Beach and Hampton Roads",
+   "run_by": "nonprofit SPCA",
+   "about": "A preventative-care clinic run by the Virginia Beach SPCA inside the PetSmart at Hilltop Plaza. It offers wellness exams, vaccines, nail trims, ear cleaning and microchips at posted prices with no income requirement. It handles routine care only; sick, injured or surgical pets go to the full-service clinic on Holland Road. Pets that are not yet spayed or neutered must prepay for surgery at the visit so it can be scheduled.",
+   "services": [
+    "wellness exam",
+    "vaccines",
+    "microchip",
+    "nail trim and ear cleaning"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness examination",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "H3N2 influenza",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (Home Again)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By phone or email at (757) 427-0071; online booking listed as coming soon.",
+   "hours": "Mon, Fri 9am-4:30pm; Tue, Thu 10:30am-6:30pm; Sat 9am-3pm; Wed and Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vbspca.com/petsmart-vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Richmond Animal League Loving Spay + Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "free_vet"
+   ],
+   "city": "Richmond",
+   "street": "11401 International Dr",
+   "zip": "23236",
+   "phone": "",
+   "website": "https://www.ral.org/spay-neuter-clinic",
+   "service_area": "Richmond and surrounding counties",
+   "run_by": "nonprofit (Richmond Animal League)",
+   "about": "The Richmond Animal League's clinic does high-volume spay and neuter surgery, mainly for shelters, rescues and people who trap, neuter, vaccinate and return community cats, who receive free surgery and rabies vaccine. It also offers a limited number of reduced-price appointments each month to pet owners, with priority for low-income households, and services are free for owners who meet low-income requirements. Prices were scheduled to rise on July 1, 2026. Extras such as vaccines, microchips and flea medicine are sold only on surgery day.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "free surgery for community cat TNVR",
+    "rabies and other vaccines on surgery day",
+    "microchip on surgery day"
+   ],
+   "eligibility": "Private-owner appointments are limited and prioritize low-income households; online request form, not guaranteed. Cats at least 4 months and dogs at least 5 months and 3 pounds or more; dogs over 120 pounds not accepted; short-nosed breeds case by case. Proof of current rabies vaccine needed or the clinic gives it for an added fee. Richmond city residents may qualify for reduced cost through the Kara and Eden Project.",
+   "prices": [],
+   "booking": "Complete the online appointment request form; staff follow up, which may take several days. Email clinic@ral.org.",
+   "hours": "Clinic address visit hours: Tue-Fri 3-6pm, Sat-Sun 12-5pm; otherwise appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ral.org/spay-neuter-clinic",
+    "https://www.ral.org/posts/spay-neuter-faqs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Richmond SPCA Susan M. Markel Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Richmond",
+   "street": "2519 Hermitage Rd",
+   "zip": "23220",
+   "phone": "804-521-1330",
+   "website": "https://richmondspca.org/pet-help/veterinary-services/full-service-hospital/",
+   "service_area": "Richmond, Hanover, Henrico, Chesterfield, Goochland and Prince George",
+   "run_by": "nonprofit SPCA",
+   "about": "The Richmond SPCA's hospital provides reduced-cost outpatient care for dogs and cats, prioritized for guardians who need it most. It is not an emergency facility. At the time of the page it was at capacity and accepting new patients only for spay and neuter; active patients include pets adopted from the SPCA within 12 months by residents of the service area, or pets seen at the hospital within three years. New patients must qualify by income and are onboarded as capacity allows.",
+   "services": [
+    "reduced-cost exams and outpatient care",
+    "spay and neuter",
+    "technician appointments"
+   ],
+   "eligibility": "Active patients: adopted from the Richmond SPCA within 12 months by guardians in the service area, or seen at the hospital in the last three years. New patients must income qualify and are admitted when capacity allows; currently new patients for spay/neuter only.",
+   "prices": [
+    {
+     "item": "appointment deposit, veterinary exam",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit, technician",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 804-521-1330 or email clientservices@richmondspca.org; surgery deposit equals 50% of estimated cost.",
+   "hours": "Mon-Thu 8am-12pm and 1pm-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://richmondspca.org/pet-help/veterinary-services/full-service-hospital/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Animal Welfare League of Alexandria Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Alexandria",
+   "street": "4101 Eisenhower Ave",
+   "zip": "22304",
+   "phone": "703-746-4774",
+   "website": "https://alexandriaanimals.org/programs-and-services/snassist",
+   "service_area": "Northern Virginia partner clinics; vouchers sold in person in Alexandria",
+   "run_by": "nonprofit animal welfare league",
+   "about": "The Animal Welfare League of Alexandria sells subsidized spay/neuter vouchers to pet owners with household income under $60,000 who have no other means to pay. The voucher is bought in person with photo ID and used at a chosen partner veterinary clinic in northern Virginia within three months. The fee covers surgery, take-home pain medication and an e-collar if needed, but not vaccines, microchips or complications. The league also helps low-income Alexandria residents with emergency vet costs as funding allows.",
+   "services": [
+    "spay and neuter vouchers",
+    "limited help with emergency vet bills for low-income Alexandria residents"
+   ],
+   "eligibility": "Age 18+, household income under $60,000, no other means to pay; photo ID. Cats must have current rabies and FVRCP; dogs rabies and distemper. No vouchers for English or French bulldogs; extra fee for flat-faced breeds. Bill help is for low-income Alexandria residents.",
+   "prices": [
+    {
+     "item": "male dog neuter voucher",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay voucher",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter voucher",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay voucher",
+     "price": "$140",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy voucher in person during business hours (cash, check or card), then book surgery with the partner clinic; vouchers expire after three months and are non-refundable. Bill help: community@AlexandriaAnimals.org or 703-746-4774.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://alexandriaanimals.org/programs-and-services/snassist",
+    "https://alexandriaanimals.org/other-community-services"
    ],
    "checked": "December 2026"
   }
