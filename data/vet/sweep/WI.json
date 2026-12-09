@@ -1,7 +1,14 @@
 {
  "state": "WI",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Madison": "2026-12-09",
+  "Middleton": "2026-12-09",
+  "Waukesha": "2026-12-09",
+  "Appleton": "2026-12-09",
+  "Green Bay": "2026-12-09",
+  "Wauwatosa": "2026-12-09"
+ },
  "records": [
   {
    "state": "WI",
@@ -123,6 +130,157 @@
    "species": "",
    "src": [
     "https://www.petsgohome.org/9mol"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Wisconsin Community Veterinary Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip",
+    "pet_food",
+    "free_vet"
+   ],
+   "city": "Madison",
+   "street": "4475 Robertson Rd",
+   "zip": "53714",
+   "phone": "608-224-1400",
+   "website": "https://www.wicvc.org/",
+   "service_area": "Madison and Dane County; also serves more than 60 area shelters and rescues",
+   "run_by": "nonprofit program of Shelter From the Storm Animal Alliance",
+   "about": "Wisconsin Community Veterinary Center is a nonprofit full-service veterinary clinic on Madison's east side, run as a program of Shelter From the Storm Animal Alliance, a 501(c)3 welfare organization. It aims at affordable, accessible care for the public and for rescues. It does high-volume spay and neuter surgery four days a week, runs weekly pre-registered vaccine clinics with no exam fee, and offers wellness visits, dental care, special surgeries and an outdoor cat package. A Lifeline program subsidizes or fully covers some care for low-income families, and a thrift store and pet food pantry sit on site. It also trains veterinary externs.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "outdoor cat spay/neuter package with rabies vaccine, flea and ear mite treatment and ear tip",
+    "weekly vaccine clinics with no exam fee",
+    "wellness and sick-pet visits",
+    "dental care from cleanings to extractions",
+    "special surgeries",
+    "microchips",
+    "puppy and kitten vaccine bundles",
+    "online pharmacy",
+    "pay-what-you-can thrift store",
+    "free pet food pantry"
+   ],
+   "eligibility": "Lifeline Veterinary Care Program is for low-income families; the site does not publish an income limit. Outdoor cat package is for barn, community and outdoor cats. Vaccine clinics are for healthy pets and require pre-registration.",
+   "prices": [
+    {
+     "item": "routine wellness visit (dog or cat)",
+     "price": "$40",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "sick or injured urgent wellness visit",
+     "price": "$60",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$20",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year (proof of previous vaccine required)",
+     "price": "$30",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "DHPP distemper vaccine, 1 year (dog)",
+     "price": "$20",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "FVRCP vaccine, 1 year (cat)",
+     "price": "$20",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "Bordetella intranasal vaccine (dog)",
+     "price": "$25",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "fecal exam",
+     "price": "$35",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$30",
+     "as_shown": "prices current as of 9/21/2026"
+    },
+    {
+     "item": "puppy bundle 1 (8 to 11 weeks)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten bundle 1 (8 to 11 weeks)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consult (required before a dental procedure)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call. Vaccine clinics need pre-registration (online or by phone). Outdoor cats can be dropped off Monday to Wednesday 8am to 12pm without an appointment unless noted. Dental procedures typically book two or more months ahead.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cherry payment plans, from 6 weeks interest-free up to 60 months, subject to approval.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wicvc.org/",
+    "https://www.wicvc.org/wellness",
+    "https://www.wicvc.org/vaccineclinics",
+    "https://www.wicvc.org/spay-neuter",
+    "https://www.wicvc.org/lifeline",
+    "https://www.wicvc.org/thriftstore",
+    "https://www.wicvc.org/cherry",
+    "https://www.wicvc.org/dental-care",
+    "https://www.wicvc.org/outdoorcatprogram",
+    "https://www.wicvc.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "VCA Milwaukee Emergency Center for Animals",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Greenfield",
+   "street": "3670 South 108th Street",
+   "zip": "53228",
+   "phone": "414-543-7387",
+   "website": "https://vcahospitals.com/milwaukee-emergency",
+   "service_area": "Milwaukee area, including Wauwatosa, West Allis and surrounding counties",
+   "run_by": "VCA Animal Hospitals (private hospital chain)",
+   "about": "VCA Milwaukee Emergency Center for Animals is a veterinary hospital in Greenfield that provides emergency and critical care around the clock. It opened under private ownership in 2009 and joined VCA in 2017. Its own page lists it as open 24 hours on every day of the week, and says some individual services may not be available at all hours, so callers should phone ahead for a particular service. It is a full-price emergency hospital, not a low-cost clinic.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "emergency care for dogs, cats and exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 414-543-7387 for a medical emergency; an alternate line is 414-509-5200.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://vcahospitals.com/milwaukee-emergency/hospital"
    ],
    "checked": "December 2026"
   }
