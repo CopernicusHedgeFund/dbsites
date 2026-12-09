@@ -67,7 +67,13 @@
   "Tyler": "2026-12-09",
   "Watauga": "2026-12-09",
   "Wichita Falls": "2026-12-09",
-  "Wylie": "2026-12-09"
+  "Wylie": "2026-12-09",
+  "Atascocita": "2026-12-09",
+  "Beaumont": "2026-12-09",
+  "Belton": "2026-12-09",
+  "Brenham": "2026-12-09",
+  "Bryan": "2026-12-09",
+  "Cedar Hill": "2026-12-09"
  },
  "records": [
   {
@@ -1838,6 +1844,112 @@
     "https://fixwesttexas.org/contact/",
     "https://fixwesttexas.org/end-of-life-euthanasia-program/",
     "https://fixwesttexas.org/community-cats/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Brenham Animal Services Spay/Neuter Assistance Program (SNAP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Brenham",
+   "street": "1804 Longwood Drive",
+   "zip": "77833",
+   "phone": "979-337-7351",
+   "website": "https://docs.cityofbrenham.org/city_government/departments/animal_services/spay_neuter_assistance_program.php",
+   "service_area": "Washington County, Texas",
+   "run_by": "city animal services department, in partnership with Animal Friends of Washington County",
+   "about": "Brenham Animal Services, working with Animal Friends of Washington County, issues vouchers for low-cost spay and neuter surgery for pets owned by Washington County residents. The voucher covers the spay/neuter package (surgery, e-collar and post-operative pain medication) and an age-appropriate rabies vaccine if needed. Owners apply in person at the shelter, where the pet is weighed and microchipped at no cost, then receive the voucher by email and book the surgery with Animal Friends of Washington County. Funding comes from a donor and is limited, first come, first served.",
+   "services": [
+    "spay/neuter voucher",
+    "rabies vaccine if needed, covered by the voucher",
+    "e-collar and post-operative pain medication, covered by the voucher",
+    "free microchip and weigh-in at application"
+   ],
+   "eligibility": "Must live in Washington County with proof of residency (a driver's license does not count). Pet must be 4 months to 10 years old and weigh 4 to 100 lbs. Pet must come with the owner to apply. Owner pays a $25 non-refundable deposit when booking; costs above the voucher value are the owner's.",
+   "prices": [
+    {
+     "item": "non-refundable booking deposit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply in person at Brenham Animal Services during open hours. Once approved, the voucher is emailed; you have three months to schedule with Animal Friends of Washington County and pay the deposit.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://docs.cityofbrenham.org/city_government/departments/animal_services/spay_neuter_assistance_program.php",
+    "https://docs.cityofbrenham.org/news_detail_T5_R612.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Aggieland Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Bryan",
+   "street": "5359 Leonard Road",
+   "zip": "77807",
+   "phone": "979-775-5755",
+   "website": "https://www.aggielandhumane.org/",
+   "service_area": "Brazos County and the Brazos Valley",
+   "run_by": "nonprofit humane society",
+   "about": "Aggieland Humane Society in Bryan runs its own spay and neuter unit, in operation since September 2017, plus microchipping, vaccination packages and a community pet food pantry. Brazos County residents who receive any form of government assistance, or who hold a voucher, can book low-cost surgery for personal pets. Community cats are fixed through a trap-neuter-return program that also includes vaccines and an ear tip. The pet pantry gives food and supplies to families facing financial hardship, with a drive-through distribution each month listed on its event calendar.",
+   "services": [
+    "low-cost dog and cat spay/neuter",
+    "trap-neuter-return for community cats",
+    "vaccination package with rabies, county license and DAPP or FVRCP",
+    "microchips",
+    "community pet food pantry with monthly drive-through distribution"
+   ],
+   "eligibility": "Spay/neuter at the listed price: live in Brazos County and be receiving any form of government assistance (bring proof on the day of the appointment) or hold a voucher.",
+   "prices": [
+    {
+     "item": "dog spay/neuter (voucher or government assistance)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, personal pet (voucher or government assistance)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat TNR including FVRCP and rabies vaccines and eartip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccination package (rabies, Brazos County license, DAPP or FVRCP)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 979-775-5755 or visit the shelter to book; bring proof of government assistance to the appointment. Check the site's event calendar for pet pantry distribution dates.",
+   "hours": "Mon-Fri 12pm-6pm; Sat 12pm-5pm; closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aggielandhumane.org/",
+    "https://aggielandhumane.org/spay-and-neuter/",
+    "https://aggielandhumane.org/community-pet-pantry/",
+    "https://aggielandhumane.org/microchips/",
+    "https://aggielandhumane.org/contact-us/"
    ],
    "checked": "December 2026"
   }
