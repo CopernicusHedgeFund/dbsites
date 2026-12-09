@@ -19,7 +19,13 @@
   "Westland": "2026-12-09",
   "Battle Creek": "2026-12-09",
   "Farmington": "2026-12-09",
-  "Farmington Hills": "2026-12-09"
+  "Farmington Hills": "2026-12-09",
+  "Flint": "2026-12-09",
+  "Holt": "2026-12-09",
+  "Lansing": "2026-12-09",
+  "Midland": "2026-12-09",
+  "Northview": "2026-12-09",
+  "Northville": "2026-12-09"
  },
  "records": [
   {
@@ -489,6 +495,172 @@
    "src": [
     "https://ac.ingham.org/community_outreach/spay___neuter.php",
     "https://ac.ingham.org/community_outreach/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "All About Animals Rescue - Flint Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Flint",
+   "street": "507 W Atherton Road",
+   "zip": "48507",
+   "phone": "810-780-4978",
+   "website": "https://allaboutanimalsrescue.org/",
+   "service_area": "Flint and Genesee County; a Flint transport van is also offered for spay/neuter",
+   "run_by": "nonprofit animal rescue",
+   "about": "All About Animals Rescue runs a 15,000 square foot stationary spay/neuter surgery clinic in Flint, one of its Michigan clinics, billed as low-cost. Licensed veterinarians examine each pet before surgery and perform the operations; animals as young as 8 weeks and at least 2 lbs are accepted. Surgery includes a nail trim and pain medication. Wellness items such as vaccines, microchips, flea and heartworm products and parasite checks are offered at listed low prices, and community (feral) cats are accepted through a trap-neuter-return program.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat trap-neuter-return surgery",
+    "rabies and core vaccines",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and dewormer products"
+   ],
+   "eligibility": "Open to the public. Healthy pets only for wellness services; intact pets pay a vaccine surcharge that can be applied to spay/neuter. Pets must be 8 weeks old and at least 2 lbs for surgery.",
+   "prices": [
+    {
+     "item": "dog spay/neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter after TNR workshop",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter without workshop",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 or 3 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper/parvo combo",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper combo (FVRCP)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Puppy and Kitten 101 package (distemper and dewormer)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog and Cat 102 package (rabies, distemper, dewormer)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyometra spay, cat",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyometra spay, dog",
+     "price": "$450",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or call or text 810-780-4978. Surgery is Tuesday through Saturday; dogs and house cats check in at 8 am. Staff say to call if the fee cannot be afforded.",
+   "hours": "Spay/neuter surgery Tuesday through Saturday",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard and Discover accepted; CareCredit, checks and American Express are not.",
+   "species": "dogs and cats",
+   "src": [
+    "https://allaboutanimalsrescue.org/veterinary-services/",
+    "https://allaboutanimalsrescue.org/veterinary-services/all-about-pricing/",
+    "https://allaboutanimalsrescue.org/veterinary-services/vet-sub-1/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Ingham County Animal Control & Shelter Community Outreach Programs",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Mason",
+   "street": "600 Buhl Street",
+   "zip": "48854",
+   "phone": "(517) 676-8370",
+   "website": "https://ac.ingham.org/community_outreach/",
+   "service_area": "Ingham County, including Lansing, Holt and Mason; residents only",
+   "run_by": "county animal control and shelter",
+   "about": "Ingham County Animal Control & Shelter sells low-cost spay and neuter vouchers to income-qualified residents, holds vaccine clinics for dogs and cats owned by county residents, and gives out emergency pet food at the Mason shelter or at mobile distributions. Vouchers are used at Lakelands Trail Veterinary Clinic in Stockbridge and the Capital Area Humane Society Spay & Neuter Clinic in Lansing, and funding is limited.",
+   "services": [
+    "low-cost spay and neuter vouchers for dogs and cats",
+    "drive-through dog vaccine clinics (rabies, distemper, lepto)",
+    "cat vaccine clinics (rabies, distemper, microchips)",
+    "emergency pet food",
+    "free dog houses for qualifying owners",
+    "free foam community cat shelters"
+   ],
+   "eligibility": "Ingham County residents only. Vouchers need proof of financial need (WIC or Bridge card, unemployment paperwork, Social Security retirement or disability paperwork), a driver's license with a current Ingham County address, and payment; vouchers are not currently sold for dogs over 50 pounds. Dog licence required at dog clinics if not already licensed.",
+   "prices": [],
+   "booking": "Buy vouchers in person at the Mason shelter and call (517) 676-8370 to check voucher availability. Vaccine clinic dates are posted on the shelter events page. Pet food is available at the shelter during business hours or at mobile distributions.",
+   "hours": "Shelter Monday-Saturday 10:30am-5pm; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ac.ingham.org/community_outreach/",
+    "https://ac.ingham.org/community_outreach/spay___neuter.php",
+    "https://ac.ingham.org/community_outreach/vaccine_clinics.php",
+    "https://ac.ingham.org/about/hours___location.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Ingham County Animal Control & Shelter Community Outreach Center",
+   "kinds": [
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Lansing",
+   "street": "826 W. Saginaw Street",
+   "zip": "48915",
+   "phone": "(517) 367-0676",
+   "website": "https://ac.ingham.org/community_outreach/community_outreach_center.php",
+   "service_area": "Ingham County residents",
+   "run_by": "county animal control and shelter",
+   "about": "The outreach center run by Ingham County Animal Control & Shelter in Lansing assists county animals and owners in need and is funded by community donations. Its main service is an emergency pet food bank: Ingham County residents who show proof of financial need can receive free dry dog food, dry cat food and litter in limited yearly amounts. The center also points owners to the shelter's vaccine clinics and sells low-cost pet supplies such as collars, leashes, toys, bowls and beds.",
+   "services": [
+    "emergency dry dog and cat food and litter",
+    "low-cost pet supplies",
+    "information on county vaccine clinics"
+   ],
+   "eligibility": "Free food for Ingham County residents who show proof of financial need.",
+   "prices": [],
+   "booking": "Visit during open hours with proof of financial need; call (517) 367-0676.",
+   "hours": "Tuesday 3:00 pm-6:00 pm; Friday 12:00 pm-4:00 pm; Saturday 12:00 pm-4:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ac.ingham.org/community_outreach/community_outreach_center.php"
    ],
    "checked": "December 2026"
   }
