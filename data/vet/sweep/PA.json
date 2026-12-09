@@ -7,7 +7,13 @@
   "Erie": "2026-12-09",
   "Lancaster": "2026-12-09",
   "Allentown": "2026-12-09",
-  "West Chester": "2026-12-09"
+  "West Chester": "2026-12-09",
+  "State College": "2026-12-09",
+  "Mechanicsburg": "2026-12-09",
+  "Danville": "2026-12-09",
+  "Murrysville": "2026-12-09",
+  "York": "2026-12-09",
+  "Chambersburg": "2026-12-09"
  },
  "records": [
   {
@@ -599,6 +605,173 @@
    "src": [
     "https://bvspca.org/hospital/spay-neuter/",
     "https://bvspca.org/hospital"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "York County SPCA Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "York",
+   "street": "3159 Susquehanna Trail N.",
+   "zip": "17406",
+   "phone": "(717) 764-6109",
+   "website": "https://ycspca.org/spay-neuter-clinic/",
+   "service_area": "York County and surrounding area",
+   "run_by": "nonprofit SPCA",
+   "about": "The York County SPCA runs a spay/neuter clinic that opened in 2013 and says it has performed more than 93,000 surgeries. Prices depend on species, sex and weight and include pain medication, a microchip and an e-collar. The clinic only does spay, neuter and simple hernia repair during surgery. Appointments are Monday to Friday with morning drop-off and same-day pickup. Cats are priced flat by sex, and discounted programs exist for community cats and for pit bull-type dogs in York County. Owners in hardship are pointed to SNAP of PA for financial help.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "microchipping",
+    "rabies and distemper vaccines",
+    "TNR for community cats",
+    "discounted pit bull-type dog spay/neuter in York County"
+   ],
+   "eligibility": "Animals must be at least 12 weeks old and have a current rabies certificate or be vaccinated the day of surgery. Pre-surgical bloodwork required for dogs 6 and older and cats 8 and older. Pit bull program is for York County dogs.",
+   "prices": [
+    {
+     "item": "cat spay (female)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-50 lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-100 lbs",
+     "price": "$305",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 101+ lbs",
+     "price": "$340",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-50 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-100 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 101+ lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; dog check-in 7:00-7:30 a.m., owned cats 7:30-8:00 a.m., TNR 8:00-8:30 a.m.; pick up 3:00-4:00 p.m. same day. TNR walk-ins Monday-Thursday 8 AM-4 PM.",
+   "hours": "Monday-Friday 7 AM-4 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ycspca.org/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "York County SPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "York",
+   "street": "3159 Susquehanna Trail N.",
+   "zip": "17406",
+   "phone": "(717) 764-6109",
+   "website": "https://ycspca.org/?p=14643",
+   "service_area": "York County residents",
+   "run_by": "nonprofit SPCA",
+   "about": "The York County SPCA operates a pet food pantry so that families in financial hardship in York County can keep their pets fed instead of surrendering them. Households can pick up food once a month, on a first-come, first-served basis and subject to donated supply. Pickups are booked through an online appointment link. A separate Cat Colony Aid program supplies food or coupons to people caring for community cat colonies. The SPCA also lists a low-cost PetVet Wellness Center inside Tractor Supply as an extra resource.",
+   "services": [
+    "pet food pantry",
+    "cat colony aid food and coupons",
+    "emergency boarding referral (SafePet 30-day program)"
+   ],
+   "eligibility": "York County residents with financial hardship; one pickup per household per month.",
+   "prices": [],
+   "booking": "Schedule a pickup through the appointment link on the pantry page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "household pets",
+   "src": [
+    "https://ycspca.org/?p=14643"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "SNAP of PA Dog Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "service_area": "Central Pennsylvania partner clinics in Lancaster, Mechanicsburg, Harrisburg, Palmyra, Pine Grove, York and Hummelstown",
+   "website": "https://snapofpa.org/spayneuter-program-dogs.html",
+   "phone": "717-732-5377",
+   "run_by": "nonprofit spay/neuter assistance program",
+   "about": "SNAP of PA offers a fixed-price spay and neuter program for dogs through partner veterinary clinics across central Pennsylvania. Owners call the participating clinic directly, say they are using SNAP pricing, and get the discounted rate; otherwise full clinic rates apply. Some clinics require a deposit that is forfeited if the owner cancels late. Surgery is outpatient and dogs go home the same day. Prices depend on weight and the clinic, and dogs must have current rabies and distemper vaccination.",
+   "services": [
+    "fixed-price dog spay and neuter through partner clinics",
+    "microchip and vaccines at partner clinics"
+   ],
+   "eligibility": "Dogs only; dogs must be healthy, at least 4 months old and have current rabies and distemper vaccines at the Lancaster site. Some clinics exclude dogs over 75 lbs.",
+   "prices": [
+    {
+     "item": "Pet Pantry of Lancaster County dog neuter (up to 20 lbs)",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pet Pantry of Lancaster County dog spay (up to 20 lbs)",
+     "price": "$345",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Silver Spring Animal Clinic, Mechanicsburg, dog neuter up to 25 lbs",
+     "price": "$309 plus mandatory pain injection",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Silver Spring Animal Clinic, Mechanicsburg, dog spay up to 25 lbs",
+     "price": "$365 plus mandatory pain injection",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the partner veterinary office directly and ask for SNAP pricing; no need to call SNAP first.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://snapofpa.org/spayneuter-program-dogs.html",
+    "https://ycspca.org/spay-neuter-clinic/"
    ],
    "checked": "December 2026"
   }
