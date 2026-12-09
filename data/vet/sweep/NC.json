@@ -7,7 +7,13 @@
   "Greensboro": "2026-12-09",
   "Raleigh": "2026-12-09",
   "Durham": "2026-12-09",
-  "Wilmington": "2026-12-09"
+  "Wilmington": "2026-12-09",
+  "Asheville": "2026-12-09",
+  "Fayetteville": "2026-12-09",
+  "Clayton": "2026-12-09",
+  "High Point": "2026-12-09",
+  "Winston-Salem": "2026-12-09",
+  "Garner": "2026-12-09"
  },
  "records": [
   {
@@ -542,6 +548,126 @@
     "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
     "https://www.apsofdurham.org/",
     "https://www.apsofdurham.org/pet-owner-resources/safety-net/"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1-year",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3-year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP distemper/parvo vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "hours": "Surgery check-in 8 a.m. dogs, 8:30 a.m. cats; pick-up 3:30 p.m. dogs, 4 p.m. cats",
+   "open_24h_confirmed": false,
+   "payment": "Surgery fee includes a 1-year rabies vaccine, take-home pain medication and an e-collar; financial aid via payment assistance page.",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "Open to the public on a limited basis. Free voucher surgery: Buncombe County households that receive government benefits and/or meet income requirements, with verification. Brachycephalic dogs such as Pugs, French Bulldogs, English Bulldogs and Boxers are not accepted for surgery.",
+   "name": "Asheville Humane Society Spay/Neuter and Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Asheville",
+   "street": "14 Forever Friend Lane",
+   "zip": "28806",
+   "phone": "828.761.2001",
+   "website": "https://www.ashevillehumane.org/services/spay-neuter/",
+   "service_area": "Buncombe County",
+   "run_by": "nonprofit humane society",
+   "about": "Asheville Humane Society offers public spay and neuter surgery from its own surgical unit, plus several vaccine clinics each month and wellness clinics for non-emergency exams. Public surgery slots are limited, and the society asks owners who can afford a private vet to use one so the low-cost spots go to families who need them. Surgery needs an appointment request and a $30 deposit. A voucher program with the ASPCA Spay/Neuter Alliance fully covers surgery for qualifying Buncombe County households, with waits of up to 12 weeks.",
+   "services": [
+    "dog and cat spay and neuter",
+    "monthly vaccine clinics",
+    "wellness exam clinics",
+    "microchips",
+    "heartworm testing",
+    "voucher-covered surgery for qualifying households"
+   ],
+   "booking": "Submit an appointment request online for review, then pay the $30 deposit when scheduled; vaccine and wellness clinic dates are on the events calendar. Cash, debit and credit cards only, paid at pick-up.",
+   "src": [
+    "https://www.ashevillehumane.org/services/spay-neuter/",
+    "https://ashevillehumane.org/?p=3234"
+   ]
+  },
+  {
+   "state": "NC",
+   "prices": [],
+   "hours": "Open 24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "eligibility": "",
+   "name": "Carolina Veterinary Specialists Winston-Salem Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Winston-Salem",
+   "street": "1600 Hanes Mall Blvd",
+   "zip": "27103",
+   "phone": "(336) 896-0902",
+   "website": "https://www.winston-salem.carolinavet.com/",
+   "service_area": "Winston-Salem and the Triad",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "An emergency and specialty animal hospital near Hanes Mall in Winston-Salem. Its site says it provides emergency veterinary care 24 hours a day, including Saturdays and Sundays, and states it is open 24/7 for 365 days a year. The hospital describes warning signs that call for emergency care, offers online forms for new patients and online payment, and lists financing options on its website.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty care",
+    "financing options listed"
+   ],
+   "booking": "Call (336) 896-0902 or come in.",
+   "src": [
+    "https://www.winston-salem.carolinavet.com/site/emergency-care"
    ]
   }
  ]
