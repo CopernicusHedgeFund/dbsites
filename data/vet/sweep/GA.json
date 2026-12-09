@@ -1,7 +1,11 @@
 {
  "state": "GA",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Atlanta": "2026-12-09",
+  "Marietta": "2026-12-09",
+  "Savannah": "2026-12-09"
+ },
  "records": [
   {
    "state": "GA",
@@ -84,6 +88,205 @@
    "species": "pets",
    "src": [
     "https://humanesocietysav.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Pet Fix Savannah",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Savannah",
+   "street": "7215 Sallie Mood Drive",
+   "zip": "31406",
+   "phone": "(912) 354-6265",
+   "website": "https://humanesocietysav.org/pet-fix-savannah",
+   "service_area": "Greater Savannah region",
+   "run_by": "Humane Society for Greater Savannah (nonprofit)",
+   "about": "Low-cost spay/neuter clinic on the campus of the Humane Society for Greater Savannah, open since 2016. It books surgery for owned dogs and cats online and takes community (feral) cats by appointment in a humane live trap at a reduced rate. A separate weekday vaccine clinic offers routine vaccines, tests, microchips, dewormer and flea, tick and heartworm preventatives for an annual exam fee. It is not a full-service clinic, so sick pets are referred elsewhere.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat spay/neuter with ear tip",
+    "rabies and core vaccines",
+    "microchips",
+    "heartworm and FIV/FeLV tests",
+    "flea, tick and heartworm preventatives"
+   ],
+   "eligibility": "Dogs over 70 lbs cannot be scheduled for spay/neuter if privately owned. Community cat price requires a humane live trap and is not given to owned pets.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community (feral) cat spay/neuter package",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual exam fee for vaccine clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 or 3 year (dogs and cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPv (dogs) or FVRCP (cats) vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cats)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV combo test (cats)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online; community cats by phone (912) 354-6265 or email. Vaccine clinic appointments suggested online, walk-ins accepted with possible longer waits.",
+   "hours": "Lobby Mon-Fri 8:00am-4:00pm; vaccine clinic Mon-Fri 9:00am-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or card only for surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietysav.org/pet-fix-savannah",
+    "https://www.humanesocietysav.org/pet-fix-savannah-vaccine-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Atlanta Humane Society Low-Cost Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Atlanta",
+   "street": "1551 Perry Blvd NW",
+   "zip": "30318",
+   "website": "https://www.atlantahumane.org/resources/low-cost-vaccine-clinics-in-atlanta/",
+   "service_area": "Atlanta, Marietta and Roswell clinic sites",
+   "run_by": "Atlanta Humane Society (nonprofit)",
+   "about": "Weekly low-cost pet vaccine clinics held at three sites: the Arthur M. Blank Family Animal Center in Atlanta, 553 Waterman St SE in Marietta, and 1010 Mansell Rd in Roswell. Everyone is welcome and no proof of income is asked for. Walk-ins are accepted but appointments, which open two weeks ahead, are encouraged. Low-cost spay and neuter is also available at the Atlanta and Marietta locations, and the society runs an at-cost clinic called Remedy in East Lake for other care.",
+   "services": [
+    "rabies, DA2PP, FVRCP, bordetella and leptospirosis vaccines",
+    "microchips",
+    "puppy and kitten dewormer",
+    "flea and tick prevention",
+    "low-cost spay and neuter at Atlanta and Marietta"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "DA2PP or FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (over 12 weeks)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (over 2 pounds)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "intestinal dewormer, puppy or kitten",
+     "price": "$5 per dose",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one month flea and tick prevention",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online per location, or walk in; dogs leashed, cats in carriers.",
+   "hours": "Atlanta Mondays 11:30am-2:30pm; Marietta Mondays and Wednesdays 12-4pm; Roswell Thursdays 12-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.atlantahumane.org/resources/low-cost-vaccine-clinics-in-atlanta/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "MedVet Atlanta Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Atlanta",
+   "street": "1700 Century Circle NE",
+   "zip": "30345",
+   "phone": "404.900.6912",
+   "website": "https://www.medvet.com/?p=52650",
+   "service_area": "Atlanta metro",
+   "run_by": "MedVet",
+   "about": "Emergency and specialty animal hospital in Atlanta that states on its own page that it is open 24 hours a day, seven days a week, every day of the year. Emergency patients can walk in without an appointment, and the hospital says it also works alongside patients' regular family veterinarians. Listed services are critical care, emergency medicine, internal medicine, radiology, surgery and urgent care, and it describes caring for dogs and cats facing emergencies, injuries, illnesses or chronic conditions.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "internal medicine",
+    "surgery",
+    "radiology",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Come directly; no appointment needed for emergencies.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.medvet.com/?p=52650"
    ],
    "checked": "December 2026"
   }
