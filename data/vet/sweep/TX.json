@@ -31,7 +31,13 @@
   "Rockwall": "2026-12-09",
   "Carrollton": "2026-12-09",
   "Flower Mound": "2026-12-09",
-  "Grand Prairie": "2026-12-09"
+  "Grand Prairie": "2026-12-09",
+  "Longview": "2026-12-09",
+  "Round Rock": "2026-12-09",
+  "Sugar Land": "2026-12-09",
+  "Abilene": "2026-12-09",
+  "Boerne": "2026-12-09",
+  "Burleson": "2026-12-09"
  },
  "records": [
   {
@@ -955,6 +961,35 @@
     "https://www.operationkindness.org/community-initiatives/",
     "https://www.operationkindness.org/spay-neuter/",
     "https://www.operationkindness.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Sugar Paws Pet Pantry (City of Sugar Land)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Sugar Land",
+   "phone": "281-275-2900",
+   "service_area": "Sugar Land residents",
+   "run_by": "City of Sugar Land Animal Services (city government)",
+   "website": "https://sugarlandtx.gov/2906/Sugar-Paws-Pet-Pantry",
+   "about": "A city-run pet pantry that gives free pet food and basic supplies to Sugar Land residents going through temporary financial difficulty, such as job loss or medical bills, so families can keep their pets at home. Supplies include pet food and treats, toys, bedding and blankets, and hygiene and grooming items. Residents must complete a pet pantry request form before pickup. The city also lists a microchipping program, a trap-neuter-vaccinate-return program and a foster program alongside the pantry.",
+   "services": [
+    "free pet food and treats",
+    "free toys, bedding and grooming supplies",
+    "pickup by request form"
+   ],
+   "eligibility": "Sugar Land residents facing temporary financial difficulty; a completed Pet Pantry Request Form is required before pickup.",
+   "prices": [],
+   "booking": "Submit the Pet Pantry Request Form online, then pick up during open hours.",
+   "hours": "Mon, Tue, Thu, Fri 10am-6pm; Sat 10am-3pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sugarlandtx.gov/2906/Sugar-Paws-Pet-Pantry"
    ],
    "checked": "December 2026"
   }
