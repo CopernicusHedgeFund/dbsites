@@ -1,7 +1,14 @@
 {
  "state": "AR",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Fayetteville": "2026-12-09",
+  "Little Rock": "2026-12-09",
+  "Barling": "2026-12-09",
+  "Jacksonville": "2026-12-09",
+  "Russellville": "2026-12-09",
+  "Fort Smith": "2026-12-09"
+ },
  "records": [
   {
    "state": "AR",
@@ -108,6 +115,92 @@
     "https://www.spayarkansas.org/vaccineclinic",
     "https://www.spayarkansas.org/programs",
     "https://www.spayarkansas.org/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Central Arkansas Rescue Effort for Animals (CARE)",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Little Rock",
+   "street": "5516 Kavanaugh Boulevard",
+   "zip": "72207",
+   "phone": "501-603-2273",
+   "website": "https://www.careforanimals.org/",
+   "service_area": "Central Arkansas; the pet food pantry is open to all Arkansas residents who can arrange their own pickup",
+   "run_by": "501(c)(3) nonprofit rescue funded by donations",
+   "about": "CARE, founded in 1998, is a Little Rock nonprofit rescue that also runs a spay/neuter voucher program and a pet food pantry. Vouchers work like a discount coupon at participating veterinary clinics across central Arkansas and cover part of the surgery cost for owners who cannot afford the full price. The pantry at the Kavanaugh Boulevard location is a Feeding Pets of the Homeless partner.",
+   "services": [
+    "spay/neuter vouchers for individual pet owners",
+    "pet food pantry",
+    "list of participating low-cost clinics"
+   ],
+   "eligibility": "Vouchers are for clients who cannot afford full-price surgery and only for individuals, not breeders, shelters or rescues. A voucher must be obtained before scheduling the surgery. The pantry is open to Arkansas residents able to arrange pickup.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher value (client pays at least $15)",
+     "price": "up to $50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply for a voucher online on the spay/neuter assistance page; vouchers are mailed and can take 1-3 weeks, then book at a participating clinic. A monthly voucher limit applies, so check back at the start of the next month if it has been reached.",
+   "hours": "Mon-Fri 9am-5pm, Sat 10am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.careforanimals.org/",
+    "https://www.careforanimals.org/spay-neuter-assistance",
+    "https://www.careforanimals.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Feline Rescue & Rehome (FuRR) Low Cost Cat Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Little Rock",
+   "street": "",
+   "zip": "",
+   "phone": "(501) 661-0956",
+   "website": "https://www.teamfurr.org/clinic.html",
+   "service_area": "Little Rock area; clinic held at Little Rock Animal Village",
+   "run_by": "nonprofit cat rescue",
+   "about": "FuRR sponsors a low-cost cat clinic on the second Saturday of every month at Little Rock Animal Village, aimed at reducing unwanted, stray, feral and abandoned cats in Arkansas. Visits are by appointment only and can include spay or neuter surgery, vaccinations, rabies shots and limited medical services. Priority goes to feral cats, stray cats and pregnant females, and slots fill quickly each month.",
+   "services": [
+    "cat spay and neuter",
+    "vaccinations",
+    "rabies shots",
+    "limited medical services"
+   ],
+   "eligibility": "Cats only. Minimum age 12 weeks and weight of 2 pounds. Priority for feral, stray and pregnant cats.",
+   "prices": [
+    {
+     "item": "spay/neuter surgery (sample cost)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies shot (sample cost)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email saveacat@teamfurr.org with your name, phone number and the sex and approximate age of each cat; appointment required.",
+   "hours": "2nd Saturday of every month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.teamfurr.org/clinic.html",
+    "https://www.teamfurr.org/"
    ],
    "checked": "December 2026"
   }
