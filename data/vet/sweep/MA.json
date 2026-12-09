@@ -17,7 +17,13 @@
   "Brookline": "2026-12-09",
   "Cambridge": "2026-12-09",
   "Fall River": "2026-12-09",
-  "Framingham": "2026-12-09"
+  "Framingham": "2026-12-09",
+  "Franklin": "2026-12-09",
+  "Leominster": "2026-12-09",
+  "Lowell": "2026-12-09",
+  "Lynn": "2026-12-09",
+  "New Bedford": "2026-12-09",
+  "Newton": "2026-12-09"
  },
  "records": [
   {
@@ -618,6 +624,66 @@
    "species": "dogs and cats",
    "src": [
     "https://www.mspca.org/programs-resources/cape-cod-area-community-outreach/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Lowell Partners for Pets",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Lowell",
+   "service_area": "The Acre and Back Central neighborhoods of Lowell",
+   "run_by": "nonprofit (MSPCA-Angell at Nevins Farm with Lowell Humane Society)",
+   "website": "https://www.mspca.org/programs-resources/lowell-community-outreach/",
+   "about": "A community outreach program run by the MSPCA-Angell at Nevins Farm together with the Lowell Humane Society for residents of two Lowell neighborhoods. It offers low-cost wellness exams for pets that include a physical exam, rabies vaccine, distemper vaccine and a microchip, free pet food and pet care supplies, and free rides for pets (not owners) to veterinary appointments when available. It works through local social service organizations. Residents can phone, text or email the outreach team to ask for help with a pet.",
+   "services": [
+    "low-cost wellness exam with rabies vaccine, distemper vaccine and microchip",
+    "free pet food and pet care supplies",
+    "free pet transportation to vet appointments, subject to availability"
+   ],
+   "eligibility": "Aimed at residents of The Acre and Back Central neighborhoods of Lowell. No income test is stated.",
+   "prices": [],
+   "booking": "Email nevinsoutreach@mspca.org, or call or text the Lowell outreach line listed on the page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/lowell-community-outreach/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Lynn Community Outreach Program",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Lynn",
+   "service_area": "Lynn",
+   "run_by": "nonprofit (MSPCA-Angell Northeast Animal Shelter)",
+   "website": "https://www.mspca.org/programs-resources/lynn-community-outreach/",
+   "about": "An outreach program that aims to keep people and pets together in Lynn. It connects residents with free pet food and pet care supplies through partner food pantries, free transportation of pets to veterinary appointments when available (owners are not transported), and access to low-cost spay/neuter, which was booking 4 to 6 months ahead when the page was read. People who need help with a pet are asked to email the program.",
+   "services": [
+    "free pet food and supplies via partner pantries",
+    "free pet transport to vet appointments",
+    "access to low-cost spay/neuter"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email neasoutreach@mspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/lynn-community-outreach/"
    ],
    "checked": "December 2026"
   }
