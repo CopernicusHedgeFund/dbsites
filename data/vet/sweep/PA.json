@@ -41,7 +41,13 @@
   "Meadville": "2026-12-09",
   "New Castle": "2026-12-09",
   "Newtown Square": "2026-12-09",
-  "Oxford": "2026-12-09"
+  "Oxford": "2026-12-09",
+  "Quakertown": "2026-12-09",
+  "Red Lion": "2026-12-09",
+  "Scranton": "2026-12-09",
+  "Shrewsbury": "2026-12-09",
+  "Stroudsburg": "2026-12-09",
+  "Tamaqua": "2026-12-09"
  },
  "records": [
   {
@@ -1472,6 +1478,46 @@
    "src": [
     "https://bvspca.org/need-help/pet-food-assistance",
     "https://bvspca.org/pet-food-pantries-in-chester-delaware-counties/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "NEPA Rescue Veterinary Clinic (Indraloka Animal Sanctuary)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Dalton",
+   "street": "336 Oak Drive, Suite 1",
+   "zip": "18414",
+   "phone": "570-665-9215",
+   "website": "https://indraloka.org/nepa-rescue-vet-clinic/",
+   "service_area": "Northeastern Pennsylvania, including the Scranton area (Lackawanna County)",
+   "run_by": "nonprofit animal sanctuary, with the NEPA Animal Welfare Collaborative",
+   "about": "The NEPA Rescue Veterinary Clinic is a project of Indraloka Animal Sanctuary in Dalton, set up with the NEPA Animal Welfare Collaborative to bring discounted veterinary care to the region. It mainly serves nonprofit shelters, rescues and sanctuaries that join the collaborative or the Global Coalition of Farm Sanctuaries, and the clinic says it also serves low-income households. It offers wellness and sick exams, vaccines, microchips, in-house diagnostics, medications, dental cleanings and extractions, and spay and neuter for cats, dogs and rabbits. Trapped feral cats are welcome for a bundled spay or neuter. Emergencies are not handled.",
+   "services": [
+    "wellness and sick exams",
+    "vaccines",
+    "microchips",
+    "in-house diagnostics",
+    "spay and neuter for cats, dogs and rabbits",
+    "feral cat spay or neuter with vaccines",
+    "dental cleanings and extractions"
+   ],
+   "eligibility": "Discounted services are for 501(c)3 shelters, rescues and sanctuaries that belong to the NEPA Animal Welfare Collaborative (new partner application, processed within 2 weeks); the site also says it serves low-income households but gives no income limit. Feral cats must arrive in a trap.",
+   "prices": [],
+   "booking": "Call 570-665-9215 to make appointments; rescue partners first submit a New Partner Application, then book wellness, sick and surgery visits through the online booking buttons.",
+   "hours": "Mon-Thu 8:00 AM-4:00 PM; Fri 9:30 AM-7:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Payment is due at the time of service by credit card (5% processing fee), cash or check.",
+   "species": "dogs, cats and rabbits; other species by inquiry",
+   "src": [
+    "https://indraloka.org/nepa-rescue-vet-clinic/",
+    "https://safdn.org/community-impact/nepaawc/"
    ],
    "checked": "December 2026"
   }
