@@ -1,7 +1,14 @@
 {
  "state": "OK",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Tulsa": "2026-12-09",
+  "Oklahoma City": "2026-12-09",
+  "Edmond": "2026-12-09",
+  "Broken Arrow": "2026-12-09",
+  "Stillwater": "2026-12-09",
+  "Norman": "2026-12-09"
+ },
  "records": [
   {
    "state": "OK",
@@ -291,6 +298,189 @@
     "https://tulsaspca.org/spayneuter/",
     "https://tulsaspca.org/request-for-assistance/",
     "https://tulsaspca.org/preventative-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Fix It, Tulsa (Tulsa Animal Services low and no-cost pet services)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tulsa",
+   "service_area": "City of Tulsa residents",
+   "run_by": "City of Tulsa, Tulsa Animal Services",
+   "about": "Fix It, Tulsa is a city campaign run by Tulsa Animal Services to cut pet overpopulation. The department works with local veterinarians and community partners to connect pet owners with low-cost or free spay and neuter surgery, vaccinations and microchipping. Because demand is high, services are not immediate: owners email to join a first-come, first-served notification list and are contacted when partner clinics, appointments or services open. Past events included free microchip and free spay and neuter clinics with the Humane Society of Tulsa and neighborhood clinics.",
+   "services": [
+    "low-cost or free spay and neuter",
+    "vaccinations",
+    "microchipping",
+    "community pop-up clinics with partners"
+   ],
+   "eligibility": "Aimed at Tulsa pet owners; owners must ask to be put on the notification list.",
+   "prices": [],
+   "booking": "Email spayandneuter@cityoftulsa.org to join the notification list; upcoming clinics are announced on the city's social media channels.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.cityoftulsa.org/FixIt",
+   "src": [
+    "https://www.cityoftulsa.org/FixIt",
+    "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Southern Agriculture Low Cost Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tulsa",
+   "phone": "(918) 488-1993",
+   "website": "https://southernagriculture.com/pages/veterinary-services",
+   "service_area": "Tulsa, Tulsa Hills, Broken Arrow and Owasso store locations",
+   "run_by": "farm and pet supply retailer with state-licensed veterinarians",
+   "about": "Southern Agriculture holds weekly low-cost vaccination clinics inside its stores in Tulsa, Tulsa Hills, Broken Arrow and Owasso. Licensed veterinarians give vaccines and microchips with no appointment and no office visit fee. Clinic days rotate by store, with evening slots most weekdays and Saturday mornings at some stores. The clinics are closed on a list of holidays including New Year's Day, Memorial Day, Thanksgiving and Christmas. Cat neuter surgeries are also booked by appointment with a refundable deposit.",
+   "services": [
+    "dog, cat and ferret vaccines without appointment",
+    "microchipping with registration",
+    "heartworm and intestinal worm checks",
+    "FeLV/FIV test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog or cat or ferret rabies 1 year at vaccination clinic",
+     "price": "$17.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP+CVK at vaccination clinic",
+     "price": "$38.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat RDCP at vaccination clinic",
+     "price": "$21.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm blood check",
+     "price": "$34.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during the weekly clinic hours at the store of your choice; cat neuter surgery needs an appointment and a $30 refundable deposit.",
+   "hours": "Mon 4-7pm Tulsa 71st & Sheridan, Tulsa Hills and Broken Arrow 71st & Lynn Lane; Tue Owasso 4-7pm; Wed Tulsa Hills, Broken Arrow 90th & Elm and Tulsa 26th & Harvard 4-7pm; Thu Tulsa 71st & Sheridan and Broken Arrow 71st & Lynn Lane 4-7pm; Fri Broken Arrow 90th & Elm and Owasso 1-4pm; Sat Tulsa 71st & Sheridan every Saturday 9am-12pm, others on set Saturdays of the month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://southernagriculture.com/pages/veterinary-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "VEG Oklahoma City Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Oklahoma City",
+   "street": "13230 Pawnee Drive",
+   "zip": "73114",
+   "phone": "(405) 689-5793",
+   "website": "https://www.veg.com/lp/oklahoma-city-ok",
+   "service_area": "Oklahoma City metro",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "VEG Oklahoma City is a private emergency room and urgent care clinic for pets on Pawnee Drive in northwest Oklahoma City. Its own site describes it as a 24/7 emergency clinic that treats any kind of pet, including exotics, for problems from accident wounds and vomiting to complex surgery. Owners can call and speak with a veterinarian before arriving. It is a full-price emergency hospital, not a reduced-fee clinic, listed here for owners who need after-hours care.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (405) 689-5793 to speak with a veterinarian, or walk in.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.veg.com/lp/oklahoma-city-ok"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "BluePearl Pet Hospital Oklahoma City",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Oklahoma City",
+   "street": "1401 W Memorial Rd",
+   "zip": "73114",
+   "phone": "405.749.6989",
+   "website": "https://bluepearlvet.com/oklahoma-city-ok/",
+   "service_area": "Greater Oklahoma City including Edmond, Midwest City, Moore, Norman, Yukon, Guthrie and Shawnee",
+   "run_by": "BluePearl Pet Hospital (private specialty and emergency hospital)",
+   "about": "BluePearl Pet Hospital in Oklahoma City is a specialty and emergency hospital just north of downtown on West Memorial Road. Its emergency service lists hours of 24/7, and the site asks owners to call ahead because hours may change and the ER can be busy. Critical care and specialist services are offered on weekday hours. It serves Edmond, Enid, Guthrie, Lawton, Midwest City, Mustang, Moore, Norman, Shawnee and Yukon. It is a full-price hospital and accepts CareCredit as a way to pay.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care",
+    "critical care",
+    "CareCredit payment option"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead on 405.749.6989 so staff can talk through the situation before arrival.",
+   "hours": "Emergency 24/7; Critical care Mon-Wed 8am-4pm",
+   "open_24h_confirmed": true,
+   "payment": "Pay with CareCredit (site has a CareCredit page).",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/oklahoma-city-ok/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Pet Food Pantry of Oklahoma City",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Oklahoma City",
+   "website": "https://www.petfoodpantryokc.org/",
+   "service_area": "Oklahoma City area",
+   "run_by": "nonprofit (EIN 27-2952574)",
+   "about": "The Pet Food Pantry of Oklahoma City is a nonprofit that delivers free pet food and supplies to low-income seniors, veterans, disabled people, people who are homeless and domestic violence shelters, so they can keep and feed their companion animals. A sponsorship of $25 a month covers food, flea and tick prevention and supplies for one pet. Its resources page also links a county-by-county list of low-cost spay and neuter clinics and programs in Oklahoma. Contact is by email and a post office box.",
+   "services": [
+    "free pet food delivery",
+    "pet supplies",
+    "flea and tick prevention for sponsored pets",
+    "spay and neuter referral list"
+   ],
+   "eligibility": "Serves low-income seniors, veterans, disabled people, homeless people and domestic violence shelters.",
+   "prices": [],
+   "booking": "Email info@petfoodpantryokc.org for information.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.petfoodpantryokc.org/",
+    "https://www.petfoodpantryokc.org/resources/low-cost-spay-neuter"
    ],
    "checked": "December 2026"
   }
