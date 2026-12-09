@@ -43,7 +43,10 @@
   "Glenwood Springs": "2026-12-09",
   "Johnstown": "2026-12-09",
   "Montrose": "2026-12-09",
-  "Northglenn": "2026-12-09"
+  "Northglenn": "2026-12-09",
+  "Sheridan": "2026-12-09",
+  "Steamboat Springs": "2026-12-09",
+  "Windsor": "2026-12-09"
  },
  "records": [
   {
@@ -751,6 +754,344 @@
    "src": [
     "https://foothillsanimalshelter.org/?p=533",
     "https://foothillsanimalshelter.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Routt County Humane Society Community Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Steamboat Springs",
+   "street": "2645 Jacob Circle",
+   "zip": "80487",
+   "phone": "970-457-8002",
+   "website": "https://routthumane.org/",
+   "service_area": "Routt County and surrounding communities",
+   "run_by": "nonprofit humane society",
+   "about": "The humane society runs a community wellness clinic in Steamboat Springs that treats owned dogs and cats at discounted fees, with the revenue funding care for shelter animals. It handles exams, vaccines, minor illness and injury, dentistry, X-rays, bloodwork, euthanasia and cremation. A grant-funded spay/neuter clinic runs on Thursdays for income-qualified owners, and a monthly $20 vaccination clinic is held at the shelter. Limited financial assistance is available with an application and proof of income. Emergency services are not provided.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "grant-funded spay and neuter",
+    "microchips",
+    "dentistry",
+    "digital X-rays and bloodwork",
+    "minor illness and injury care",
+    "euthanasia and cremation"
+   ],
+   "eligibility": "Grant-funded spay/neuter requires verification of annual income under $60,000 before the appointment. Limited financial assistance requires a completed application and proof of income approved before the appointment; funding is limited and not guaranteed. Monthly vaccination clinic has no stated qualification.",
+   "prices": [
+    {
+     "item": "cat neuter (grant-funded co-pay)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (grant-funded co-pay)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 1-25 lbs (grant-funded co-pay)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 26-50 lbs (grant-funded co-pay)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 50-75 lbs (grant-funded co-pay)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 75+ lbs (grant-funded co-pay)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (regular fee)",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (regular fee)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "monthly clinic vaccines",
+     "price": "$20-$30 per vaccination",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office appointment fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 970-457-8002 for appointments and spay/neuter scheduling. Doctor visits are by appointment on Monday and Wednesday afternoons and Friday mornings; surgeries and dentistry are on Thursdays. Vaccination clinic is first-come, first-served on the second Saturday of each month, 12pm-2pm, at 760 Critter Court (no appointment).",
+   "hours": "Wellness clinic Mon-Fri 8am-5pm (closed 12-1pm)",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full at time of service; cash, major credit cards and CareCredit accepted. Limited financial assistance for qualifying low-income clients.",
+   "species": "dogs and cats (shelter also treats rabbits and ferrets)",
+   "src": [
+    "https://routthumane.org/",
+    "https://routthumane.org/wellness-clinic/",
+    "https://routthumane.org/spay-neuter-clinics/",
+    "https://routthumane.org/vaccination-clinics/",
+    "https://routthumane.org/veterinary-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Colorado Community Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Denver",
+   "street": "",
+   "zip": "",
+   "phone": "303.751.5772",
+   "website": "https://humanecolorado.org/services/vaccine-clinic/",
+   "service_area": "Denver metro area, including Sheridan; rotating locations",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Colorado holds mobile vaccine clinics at rotating locations around the Denver metro area for owned cats and dogs. The program is meant for owners who need financial help with routine pet care, and no income qualification is required. A short wellness exam is included. Adults with proof of earlier vaccination can receive a 3-year vaccine; without records a 1-year vaccine is given. Appointments are made through the patient portal, with limited walk-ins.",
+   "services": [
+    "rabies vaccine",
+    "distemper vaccines",
+    "leptospirosis vaccine",
+    "bordetella vaccine",
+    "microchips with registration",
+    "brief wellness exam"
+   ],
+   "eligibility": "Owned cats and dogs only; puppies and kittens must be 8 weeks old for distemper and 4 months old for rabies. No income qualification required. Health certificates for international travel are not offered.",
+   "prices": [
+    {
+     "item": "rabies",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper (FVRCP)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper (DA2PP)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP plus leptospirosis",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis only",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the online patient portal; limited walk-ins accepted, none during the first hour or from 12:30pm to 1:30pm.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards, due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanecolorado.org/services/vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Colorado Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Denver",
+   "street": "4817 National Western Drive",
+   "zip": "80216",
+   "phone": "303.722.5800",
+   "website": "https://humanecolorado.org/services/spay-neuter-clinic/",
+   "service_area": "Denver metro including Sheridan; clinics also held elsewhere in Colorado",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Colorado offers affordable spay and neuter surgery for owned cats and dogs at its veterinary hospital at CSU Spur in Denver and at clinics around the state. The program is aimed at owners who need financial help. Core vaccines (FVRCP for cats, DA2PP for dogs) are included in the surgery fee, and other vaccines and microchips cost extra. For-profit breeders and rescue groups are not served, and some short-nosed breeds are not accepted at the high-volume clinics.",
+   "services": [
+    "cat and dog spay and neuter",
+    "core vaccine included with surgery",
+    "additional vaccines",
+    "microchips",
+    "heartworm testing"
+   ],
+   "eligibility": "Owned cats and dogs only, at least two months old and 2 lbs. Pets 8 years and older need bloodwork first. Not offered to for-profit breeders or rescue groups. Pugs, English Bulldogs, Boston Terriers and French Bulldogs are not accepted at the high-volume clinics.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 2-29 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 30-69 lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 70-120 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 120 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 2-29 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 30-69 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 70-120 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 120 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic calendar, opened several weeks ahead; keep checking for cancellations. Drop-off is staggered 7-8am, pickup usually by 5pm.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, all major credit cards and CareCredit; due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanecolorado.org/services/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Colorado Healthy Pets Plus",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Denver",
+   "street": "4817 National Western Drive",
+   "zip": "80216",
+   "phone": "303-722-5800",
+   "website": "https://humanecolorado.org/services/community-veterinary-services/healthy-pets-plus/",
+   "service_area": "Denver metro including Sheridan; occasional clinics at other sites such as Aurora",
+   "run_by": "nonprofit humane society",
+   "about": "Healthy Pets Plus is a Humane Colorado wellness clinic offering a nose-to-toes exam plus preventive vaccines and treatment of minor medical problems such as ear infections, skin infections and mild digestive upset. Most sessions are held at the veterinary hospital at CSU Spur, with occasional sessions at other sites. It is for healthy owned puppies, kittens, cats under 10 and dogs under 8, and booking is done online two weeks ahead.",
+   "services": [
+    "wellness exam",
+    "rabies and distemper vaccines",
+    "microchip with registration",
+    "deworming for puppies and kittens",
+    "heartworm testing",
+    "minor medical concerns"
+   ],
+   "eligibility": "Healthy owned puppies and kittens, cats under 10 years and dogs under 8 years. Not offered to for-profit breeders or rescue groups. Not for contagious illness, chronic disease, or cases needing x-rays, full blood panels or fecal testing.",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (puppies and kittens)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online; booking opens two weeks ahead. The $25 exam fee is charged at booking and is a nonrefundable deposit unless canceled or rescheduled 48 hours ahead.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanecolorado.org/services/community-veterinary-services/healthy-pets-plus/"
    ],
    "checked": "December 2026"
   }
