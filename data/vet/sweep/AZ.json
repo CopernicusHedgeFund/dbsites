@@ -13,7 +13,13 @@
   "Queen Creek": "2026-12-09",
   "Carefree": "2026-12-09",
   "Guadalupe": "2026-12-09",
-  "Tempe": "2026-12-09"
+  "Tempe": "2026-12-09",
+  "Paradise Valley": "2026-12-09",
+  "Surprise": "2026-12-09",
+  "Apache Junction": "2026-12-09",
+  "Buckeye": "2026-12-09",
+  "Avondale": "2026-12-09",
+  "Goodyear": "2026-12-09"
  },
  "records": [
   {
@@ -518,6 +524,58 @@
     "https://www.maricopa.gov/CivicAlerts.aspx?AID=3842",
     "https://www.maricopa.gov/CivicAlerts.aspx?AID=3495&ARC=5776",
     "https://www.maricopa.gov/215"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Petz Place Low-Cost Vaccine and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Goodyear",
+   "street": "890 N Estrella Pkwy #100",
+   "zip": "85338",
+   "phone": "(623) 344-0500",
+   "website": "https://petzplace.com/dr-ryans-veterinary-clinic/",
+   "service_area": "Goodyear and the West Valley",
+   "run_by": "pet supply store with an in-store veterinary clinic",
+   "about": "A pet supply store in Goodyear hosts a walk-in low-cost vaccine and wellness clinic on posted dates, which are published about a month ahead. The clinic charges no exam fee for vaccines, microchips dogs and cats, and treats common problems such as ear, skin and urinary infections and valley fever. It is not a full-service hospital: no surgery, dental cleaning, X-rays or euthanasia. Payment is due at the time of service and no payment plans are offered.",
+   "services": [
+    "dog and cat vaccines",
+    "microchipping",
+    "wellness consultations",
+    "treatment of common conditions such as ear infections, skin infections and valley fever",
+    "prescriptions for heartworm and flea/tick prevention"
+   ],
+   "eligibility": "No income requirement stated. Aggressive or severely fearful pets cannot be seen; muzzle-needing pets must be sedated in advance with a prescribed sedative.",
+   "prices": [
+    {
+     "item": "dog DAPP, rabies, lepto or bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for dogs and cats",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "30-minute consultation",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in only on the posted clinic dates (see the clinic page for the current schedule).",
+   "hours": "Walk-in clinic on posted dates, typically 9am to 3-5pm; store Mon-Fri 9am-7pm, Sat 8am-6pm, Sun 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of service; no payment plans or extra discounts.",
+   "species": "dogs and cats",
+   "src": [
+    "https://petzplace.com/",
+    "https://petzplace.com/dr-ryans-veterinary-clinic/"
    ],
    "checked": "December 2026"
   }
