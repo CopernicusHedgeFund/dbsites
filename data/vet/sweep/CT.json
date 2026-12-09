@@ -1,7 +1,14 @@
 {
  "state": "CT",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Norwalk": "2026-12-09",
+  "Stamford": "2026-12-09",
+  "Bridgeport": "2026-12-09",
+  "East Hartford": "2026-12-09",
+  "Fairfield": "2026-12-09",
+  "Guilford": "2026-12-09"
+ },
  "records": [
   {
    "state": "CT",
@@ -196,6 +203,110 @@
    "species": "dogs and cats",
    "src": [
     "https://cthumane.org/pet-food-pantry-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Connecticut Veterinary Medical Foundation Companion Assistance Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Wethersfield",
+   "street": "434 Silas Deane Hwy",
+   "zip": "06109",
+   "phone": "",
+   "website": "https://petsafetyct.org/companion-assistance-program-faq/",
+   "service_area": "Connecticut residents statewide",
+   "run_by": "nonprofit foundation (Connecticut Veterinary Medical Foundation)",
+   "about": "The Connecticut Veterinary Medical Foundation's Companion Assistance Program mails approved low-income Connecticut residents a $125 voucher toward general veterinary care at participating practices. Applicants must be low income or receive some form of public assistance and must provide proof of income. Each pet can get one voucher every twelve months, and a household can receive vouchers for up to two pets per year. The voucher must be presented at the time of service and used within 60 days. The foundation says the program is not meant for emergency, urgent or next-day appointments.",
+   "services": [
+    "$125 veterinary care voucher",
+    "list of participating practices sent with voucher"
+   ],
+   "eligibility": "Connecticut residents who are low income or receive public assistance; proof of income required; one voucher per pet per 12 months, up to two pets per household per year.",
+   "prices": [
+    {
+     "item": "veterinary care voucher value",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply through the foundation's program page; voucher mailed after approval and used within 60 days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://petsafetyct.org/companion-assistance-program-faq/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "OPIN SNIP Low Cost Spay/Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.opinpets.org/snip",
+   "service_area": "Low-income residents of Greenwich, Stamford, Darien, New Canaan and Norwalk, Connecticut",
+   "run_by": "nonprofit animal organization (Outreach to Pets in Need)",
+   "about": "Outreach to Pets in Need runs SNIP, a Spay Neuter Incentive for Pets program, that gives qualifying low-income owners subsidized spay/neuter for cats and dogs at a low sliding-scale co-pay. The co-pay is lowest for cats, pit bulls and pit mixes. Included are basic surgery with anesthesia and pain medication, rabies and distemper vaccines, and a HomeAgain microchip, with cats also getting an exam, nail trim and e-collar. Applicants submit an online application with proof of residency, photo ID and proof of financial need. Rescues, shelters and foster homes are not eligible.",
+   "services": [
+    "subsidized spay and neuter",
+    "rabies and distemper vaccines",
+    "HomeAgain microchip",
+    "cat exam, nail trim and e-collar"
+   ],
+   "eligibility": "Connecticut residents of Greenwich, Stamford, Darien, New Canaan or Norwalk; proof of residency with photo ID and financial need (e.g. CT state aid letter or income tax documents). Not open to rescues, shelters or foster homes.",
+   "prices": [],
+   "booking": "Fill out the Application for Low Cost Services on the OPIN site; staff follow up with the level of assistance.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Sliding-scale co-pay; extras such as Bordetella, Lyme, heartworm or fecal tests paid separately.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.opinpets.org/snip"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "MedVet Norwalk",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Norwalk",
+   "street": "129 Glover Ave., Ste. 1A",
+   "zip": "06850",
+   "phone": "203.838.6626",
+   "website": "https://www.medvet.com/location/norwalk/",
+   "service_area": "Fairfield County, Connecticut including Norwalk, Stamford, Bridgeport and Fairfield",
+   "run_by": "MedVet (private emergency and specialty animal hospital network)",
+   "about": "MedVet Norwalk is an emergency and specialty animal hospital that lists its ER as open 24/7 on its own location page. Specialty services listed include dermatology, emergency medicine, internal medicine and medical oncology, and an urgent care scheduling option is offered. It is a full-price private hospital, not a reduced-fee clinic, listed here for owners who need round-the-clock emergency care. Call 203.838.6626 if your pet is in distress.",
+   "services": [
+    "emergency medicine",
+    "urgent care",
+    "internal medicine",
+    "medical oncology",
+    "dermatology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care available around the clock; call or use the Schedule Urgent Care option on its page.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/norwalk/"
    ],
    "checked": "December 2026"
   }
