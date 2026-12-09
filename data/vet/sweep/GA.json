@@ -17,7 +17,13 @@
   "Lawrenceville": "2026-12-09",
   "Rome": "2026-12-09",
   "Canton": "2026-12-09",
-  "Carrollton": "2026-12-09"
+  "Carrollton": "2026-12-09",
+  "Cartersville": "2026-12-09",
+  "Dalton": "2026-12-09",
+  "Decatur": "2026-12-09",
+  "McDonough": "2026-12-09",
+  "Sandy Springs": "2026-12-09",
+  "Snellville": "2026-12-09"
  },
  "records": [
   {
@@ -662,6 +668,43 @@
    "src": [
     "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
     "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "BluePearl Pet Hospital Sandy Springs",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Sandy Springs",
+   "street": "455 Abernathy Rd. NE",
+   "zip": "30328",
+   "phone": "404.459.0903",
+   "website": "https://bluepearlvet.com/sandy-springs-ga/",
+   "service_area": "Sandy Springs, north metro Atlanta and much of Georgia; the former Cobb and Sandy Springs BluePearl hospitals now serve patients here",
+   "run_by": "BluePearl Pet Hospital (emergency and specialty hospital)",
+   "about": "Emergency and specialty animal hospital off Roswell Road in the Abernathy area of Sandy Springs. Its site lists emergency care as available 24/7, with specialty care by appointment. Emergency patients are triaged on arrival and seen in order of urgency rather than arrival time. Staff explain recommended tests and treatment and get owner consent before proceeding. The site links to a CareCredit payment option. It is a full-price emergency hospital, not a reduced-fee clinic.",
+   "services": [
+    "24/7 emergency care",
+    "triage on arrival",
+    "bloodwork and lab tests",
+    "x-rays and ultrasound",
+    "pain relief",
+    "overnight hospitalization",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency walk-in with triage; calling ahead is suggested. Specialty visits by appointment through the hospital's request form.",
+   "hours": "Emergency open 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "Site offers a Pay with CareCredit option.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/sandy-springs-ga/",
+    "https://bluepearlvet.com/hospital/sandy-springs-ga/specialties-services/emergency-medicine/",
+    "https://bluepearlvet.com/hospital/sandy-springs-ga/specialties-services/emergency-medicine/what-to-expect-sandy-springs-emergency-vet-visit/"
    ],
    "checked": "December 2026"
   }
