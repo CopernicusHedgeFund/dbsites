@@ -1,33 +1,339 @@
 {
  "state": "SD",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Rapid City": "2026-12-09",
+  "Sioux Falls": "2026-12-09",
+  "Brookings": "2026-12-09",
+  "Aberdeen": "2026-12-09",
+  "Watertown": "2026-12-09"
+ },
  "records": [
   {
    "state": "SD",
    "name": "Sioux Falls Area Humane Society Pet Food Bank",
    "kinds": [
+    "euthanasia",
+    "microchip",
     "pet_food"
    ],
    "city": "Sioux Falls",
+   "street": "3720 E Benson Rd",
+   "zip": "57104",
+   "phone": "605.338.4441",
+   "website": "https://www.sfadopt.com/petfoodbank",
    "service_area": "Sioux Falls area",
    "run_by": "nonprofit humane society",
-   "website": "https://www.sfadopt.com/petfoodbank",
    "about": "A community pet food bank run by the Sioux Falls Area Humane Society to help families facing financial hardship keep their pets rather than surrender them. Donated dog and cat food, and sometimes cat litter, is handed out to people in the Sioux Falls area. Households can receive food for up to four pets. Brands and litter cannot be guaranteed and help depends on what is on the shelves. Food comes from donations given specifically to the food bank, not from shelter animals' supplies.",
    "services": [
-    "free dog and cat food for households in hardship",
-    "cat litter when available",
-    "food donation drop-off at the shelter"
+    "pet food bank for dogs and cats",
+    "microchipping, no appointment needed",
+    "reduced-fee euthanasia by appointment",
+    "cremation through a partner crematory",
+    "community cat caregiver permits"
    ],
-   "eligibility": "Any pet owner in the Sioux Falls area experiencing economic hardship; food for up to 4 pets per household.",
-   "prices": [],
-   "booking": "See the Pet Food Bank page for pick-up details.",
-   "hours": "",
+   "eligibility": "Food bank: any pet owner in the Sioux Falls area experiencing economic hardship. Bring a photo ID. One visit every 30 days, food for up to 4 pets per household. Leave pets at home. Microchips are not given to animals under 6 weeks old.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, rodents and other small animals",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, animals 0-74 lbs (cats, dogs, lizards, birds, other)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, animals 75 lbs and over",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 0-30 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 31-70 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 71-100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 101-150 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 151+ lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Food bank and microchips: walk in during visiting hours, no appointment. End-of-life services: call 605.338.4441 for an appointment.",
+   "hours": "Mon-Wed 11 am-6 pm; Thu closed; Fri and Sat 11 am-6 pm; Sun 11 am-4 pm (holidays may change hours)",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.sfadopt.com/petfoodbank"
+    "https://www.sfadopt.com/petfoodbank",
+    "https://www.sfadopt.com/Microchip",
+    "https://www.sfadopt.com/Services/End-of-Life-Services",
+    "https://www.sfadopt.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Operation Pets, Inc.",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Rapid City",
+   "street": "2380 Deadwood Ave. N. Unit 2340-K",
+   "zip": "",
+   "phone": "605-858-2871",
+   "website": "https://operationpetsinc.org/",
+   "service_area": "Rapid City and the Black Hills",
+   "run_by": "nonprofit",
+   "about": "Operation Pets, Inc. is a nonprofit low-cost spay and neuter clinic in Rapid City. Its stated mission is to help communities stabilize unwanted pet populations by offering surgery for companion and feral dogs and cats at reduced prices. The clinic runs on Saturdays with set drop-off times for dogs and cats, and every animal goes home with a pain management routine. A scheduling fee is added once an appointment is confirmed. Heavily discounted pricing is aimed at low-income owners who can show public assistance, and feral colony caretakers qualify without it.",
+   "services": [
+    "spay and neuter for cats",
+    "spay and neuter for dogs",
+    "feral cat spay and neuter",
+    "rabies vaccination for animals not up to date",
+    "microchips",
+    "take-home pain medication"
+   ],
+   "eligibility": "Low-income pet owners qualify with proof of public assistance such as welfare, Medicaid, Medicare, SSI, disability, food stamps, TANF or public housing. Caretakers of barn cats or feral colonies do not need to be on assistance. Hardship cases are decided one by one by the Board of Directors. Does not spay or neuter brachycephalic (short-nosed) dogs and does not spay dogs in heat over 50 pounds.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 40 lbs",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 40 lbs",
+     "price": "$115.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 40 lbs",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 40 lbs",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 80 lbs",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling fee (per appointment, added to surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat in heat, pregnant or overweight surcharge",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog in heat, pregnant or overweight surcharge",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cone (mandatory for dogs)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "home pain medication",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "take-home cat crate",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online new patient application on the clinic website. Drop-off is at the Saturday clinic: dogs at 7:30 am MST (leashed or crated) and cats at 8:30 am MST (hard-sided crate or humane trap labeled with the cat's name and owner's last name).",
+   "hours": "Saturday clinic: dog drop-off 7:30 am MST, cat drop-off 8:30 am MST",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://operationpetsinc.org/",
+    "https://operationpetsinc.org/services/services-1/",
+    "https://operationpetsinc.org/new-patient/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Humane Society of the Black Hills",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Rapid City",
+   "street": "1820 East St. Patrick Street",
+   "zip": "57703",
+   "phone": "(605) 394-4170",
+   "website": "https://www.hsbh.org/",
+   "service_area": "Rapid City and Pennington County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the Black Hills is an open-admission shelter in Rapid City that handles about 4,000 animals a year and serves western South Dakota with adoptions, surrender and reclaim, licensing and animal control. For owners who are struggling, it runs a community pet food bank that may supply cat and dog food depending on what is on hand, and it offers pet microchipping that it describes as affordable. Its resources page also points owners to Operation Pets and the West River Spay/Neuter Coalition for local low-cost spay and neuter.",
+   "services": [
+    "community pet food bank (cat and dog food, subject to availability)",
+    "pet microchipping",
+    "pet licensing",
+    "animal control services"
+   ],
+   "eligibility": "Food assistance depends on availability of donated food; the site asks people who cannot afford pet food to call. Microchipping requires a current rabies vaccination certificate and valid owner ID.",
+   "prices": [],
+   "booking": "Call (605) 394-4170 about food assistance or microchipping, or stop in during shelter hours.",
+   "hours": "Mon, Tue, Thu, Fri 11 a.m. to 5 p.m.; closed Wednesday; Sat and Sun 11 a.m. to 4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsbh.org/",
+    "https://www.hsbh.org/food-assistance/",
+    "https://www.hsbh.org/microchipping/",
+    "https://www.hsbh.org/contact-us/",
+    "https://www.hsbh.org/resources-and-faqs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Hobo's Healing Heart",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Spearfish",
+   "street": "",
+   "zip": "57783",
+   "phone": "605-569-6919",
+   "website": "https://www.hoboshealingheart.org/",
+   "service_area": "Butte, Custer, Fall River, Lawrence, Meade and Pennington counties in South Dakota; Crook and Weston counties in Wyoming",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Hobo's Healing Heart, founded in 2014 and based in Spearfish, gives grants toward emergency, urgent and diagnostic veterinary care so owners facing financial hardship do not have to euthanize or surrender a pet because of cost. It also aims to cover the cost of cremation, subject to funding. It does not pay for preventive or routine care, vaccines, spay or neuter, or ongoing chronic illness. Applicants must live in its listed counties, and grants are paid directly to the veterinarian or crematory. The phone is not staffed and calls are returned in 7 to 14 business days.",
+   "services": [
+    "grants for emergency veterinary care",
+    "grants for urgent care",
+    "grants for diagnostic testing",
+    "cremation assistance"
+   ],
+   "eligibility": "Owner and pet must live in Butte, Custer, Fall River, Lawrence, Meade or Pennington County (SD), or Crook or Weston County (WY), with proof of residency. Pet owned at least three months. Must show financial need and inability to qualify for CareCredit or other commercial financing; extra hardship proof is needed above 250% of Federal Poverty Guidelines. Emergency applications must be received within 14 days of the first vet visit, which the owner pays for; pet must be current on state-required vaccines. Cremation applications are due within 14 days of the pet's passing. Does not cover euthanasia. Recipients must volunteer 2.5 hours per approved application within a year to stay eligible for future grants.",
+   "prices": [
+    {
+     "item": "maximum emergency grant per household and pet (up to 50% of the bill, excluding the first visit)",
+     "price": "$900",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online through the website after the initial vet visit; the vet supplies a treatment plan with high and low cost estimates. Mail: PO Box 681, Spearfish, SD 57783-0681.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant funds are paid directly to the veterinarian or crematory, subject to available funding; owners may owe more than 50% of the bill.",
+   "species": "dogs and cats and other pets",
+   "src": [
+    "https://www.hoboshealingheart.org/",
+    "https://www.hoboshealingheart.org/emergencydiagnostic-testing",
+    "https://www.hoboshealingheart.org/cremation-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Sioux Empire TNR Coalition",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Sioux Falls",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://siouxempiretnr.org/",
+   "service_area": "Sioux Falls and the Sioux Empire",
+   "run_by": "nonprofit, all-volunteer",
+   "about": "Sioux Empire TNR Coalition is a 100% volunteer-run, self-funded 501(c)(3) in Sioux Falls working to reduce cat overpopulation through trap-neuter-return, adoptions and education. It has hosted public low-cost cat spay and neuter clinics with South Central Veterinary Clinic, where pre-registration and payment are required and spaces are limited. Its request-for-help form was closed in August 2026 because of volume and full foster homes; owners interested in low-cost cat surgery are told to join its mailing list and follow announcements of upcoming clinics.",
+   "services": [
+    "low-cost cat spay and neuter clinics with a partner veterinary clinic",
+    "trap-neuter-return for community cats",
+    "cat rabies and distemper vaccines and microchips at clinics"
+   ],
+   "eligibility": "Cats only. Pre-registration and payment required, one form per animal.",
+   "prices": [
+    {
+     "item": "cat spay at June 2026 clinic",
+     "price": "$95",
+     "as_shown": "June 2026"
+    },
+    {
+     "item": "cat neuter at June 2026 clinic",
+     "price": "$45",
+     "as_shown": "June 2026"
+    },
+    {
+     "item": "rabies, distemper vaccines or microchip at clinic (each, per cat)",
+     "price": "$5",
+     "as_shown": "June 2026"
+    }
+   ],
+   "booking": "Join the coalition's mailing list or follow its social page for upcoming clinic dates, then register and pay in advance. Sioux Falls TNR caregivers must first be certified through the Sioux Falls Area Humane Society.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://siouxempiretnr.org/spay-neuter-clinic/",
+    "https://siouxempiretnr.org/request-help/",
+    "https://siouxempiretnr.org/"
    ],
    "checked": "December 2026"
   }
