@@ -1,0 +1,87 @@
+{
+ "state": "ND",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "ND",
+   "name": "Minn-Kota PAAWS",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "bill_help",
+    "dental"
+   ],
+   "city": "Fargo",
+   "street": "1517 32nd Ave S",
+   "zip": "58103",
+   "phone": "701-356-0523",
+   "website": "https://minnkotapaaws.org/",
+   "service_area": "Fargo, North Dakota and the surrounding area",
+   "run_by": "nonprofit (501(c)(3)) spay and neuter clinic",
+   "about": "Minn-Kota PAAWS is a nonprofit clinic in Fargo that describes itself as a high-volume, low-cost spay and neuter clinic for people who face financial or logistical barriers to full-service veterinary care. It also lists affordable urgent care for stable pets on Tuesdays and Thursdays, vaccine clinics, dental care and select soft tissue surgeries, and it works alongside a pet's regular full-service veterinarian. Surgery prices include vaccines, pain medication and a nail trim. Grant-funded Spay It Forward assistance is available to income-qualified families, and the clinic offers Cherry payment plans.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccine clinics",
+    "microchips",
+    "urgent care for non-life-threatening illness and injury, Tuesdays and Thursdays by online waitlist",
+    "dental care",
+    "select soft tissue surgeries",
+    "ASPCA Spay It Forward+ grant-assisted spay and neuter"
+   ],
+   "eligibility": "Annual income under $75,000 for families, under $68,365 for single individuals with dependents, or under $36,450 for single individuals; or participation in needs-based government assistance (SSDI, Medicare, Medicaid and similar); or caretakers of free-roaming, feral, barn or community cats; or owners who cannot afford full-service veterinary care. Spay It Forward+ grant needs income qualification and approval before scheduling.",
+   "prices": [
+    {
+     "item": "cat spay (female)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (female)",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (male)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, 69-89 lbs",
+     "price": "additional $35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, 90-109 lbs",
+     "price": "additional $70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, 110-129 lbs",
+     "price": "additional $100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's scheduling system; urgent care requests go on an online waitlist and are confirmed by email; Spay It Forward+ requires an approved application first.",
+   "hours": "Mon-Thu 7:30 am-5 pm; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit, debit and Apple/Google Pay; Cherry payment plans.",
+   "species": "dogs and cats",
+   "src": [
+    "https://minnkotapaaws.org/",
+    "https://minnkotapaaws.org/appointments",
+    "https://minnkotapaaws.org/urgent-care",
+    "https://minnkotapaaws.org/payment-options",
+    "https://minnkotapaaws.org/spay%2Fneuter-grants"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
