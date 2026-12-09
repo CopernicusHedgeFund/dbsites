@@ -1,7 +1,13 @@
 {
  "state": "KY",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Louisville": "2026-12-09",
+  "Florence": "2026-12-09",
+  "Elizabethtown": "2026-12-09",
+  "Frankfort": "2026-12-09",
+  "Lexington": "2026-12-09"
+ },
  "records": [
   {
    "state": "KY",
@@ -58,6 +64,46 @@
    "prices": [],
    "booking": "Register monthly online for the food bank; submit a Pet Retention Services contact form choosing the type of help needed.",
    "hours": "Pet retention counselors Mon-Fri 9am-5pm, Sat 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kyhumane.org/pet-food-bank-2/",
+    "https://www.kyhumane.org/services/petretention-2/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Kentucky Humane Society S.N.I.P. Clinic and CARE-a-van",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Louisville",
+   "street": "4918 Preston Hwy",
+   "zip": "40213",
+   "phone": "502-366-3355",
+   "website": "https://www.kyhumane.org/pet-food-bank-2/",
+   "service_area": "Louisville; the CARE-a-van mobile clinic travels throughout Louisville and Kentucky",
+   "run_by": "nonprofit humane society",
+   "about": "The Kentucky Humane Society runs the S.N.I.P. Clinic on Preston Highway in Louisville, which has done affordable spay and neuter surgery for cats and dogs since 2007 and reports more than 175,000 surgeries. Its CARE-a-van mobile veterinary clinic brings vaccinations, heartworm tests, microchipping, flea, tick and heartworm preventatives, nail trims, wellness exams and spay/neuter surgeries to neighborhoods across Louisville and Kentucky. Owners who need help paying for clinic services can ask the society's Pet Retention Services team about financial aid if they qualify.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "vaccinations",
+    "heartworm tests",
+    "microchipping",
+    "flea, tick and heartworm preventatives",
+    "wellness exams",
+    "mobile clinic visits"
+   ],
+   "eligibility": "Financial aid toward clinic services is for qualifying owners through Pet Retention Services, mainly in Louisville or within 30 minutes of it.",
+   "prices": [],
+   "booking": "Not stated on the pages read; Pet Retention Services handles aid requests through an online contact form.",
+   "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
