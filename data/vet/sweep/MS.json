@@ -1,7 +1,10 @@
 {
  "state": "MS",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Oxford": "2026-12-09",
+  "Jackson": "2026-12-09"
+ },
  "records": [
   {
    "state": "MS",
@@ -143,6 +146,40 @@
     "https://www.msspan.org/faq",
     "https://www.msspan.org/",
     "https://www.msspan.org/locate-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MS",
+   "name": "Animal Emergency & Referral Center (MSU College of Veterinary Medicine)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Flowood",
+   "street": "",
+   "zip": "",
+   "phone": "601-939-8999",
+   "website": "https://www.vethospitals.msstate.edu/aerc",
+   "service_area": "Flowood and the greater Jackson metro area",
+   "run_by": "Mississippi State University College of Veterinary Medicine satellite clinic",
+   "about": "The Animal Emergency and Referral Center is a satellite clinic of Mississippi State University's College of Veterinary Medicine in Flowood, off Highway 25, serving the greater Jackson metro area. Its own site states it is open 24 hours a day, seven days a week, with a 24/7 phone line. It handles emergency, surgical and rehabilitation cases, plus anesthesia, dermatology, diagnostic imaging and ophthalmology, and supports referring veterinarians. It is a full-price emergency hospital, listed for round-the-clock access.",
+   "services": [
+    "24/7 emergency services",
+    "small animal surgery",
+    "diagnostic imaging",
+    "rehabilitation",
+    "ophthalmology",
+    "dermatology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the 24/7 phone line, 601-939-8999.",
+   "hours": "24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.vethospitals.msstate.edu/aerc"
    ],
    "checked": "December 2026"
   }
