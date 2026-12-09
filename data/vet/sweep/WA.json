@@ -25,7 +25,13 @@
   "Maple Valley": "2026-12-09",
   "Auburn": "2026-12-09",
   "Edmonds": "2026-12-09",
-  "Lakewood": "2026-12-09"
+  "Lakewood": "2026-12-09",
+  "Alderwood Manor": "2026-12-09",
+  "City of Sammamish": "2026-12-09",
+  "Des Moines": "2026-12-09",
+  "Everett": "2026-12-09",
+  "Fairwood": "2026-12-09",
+  "Gig Harbor": "2026-12-09"
  },
  "records": [
   {
@@ -788,6 +794,168 @@
    "src": [
     "https://yakimahumane.org/spay-and-neuter/pricing/",
     "https://yakimahumane.org/locations/ellensburg/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Humane Community Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Bellevue",
+   "street": "13212 SE Eastgate Way",
+   "zip": "98005",
+   "phone": "425-649-7560",
+   "website": "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+   "service_area": "Greater Seattle area, including the Eastside and north King County; income-qualified households",
+   "run_by": "nonprofit humane society",
+   "about": "Seattle Humane's Community Clinic offers reduced-cost wellness exams, vaccines, microchips and parasite control to income-qualified households. It also treats some mild conditions such as itchy skin or ears, stomach upset and upper respiratory infections, but it does not handle chronic conditions or emergencies and has limited diagnostics. No government ID or paperwork is required, and some vaccines can be free through a partner grant. Pet owners in zip codes 98108, 98106 and 98146 can use a separate Pets for Life program.",
+   "services": [
+    "wellness exams",
+    "minor sick visits",
+    "vaccines",
+    "microchips",
+    "deworming",
+    "flea treatment",
+    "FeLV/FIV and heartworm tests"
+   ],
+   "eligibility": "Household income at or below: 1 person $81,700; 2 people $93,350; 3 people $105,000; 4 people $116,650; 5 people $126,000. Income must be met to schedule. Not for chronic conditions or emergencies.",
+   "prices": [
+    {
+     "item": "annual/wellness exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new patient exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "minor sick visit",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule an appointment after confirming household income qualifies; exam fees are required and non-refundable.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+    "https://kingcounty.gov/depts/regional-animal-services/special-programs/spay-neuter.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Kitsap Humane Society Low-Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Silverdale",
+   "street": "9167 Dickey Road NW",
+   "zip": "98383",
+   "phone": "(360) 692-6977",
+   "website": "https://www.kitsap-humane.org/vet-services/low-cost-spayneuter/",
+   "service_area": "Kitsap County; some Mason County residents with a partner certificate",
+   "run_by": "nonprofit humane society",
+   "about": "Kitsap Humane Society offers income-based low-cost spay and neuter for owned cats and dogs on weekdays, by online appointment only. A deposit reserves the slot and is deducted from the bill. Healthy pets at least 8 weeks old and over 2 pounds qualify. Rabies vaccine, microchips and flea treatment can be added, and other vaccines are free. A Last Litter program gives a free spay voucher to owners of a mother pet who rehome her weaned litter through the shelter.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "rabies vaccine",
+    "vaccines during surgery",
+    "microchips",
+    "Last Litter free spay program",
+    "community cat spay/neuter"
+   ],
+   "eligibility": "Kitsap County residents (or Mason County residents with a Mason County Certificate from a partner organization) who meet annual income guidelines. Pet must be at least 8 weeks, over 2 lbs, and free of known health problems.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$90",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$90",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "feral cat",
+     "price": "$35",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "dog spay or neuter, 75 lbs and under",
+     "price": "$180",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "dog spay or neuter, over 75 lbs",
+     "price": "$220",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective January 15, 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "prices effective January 15, 2026"
+    }
+   ],
+   "booking": "Schedule online through the surgery scheduler; deposit of $15 for cats or $30 for dogs.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards; no checks. Paid in full on surgery day.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kitsap-humane.org/vet-services/low-cost-spayneuter/"
    ],
    "checked": "December 2026"
   }
