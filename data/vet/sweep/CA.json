@@ -91,7 +91,13 @@
   "Castro Valley": "2026-12-09",
   "Chula Vista": "2026-12-09",
   "Concord": "2026-12-09",
-  "Corona": "2026-12-09"
+  "Corona": "2026-12-09",
+  "Cupertino": "2026-12-09",
+  "Diamond Bar": "2026-12-09",
+  "El Cerrito": "2026-12-09",
+  "Foothill Farms": "2026-12-09",
+  "Fullerton": "2026-12-09",
+  "Garden Grove": "2026-12-09"
  },
  "records": [
   {
@@ -1852,6 +1858,156 @@
    "species": "dogs and cats",
    "src": [
     "https://www.lemongrove.ca.gov/living-in-lemon-grove/animal-services/vaccination-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sacramento County PAWS Mobile Clinic",
+   "kinds": [
+    "free_vet",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Sacramento",
+   "street": "",
+   "zip": "",
+   "phone": "(916) 876-5215",
+   "website": "https://animalcare.saccounty.gov/content/acs/us/en/paws-pet-aid-and-wellness-services-mobile-clinic.html",
+   "service_area": "Unincorporated Sacramento County, including Foothill Farms and North Highlands",
+   "run_by": "county animal care services",
+   "about": "PAWS, short for Pet Aid and Wellness Services, is a full-service veterinary clinic on wheels run by Sacramento County Animal Care Services for pets of unhoused owners in unincorporated Sacramento County. The county's spay and neuter page lists it as free. The mobile unit offers spay and neuter, testing and treatment of medical conditions, vaccines and preventatives, microchips, and a pet pantry with supplies. Dates and locations are posted on the program's online calendar. Clients need proof of housing status from a navigator or social worker.",
+   "services": [
+    "spay and neuter",
+    "testing and treatment of medical conditions",
+    "vaccines and preventatives",
+    "microchipping",
+    "pet pantry and supplies"
+   ],
+   "eligibility": "Pets of unhoused owners in unincorporated Sacramento County; proof of housing status from a navigator or social worker is required (resources listed include 211 and Hope Cooperative).",
+   "prices": [],
+   "booking": "Check the PAWS calendar for dates and locations; call (916) 876-5215 for information.",
+   "hours": "Per posted calendar",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.saccounty.gov/content/acs/us/en/paws-pet-aid-and-wellness-services-mobile-clinic.html",
+    "https://animalcare.saccounty.gov/us/en/spay-and-neuter.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sacramento County Bradshaw Animal Shelter Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Sacramento",
+   "street": "3839 Bradshaw Rd",
+   "zip": "95827",
+   "phone": "",
+   "website": "https://animalcare.saccounty.gov/us/en/support/pet-owners-in-need.html",
+   "service_area": "Sacramento County",
+   "run_by": "county animal care services",
+   "about": "Sacramento County Animal Care Services runs a pet pantry at the Bradshaw Animal Shelter for pet owners who need temporary help feeding their animals. Owners in need may pick up food once a month, Tuesday through Sunday afternoons. The food is donated by the community: dog and cat food of any brand or bag size is accepted if it is unopened and unexpired and can be dropped off at the shelter's animal admissions door. Applicants should read the Pet Pantry Temporary Assistance Program page for sign-up rules.",
+   "services": [
+    "free dog and cat food, once per month",
+    "donation drop-off for unopened pet food"
+   ],
+   "eligibility": "Pet owners in need; see the county's Pet Pantry Temporary Assistance Program page for sign-up rules.",
+   "prices": [],
+   "booking": "Visit the Bradshaw Animal Shelter during pantry hours.",
+   "hours": "Tue-Sun 12:00 pm-5:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.saccounty.gov/us/en/support/pet-owners-in-need.html",
+    "https://animalcare.saccounty.gov/content/acs/us/en/pet-pantry-donations.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Community Spay Neuter Clinic Sacramento",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Sacramento",
+   "street": "3839 Bradshaw Road",
+   "zip": "95827",
+   "phone": "(916) 368-7314",
+   "website": "https://communityspayneuter.com/",
+   "service_area": "Sacramento and outlying areas",
+   "run_by": "nonprofit 501(c)(3) clinic",
+   "about": "Community Spay Neuter Clinic is a nonprofit at 3839 Bradshaw Road in Sacramento offering affordable spay and neuter for dogs and cats, plus a fast-track vaccine and microchip clinic and a wellness clinic for minor illness and injuries. Since opening in 2019 it reports altering tens of thousands of animals, including free or low-cost surgeries for feral cats and reduced-cost surgeries for owned animals. Surgery is Monday through Thursday by appointment only. Wellness visits are 15 minutes and need a $35 non-refundable deposit applied to the exam.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccine and microchip clinic",
+    "wellness clinic for minor illness and injury",
+    "humane euthanasia for medical reasons",
+    "free or low-cost feral cat surgeries"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness appointment deposit (applied to exam fee)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request spay/neuter appointments online on the clinic site; wellness and vaccine appointments are booked online. Dogs on a leash, cats in a carrier.",
+   "hours": "Surgery Mon-Thu by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://communityspayneuter.com/",
+    "https://communityspayneuter.com/wellness-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Golden State Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Garden Grove",
+   "street": "",
+   "zip": "",
+   "phone": "(714) 638-8111",
+   "website": "https://goldenstatehumanesociety.org/",
+   "service_area": "Garden Grove, Long Beach and surrounding communities",
+   "run_by": "nonprofit humane society",
+   "about": "Golden State Humane Society, founded in 1972, is a nonprofit that provides affordable primary care veterinary services, including low-cost spay, neuter and vaccines, for pets in Long Beach, Garden Grove and surrounding communities. It operates clinics in both cities. Donor-funded programs include Feral Fridays and a Veteran Program. The site stresses it is not a full-service veterinarian. Pricing pages for cat and dog spay and neuter, a vaccinations page and payment options are posted on its website.",
+   "services": [
+    "primary care veterinary services",
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "Feral Fridays program",
+    "Veteran Program",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online through the Book Now button or contact the Garden Grove or Long Beach clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "A payment options page is listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://goldenstatehumanesociety.org/"
    ],
    "checked": "December 2026"
   }
