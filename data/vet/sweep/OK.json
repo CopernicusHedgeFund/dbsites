@@ -183,6 +183,116 @@
     "https://www.bellaspca.org/about-our-cause-1"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Tulsa SPCA Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "euthanasia",
+    "dental"
+   ],
+   "city": "Tulsa",
+   "street": "2910 Mohawk Blvd",
+   "zip": "74110",
+   "phone": "918-428-7722",
+   "website": "https://tulsaspca.org/",
+   "service_area": "Tulsa and surrounding areas; pet food pantry limited to City of Tulsa residents",
+   "run_by": "nonprofit SPCA, funded by donors with no government funding",
+   "about": "Tulsa SPCA runs a public low-cost clinic on Mohawk Boulevard with three parts: a walk-in vaccine clinic, an appointment-only preventative care clinic for exams and minor problems, and weekly spay and neuter surgery. It does not treat emergencies. Cats must arrive in carriers and dogs on a leash or in a carrier. The shelter also runs a pet food pantry for City of Tulsa households facing financial hardship.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in low-cost vaccine clinic",
+    "preventative care exams and minor treatment",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm preventatives",
+    "basic dental cleaning",
+    "euthanasia with exam",
+    "pet food pantry"
+   ],
+   "eligibility": "Open to the public. Spay/neuter: appointment requests are approved or denied by email; no surgery on animals six years old or older; dogs at least 5 pounds and cats at least 2 pounds per the spay/neuter page; current rabies vaccination required. Pet food pantry: City of Tulsa residents with proof of residency, one pickup per household every 30 days.",
+   "prices": [
+    {
+     "item": "dog neuter",
+     "price": "$90",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$95",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year (dog or cat)",
+     "price": "$10",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year (dog or cat)",
+     "price": "$18",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "DA2PPV 1 year (dog)",
+     "price": "$14",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "FVRCP 1 year (cat)",
+     "price": "$14",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$12",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "preventative care exam (required)",
+     "price": "$30",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "basic dental cleaning",
+     "price": "$185",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "euthanasia (exam included)",
+     "price": "$60",
+     "as_shown": "October 2026"
+    }
+   ],
+   "booking": "Vaccine clinic is walk-in only. Preventative care and spay/neuter are by appointment booked online; spay/neuter appointments are released one month at a time. Pet food pantry: complete the online application before arriving.",
+   "hours": "Vaccine clinic Tue & Fri 9:30am-3:30pm and second Saturday 9:30am-3:30pm; preventative care Mon & Thu by appointment; closed 12:30-1:30pm for lunch",
+   "open_24h_confirmed": false,
+   "payment": "Vaccine clinic accepts cash or credit card, no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://tulsaspca.org/",
+    "https://tulsaspca.org/clinic/",
+    "https://tulsaspca.org/services-pricing/",
+    "https://tulsaspca.org/low-cost-vaccine-clinic/",
+    "https://tulsaspca.org/spayneuter/",
+    "https://tulsaspca.org/request-for-assistance/",
+    "https://tulsaspca.org/preventative-care/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
