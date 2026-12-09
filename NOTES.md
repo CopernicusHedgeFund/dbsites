@@ -149,3 +149,6 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 
 ## Dec 7, 2026 7:35am: traffic snapshot job fix
 - A hand-run snapshot failed: the server did not answer within 90 seconds (14:31 UTC), and the job stopped on a missing-file error instead of trying again. Fixed the retry loop in traffic.yml so a timeout is retried up to 4 times, then skipped quietly. The retry a few minutes later worked; the sites were up.
+
+## Dec 9, 2026: fourth site started (low-cost vet)
+- Ward: for-profit under AltMountain LLC, low-cost care first, domain lowcostvetnearme.com (he is buying it; "pet vet directory" has no measurable searches). Plan and keyword table: tools/vet_plan.md. Nothing built yet; research sweep waits for his word.
