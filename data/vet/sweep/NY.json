@@ -8,7 +8,12 @@
   "New York City": "2026-12-09",
   "Manhattan": "2026-12-09",
   "Rochester": "2026-12-09",
-  "Buffalo": "2026-12-09"
+  "Buffalo": "2026-12-09",
+  "Syracuse": "2026-12-09",
+  "Latham": "2026-12-09",
+  "Schenectady": "2026-12-09",
+  "Staten Island": "2026-12-09",
+  "Borough of Queens": "2026-12-09"
  },
  "records": [
   {
@@ -729,6 +734,273 @@
    "species": "dogs and cats",
    "src": [
     "https://mohawkhumane.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Spay and Neuter Syracuse (SANS)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Liverpool",
+   "street": "526 Old Liverpool Rd",
+   "zip": "13088",
+   "phone": "(315) 834-0141",
+   "website": "https://www.spayandneutersyracuse.com/",
+   "service_area": "Central New York (Syracuse and Onondaga County area)",
+   "run_by": "nonprofit",
+   "about": "Spay and Neuter Syracuse is a nonprofit whose mission is to reduce pet overpopulation in Central New York by offering low-cost spay and neuter surgery for pets of low-income owners, strays, shelter animals and feral cats. It moved to a new building in Liverpool and opened to the public on November 1. Every package includes surgery, rabies and distemper vaccines, a month of flea preventative, a nail trim and ear cleaning. Appointments are made by phone only, with no walk-ins, and a schedule is set one month at a time based on veterinarian availability.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies and distemper vaccinations with surgery",
+    "flea preventative",
+    "nail trim and ear cleaning",
+    "microchip at time of surgery",
+    "FeLV/FIV combo test at time of surgery"
+   ],
+   "eligibility": "Proof required: receiving government assistance, low income by NYS HEAP guidelines, veterans, or registered non-profits and rescues.",
+   "prices": [
+    {
+     "item": "feline neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay",
+     "price": "$160-$225 (by weight)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "no-show fee (dog)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "no-show fee (cat)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (315) 834-0141 and leave a message; schedulers return calls. 48 hours notice needed to cancel.",
+   "hours": "Surgery drop-off 7:45-8:30am for cats and 9:00-9:15am for dogs; pickup before 4pm; schedule changes monthly",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spayandneutersyracuse.com/",
+    "https://www.spayandneutersyracuse.com/pricing-and-eligiblity",
+    "https://www.spayandneutersyracuse.com/hours-of-operation"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Fixing to Help CNY",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Syracuse",
+   "phone": "315-729-8691",
+   "website": "https://fixingtohelpcny.com/",
+   "service_area": "Onondaga County, New York",
+   "run_by": "nonprofit, formed in fall 2018",
+   "about": "Fixing to Help CNY is a nonprofit that pays most of the cost of spay and neuter surgery for dogs and cats owned by low-income residents of Onondaga County. After the group confirms a pet is covered, the owner phones Spay and Neuter Syracuse to book and brings the pet in. A covered visit includes a pre-op exam, surgery, rabies and distemper vaccines, flea treatment, ear cleaning, nail trim and take-home pain medication. Extras such as microchips and FeLV/FIV tests are not covered.",
+   "services": [
+    "spay/neuter financial assistance",
+    "covered pre-op exam, surgery and vaccines at Spay and Neuter Syracuse"
+   ],
+   "eligibility": "Must live in Onondaga County and verify total gross household income at or below 185% of the Federal Poverty Level; proof of income needed.",
+   "prices": [
+    {
+     "item": "copay at or below 100% of Federal Poverty Level",
+     "price": "$1",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "copay above 100% up to 185% of Federal Poverty Level",
+     "price": "about 30% of the surgery fee per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 315-729-8691 for eligibility, then call Spay and Neuter Syracuse to book; copay paid at check-in.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Copay paid to SANS by credit/debit card, money order or cash",
+   "species": "dogs and cats",
+   "src": [
+    "https://fixingtohelpcny.com/how-it-works",
+    "https://www.spayandneutersyracuse.com/pricing-and-eligiblity"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "CNY SNAP (Central New York Spay/Neuter Assistance Program)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cortland",
+   "phone": "(607) 756-2561",
+   "website": "https://cnysnap.org/spay-neuter-clinic/",
+   "service_area": "Central New York (clinic in Cortland)",
+   "run_by": "volunteer-run nonprofit 501(c)(3)",
+   "about": "CNY SNAP is a volunteer-run nonprofit in Cortland that offers affordable spay and neuter for cats and dogs on Mondays and Saturdays by appointment. It is not a full-service veterinary clinic and does not do physical exams or other surgeries. Appointments are requested by leaving a voicemail, and it warns that demand is very high and the wait is several months. A few add-on services are offered only with surgery. Payment is cash or check only, collected at pickup.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies, DHPP and FVRCP vaccines with surgery",
+    "flea and ear mite treatment",
+    "microchip"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment",
+     "price": "$4",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear mite treatment",
+     "price": "$4",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (607) 756-2561 and leave name, phone and requested service; they call back when a slot opens.",
+   "hours": "Spay/neuter clinic Mondays and Saturdays by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash or check only",
+   "species": "dogs and cats",
+   "src": [
+    "https://cnysnap.org/spay-neuter-clinic/",
+    "http://cnysnap.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "CNYSPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Syracuse",
+   "street": "5878 East Molloy Rd",
+   "zip": "13211",
+   "phone": "315.454.4479",
+   "website": "https://www.cnyspca.org/pet-food-pantry",
+   "service_area": "Syracuse and Central New York",
+   "run_by": "Central New York SPCA (nonprofit)",
+   "about": "The Central New York SPCA runs a pet food pantry to help community members who are struggling to care for their pets, aiming to keep animals in their homes and cut down on surrenders for financial reasons. People stop by the shelter during pantry hours to pick up a limited amount of pet food meant to supplement what they have. Each household can visit once every 30 days, and the shelter says assistance is not guaranteed at any given time. The pantry runs on donations of unopened pet food and litter.",
+   "services": [
+    "limited supply of pet food",
+    "donation drop-off of unopened pet food and litter"
+   ],
+   "eligibility": "Eligible clients served without discrimination; one visit per household every 30 days.",
+   "prices": [],
+   "booking": "Stop by during pantry hours.",
+   "hours": "Tuesday-Thursday 2:00 PM-4:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.cnyspca.org/pet-food-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "The Kia Foundation Pet Thrift Shop and Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Syracuse",
+   "street": "2546 James Street",
+   "zip": "13206",
+   "phone": "(680) 214-6241",
+   "website": "https://www.thekiafoundation.org/",
+   "service_area": "Syracuse and Central New York",
+   "run_by": "The Kia Foundation, Inc. (nonprofit)",
+   "about": "The Kia Foundation operates a pet thrift shop and pet food pantry on James Street in Syracuse, billed as a pet thrift shop and pet food bank of Central New York. The shop sells new and gently used pet supplies, and a small animal rescue operates inside the store. The group says it has given out over 200,000 pounds of dog and cat food since September 2018 and helped about 15,000 families and individuals. A donation drop-off point for food and supplies is at the same address.",
+   "services": [
+    "pet food pantry",
+    "pet thrift shop",
+    "donation drop-off",
+    "small animal rescue on site"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Visit the store; email thekiafoundationinc@gmail.com with questions.",
+   "hours": "Pet thrift shop Monday-Saturday 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thekiafoundation.org/"
    ],
    "checked": "December 2026"
   }
