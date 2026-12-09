@@ -25,7 +25,13 @@
   "Sanford": "2026-12-09",
   "Wake Forest": "2026-12-09",
   "Apex": "2026-12-09",
-  "Morrisville": "2026-12-09"
+  "Morrisville": "2026-12-09",
+  "Benson": "2026-12-09",
+  "Burlington": "2026-12-09",
+  "Fuquay-Varina": "2026-12-09",
+  "Gastonia": "2026-12-09",
+  "Green Level": "2026-12-09",
+  "Greenville": "2026-12-09"
  },
  "records": [
   {
@@ -976,6 +982,43 @@
    "src": [
     "https://spcawake.org/services/",
     "https://spcawake.org/?p=8305"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Pitt County Animal Services Low-Cost Rabies Vaccinations",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Greenville",
+   "street": "4550 County Home Road",
+   "zip": "",
+   "phone": "252-902-1725",
+   "website": "https://www.pittcountync.gov/RabiesClinic",
+   "service_area": "Pitt County residents",
+   "run_by": "county animal services",
+   "about": "Pitt County Animal Services gives one-year rabies vaccines to dogs and cats by appointment only at its shelter, using a curbside process. Owners must live in Pitt County, bring a valid photo ID, and keep dogs leashed and cats in carriers. On arrival the owner phones from the car to check in, staff bring paperwork and take payment, and the vaccination is given at the vehicle. Cash or card is accepted. North Carolina law requires rabies vaccines for all dogs and cats over four months old.",
+   "services": [
+    "one-year rabies vaccination for dogs and cats",
+    "curbside appointments"
+   ],
+   "eligibility": "Pitt County residents; pets four months or older; valid photo ID required.",
+   "prices": [
+    {
+     "item": "one-year rabies vaccine per animal",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; call 252-902-1725 to schedule, then call again on arrival to check in from your vehicle.",
+   "hours": "Mon-Thu 8:00 a.m.-12:00 p.m. and 1:00-5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Cash or card",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pittcountync.gov/RabiesClinic"
    ],
    "checked": "December 2026"
   }
