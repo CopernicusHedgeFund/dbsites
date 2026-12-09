@@ -13,7 +13,13 @@
   "Westminster": "2026-12-09",
   "Longmont": "2026-12-09",
   "Loveland": "2026-12-09",
-  "Highlands Ranch": "2026-12-09"
+  "Highlands Ranch": "2026-12-09",
+  "Broomfield": "2026-12-09",
+  "Castle Rock": "2026-12-09",
+  "Greeley": "2026-12-09",
+  "Lafayette": "2026-12-09",
+  "Littleton": "2026-12-09",
+  "Thornton": "2026-12-09"
  },
  "records": [
   {
@@ -531,6 +537,65 @@
    "src": [
     "https://www.longmonthumane.org/?p=875",
     "https://www.longmonthumane.org/?p=196"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "NOCO Humane Weld Campus Low-Cost Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Evans",
+   "street": "1620 42nd Street",
+   "zip": "80620",
+   "phone": "970.506.9550",
+   "website": "https://www.nocohumane.org/",
+   "service_area": "Weld County (Greeley and Evans area)",
+   "run_by": "nonprofit humane society (NOCO Humane)",
+   "about": "NOCO Humane, the humane society serving Northern Colorado, holds a low-cost vaccine clinic for dogs and cats in Weld County at its Weld Campus in Evans, near Greeley. The clinic runs on the first Thursday of every month from 8:30 to 10:30 am on a walk-in basis, with pets needing to be checked in by 10:30 am. Vaccines cost $20 each, with bundles for dogs and cats, and microchipping with registration is also offered. Owners are asked to bring vaccination records if they can.",
+   "services": [
+    "low-cost rabies, DA2PP, FVRCP and Bordetella vaccines",
+    "dog and cat vaccine bundles",
+    "microchip implantation and registration",
+    "walk-in monthly clinic"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP, FVRCP or Bordetella vaccine (each)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bundle: rabies, DAPP, Bordetella",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat bundle: rabies and FVRCP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in; no appointment. Check the site to confirm a month's clinic has not been cancelled.",
+   "hours": "First Thursday of every month, 8:30-10:30 am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nocohumane.org/low-cost-vaccine-clinics/"
    ],
    "checked": "December 2026"
   }
