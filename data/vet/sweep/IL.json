@@ -2,7 +2,13 @@
  "state": "IL",
  "state_done": true,
  "cities": {
-  "Urbana": "2026-12-09"
+  "Urbana": "2026-12-09",
+  "Chicago": "2026-12-09",
+  "Springfield": "2026-12-09",
+  "Naperville": "2026-12-09",
+  "Peoria": "2026-12-09",
+  "Skokie": "2026-12-09",
+  "Evanston": "2026-12-09"
  },
  "records": [
   {
@@ -422,6 +428,127 @@
    "src": [
     "https://www.veg.com/lp/south-loop",
     "https://anticruelty.org/careclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Anti-Cruelty Society Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chicago",
+   "street": "157 West Grand Ave.",
+   "zip": "60654",
+   "phone": "312-644-8338",
+   "website": "https://anticruelty.org/careclinic",
+   "service_area": "Chicagoland; open to the public by appointment",
+   "run_by": "nonprofit humane society",
+   "about": "The Anti-Cruelty Society, a private nonprofit in Chicago, runs a Care Clinic that offers primary care and routine surgical services for pets in the Chicagoland area. It is appointment only, and walk-ins are referred to another clinic. A scheduling fee is charged to confirm the visit and is credited toward the final bill. The clinic does not treat emergency illnesses, and the site lists 24-hour emergency hospitals instead. Proof of a current rabies vaccine is required for clinic services. The site publishes a price list for tests, vaccines and parasite preventatives.",
+   "services": [
+    "primary care for dogs and cats",
+    "routine surgical services",
+    "dog and cat vaccines",
+    "microchips",
+    "heartworm and fecal testing",
+    "flea, tick and heartworm preventatives",
+    "nail trims and ear cleaning"
+   ],
+   "eligibility": "Appointment only. Rabies vaccination or proof of a current rabies vaccine is required for clinic services. Emergency illnesses are not treated.",
+   "prices": [
+    {
+     "item": "scheduling fee (non-refundable, applied to invoice)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine plus Cook County tag (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, dogs under 50 lbs",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online scheduling only through the clinic page; no waiting list and no phone booking is stated for walk-ins, which are referred elsewhere.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://anticruelty.org/careclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Cook County Animal and Rabies Control Partners in Prevention Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "",
+   "website": "https://www.cookcountyil.gov/service/low-cost-rabies-clinic",
+   "service_area": "Cook County, Illinois (including Chicago suburbs such as Evanston); proof of Cook County residency required",
+   "run_by": "county government with local animal organizations",
+   "about": "Cook County Department of Animal and Rabies Control partners with local animal organizations to hold rabies vaccine and microchip clinics across the county. The 2026 clinics offer free 1-year rabies vaccines and free microchips for dogs and cats, and some locations add other free vaccines. Microchips are free whether or not a rabies vaccine is given, and staff help owners complete the microchip registration forms. Clinics are usually first-come, first-served unless noted, and some are for dogs only. A September 19, 2026 clinic at the Evanston Animal Shelter required appointments and offered free rabies, distemper and FVRCP vaccines for 125 pets.",
+   "services": [
+    "free 1-year rabies vaccine",
+    "free microchip",
+    "free distemper and FVRCP vaccines at select clinics",
+    "microchip registration help"
+   ],
+   "eligibility": "Cook County residents with dogs and cats; bring proof of Cook County residency such as a State ID or CityKey. Dogs on leashes, cats in carriers. Some clinics are dogs only.",
+   "prices": [
+    {
+     "item": "rabies vaccine and microchip at Partners in Prevention clinics",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Most clinics are first-come, first-served; some require registration, for example the Evanston Animal Shelter clinic. Check the county clinic list and flyers for each date.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cookcountyil.gov/service/low-cost-rabies-clinic",
+    "https://www.cookcountyil.gov/events/free-vaccine-and-microchip-clinic-pets-12"
    ],
    "checked": "December 2026"
   }
