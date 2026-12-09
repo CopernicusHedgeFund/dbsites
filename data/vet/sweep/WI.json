@@ -19,7 +19,13 @@
   "Janesville": "2026-12-09",
   "Kenosha": "2026-12-09",
   "La Crosse": "2026-12-09",
-  "Monona": "2026-12-09"
+  "Monona": "2026-12-09",
+  "Rhinelander": "2026-12-09",
+  "Wausau": "2026-12-09",
+  "West Allis": "2026-12-09",
+  "Beaver Dam": "2026-12-09",
+  "Brookfield": "2026-12-09",
+  "Oak Creek": "2026-12-09"
  },
  "records": [
   {
@@ -293,6 +299,39 @@
    "species": "dogs, cats and exotic pets",
    "src": [
     "https://vcahospitals.com/milwaukee-emergency/hospital"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "VEG Brookfield (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Brookfield",
+   "street": "15455 West Bluemound Road",
+   "zip": "53005",
+   "phone": "(262) 262-8248",
+   "website": "https://www.veg.com/lp/brookfield",
+   "service_area": "Brookfield, Waukesha County and the surrounding Milwaukee area",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "VEG Brookfield is a walk-in emergency room and urgent care clinic for pets on West Bluemound Road. Its own page says it is open 24 hours a day, seven days a week, including holidays, and that owners can call to speak with a veterinarian or simply walk in. It treats dogs, cats and exotic pets for problems ranging from accident wounds and vomiting to complex surgeries, with surgery, diagnostic testing and x-rays done on site. It is a full-price emergency hospital rather than a low-cost clinic.",
+   "services": [
+    "24/7 walk-in emergency care",
+    "urgent care for pets",
+    "surgery",
+    "diagnostic testing and x-rays",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call the clinic to speak with a veterinarian.",
+   "hours": "Open 24/7, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/brookfield"
    ],
    "checked": "December 2026"
   }
