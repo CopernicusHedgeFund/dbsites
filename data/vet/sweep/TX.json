@@ -1,0 +1,165 @@
+{
+ "state": "TX",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "TX",
+   "name": "Texas Spay and Neuter Program (TXSNP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "service_area": "Statewide; coverage varies by county and awardee",
+   "run_by": "Texas Department of State Health Services (state government)",
+   "website": "https://www.dshs.texas.gov/spay-neuter",
+   "about": "A state grant program run by the Texas Department of State Health Services. The legislature provided $13 million for two years, and in March 2026 the department awarded grants to 38 of 119 applicants, including shelters, rescues, clinics, government agencies and nonprofits. Awardees perform high-volume, low-cost dog and cat sterilizations and are reimbursed per surgery. The department publishes a list of contractors with the areas they serve and a county coverage map, so owners can look up who covers their county.",
+   "services": [
+    "low-cost spay and neuter for dogs",
+    "low-cost spay and neuter for cats",
+    "grant funding to shelters, rescues, clinics and nonprofits"
+   ],
+   "eligibility": "Dogs and cats owned by or in the custody of Texas residents, and animals cared for by rescues, shelters and government entities including animal control, are eligible. Owners must use a participating awardee covering their county.",
+   "prices": [],
+   "booking": "Owners contact a participating awardee listed in the department's contractor list; the department itself does not book surgeries.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dshs.texas.gov/news-alerts/dshs-launches-low-cost-spay-and-neuter-program-dogs-and-cats",
+    "https://dshs.texas.gov/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Animal Friendly Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "service_area": "Statewide; grants to local organizations",
+   "run_by": "Texas Department of State Health Services (state government)",
+   "website": "https://www.dshs.texas.gov/notifiable-conditions/zoonosis-control/animal-friendly-program",
+   "about": "A state program funded by sales of the Animal Friendly license plates. A Texan buys the plate through the Texas Department of Motor Vehicles for $30, and $22 of that goes to the Animal Friendly Fund. The department awards grants from the fund to shelters, 501(c)(3) charities and local nonprofit veterinary associations that sterilize dogs and cats owned by the general public at minimal or no cost. More than $1,000,000 in grants has been awarded, and grant rounds open every two years.",
+   "services": [
+    "grants for free and low-cost dog and cat spay and neuter",
+    "Animal Friendly license plates sold through the Texas DMV"
+   ],
+   "eligibility": "Grant applicants must be a releasing agency (animal shelter), a 501(c)(3) charity whose primary purpose is low-cost or free sterilization of public-owned dogs and cats, or a local nonprofit veterinary medical association with such a program.",
+   "prices": [
+    {
+     "item": "Animal Friendly license plate",
+     "price": "$30 ($22 goes to the Animal Friendly Fund)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Organizations apply through the state grant site; the current request for applications closes January 20, 2027 at 10:30 am CST. Pet owners use the funded local organizations.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dshs.texas.gov/notifiable-conditions/zoonosis-control/animal-friendly-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas A&M Veterinary Medical Teaching Hospital Community Surgical Program",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "College Station",
+   "phone": "979.845.2351",
+   "service_area": "Texas residents",
+   "run_by": "Texas A&M College of Veterinary Medicine and Biomedical Sciences",
+   "website": "https://vetmed.tamu.edu/vethospital/community-surgical/",
+   "about": "The Roach Family Student Community Outreach Surgical Program funds a one-time surgery for a dog or cat whose owner has limited financial means. Veterinary students perform the operation under the supervision of an experienced clinician. It is meant for pets with a good to excellent prognosis that would otherwise be euthanized, surrendered or left to suffer. Funding depends on available money, is limited to one funded surgery per pet and is decided by an advisory group. A list of eligible soft-tissue procedures is published, and orthopedic and neurology surgeries are not covered.",
+   "services": [
+    "subsidized soft-tissue surgery by supervised veterinary students",
+    "spay or neuter offered at the same time when possible",
+    "cesarean section with spay"
+   ],
+   "eligibility": "Owner must live in Texas, show financial need and be able to contribute toward the cost, provide two forms of identification and documentation of eligibility, and be enrolled in SNAP, WIC, a qualified housing authority program, Texas Medicaid or CHIP, or be referred by an established VMBS program. Dogs and cats only, one-time surgery, not for chronic conditions; routine spay or neuter alone is not covered.",
+   "prices": [],
+   "booking": "Fill out the Community Surgical Program application form on the program page; call 979.845.2351 if the form does not work.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetmed.tamu.edu/vethospital/community-surgical/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Denton Animal Support Foundation",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Denton",
+   "street": "1720 W University STE 101",
+   "zip": "76201",
+   "service_area": "Denton, Texas",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "https://dasf.squarespace.com/",
+   "about": "A small Denton nonprofit that supports the city animal shelter and runs community programs. It stocks an emergency pet food pantry inside the Denton Freedom Pantry that serves more than 1,200 pets a month. It offers financial help for spay and neuter and hosts spay and neuter clinics through the year. With the Texas Coalition for Animal Protection it holds public vaccine clinics with free rabies shots and discounted vaccines and microchips for low-income, fixed-income, disabled, homeless, student, elderly and large-family owners. Clinic dates are on its events calendar.",
+   "services": [
+    "free pet food pantry",
+    "spay and neuter assistance and clinics",
+    "free rabies vaccine clinics",
+    "discounted vaccines and microchips at clinics"
+   ],
+   "eligibility": "Spay and neuter help is aimed at veterans, seniors, students and low-income families. Vaccine clinics serve owners who are low or fixed income, disabled, homeless, students, elderly or have large families.",
+   "prices": [],
+   "booking": "Check the events calendar for clinic dates; the pantry is walk-in at the Denton location. Email info@dentonasf.com.",
+   "hours": "Pantry: Mon-Thu 9:30am-4pm, Fri 8:30am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dasf.squarespace.com/emergency-pet-food-pantry",
+    "https://dasf.squarespace.com/spayneuter",
+    "https://dasf.squarespace.com/vaccine-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "DaisyCares",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "San Antonio",
+   "phone": "210.431.8520",
+   "service_area": "San Antonio and surrounding counties",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "https://daisycares.com/",
+   "about": "A San Antonio nonprofit whose goal is to keep pets in their homes and out of shelters. Its Hope and Health Grants give financial help for urgent and emergency veterinary care to qualified owners. Its pet food program, run with the San Antonio Food Bank, supplies cat and dog food to families in hardship through the food bank's network of partner agencies. It also runs Project Kindness, a youth education program on responsible pet ownership.",
+   "services": [
+    "grants for urgent and emergency veterinary care",
+    "cat and dog food assistance through partner agencies",
+    "youth pet-care education"
+   ],
+   "eligibility": "Grants go to qualified pet owners; see the site for criteria.",
+   "prices": [],
+   "booking": "For pet food, call the San Antonio Food Bank helpline at 210-431-8326 or 1-800-246-9121. Grant information is under Get Support on the DaisyCares site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://daisycares.com/",
+    "https://safoodbank.org/pets/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
