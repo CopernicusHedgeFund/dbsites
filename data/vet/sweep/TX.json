@@ -61,7 +61,13 @@
   "North Richland Hills": "2026-12-09",
   "Odessa": "2026-12-09",
   "Richmond": "2026-12-09",
-  "Southlake": "2026-12-09"
+  "Southlake": "2026-12-09",
+  "Texarkana": "2026-12-09",
+  "The Colony": "2026-12-09",
+  "Tyler": "2026-12-09",
+  "Watauga": "2026-12-09",
+  "Wichita Falls": "2026-12-09",
+  "Wylie": "2026-12-09"
  },
  "records": [
   {
@@ -1668,6 +1674,170 @@
     "https://midlandtexas.gov/258/Spay-and-Neuter-Voucher",
     "https://golf.midlandtexas.gov/1187/Pet-Help-and-Resources",
     "https://midlandtexas.gov/979/TNR-Program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "PETS Clinic Wichita Falls",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "pet_food"
+   ],
+   "city": "Wichita Falls",
+   "street": "3001 Central Fwy.",
+   "zip": "76306",
+   "phone": "(940) 723-7387",
+   "website": "https://www.petsclinic.org/",
+   "service_area": "Wichita Falls and surrounding communities; no residency requirement",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "PETS Clinic is a Texas nonprofit that offers affordable spay and neuter surgery, vaccines and other preventive care at its Central Freeway clinic in Wichita Falls. The site states there is no income limit, no income verification and no residency requirement. At this location it currently offers wellness visits, spay/neuter surgery and dental consults, but no longer offers full exams for sick or injured pets, hospitalization or emergency care. It also runs a pet food pantry for local families and a free spay/neuter program for feral cats.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "core vaccines",
+    "microchips",
+    "wellness exams",
+    "dental consults and cleanings",
+    "heartworm testing and prevention",
+    "flea and tick prevention",
+    "free nail trims",
+    "free spay/neuter for feral and free-roaming cats with required rabies shot",
+    "PETS Pantry pet food assistance"
+   ],
+   "eligibility": "No income limit, income verification or residency requirement for clinic services. PETS Pantry applicants must be 18 or older with a photo ID and qualifying documentation, which may include unemployment, disability, income under HUD guidelines, Medicaid, Section 8 housing, food stamps or welfare.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 yr (altered / unaltered)",
+     "price": "$15 / $20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAV2PPv + L4 vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consult",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat rabies shot (required with free feral spay/neuter)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness appointments or walk-ins Monday through Friday, 8:45 a.m. to 3 p.m.; spay/neuter and dental consults by appointment through the online scheduler or by phone. Feral cats can come Mon-Thu 7:30am-8:30am without an appointment. PETS Pantry: Monday-Thursday 8:30am-4:30pm, no appointment needed.",
+   "hours": "Wellness Mon-Fri 8:45 a.m.-3 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsclinic.org/",
+    "https://www.petsclinic.org/locations/wichita-falls",
+    "https://www.petsclinic.org/locations/wichita-falls/services",
+    "https://www.petsclinic.org/programs/pets-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Fix West Texas",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Midland",
+   "street": "9507 W County Road 77",
+   "zip": "79707",
+   "phone": "(432) 279-0302",
+   "website": "https://fixwesttexas.org/",
+   "service_area": "Midland and West Texas",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Fix West Texas is a nonprofit in Midland that provides low-cost spay, neuter, vaccinations and microchips, along with adoptions, a pet pantry and a low-cost end-of-life euthanasia program. Its clinic sits behind a church on County Road 77 and is open Wednesday through Saturday. Money from its Pets in Need fund and other programs can cover part of the cost for owners who cannot pay in full, with payment plans offered. Midland city and county residents are asked to use available spay/neuter vouchers first. Trapped community cats are sterilized and vaccinated by appointment.",
+   "services": [
+    "low-cost spay and neuter",
+    "vaccinations",
+    "microchips",
+    "community cat TNR surgery by appointment",
+    "pet pantry by appointment",
+    "end-of-life euthanasia",
+    "Lifetime Care for owners who cannot reach a full-service vet",
+    "Pets in Need fund and payment plans"
+   ],
+   "eligibility": "Midland city and county residents must use the available voucher programs before Fix West Texas covers any further spay/neuter cost. Owners who cannot pay anything for spay/neuter are asked to volunteer at the clinic while the pet is being fixed. Pet pantry patrons are asked to volunteer sorting and serving.",
+   "prices": [
+    {
+     "item": "end-of-life euthanasia",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, no ashes returned",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation with ashes in an urn",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lifetime Care services",
+     "price": "$50-$500",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and vaccines through the online Book Now button on the site; community cat surgery is by appointment only and cats must already be trapped; email info@fixwesttexas.org to request a Pets in Need appointment or to schedule euthanasia; the pet pantry is by appointment only.",
+   "hours": "Wed-Sat 8am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Quick payment plan, Pets in Need fund, Mile High Stop the Cycle and Petco Love Vaccination Program",
+   "species": "dogs and cats",
+   "src": [
+    "https://fixwesttexas.org/",
+    "https://fixwesttexas.org/financial-assistance/",
+    "https://fixwesttexas.org/contact/",
+    "https://fixwesttexas.org/end-of-life-euthanasia-program/",
+    "https://fixwesttexas.org/community-cats/"
    ],
    "checked": "December 2026"
   }
