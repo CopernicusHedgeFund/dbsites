@@ -1,0 +1,325 @@
+{
+ "state": "NY",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NY",
+   "name": "ASPCA Mobile Spay & Neuter NYC",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "New York",
+   "website": "https://aspca.org/spaynyc",
+   "service_area": "Five boroughs, rotating by designated zip codes (Brooklyn, Bronx, Manhattan, Queens, Staten Island)",
+   "run_by": "ASPCA (nonprofit), contracted by NYC Department of Health under the Animal Population Control Program",
+   "about": "The ASPCA runs mobile spay and neuter clinics that visit set zip codes in all five New York City boroughs on listed dates. Surgery for cats and dogs is free for owners who can show proof of public assistance and costs a flat fee for everyone else. The city health department reimburses surgeries for income-qualifying residents through its Animal Population Control Program. Owners join a same-day online waitlist at 6 a.m. on the clinic day, wait for a confirmation text, and bring the pet in that morning. Pets go home the same afternoon. Walk-ins are not accepted and a pet may be turned away for medical or capacity reasons.",
+   "services": [
+    "spay and neuter surgery for cats and dogs",
+    "rabies vaccine with surgery",
+    "FVRCP vaccine for cats with surgery",
+    "DA2PP vaccine for dogs with surgery",
+    "nail trim",
+    "microchip"
+   ],
+   "eligibility": "Residents of the zip codes served on the clinic date; photo ID (18 or older) and proof of NYC address required. Free with proof of NYCHA, Medicaid, SSI, SSDI, Welfare, TANF, SNAP or WIC. Maximum two pets per waitlist sign-up. Extra services only for animals having surgery.",
+   "prices": [
+    {
+     "item": "spay/neuter with proof of assistance",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter without proof of assistance",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the eligibility survey and join the virtual waitlist at 6 a.m. on the day of the clinic; a confirmation text gives the exact location. No walk-ins.",
+   "hours": "Clinic days listed by zip code; December 2026 dates: Dec 1 and 21 (Bronx), Dec 2 (Brooklyn), Dec 4 and 18 (Queens), Dec 7 (Manhattan), Dec 11 and 22 (Staten Island). Check-in starts around 7:00 a.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://aspca.org/spaynyc",
+    "https://www.nyc.gov/spayneuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ASPCA Animal Hospital (Manhattan)",
+   "kinds": [
+    "low_cost_vet",
+    "euthanasia"
+   ],
+   "city": "New York",
+   "street": "424 East 92nd Street",
+   "zip": "10128",
+   "phone": "844-692-7722",
+   "website": "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/aspca-animal-hospital-nyc",
+   "service_area": "New York City residents",
+   "run_by": "ASPCA (nonprofit)",
+   "about": "The ASPCA Animal Hospital on East 92nd Street in Manhattan is an urgent care facility for cats and dogs. It treats animals who are victims of cruelty and neglect and pet cats and dogs whose owners are facing financial hardship. Care is low-cost but not free, and meeting the income requirement does not guarantee financial assistance. It does not do routine checkups, vaccinations, routine dental cleanings or preventive care, but it does offer end of life services. It is not an emergency hospital; appointments are required and walk-ins are not accepted.",
+   "services": [
+    "urgent care for cats and dogs",
+    "end of life services",
+    "financial assistance applications for qualifying owners"
+   ],
+   "eligibility": "NYC residents with an annual household income of $50,000 or less (under $50,000 per the overview) and a qualifying medical condition. To apply for assistance bring one of: EBT card, SSI award letter, VA benefits letter, proof of unemployment or workers' compensation, or proof of TANF.",
+   "prices": [],
+   "booking": "By appointment only; no walk-ins. Call 844-692-7722 (844-MY-ASPCA).",
+   "hours": "By appointment Monday-Friday; closed on major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/aspca-animal-hospital-nyc",
+    "https://www.animalalliancenyc.org/need-help/vetcare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ASPCA Community Veterinary Clinic - East New York",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Brooklyn",
+   "website": "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/brooklyn",
+   "service_area": "Brooklyn zip codes 11207, 11208, 11212",
+   "run_by": "ASPCA (nonprofit)",
+   "about": "This ASPCA community clinic in East New York, Brooklyn gives basic care to dogs and cats owned by residents of three nearby zip codes who receive public assistance. Physical exams, spay and neuter surgery and vaccinations are free for eligible clients, with a modest charge for microchips, and some other services may carry a fee that is explained at the visit. Visits are by appointment only. The clinic is supported by the Alex and Elisabeth Lewyt Charitable Trust.",
+   "services": [
+    "physical exams",
+    "spay and neuter surgery",
+    "vaccinations",
+    "in-house diagnostics",
+    "medications",
+    "microchips"
+   ],
+   "eligibility": "Must live in zip code 11207, 11208 or 11212 and show proof of NYC address (NY State driver license or ID, utility bill or lease) and proof of NYCHA, Medicaid, SSI, SSDI, Welfare, TANF, SNAP or WIC.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; check eligibility through the online form or call 844-692-7722.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/brooklyn",
+    "https://www.animalalliancenyc.org/need-help/vetcare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ASPCA Community Veterinary Clinic - South Bronx",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Bronx",
+   "website": "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/bronx",
+   "service_area": "Bronx zip codes 10451, 10454, 10455, 10456, 10459",
+   "run_by": "ASPCA (nonprofit)",
+   "about": "This ASPCA community clinic in the South Bronx offers basic care for dogs and cats whose owners live in five listed zip codes and receive public assistance. Exams, spay and neuter surgery and vaccinations are free for eligible clients, microchips cost a small fee, and a few other services may have a charge discussed during the visit. Care is by appointment through an online eligibility check. The clinic's stated aim is to make quality pet care more accessible with affordable vaccines and wellness services.",
+   "services": [
+    "physical exams",
+    "spay and neuter surgery",
+    "vaccinations",
+    "in-house diagnostics",
+    "medications",
+    "microchips"
+   ],
+   "eligibility": "Must live in zip code 10451, 10454, 10455, 10456 or 10459 and bring proof of NYC address plus proof of NYCHA, Medicaid, SSI, SSDI, Welfare, TANF, SNAP or WIC.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; check eligibility through the online form or call 844-692-7722.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/bronx",
+    "https://www.animalalliancenyc.org/need-help/vetcare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ASPCA Community Veterinary Clinic - Long Island City",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Long Island City",
+   "website": "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/queens",
+   "service_area": "Queens zip codes 11101-11106, 11368, 11369, 11370, 11372, 11373, 11377",
+   "run_by": "ASPCA (nonprofit)",
+   "about": "The ASPCA's Long Island City clinic in Queens provides basic veterinary care to dogs and cats owned by residents of twelve listed Queens zip codes who receive public assistance. Exams, spay and neuter surgery and vaccinations are free for eligible clients, microchips cost a small fee, and occasional other charges are explained during the visit. It runs by appointment only and is supported by The Rachael Ray Foundation.",
+   "services": [
+    "physical exams",
+    "spay and neuter surgery",
+    "vaccinations",
+    "in-house diagnostics",
+    "medications",
+    "microchips"
+   ],
+   "eligibility": "Must live in zip code 11101, 11102, 11103, 11104, 11105, 11106, 11368, 11369, 11370, 11372, 11373 or 11377 and bring proof of NYC address plus proof of NYCHA, Medicaid, SSI, SSDI, Welfare, TANF, SNAP or WIC.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; check eligibility through the online form or call 844-692-7722.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aspca.org/nyc/aspca-veterinary-spayneuter-services-new-york-city/queens",
+    "https://www.animalalliancenyc.org/need-help/vetcare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "NY SAVE (New York Save Animals in Veterinary Emergency)",
+   "kinds": [
+    "bill_help"
+   ],
+   "service_area": "New York State, through partner veterinary hospitals",
+   "website": "https://www.nysave.org/",
+   "run_by": "nonprofit, incorporated 1998",
+   "about": "NY SAVE is a nonprofit incorporated in 1998 that supplies funds toward emergency veterinary care when an owner cannot pay and has exhausted other options. Participating veterinarians cut their usual fees to help make lifesaving treatment possible. The group runs a Hospital Partnership Program with an application, guidelines and case form, a diabetes fund with its own application, and a financial resources page for pet owners. Its success stories include surgeries for hernias, fractures, kidney stones and intestinal blockages.",
+   "services": [
+    "emergency care funding",
+    "Hospital Partnership Program",
+    "diabetes fund",
+    "pet owner financial resources"
+   ],
+   "eligibility": "Owners who cannot afford emergency care and have exhausted other avenues; the animal should have a good prognosis with care.",
+   "prices": [],
+   "booking": "Applications go through the Hospital Partnership Program at partner hospitals; see the site's HPP application and guidelines.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.nysave.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Project Street Vet - New York City",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "euthanasia"
+   ],
+   "city": "New York",
+   "service_area": "New York City (program services vary by location)",
+   "website": "https://www.projectstreetvet.org/get-help",
+   "run_by": "nonprofit",
+   "about": "Project Street Vet provides veterinary help to pets whose owners are experiencing homelessness or housing vulnerability, including in New York City. All care, supplies and outreach services are free to those served. Routine care such as exams, vaccinations and supplies is offered at community clinics or street outreach events, and case management and financial assistance can cover minor care, spay, neuter, limited diagnostics and end-of-life services. Applicants must show they are currently experiencing homelessness, and approval is not guaranteed. It does not fund services already performed or resuscitation.",
+   "services": [
+    "exams",
+    "vaccinations",
+    "supplies",
+    "spay and neuter assistance",
+    "limited diagnostics",
+    "end-of-life services",
+    "veterinary case management"
+   ],
+   "eligibility": "Pets of individuals experiencing homelessness or housing vulnerability in a service area; application and screening required.",
+   "prices": [],
+   "booking": "Complete the contact form on the Get Help page; a team member replies, prioritizing urgent needs.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.projectstreetvet.org/get-help"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
