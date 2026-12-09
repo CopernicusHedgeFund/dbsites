@@ -49,7 +49,13 @@
   "Newport": "2026-12-09",
   "Pasco": "2026-12-09",
   "Port Orchard": "2026-12-09",
-  "Poulsbo": "2026-12-09"
+  "Poulsbo": "2026-12-09",
+  "Richland": "2026-12-09",
+  "Ridgefield": "2026-12-09",
+  "Silverdale": "2026-12-09",
+  "Smokey Point": "2026-12-09",
+  "Snohomish": "2026-12-09",
+  "South Hill": "2026-12-09"
  },
  "records": [
   {
@@ -299,54 +305,32 @@
    "state": "WA",
    "name": "Humane Society for Southwest Washington Community Veterinary Clinic",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "mobile_clinic",
     "dental",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Vancouver",
    "street": "10501 NE Highway 99, Suite 31",
    "zip": "",
-   "phone": "360.984.6070",
-   "website": "https://southwesthumane.org/services/community-medicine/",
-   "service_area": "Clark and Cowlitz counties",
+   "phone": "",
+   "website": "https://southwesthumane.org/",
+   "service_area": "Clark and Cowlitz counties, including Ridgefield, via clinics in Vancouver (Hazel Dell) and Longview plus a mobile veterinary clinic",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society for Southwest Washington runs a Community Veterinary Clinic in Hazel Dell (Vancouver), a Longview campus clinic and a mobile clinic for income-qualified families. Services include spay and neuter, vaccines and preventive care, sick visits and dental consults, with the offering varying by site. The clinics do not treat urgent or emergency cases and walk-ins are not accepted. New appointments are released online on the 15th of each month for the following month, and payment is due in advance for spay and neuter slots.",
    "services": [
-    "cat and dog spay and neuter (dog surgery at Hazel Dell only)",
-    "vaccines and preventive care",
-    "sick visits (Hazel Dell only)",
-    "dental consults (Hazel Dell only)",
-    "microchips",
-    "mobile clinic cat spay and neuter at Battle Ground, Washougal and Woodland library sites",
-    "Longview campus at 909 Columbia Blvd"
+    "spay and neuter (cats at both clinics, dogs at Hazel Dell only)",
+    "vaccines and preventive care visits",
+    "non-emergency sick visits at Hazel Dell",
+    "dental consults and treatment at Hazel Dell",
+    "mobile veterinary clinic"
    ],
-   "eligibility": "Income-qualified families only. Clark County limits: 1 person $71,900; 2 $82,150; 3 $92,400; 4 $102,650; 5 $110,900; 6 $119,100. Cowlitz County: 1 $58,350; 2 $66,700; 3 $75,050; 4 $83,350; 5 $90,050; 6 $96,700. Enrollment in SNAP, SSI or SSDI, Medicaid/Apple Health, WIC, TANF, Section 8 or Veterans Pension can also qualify.",
+   "eligibility": "The clinic has a see-if-you-qualify page; income and residency rules are listed there.",
    "prices": [
     {
-     "item": "cat spay",
-     "price": "$125",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay (Hazel Dell only)",
-     "price": "$250",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter (Hazel Dell only)",
-     "price": "$175",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "vaccine/preventive visit with exam and rabies vaccine",
+     "item": "vaccine and preventive care appointment with exam and rabies vaccine",
      "price": "$40",
      "as_shown": "December 2026"
     },
@@ -356,29 +340,25 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
+     "item": "SNAP tests (FeLV, FIV, heartworm)",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "dental consult",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "sick visit deposit",
+     "item": "sick visit deposit (balance refunded if treatment costs less)",
      "price": "$100",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Online appointments only, released on the 15th of each month; call or text 360.984.6070 for help.",
+   "booking": "Appointment required, no walk-ins; book online; new appointments released on the 15th of each month for the next month.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "Payment required in advance for spay/neuter appointments.",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://southwesthumane.org/services/community-medicine/veterinary-services",
-    "https://southwesthumane.org/cvc"
+    "https://southwesthumane.org/cvc",
+    "https://southwesthumane.org/mvc"
    ],
    "checked": "December 2026"
   },
@@ -558,31 +538,30 @@
    "state": "WA",
    "name": "Northwest Spay & Neuter Center",
    "kinds": [
-    "spay_neuter",
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Tacoma",
    "street": "6401 Pacific Ave",
    "zip": "98408",
    "phone": "(253) 627-7729",
-   "website": "https://auburnvalleyhs.org/nwsnc/",
-   "service_area": "Pierce and King counties; income-qualified households",
-   "run_by": "nonprofit (Auburn Valley Humane Society)",
+   "website": "https://nwspayneuter.org/",
+   "service_area": "Pierce County and Puget Sound area including South Hill and Puyallup",
+   "run_by": "nonprofit; part of Auburn Valley Humane Society",
    "about": "Northwest Spay & Neuter Center in Tacoma is a nonprofit wellness and surgery clinic run by Auburn Valley Humane Society for income-qualified households. It performs spay and neuter surgery for healthy dogs and cats over eight weeks old and at least two pounds, with every surgery including a veterinarian exam, sedation, pain medicine, general anesthesia and an abdominal tattoo. Separate wellness visits cover vaccines, microchips, deworming and flea treatment. It is not a full-service clinic and does not treat sick or injured pets. A Responsi-Bull program supports spay, neuter and microchip services for pit bull type dogs, and a Community Cats program offers separate pricing. Appointments are requested online.",
    "services": [
-    "spay and neuter surgery",
-    "vaccinations",
-    "microchipping",
-    "deworming and flea treatment",
-    "community cat spay/neuter program",
-    "Responsi-Bull program for pit bull type dogs"
+    "spay and neuter",
+    "microchipping and vaccines for qualifying households",
+    "community cats program",
+    "program for pit bull type dogs",
+    "first-time pet licensing"
    ],
-   "eligibility": "Services are for households qualified by income; healthy cats and dogs over 8 weeks and at least 2 pounds. Does not treat sick or injured pets.",
+   "eligibility": "Wellness services are for qualifying households; details are on the clinic site.",
    "prices": [],
-   "booking": "Request an appointment online; for same-day wellness appointments call 253-627-7729.",
-   "hours": "Monday-Friday 10 AM-12 PM and 1 PM-5 PM (closed for lunch)",
+   "booking": "Request an appointment online.",
+   "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -590,7 +569,9 @@
     "https://auburnvalleyhs.org/nwsnc/",
     "https://auburnvalleyhs.org/surgery-services/",
     "https://auburnvalleyhs.org/wellness-services/",
-    "https://auburnvalleyhs.org/pet-food-pantry/"
+    "https://auburnvalleyhs.org/pet-food-pantry/",
+    "https://nwspayneuter.org/",
+    "https://www.thehumanesociety.org/animal-services/pet-food-pantry/"
    ],
    "checked": "December 2026"
   },
@@ -1324,6 +1305,37 @@
     "https://www.feralcatproject.org/prices",
     "https://www.feralcatproject.org/book-an-appointment",
     "https://www.feralcatproject.org/bringingacattoourclinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Prevent Homeless Pets",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Benton City",
+   "street": "",
+   "zip": "99320",
+   "phone": "",
+   "website": "https://preventhomelesspets.org/",
+   "service_area": "Tri-Cities area including Richland (clinic in Benton City)",
+   "run_by": "nonprofit spay and neuter clinic",
+   "about": "Prevent Homeless Pets is a nonprofit spay and neuter clinic in Benton City that provides low-cost surgery for dogs and cats. Under Washington State law it serves two groups: unowned animals such as feral, stray or abandoned pets and adoptable animals from other nonprofit rescues and shelters, and privately owned pets of income-qualified people based on federal income guidelines. It is not a shelter or rescue, and owners must complete a low-income application before scheduling.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "spay and neuter for unowned, stray and feral animals and for rescue or shelter animals"
+   ],
+   "eligibility": "Owned pets: household must qualify under federal income guidelines by completing the low-income application. Unowned animals and rescue or shelter animals are also served.",
+   "prices": [],
+   "booking": "Complete the Low-Income Application on the website, then schedule; contact by email.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://preventhomelesspets.org/"
    ],
    "checked": "December 2026"
   }
