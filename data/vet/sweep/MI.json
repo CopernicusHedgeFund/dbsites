@@ -25,7 +25,13 @@
   "Lansing": "2026-12-09",
   "Midland": "2026-12-09",
   "Northview": "2026-12-09",
-  "Northville": "2026-12-09"
+  "Northville": "2026-12-09",
+  "Plymouth": "2026-12-09",
+  "Taylor": "2026-12-09",
+  "Williamsburg": "2026-12-09",
+  "Alpena": "2026-12-09",
+  "Brighton": "2026-12-09",
+  "Caledonia": "2026-12-09"
  },
  "records": [
   {
@@ -228,6 +234,7 @@
    "state": "MI",
    "name": "Livingston County Animal Shelter Spay/Neuter Clinic",
    "kinds": [
+    "low_cost_vet",
     "spay_neuter",
     "vaccines"
    ],
@@ -236,15 +243,16 @@
    "zip": "48843",
    "phone": "(517) 546-2154",
    "website": "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/",
-   "service_area": "Livingston County households meeting the income guidelines",
+   "service_area": "Livingston County, including Brighton and Howell",
    "run_by": "county animal shelter",
    "about": "The Livingston County Animal Shelter holds a monthly spay and neuter clinic for low-income households, with the sole goal of reducing pet overpopulation. It does not give routine wellness care, treat sick or injured animals or do other surgeries. Clinics are normally on the second Wednesday of each month, though the date can change, so owners are told to call. Payment is due in person the morning of the surgery, and checks are not accepted. Dog owners must bring proof of rabies vaccination and a Michigan dog license.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "rabies and distemper vaccination at the clinic",
-    "dog licenses"
+    "low-income spay and neuter for dogs and cats",
+    "rabies vaccine at the clinic",
+    "distemper vaccine at the clinic",
+    "dog licences at the clinic"
    ],
-   "eligibility": "Low-income households; income must be verified with Medicaid, MiWIC, paystub, W-2, 1040 line 7, notarized statement, Bridge Card or unemployment. Annual income limit is $20,665 for 1 person, $27,991 for 2, $35,317 for 3, $42,643 for 4, $49,969 for 5, $57,295 for 6.",
+   "eligibility": "Low-income households only. Bring proof such as Medicaid, MiWIC, paystub, W-2, 1040 (line 7), notarized statement, Bridge Card or unemployment paperwork. Example limits by household size: 1 person $20,665 per year; 2 people $27,991; 3 people $35,317; 4 people $42,643. Dogs need proof of rabies vaccine and a Michigan dog license on the day.",
    "prices": [
     {
      "item": "cat neuter",
@@ -282,13 +290,14 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call (517) 546-2154 or email lcac@livgov.com to make an appointment; pay in advance.",
-   "hours": "Clinic usually 2nd Wednesday of each month",
+   "booking": "Call (517) 546-2154 or email the shelter to book. Clinics are on the 2nd Wednesday of each month (the date may change, so confirm). Drop off between 8 and 9 a.m. after no food past midnight; pay in person that morning before surgery.",
+   "hours": "Office Mon-Fri 8:00 a.m.-1:00 p.m. and 1:30-5:00 p.m.; clinic 2nd Wednesday monthly",
    "open_24h_confirmed": false,
-   "payment": "Pay in person the morning of the appointment; no checks.",
+   "payment": "MasterCard, VISA, Discover, debit cards and cash; CareCredit and checks are not accepted.",
    "species": "dogs and cats",
    "src": [
-    "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/"
+    "https://milivcounty.gov/animal-shelter/spay-neuter-clinic/",
+    "https://milivcounty.gov/animal-shelter/"
    ],
    "checked": "December 2026"
   },
