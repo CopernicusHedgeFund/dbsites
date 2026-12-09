@@ -1,0 +1,114 @@
+{
+ "state": "KS",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "KS",
+   "name": "Helping Hands Humane Society Community Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Topeka",
+   "street": "5720 SW 21st St",
+   "zip": "66604",
+   "phone": "(785) 272-2299",
+   "website": "https://www.hhhstopeka.org/spay-neuter/",
+   "service_area": "Topeka and Shawnee County; the page does not restrict by county",
+   "run_by": "nonprofit humane society",
+   "about": "The community clinic of Helping Hands Humane Society in Topeka offers subsidized spay and neuter surgery plus low-cost and some free vaccines, parasite prevention and microchips, all provided by a licensed veterinarian. Surgery is aimed at households that could not afford it elsewhere. Pets must be current on vaccines and have a wellness exam at the clinic before surgery, and the clinic warns of frequent wait lists. Surgeries run on Mondays, Tuesdays and Thursdays.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "dog DAPP and cat FVRCP vaccines at no charge",
+    "rabies vaccine",
+    "bordetella vaccine",
+    "FeLV vaccine",
+    "heartworm and FIV/FeLV testing",
+    "flea, tick and heartworm prevention",
+    "deworming",
+    "microchipping"
+   ],
+   "eligibility": "Cats, pit bull mixes and rabbits qualify for spay/neuter with no eligibility requirements. Other dogs: proof of income under the Kansas/federal poverty calculator, or receipt of SSDI, SNAP, Medicaid, TANF, KanCare or WIC. Vaccines and flea/tick/heartworm prevention have no eligibility requirements. Minimum age 12 weeks and minimum weight 3 pounds.",
+   "prices": [
+    {
+     "item": "dog spay (cash)",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (cash)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull mix spay or neuter (cash, current special)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (cash, regular)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (cash, regular)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter (cash, Kitties and Pitties special)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay (cash)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit neuter (cash)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (cash)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (cash)",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP dog vaccine",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat vaccine",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration (cash)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply with the clinic's online spay/neuter and vaccine application, or call the clinic. Phone lines staffed 7:30am-4pm Monday, Tuesday and Thursday; pets are picked up 3:30-4pm on surgery day.",
+   "hours": "Surgeries Mon, Tue, Thu; phone 7:30am-4pm on those days",
+   "open_24h_confirmed": false,
+   "payment": "Card payments carry a 4% surcharge; paying cash removes it. A subsidized fee fund offsets surgery costs for families in need.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.hhhstopeka.org/spay-neuter/",
+    "https://www.hhhstopeka.org/education/microchipping/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
