@@ -13,7 +13,13 @@
   "Danville": "2026-12-09",
   "Murrysville": "2026-12-09",
   "York": "2026-12-09",
-  "Chambersburg": "2026-12-09"
+  "Chambersburg": "2026-12-09",
+  "Exton": "2026-12-09",
+  "Malvern": "2026-12-09",
+  "Media": "2026-12-09",
+  "Monroeville": "2026-12-09",
+  "Pottstown": "2026-12-09",
+  "Reading": "2026-12-09"
  },
  "records": [
   {
@@ -772,6 +778,127 @@
    "src": [
     "https://snapofpa.org/spayneuter-program-dogs.html",
     "https://ycspca.org/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "BluePearl Pet Hospital Malvern",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Malvern",
+   "street": "40 Three Tun Rd.",
+   "zip": "19355",
+   "phone": "610.296.2099",
+   "website": "https://bluepearlvet.com/hospital/malvern-pa/",
+   "service_area": "Chester County and western Philadelphia suburbs",
+   "run_by": "private emergency and specialty hospital group (BluePearl)",
+   "about": "BluePearl Pet Hospital in Malvern is an emergency and specialty animal hospital that lists emergency care as available 24/7, with specialty services Monday to Friday by appointment. It sits at 40 Three Tun Rd., and the same group runs a cancer center next door at number 50. This is a full-price hospital, listed for people who need after-hours emergency care rather than as a discount clinic. Phone 610.296.2099.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment",
+    "critical care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: call 610.296.2099 or come in; specialty care by appointment Monday to Friday.",
+   "hours": "Emergency 24/7; specialty Mon-Fri by appointment",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://bluepearlvet.com/hospital/malvern-pa/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Ellie's Pet Pantry (Humane Animal Rescue of Pittsburgh)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pittsburgh",
+   "street": "6926 Hamilton Avenue",
+   "zip": "15208",
+   "phone": "412-345-7300",
+   "website": "https://humaneanimalrescue.org/feeding-pittsburgh-pets/",
+   "service_area": "Pittsburgh region; food distributions at the East Side and North Side campuses",
+   "run_by": "nonprofit humane society",
+   "about": "Ellie's Pet Pantry is Humane Animal Rescue of Pittsburgh's free pet food program, running since 2010, so that owners in hard times do not have to give up pets over food costs. Approved households can come to a distribution once a month at either the East Side campus, 6926 Hamilton Avenue, or the North Side campus, 1101 Western Avenue. Pets in the program must be spayed or neutered and live indoors, though the shelter's veterinary centers can alter a pet so it can qualify. Owners apply online or call for help.",
+   "services": [
+    "free pet food distribution",
+    "spay/neuter through the shelter's veterinary centers so pets can qualify"
+   ],
+   "eligibility": "Approved applicants only; pets must be spayed or neutered and live indoors.",
+   "prices": [],
+   "booking": "Apply online or call 412-345-7300 x290. Distributions: East Side second and last Tuesday of each month; North Side second and last Wednesday of each month.",
+   "hours": "East Side 2nd and last Tuesday monthly; North Side 2nd and last Wednesday monthly",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humaneanimalrescue.org/feeding-pittsburgh-pets/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Humane Pennsylvania Freedom Center Affordable Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Reading",
+   "street": "1801 N. 11th Street",
+   "zip": "19604",
+   "phone": "(610) 921-2348",
+   "website": "https://humanepa.org/?p=13646",
+   "service_area": "Berks County and surrounding area",
+   "run_by": "nonprofit humane society (Humane Pennsylvania)",
+   "about": "Humane Pennsylvania's Freedom Center in Reading offers all-inclusive spay and neuter packages for cats and dogs that bundle surgery, vaccines, a microchip and parasite treatment for one price. For the foreseeable future appointments are only on Tuesdays and all surgeries take place at the Reading campus. Owners submit an appointment request and then communicate by email. Exotic cat breeds and brachycephalic dogs cannot be served, and cats must come in hard-sided carriers.",
+   "services": [
+    "spay and neuter packages for cats and dogs",
+    "rabies and distemper vaccines included",
+    "microchip and registration included",
+    "parasite treatment included"
+   ],
+   "eligibility": "Dogs and cats with listed prices are under 5 years; dogs under 50 lbs (neuter 51-80 lbs priced separately). No exotic cat breeds or brachycephalic dogs.",
+   "prices": [
+    {
+     "item": "cat spay (female, under 5 years)",
+     "price": "$229.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male, under 5 years)",
+     "price": "$145.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay (under 50 pounds, under 5 years)",
+     "price": "$315.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter (under 50 pounds, under 5 years)",
+     "price": "$255.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter (51-80 pounds, under 5 years)",
+     "price": "$313.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit an appointment request online; surgeries Tuesdays only; drop-off 8-8:30 AM; email spay@humanepa.org.",
+   "hours": "Surgeries Tuesdays; drop-off 8-8:30 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanepa.org/?p=13646"
    ],
    "checked": "December 2026"
   }
