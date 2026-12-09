@@ -5,7 +5,13 @@
   "Atlanta": "2026-12-09",
   "Marietta": "2026-12-09",
   "Savannah": "2026-12-09",
-  "Cumming": "2026-12-09"
+  "Cumming": "2026-12-09",
+  "Athens": "2026-12-09",
+  "Columbus": "2026-12-09",
+  "Roswell": "2026-12-09",
+  "Alpharetta": "2026-12-09",
+  "Kennesaw": "2026-12-09",
+  "Woodstock": "2026-12-09"
  },
  "records": [
   {
@@ -426,6 +432,159 @@
    "species": "dogs and cats",
    "src": [
     "https://www.forsythpets.org/our-services/snap-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Paws Humane Society Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Columbus",
+   "street": "4900 Milgen Rd",
+   "zip": "31907",
+   "phone": "706-987-8380",
+   "website": "https://www.pawshumane.org/",
+   "service_area": "Columbus and the Chattahoochee Valley; the Spay It Forward assistance program is limited to Muscogee, Harris, Russell and Chattahoochee counties",
+   "run_by": "nonprofit humane society",
+   "about": "Paws Humane Society runs a veterinary clinic on its Milgen Road campus in Columbus, Georgia. The wellness clinic sells exams, vaccines, parasite testing, deworming and microchips at published fixed prices, and every service needs an appointment. A separate program called Spay It Forward offers discounted spay and neuter surgery, exams, core vaccines, microchips and limited illness care to qualifying owners in four nearby counties, who apply online and may be asked for a small copay.",
+   "services": [
+    "wellness exams",
+    "rabies, DAPP, FVRCP, leptospirosis, bordetella and FeLV vaccines",
+    "heartworm and FeLV/FIV testing",
+    "deworming",
+    "microchip with registration",
+    "discounted spay and neuter through Spay It Forward",
+    "discounted heartworm and flea and tick preventatives"
+   ],
+   "eligibility": "Wellness clinic: appointment required; pets must have been seen within the last year to buy medications, and heartworm preventives need a negative test. Spay It Forward: owner must live in Muscogee, Harris, Russell or Chattahoochee County, face financial constraints, and commit to ongoing care; pets must be spayed or neutered to qualify for wellness services.",
+   "prices": [
+    {
+     "item": "physical exam plus wellness",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam plus complicated",
+     "price": "$47",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "technician office visit",
+     "price": "$14",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip plus registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with examination",
+     "price": "$53",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine during surgery",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dogs)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dogs)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cats)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cats)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required for all services: call 706-987-8380 or email the clinic. Spay It Forward starts with an online application.",
+   "hours": "Mon-Thu 7:30am-6:00pm, Fri 7:30am-4:00pm, closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "Spay It Forward may ask for a small copay set during consultation based on circumstances.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pawshumane.org/wellness-clinic/",
+    "https://www.pawshumane.org/spay-it-forward/",
+    "https://www.pawshumane.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Cobb County Animal Services Shelter Pet Food Pantry and Microchips",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Marietta",
+   "street": "1060 Al Bishop Drive",
+   "zip": "30008",
+   "phone": "770-499-4136",
+   "website": "https://www.cobbcounty.org/animal-services/shelter",
+   "service_area": "Cobb County, including Kennesaw and Marietta; microchipping is open to non-residents too",
+   "run_by": "county government animal services",
+   "about": "Cobb County Animal Services operates the county shelter in Marietta. Besides adoptions and stray holding, the shelter lists a pet food pantry for Cobb County pet owners who are struggling to feed their animals, and it microchips cats and dogs for a flat fee with no Cobb residency requirement. The facility also has an operating room and clinic used to spay, neuter and handle medical needs of shelter animals. Visit the front desk for details.",
+   "services": [
+    "pet food pantry for Cobb County pet owners",
+    "microchipping for cats and dogs"
+   ],
+   "eligibility": "Pet food pantry is for Cobb County pet parents struggling to feed their pets. Microchipping does not require Cobb County residency.",
+   "prices": [
+    {
+     "item": "microchip for cat or dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Stop by the facility and speak with the front desk team, or call 770-499-4136.",
+   "hours": "Tue-Sun 10:30am-4:30pm, closed Mondays and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cobbcounty.org/animal-services/shelter"
    ],
    "checked": "December 2026"
   }
