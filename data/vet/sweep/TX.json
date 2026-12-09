@@ -55,7 +55,13 @@
   "Garland": "2026-12-09",
   "Helotes": "2026-12-09",
   "Hunters Creek Village": "2026-12-09",
-  "Kyle": "2026-12-09"
+  "Kyle": "2026-12-09",
+  "League City": "2026-12-09",
+  "Midland": "2026-12-09",
+  "North Richland Hills": "2026-12-09",
+  "Odessa": "2026-12-09",
+  "Richmond": "2026-12-09",
+  "Southlake": "2026-12-09"
  },
  "records": [
   {
@@ -1616,6 +1622,52 @@
     "https://spayneuternet.org/all-services?pet=cat",
     "https://spayneuternet.org/services",
     "https://spayneuternet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "City of Midland Animal Services Spay and Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Midland",
+   "street": "1200 N Fairgrounds Rd",
+   "zip": "79706",
+   "phone": "432-685-7420",
+   "website": "https://midlandtexas.gov/258/Spay-and-Neuter-Voucher",
+   "service_area": "City of Midland residents; trapped community cats also covered by the TNR program",
+   "run_by": "city animal services department",
+   "about": "Midland Animal Services, the city's shelter and animal control department, hands out a $70 voucher that goes toward spay or neuter surgery for owned dogs and cats, and a voucher for community cats trapped through its TNR program. The voucher is taken to a private veterinarian of the owner's choosing, so the owner books the surgery and any pre-exam first. The city also runs a Pet Pantry Program that it says can provide food and basic supplies to owners who are struggling, and it lends live traps for community cats.",
+   "services": [
+    "$70 spay/neuter voucher for owned dogs and cats",
+    "voucher for community cats trapped through the TNR program",
+    "live trap loans for community cats",
+    "Pet Pantry Program with food and basic supplies"
+   ],
+   "eligibility": "Owner must live within the City of Midland and show proof of address such as a utility, phone or cable bill (driver's licenses are not accepted). Pet must have a current rabies vaccination from a licensed veterinarian, with records showing the owner's name and address within city limits. One voucher per owner per day. For TNR cats, proof of rabies vaccination is due within 30 days for the voucher to be redeemed.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher value",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR live trap loan deposit",
+     "price": "$110",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a voucher online or at the shelter on Monday, Tuesday, Thursday or Friday during business hours, then schedule surgery with a veterinarian. Voucher is valid 14 days for owned animals and 30 days for feral animals; the city does not reimburse surgeries done before the voucher is issued or after it expires.",
+   "hours": "Mon, Tue, Thu, Fri 11:00 a.m. - 6:00 p.m.; Sat 10:00 a.m. - 2:00 p.m.; closed Sun and Wed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://midlandtexas.gov/258/Spay-and-Neuter-Voucher",
+    "https://golf.midlandtexas.gov/1187/Pet-Help-and-Resources",
+    "https://midlandtexas.gov/979/TNR-Program"
    ],
    "checked": "December 2026"
   }
