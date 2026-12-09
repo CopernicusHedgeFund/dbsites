@@ -46,8 +46,8 @@
    "state": "VA",
    "name": "Virginia Beach SPCA Pet Pantry and Clinic",
    "kinds": [
-    "pet_food",
-    "low_cost_vet"
+    "low_cost_vet",
+    "pet_food"
    ],
    "city": "Virginia Beach",
    "street": "3040 Holland Rd",
@@ -79,8 +79,8 @@
    "state": "VA",
    "name": "PETA Hampton Roads Mobile Spay/Neuter Clinics",
    "kinds": [
-    "spay_neuter",
-    "mobile_clinic"
+    "mobile_clinic",
+    "spay_neuter"
    ],
    "city": "Norfolk",
    "phone": "757-622-7382",
@@ -102,6 +102,65 @@
    "species": "dogs and cats",
    "src": [
     "https://www.peta.org/spayneuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia Tech Veterinary College Compassionate Care Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Blacksburg",
+   "phone": "540-231-4621",
+   "website": "https://vetmed.vt.edu/hospitals/compassionate-care-program",
+   "service_area": "Clients of the Veterinary Teaching Hospital (Blacksburg), Animal Cancer Care and Research Center (Roanoke) and Equine Medical Center (Leesburg)",
+   "run_by": "Virginia-Maryland College of Veterinary Medicine, donor funded",
+   "about": "A donor-funded program of the Virginia-Maryland College of Veterinary Medicine that helps clients who cannot afford their pet's bill at the college's hospitals. Applicants contact the hospital where they received care. The program exists because even the college's efforts to keep care affordable can leave some bills out of reach. It is supported by gifts of any amount from clients, alumni and friends, with separate giving options for each of the three hospitals. The page does not publish income limits or award amounts.",
+   "services": [
+    "help with hospital bills for pets of clients",
+    "separate applications at the Blacksburg, Roanoke and Leesburg hospitals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Blacksburg teaching hospital: 540-231-4621 or vthbusinessoffice@vt.edu. Roanoke cancer center: 540-526-2300. Leesburg equine center: 703-771-6800.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vetmed.vt.edu/hospitals/compassionate-care-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Loudoun Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Leesburg",
+   "street": "750 Miller Dr SE",
+   "zip": "20175",
+   "phone": "703-777-5911",
+   "website": "https://www.loudoun.gov/petpantry",
+   "service_area": "Loudoun County",
+   "run_by": "Humane Society of Loudoun County, Loudoun County Animal Services and Loudoun Hunger Relief (partnership)",
+   "about": "A partnership that distributes cat and dog food to families in need at Loudoun Hunger Relief and at pop-up pet pantries around Loudoun County, to keep pets in their homes. The county also accepts donated unopened adult cat and dog food, dry or canned, at drop-off sites including the animal shelter in Leesburg and several local veterinary hospitals, and keeps wish lists for items it needs. The page points residents to a county list of other low-cost resources.",
+   "services": [
+    "cat and dog food distribution",
+    "pop-up pet pantries around the county",
+    "food donation drop-off sites"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact Loudoun Hunger Relief at 703-777-5911.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.loudoun.gov/petpantry"
    ],
    "checked": "December 2026"
   }
