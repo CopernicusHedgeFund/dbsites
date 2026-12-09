@@ -1,0 +1,32 @@
+[
+ {
+  "url": "https://www.tailsofthemidwest.org/",
+  "ok": false,
+  "why": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "url": "https://www.lovingpawsnd.com/",
+  "ok": false,
+  "why": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "url": "https://www.sourisvalleyanimalshelter.com/",
+  "ok": false,
+  "why": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "url": "https://www.centraldakotahumanesociety.com/",
+  "ok": false,
+  "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+ },
+ {
+  "url": "https://www.centraldakotahumanesociety.org/",
+  "ok": false,
+  "why": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "url": "https://www.redriveranimalemergency.net/",
+  "ok": false,
+  "why": "<urlopen error [Errno -2] Name or service not known>"
+ }
+]
