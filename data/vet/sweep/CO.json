@@ -19,7 +19,13 @@
   "Greeley": "2026-12-09",
   "Lafayette": "2026-12-09",
   "Littleton": "2026-12-09",
-  "Thornton": "2026-12-09"
+  "Thornton": "2026-12-09",
+  "Arvada": "2026-12-09",
+  "Englewood": "2026-12-09",
+  "Lone Tree": "2026-12-09",
+  "Pueblo": "2026-12-09",
+  "Cimarron Hills": "2026-12-09",
+  "Evergreen": "2026-12-09"
  },
  "records": [
   {
@@ -596,6 +602,70 @@
    "species": "dogs and cats",
    "src": [
     "https://www.nocohumane.org/low-cost-vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "HSPPR Pueblo Veterinary Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Pueblo",
+   "street": "4230 N Fwy Rd",
+   "zip": "81008",
+   "phone": "719.404.5415",
+   "website": "https://www.hsppr.org/",
+   "service_area": "Pueblo",
+   "run_by": "nonprofit humane society (Humane Society of the Pikes Peak Region) in partnership with PetSmart Charities",
+   "about": "The Humane Society of the Pikes Peak Region operates a wellness clinic inside the PetSmart in Pueblo, in partnership with PetSmart Charities, that says it offers low-cost services for dogs and cats. It provides wellness exams, vaccines, microchips, parasite testing and a spay/neuter program, with bundled packages that include a pet license. The clinic is open Sunday through Friday. Spay/neuter pets are dropped off between 8 and 8:30 a.m. and picked up between 4 and 5 p.m.",
+   "services": [
+    "wellness exams",
+    "low-cost dog and cat vaccines",
+    "microchipping",
+    "heartworm and FeLV/FIV testing",
+    "spay and neuter surgery",
+    "wellness bundles with pet license"
+   ],
+   "eligibility": "Dogs and cats only. Surgery pets must be at least 8 weeks and 2 lbs; rabies proof required from 16 weeks.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "K9 heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Furtastic wellness bundle (spayed/neutered pets)",
+     "price": "$115",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online through the clinic page; call 719.404.5415 for help.",
+   "hours": "Sunday through Friday",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Discover, MasterCard and CareCredit for spay/neuter; no checks or American Express.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsppr.org/services/veterinary-services/pueblo-wellness-clinic/",
+    "https://www.hsppr.org/services/veterinary-services/pueblo-spay-neuter-services/"
    ],
    "checked": "December 2026"
   }
