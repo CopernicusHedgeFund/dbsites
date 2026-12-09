@@ -13,7 +13,10 @@
   "Oak Ridge": "2026-12-09",
   "Collierville": "2026-12-09",
   "Crossville": "2026-12-09",
-  "Kingsport": "2026-12-09"
+  "Kingsport": "2026-12-09",
+  "McMinnville": "2026-12-09",
+  "Nashville": "2026-12-09",
+  "Oak Hill": "2026-12-09"
  },
  "records": [
   {
@@ -386,6 +389,69 @@
     "https://memphishumane.org/low-cost-vet-clinic/",
     "https://memphishumane.org/low-cost-vet-clinic/low-cost-vaccinations/",
     "https://memphishumane.org/low-cost-vet-clinic/low-cost-spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Nashville Humane Association Low-Cost Spay/Neuter and Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Nashville",
+   "street": "213 Oceola Avenue",
+   "zip": "37209",
+   "phone": "(615) 352-1010",
+   "website": "https://nashvillehumane.org/resources/petmedicalhelp/",
+   "service_area": "Davidson County residents for spay/neuter; vaccine and microchip clinics at the shelter and rotating community locations",
+   "run_by": "nonprofit humane association, in partnership with Metro Nashville Animal Care and Control",
+   "about": "Nashville Humane Association offers low-cost spay and neuter surgery to Davidson County residents through a partnership with Metro Nashville Animal Care and Control, on select Tuesdays and Thursdays at its shelter by appointment. Spots are limited and size, breed, temperament or health may rule an animal out. It also runs low-cost vaccine and microchip clinics, on shelter days and at monthly rotating Saturday community clinics where a few walk-up spots may be open. When no slots show, owners can join a waitlist by email or phone. The page also lists other local low-cost clinics.",
+   "services": [
+    "low-cost spay and neuter",
+    "rabies, DAPP, DAPPL, bordetella and FVRCP vaccines",
+    "microchips",
+    "deworming",
+    "flea and tick treatment",
+    "monthly rotating Saturday community vaccine clinics"
+   ],
+   "eligibility": "Spay/neuter for Davidson County residents; appointments required. Animal restrictions on size, breed, temperament and health may apply.",
+   "prices": [
+    {
+     "item": "spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "each vaccine (rabies, DAPP, DAPPL, bordetella, FVRCP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea/tick treatment",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve an appointment online; join the waitlist at rover@nashvillehumane.org or 615-352-4030 if none show.",
+   "hours": "Shelter Tue-Sun 10am-5pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nashvillehumane.org/resources/petmedicalhelp/"
    ],
    "checked": "December 2026"
   }
