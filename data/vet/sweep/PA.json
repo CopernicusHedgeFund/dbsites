@@ -64,6 +64,164 @@
     "https://humanepa.org/spikes-pet-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Humane Pennsylvania Affordable Spay/Neuter and Pay-What-You-Can Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lancaster",
+   "street": "2195 Lincoln Hwy E",
+   "zip": "17602",
+   "phone": "(717) 393-6551",
+   "website": "https://humanepa.org/healthy-pets/pay-what-you-can-clinics/",
+   "service_area": "Lancaster and Berks counties; pay-what-you-can clinics have no residency requirement",
+   "run_by": "nonprofit humane society (Humane Pennsylvania)",
+   "about": "Humane Pennsylvania's Healthy Pets Initiative offers two low-cost services. The Lancaster campus runs all-inclusive spay and neuter packages on Thursdays, bundling surgery, vaccines, a microchip and parasite treatment for one price. Separately, neighborhood pay-what-you-can clinics in Reading and Berks County give rabies and distemper vaccines and microchips to dogs and cats, with owners paying whatever they can afford. Appointments are booked online for each pet, and the pay-what-you-can clinics are meant for pets that handle exams calmly.",
+   "services": [
+    "spay and neuter packages for cats and dogs",
+    "rabies vaccine",
+    "distemper combination vaccine",
+    "microchip and microchip registration",
+    "pay-what-you-can vaccine and microchip clinics"
+   ],
+   "eligibility": "Spay/neuter is for friendly household pets only; dogs in the listed prices are under 40 pounds and cats and dogs under 5 years. Pay-what-you-can clinics have no residency requirement, but pets must be handleable without calming medication, cats in secure carriers, dogs leashed or in carriers.",
+   "prices": [
+    {
+     "item": "cat spay (female, under 5 years)",
+     "price": "$213.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male, under 5 years)",
+     "price": "$134.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay (under 40 pounds, under 5 years)",
+     "price": "$294.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter (under 40 pounds, under 5 years)",
+     "price": "$238.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: request an appointment online; surgeries are Thursdays at the Lancaster campus, drop-off 8 AM to 8:30 AM, all communication by email (spay@humanepa.org). Pay-what-you-can clinics: book one online appointment per pet about three weeks before each clinic date (healthypets@humanepa.org).",
+   "hours": "Spay/neuter surgeries Thursdays; drop-off 8-8:30 AM",
+   "open_24h_confirmed": false,
+   "payment": "Pay-what-you-can clinics accept credit/debit cards, cash and digital wallets; each vaccine or microchip has a stated value of $15, $20 or more, and owners pay what they can.",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanepa.org/healthy-pets/pay-what-you-can-clinics/",
+    "https://humanepa.org/?p=13652"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Pennsylvania SPCA Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Philadelphia",
+   "website": "https://www.pspca.org/spay-neuter",
+   "service_area": "Philadelphia, Lancaster, Danville and Main Line locations",
+   "run_by": "nonprofit SPCA",
+   "about": "The Pennsylvania SPCA offers spay and neuter surgery by appointment at affordable rates at its Philadelphia headquarters and other Pennsylvania locations. Packages for dogs and cats bundle surgery with vaccines, a microchip, flea prevention, pain medication and an e-collar. At Philadelphia only, a cheaper surgery-only option exists for pets with current vaccinations. Surgeries in Philadelphia run Monday to Saturday; pets are checked in the morning and go home the same day, as the PSPCA does not provide overnight or emergency care.",
+   "services": [
+    "dog and cat spay and neuter packages",
+    "surgery-only option in Philadelphia",
+    "rabies and combination vaccines",
+    "microchip",
+    "nail trim"
+   ],
+   "eligibility": "Surgery-only price requires current proof of vaccination. Dogs over 40 lbs pay a $40 surcharge.",
+   "prices": [
+    {
+     "item": "dog Prime Package, male",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Prime Package, female",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery only, male (Philadelphia)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery only, female (Philadelphia)",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Prime Package, male or female",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat surgery only, male or female (Philadelphia)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online by location. Philadelphia surgery check-in is 7:30-8:30 AM; no food or water after 11 PM the night before; pick-up cats 3:30-4:30 PM, dogs 4:30-5:30 PM.",
+   "hours": "Philadelphia surgeries Monday-Saturday by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit/debit and CareCredit; payment due at check-in.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pspca.org/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Animal Friends Animal Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Pittsburgh",
+   "street": "562 Camp Horne Road",
+   "zip": "15237",
+   "phone": "412-847-7004",
+   "website": "https://thinkingoutsidethecage.org/vet-clinic/schedule-vet-clinic/",
+   "service_area": "Pittsburgh area",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Animal Friends, a Pittsburgh nonprofit, runs the Howard Ash Animal Wellness Center on its Camp Horne Road campus. The clinic says spay and neuter, vaccinations and basic wellness care should be accessible and affordable for all pet owners. Care is by appointment only, with no walk-ins and no emergency care, and scheduling fees are collected when booking. Owned cats can be booked for surgery online through a pet portal. Community cat surgeries are currently free, and a separate free spay and neuter program exists for qualifying owners.",
+   "services": [
+    "spay and neuter for owned cats and dogs",
+    "free surgery for community cats",
+    "wellness exams",
+    "vaccinations",
+    "pharmacy"
+   ],
+   "eligibility": "Free spay/neuter program for owned pets has its own qualification page on the site; community cat surgeries are currently free through a foundation grant.",
+   "prices": [],
+   "booking": "New clients register in the online pet portal to book owned-cat surgery; for wellness, vaccines, dogs or community cats email ClinicServices@ThinkingOutsideTheCage.org or call 412-847-7004. Surgery check-in is 7:30-8:30 AM.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "A scheduling fee is required when booking.",
+   "species": "dogs and cats",
+   "src": [
+    "https://thinkingoutsidethecage.org/vet-clinic/schedule-vet-clinic/",
+    "https://thinkingoutsidethecage.org/about-us"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
