@@ -91,7 +91,12 @@
   "Mansfield": "2026-12-09",
   "Oak Cliff Place": "2026-12-09",
   "Pampa": "2026-12-09",
-  "Pasadena": "2026-12-09"
+  "Pasadena": "2026-12-09",
+  "Pflugerville": "2026-12-09",
+  "Rowlett": "2026-12-09",
+  "Tomball": "2026-12-09",
+  "Weatherford": "2026-12-09",
+  "Webster": "2026-12-09"
  },
  "records": [
   {
@@ -2050,6 +2055,119 @@
     "https://www.cap4pets.org/programs/vaccination-clinic",
     "https://www.cap4pets.org/programs/feral-cats",
     "https://www.cap4pets.org/about-us/map-hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Windermere Drive Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pflugerville",
+   "street": "15803 Windermere Dr, Suite 420",
+   "zip": "78660",
+   "phone": "512-587-7729",
+   "website": "https://emancipet.org/clinics/windermere-drive/",
+   "service_area": "Pflugerville and Austin area",
+   "run_by": "nonprofit (Emancipet)",
+   "about": "Emancipet's Windermere Drive clinic in Pflugerville provides low-cost spay and neuter surgery for dogs and cats by appointment, plus walk-in preventive care such as vaccines, microchips, dewormers, flea and tick prevention and heartworm tests. It is not a full-service veterinary clinic and does not treat sick or injured pets, but it takes occasional same-day or next-day urgent surgery for pyometra and dystocia if you call first. Healthy Pet Services visits carry a $20 office visit fee. Appointments for those services are for weekday afternoons; Saturdays are walk-in only.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "rabies, DAP, bordetella and leptospirosis vaccines for dogs",
+    "rabies, FeLV and FVRCP vaccines for cats",
+    "microchips and ID tags",
+    "heartworm test",
+    "flea, tick and heartworm prevention",
+    "urgent pyometra and dystocia surgery, call first"
+   ],
+   "eligibility": "Not a full-service clinic: no treatment for sick or injured pets, chronic disease, infections, coughing, sneezing, vomiting, diarrhea, wounds, or pets not eating or drinking normally.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine (rabies, DAP, bordetella, lepto, FeLV, FVRCP, each)",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for Healthy Pet Services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent care surgery (pyometra or dystocia)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter requires an appointment (book online or call). Healthy Pet Services by weekday-afternoon appointment or walk-in as availability allows; Saturdays walk-in only.",
+   "hours": "Mon-Sat 10:00am-6:00pm; closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/windermere-drive/",
+    "https://emancipet.org/pflugerville/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "City of Weatherford Animal Shelter Whisker Wednesday and TNR Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Weatherford",
+   "phone": "",
+   "website": "https://www.weatherfordtx.gov/3432/Whisker-Wednesday",
+   "service_area": "Weatherford and Parker County",
+   "run_by": "city animal shelter",
+   "about": "The Weatherford Animal Shelter offers free spay or neuter surgery for community cats brought in live traps by Parker County residents. Whisker Wednesday takes up to 100 community cats on the last Wednesday of each month, with drop-off at 8 AM and same-day pickup. Regular trap-neuter-return days run Wednesdays and Fridays for the first 12 feral cats at the 8:30 to 9:00 AM drop-off. Each cat gets surgery, a right ear notch, rabies vaccine and an FVRCP vaccine, and the city lists no services in November and December 2026 holidays on Whisker Wednesday.",
+   "services": [
+    "free spay/neuter for community cats on Whisker Wednesday",
+    "regular TNR days on Wednesdays and Fridays",
+    "right ear notch",
+    "rabies vaccination",
+    "FVRCP vaccination"
+   ],
+   "eligibility": "Whisker Wednesday is for residents of Weatherford and Parker County only. Cats must be in a live trap, one cat per trap, and cannot be personal pets; traps that are too small may make a cat ineligible.",
+   "prices": [
+    {
+     "item": "Whisker Wednesday spay or neuter with rabies vaccine and ear notch",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment page: bring the trapped cat to the Weatherford Animal Shelter at the drop-off time and call the shelter the day before to confirm TNR is not canceled. Cats go home the same day, 3:00-3:30 PM pickup on regular TNR days.",
+   "hours": "TNR drop-off Wed and Fri 8:30-9:00 AM; Whisker Wednesday last Wed of month, 8 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community and feral cats",
+   "src": [
+    "https://www.weatherfordtx.gov/3432/Whisker-Wednesday",
+    "https://weatherfordtx.gov/3430/Trap-Neuter-Return-Program"
    ],
    "checked": "December 2026"
   }
