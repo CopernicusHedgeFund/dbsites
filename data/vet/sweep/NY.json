@@ -29,7 +29,13 @@
   "White Plains": "2026-12-09",
   "Ballston Spa": "2026-12-09",
   "Binghamton": "2026-12-09",
-  "Bronx": "2026-12-09"
+  "Bronx": "2026-12-09",
+  "Elmira": "2026-12-09",
+  "Fairport": "2026-12-09",
+  "Flushing": "2026-12-09",
+  "Great Neck": "2026-12-09",
+  "Inwood": "2026-12-09",
+  "Jamaica": "2026-12-09"
  },
  "records": [
   {
@@ -1333,6 +1339,37 @@
    "species": "",
    "src": [
     "https://animalalliancenyc.org/need-help/food"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Lollypop Farm Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fairport",
+   "street": "99 Victor Road",
+   "zip": "14450",
+   "phone": "(585) 223-1330",
+   "website": "https://www.lollypop.org/resources/community-resources/lollypop-farm-pet-pantry/",
+   "service_area": "Greater Rochester and Monroe County area",
+   "run_by": "nonprofit humane society (Lollypop Farm)",
+   "about": "Lollypop Farm, the humane society of greater Rochester, runs a drive-up pet pantry at its Fairport campus on the first and third Sunday of each month from 11 a.m. to 1 p.m. It gives out pre-bagged pet food while supplies last as short-term supplemental help for pet families. No request form or pre-registration is needed, but visitors bring photo ID, stay in their vehicles and follow the signs. Each household may receive one distribution, special requests cannot be met, and the food is donated, so brands and types vary.",
+   "services": [
+    "drive-up pet food distribution",
+    "pre-bagged pet food"
+   ],
+   "eligibility": "Pet families in need; photo ID required; one distribution per household.",
+   "prices": [],
+   "booking": "No registration; drive up during pantry hours. Questions: call (585) 223-1330 ext. 218.",
+   "hours": "1st and 3rd Sunday of each month, 11 a.m. to 1 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.lollypop.org/resources/community-resources/lollypop-farm-pet-pantry/",
+    "https://www.lollypop.org/services/"
    ],
    "checked": "December 2026"
   }
