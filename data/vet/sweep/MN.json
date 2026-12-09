@@ -13,7 +13,13 @@
   "St. Paul": "2026-12-09",
   "Blaine": "2026-12-09",
   "Duluth": "2026-12-09",
-  "Minnetonka Mills": "2026-12-09"
+  "Minnetonka Mills": "2026-12-09",
+  "Saint Paul": "2026-12-09",
+  "Woodbury": "2026-12-09",
+  "Eden Prairie": "2026-12-09",
+  "Edina": "2026-12-09",
+  "Minnetonka": "2026-12-09",
+  "New Hope": "2026-12-09"
  },
  "records": [
   {
@@ -465,6 +471,43 @@
    "species": "",
    "src": [
     "https://bluepearlvet.com/hospital/arden-hills-mn/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Animal Humane Society Free Pet Food Pantry Pop-Ups",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Saint Paul",
+   "website": "https://www.animalhumanesociety.org/resource/pet-food-pantry-pop-ups",
+   "service_area": "Twin Cities metro",
+   "run_by": "nonprofit humane society",
+   "street": "",
+   "zip": "",
+   "phone": "763-432-4837",
+   "about": "Animal Humane Society holds pet food pantry pop-up events, including at its St. Paul location, to give free pet food to families facing financial hardship so pets are not surrendered. At each pop-up a one-month supply of dry cat and/or dog food is provided; the food is Purina Dog Chow or Purina Cat Chow, and grain-free dog food is not given out. All are welcome, space is limited, and online registration is needed to confirm an order. A second page lists Minneapolis food shelves and pet food shelves that AHS supplies with free pet food.",
+   "services": [
+    "free one-month supply of dry dog and cat food at pop-up events",
+    "list of partner food shelves that carry free pet food"
+   ],
+   "eligibility": "All are welcome; online registration required; space is limited.",
+   "prices": [
+    {
+     "item": "pet food at pop-up",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for a pop-up date shown on the site; questions or help scheduling a pick-up: 763-432-4837.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalhumanesociety.org/resource/pet-food-pantry-pop-ups",
+    "https://www.animalhumanesociety.org/outreach/community-outreach-pet-food-distribution-locations"
    ],
    "checked": "December 2026"
   }
