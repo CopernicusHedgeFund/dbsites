@@ -5,7 +5,13 @@
   "Boston": "2026-12-09",
   "Worcester": "2026-12-09",
   "Watertown": "2026-12-09",
-  "Arlington": "2026-12-09"
+  "Arlington": "2026-12-09",
+  "Buzzards Bay": "2026-12-09",
+  "Somerville": "2026-12-09",
+  "Dedham": "2026-12-09",
+  "Medford": "2026-12-09",
+  "Plymouth": "2026-12-09",
+  "Waltham": "2026-12-09"
  },
  "records": [
   {
@@ -546,6 +552,66 @@
     "https://www.secondchanceanimals.org/vetcare/",
     "https://www.secondchanceanimals.org/s-n/",
     "https://www.secondchanceanimals.org/?p=54476"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell West Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Waltham",
+   "phone": "(617) 522-7282",
+   "service_area": "Greater Boston west suburbs",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "website": "https://www.mspca.org/waltham_services/emergency-and-critical-care/",
+   "about": "The emergency and critical care service at MSPCA-Angell West in Waltham treats pets with life-threatening trauma or disease at any hour, every day of the year. Its team includes senior staff doctors, interns and nurses, and it offers emergency transfusions, repeat transfusions for chronically ill patients, specialist consultations and daily case re-evaluation. Referring veterinarians can alert staff to an incoming case at 781-902-8400. A separate same-day urgent care service for stable dogs and cats runs Monday to Wednesday.",
+   "services": [
+    "24-hour emergency and critical care",
+    "emergency blood transfusions",
+    "specialist consultations",
+    "urgent care for dogs and cats Monday-Wednesday 8am-6pm by phone appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency: call (617) 522-7282 or email emergency@angell.org. Referring vets: 781-902-8400. Urgent care appointments: 781-902-8400.",
+   "hours": "Emergency care any hour of the day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.mspca.org/waltham_services/emergency-and-critical-care/",
+    "https://www.mspca.org/urgentcare"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MSPCA-Angell Cape Cod Monthly Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Centerville",
+   "service_area": "Cape Cod and South Shore",
+   "run_by": "nonprofit (MSPCA-Angell)",
+   "phone": "508-815-5324",
+   "website": "https://www.mspca.org/programs-resources/cape-cod-area-community-outreach/",
+   "about": "The MSPCA-Angell Cape Cod outreach program holds a monthly pantry at its adoption center that hands out free dry cat and dog food while supplies last during the pantry window. The page gives no income test. Owners can also email or call or text the outreach team to ask about help for pets, and the program offers free transportation of pets (not owners) to veterinary appointments depending on availability.",
+   "services": [
+    "free dry dog and cat food at a monthly pantry",
+    "free pet transport to vet appointments, based on availability",
+    "outreach support by phone, text or email"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Stop by the monthly pantry or email capeoutreach@mspca.org or call/text 508-815-5324.",
+   "hours": "Monthly pantry window; dates posted on the page",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mspca.org/programs-resources/cape-cod-area-community-outreach/"
    ],
    "checked": "December 2026"
   }
