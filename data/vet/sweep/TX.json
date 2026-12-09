@@ -37,7 +37,13 @@
   "Sugar Land": "2026-12-09",
   "Abilene": "2026-12-09",
   "Boerne": "2026-12-09",
-  "Burleson": "2026-12-09"
+  "Burleson": "2026-12-09",
+  "Cinco Ranch": "2026-12-09",
+  "Cypress": "2026-12-09",
+  "El Paso": "2026-12-09",
+  "Jollyville": "2026-12-09",
+  "Killeen": "2026-12-09",
+  "Arlington": "2026-12-09"
  },
  "records": [
   {
@@ -990,6 +996,119 @@
    "species": "dogs and cats",
    "src": [
     "https://sugarlandtx.gov/2906/Sugar-Paws-Pet-Pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Killeen Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Killeen",
+   "street": "4404 E Central Texas Expressway, Suite 300",
+   "zip": "76542",
+   "phone": "254-415-4950",
+   "service_area": "Killeen and Central Texas",
+   "run_by": "nonprofit (Emancipet)",
+   "website": "https://emancipet.org/killeen/",
+   "about": "A low-cost Emancipet clinic in Killeen offering spay and neuter surgery, microchipping and vaccinations for dogs and cats. It is a preventive and surgical clinic rather than a full-service hospital and does not treat sick or injured pets. Spay and neuter surgery needs an appointment. Healthy pet services are walk-in as availability allows, with weekday-afternoon appointments and walk-in only on Saturdays, and a $20 office visit fee applies. Occasional same or next-day urgent surgery for dog pyometra and dystocia is possible; call first.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccines",
+    "microchips",
+    "heartworm testing",
+    "fecal test",
+    "urgent pyometra and dystocia surgery for dogs (call first)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent care for dogs (call first)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for healthy pet services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online or call 254-415-4950; healthy pet services walk-in or by weekday-afternoon appointment.",
+   "hours": "Tue, Thu, Fri, Sat 10am-6pm; closed Sun, Mon and Wed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/killeen/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Coalition for Animal Protection (TCAP) Arlington",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Arlington",
+   "street": "2400 S.E. Green Oaks Boulevard",
+   "zip": "76018",
+   "phone": "940-566-5551",
+   "service_area": "Arlington and North Texas",
+   "run_by": "nonprofit (Texas Coalition for Animal Protection), listed by the City of Arlington as a community partner",
+   "website": "https://texasforthem.org/",
+   "about": "The City of Arlington lists the Texas Coalition for Animal Protection as a community partner that offers low-cost veterinary services in Arlington. It provides low-cost pet sterilizations by appointment and sells low-cost vaccines, microchips, nail trims and other wellness services to walk-in clients on set weekday mornings at its Green Oaks Boulevard location. Owners call the listed number to schedule surgery or ask questions. The group also runs low-cost clinics and vaccine events with other Texas partners.",
+   "services": [
+    "low-cost pet sterilizations",
+    "low-cost vaccines",
+    "microchips",
+    "nail trims and wellness services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 940-566-5551 to schedule a sterilization; vaccines are walk-in without appointment.",
+   "hours": "Low-cost vaccines walk-in Wed and Fri 9am-12pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.arlingtontx.gov/City-Services/Animals-Pets/Pet-Information/Low-Cost-Vet-Services"
    ],
    "checked": "December 2026"
   }
