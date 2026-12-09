@@ -25,7 +25,11 @@
   "Richfield": "2026-12-09",
   "Roseville": "2026-12-09",
   "Savage": "2026-12-09",
-  "Brooklyn Park": "2026-12-09"
+  "Brooklyn Park": "2026-12-09",
+  "Chaska": "2026-12-09",
+  "Saint Louis Park": "2026-12-09",
+  "St. Cloud": "2026-12-09",
+  "Winona": "2026-12-09"
  },
  "records": [
   {
@@ -586,6 +590,36 @@
     "https://www.midwestanimalrescue.org/our-services",
     "https://www.midwestanimalrescue.org/vet-clinic-contact",
     "https://www.midwestanimalrescue.org/about-our-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Tri-County Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "St. Cloud",
+   "street": "735 8th St. NE",
+   "zip": "56304",
+   "phone": "(320) 252-0896",
+   "website": "https://tricountyhumanesociety.org/pet-food/",
+   "service_area": "St. Cloud area",
+   "run_by": "independent nonprofit animal shelter",
+   "about": "Tri-County Humane Society in St. Cloud keeps a pet food pantry inside its For Pets' Sake Thrift store, next to the shelter, so owners who need a little help can keep their animals at home. Visitors take a bag of cat or dog food from a mix of full and partial bags; one bag per visit is suggested, though people may take what their household needs. Stock depends on donations left over after the shelter's own animals are fed. The thrift store is open Wednesday to Friday 12-6 p.m. and weekends 12-5 p.m.",
+   "services": [
+    "free bags of dog food",
+    "free bags of cat food"
+   ],
+   "eligibility": "Pet owners in need; no application described. One bag per visit suggested.",
+   "prices": [],
+   "booking": "Walk in during thrift store hours; if the pantry is closed, call (320) 252-0896.",
+   "hours": "Wednesday-Friday 12-6 p.m.; Saturday-Sunday 12-5 p.m.; closed holidays; hours subject to volunteer availability",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://tricountyhumanesociety.org/pet-food/"
    ],
    "checked": "December 2026"
   }
