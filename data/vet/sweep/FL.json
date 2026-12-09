@@ -13,7 +13,13 @@
   "Fruit Cove": "2026-12-09",
   "Naples": "2026-12-09",
   "Clearwater": "2026-12-09",
-  "Lakeland": "2026-12-09"
+  "Lakeland": "2026-12-09",
+  "Boca Raton": "2026-12-09",
+  "Gainesville": "2026-12-09",
+  "Sarasota": "2026-12-09",
+  "Boynton Beach": "2026-12-09",
+  "Brandon": "2026-12-09",
+  "Fort Lauderdale": "2026-12-09"
  },
  "records": [
   {
@@ -88,7 +94,9 @@
    "state": "FL",
    "name": "Humane Society of North Central Florida Pet Food Bank",
    "kinds": [
-    "pet_food"
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Gainesville",
    "street": "4205 NW 6th St",
@@ -97,7 +105,7 @@
    "website": "https://www.humanesocietyncfl.org/?p=60",
    "service_area": "North Central Florida",
    "run_by": "nonprofit humane society",
-   "about": "The Humane Society of North Central Florida runs a pet food pantry that provides dog and cat food to individuals and families facing temporary financial hardship, with the aim of keeping pets in their homes. The society says its resources are limited. Visitors can stop by during regular hours. The same organization also lists a vaccine and wellness clinic and a spay/neuter service on its site, both by appointment only.",
+   "about": "The Humane Society of North Central Florida runs a pet food pantry that provides dog and cat food to individuals and families facing temporary financial hardship, with the aim of keeping pets in their homes. The society says its resources are limited. Visitors can stop by during regular hours. It also runs a vaccine and wellness clinic Tuesday through Thursday and a spay/neuter service Monday through Thursday, both by appointment only. A site notice says ASPCA grant funds are exhausted, so spay/neuter is at regular pricing.",
    "services": [
     "free dog and cat food from the pet food pantry",
     "vaccine and wellness clinic by appointment",
@@ -105,13 +113,14 @@
    ],
    "eligibility": "People facing temporary financial challenges; no formal criteria listed.",
    "prices": [],
-   "booking": "Stop by during regular hours; no appointment stated for the food pantry.",
-   "hours": "Monday through Saturday, 9:30 a.m. to 4:45 p.m. (closed 12-1 p.m.)",
+   "booking": "Pantry: stop by during regular hours. Spay/neuter and vaccine clinic: appointment only.",
+   "hours": "Pantry Monday-Saturday 9:30 a.m.-4:45 p.m. (closed 12-1); vaccine and wellness clinic Tuesday-Thursday 9 am-4 pm; spay/neuter Monday-Thursday 8am-5:30pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.humanesocietyncfl.org/?p=60"
+    "https://www.humanesocietyncfl.org/?p=60",
+    "https://www.humanesocietyncfl.org/?p=54"
    ],
    "checked": "December 2026"
   },
@@ -470,6 +479,152 @@
    "species": "dogs and cats",
    "src": [
     "https://pinellas.gov/pinellas-county-community-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Palm Beach County Animal Care and Control Spay Shuttle",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "service_area": "Palm Beach County residents",
+   "website": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Spay.aspx",
+   "run_by": "county government animal care and control",
+   "about": "Palm Beach County Animal Care and Control supports a low-cost spay and neuter program called the Spay Shuttle for owned pets of county residents. Surgeries are done in the morning and pets go home the same afternoon. Every package includes surgery, a microchip, a rabies vaccination and a county license tag (community cats are exempt from tags). Surgery is free for residents on public assistance, with proof, and for all Pit Bull type dogs. The shuttle runs Monday through Friday, and appointments are made through a wait list. The county also lists dates for community cat and large or at-risk dog surgeries.",
+   "services": [
+    "spay/neuter surgery",
+    "microchip",
+    "rabies vaccination",
+    "county license tag",
+    "community cat spay/neuter days",
+    "at-risk dog sterilizations"
+   ],
+   "eligibility": "Palm Beach County residents with proof of residency; free for residents on public assistance (proof required) and for all Pit Bull type dogs. Cats must be 4 months or older for community cat days.",
+   "prices": [
+    {
+     "item": "dogs over 35 pounds",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dogs 35 pounds and under",
+     "price": "$225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cats",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cats",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "at-risk dogs as defined by the shelter",
+     "price": "No charge",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Join the wait list on the county page. Arrive between 8:00 am and 8:30 am; pick up between 3:00 pm and 3:30 pm. Dogs on leashes or in carriers; cats in carriers or traps.",
+   "hours": "Spay Shuttle: Monday-Friday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://discover.pbc.gov/publicsafety/animalcare/Pages/Spay.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Peggy Adams Animal Rescue League Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "service_area": "Palm Beach County",
+   "phone": "561-472-8814",
+   "website": "https://www.peggyadams.org/spayorneuter",
+   "run_by": "nonprofit animal rescue league",
+   "about": "Peggy Adams runs a wellness clinic that offers spay and neuter for dogs and cats at posted prices, with dog prices set by weight. It also has two free programs: Fix-A-Bull, which gives free spay/neuter plus free vaccinations and a heartworm test to owned Pit Bull-type dogs in Palm Beach County, and Last Litter, which waives the $50 litter care fee and gives the parent a free surgery. TNVR surgery for community cats is offered Monday through Friday. Extra services such as vaccines, microchips for dogs and flea prevention cost more.",
+   "services": [
+    "dog spay/neuter",
+    "cat spay/neuter",
+    "Fix-A-Bull free spay/neuter for Pit Bull-type dogs",
+    "Last Litter program",
+    "community cat TNVR surgery",
+    "vaccines and heartworm testing"
+   ],
+   "eligibility": "Fix-A-Bull: owned Pit Bull-type dogs in Palm Beach County.",
+   "prices": [
+    {
+     "item": "dog spay/neuter, 24.9 pounds or under",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 25-49.9 pounds",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 50-70 pounds",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Fix-A-Bull surgery",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule an appointment online or contact the wellness clinic at 561-472-8814.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.peggyadams.org/spayorneuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Broward County Low Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "service_area": "Broward County residents",
+   "website": "https://humanebroward.com/",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Broward County offers low-cost spay and neuter for owned cats and dogs and for free-roaming cats, to Broward County residents only. Proof of residency is required at the appointment. Kittens must be at least 2 pounds or 8 weeks old; dogs must be between 10 weeks and 7 years old. Appointments are booked only online and fill up to a month ahead, with new dates added daily. The society also lists vaccination clinics, microchipping, end-of-life services and a pet food pantry on its services menu.",
+   "services": [
+    "low-cost spay/neuter for owned cats and dogs",
+    "spay/neuter for free-roaming cats",
+    "vaccination clinics and microchipping",
+    "pet food pantry"
+   ],
+   "eligibility": "Broward County residents only; proof of residency (Florida driver's license or ID, cable or electric or utility bills). Kittens at least 2 pounds or 8 weeks; dogs 10 weeks to 7 years.",
+   "prices": [],
+   "booking": "Online only through the society's scheduling page; do not call or visit the shelter to book.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanebroward.com/?p=6494"
    ],
    "checked": "December 2026"
   }
