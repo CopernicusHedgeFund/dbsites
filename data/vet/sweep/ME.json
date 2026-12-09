@@ -1,7 +1,12 @@
 {
  "state": "ME",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Brunswick": "2026-12-09",
+  "Cumberland Center": "2026-12-09",
+  "Portland": "2026-12-09",
+  "Scarborough": "2026-12-09"
+ },
  "records": [
   {
    "state": "ME",
@@ -127,6 +132,111 @@
    "species": "dogs and cats",
    "src": [
     "https://arlgp.org/community-clinic-at-baxter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Animal Refuge League of Greater Portland Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Westbrook",
+   "street": "217 Landing Road",
+   "zip": "04092",
+   "phone": "207-854-9771",
+   "website": "https://arlgp.org/resources/animal-health-and-wellness/",
+   "service_area": "Greater Portland area including Portland, Scarborough and Cumberland County",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Refuge League of Greater Portland runs a low-cost spay and neuter program for income-qualifying pet owners, with surgeries done at its main shelter in Westbrook. People sign up through an online form and staff contact them when a surgery date opens, collecting a deposit or payment then. Prices depend on the animal's size, and vaccines or a microchip can be added at the time of surgery. Owners who do not qualify can ask about a separate program called Spay It Forward.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter by weight",
+    "add-on rabies, distemper and Bordetella vaccines",
+    "microchip",
+    "nail trim included"
+   ],
+   "eligibility": "Qualify as a full-time college student, or use one form of public assistance (disability, unemployment, Medicare/Medicaid, MaineCare, Social Security, SSDI), or have household income at or below the limits the shelter publishes by household size. Pets must be at least 8 weeks old and weigh at least 2 pounds.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$132",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, under 50 lbs",
+     "price": "$292",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 51-89 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 90-124 lbs",
+     "price": "$358",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine add-on",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine add-on",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine add-on (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip add-on",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the shelter's online spay/neuter signup form; a guest services team member reaches out when a slot is available and collects the deposit.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit is not accepted for this program.",
+   "species": "dogs and cats",
+   "src": [
+    "https://arlgp.org/resources/animal-health-and-wellness/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Animal Refuge League of Greater Portland Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Westbrook",
+   "street": "217 Landing Road",
+   "zip": "04092",
+   "phone": "207-854-9771",
+   "website": "https://arlgp.org/resources/pet-food-assistance/",
+   "service_area": "Greater Portland area",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Refuge League of Greater Portland gives pet food to households that need temporary help feeding their animals. Clients register once online for their household, then submit an order form each time they want food and choose a pick-up slot. Orders are asked in before 11 AM, and the form is switched off when inventory runs low. The shelter also partners with a regional agency on aging so Meals on Wheels recipients can get help with pet food.",
+   "services": [
+    "pet food pantry pick-up",
+    "Ani-Meals on Wheels pet food help for Meals on Wheels recipients"
+   ],
+   "eligibility": "Households needing temporary assistance; one-time online registration per household is requested, with re-registration asked by January 1, 2027.",
+   "prices": [],
+   "booking": "Register online, then complete the pantry order form for each pick-up; help by phone at 207-854-9771 (leave a message). Pick up at the front desk of the adoption center.",
+   "hours": "Pantry pick-up Tue, Thu and Sun 3-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://arlgp.org/resources/pet-food-assistance/"
    ],
    "checked": "December 2026"
   }
