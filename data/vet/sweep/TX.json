@@ -19,7 +19,13 @@
   "Allen": "2026-12-09",
   "Denton": "2026-12-09",
   "Lewisville": "2026-12-09",
-  "Spring": "2026-12-09"
+  "Spring": "2026-12-09",
+  "The Woodlands": "2026-12-09",
+  "College Station": "2026-12-09",
+  "Highland Park": "2026-12-09",
+  "Humble": "2026-12-09",
+  "Irving": "2026-12-09",
+  "Prosper": "2026-12-09"
  },
  "records": [
   {
@@ -571,6 +577,318 @@
     "https://humaneheroes.org/spay-and-neuter-clinics/",
     "https://humaneheroes.org/low-cost-clinics/clinic-services/",
     "https://humaneheroes.org/about/leander-location/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Litter Control Spring/The Woodlands Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Spring",
+   "street": "586 Sawdust Road",
+   "zip": "77380",
+   "phone": "(281) 528-1238",
+   "service_area": "Spring, The Woodlands and north Harris and Montgomery counties; open to everyone",
+   "run_by": "501(c)(3) nonprofit (Texas Litter Control)",
+   "website": "https://www.texaslittercontrol.org/",
+   "about": "One of four climate-controlled low-cost clinics run by the nonprofit Texas Litter Control in the Houston area, open to anyone with a dog or cat. It offers spay and neuter surgery, vaccines, microchips, heartworm and flea prevention and wellness visits, and has expanded to see some sick and chronic patients. Surgery prices include a basic exam, pain medication and a microchip. Prices are posted online, with a 3% cash discount. Seniors 65 and over and active military and first responders get 15% off. Surgery is by appointment with line check-in from 7am, and proceeds from wellness visits fund the group's adoption and pet food pantry programs.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "wellness exams",
+    "community cat trap-neuter-return surgery",
+    "voucher programs for spay/neuter"
+   ],
+   "eligibility": "Open to everyone. Dogs over 115 pounds are not operated on. Free or reduced spay/neuter may be available through voucher programs.",
+   "prices": [
+    {
+     "item": "female cat spay (cash price)",
+     "price": "$135.00 ($139.05 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (cash price)",
+     "price": "$100.00 ($103.00 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs (cash price)",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs (cash price)",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (cash price)",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime basic registration (cash price)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "well pet office visit, scheduled / walk-in",
+     "price": "$40 / $55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call or text (281) 528-1238; surgery by appointment, check-in starts at 7am and pick-up is 5-6pm.",
+   "hours": "Wellness Mon, Wed, Fri, Sat 9am-5pm; Tue and Thu 11am-7pm; surgery Mon-Sat by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MasterCard, American Express, Discover and CareCredit accepted; 3% cash discount.",
+   "species": "dogs and cats",
+   "src": [
+    "https://texaslittercontrol.org/clinic-locations-%26-hours",
+    "https://texaslittercontrol.org/spay-%26-neuter-pricing",
+    "https://texaslittercontrol.org/vaccine-wellness-pricing",
+    "https://texaslittercontrol.org/voucher-programs",
+    "https://www.texaslittercontrol.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Litter Control Humble Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Humble",
+   "street": "19333 US Highway 59 North, #230",
+   "zip": "77338",
+   "phone": "(281) 528-1238",
+   "service_area": "Humble and northeast Houston area; open to everyone",
+   "run_by": "501(c)(3) nonprofit (Texas Litter Control)",
+   "website": "https://www.texaslittercontrol.org/",
+   "about": "One of four climate-controlled low-cost clinics run by the nonprofit Texas Litter Control in the Houston area, open to anyone with a dog or cat. It offers spay and neuter surgery, vaccines, microchips, heartworm and flea prevention and wellness visits, and has expanded to see some sick and chronic patients. Surgery prices include a basic exam, pain medication and a microchip. Prices are posted online, with a 3% cash discount. Seniors 65 and over and active military and first responders get 15% off. Surgery is by appointment with line check-in from 7am, and proceeds from wellness visits fund the group's adoption and pet food pantry programs.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "wellness exams",
+    "community cat trap-neuter-return surgery",
+    "voucher programs for spay/neuter"
+   ],
+   "eligibility": "Open to everyone. Dogs over 115 pounds are not operated on. Free or reduced spay/neuter may be available through voucher programs.",
+   "prices": [
+    {
+     "item": "female cat spay (cash price)",
+     "price": "$135.00 ($139.05 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (cash price)",
+     "price": "$100.00 ($103.00 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs (cash price)",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs (cash price)",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (cash price)",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime basic registration (cash price)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "well pet office visit, scheduled / walk-in",
+     "price": "$40 / $55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call or text (281) 528-1238; surgery by appointment, check-in starts at 7am and pick-up is 5-6pm.",
+   "hours": "Wellness Mon, Wed, Fri, Sat 9am-5pm; Tue and Thu 11am-7pm; surgery Mon-Sat by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MasterCard, American Express, Discover and CareCredit accepted; 3% cash discount.",
+   "species": "dogs and cats",
+   "src": [
+    "https://texaslittercontrol.org/clinic-locations-%26-hours",
+    "https://texaslittercontrol.org/spay-%26-neuter-pricing",
+    "https://texaslittercontrol.org/vaccine-wellness-pricing",
+    "https://texaslittercontrol.org/voucher-programs",
+    "https://www.texaslittercontrol.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Litter Control Tomball Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tomball",
+   "street": "28439 Tomball Parkway",
+   "zip": "77377",
+   "phone": "(281) 528-1238",
+   "service_area": "Tomball and northwest Houston area; open to everyone",
+   "run_by": "501(c)(3) nonprofit (Texas Litter Control)",
+   "website": "https://www.texaslittercontrol.org/",
+   "about": "One of four climate-controlled low-cost clinics run by the nonprofit Texas Litter Control in the Houston area, open to anyone with a dog or cat. It offers spay and neuter surgery, vaccines, microchips, heartworm and flea prevention and wellness visits, and has expanded to see some sick and chronic patients. Surgery prices include a basic exam, pain medication and a microchip. Prices are posted online, with a 3% cash discount. Seniors 65 and over and active military and first responders get 15% off. Surgery is by appointment with line check-in from 7am, and proceeds from wellness visits fund the group's adoption and pet food pantry programs.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "wellness exams",
+    "community cat trap-neuter-return surgery",
+    "voucher programs for spay/neuter"
+   ],
+   "eligibility": "Open to everyone. Dogs over 115 pounds are not operated on. Free or reduced spay/neuter may be available through voucher programs.",
+   "prices": [
+    {
+     "item": "female cat spay (cash price)",
+     "price": "$135.00 ($139.05 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (cash price)",
+     "price": "$100.00 ($103.00 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs (cash price)",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs (cash price)",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (cash price)",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime basic registration (cash price)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "well pet office visit, scheduled / walk-in",
+     "price": "$40 / $55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call or text (281) 528-1238; surgery by appointment, check-in starts at 7am and pick-up is 5-6pm.",
+   "hours": "Wellness Mon, Wed, Fri, Sat 9am-5pm; Tue and Thu 11am-7pm; surgery Mon-Sat by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MasterCard, American Express, Discover and CareCredit accepted; 3% cash discount.",
+   "species": "dogs and cats",
+   "src": [
+    "https://texaslittercontrol.org/clinic-locations-%26-hours",
+    "https://texaslittercontrol.org/spay-%26-neuter-pricing",
+    "https://texaslittercontrol.org/vaccine-wellness-pricing",
+    "https://texaslittercontrol.org/voucher-programs",
+    "https://www.texaslittercontrol.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Litter Control Houston Memorial Clinic (the Greater Good)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "1001 Dairy Ashford Road",
+   "zip": "77079",
+   "phone": "(281) 528-1238",
+   "service_area": "Houston Memorial and west Houston area; open to everyone",
+   "run_by": "501(c)(3) nonprofit (Texas Litter Control)",
+   "website": "https://www.texaslittercontrol.org/",
+   "about": "One of four climate-controlled low-cost clinics run by the nonprofit Texas Litter Control in the Houston area, open to anyone with a dog or cat. It offers spay and neuter surgery, vaccines, microchips, heartworm and flea prevention and wellness visits, and has expanded to see some sick and chronic patients. Surgery prices include a basic exam, pain medication and a microchip. Prices are posted online, with a 3% cash discount. Seniors 65 and over and active military and first responders get 15% off. Surgery is by appointment with line check-in from 7am, and proceeds from wellness visits fund the group's adoption and pet food pantry programs.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchips",
+    "heartworm test and prevention",
+    "wellness exams",
+    "community cat trap-neuter-return surgery",
+    "voucher programs for spay/neuter"
+   ],
+   "eligibility": "Open to everyone. Dogs over 115 pounds are not operated on. Free or reduced spay/neuter may be available through voucher programs.",
+   "prices": [
+    {
+     "item": "female cat spay (cash price)",
+     "price": "$135.00 ($139.05 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (cash price)",
+     "price": "$100.00 ($103.00 full price)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs (cash price)",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs (cash price)",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (cash price)",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime basic registration (cash price)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "well pet office visit, scheduled / walk-in",
+     "price": "$40 / $55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call or text (281) 528-1238; surgery by appointment, check-in starts at 7am and pick-up is 5-6pm.",
+   "hours": "Wellness Mon, Wed, Fri, Sat 9am-5pm; Tue and Thu 11am-7pm; surgery Mon-Sat by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MasterCard, American Express, Discover and CareCredit accepted; 3% cash discount.",
+   "species": "dogs and cats",
+   "src": [
+    "https://texaslittercontrol.org/clinic-locations-%26-hours",
+    "https://texaslittercontrol.org/spay-%26-neuter-pricing",
+    "https://texaslittercontrol.org/vaccine-wellness-pricing",
+    "https://texaslittercontrol.org/voucher-programs",
+    "https://www.texaslittercontrol.org/"
    ],
    "checked": "December 2026"
   }
