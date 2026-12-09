@@ -38,7 +38,13 @@
   "Lorton": "2026-12-09",
   "McLean": "2026-12-09",
   "Newport News": "2026-12-09",
-  "Portsmouth": "2026-12-09"
+  "Portsmouth": "2026-12-09",
+  "Roanoke": "2026-12-09",
+  "Smithfield": "2026-12-09",
+  "Sterling": "2026-12-09",
+  "Verona": "2026-12-09",
+  "Vienna": "2026-12-09",
+  "Williamsburg": "2026-12-09"
  },
  "records": [
   {
@@ -1185,6 +1191,131 @@
    "species": "dogs and cats and other pets",
    "src": [
     "https://gmhumanesociety.org/pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Angels of Assisi Community Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental",
+    "mobile_clinic"
+   ],
+   "city": "Roanoke",
+   "street": "725 Franklin Road SW",
+   "zip": "24011",
+   "phone": "(540) 344-8707",
+   "website": "https://www.angelsofassisi.org/clinic",
+   "service_area": "Roanoke Valley; spay/neuter transport partners across Virginia and West Virginia",
+   "run_by": "nonprofit animal shelter and community clinic",
+   "about": "Angels of Assisi is a Roanoke nonprofit that pairs an adoption center with a community pet clinic. The clinic says it offers low-cost services to keep pet ownership affordable: wellness exams, vaccines, microchips, sick-pet visits, dental care, spay and neuter, and a pharmacy. It also sends a mobile clinic with pet food into underserved neighborhoods and works with partner groups that bring pets in for low-cost surgery each month. A walk-in wellness clinic runs on Saturday mornings.",
+   "services": [
+    "walk-in wellness clinic Saturdays",
+    "vaccines and microchips",
+    "spay and neuter for dogs and cats",
+    "feral cat surgery in covered traps",
+    "sick pet exams and diagnostics",
+    "dental cleaning and extractions",
+    "mobile pet health clinics in underserved neighborhoods",
+    "spay/neuter transport from partner groups"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "well pet exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 60 pounds",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 60 pounds",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat surgery including rabies vaccine",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick pet exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning under 50 pounds",
+     "price": "$220",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments Monday to Saturday by phone (540) 344-8707, email, the online patient portal or the clinic's form; walk-in wellness clinic every Saturday 8:30am-12pm. Feral cats in fully covered traps are dropped off Monday to Wednesday 7:30-8:00am, first come first served. Mobile clinic stops are listed on the events page.",
+   "hours": "Community pet clinic Mon-Sat 8:30am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.angelsofassisi.org/clinic",
+    "https://angelsofassisi.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Heritage Humane Society Kibble Kitchen",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Williamsburg",
+   "street": "430 Waller Mill Road",
+   "zip": "23185",
+   "phone": "757-221-0150",
+   "website": "https://heritagehumane.org/kibble-kitchen/",
+   "service_area": "Williamsburg area",
+   "run_by": "nonprofit humane society",
+   "about": "The Kibble Kitchen at Heritage Humane Society in Williamsburg gives pet food, litter and other supplies to local families who need help keeping their pets. Staff say they regularly work with people on government assistance, families hit by disaster or domestic violence, and households facing sudden money trouble. Supplies depend on donations. Staff also work with these families on low-cost vaccination and spay/neuter and offer payment plans if needed.",
+   "services": [
+    "free pet food, litter and supplies for families in need",
+    "referral to low-cost vaccination and spay/neuter",
+    "payment plans if needed"
+   ],
+   "eligibility": "Families in need; the shelter says it serves people on government assistance, families affected by disaster or domestic violence, and those with unexpected financial hardship. First-time users complete an application; returning clients use a request form.",
+   "prices": [],
+   "booking": "Fill out the first-time application or the returning-client request form online; a staff member then calls or emails. Pickup is by appointment only, so do not arrive without setting a time. Questions: front desk 757-221-0150 ext. 0, 8:30am-4:30pm.",
+   "hours": "Shelter open Tue-Sun 12pm-4:30pm, closed Monday; kibble pickup by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans mentioned for low-cost vaccination and spay/neuter.",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://heritagehumane.org/kibble-kitchen/",
+    "https://heritagehumane.org/"
    ],
    "checked": "December 2026"
   }
