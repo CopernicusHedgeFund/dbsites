@@ -1,0 +1,164 @@
+{
+ "state": "RI",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "RI",
+   "name": "Potter League for Animals Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Warwick",
+   "street": "235 Elm St",
+   "zip": "",
+   "phone": "401-369-7297",
+   "website": "https://potterleague.org/veterinary/spay-and-neuter-clinic/service-and-fees/",
+   "service_area": "Rhode Island; the clinic serves Rhode Islanders with subsidized surgery",
+   "run_by": "nonprofit animal shelter (Potter League for Animals)",
+   "about": "The Potter League's clinic in Warwick provides subsidized spay and neuter surgery for dogs, cats and community cats. Appointments are required by phone, with a $75 deposit for dogs and $50 for cats, and the clinic says it is booked out far ahead because of heavy demand. Dog prices include pain medication, distemper/parvo and rabies vaccines and an e-collar; cat packages bundle vaccines, parasite treatment or tests. No transportation is provided. The clinic notes that Rhode Island towns keep local spay/neuter accounts for income-qualifying residents.",
+   "services": [
+    "dog and cat spay and neuter",
+    "community (feral) cat package with ear tip",
+    "rabies, distemper/parvo and FVRCP vaccines with surgery",
+    "microchip with free lifetime registration",
+    "heartworm and FeLV/FIV tests with surgery"
+   ],
+   "eligibility": "Pets 12 weeks and older need a current rabies certificate or get a rabies shot at no extra charge. Cats must arrive in a hard plastic carrier; community cats in covered humane traps. No income test stated for the clinic; town spay/neuter accounts serve income-qualifying residents.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, 2-20 lbs (effective June 2026)",
+     "price": "$345",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 21-50 lbs",
+     "price": "$370",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 51-75 lbs",
+     "price": "$395",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tame cat package 1 (surgery, FVRCP, rabies)",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tame cat package 2",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tame cat package 3",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat package",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for dog appointment",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for cat appointment",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 401-369-7297 to request an appointment; the deposit is taken when scheduling.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://potterleague.org/veterinary/spay-and-neuter-clinic/service-and-fees/",
+    "https://potterleague.org/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Potter League for Animals Vaccine and Microchip Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Middletown",
+   "street": "87 Oliphant Ln",
+   "zip": "",
+   "phone": "401-846-8276",
+   "website": "https://potterleague.org/veterinary/vaccine-appointments/",
+   "service_area": "Rhode Island, Newport County and offsite locations; open to everyone regardless of state of residence",
+   "run_by": "nonprofit animal shelter (Potter League for Animals)",
+   "about": "The Potter League runs discounted distemper and rabies vaccine and microchip clinics, both at its Animal Care and Adoption Center in Middletown and at offsite pop-up locations. The clinics serve pets of eligible elderly, disabled and low-income owners, and anyone receiving help from a valid federal or state program qualifies. Dogs must be leashed and cats and ferrets (rabies only) carried. Payment is cash or card only, with no bills over $50 accepted.",
+   "services": [
+    "distemper vaccine",
+    "rabies vaccine for dogs, cats and ferrets",
+    "microchip"
+   ],
+   "eligibility": "Pets of eligible elderly, disabled or low-income owners; anyone on a valid federal or state assistance program qualifies. Open to residents of any state per the clinic FAQ. Community (feral) cats not accepted; aggressive animals cannot be handled.",
+   "prices": [],
+   "booking": "See the Vaccine Clinics page for dates and appointment links; clinics are held at the Middletown center and offsite locations.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit cards only; no checks; no bills larger than $50.",
+   "species": "dogs, cats and ferrets (rabies)",
+   "src": [
+    "https://potterleague.org/veterinary/vaccine-appointments/",
+    "https://potterleague.org/our-events/low-cost-vaccine-clinic-aug2026/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Potter League for Animals Pet Food Pantry and C.A.R.E. Fund",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Middletown",
+   "street": "87 Oliphant Ln",
+   "zip": "",
+   "phone": "401-846-8276",
+   "website": "https://potterleague.org/programs/potter-pet-food-pantry/",
+   "service_area": "Newport County and Rhode Island; the C.A.R.E. Fund is for Newport County residents",
+   "run_by": "nonprofit animal shelter (Potter League for Animals)",
+   "about": "The Potter League's Keeping Families Together programs include a free pet food pantry for anyone facing financial hardship, with no appointment needed, and partner pickup sites such as the Martin Luther King Jr. Community Center in Newport. The league's C.A.R.E. Fund helps Newport County pet owners who cannot pay for needed medical treatment, though funding is limited and not guaranteed. Its resource page also lists other Rhode Island vet-assistance programs.",
+   "services": [
+    "free cat and dog food and supplies when available",
+    "partner pickup locations around Rhode Island",
+    "C.A.R.E. Fund veterinary financial assistance for Newport County residents"
+   ],
+   "eligibility": "Pantry: anyone in need of temporary help. C.A.R.E. Fund: Newport County residents with no history of animal abuse or neglect who meet program guidelines; chronic or emergency cases need a veterinarian's referral or records.",
+   "prices": [],
+   "booking": "Pantry: come by or fill out the request form, or email the community address on the page. C.A.R.E. Fund: call 401-846-8276 or email the league.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://potterleague.org/programs/potter-pet-food-pantry/",
+    "https://potterleague.org/resources/care-fund/",
+    "https://potterleague.org/resources/keeping-families-together-programs/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
