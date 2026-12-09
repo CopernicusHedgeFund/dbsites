@@ -3,7 +3,11 @@
  "state_done": true,
  "cities": {
   "Seattle": "2026-12-09",
-  "Vancouver": "2026-12-09"
+  "Vancouver": "2026-12-09",
+  "Renton": "2026-12-09",
+  "Kirkland": "2026-12-09",
+  "Olympia": "2026-12-09",
+  "Shoreline": "2026-12-09"
  },
  "records": [
   {
@@ -333,6 +337,141 @@
    "src": [
     "https://southwesthumane.org/services/community-medicine/veterinary-services",
     "https://southwesthumane.org/cvc"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Homeward Pet Public Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Woodinville",
+   "street": "13132 NE 177th Place",
+   "zip": "98072",
+   "phone": "425.488.4444",
+   "website": "https://homewardpet.org/public-spay-neuter-clinic",
+   "service_area": "Island, King, Kitsap, Pierce, San Juan, Skagit, Snohomish, Thurston and Whatcom county households (income-qualified)",
+   "run_by": "nonprofit adoption center",
+   "about": "Homeward Pet Adoption Center in Woodinville runs a public spay and neuter clinic for income-qualified households. Fees depend on the pet's species and weight, and every package includes the surgery, pain injection, three days of pain medication, a cone, vaccines (which can be skipped with records), a nail trim and a dose of flea prevention. Appointments must be booked online, and each month's slots open on the first Wednesday of the preceding month. Pets must be at least three months old and three pounds, and brachycephalic breeds are not accepted. Financial assistance may be available after paperwork is filed.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines included with surgery",
+    "microchip with registration",
+    "financial assistance review"
+   ],
+   "eligibility": "Based on 2025 taxable household income before deductions, by county. King/Snohomish: 1 person $84,850; 2 $96,950; 3 $109,050; 4 $121,150. Skagit: 1 $61,250; 2 $70,000. Whatcom: 1 $60,700; 2 $69,400. Thurston: 1 $65,350; 2 $74,700. Pierce: 1 $67,700; 2 $77,350. Kitsap: 1 $69,650; 2 $79,600. Island: 1 $62,400; 2 $71,300. San Juan: 1 $62,100; 2 $70,950. Pets must be at least 3 months old and 3 lb; no brachycephalic breeds.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 3-40 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 41-75 lb",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter over 75 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "24PetWatch microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; slots for each month open the first Wednesday of the previous month. Complete the emailed paperwork promptly to avoid cancellation.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment collected before surgery; fees adjusted if financial assistance is approved.",
+   "species": "dogs and cats",
+   "src": [
+    "https://homewardpet.org/public-spay-neuter-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pasado's Safe Haven Spay Station",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Sultan",
+   "street": "",
+   "zip": "",
+   "phone": "(360) 793-9393",
+   "website": "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/",
+   "service_area": "Mobile clinics in Thurston County, Pierce County and South King County",
+   "run_by": "nonprofit animal sanctuary",
+   "about": "Pasado's Safe Haven operates mobile Spay Stations that bring low-cost spay and neuter surgery to income-qualified residents, with monthly visits to Thurston County and clinics in Pierce and South King counties. Cats can be booked on posted clinic dates, while dog appointments go through waitlists that open every four to six weeks because of limited kennel space and strict weight limits. Community cats are fixed free with an ear tip. Vaccines and other add-ons are priced separately, and vouchers from partner groups can help cover costs.",
+   "services": [
+    "cat and dog spay and neuter",
+    "free community cat spay and neuter with ear tip",
+    "rabies and distemper vaccines",
+    "microchips",
+    "flea treatment and deworming"
+   ],
+   "eligibility": "Household income must be within the posted guidelines; pets must be 2 months old or 2 lb. Female dogs up to 60 lb and male dogs up to 70 lb.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay or neuter",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter under 70 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP + Lepto combo",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request appointments online; cats by clinic location, dogs through waitlists. 48-hour cancellation notice required.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Does not take CareCredit, checks or Amex; vouchers from partner groups accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/",
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/thurston-county-spay-neuter-and-vaccines/"
    ],
    "checked": "December 2026"
   }
