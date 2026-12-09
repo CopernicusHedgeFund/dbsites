@@ -7,7 +7,13 @@
   "Traverse City": "2026-12-09",
   "Kalamazoo": "2026-12-09",
   "Grand Rapids": "2026-12-09",
-  "Troy": "2026-12-09"
+  "Troy": "2026-12-09",
+  "Livonia": "2026-12-09",
+  "Novi": "2026-12-09",
+  "Canton": "2026-12-09",
+  "Okemos": "2026-12-09",
+  "Rochester Hills": "2026-12-09",
+  "Sterling Heights": "2026-12-09"
  },
  "records": [
   {
@@ -138,7 +144,7 @@
    "website": "https://michiganhumane.org/vet-care/",
    "service_area": "Metro Detroit: clinics in Detroit, Westland and Rochester Hills plus pop-up vaccine clinics",
    "run_by": "nonprofit humane society",
-   "about": "Michigan Humane, described on its site as the state's oldest and largest animal welfare organization, runs veterinary clinics in Detroit, Westland and Rochester Hills offering wellness exams, vaccines, dental care, surgery and spay/neuter, including low-cost spay/neuter that is also available for rabbits. The Detroit Grosfeld Veterinary Clinic also offers same-day or next-day urgent (not emergency) appointments. Its One Health Vaccination Clinics hold pop-up and community events with low-cost vaccines, microchipping and basic wellness checks. Spay/neuter and wellness appointments need a non-refundable deposit paid by card over the phone.",
+   "about": "Michigan Humane, described on its site as the state's oldest and largest animal welfare organization, runs veterinary clinics in Detroit, Westland and Rochester Hills offering wellness exams, vaccines, dental care, surgery and spay/neuter, including low-cost spay/neuter that is also available for rabbits. The Detroit Grosfeld Veterinary Clinic also offers same-day or next-day urgent (not emergency) appointments. Its One Health Vaccination Clinics hold pop-up and community events with low-cost vaccines, microchipping and basic wellness checks. Spay/neuter and wellness appointments need a non-refundable deposit paid by card over the phone. The Westland Veterinary Center (Berman Center for Animal Care, 900 N. Newburgh Road) describes itself as a high-volume, low-cost clinic open Monday to Friday 8 a.m. to 8 p.m., with bundled wellness packages for puppies, kittens and adult pets.",
    "services": [
     "low-cost spay/neuter for dogs, cats and rabbits",
     "low-cost vaccinations at One Health pop-up clinics",
@@ -164,6 +170,31 @@
      "item": "Detroit clinic wellness visit deposit",
      "price": "$45",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "Westland clinic dog spay/neuter package",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Westland clinic cat spay/neuter package",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Westland adult dog wellness package",
+     "price": "$165-$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Westland adult cat wellness package",
+     "price": "$101-$182",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Westland dental package (Dental I)",
+     "price": "$600",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Call 866-648-6263; deposit required to schedule spay/neuter, dental and wellness visits.",
@@ -176,7 +207,8 @@
     "https://michiganhumane.org/veterinary-services-locations/",
     "https://michiganhumane.org/one-health-michigan/",
     "https://michiganhumane.org/locations-and-hours/",
-    "https://michiganhumane.org/detroit-veterinary-clinic/"
+    "https://michiganhumane.org/detroit-veterinary-clinic/",
+    "https://michiganhumane.org/locations-and-hours/westland/"
    ],
    "checked": "December 2026"
   },
@@ -414,6 +446,43 @@
    "species": "dogs and cats",
    "src": [
     "https://www.hshv.org/bountifulbowls"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Ingham County Animal Control and Shelter Community Outreach",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Mason",
+   "street": "600 Buhl Street",
+   "zip": "48854",
+   "phone": "(517) 676-8370",
+   "website": "https://ac.ingham.org/community_outreach/",
+   "service_area": "Ingham County, including Lansing, East Lansing and Okemos",
+   "run_by": "county animal control and shelter",
+   "about": "Ingham County Animal Control and Shelter runs several programs meant to keep pets in their homes. Income-qualified residents can buy a subsidized spay/neuter voucher at the Mason shelter for dogs and cats, redeemed at Lakelands Trail Veterinary Clinic in Stockbridge or the Capital Area Humane Society clinic in Lansing. The shelter also holds vaccine clinics for county residents' pets, partners with local groups on emergency pet food assistance with a mobile distribution, and gives away used dog houses and foam community cat shelters.",
+   "services": [
+    "subsidized spay/neuter vouchers for dogs and cats",
+    "vaccine clinics for county residents",
+    "emergency pet food bank and mobile pet food distribution",
+    "low-cost pet supplies",
+    "dog house program",
+    "free community cat shelters"
+   ],
+   "eligibility": "Ingham County resident with the animal located in the county; proof of financial need such as WIC or Bridge Card, unemployment paperwork or Social Security retirement or disability paperwork; driver's license with a current Ingham County address. Vouchers are not currently sold for dogs over 50 pounds; funding is limited so call to check availability.",
+   "prices": [],
+   "booking": "Buy a voucher in person at the Mason shelter with payment, license and proof of need; call (517) 676-8370 to check voucher availability.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment due when the voucher is purchased; voucher covers surgery plus rabies and distemper vaccines if needed, other services are paid by the owner.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ac.ingham.org/community_outreach/spay___neuter.php",
+    "https://ac.ingham.org/community_outreach/"
    ],
    "checked": "December 2026"
   }
