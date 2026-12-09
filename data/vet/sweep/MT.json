@@ -7,7 +7,11 @@
   "Hamilton": "2026-12-09",
   "Helena": "2026-12-09",
   "Orchard Homes": "2026-12-09",
-  "Great Falls": "2026-12-09"
+  "Great Falls": "2026-12-09",
+  "Evergreen": "2026-12-09",
+  "Kalispell": "2026-12-09",
+  "Laurel": "2026-12-09",
+  "Missoula": "2026-12-09"
  },
  "records": [
   {
@@ -349,6 +353,43 @@
    "src": [
     "https://www.heartofthevalleyshelter.org/programs-and-services/",
     "https://www.heartofthevalleyshelter.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Flathead County Animal Shelter Pet Food Pantry and Low-Cost Services",
+   "kinds": [
+    "pet_food",
+    "microchip",
+    "spay_neuter"
+   ],
+   "phone": "(406) 752-1310",
+   "website": "https://flatheadcounty.gov/department-directory/animal/programs-and-services",
+   "service_area": "Flathead County, Kalispell area",
+   "run_by": "Flathead County government",
+   "about": "The Flathead County Animal Shelter runs a Pet Food Pantry that gives temporary help to keep pets with their families during financial hardship, with availability depending on donations and inventory. It also microchips dogs and cats of Flathead County for a low fee and offers a trap-neuter-return program with no-cost spay or neuter, vaccination, parasite prevention, microchipping and ear tipping for eligible outdoor feral cats. Callers ask the shelter about pantry access. Adoptions and showings are by appointment only.",
+   "services": [
+    "temporary pet food pantry assistance",
+    "low-cost microchipping",
+    "no-cost trap-neuter-return for eligible feral cats",
+    "free senior cats for seniors age 65 or older"
+   ],
+   "eligibility": "Pantry: owners in financial hardship, temporary help only. Microchip: dogs and cats of Flathead County. TNR: eligible outdoor feral cats.",
+   "prices": [
+    {
+     "item": "microchip for dogs and cats",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter at (406) 752-1310 to ask about pantry availability and TNR.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flatheadcounty.gov/department-directory/animal/programs-and-services"
    ],
    "checked": "December 2026"
   }
