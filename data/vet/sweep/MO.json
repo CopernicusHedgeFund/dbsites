@@ -1,0 +1,79 @@
+{
+ "state": "MO",
+ "state_done": false,
+ "cities": {},
+ "records": [
+  {
+   "state": "MO",
+   "name": "Missouri Department of Agriculture Spay and Neuter Grant Program and I'm Pet Friendly License Plate",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jefferson City",
+   "street": "",
+   "zip": "",
+   "phone": "(573) 751-3377",
+   "website": "https://agriculture.mo.gov/animals/health/petfriendly.php",
+   "service_area": "Missouri statewide; funds go to licensed shelters, humane societies and nonprofits that run low-cost spay/neuter",
+   "run_by": "state government (Missouri Department of Agriculture Animal Health Division)",
+   "about": "The Missouri Department of Agriculture administers a state spay and neuter grant program that pays for low-cost spay and neuter services run by animal shelters, qualifying nonprofits and government agencies. It is funded by sales of the I'm Pet Friendly license plate, which costs $25 per year for the emblem plus a one-time $15 plate fee. A three-member committee of animal control and humane society representatives reviews applications, accepted January 1 through February 28 each year, and the state reports distributing over $20,000 in its latest cycle. Pet owners do not apply directly; they use the funded local programs.",
+   "services": [
+    "state grants for low-cost spay/neuter programs at shelters and nonprofits",
+    "I'm Pet Friendly license plate funding for spay/neuter"
+   ],
+   "eligibility": "Grants are for animal shelters, qualifying nonprofits and government agencies with current or proposed spay/neuter programs, not for individual pet owners.",
+   "prices": [
+    {
+     "item": "I'm Pet Friendly plate emblem (yearly)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "I'm Pet Friendly plate fee (one time)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Organizations apply January 1 through February 28 each year through the Animal Health Division (Animal.Health@mda.mo.gov, 573-751-3377). Pet owners should contact a local shelter or humane society.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://agriculture.mo.gov/animals/health/petfriendly.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Wayside Waifs Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Kansas City",
+   "street": "3901 Martha Truman Road",
+   "zip": "64137",
+   "phone": "816-761-8151",
+   "website": "https://waysidewaifs.org/programs-services/outreach_program/pet_food_pantry/",
+   "service_area": "Kansas City area, Missouri",
+   "run_by": "nonprofit animal shelter",
+   "about": "Wayside Waifs, a Kansas City animal shelter, runs a pet food pantry through resource events and a mobile pantry delivery to help struggling pet owners cover basic needs for their pets. Participation in pantry events and mobile delivery is limited to once a month and is not meant to be the only way an owner cares for a pet. Every participant must complete an application and sign a conduct waiver, and the shelter asks applicants to allow two to three weeks for processing because of demand. An application is offered in English and Spanish.",
+   "services": [
+    "pet food pantry resource events",
+    "mobile pantry delivery",
+    "application in English and Spanish"
+   ],
+   "eligibility": "Struggling pet owners; application and conduct waiver required; limited to once a month.",
+   "prices": [],
+   "booking": "Complete the pet food pantry application on the website and allow 2-3 weeks for processing.",
+   "hours": "Shelter adoption hours: Tuesday-Friday 11am-7pm, Saturday and Sunday 10am-5pm, Monday closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://waysidewaifs.org/programs-services/outreach_program/pet_food_pantry/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
