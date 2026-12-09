@@ -1,7 +1,14 @@
 {
  "state": "MN",
  "state_done": true,
- "cities": {},
+ "cities": {
+  "Minneapolis": "2026-12-09",
+  "Rochester": "2026-12-09",
+  "Burnsville": "2026-12-09",
+  "Apple Valley": "2026-12-09",
+  "Bloomington": "2026-12-09",
+  "Bemidji": "2026-12-09"
+ },
  "records": [
   {
    "state": "MN",
@@ -350,6 +357,42 @@
    "src": [
     "http://animalcarefoundation.org/"
    ]
+  },
+  {
+   "state": "MN",
+   "name": "Olmsted County Annual Rabies Vaccination Clinic and $20 Voucher",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Rochester",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.olmstedcounty.gov/government/county-news-events/county-news/2026-rabies-vaccine-clinic",
+   "service_area": "Olmsted County, including Rochester",
+   "run_by": "county public health services",
+   "about": "Olmsted County Public Health Services hosts an annual one-day rabies vaccination clinic for pets in partnership with local veterinarians, with several time slots at sites around Rochester. In 2026 it was held on June 10. The county also offers a $20 rabies vaccination voucher during the month of June: pet owners schedule an appointment with a participating veterinary clinic and pay $20 for the vaccine. The 2026 announcement describes the program as an affordable and convenient way to protect pets and the community.",
+   "services": [
+    "one-day annual rabies vaccination clinic",
+    "$20 rabies vaccine voucher at participating veterinary clinics"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccination voucher (June)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic held on one day each year at set sites and times; for the voucher, schedule an appointment with a participating veterinary clinic starting June 1.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (dogs and cats; rabies vaccine)",
+   "src": [
+    "https://www.olmstedcounty.gov/government/county-news-events/county-news/2026-rabies-vaccine-clinic"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
