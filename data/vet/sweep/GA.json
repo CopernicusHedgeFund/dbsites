@@ -392,6 +392,42 @@
     "https://www.forsythpets.org/spay-neuter-surgeries/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Forsyth County SNAP Spay/Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Cumming",
+   "street": "4440 Keith Bridge Road",
+   "zip": "30041",
+   "phone": "(770) 887-6480",
+   "website": "https://www.forsythpets.org/our-services/snap-program/",
+   "service_area": "Forsyth County residents",
+   "run_by": "Humane Society of Forsyth County (nonprofit)",
+   "about": "Spay/neuter assistance program started in 2009 by the Humane Society of Forsyth County for pet owners facing financial hardship who might otherwise let their pets breed. Qualifying Forsyth County residents can book a surgery at a reduced fee of $25.00 per pet, performed by the shelter's on-staff veterinarian at its surgical center in Cumming. Applicants must receive government assistance and bring a completed application form and documents to the shelter in person during set afternoon hours.",
+   "services": [
+    "reduced-cost spay and neuter surgery for dogs and cats",
+    "application and eligibility screening for government-assistance recipients"
+   ],
+   "eligibility": "Applicant must be 18 or older; one applicant per household; completed application; dated letter showing current government assistance; government photo ID; proof of Forsyth County residency (lease, car tag registration, water or power bill); proof of current rabies vaccination for each pet.",
+   "prices": [
+    {
+     "item": "SNAP spay/neuter surgery per pet",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Download the SNAP application and bring it to the shelter Tuesday through Saturday between 12pm and 4pm.",
+   "hours": "Applications Tue-Sat 12pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.forsythpets.org/our-services/snap-program/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
