@@ -97,7 +97,13 @@
   "El Cerrito": "2026-12-09",
   "Foothill Farms": "2026-12-09",
   "Fullerton": "2026-12-09",
-  "Garden Grove": "2026-12-09"
+  "Garden Grove": "2026-12-09",
+  "Gilroy": "2026-12-09",
+  "Glendale": "2026-12-09",
+  "Goleta": "2026-12-09",
+  "Hayward": "2026-12-09",
+  "Hermosa Beach": "2026-12-09",
+  "Huntington Beach": "2026-12-09"
  },
  "records": [
   {
@@ -2008,6 +2014,37 @@
    "species": "dogs and cats",
    "src": [
     "https://goldenstatehumanesociety.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Hayward Animal Services Bureau Low Cost Spay Neuter Vouchers",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Hayward",
+   "street": "",
+   "zip": "",
+   "phone": "(510) 293-7200",
+   "website": "https://hayward-ca.gov/documents/low-cost-spay-neuter-vouchers",
+   "service_area": "City of Hayward residents",
+   "run_by": "city animal services",
+   "about": "The City of Hayward's Animal Services Bureau sells low-cost spay and neuter vouchers for cats and dogs that live in Hayward, and proof of residency is required when a voucher is purchased. The city says it can provide vouchers for low-income families and works with other humane groups, including Hayward Friends of Animals Humane Society, East Bay SPCA and Friends of Fairmont Animal Shelter, on options that make surgery less costly. Every cat, dog and rabbit adopted from its shelter is already spayed or neutered. Call the bureau for current voucher prices.",
+   "services": [
+    "low-cost spay and neuter vouchers for dogs and cats",
+    "referrals to partner humane organizations"
+   ],
+   "eligibility": "Cats and dogs residing in Hayward; proof of residency required at purchase; vouchers available for low-income families.",
+   "prices": [],
+   "booking": "Call Hayward Animal Services Bureau at (510) 293-7200 to buy or ask about vouchers.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hayward-ca.gov/documents/low-cost-spay-neuter-vouchers",
+    "https://hayward-ca.gov/services/city-services/spay-or-neuter-your-pet"
    ],
    "checked": "December 2026"
   }
