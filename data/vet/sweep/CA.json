@@ -115,7 +115,13 @@
   "Newman": "2026-12-09",
   "Newport Beach": "2026-12-09",
   "North Hollywood": "2026-12-09",
-  "Northridge": "2026-12-09"
+  "Northridge": "2026-12-09",
+  "Oceanside": "2026-12-09",
+  "Ontario": "2026-12-09",
+  "Oxnard": "2026-12-09",
+  "Palmdale": "2026-12-09",
+  "Pedley": "2026-12-09",
+  "Pleasant Hill": "2026-12-09"
  },
  "records": [
   {
@@ -2169,6 +2175,139 @@
    "src": [
     "https://animalcare.lacounty.gov/vaccinations",
     "https://animalcare.lacounty.gov/spay-and-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of Ventura County Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Ojai",
+   "street": "402 Bryant St",
+   "zip": "93023",
+   "phone": "(805) 646-7849",
+   "website": "https://www.hsvc.org/clinic",
+   "service_area": "Ventura County residents only (includes Oxnard)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Ventura County runs a spay and neuter clinic at its Ojai shelter for county residents who need a low-cost option. Appointments are required and capacity is limited, so the clinic aims to serve people who cannot afford the surgery at a full-service vet and prioritizes breeds most common in shelters, such as shepherds, chihuahuas, pit bulls and huskies. Prices are subsidized by donations and grants. Free or subsidized surgery is offered case by case, often for people in low-income areas or holding an HSVC Cares voucher. Vaccines and microchips can be added at surgery.",
+   "services": [
+    "dog and cat spay and neuter surgery",
+    "free or subsidized surgery through HSVC Cares vouchers",
+    "vaccines added at surgery appointment",
+    "microchipping with registration",
+    "FeLV and FIV testing for cats"
+   ],
+   "eligibility": "Ventura County residents only. Appointments for large dogs are often booked 4 to 6 months out. No dogs over 80 lbs or under 5 lbs. The clinic says it no longer accepts bills over $20.",
+   "prices": [
+    {
+     "item": "male cat spay/neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 5-24 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 25-49 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 50-80 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine add-on",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit to book cat surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit to book dog surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (805) 646-7849 or use the online appointment button on the clinic page. Drop-off is 7:15-8 am on surgery day; no food after midnight.",
+   "hours": "Shelter open daily 10 am-6 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsvc.org/clinic",
+    "https://www.hsvc.org/wecare"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of Ventura County Pantry 4 Paws Pet Food Pantry",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "Ojai",
+   "street": "402 Bryant St",
+   "zip": "93023",
+   "phone": "805-646-6505",
+   "website": "https://www.hsvc.org/wecare",
+   "service_area": "Ventura County",
+   "run_by": "nonprofit humane society",
+   "about": "Pantry 4 Paws is the free pet food program of HSVC Cares, the outreach arm of the Humane Society of Ventura County. An on-site pantry at the Ojai shelter hands out free wet and dry dog and cat food to people in need, and the team also gives out food at remote clinic locations. The same program holds vaccination clinics at the shelter and around the county and operates a Pet Wellness Mobile Clinic that brings spay, neuter, vaccine and wellness services to underserved communities. Donors can drop off unopened bags of dry food at the shelter.",
+   "services": [
+    "free wet and dry dog and cat food",
+    "free DHPP for dogs and FVRCP for cats at vaccination clinics",
+    "rabies vaccine for a suggested $5 donation",
+    "Pet Wellness Mobile Clinic with spay, neuter and vaccines"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "Bordetella vaccine at Saturday walk-in clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping at Saturday walk-in clinic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in vaccination clinics at the shelter every Saturday 10 a.m.-2 p.m., no appointment. For low-cost spay/neuter call 805-646-6505 and mention HSVC Cares.",
+   "hours": "Shelter open daily 10 am-6 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsvc.org/wecare"
    ],
    "checked": "December 2026"
   }
