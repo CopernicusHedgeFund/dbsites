@@ -1,0 +1,169 @@
+{
+ "state": "NJ",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "NJ",
+   "name": "New Jersey Animal Population Control Low-Cost Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Trenton",
+   "website": "https://www.nj.gov/health/vph/pop-control/index.shtml",
+   "service_area": "Statewide; participating veterinary hospitals across New Jersey",
+   "run_by": "New Jersey Department of Health, Veterinary Public Health",
+   "about": "The state Department of Health funds a low-cost spay/neuter program that works through participating private veterinary hospitals. Owners call a listed hospital for an appointment and show eligibility. Two tiers exist: a very low flat fee for people on listed public benefits, and a low fee for residents who adopted a pet from an eligible licensed shelter, pound or adoption referral agency. The department also lists participating hospitals and referral agencies in PDF form.",
+   "services": [
+    "discounted dog and cat spay/neuter at participating veterinary hospitals",
+    "statewide list of participating hospitals",
+    "statewide list of eligible adoption referral agencies"
+   ],
+   "eligibility": "$10 per pet if you receive Food Stamps, Medicaid, General Public Assistance, Rental Assistance, AFDC, Lifeline Utility Credit, Tenants Lifeline Assistance, SSI or Pharmaceutical Assistance to the Aged and Disabled (show the benefit ID card to the vet). $20 per pet if you are a New Jersey resident who adopted from an eligible licensed NJ shelter, pound, impoundment facility or nonprofit adoption referral agency and licensed the dog in your municipality (cat licensing not required).",
+   "prices": [
+    {
+     "item": "spay or neuter, owner on listed public benefits",
+     "price": "$10.00",
+     "as_shown": "page reviewed February 2026"
+    },
+    {
+     "item": "spay or neuter of an adopted dog or cat",
+     "price": "$20.00",
+     "as_shown": "page reviewed February 2026"
+    }
+   ],
+   "booking": "Call a participating veterinary hospital from the state list to book and ask about program details; adopt from a participating facility or referral agency for the $20 tier.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nj.gov/health/vph/pop-control/index.shtml",
+    "https://www.nj.gov/health/vph/documents/apc_vet_hospitals.pdf"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Animal Welfare Association Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Voorhees",
+   "street": "509 Centennial Blvd",
+   "zip": "08043",
+   "phone": "(856) 424-2288",
+   "website": "https://www.awanj.org/pet-clinic/",
+   "service_area": "South Jersey; open to the public",
+   "run_by": "nonprofit animal welfare association",
+   "about": "The Animal Welfare Association runs what it calls the oldest and largest low-cost pet clinic in South Jersey, beside its no-kill shelter in Voorhees. The clinic is open to the public for wellness visits, vaccines, microchips, preventive products and low-cost spay and neuter surgery. A walk-in vaccine clinic runs on Tuesdays and Saturdays, and technician visits cover nail trims, ear cleaning and microchips for pets already seen there.",
+   "services": [
+    "wellness exams",
+    "walk-in vaccine clinic Tuesdays and Saturdays",
+    "low-cost spay and neuter surgery",
+    "microchipping",
+    "heartworm, 4Dx and FeLV/FIV tests",
+    "prescription preventive product pickup"
+   ],
+   "eligibility": "Open to the public. Seniors 65 and over and military members with ID get 15% off vaccines; Camden City residents pay less for distemper and rabies vaccines. All pets must be up to date on rabies with proof for technician visits.",
+   "prices": [
+    {
+     "item": "wellness exam (yearly, new client or sick visit)",
+     "price": "$47",
+     "as_shown": "prices updated July 2021, subject to change"
+    },
+    {
+     "item": "vaccines, each",
+     "price": "$26 to $31",
+     "as_shown": "prices updated July 2021, subject to change"
+    },
+    {
+     "item": "wellness recheck",
+     "price": "$25",
+     "as_shown": "prices updated July 2021, subject to change"
+    },
+    {
+     "item": "Camden City resident distemper or rabies vaccine",
+     "price": "$22",
+     "as_shown": "prices updated July 2021, subject to change"
+    }
+   ],
+   "booking": "Text 610-859-4772 or book through the online client portal; vaccine-only visits need no appointment on Tuesdays and Saturdays. Cats in carriers, dogs on non-retractable leashes; one pet per appointment.",
+   "hours": "Mon-Fri 9am-5pm; Saturday vaccine clinic 9am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full at the time of the appointment; a $3 medical-waste surcharge per pet per appointment applies to most visits.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.awanj.org/pet-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Animal Welfare Association Vets on Wheels",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Camden",
+   "street": "600 Park Dr (Pyne Poynt Park)",
+   "zip": "08102",
+   "phone": "(856) 424-2288",
+   "website": "https://www.awanj.org/pet-clinic/vets-on-wheels/",
+   "service_area": "Camden City, NJ residents only",
+   "run_by": "nonprofit animal welfare association",
+   "about": "Vets on Wheels is a free mobile pet care program of the Animal Welfare Association, held at Pyne Poynt Park in Camden for residents of Camden City. It offers basic preventive care to owners facing transport or money barriers: distemper, rabies and Bordetella vaccines, deworming, microchip checks and microchipping. Services go to the first 50 pet owners each day and nothing beyond the listed services is provided. The 2026 season has ended and 2027 dates are not yet posted.",
+   "services": [
+    "free distemper, rabies and Bordetella vaccines",
+    "free deworming",
+    "free microchip check and microchipping"
+   ],
+   "eligibility": "Camden City residents only; first 50 pet owners each day.",
+   "prices": [],
+   "booking": "Walk up at Pyne Poynt Park; times are subject to change, so check the program page and social media for 2027 dates.",
+   "hours": "9:30am-12pm on event days (2027 dates not yet posted)",
+   "open_24h_confirmed": false,
+   "payment": "Free for Camden City residents.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.awanj.org/pet-clinic/vets-on-wheels/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Animal Welfare Association Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Voorhees",
+   "street": "509 Centennial Blvd",
+   "zip": "08043",
+   "phone": "(856) 424-2288",
+   "website": "https://www.awanj.org/community-outreach/pet-food-pantry/",
+   "service_area": "South Jersey",
+   "run_by": "nonprofit animal welfare association",
+   "about": "The Animal Welfare Association's pet food pantry gives temporary help to people who are struggling to feed their companion animals, so they do not have to give pets up. Stock comes only from donations, so items and amounts differ at each distribution and are rationed. The pantry does not feed cat colonies; it is for personal pets. Distributions run on posted dates behind the Voorhees building, and a separate Blackwood pantry is named as a backup.",
+   "services": [
+    "pet food and supplies distribution on scheduled dates",
+    "temporary help to keep pets in their homes"
+   ],
+   "eligibility": "People struggling to feed their own companion animals; cat colonies not supported.",
+   "prices": [],
+   "booking": "Drop in on a scheduled date at the back of the building (blue double doors), usually 2-4pm. December 2026 dates: Wed Dec 2 (5-7pm), Sat Dec 5, Sat Dec 19; dates subject to change. Email volunteers@awanj.org with questions.",
+   "hours": "Posted distribution dates, 2-4pm unless stated",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other companion animals",
+   "src": [
+    "https://www.awanj.org/community-outreach/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
