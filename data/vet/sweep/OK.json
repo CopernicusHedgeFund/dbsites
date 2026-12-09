@@ -7,7 +7,13 @@
   "Edmond": "2026-12-09",
   "Broken Arrow": "2026-12-09",
   "Stillwater": "2026-12-09",
-  "Norman": "2026-12-09"
+  "Norman": "2026-12-09",
+  "Lawton": "2026-12-09",
+  "Enid": "2026-12-09",
+  "Jenks": "2026-12-09",
+  "Claremore": "2026-12-09",
+  "Midwest City": "2026-12-09",
+  "Muskogee": "2026-12-09"
  },
  "records": [
   {
@@ -481,6 +487,84 @@
    "src": [
     "https://www.petfoodpantryokc.org/",
     "https://www.petfoodpantryokc.org/resources/low-cost-spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Enid SPCA SNIP Spay and Neuter Assistance",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Enid",
+   "street": "1116 Overland Trail",
+   "zip": "73703",
+   "phone": "580-233-1325",
+   "website": "https://enidspca.org/",
+   "service_area": "Enid area",
+   "run_by": "nonprofit Enid SPCA (not tied to the ASPCA, runs on donations)",
+   "about": "The Enid SPCA runs SNIP, its Spay and Neuter Incentive Program, which gives low-cost surgery to pet owners who face money barriers to veterinary care. Cats cost $25 and dogs $35, paid when the appointment is scheduled. Microchipping and core vaccinations may be included. Demand is high, so applicants join a waiting list through an online request form. The shelter asks people to apply only if they have no other financial option, and says the program is not general or emergency medical care. Funding comes from Bissell Pet Foundation's Fix the Future and local fundraisers.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "microchipping (may be included)",
+    "core vaccinations (may be included)"
+   ],
+   "eligibility": "Pet owners facing financial barriers; apply only if no other financial options are available.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online Spay/Neuter Request application to join the waiting list; payment is due when scheduling.",
+   "hours": "Shelter: Tue-Wed by appointment, Thu-Fri 11am-5pm, Sat 11am-3pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of scheduling.",
+   "species": "dogs and cats",
+   "src": [
+    "https://enidspca.org/spay-and-neuter-assistance/",
+    "https://enidspca.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Enid SPCA Waggin' Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Enid",
+   "street": "1116 Overland Trail",
+   "zip": "73703",
+   "phone": "580-233-1325",
+   "website": "https://enidspca.org/community-pet-food-pantry/",
+   "service_area": "Enid area",
+   "run_by": "nonprofit Enid SPCA, run largely by volunteers",
+   "about": "The Enid SPCA community pet food pantry gives pet food to people who would otherwise have to choose between feeding themselves and feeding their animals, so families can keep their pets. It is run largely by volunteers and depends on donations from the community. The pantry can provide roughly two weeks of food per month; it is meant as a supplement during a hard time, not a full supply. Contact the shelter by phone or email for how to receive food.",
+   "services": [
+    "free pet food for households in need",
+    "about two weeks of food per month",
+    "keeping pets with their owners"
+   ],
+   "eligibility": "Households that cannot afford pet food; the site does not list income limits.",
+   "prices": [],
+   "booking": "Call 580-233-1325 or email info@enidspca.org.",
+   "hours": "Shelter: Tue-Wed by appointment, Thu-Fri 11am-5pm, Sat 11am-3pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://enidspca.org/community-pet-food-pantry/",
+    "https://enidspca.org/"
    ],
    "checked": "December 2026"
   }
