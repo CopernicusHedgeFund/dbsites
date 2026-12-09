@@ -13,7 +13,13 @@
   "Jeffersonville": "2026-12-09",
   "Terre Haute": "2026-12-09",
   "Greenwood": "2026-12-09",
-  "Kokomo": "2026-12-09"
+  "Kokomo": "2026-12-09",
+  "South Bend": "2026-12-09",
+  "Valparaiso": "2026-12-09",
+  "West Lafayette": "2026-12-09",
+  "Anderson": "2026-12-09",
+  "Columbia City": "2026-12-09",
+  "Crown Point": "2026-12-09"
  },
  "records": [
   {
@@ -491,6 +497,123 @@
    "species": "dogs and cats",
    "src": [
     "https://cityofjeff.net/animals/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Indiana Estelle Marcus Animal Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Munster",
+   "street": "421 45th Avenue",
+   "zip": "46321",
+   "phone": "219.922.3811 ext. 212",
+   "website": "https://www.humaneindiana.org/animal-clinic",
+   "service_area": "Northwest Indiana (Lake and Porter counties), including Crown Point and Valparaiso; Tier One vaccine prices for East Chicago, Gary, Hammond and Merrillville residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Estelle Marcus clinic at Humane Indiana's Munster campus offers discounted spay/neuter, vaccinations, wellness exams, heartworm testing and microchipping to qualifying pet owners and rescue groups, and treats minor injuries and illnesses. It was founded in 2011 and also serves owners of pit bulls and pit bull mixes. Spay/neuter is by appointment with an online booking system, and a vaccine clinic runs on select dates for already-altered pets, with a lower Tier One price for qualifying households.",
+   "services": [
+    "discounted spay/neuter for owned pets",
+    "open vaccine clinic on select days",
+    "wellness exams and heartworm testing",
+    "microchipping",
+    "care for minor injuries and illnesses",
+    "Community Medicine Days for qualifying owners"
+   ],
+   "eligibility": "Spay/neuter open to owned pets (pediatric patients at least 2 lbs; Dobermans need a BMBT record; senior and flat-faced breeds may need waivers). Vaccine clinic requires spayed/neutered pets. Tier One vaccine pricing: residents of East Chicago, Gary, Hammond or Merrillville; households on SNAP, WIC, Medicaid, SSD, unemployment, Section 8, TANF, LIHEAP, HIP or other proof of low income; active military or veterans; first responders; pit bull owners; Humane Indiana adopters.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic exam fee",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tier One rabies 1-year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tier One canine distemper/parvo 1-year",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tier One feline VRCP 1-year",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Tier Two rabies 1-year",
+     "price": "$37",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online (deposit $75 for cats, $150 for dogs); check-in 7:30 AM, dogs picked up 2 PM and cats 3 PM. Vaccine appointments are booked online on select dates posted on their Facebook page. Email clinic@humaneindiana.org or call 219.922.3811 ext. 212.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit or debit only; no checks, CareCredit or other vet financing.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humaneindiana.org/animal-clinic",
+    "https://www.humaneindiana.org/schedule",
+    "https://www.humaneindiana.org/vaccine-clinic",
+    "https://www.humaneindiana.org/about-our-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Indiana Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Munster",
+   "street": "421 45th Avenue",
+   "zip": "46321",
+   "phone": "219.922.3811",
+   "website": "https://www.humaneindiana.org/pet-food-pantry",
+   "service_area": "Northwest Indiana and the Chicagoland area",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Indiana's pet food pantry is a temporary source of pet food and supplies for owners going through hard times. It reports giving about 11,000 pounds of food in a typical year to owners in Northwest Indiana and the Chicagoland area and also feeds lost and stray pets at the East Chicago and Gary animal controls. People who need help are asked to email the organization, and the pantry runs on donated food.",
+   "services": [
+    "temporary pet food assistance for owners",
+    "pet supplies when available",
+    "food for stray pets at local animal controls"
+   ],
+   "eligibility": "Not stated beyond being a pet owner in need.",
+   "prices": [],
+   "booking": "Email info@humaneindiana.org to request pet food or supplies.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humaneindiana.org/pet-food-pantry"
    ],
    "checked": "December 2026"
   }
