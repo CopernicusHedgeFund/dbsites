@@ -25,7 +25,13 @@
   "Pembroke Pines": "2026-12-09",
   "Saint Augustine": "2026-12-09",
   "Cape Coral": "2026-12-09",
-  "Hollywood": "2026-12-09"
+  "Hollywood": "2026-12-09",
+  "Miami Beach": "2026-12-09",
+  "Ocala": "2026-12-09",
+  "Pensacola": "2026-12-09",
+  "Pine Ridge": "2026-12-09",
+  "Plantation": "2026-12-09",
+  "Wellington": "2026-12-09"
  },
  "records": [
   {
@@ -631,6 +637,176 @@
    "species": "dogs and cats",
    "src": [
     "https://humanebroward.com/?p=6494"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Peggy's Pantry (Peggy Adams Animal Rescue League)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "West Palm Beach",
+   "street": "3200 N Military Trail",
+   "zip": "33409",
+   "phone": "561-686-3663",
+   "website": "https://peggyadams.org/services/pet-resources/peggys-pantry/",
+   "service_area": "Palm Beach County, including Wellington",
+   "run_by": "nonprofit animal rescue league",
+   "about": "Peggy's Pantry is the pet food assistance program of Peggy Adams Animal Rescue League. It gives free pet food to Palm Beach County families facing financial hardship and points them to affordable veterinary resources, with the aim of keeping pets at home and out of shelters. The league says the pantry supplies more than 500,000 meals to pets each year. Pickups happen at the Grace Pavilion on the shelter campus and are by appointment only, so owners apply and then schedule a visit.",
+   "services": [
+    "free pet food for qualifying families",
+    "pet food pickup by appointment",
+    "referrals to affordable veterinary resources",
+    "donation drop-off for food and supplies"
+   ],
+   "eligibility": "Applicants must qualify for the program through the pantry application; the site says families must be experiencing financial hardship and live in Palm Beach County.",
+   "prices": [],
+   "booking": "Complete the pantry application, then contact the pantry to schedule a pickup appointment. Questions: safetynet@peggyadams.org.",
+   "hours": "Pickup Tue-Sat 10:00 am-6:00 pm, appointment required; donation drop-off Mon-Sat 8 am-5 pm, Sun 11 am-6 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://peggyadams.org/services/pet-resources/peggys-pantry/",
+    "https://www.peggyadams.org/wellnessclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Kibblez of Love",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "West Palm Beach",
+   "street": "15588 Tangelo Blvd",
+   "zip": "33412",
+   "phone": "(561) 271-5890",
+   "website": "https://www.kibblezoflove.org",
+   "service_area": "Palm Beach County",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Kibblez of Love is a Palm Beach County nonprofit founded in 2011 that runs a pet food bank for families in financial distress and helps those families with spay and neuter services. The group says it has kept 15,000 family pets at home and distributed over 1 million pounds of food in the county. It also rescues and rehomes dogs, and it will help find a new home for a pet if a family's need is more than the group can cover.",
+   "services": [
+    "pet food bank for families in financial distress",
+    "help with spay and neuter for those families",
+    "rehoming help when a family cannot keep a pet"
+   ],
+   "eligibility": "Families in financial distress; the site gives no further detail.",
+   "prices": [],
+   "booking": "Contact by phone at (561) 271-5890 or through the Pet Food Bank page on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kibblezoflove.org",
+    "https://discover.pbc.gov/publicsafety/animalcare/Pages/Pet_Food.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Palm Beach County Animal Care and Control Pet Food Bank Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "West Palm Beach",
+   "street": "7100 Belvedere Rd",
+   "zip": "33411",
+   "phone": "(561) 233-1200",
+   "website": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Pet_Food.aspx",
+   "service_area": "Palm Beach County",
+   "run_by": "county government animal care agency",
+   "about": "Palm Beach County Animal Care and Control lists a Pet Food Bank Program to help owners keep pets through money trouble. The county's own stock is limited and comes from public donations of unopened bags and cans of dog and cat food. The page also lists two partner food banks, Peggy's Pantry and Kibblez of Love. Residents who need food can contact any of the three. The county shelter is open daily, with hours listed on the same page.",
+   "services": [
+    "limited supply of dog and cat food for owners in need",
+    "list of partner pet food banks",
+    "donation drop-off for unopened food"
+   ],
+   "eligibility": "For the county's own food, all pets must be spayed or neutered to qualify.",
+   "prices": [],
+   "booking": "Call the main facility at (561) 233-1200 or contact one of the partner food banks listed.",
+   "hours": "Mon-Fri 11 a.m.-6 p.m.; Sat 10 a.m.-5 p.m.; Sun 11 a.m.-4 p.m.; closed on government holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://discover.pbc.gov/publicsafety/animalcare/Pages/Pet_Food.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Broward County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fort Lauderdale",
+   "street": "2070 Griffin Rd",
+   "zip": "33312",
+   "phone": "954-989-3977",
+   "website": "https://humanebroward.com/pet-food-pantry/",
+   "service_area": "Broward County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Broward County runs a monthly Pet Food Pantry for local families who find it hard to feed a pet. Food is handed out once a month while supplies last, at a portable building east of the main shelter building. The first distribution is scheduled for Sunday, December 13, 2026, from 8:00 a.m. to 10:00 a.m. Owners are asked to leave pets at home, and the society does not promise specific brands, special diets or prescription food.",
+   "services": [
+    "monthly pet food distribution",
+    "distribution while supplies last at the shelter campus"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk up on distribution day; check the page for upcoming dates.",
+   "hours": "First distribution Sunday, December 13, 2026, 8:00 a.m.-10:00 a.m.; then monthly",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanebroward.com/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Miami-Dade Animal Services Wellness on Wheels (WOW) Mobile at Miami Beach",
+   "kinds": [
+    "free_vet",
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Miami Beach",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach",
+   "service_area": "Miami Beach residents; parked behind the Flamingo Park basketball courts, 13 Street and Michigan Avenue",
+   "run_by": "county animal services department, with the City of Miami Beach",
+   "about": "Miami-Dade County Animal Services brings its Wellness on Wheels truck to South Miami Beach with free walk-in pet care for dogs and cats. The City of Miami Beach says the truck runs Monday to Wednesday from September 28 to December 23, 2026, behind the Flamingo Park basketball courts at 13 Street and Michigan Avenue, except on two holidays. The service is aimed at residents who find vet costs hard to meet. Services are listed below and cost nothing.",
+   "services": [
+    "rabies vaccines",
+    "microchipping",
+    "deworming",
+    "one-month supply of flea and tick prevention",
+    "DHPP vaccine for dogs",
+    "FVRCP vaccine for cats"
+   ],
+   "eligibility": "Described as free services for Miami Beach residents.",
+   "prices": [
+    {
+     "item": "all listed services",
+     "price": "$0",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in.",
+   "hours": "Mon-Wed 8:30 a.m.-4:30 p.m., closed 12-1 p.m.; Sept. 28-Dec. 23, 2026, except Oct. 12 and Nov. 11",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach"
    ],
    "checked": "December 2026"
   }
