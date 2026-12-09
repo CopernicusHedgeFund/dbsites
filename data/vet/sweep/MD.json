@@ -1,0 +1,168 @@
+{
+ "state": "MD",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "MD",
+   "name": "Maryland SPCA Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Baltimore",
+   "street": "3300 Falls Road",
+   "zip": "21211",
+   "phone": "410-889-7729",
+   "service_area": "Cats: Baltimore City and Baltimore County residents. Dogs: Baltimore City residents only",
+   "run_by": "nonprofit humane society",
+   "website": "https://mdspca.org/spay-neuter/",
+   "about": "The Maryland SPCA's public clinic at its Falls Road campus performs spay and neuter surgery packages for cats and dogs for residents of Baltimore City and, for cats, Baltimore County. Packages include surgery, rabies and distemper vaccines and a nail trim. Surgeries have also been provided free for people in listed Baltimore City zip codes who receive assistance or fall under set income limits, using state grant money, though the page says that grant funding was used up for the year. It also offers low-cost owner-requested euthanasia by appointment for pets at the end of life.",
+   "services": [
+    "spay/neuter package with rabies and distemper vaccines and nail trim",
+    "microchip",
+    "heartworm and FeLV/FIV testing",
+    "low-cost owner-requested euthanasia by appointment",
+    "pet cremation"
+   ],
+   "eligibility": "Pets 8 weeks to under 7 years old; some dog breeds ineligible; cats from Baltimore City and Baltimore County, dogs from Baltimore City only. Free surgeries (when grant funds exist): Baltimore City residents in listed zip codes who receive financial assistance (EBT, Social Security/VA disability, WIC, Medicaid, AFDC) or earn under $25,000 as an individual or $42,000 per household. Grant funding showed as depleted for the year.",
+   "prices": [
+    {
+     "item": "cat spay/neuter package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter package",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm SNAP test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra fee per retained testicle",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 410-889-SPAY (7729) and leave a message or email spay@mdspca.org. A $25 per pet deposit holds the appointment. Euthanasia: call 410-235-8826 ext. 2502 or email info@mdspca.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "$25 deposit per pet; remaining balance due at the appointment",
+   "species": "dogs and cats",
+   "src": [
+    "https://mdspca.org/spay-neuter/",
+    "https://mdspca.org/end-of-life-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland SPCA Paw Plus Free Mobile Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Baltimore",
+   "service_area": "Baltimore City neighborhoods",
+   "run_by": "nonprofit humane society",
+   "website": "https://mdspca.org/veterinary-assistance/",
+   "about": "An appointment-only mobile clinic run by the Maryland SPCA that visits set locations around Baltimore City and gives dogs and cats free wellness care regardless of the owner's finances. Services include vaccinations, flea and tick prevention, microchipping and basic treatments. Clinics run with a local neighborhood dog program. At the time of reading, the 2026 clinic season had ended and the page said to check back in February for the 2027 schedule.",
+   "services": [
+    "free vaccinations",
+    "flea and tick prevention",
+    "microchipping",
+    "basic treatments"
+   ],
+   "eligibility": "Page describes service as no cost to clients regardless of their financial situation; appointment required.",
+   "prices": [],
+   "booking": "Contact the Maryland SPCA directly through the page to schedule; 2027 schedule due February.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mdspca.org/veterinary-assistance/",
+    "https://www.mdspca.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland SPCA Kibble Connection Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Baltimore",
+   "street": "3300 Falls Road",
+   "zip": "21211",
+   "service_area": "Baltimore City and Baltimore County households; applications limited to Baltimore City residents",
+   "run_by": "nonprofit humane society",
+   "website": "https://mdspca.org/kibble-connection/",
+   "about": "A pet food pantry run by the Maryland SPCA that hands out donated dog and cat food and supplies by appointment to families in underserved parts of Baltimore City and County. Households can visit up to six times per calendar year, and the number of pets enrolled at acceptance fixes the household's enrollment. Food varies with inventory. Applications were open on a limited basis for Baltimore City residents needing cat and dog resources only.",
+   "services": [
+    "free dog and cat food",
+    "pet supplies"
+   ],
+   "eligibility": "Application required and approval not guaranteed; Baltimore City residents; cat and dog resources only; maximum six visits per year.",
+   "prices": [],
+   "booking": "Apply online on the Kibble Connection page; approved applicants get email instructions.",
+   "hours": "By appointment: first four Saturdays and the last Wednesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mdspca.org/kibble-connection/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland Department of Agriculture Spay and Neuter Grants Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Annapolis",
+   "street": "50 Harry S. Truman Parkway",
+   "zip": "21401",
+   "phone": "410-841-5700",
+   "service_area": "Maryland; free surgeries offered through funded local projects in 18 counties and Baltimore City",
+   "run_by": "state government (funded by fees on pet food companies)",
+   "website": "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+   "about": "A state grant program that pays local governments and nonprofit animal welfare groups to provide free spay and neuter surgery, and sometimes a free rabies vaccine, to pets of low-income Marylanders. It does not pay individuals. Owners check the state's list of active funded projects, then contact the listed organization to see if they qualify. Funding is limited and projects may cover only certain zip codes. Money comes from fees on pet food makers, not taxes. Separate grants cover feral cats.",
+   "services": [
+    "list of funded free spay/neuter projects for dogs and cats",
+    "list of free projects for feral cats"
+   ],
+   "eligibility": "Low-income pet owners; each funded project verifies eligibility. Not available directly from the state.",
+   "prices": [],
+   "booking": "Find a project on the state page and contact the organization listed (for example Baltimore Humane Society 410-833-8848, BARCS 410-396-4695, Maryland SPCA 410-889-7729).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+    "https://mda.maryland.gov/spay_neuter_program/Pages/default.aspx"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
