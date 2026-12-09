@@ -1,0 +1,298 @@
+{
+ "state": "AZ",
+ "state_done": true,
+ "cities": {},
+ "records": [
+  {
+   "state": "AZ",
+   "name": "AAWL Saturday Community Vet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Phoenix",
+   "street": "30 N 40th Pl",
+   "zip": "85034",
+   "phone": "(602) 358-7267",
+   "website": "https://aawl.org/cvc-services",
+   "service_area": "Phoenix metro",
+   "run_by": "nonprofit no-kill shelter (Arizona Animal Welfare League)",
+   "about": "The Arizona Animal Welfare League runs a preventive-care community clinic on Saturdays. Mornings are for low-cost vaccine appointments and afternoons are for wellness exams and quick technician services such as nail trims. It focuses on routine care and is not a full-service hospital; complex needs, advanced diagnostics and surgery are referred to other providers. Appointments are booked online or with help by phone or email.",
+   "services": [
+    "dog and cat vaccine packages",
+    "wellness exams",
+    "microchips",
+    "flea, tick and heartworm prevention",
+    "heartworm and FeLV/FIV testing",
+    "nail trims",
+    "anal gland expression"
+   ],
+   "eligibility": "No income requirement stated. Stray or community cats cannot be accommodated; aggressive pets are handled only if the veterinarian is willing.",
+   "prices": [
+    {
+     "item": "dog core package (rabies, DA2PP, bordetella, oral dewormer)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual dog vaccine (rabies, DA2PP, bordetella, lepto)",
+     "price": "$22 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat core package (rabies, FVRCP, FeLV, oral dewormer)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies or FVRCP",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "additional pet exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for vaccines, wellness exams or technician services, or ask the clinic team by phone or email. Vaccine appointments are in five-minute slots; arrive 10 minutes early.",
+   "hours": "Saturdays 8am-6pm (closed 12-1pm); vaccines 8am-12pm, wellness 1pm-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://aawl.org/cvc-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Altered Tails Barnhart Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Phoenix",
+   "street": "950 W Hatcher Rd",
+   "zip": "85021",
+   "phone": "602-943-7729",
+   "website": "https://www.alteredtails.org/",
+   "service_area": "Phoenix metro",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "Altered Tails is a nonprofit clinic in Phoenix that provides affordable spay and neuter surgery for dogs and cats, along with vaccines and microchips given on surgery day. It also books surgery for stray and outdoor community cats. A booking fee is required per pet and goes toward the final bill. Patients aged 8 years and older are not accepted, and bloodwork is required for ages 5 to 7.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "community cat TNR surgery",
+    "rabies and FVRCP vaccines on surgery day",
+    "microchips",
+    "pre-surgical bloodwork"
+   ],
+   "eligibility": "Dogs and cats under 8 years old; pre-surgical bloodwork required ages 5-7. No income requirement stated.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$105",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog neuter 3-30 lbs",
+     "price": "$157",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog neuter 31-50 lbs",
+     "price": "$167",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog neuter 51-80 lbs",
+     "price": "$202",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog spay 3-30 lbs",
+     "price": "$172",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog spay 31-50 lbs",
+     "price": "$200",
+     "as_shown": "2026"
+    },
+    {
+     "item": "dog spay 51-80 lbs",
+     "price": "$240",
+     "as_shown": "2026"
+    },
+    {
+     "item": "pre-surgical bloodwork",
+     "price": "$65",
+     "as_shown": "2026"
+    },
+    {
+     "item": "rabies vaccine (cat)",
+     "price": "$22",
+     "as_shown": "2026"
+    },
+    {
+     "item": "booking fee per pet",
+     "price": "$20",
+     "as_shown": "2026"
+    }
+   ],
+   "booking": "Online booking through the clinic website; $20 non-refundable booking fee per pet applied to the bill.",
+   "hours": "Tue-Fri 7:30am-4:30pm (phones answered 8am-4pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.alteredtails.org/",
+    "https://www.alteredtails.org/canine-services",
+    "https://www.alteredtails.org/feline-services",
+    "https://www.alteredtails.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Humane Society of Southern Arizona Clinic and Pet Pantry",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Tucson",
+   "street": "635 W Roger Rd",
+   "zip": "85705",
+   "phone": "(520) 327-6088",
+   "website": "https://hssaz.org/",
+   "service_area": "Tucson and Pima County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Southern Arizona runs a high-volume low-cost spay and neuter clinic, a monthly first-come vaccination clinic and a client-choice pet pantry at its main campus in Tucson. Spay/neuter appointments are Monday to Thursday with a $20 deposit. The pantry gives dog and cat food, litter and supplies when donations allow, once per household per month, and also supports caregivers of community cat colonies.",
+   "services": [
+    "low-cost spay and neuter",
+    "monthly vaccination clinic",
+    "microchipping",
+    "pet food pantry",
+    "community cat food support"
+   ],
+   "eligibility": "Pet pantry: low income, current participant in a state or federal assistance program, experiencing financial hardship, or community cat caregiver; adults 18+ with ID, one person per household, first-time visitors complete an application.",
+   "prices": [
+    {
+     "item": "spay/neuter deposit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: call (520) 881-0321 or request an appointment online; clinic closed Fridays, weekends and major holidays. Vaccine clinic: monthly, sign-up opens at 7am, first-come numbered check-in. Pantry: walk in on posted pantry dates, no appointment.",
+   "hours": "Spay/neuter clinic Mon-Thu; vaccine clinic monthly 8:30am-11am",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit/debit cards, CareCredit and Scratch Pay accepted at the vaccine clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hssaz.org/",
+    "https://hssaz.org/resources/pet-food-assistance/",
+    "https://hssaz.org/services/clinic/affordable-spay-neuter/",
+    "https://hssaz.org/services/clinic/shots-vaccinations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Home Fur Good Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Phoenix",
+   "street": "10220 N 32nd St",
+   "zip": "85028",
+   "phone": "602-971-1334",
+   "website": "https://www.homefurgood.org/clinic/",
+   "service_area": "Phoenix",
+   "run_by": "nonprofit rescue",
+   "about": "Home Fur Good, a rescue organization in Phoenix, holds a Sunday vaccine, microchip and dental clinic described as an affordable way to keep pets healthy, with all proceeds going to rescue animals. A licensed veterinarian performs the services and provides official vaccine documentation. Blood draws and vaccines happen during the Sunday vaccine clinic. Because of high demand, appointments are scheduled a few weeks after the online form is submitted.",
+   "services": [
+    "dog and cat vaccines",
+    "vaccine combos",
+    "heartworm and FeLV/FIV testing",
+    "microchip ID",
+    "dental clinic"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog or cat rabies (cash)",
+     "price": "$39.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper/parvo (cash)",
+     "price": "$39.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog combo: bordetella, distemper/parvo, rabies (cash)",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip ID (cash)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FELV/FIV test (cash)",
+     "price": "$32.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the clinic form on the website; an email confirms the date and time. Cancellations within 48 hours and no-shows incur a $25 rescheduling fee.",
+   "hours": "Sunday 11am-2:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard, American Express (credit card price slightly higher).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.homefurgood.org/clinic/"
+   ],
+   "checked": "December 2026"
+  }
+ ]
+}
