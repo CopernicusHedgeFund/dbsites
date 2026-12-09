@@ -31,7 +31,8 @@
   "Burke": "2026-12-09",
   "Glen Allen": "2026-12-09",
   "Henrico": "2026-12-09",
-  "Herndon": "2026-12-09"
+  "Herndon": "2026-12-09",
+  "Norfolk": "2026-12-09"
  },
  "records": [
   {
@@ -956,6 +957,40 @@
    "species": "dogs and cats",
    "src": [
     "https://lynchburghumane.org/services/spay-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Norfolk Animal Care Center Free Pet Food Pantry and Mobile Pantry",
+   "kinds": [
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Norfolk",
+   "street": "5585 Sabre Rd",
+   "zip": "23512",
+   "phone": "(757) 441-5505",
+   "website": "https://www.norfolk.gov/5041/Free-Pet-Food-Pantry",
+   "service_area": "Norfolk; mobile stops at Norfolk Public Library anchor branches",
+   "run_by": "City of Norfolk Animal Care Center with Friends of the Norfolk Animal Care Center (nonprofit)",
+   "about": "The Friends of the Norfolk Animal Care Center started a free pet pantry in 2011 at the city animal shelter. Food is available to community members seven days a week with no appointment or verification needed, to give temporary help to owners facing hardship. On the second Saturday of each month the shelter's Waggin' Wheels mobile unit takes free dog and cat food to a different Norfolk Public Library branch from noon to 2 p.m. or while supplies last; the December 12, 2026 stop is at the Park Place Multi-Services Center.",
+   "services": [
+    "free dog and cat food pantry at the shelter",
+    "monthly mobile pet pantry",
+    "pet supplies and resources at mobile stops"
+   ],
+   "eligibility": "No appointment or verification needed.",
+   "prices": [],
+   "booking": "Walk in to the shelter pantry; mobile stops are noon to 2pm on the second Saturday monthly, while supplies last.",
+   "hours": "Pantry available 7 days a week; shelter administrative hours Mon 10am-6pm (pantry guidance); mobile stops noon-2pm second Saturday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.norfolk.gov/5041/Free-Pet-Food-Pantry",
+    "https://norfolk.gov/6397",
+    "https://norfolk.gov/Calendar.aspx?EID=15267"
    ],
    "checked": "December 2026"
   }
