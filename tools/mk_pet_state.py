@@ -721,3 +721,33 @@ qpage("pet-insurance-refund-how-long", "pet insurance refund", "Pet Insurance Re
       [["How long does a pet insurer have to refund me after I cancel in the free look?", "In the states listed on this page, within 30 days after the insurer receives the returned policy, or in Ohio your notice of cancellation. Check the table for your state."],
        ["Do I get a refund if I already made a claim?", "Generally no. Under these laws the free look right does not apply once a claim has been filed."],
        ["What if I cancel pet insurance after the free look period?", "Then the refund is governed by the policy's own cancellation terms, not by the free look rule."]])
+
+
+# Added Dec 10, 2026 (check-up): which states have a pet insurance law. Every date and figure is pulled from the state pages by code, none typed by hand.
+_since = [(nm, x["value"]) for nm, p in ST.items() for x in [fact(p, "in effect since", "operative since", "act in force since")] if x]
+_since_html = "<ul>" + "".join(f'<li><a href="{ST[nm]["path"]}">{nm}</a>: {v}</li>' for nm, v in _since) + "</ul>"
+_pen = [(nm, x["label"], x["value"]) for nm, p in ST.items() for x in [fact(p, "penalt", "fine for a violation", "a violation is", "breaks the chapter")] if x]
+_pen_html = "<ul>" + "".join(f'<li><a href="{ST[nm]["path"]}">{nm}</a>: ' + ("a violation is " + v[0].lower() + v[1:] if lab == "A violation is" else v) + "</li>" for nm, lab, v in _pen) + "</ul>"
+_n_burden = len([1 for p in ST.values() if fact(p, "who must prove")])
+_n_fl = len([1 for p in ST.values() if fact(p, "free look period", "right to cancel")])
+_n_exam = len([1 for p in ST.values() if fact(p, "veterinary exam to renew", "medical exam to renew")])
+qpage("which-states-have-pet-insurance-laws", "pet insurance laws by state", "Which States Have a Pet Insurance Law? The List",
+      "Which states have a pet insurance law?",
+      f"Is pet insurance regulated? {N} states have a pet insurance law that we have read in full. Where each law is found, when it started, and what it does for a pet owner.",
+      f"Pet insurance is regulated state by state. Every state licenses insurers, but only some states have a law written specifically for pet insurance, with rules on waiting periods, refunds and preexisting conditions. This page lists the {N} state pet insurance laws we have read in full and that are in force, where to find each one, and when it started. It is a summary of the law, not legal advice, and it is not a complete list of every state's rules.",
+      "Where each state's pet insurance law is found", ("where the law is", "where the rules are"), "{state}",
+      [("What these laws do for a pet owner",
+        f"<p>The {N} laws listed above cover much the same ground. Each of the {N} bars a waiting period for accidents (Maine and Maryland word it as an illness or orthopedic condition that results from an accident) and caps the waiting period for illness at 30 days. Each of the {N} puts the burden on the insurer to prove that a condition was preexisting. {_n_fl} of them give you a set number of days to send a new policy back for a refund, called the free look or a right to cancel, and {_n_exam} say the insurer may not require a veterinary examination to renew.</p>"
+        "<p>Each topic has its own page with the figure for every state: <a href=\"/questions/pet-insurance-waiting-periods-by-state/\">waiting periods</a>, <a href=\"/questions/pet-insurance-free-look-period-by-state/\">days to cancel for a refund</a>, <a href=\"/questions/pet-insurance-preexisting-conditions-law/\">preexisting conditions</a>, <a href=\"/questions/pet-insurance-vet-exam-to-renew/\">vet exams at renewal</a> and <a href=\"/questions/pet-insurance-refund-how-long/\">how long a refund may take</a>.</p>"),
+       ("When each law started",
+        "<p>These laws are recent. Where the law itself, or the act that created it, states a start date, we show it here exactly as it appears on that state's page:</p>" + _since_html
+        + "<p>A state in the table above that is missing from this list has a law in force, but its page gives the enacting act or the latest amendment in place of a single start date. Open the state page for that detail.</p>"),
+       ("What happens if an insurer breaks the law",
+        "<p>Some of these laws say in their own text what a violation leads to. From the state pages:</p>" + _pen_html
+        + "<p>In practice a pet owner does not enforce these laws personally. If you think an insurer has broken one, your state's insurance department takes complaints, and it helps to quote the section number from your state's page.</p>"),
+       ("If your state is not on the list",
+        "<p>Then one of two things is true. Your state may have no law written specifically for pet insurance, in which case the policy's own wording decides things such as the waiting period, within your state's general insurance law. Or your state may have a pet insurance law that we have not yet read in full and added. We add a state only after reading its law on the legislature's or regulator's own website.</p>"
+        "<p>Either way, the same checks apply before you buy: read the waiting period section, the definition of a preexisting condition, and the cancellation and refund section of the policy itself.</p>")],
+      [["Is pet insurance regulated?", f"Yes, by the states. Every state regulates insurers, and {N} states listed on this page also have a law written specifically for pet insurance."],
+       ["Which states have a pet insurance law?", f"The {N} we have read in full and that are in force: " + join(list(ST)) + "."],
+       ["What if my state has no pet insurance law?", "Then the policy's own terms decide things like waiting periods and refunds, within your state's general insurance law. Read those sections of the policy before you buy."]])

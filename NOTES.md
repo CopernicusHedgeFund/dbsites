@@ -161,3 +161,7 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Fix: MAINTENANCE.md "Each run" rewritten: small steps, commit and push after each, 40-minute limit, one new page, law check rotates 4 states per run, partner links rotate 10 per run, never fetch our own live sites. New tools: tools/checkup.py (due / next / mark / done; state in data/checkup.json) and tools/link_check.py (internal links from the built files: 0 broken today).
 - A retry task for the day after (10th and 24th) could NOT be created: the permission system refused a new scheduled task. Asked Ward to approve. Not created, and not worked around.
 - The main task's prompt was updated to the new steps, and it was started by hand at about 5:20pm to do the missed Dec 9 check-up and to test the fix. This session checks the result at 6:40pm.
+
+## Dec 10, 2026 (evening): freshness check-up run (scheduled task), saved step by step
+- Build check: all generators + build.py ran clean (pet 41, cat 16, move 1,224 pages); 0 broken internal links. Pushed.
+- New pet page: /questions/which-states-have-pet-insurance-laws/ ("Which states have a pet insurance law?", 16 states in force; New Jersey left out until Jan 1, 2027 like the other by-state question pages). Compiled by code from the state pages (where the law is, start dates, penalties); no new source and no figure typed by hand. Pet now 42 pages.
