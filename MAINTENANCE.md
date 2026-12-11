@@ -27,6 +27,8 @@ Never fetch our own live sites (movingcompanylookup.com, petinsurancedatabase.co
 5. If time is left (under 40 minutes used): once a quarter (January, April, July, October), search for any newly enacted state pet insurance act, confirm it on the legislature's own site, and add a page with tools/mk_pet_state.py. Otherwise a second new page as in step 2.
 6. Finish: `python3 tools/checkup.py done "<N> pages added, <M> updated, <B> links fixed"`, add one dated line to NOTES.md and one to the central file (Claude Doc "Database Sites: Central File", https://claude.ai/artifact/PRepFNwjH5cSKJ8jYiNVZ1), commit, push.
 
+Reading outside web pages (known problem, Dec 10, 2026): in a scheduled run, each web page read waits for an approval, and nobody is there to give it. That is what stalled the Dec 9 run and made the Dec 10 run skip the law check and partner links. Ward was told once by email on Dec 10. Until he allows page reading for this task: try ONE page read at the start of step 3. If it does not come back within a minute, skip steps 3 and 4 without marking them, log one line in NOTES.md, and finish the run. Do NOT email him about this again, and do not build or use any other page reader to get around the approval (not the vet reader either).
+
 Before every commit: `git pull -q --rebase origin main` first (other jobs push to this repo all day), and never commit after a build that did not print all three "pages built" lines.
 
 If a step cannot be done safely (a source is down, a law is unclear, the build fails and the cause is not obvious), skip that step, leave the live sites as they are, log why in NOTES.md, and go on to the next step.
