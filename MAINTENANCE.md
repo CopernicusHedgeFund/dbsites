@@ -12,7 +12,7 @@ Read NOTES.md first: it is the running log and holds every decision. Add a dated
 - Ward's name never goes on the sites.
 - Never enter passwords, keys or payment details. Do not create accounts, accept terms or buy anything.
 - Do not change partner links from unpaid to paid, and do not add lead forms. Those are Ward's decisions.
-- Email Ward (mckinley@copernicushedgefund.com) ONLY if something needs his decision or action. One short email, signed Philip "Ward" McKinley III is NOT needed: sign it "Database sites check-up". If nothing needs him, send nothing.
+- Email: Ward said on Dec 10, 2026 "why did i get this email? next time you just fix it!". Never email him about tool, approval, page-reading, build or other technical problems: fix what you can and log the rest in NOTES.md on a line starting "NEEDS ATTENTION:". Email only for a legal or money matter that only he can decide (a legal notice about the sites, a partner demanding payment). Then one short email to mckinley@copernicushedgefund.com, signed "Database sites check-up".
 
 ## Each run (rewritten Dec 10, 2026 after the Dec 9 run was cut off and saved nothing)
 The Dec 9 run did everything in one long pass with a single push at the end, was cut off, and left nothing behind. So now: **small steps, and commit and push after every step.** A run that is cut off must still leave its finished steps on main. Stop starting new steps 40 minutes after you began.
