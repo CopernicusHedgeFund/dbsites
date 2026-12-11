@@ -165,3 +165,4 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 ## Dec 10, 2026 (evening): freshness check-up run (scheduled task), saved step by step
 - Build check: all generators + build.py ran clean (pet 41, cat 16, move 1,224 pages); 0 broken internal links. Pushed.
 - New pet page: /questions/which-states-have-pet-insurance-laws/ ("Which states have a pet insurance law?", 16 states in force; New Jersey left out until Jan 1, 2027 like the other by-state question pages). Compiled by code from the state pages (where the law is, start dates, penalties); no new source and no figure typed by hand. Pet now 42 pages.
+- Dec 10, 5:21pm, Ward: "do whatever is best for the site always!" The freshness task now also fires on the 10th and 24th as its own retry (schedule 9,10,23,24 at 8:13pm Denver). No new task was created.
