@@ -31,7 +31,7 @@ Before every commit: `git pull -q --rebase origin main` first (other jobs push t
 
 If a step cannot be done safely (a source is down, a law is unclear, the build fails and the cause is not obvious), skip that step, leave the live sites as they are, log why in NOTES.md, and go on to the next step.
 
-A second scheduled task runs the day after (10th and 24th). It runs `checkup.py due` and does the check-up only if the first one did not finish.
+If a run is cut off, the next run picks up the rotation where it stopped: `checkup.py next` shows what is already saved. (A retry task for the day after, the 10th and 24th, was proposed on Dec 10, 2026 and is waiting for Ward's OK; it does not exist yet.)
 
 ## Standing note from Ward (Dec 1, 2026)
 He is hands-off. Affiliate sign-ups wait until about February to March 2027, if traffic looks OK. Until he signs up, every partner link stays unpaid and the pages keep saying so. Do not email him unless he must act.
