@@ -751,6 +751,88 @@
     "https://www.gpspca.org/tnr-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Lawrence Humane Society Pet Resource Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lawrence",
+   "street": "1805 E 19th St",
+   "zip": "66046",
+   "phone": "(785) 371-0473",
+   "website": "https://lawrencehumane.org/publicservices",
+   "service_area": "Lawrence and Douglas County; the page does not limit spay/neuter, microchips or vaccine clinics to residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Lawrence Humane Society's Pet Resource Center, on the east side of the shelter building, sells low-cost services to the public: spay and neuter surgery for dogs and cats, walk-in microchipping every day, and monthly low-cost vaccine and microchip clinics held at the shelter or at other locations. Surgery needs one visit, uses dissolvable stitches and the pet goes home the same day. The shelter also helps with community cats through trap-neuter-vaccinate-return and rents traps. Owners who cannot pay for care are pointed to its separate Crisis Pet Retention program.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "walk-in microchipping",
+    "monthly low-cost vaccine and microchip clinics",
+    "trap-neuter-vaccinate-return for community cats",
+    "trap rentals",
+    "ID tags",
+    "Crisis Pet Retention referral"
+   ],
+   "eligibility": "Spay/neuter is for dogs and cats only (rabbits no longer accepted), pets at least 8 weeks old and at least 2 pounds. No income test is stated.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the Pet Resource Center or email for spay/neuter and clinic dates; join the vaccine clinic waitlist form to be contacted about the next monthly clinic; microchips are walk-in, no appointment. Pets must arrive fasted after midnight, cats in a carrier, dogs on a leash.",
+   "hours": "Pet Resource Center daily 9:00 a.m. to 6:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lawrencehumane.org/publicservices",
+    "https://lawrencehumane.org/services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Lawrence Humane Society Crisis Pet Retention Program",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "free_vet"
+   ],
+   "city": "Lawrence",
+   "street": "1805 E 19th St",
+   "zip": "66046",
+   "phone": "785-592-0531",
+   "website": "https://lawrencehumane.org/crisispetretention/",
+   "service_area": "Douglas County, Kansas residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Crisis Pet Retention program of the Lawrence Humane Society gives short-term help to Douglas County owners facing financial hardship, housing trouble or job loss so families can keep their pets. Help can include pet deposits and pet rent, food, crates, collars and flea and tick prevention, assistance reaching emergency or routine veterinary care, spay/neuter and vaccines, behavior consults and temporary boarding. Aid is funded by donations and grants, covers part of a vet bill rather than all of it, and depends on available money. It is not an emergency service.",
+   "services": [
+    "help paying part of veterinary bills",
+    "pet food and basic supplies",
+    "pet deposits and pet rent assistance",
+    "spay/neuter and vaccination help",
+    "crisis pet boarding",
+    "behavior support"
+   ],
+   "eligibility": "Must live in Douglas County, Kansas, be the pet's owner, guardian or primary caregiver, be facing hardship or barriers to needed pet care, show need, give the information requested, and intend to keep or reunite with the pet. Each request is reviewed individually; extra documents may be asked for.",
+   "prices": [],
+   "booking": "Apply with the program's online application; email the Crisis Pet Retention team. As of December 12, 2026 the page says the program is temporarily closed to new enrollments and applications sent now will be reviewed in early January 2027; it points to Pets.FindHelp.com for immediate help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans, limited financial assistance or a mix of both may be offered; owners are expected to pay part of the cost.",
+   "species": "dogs and cats and other pets",
+   "src": [
+    "https://lawrencehumane.org/crisispetretention/",
+    "https://lawrencehumane.org/publicservices"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -837,6 +919,49 @@
      "Pet Resource Center of Kansas City",
      "https://petresourcecenterkc.org/",
      "no prices or services published"
+    ],
+    [
+     "Great Plains SPCA Low Cost Public Spay/Neuter",
+     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+     "already have"
+    ]
+   ]
+  },
+  "Lawrence": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lawrence Humane Society Pet Resource Center",
+     "https://lawrencehumane.org/publicservices",
+     "recorded"
+    ],
+    [
+     "Lawrence Humane Society Crisis Pet Retention Program",
+     "https://lawrencehumane.org/crisispetretention/",
+     "recorded"
+    ],
+    [
+     "Gentle Care Animal Hospital Lawrence",
+     "https://gcahlawrence.com/",
+     "not low-cost"
+    ],
+    [
+     "Have A Heart TNR",
+     "https://form.jotform.com/253123776198162",
+     "no prices or services published"
+    ],
+    [
+     "Riley County Humane Society",
+     "https://rchsks.org/",
+     "no prices or services published"
+    ],
+    [
+     "Kansas State University Veterinary Health Center",
+     "https://www.vet.k-state.edu/",
+     "page would not load"
     ],
     [
      "Great Plains SPCA Low Cost Public Spay/Neuter",
