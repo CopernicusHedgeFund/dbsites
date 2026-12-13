@@ -5991,6 +5991,76 @@
    "open_24h_confirmed": false,
    "payment": "",
    "eligibility": ""
+  },
+  {
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "name": "Kinder4Rescue Low Cost Surgical Center",
+   "kinds": [
+    "low_cost_vet",
+    "dental"
+   ],
+   "city": "North Hollywood",
+   "street": "5308 Vineland Ave.",
+   "zip": "91601",
+   "phone": "(818) 505-0006",
+   "website": "https://www.kinder4rescue.org/",
+   "service_area": "Los Angeles area; open to all, no income proof or 501(c)(3) status required",
+   "run_by": "low-cost veterinary surgical center",
+   "about": "Kinder4Rescue runs a very low cost veterinary surgical center in North Hollywood that serves everyone, with no proof of income and no rescue status required. It takes emergency walk-ins on Monday, Wednesday and Friday mornings, books scheduled surgeries on Tuesday and Thursday, and offers non-anesthetic dental cleanings on the first and third Saturdays of the month. It does orthopedic, emergency and tumor surgeries, and does spay or neuter only together with other procedures. Payment plans run through ScratchPay, CareCredit and AllPet.",
+   "services": [
+    "emergency walk-in surgery",
+    "orthopedic surgery",
+    "low-cost dentals",
+    "blood work and x-rays",
+    "mass and tumor removal"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "full panel blood work, dog or cat",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "x-rays",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anesthetic dental cleaning, dogs and cats under 30 lbs",
+     "price": "$499",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anesthetic dental cleaning, dogs over 30 lbs",
+     "price": "$599",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anesthetic dental cleaning, cats with stomatitis",
+     "price": "$599",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-anesthetic dental cleaning",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra tooth extraction after the first 10",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Emergency walk-ins Mon, Wed and Fri from 7:30am (arrive early); Tue and Thu by appointment; call (818) 505-0006.",
+   "hours": "Mon-Sat as scheduled; closed Sunday",
+   "payment": "Payment plans through ScratchPay, CareCredit and AllPet.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kinder4rescue.org/"
+   ]
   }
  ],
  "cities2": {
@@ -7688,6 +7758,87 @@
      "Lange Foundation",
      "https://langefoundation.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "La Crescenta-Montrose": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pasadena Humane",
+     "https://pasadenahumane.org/services/affordable-vaccine-clinic",
+     "updated"
+    ],
+    [
+     "Burbank Animal Shelter",
+     "https://burbankca.gov/web/parks-recreation/resources-for-pet-owners",
+     "already have"
+    ],
+    [
+     "City of Glendale Animal Services",
+     "https://www.glendaleca.gov/residents/animal-services-wildlife-safety",
+     "page would not load"
+    ],
+    [
+     "Kinder4Rescue",
+     "https://www.kinder4rescue.org/",
+     "recorded"
+    ],
+    [
+     "Actors and Others for Animals",
+     "https://www.actorsandothers.org/",
+     "no prices or services published"
+    ],
+    [
+     "Street Dog Coalition",
+     "https://www.streetdogcoalition.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Laguna Niguel": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mission Viejo Animal Services Center",
+     "https://www.missionviejo.gov/department/animal-services",
+     "updated"
+    ],
+    [
+     "OC Animal Allies",
+     "https://www.ocanimalallies.org/",
+     "already have"
+    ],
+    [
+     "H.E.A.R.T. Healthcare and Emergency Animal Rescue Team",
+     "https://www.heart4pets.org/",
+     "already have"
+    ],
+    [
+     "OC Animal Care",
+     "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
+     "already have"
+    ],
+    [
+     "VCA Laguna Niguel Animal Hospital",
+     "https://vcahospitals.com/laguna-niguel/hospital",
+     "not low-cost"
+    ],
+    [
+     "The Pet Rescue Center",
+     "https://www.petrescuecenter.org/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Laguna Niguel",
+     "https://www.banfield.com/veterinarians/ca/laguna-niguel/rnn",
+     "page would not load"
     ]
    ]
   }
