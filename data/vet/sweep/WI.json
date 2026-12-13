@@ -723,6 +723,179 @@
     "https://madacc.org/vaccine-drop-in-clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Paws & Co Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Green Bay",
+   "street": "1281 Brosig St, Suite B",
+   "zip": "54311",
+   "phone": "(920) 471-0643",
+   "website": "https://pawsandcoclinic.com/",
+   "service_area": "Green Bay, Bellevue, Allouez, Ashwaubenon, De Pere and surrounding communities",
+   "run_by": "independently owned private clinic that describes itself as affordable",
+   "about": "Paws & Co is an independently and locally owned clinic in Green Bay that bills itself as affordable wellness care for dogs and cats. It uses a focused clinic model to keep prices lower and publishes a full price list. It offers wellness exams, vaccines, lab work, parasite prevention, microchipping, dental cleanings with full-mouth X-rays, spays and neuters and some routine medical care. It is not an emergency hospital and sends emergencies to VEG Green Bay. Routine wellness visits book online; sick-pet, surgery and technician visits are booked by phone. No walk-ins.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "microchipping with registration",
+    "dog and cat dental cleaning",
+    "spay and neuter for dogs and cats",
+    "heartworm and tick-borne disease screening",
+    "fecal testing and wellness bloodwork",
+    "parasite prevention",
+    "routine medical care for skin, ear and allergy problems"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat neuter, under 9 lb",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, 9+ lb",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, under 9 lb",
+     "price": "$299",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, 9+ lb",
+     "price": "$315",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, under 65 lb",
+     "price": "$355",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 65-99 lb",
+     "price": "$385",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, under 50 lb",
+     "price": "$399",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 50-64 lb",
+     "price": "$425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 65-79 lb",
+     "price": "$460",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 80-99 lb",
+     "price": "$540",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper, adenovirus, parainfluenza and parvovirus vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$41.67",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental cleaning, under 65 lb",
+     "price": "$299",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental cleaning, 65-99 lb",
+     "price": "$349",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat dental cleaning",
+     "price": "$299",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Level I exam",
+     "price": "$53",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Level II exam",
+     "price": "$63",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent / same-day exam",
+     "price": "$83",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease screening test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness visits can be booked online; call for surgery, sick-pet and technician appointments. No walk-ins and no appointments by text. $40 deposit for appointments and $100 deposit before surgery can be booked; surgeries are paid at or before drop-off. Pre-operative exam required if not seen within six months; bloodwork required for pets over 6 years old. Site says prices will increase in January 2027.",
+   "hours": "Mon 8:00am-5:00pm; Tue and Wed 8:00am-5:30pm; Thu 8:00am-4:30pm; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash preferred; also accepts major credit cards and CareCredit. A $3.79 regulatory fee applies per pet.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawsandcoclinic.com/",
+    "https://pawsandcoclinic.com/services",
+    "https://pawsandcoclinic.com/pricing",
+    "https://pawsandcoclinic.com/spay-neuter",
+    "https://pawsandcoclinic.com/new-patients",
+    "https://pawsandcoclinic.com/contact",
+    "https://pawsandcoclinic.com/dental"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
