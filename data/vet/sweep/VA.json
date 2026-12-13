@@ -2593,6 +2593,170 @@
     "https://www.loudoun.gov/3906/Low-Cost-Resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Augusta Regional SPCA Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Staunton",
+   "street": "33 Archery Lane",
+   "zip": "24401",
+   "phone": "(540) 885-7838",
+   "website": "https://arspca.org/spayneuter-clinic/",
+   "service_area": "Augusta County, Staunton, Waynesboro and surrounding Virginia communities, including Verona",
+   "run_by": "nonprofit SPCA",
+   "about": "Spay and neuter clinic run by the Augusta Regional SPCA in a building across the parking lot from the shelter. It advertises affordable surgery for cats and dogs at flat prices, with vaccines, testing, a microchip and other low-cost add-ons offered on surgery day only. Demand is high and appointments can book out several weeks, so owners start with an online surgery request form and staff then call to offer a date. A separate Moffett grant funds a lower-rate spay/neuter option.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter by weight",
+    "rabies, FVRCP, FeLV, DAPP, leptospirosis, Lyme and bordetella vaccines at surgery",
+    "heartworm/FeLV/FIV combo and 4DX tests",
+    "microchip",
+    "umbilical hernia repair",
+    "flea and parasite treatments"
+   ],
+   "eligibility": "Cats and dogs 8 weeks and older weighing at least 2 pounds. Pets over 4 months without proof of rabies vaccination get a rabies vaccine at surgery. Vaccines and other low-cost services are available only with a scheduled surgery. Dogs aged 8-10 need a Big 4/IVC panel ($30); dogs 11 and older need full bloodwork within 30 days of surgery.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter under 50 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 50-100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 101-150 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 151-200+ lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm/FeLV/FIV combo test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment on arrival if fleas present",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online surgery request form; staff call to offer a date and you have 24 hours to confirm. Or call (540) 885-7838 or email spayneuter@arspca.org, Monday-Friday 9 AM-2 PM. Drop-off 7:30 AM for cats, 8:00 AM for dogs.",
+   "hours": "Clinic phone Mon-Fri 9 AM-2 PM; shelter Mon-Thu 10 AM-6 PM, Fri-Sat 10 AM-4 PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Mastercard, Visa and Discover; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://arspca.org/spayneuter-clinic/",
+    "https://arspca.org/moffett-spay-neuter-grant/",
+    "https://arspca.org/about-us/our-services/",
+    "https://arspca.org/contact-us-2/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fairfax County Animal Shelter Pet Resource Center Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lorton",
+   "street": "8875 Lorton Road",
+   "zip": "22079",
+   "phone": "703-324-0299",
+   "website": "https://www.fairfaxcounty.gov/animalservices/node/189",
+   "service_area": "Fairfax County residents, including Vienna",
+   "run_by": "county government animal services",
+   "about": "The Pet Resource Center of the Fairfax County Animal Shelter runs a pet pantry for county residents who are going through hardship. It offers canned and dry pet food and supplies such as leashes and collars. Residents ask for items by filling in an online Pet Pantry Request form on the county page. The center also publishes vaccine and microchip clinic dates, a spay/neuter voucher program and lists of low-cost resources.",
+   "services": [
+    "canned and dry pet food",
+    "leashes, collars and other supplies"
+   ],
+   "eligibility": "Fairfax County residents experiencing hardship.",
+   "prices": [],
+   "booking": "Fill out the Pet Pantry Request form on the county's Pet Resource Center page (use a regular, not private, browser window).",
+   "hours": "Shelter campus open Tue-Wed 12-5 p.m., Thu-Fri 12-7 p.m., Sat-Sun 11 a.m.-5 p.m., closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fairfaxcounty.gov/animalservices/node/189",
+    "https://www.fairfaxcounty.gov/animalservices/petresources/financial",
+    "https://www.fairfaxcounty.gov/familyservices/community-corner/support-dfs-pet-supply-drive"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3543,6 +3707,72 @@
     [
      "Animal Medical Center of Cascades",
      "https://www.acmcascades.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Verona": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Augusta Regional SPCA Spay/Neuter Clinic",
+     "https://arspca.org/",
+     "recorded"
+    ],
+    [
+     "Anicira",
+     "https://anicira.org/",
+     "already have"
+    ],
+    [
+     "Spay Today",
+     "http://www.spay-today.org",
+     "no prices or services published"
+    ],
+    [
+     "Shenandoah Valley Animal Services Center",
+     "https://svasc.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Vienna": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Fairfax County Animal Shelter Pet Resource Center Pet Pantry",
+     "https://www.fairfaxcounty.gov/animalservices/node/189",
+     "recorded"
+    ],
+    [
+     "Fairfax County Animal Services Vaccine and Microchip Clinics",
+     "https://www.fairfaxcounty.gov/animalservices/petresources",
+     "already have"
+    ],
+    [
+     "Fairfax County Spay/Neuter Voucher Program",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/spayneuter",
+     "already have"
+    ],
+    [
+     "VEG Falls Church 24-Hour Emergency Vet",
+     "https://www.veg.com/locations/virginia/falls-church",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Arlington Pet Pantry",
+     "https://www.awla.org/services/for-you/pet-support-pantry/",
+     "already have"
+    ],
+    [
+     "VIP Petcare",
+     "https://www.vippetcare.com/",
      "page would not load"
     ]
    ]
