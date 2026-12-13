@@ -1146,27 +1146,28 @@
    "name": "League for Animal Welfare Sis & Dick Miller Wellness Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Batavia",
    "street": "4193 Taylor Road",
    "zip": "45103",
    "phone": "513-735-2299",
-   "website": "https://www.lfaw.org/clinic/coming-soon/",
-   "service_area": "Clermont County, Ohio (vaccine clinics open to all counties)",
+   "website": "https://www.lfaw.org/clinic/",
+   "service_area": "Clermont County, Ohio (Friday vaccine clinic open to residents of any county)",
    "run_by": "nonprofit animal welfare organization (League for Animal Welfare)",
-   "about": "The League for Animal Welfare's wellness clinic in Batavia offers affordable spay and neuter for cats and dogs, low-cost walk-in vaccine clinics on Fridays, and a public wellness clinic for sick, injured and senior pets. It says it serves more than 5,000 local families a year and cannot handle emergencies. Spay/neuter and public wellness visits are limited to Clermont County residents, and trap-neuter-return for free-roaming cats is free for area residents. Prices are published and income-qualified residents may get a reduced exam fee.",
+   "about": "The League for Animal Welfare runs a wellness clinic at its Batavia campus with affordable spay and neuter for dogs and cats, a Friday walk-in vaccine clinic, and a public wellness clinic for sick, injured and senior pets. It reports serving more than 5,000 local families a year and says it cannot take emergency care. Spay/neuter, trap-neuter-return and public wellness visits are for Clermont County residents; the vaccine clinic is not limited by county. Free-roaming cat TNR is free for area residents thanks to foundation funding, and the clinic says some residents may qualify for reduced prices.",
    "services": [
     "dog and cat spay and neuter",
-    "walk-in vaccine clinic",
-    "microchipping",
-    "basic bloodwork and X-rays",
-    "public wellness exams for sick, injured and senior pets",
-    "free TNR for community cats"
+    "vaccine clinic with no vet exam fee",
+    "free trap-neuter-return for community cats",
+    "microchips",
+    "flea and heartworm preventatives",
+    "public animal wellness exams for sick, injured and senior pets",
+    "basic bloodwork and x-rays"
    ],
-   "eligibility": "Spay/neuter, TNR and public wellness visits: Clermont County residents only. Friday vaccine clinic is not limited by county.",
+   "eligibility": "Spay/neuter, TNR and public wellness visits are for Clermont County residents only; vaccine clinic is not limited by county. Pets in the public wellness clinic include sick, injured and senior pets and League adoptees; income-qualifying Clermont County residents get a lower exam price. Emergency care is not available.",
    "prices": [
     {
      "item": "dog spay/neuter",
@@ -1179,13 +1180,8 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "most vaccines",
+     "item": "most vaccines (no exam fee at Friday clinic; free DaPP and FVRCP while supplies last)",
      "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip",
-     "price": "$20",
      "as_shown": "December 2026"
     },
     {
@@ -1199,12 +1195,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "pet exam, public wellness clinic",
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet exam, public animal wellness clinic",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "pet exam, income-qualified Clermont County residents",
+     "item": "pet exam for income-qualifying Clermont County residents",
      "price": "$20",
      "as_shown": "December 2026"
     },
@@ -1214,20 +1215,22 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "X-rays",
+     "item": "x-rays",
      "price": "$50",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call 513-735-2299 for spay/neuter, TNR and wellness appointments; Friday vaccine clinic is walk-in.",
-   "hours": "Spay/neuter Mon-Thu by appointment; vaccine clinic Fri 10am-1pm (inside by 12:40pm); public wellness Mon and Wed 9am-5pm",
+   "booking": "Call 513-735-2299 for spay/neuter, TNR and public wellness appointments (wellness visits Monday and Wednesday 9am-5pm). Vaccine clinic is walk-in on Fridays; be inside by 12:40pm.",
+   "hours": "Vaccine clinic Fri 10am-1pm; spay/neuter by appointment Mon-Thu",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.lfaw.org/clinic/coming-soon/",
     "https://www.lfaw.org/clinic/prices/",
-    "https://www.lfaw.org/clinic/tnr/"
+    "https://www.lfaw.org/clinic/tnr/",
+    "https://www.lfaw.org/clinic/",
+    "https://clermonthealthohio.gov/services/community_health/zoonotic_diseases/rabies_prevention.php"
    ],
    "checked": "December 2026"
   },
@@ -3362,6 +3365,65 @@
     "https://platinum-pear-fl4y.squarespace.com/about-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Beechmont Pet Hospital Monthly Vaccine Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Cincinnati",
+   "street": "6400 Salem Rd.",
+   "zip": "45230",
+   "phone": "(513) 232-4550",
+   "website": "https://www.beechmontpethospital.com/vaccine-clinic",
+   "service_area": "Cincinnati east side and Clermont County area",
+   "run_by": "private animal hospital",
+   "about": "Beechmont Pet Hospital, a full-service hospital that describes its aim as quality care at affordable prices, holds a first-come, first-served vaccination clinic once a month. Only booster vaccines are given, plus fecal parasite checks if owners bring a sample. No office visit fee is charged, only the vaccine fees. It is meant for healthy pets that a veterinarian has examined within the past year, and is not a replacement for regular care. Pets must be leashed or in a carrier, and pets that bit someone in the past 10 days cannot get rabies vaccine until quarantine is served.",
+   "services": [
+    "booster vaccinations without an office visit fee",
+    "fecal parasite checks",
+    "medical emergencies seen during clinic hours"
+   ],
+   "eligibility": "Healthy pets examined by a veterinarian within the past year and only needing a booster; seriously ill pets are not vaccinated.",
+   "prices": [],
+   "booking": "No appointment; take a number, first come first served.",
+   "hours": "Second Thursday of each month 2:00pm-6:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.beechmontpethospital.com/vaccine-clinic",
+    "https://www.beechmontpethospital.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Piper's Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bethel",
+   "website": "https://tatetownship.org/2025/08/26/pop-up-pet-pantry-sept-13th-10-1130-am/",
+   "service_area": "Clermont County, Ohio",
+   "run_by": "nonprofit",
+   "about": "Piper's Pantry is a nonprofit that provides pet food to Clermont County families who are struggling to feed their pets. Its stated goal is to keep pets in loving homes and out of already overwhelmed shelters and rescues. A Tate Township notice listed a pop-up pet pantry event in Bethel on September 13, 2025 from 10 to 11:30 AM. The township page points to the group's Facebook page for current information; no schedule, eligibility rules or address were published on the page read, so check before visiting.",
+   "services": [
+    "free pet food for Clermont County families in need",
+    "pop-up pet pantry events"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Pop-up events; see the group's Facebook page for dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://tatetownship.org/2025/08/26/pop-up-pet-pantry-sept-13th-10-1130-am/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4632,6 +4694,107 @@
      "Fairfield County Dog Adoption Center",
      "https://www.co.fairfield.oh.us/dog/FC-Meet-Us.html",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Worthington": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Columbus Humane Essential Care Center",
+     "https://columbushumane.org/checcvet",
+     "already have"
+    ],
+    [
+     "Columbus Humane Pet Food Pantry / Help My Pet",
+     "https://columbushumane.org/petfood",
+     "already have"
+    ],
+    [
+     "Franklin County Dog Shelter Community Pet Pantry",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry",
+     "already have"
+    ],
+    [
+     "Shelter Outreach Services of Ohio",
+     "https://sosohio.org/",
+     "closed"
+    ],
+    [
+     "MedVet Columbus",
+     "https://medvet.com/location/columbus/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Dublin",
+     "https://www.veg.com/locations/ohio/dublin",
+     "already have"
+    ],
+    [
+     "Livewell Animal Urgent Care of Worthington",
+     "https://www.livewellanimal.com/our-locations/columbus-oh/worthington/",
+     "not low-cost"
+    ],
+    [
+     "Franklin County Dog Shelter microchipping resources",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Microchipping-Other-Resources",
+     "already have"
+    ]
+   ]
+  },
+  "Batavia": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "League for Animal Welfare Sis & Dick Miller Wellness Clinic",
+     "https://www.lfaw.org/clinic/",
+     "updated"
+    ],
+    [
+     "Clermont County Animal Shelter",
+     "https://clermontcountyohio.gov/animal-shelter",
+     "no prices or services published"
+    ],
+    [
+     "Piper's Pantry",
+     "https://tatetownship.org/2025/08/26/pop-up-pet-pantry-sept-13th-10-1130-am/",
+     "recorded"
+    ],
+    [
+     "Beechmont Pet Hospital",
+     "https://www.beechmontpethospital.com/vaccine-clinic",
+     "recorded"
+    ],
+    [
+     "Owensville Animal Hospital",
+     "https://owensvilleanimalhospital.com/",
+     "no prices or services published"
+    ],
+    [
+     "Jaax Veterinary Hospital",
+     "https://www.jaaxvet.com/",
+     "not low-cost"
+    ],
+    [
+     "UCAN United Coalition for Animals",
+     "https://ucancincinnati.org/about-us/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Cincinnati",
+     "https://www.veg.com/locations/ohio/cincinnati",
+     "already have"
+    ],
+    [
+     "MedVet Cincinnati",
+     "https://medvet.com/location/cincinnati/",
+     "already have"
     ]
    ]
   }
