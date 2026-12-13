@@ -1718,6 +1718,69 @@
     "https://lifelineanimal.org/pet-care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "VEG ER for Pets Alpharetta",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Alpharetta",
+   "street": "2725 Old Milton Parkway",
+   "zip": "30009",
+   "phone": "(404) 924-7378",
+   "website": "https://www.veg.com/lp/alpharetta",
+   "service_area": "Alpharetta and surrounding Fulton County",
+   "run_by": "Veterinary Emergency Group",
+   "about": "VEG ER for Pets in Alpharetta is an emergency and urgent-care animal hospital on Old Milton Parkway that states it is open 24 hours a day, seven days a week. It serves pets in and around Fulton County, including dogs, cats, birds and exotic animals, and handles problems from vomiting to complex surgery. Owners can phone and speak with a veterinarian right away. Prices are not published on the page, so owners should ask about costs when they call.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "emergency surgery",
+    "avian and exotic emergency care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or walk in; speak with a veterinarian on the phone.",
+   "hours": "Open 24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds and exotics",
+   "src": [
+    "https://www.veg.com/lp/alpharetta"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "VEG ER for Pets Marietta",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Marietta",
+   "street": "1290 Johnson Ferry Road",
+   "zip": "30068",
+   "phone": "(678) 398-4350",
+   "website": "https://www.veg.com/lp/marietta-ga",
+   "service_area": "Marietta, Kennesaw and Cobb County",
+   "run_by": "Veterinary Emergency Group",
+   "about": "VEG ER for Pets in Marietta is an emergency and urgent-care animal hospital on Johnson Ferry Road in east Cobb County. It states it is open 24/7, including holidays, and serves Cobb County pets such as dogs, cats, birds and reptiles. It takes walk-ins day or night, with no appointments needed or taken, and offers round-the-clock monitoring for hospitalized pets. Prices are not published on the page, so owners should ask about costs when they call.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "hospitalization and round-the-clock monitoring"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call day or night; no appointments are needed or taken.",
+   "hours": "Open 24/7, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, reptiles and other pets",
+   "src": [
+    "https://www.veg.com/lp/marietta-ga"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1783,6 +1846,92 @@
     [
      "Furkids",
      "https://furkids.org/community-cats",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Alpharetta": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Good Mews Animal Foundation",
+     "https://www.goodmews.org/",
+     "recorded"
+    ],
+    [
+     "LifeLine Animal Project",
+     "https://lifelineanimal.org/",
+     "recorded"
+    ],
+    [
+     "VEG ER for Pets Alpharetta",
+     "https://www.veg.com/lp/alpharetta",
+     "recorded"
+    ],
+    [
+     "VCA Roswell Animal Hospital",
+     "https://vcahospitals.com/roswell",
+     "recorded"
+    ],
+    [
+     "Fulton County Animal Services Rabies Clinic",
+     "https://fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Animal-Services/Vaccinations-and-Spaying-or-Ne",
+     "already have"
+    ],
+    [
+     "Atlanta Humane Society Low-Cost Vaccine Clinics",
+     "https://atlantahumane.org/resources/low-cost-vaccine-clinics-in-atlanta/",
+     "already have"
+    ],
+    [
+     "Pet Buddies Food Pantry",
+     "https://www.petbuddiesfoodpantry.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Kennesaw": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Good Mews Animal Foundation",
+     "https://www.goodmews.org/",
+     "recorded"
+    ],
+    [
+     "LifeLine Animal Project",
+     "https://lifelineanimal.org/",
+     "recorded"
+    ],
+    [
+     "VEG ER for Pets Marietta",
+     "https://www.veg.com/lp/marietta-ga",
+     "recorded"
+    ],
+    [
+     "Cobb County Animal Services Shelter",
+     "https://www.cobbcounty.org/animal-services/shelter",
+     "already have"
+    ],
+    [
+     "Atlanta Humane Society Low-Cost Vaccine Clinics",
+     "https://atlantahumane.org/resources/low-cost-vaccine-clinics-in-atlanta/",
+     "already have"
+    ],
+    [
+     "UrgentVet Kennesaw",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Furkids",
+     "https://www.furkids.org/",
      "no prices or services published"
     ]
    ]
