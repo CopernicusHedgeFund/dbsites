@@ -3323,6 +3323,217 @@
    "state": "FL",
    "checked": "December 2026",
    "open_24h_confirmed": false
+  },
+  {
+   "name": "Flagler Humane Society Low-Cost Vaccine, Wellness and Spay/Neuter Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Palm Coast",
+   "street": "1 Shelter Dr",
+   "zip": "32137",
+   "phone": "(386) 445-1814",
+   "website": "https://flaglerhumanesociety.org/wellness-vaccine-clinics/",
+   "service_area": "Flagler County",
+   "run_by": "nonprofit humane society",
+   "about": "Flagler Humane Society runs several public clinics at its Shelter Drive campus in Palm Coast. Every Saturday from 10 AM to 1 PM it holds a walk-in low-cost vaccination clinic with a posted price list and limited supplies. Wellness and sick visits are by appointment, and the society also does dental scaling and extractions, spay and neuter surgery priced by weight, a weekly trap-neuter-return day for community cats, and low-cost owner-requested euthanasia with aftercare options. Flagler County residents can also apply for a $25 county rebate if they use a private vet for sterilization.",
+   "services": [
+    "Saturday walk-in vaccine clinic",
+    "wellness and sick-pet office visits",
+    "spay and neuter surgery",
+    "trap-neuter-return for community cats",
+    "microchips",
+    "dental scaling and extractions",
+    "owner-requested euthanasia and cremation options"
+   ],
+   "eligibility": "Vaccine clinic: no appointment needed, supplies limited after the first 100 patients. TNR: cats must arrive in a trap; limit 3 cats per person per week. Flagler County residents may apply for a $25 county rebate for sterilization at a private vet.",
+   "prices": [
+    {
+     "item": "rabies 1 year",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 3 year",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP 1 year",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP 3 year",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness (healthy animal) office visit",
+     "price": "$34.99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical (sick animal) office visit",
+     "price": "$49.99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 50 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51 to 80 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 81 to 110 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 50 lbs",
+     "price": "$208",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51 to 80 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 81 to 110 lbs",
+     "price": "$360",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR community cat package",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia 0-99 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia 100 lbs and up",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation",
+     "price": "$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Saturday vaccines: walk in, 10 AM-1 PM (canceled Dec 26, 2026 and Jan 2 and Jan 16, 2027). Wellness, surgery and euthanasia: call (386) 445-1814. TNR drop-off Wednesdays 8:30 AM, pick-up 4 PM, no appointment.",
+   "hours": "Shelter Sat-Tue 10 am-5 pm; Wed-Fri 10 am-7 pm; vaccine clinic Saturdays 10 AM-1 PM",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flaglerhumanesociety.org/wellness-vaccine-clinics/",
+    "https://flaglerhumanesociety.org/spay-neuter-surgery/",
+    "https://flaglerhumanesociety.org/owner-request-euthanasia/",
+    "https://flaglerhumanesociety.org/trap-neuter-return/"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "Flagler Humane Society Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Palm Coast",
+   "street": "1 Shelter Dr",
+   "zip": "32137",
+   "phone": "(386) 445-1814",
+   "website": "https://flaglerhumanesociety.org/pet-food-bank/",
+   "service_area": "Flagler County",
+   "run_by": "nonprofit humane society",
+   "about": "Flagler Humane Society's pet food bank gives pet food to Flagler County residents who need temporary help feeding their animals. Owners must apply and be approved first, using a downloadable application, and approved households get help for up to six months. Food goes out when the society has extra supplies on hand. The program asks for proof of residency, income or pet records when needed, and says people who miss a requirement should still call because it may connect them with other resources.",
+   "services": [
+    "pet food assistance for up to six months",
+    "application support by phone"
+   ],
+   "eligibility": "Live in Flagler County; four or fewer pets; household income under $25,000; pets spayed/neutered and vaccinated (exceptions possible); enrolled in TANF, SSI, SSA, Medicaid/Adult Medical Care, unemployment or SNAP. Proof may be requested.",
+   "prices": [],
+   "booking": "Download and submit the application (PDF) on the pet food bank page or call (386) 445-1814; approval required before participating.",
+   "hours": "Shelter Sat-Tue 10 am-5 pm; Wed-Fri 10 am-7 pm",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flaglerhumanesociety.org/pet-food-bank/"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "Community Pet Project (Hillsborough County)",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "Seffner",
+   "website": "https://www.communitypetproject.org/",
+   "service_area": "Hillsborough County",
+   "run_by": "all-volunteer nonprofit",
+   "about": "Community Pet Project is an all-volunteer nonprofit that helps the pets of low-income and homeless people and veterans in Hillsborough County. While funds last it covers veterinary costs for owners who cannot pay in full, including exams, surgery and humane euthanasia, and requests go through a contact form or email. Its Just Say No program pays spay/neuter copays for people who qualify for the county voucher and, for others, covers surgery for up to three adult pets per home. The site says its pet pantry entered a new phase on December 20, 2025.",
+   "services": [
+    "veterinary financial assistance for exams, surgery and humane euthanasia",
+    "spay/neuter funding (Just Say No program)",
+    "help filling out the county voucher application",
+    "grief care"
+   ],
+   "eligibility": "Hillsborough County residents who cannot afford full payment; focus on low-income or homeless people and veterans. Spay/neuter: up to three adult pets per home (females prioritized above three).",
+   "prices": [],
+   "booking": "Use the contact form on the site or email communitypetproject@yahoo.com.",
+   "hours": "",
+   "payment": "Funding-dependent; no fees listed.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.communitypetproject.org/",
+    "https://www.communitypetproject.org/veterinary-financial-assistance",
+    "https://www.communitypetproject.org/programs-services"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
   }
  ],
  "cities2": {
@@ -3677,6 +3888,72 @@
      "Palm Beach County Animal Care and Control Pet Food Bank",
      "https://discover.pbcgov.org/publicsafety/animalcare/Pages/Pet_Food.aspx",
      "already have"
+    ]
+   ]
+  },
+  "Brandon": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hillsborough County Pet Resource Center spay/neuter voucher",
+     "https://hcfl.gov/residents/animals-and-pets/pet-ownership/apply-for-a-spay-and-neuter-voucher",
+     "already have"
+    ],
+    [
+     "Hillsborough County Pet Resource Center community cat program",
+     "https://hcfl.gov/residents/animals-and-pets/pet-advocacy/community-cat-program",
+     "no prices or services published"
+    ],
+    [
+     "Community Pet Project",
+     "https://www.communitypetproject.org/",
+     "recorded"
+    ],
+    [
+     "Harmony Vet Care Brandon",
+     "https://harmonyvetcare.org/",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Brandon",
+     "https://bluepearlvet.com/hospital/brandon-fl/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Palm Coast": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Flagler Humane Society",
+     "https://flaglerhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Flagler Humane Society Pet Food Bank",
+     "https://flaglerhumanesociety.org/pet-food-bank/",
+     "recorded"
+    ],
+    [
+     "Flagler Humane Society Trap-Neuter-Return",
+     "https://flaglerhumanesociety.org/trap-neuter-return/",
+     "recorded"
+    ],
+    [
+     "Animal Emergency Hospital Palm Coast",
+     "https://www.citybiz.co/?p=864907",
+     "page would not load"
+    ],
+    [
+     "Flagler Humane Society (alternate site)",
+     "https://www.flaglerhumane.org/",
+     "page would not load"
     ]
    ]
   }
