@@ -429,6 +429,120 @@
     "https://www.bayonnenj.org/News/View/12149/free-rabies-clinic-for-residents-dogs-and-cats-in-front-of-city-hall-on-saturday-november-8"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Montclair Township Animal Shelter Community Programs",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Montclair",
+   "street": "77 Willow Street",
+   "zip": "07042",
+   "phone": "973-744-1400 ext. 5313",
+   "website": "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter",
+   "service_area": "Montclair residents",
+   "run_by": "municipal animal shelter",
+   "about": "The township-run animal shelter in Montclair lists community outreach services for local pet owners. It says it has a low-cost spay/neuter program for residents in need, run through the shelter, and a pet food pantry for owners in need that hands out donated dog and cat food during open hours. The shelter also points to an active trap-neuter-release program for feral cats, with the township animal control office as the first contact.",
+   "services": [
+    "low-cost spay/neuter program for residents in need",
+    "pet food pantry for owners in need",
+    "trap-neuter-release program for feral cats (start with animal control)"
+   ],
+   "eligibility": "Spay/neuter help is described as being for residents in need; the page does not give an income limit.",
+   "prices": [],
+   "booking": "Contact the shelter for spay/neuter assistance and pet food; for the feral cat program call animal control at 862-621-9113.",
+   "hours": "Daily 1 p.m.-4 p.m.; closed to the public on Wednesdays and Saturdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Montclair Health Department Free Rabies Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Montclair",
+   "street": "77 Willow Street",
+   "zip": "07042",
+   "phone": "973-509-4970",
+   "website": "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter/Pet-Vaccinations",
+   "service_area": "Montclair Township",
+   "run_by": "municipal health department",
+   "about": "Montclair's health department holds free rabies vaccine clinics for dogs and cats, typically in February, May and September, and the dog and cat license page says they are usually held at the animal shelter. Dates are posted on the township calendar once scheduled. The township notes the vaccine it gives lasts one year for puppies and kittens and three years for later shots, and a current rabies shot is needed to renew a pet license.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccination at township clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Watch the township calendar for dates or call the Montclair Health Department at 973-509-4970. If a clinic is delayed or cancelled, owners must still keep vaccinations current.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter/Pet-Vaccinations",
+    "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter/Dog-Cat-Licenses"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "CPAW NJ (Cat Population Advocacy & Wellbeing)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Montclair",
+   "street": "",
+   "zip": "07043",
+   "phone": "",
+   "website": "https://www.cpawnj.org/",
+   "service_area": "Essex County, NJ",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "CPAW NJ is an Essex County nonprofit that mainly does trap-neuter-return for feral and stray cats. It also offers pet cat owners in Essex County access to spay/neuter for $100 per cat. Volunteers drive the cats to and from a central pickup point and a high-volume spay/neuter clinic, and a grant lets certain Irvington residents get the surgery free. Surgery spots are limited and owners apply through an online form.",
+   "services": [
+    "$100 spay/neuter for pet cats in Essex County",
+    "free pet cat spay/neuter for certain Irvington residents",
+    "trap-neuter-return for outdoor cats in Essex County",
+    "rabies vaccination, nail trim and pain injection included with surgery"
+   ],
+   "eligibility": "Pet cats living in Essex County, NJ; the free option is limited to a target area of Irvington, which CPAW confirms after the form is filed. Surgery spots are limited and selected owners are contacted. Owners must bring the cat to and from the pickup point on surgery day.",
+   "prices": [
+    {
+     "item": "pet cat spay or neuter (Essex County)",
+     "price": "$100 per cat",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat spay or neuter (eligible Irvington target area)",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the Pet Cat Spay Neuter application on the CPAW site, once per cat; selected applicants are contacted.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.cpawnj.org/",
+    "https://www.cpaw.org/pet-cat-spay-neuter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -515,6 +629,82 @@
      "City of Bayonne trap-neuter-release notice",
      "https://www.bayonnenj.org/News/View/10400/bayonne-asks-organizations-to-register-for-trap-neuter-release-program",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Hoboken": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Jersey City Division of Animal Care and Control (serves Hoboken)",
+     "https://www.jerseycitynj.gov/animals",
+     "recorded"
+    ],
+    [
+     "Hoboken Division of Health",
+     "https://www.hobokennj.gov/departments/health-department",
+     "no prices or services published"
+    ],
+    [
+     "City of Hoboken free rabies clinic notice (2019)",
+     "https://hobokennj.gov/news/hoboken-to-host-free-vaccination-clinic-for-dogs-and-cats",
+     "no prices or services published"
+    ],
+    [
+     "Hoboken news page (no current clinic notice)",
+     "https://hobokennj.gov/news",
+     "no prices or services published"
+    ],
+    [
+     "Liberty Humane Society",
+     "https://libertyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Hoboken",
+     "https://veg.com/locations/new-jersey/hoboken",
+     "page would not load"
+    ]
+   ]
+  },
+  "Montclair": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Montclair Township Animal Shelter",
+     "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter",
+     "recorded"
+    ],
+    [
+     "Montclair Health Department free rabies clinics",
+     "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter/Pet-Vaccinations",
+     "recorded"
+    ],
+    [
+     "CPAW NJ",
+     "https://www.cpawnj.org/",
+     "recorded"
+    ],
+    [
+     "Montclair Animal Shelter resources page",
+     "https://www.montclairnjusa.org/Government/Departments/Animal-Shelter/Resources",
+     "no prices or services published"
+    ],
+    [
+     "Human Needs Pantry Montclair",
+     "https://www.humanneedspantry.org/",
+     "page would not load"
+    ],
+    [
+     "Prince Chunk Foundation",
+     "https://www.princechunkfoundation.org/",
+     "page would not load"
     ]
    ]
   }
