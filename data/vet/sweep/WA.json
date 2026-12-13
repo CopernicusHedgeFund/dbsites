@@ -2392,6 +2392,170 @@
     "https://www.pasadosafehaven.org/what-we-do/pet-services/pet-food-bank/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society of Skagit Valley Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Burlington",
+   "street": "18841 Kelleher Road",
+   "zip": "98233",
+   "phone": "(360) 757-0445",
+   "website": "https://skagithumane.org/",
+   "service_area": "Skagit County residents are the priority; residents of other counties are served as the schedule permits",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Skagit Valley operates a low-cost spay and neuter clinic at its Burlington shelter campus. Surgeries are by appointment on Tuesday through Thursday with same-day drop-off and pick-up. The clinic has a low-income qualification chart based on adjusted gross income, county of residence and household size, and feral cat surgery is open to everyone regardless of income. Rabies, DAPPV, Bordetella and FVRCP vaccines, microchips and flea treatment can be added. Payment is due when the appointment is scheduled.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies vaccine",
+    "DAPPV vaccine",
+    "Bordetella vaccine",
+    "FVRCP vaccine",
+    "microchip",
+    "flea treatment",
+    "feral cat spay and neuter for everyone"
+   ],
+   "eligibility": "Low-income spay/neuter assistance is for households whose adjusted gross income is at or below the chart limit for their county and household size. Skagit County: 1 person $48,250; 2 people $55,100; 3 people $62,050; 4 people $68,900; 5 people $74,350; 6 people $79,950; 7 people $85,450; 8 people $90,950. The chart also lists Island, Snohomish and King, Pierce, San Juan, Whatcom and Thurston counties. Female dogs over 65 pounds (excluding pit bulls) cannot be served. Feral cat surgery is available regardless of income.",
+   "prices": [],
+   "booking": "Request an appointment through the clinic form or email spayneuter@skagithumane.org; staff reply within 5 days. Scheduling is 30 days or more ahead, fees are due at scheduling and are not refunded.",
+   "hours": "By appointment, Tuesday through Thursday",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of scheduling; no refunds",
+   "species": "dogs and cats",
+   "src": [
+    "https://skagithumane.org/spay_neuter",
+    "https://skagithumane.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Skagit Animals in Need Animal Assistance Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Mount Vernon",
+   "website": "https://www.skagitanimalsinneed.org/",
+   "service_area": "Skagit, Whatcom, Island and Snohomish Counties",
+   "run_by": "all-volunteer nonprofit (501(c)(3))",
+   "about": "Skagit Animals in Need runs an Animal Assistance Program that gives small grants to pet owners hit by sudden financial hardship, such as an unexpected pet illness, injury or emergency. The program absorbed the former Anacortes Animal Relief Fund in May 2023. Applicants must live in Skagit, Whatcom, Island or Snohomish County and submit a complete application. Routine care is not covered, and each household is limited to one grant per year. The all-volunteer group says it tries to respond within 48 hours.",
+   "services": [
+    "nano-grants toward urgent pet vet costs",
+    "financial aid for animals during temporary hardship",
+    "grant applications for owners in four counties"
+   ],
+   "eligibility": "Must live in Skagit, Whatcom, Island or Snohomish County. For unanticipated illness, injury or emergency only; does not cover check-ups, vaccinations, spay/neuter, food, flea treatments or other routine care, and does not cover cremation. One grant per household per year; incomplete applications are not answered.",
+   "prices": [],
+   "booking": "Download and submit the complete application from the program page; the group tries to respond within 48 hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals",
+   "src": [
+    "https://www.skagitanimalsinneed.org/animal-assistance-program/",
+    "https://www.skagitanimalsinneed.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Skagit Animals in Need Skagit Pet Pantries",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Mount Vernon",
+   "website": "https://www.skagitanimalsinneed.org/",
+   "service_area": "Food banks across Skagit, Island and San Juan Counties",
+   "run_by": "all-volunteer nonprofit (501(c)(3))",
+   "about": "Skagit Animals in Need buys a pallet of dog food and a pallet of cat food six times a year, every other month, for Community Action of Skagit County's Food Distribution Center. The center then passes pet food to food banks in Skagit, Island and San Juan Counties, so people who use those food banks can get food for their animals. The group says the aim is to keep owners from skimping on their own needs to feed a pet. Ask a participating local food bank about availability.",
+   "services": [
+    "dog food supplied to local food banks",
+    "cat food supplied to local food banks",
+    "bi-monthly pallet purchases"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Pet food is handed out through local food banks in the three counties, not by SAIN directly; the page does not list pickup sites.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.skagitanimalsinneed.org/skagit-pet-pantries/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "The Cat's Meow Free Spay/Neuter Program (Fidalgo and Guemes Islands)",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Anacortes",
+   "website": "https://www.meowanacortes.org/",
+   "service_area": "Residents of Fidalgo and Guemes Islands (zip code 98221)",
+   "run_by": "nonprofit cat rescue",
+   "about": "The Cat's Meow in Anacortes offers a free cat spay and neuter program for residents of Fidalgo Island and Guemes Island in the 98221 zip code. People outside that area are pointed to other low-cost options, including WAIF on Whidbey Island, the NOAH Center in Stanwood, which it says does low-cost spay and neuter every day, and Cedardale Veterinary Clinic in Mount Vernon and Affordable Pet Care in Stanwood for those who do not qualify for low-income help. Signup details are on its assistance page.",
+   "services": [
+    "free cat spay and neuter for Fidalgo and Guemes residents",
+    "referrals to other low-cost clinics"
+   ],
+   "eligibility": "Free program is for residents of Fidalgo and Guemes Islands (98221).",
+   "prices": [
+    {
+     "item": "cat spay or neuter for 98221 residents",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Sign up through the program page on the Cat's Meow site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.meowanacortes.org/help/spay-neuter-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Yakima Humane Society Ellensburg My Last Litter and Fresh Start Fix Programs",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Ellensburg",
+   "street": "1007 S Industrial Way",
+   "zip": "98926",
+   "phone": "509-925-7387",
+   "website": "https://yakimahumane.org/",
+   "service_area": "Kittitas County (Ellensburg shelter); Yakima County through the Yakima shelter",
+   "run_by": "nonprofit humane society",
+   "about": "The Yakima Humane Society runs the Ellensburg Adoption Center. Its My Last Litter program gives the mother of a litter free spay surgery, vaccinations and a microchip. In return the society takes the full healthy litter, at least three puppies or kittens, at 8 to 10 weeks old and 2.2 pounds, and alters them before adoption. Pregnant pets can qualify, but feral or semi-feral animals cannot. Kittitas County owners call the Ellensburg center to enroll. Fresh Start Fix offers free altering for owners redeeming a pet from the shelter.",
+   "services": [
+    "free spay, vaccinations and microchip for the mother through My Last Litter",
+    "free altering for redeemed pets through Fresh Start Fix at the Yakima clinic"
+   ],
+   "eligibility": "My Last Litter: the owner must surrender the full litter (minimum of 3) at 8 to 10 weeks and 2.2 pounds; feral or semi-feral animals do not qualify; pregnant pets can qualify.",
+   "prices": [],
+   "booking": "Kittitas County: call the Ellensburg Adoption Center at 509.925.7387.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://yakimahumane.org/services/programs/",
+    "https://yakimahumane.org/locations/clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2751,6 +2915,49 @@
      "Issaquah Food & Clothing Bank",
      "https://issaquahfoodbank.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Mount Vernon": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Society of Skagit Valley",
+     "https://skagithumane.org/",
+     "recorded"
+    ],
+    [
+     "Skagit Animals in Need",
+     "https://www.skagitanimalsinneed.org/",
+     "recorded"
+    ],
+    [
+     "The Cat's Meow",
+     "https://www.meowanacortes.org/",
+     "recorded"
+    ],
+    [
+     "City of Mount Vernon Animal Services",
+     "https://mountvernonwa.gov/1385/Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "Cedardale Neuter & Vaccination Clinic",
+     "https://www.cedardalevet.com/",
+     "page would not load"
+    ],
+    [
+     "Community Cat Coalition of Washington",
+     "https://communitycatcoalitionwa.org/",
+     "no prices or services published"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.petinsurancereview.com/find-a-vet/wa/mount-vernon/good-neighbor-vet",
+     "already have"
     ]
    ]
   }
