@@ -4844,6 +4844,36 @@
     "https://face4pets.org/apply"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "El Dorado County Animal Services Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Diamond Springs",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.eldoradocounty.ca.gov/Services/Animal-Services/Pet-Food-Program",
+   "service_area": "El Dorado County, from the Diamond Springs and South Lake Tahoe animal shelters",
+   "run_by": "county animal services department",
+   "about": "The Community Pet Pantry is a county program run from the El Dorado County animal shelters in Diamond Springs and South Lake Tahoe. It gives temporary pet food help to individuals and households in need and runs only on donations from residents and local businesses, so supply varies. Food is handed out on Thursdays from 10 a.m. to 4 p.m., and the South Lake Tahoe shelter closes from noon to 1 p.m. Recipients show a valid ID. The usual amount is up to two 1-gallon bags of food per animal type, such as cats and dogs, though staff can adjust amounts for unusual situations or limited stock.",
+   "services": [
+    "free temporary dog and cat food assistance",
+    "food distribution at the Diamond Springs and South Lake Tahoe animal shelters"
+   ],
+   "eligibility": "Individuals and households in need; a valid ID is required; the shelter can refuse help to anyone it believes is misusing the program.",
+   "prices": [],
+   "booking": "Walk in during Thursday distribution hours with a valid ID.",
+   "hours": "Thursdays 10 a.m.-4 p.m. (South Lake Tahoe shelter closed noon-1 p.m.)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.eldoradocounty.ca.gov/Services/Animal-Services/Pet-Food-Program"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6063,6 +6093,54 @@
      "Anicira San Diego",
      "https://anicira.org/financial-help-san-diego/",
      "already have"
+    ]
+   ]
+  },
+  "Folsom": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sacramento SPCA clinics",
+     "https://www.sspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Sacramento SPCA clinic price list",
+     "https://www.sspca.org/clinicpricing",
+     "already have"
+    ],
+    [
+     "Sacramento County Animal Care spay and neuter programs",
+     "https://animalcare.saccounty.gov/us/en/spay-and-neuter.html",
+     "already have"
+    ],
+    [
+     "Sacramento County Animal Care vaccination and microchip clinics",
+     "https://animalcare.saccounty.gov/us/en/vaccination-clinics-and-microchipping.html",
+     "already have"
+    ],
+    [
+     "Sacramento County Bradshaw Pet Pantry",
+     "https://animalcare.saccounty.gov/content/acs/us/en/pet-pantry.html",
+     "already have"
+    ],
+    [
+     "Sacramento County Pet Owners in Need",
+     "https://animalcare.saccounty.gov/us/en/support/pet-owners-in-need.html",
+     "already have"
+    ],
+    [
+     "El Dorado County Community Pet Pantry",
+     "https://www.eldoradocounty.ca.gov/Services/Animal-Services/Pet-Food-Program",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Folsom",
+     "https://www.veg.com/locations/california/folsom/",
+     "no prices or services published"
     ]
    ]
   }
