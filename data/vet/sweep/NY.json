@@ -2842,6 +2842,39 @@
     "https://www.niagaracounty.com/rabiesclinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Long Island Veterinary Specialists (LIVS)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Plainview",
+   "street": "163 S Service Rd",
+   "zip": "11803",
+   "phone": "(516) 501-1700",
+   "website": "https://livs.org/",
+   "service_area": "Plainview, Hicksville, Bethpage and the rest of Long Island",
+   "run_by": "private specialty and emergency animal hospital",
+   "about": "Long Island Veterinary Specialists is a 24-hour emergency, trauma and specialty animal hospital in Plainview that says it has operated since 1998. Its own site lists the hours as open 24 hours on every day of the week, Monday through Sunday. The 30,000 square foot hospital has an intensive care unit staffed around the clock and specialty services such as cardiology, internal medicine, surgery, oncology and rehabilitation. It is a full-price specialty hospital rather than a low-cost clinic, and is recorded so owners on Long Island know where to go for emergency care at night, on weekends and on holidays.",
+   "services": [
+    "24-hour emergency and critical care",
+    "trauma care",
+    "intensive care unit",
+    "specialty referral care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (516) 501-1700 or come in; the site also offers online booking and referrals from other veterinarians.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://livs.org/",
+    "https://www.livs.org/about-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3835,6 +3868,102 @@
     [
      "Niagara County SPCA",
      "https://www.adoptapet.com/shelter/83530",
+     "page would not load"
+    ]
+   ]
+  },
+  "Orchard Park": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lipsey Veterinary Clinic at the SPCA Serving Erie County",
+     "https://yourspca.org/assistance-with-veterinary-care/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Vaccine and Microchip Clinics",
+     "https://yourspca.org/communityclinics/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Pet Food Pantry",
+     "https://yourspca.org/petfoodpantry/",
+     "already have"
+    ],
+    [
+     "Erie County Department of Health Free Rabies Vaccination Clinics",
+     "https://www3.erie.gov/envhealth/rabies-vaccination-clinics-pet-health",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Buffalo (Cheektowaga)",
+     "https://bluepearlvet.com/hospital/buffalo-ny/",
+     "already have"
+    ],
+    [
+     "West Side Pet Clinic (Buffalo)",
+     "https://www.vet.cornell.edu/about-us/news/20181211/r-reed-stevens-85-dvm-00-opens-low-cost-clinic-buffalo",
+     "page would not load"
+    ],
+    [
+     "Orchard Park Veterinary Medical Center",
+     "https://directory.yext.com/en/orchard-park-veterinary-medical-center-2215736889",
+     "page would not load"
+    ],
+    [
+     "Lollypop Farm emergency veterinary services list",
+     "https://www.lollypop.org/?p=33102",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Plainview": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Long Island Veterinary Specialists (LIVS)",
+     "https://livs.org/",
+     "recorded"
+    ],
+    [
+     "Long Island Animal Surgery",
+     "https://www.longislandanimalsurgery.com/",
+     "already have"
+    ],
+    [
+     "Baxter's Pet Pantry (Long Island Cares)",
+     "https://www.licares.org/our-programs/pets",
+     "already have"
+    ],
+    [
+     "Long Island Veterinary Care Fund",
+     "https://nysvms.org/foundation/?p=1257",
+     "already have"
+    ],
+    [
+     "Veterinary Referral & Emergency Center of Westbury (VCA)",
+     "https://vcahospitals.com/westbury/hospital",
+     "already have"
+    ],
+    [
+     "Bideawee spay/neuter programs list",
+     "https://bideawee.org/?p=57",
+     "no prices or services published"
+    ],
+    [
+     "Town of Oyster Bay Animal Shelter free rabies clinics",
+     "https://www.nassaucountyny.gov/CivicAlerts.asp?AID=12930",
+     "page would not load"
+    ],
+    [
+     "Nassau County free rabies clinics",
+     "https://www.nassaucountyny.gov/CivicAlerts.asp?AID=12982",
      "page would not load"
     ]
    ]
