@@ -1136,37 +1136,67 @@
    "state": "WA",
    "name": "Wenatchee Valley Humane Society Veterinary Clinic",
    "kinds": [
-    "low_cost_vet"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Wenatchee",
    "street": "",
    "zip": "",
    "phone": "509-888-2275",
    "website": "https://www.wenatcheehumane.org/",
-   "service_area": "Wenatchee Valley, including East Wenatchee",
+   "service_area": "Chelan and Douglas Counties, including East Wenatchee",
    "run_by": "nonprofit humane society",
    "about": "The Wenatchee Valley Humane Society operates a veterinary clinic for income-qualified pet owners. Households are asked only for a self-attestation that their income falls within the guidelines for their household size; no paystubs or tax returns are required. The society also offers a trap-neuter-return program for community cats. Clinic appointments are by phone and run on weekdays during the day. The society, which also operates the area's animal control and shelter, says many households assume they will not qualify but the income thresholds are higher than expected. Community cat trap-neuter-return appointments are handled through a separate program contact.",
    "services": [
-    "income-qualified veterinary care",
-    "trap-neuter-return for community cats"
+    "spay and neuter for owned pets and community cats",
+    "trap-neuter-return for community cats",
+    "core vaccines for dogs and cats",
+    "microchips",
+    "wellness exams",
+    "medical euthanasia"
    ],
-   "eligibility": "Income-qualified households based on household size; income is self-attested, with no paperwork uploads.",
+   "eligibility": "Income verified at or below 80 percent of area median income, with household size guidelines (sheet in English and Spanish on the site). Income is self-attested, no paperwork uploads. Spay/neuter applications only from Chelan and Douglas County residents.",
    "prices": [
     {
      "item": "community cat TNR",
      "price": "$50",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "medical euthanasia, dogs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical euthanasia, cats",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical euthanasia, small companion animals",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "behavioral euthanasia",
+     "price": "$250",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the clinic at 509-888-2275 to schedule.",
+   "booking": "Call the clinic at 509-888-2275 to schedule; appointments only, with pre-approved income qualification. Euthanasia is by appointment Monday to Friday and needs proof of ownership, photo ID and medical or behavioral history; the society does not offer cremation.",
    "hours": "Mon-Fri 7:30am-3:30pm",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "",
+   "species": "dogs, cats and small companion animals",
    "src": [
     "https://www.wenatcheehumane.org/",
     "https://www.wenatcheehumane.org/veterinary-care",
-    "https://www.wenatcheehumane.org/tnr"
+    "https://www.wenatcheehumane.org/tnr",
+    "https://www.wenatcheehumane.org/spay-neuter",
+    "https://www.wenatcheehumane.org/end-of-life-services"
    ],
    "checked": "December 2026"
   },
@@ -3895,6 +3925,36 @@
    "src": [
     "https://www.kodicares.org/",
     "https://www.kodicares.org/needing-urgent-help"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Wenatchee Valley Humane Society Pet Pantry Day",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Wenatchee",
+   "street": "",
+   "zip": "",
+   "phone": "509.662.9577",
+   "website": "https://www.wenatcheehumane.org/",
+   "service_area": "Wenatchee Valley",
+   "run_by": "nonprofit humane society",
+   "about": "Once a month the Wenatchee Valley Humane Society holds a Pet Pantry Day for people who need a little extra help caring for their animals. Visitors can pick up dog and cat food and, depending on donations, treats, leashes, harnesses, grooming supplies, clothing and other pet essentials. It runs on the last Saturday of every month from 9:00 to 11:00 AM, on a first come, first served basis while supplies last. Guests are asked to bring a form of ID. The society also runs the area's shelter, animal control and an income-qualified clinic.",
+   "services": [
+    "free dog and cat food",
+    "leashes, harnesses and other pet supplies when donated"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment; first come, first served. Bring a form of ID.",
+   "hours": "Last Saturday of each month, 9:00-11:00 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wenatcheehumane.org/services2"
    ],
    "checked": "December 2026"
   }
