@@ -5722,6 +5722,105 @@
     "https://www.fomapets.org/wow/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "MedVet Jupiter",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Jupiter",
+   "street": "505 Commerce Way",
+   "zip": "33458",
+   "phone": "(561) 741-4041",
+   "website": "https://www.medvet.com/location/jupiter/",
+   "service_area": "Jupiter and surrounding Palm Beach County communities",
+   "run_by": "MedVet veterinary emergency and specialty hospital group (formerly Jupiter Pet Emergency & Specialty Center)",
+   "about": "MedVet Jupiter is an emergency and specialty animal hospital that was formerly called Jupiter Pet Emergency & Specialty Center. Its own site says the emergency room is open 24 hours a day, 365 days a year, and pets can be brought straight in with no appointment. Services listed for this hospital are emergency medicine, ophthalmology and urgent care. It describes itself as an extension of the family veterinarian. Special financing for qualified pet owners is offered through an independent company, CareCredit. No prices are published on the page.",
+   "services": [
+    "24-hour emergency medicine",
+    "urgent care",
+    "ophthalmology",
+    "referral and specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time for emergencies, no appointment needed; phone (561) 741-4041.",
+   "hours": "Emergency room open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit financing for qualified pet owners.",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/jupiter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Paws 2 Help Jupiter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Jupiter",
+   "street": "185 E. Indiantown Rd.",
+   "zip": "33477",
+   "phone": "(561) 712-1911",
+   "website": "https://paws2help.org/",
+   "service_area": "Jupiter and northern Palm Beach County; sister clinic in West Palm Beach",
+   "run_by": "not-for-profit veterinary practice",
+   "about": "Paws 2 Help is a not-for-profit veterinary practice that says it offers affordable veterinary services for dogs and cats, with a Jupiter clinic and a West Palm Beach clinic. Services include general pet care, surgery, diagnostics and spay and neuter. Spay and neuter surgery is booked online or by emailing the clinic, and when West Palm Beach has no openings the site points owners to the Jupiter location. Surgery drop-off at Jupiter is 8:30 AM. The site lists add-on charges and surgery rules but does not list base surgery prices; owners are called the day before to confirm pricing. Palm Beach County also lists this clinic among its low-cost veterinary resources.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "general pet care and wellness",
+    "pet surgical procedures",
+    "pet diagnostics",
+    "online pharmacy"
+   ],
+   "eligibility": "Surgery needs proof of current rabies vaccine (otherwise given that day for a fee); pets 6 or older need an exam and bloodwork, 10 or older also X-rays; pets 4.5 or older, or sick pets, should be seen before booking; cats must arrive in carriers; cats 4 months or older need a feline triple test; dogs 7 months or older need a heartworm test.",
+   "prices": [
+    {
+     "item": "feline triple test (required for cats 4 months or older, added to surgery)",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (required for dogs 7 months or older, added to surgery)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar (required, not included in procedure price)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female in heat or uterine abnormality (added charge)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgical suit for spayed cats (added charge)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "late pick-up fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a spay or neuter online for the Jupiter location or email paws.reception@paws2help.org; or call (561) 712-1911 ext. 4 for Jupiter. Check-in is at 8:30 AM on surgery day.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "The site lists CareCredit-style financing options for vet bills.",
+   "species": "dogs and cats",
+   "src": [
+    "https://paws2help.org/",
+    "https://paws2help.org/spay-neuter-appointment-in-west-palm-beach-fl/",
+    "https://discover.pbcgov.org/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7365,6 +7464,102 @@
     [
      "Paws for Claws Medical Center",
      "https://pawsnclawsmiami.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Jupiter": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Paws 2 Help (Jupiter clinic)",
+     "https://paws2help.org/",
+     "recorded"
+    ],
+    [
+     "MedVet Jupiter",
+     "https://www.medvet.com/location/jupiter/",
+     "recorded"
+    ],
+    [
+     "Furry Friends Adoption, Clinic and Ranch",
+     "https://ffhumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "Palm Beach County Animal Care and Control",
+     "https://discover.pbcgov.org/publicsafety/animalcare/",
+     "already have"
+    ],
+    [
+     "Kibblez of Love",
+     "https://www.kol-fl.org/",
+     "already have"
+    ],
+    [
+     "Justin Bartlett Animal Hospital",
+     "https://justinbartlettanimalhospital.org/",
+     "already have"
+    ],
+    [
+     "Peggy Adams Animal Rescue League",
+     "https://www.peggyadams.org/",
+     "already have"
+    ],
+    [
+     "Tri-County Animal Rescue",
+     "https://tricountyanimalrescue.com/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "June Park": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Florida Aid to Animals (Palm Bay and Melbourne)",
+     "https://floridaaidtoanimals.org/",
+     "already have"
+    ],
+    [
+     "Brevard Humane Society clinic",
+     "https://brevardhumanesociety.org/health-wellness",
+     "already have"
+    ],
+    [
+     "Brevard County Sheriff Animal Care Center",
+     "https://www.brevardsheriff.com/animal-services/animal-care-center/",
+     "no prices or services published"
+    ],
+    [
+     "Space Coast Kibble Kitchen",
+     "https://spacecoastkibblekitchen.blogspot.com/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Viera",
+     "https://www.veg.com/locations/florida/viera",
+     "no prices or services published"
+    ],
+    [
+     "Brevard Spay/Neuter Clinic",
+     "https://www.brevardspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "SPCA of North Brevard",
+     "https://www.spcanorthbrevard.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Guardians of Brevard",
+     "https://www.animalguardiansofbrevard.org/",
      "page would not load"
     ]
    ]
