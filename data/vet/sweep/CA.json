@@ -4812,6 +4812,38 @@
     "https://www.pawsofcoronado.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "FACE Foundation (Foundation for Animal Care and Education)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "San Diego",
+   "street": "10505 Sorrento Valley Road #175",
+   "zip": "92121",
+   "phone": "858-450-3223",
+   "website": "https://face4pets.org/",
+   "service_area": "San Diego County area veterinary partners; see the site's vet partners page for current coverage",
+   "run_by": "501(c)(3) charity",
+   "about": "FACE is a San Diego charity that pays for urgent veterinary care for pets whose owners cannot afford it, with the stated aim of ending euthanasia caused by financial hardship. It helps low-income families, seniors, veterans, military families, people experiencing homelessness, students, disabled people and working families who have used up other options. It works through partner veterinarians and says it has granted over $12.2 million since 2006, saving more than 5,000 pets. Owners and their vet apply with a PDF application emailed with supporting documents, because the online form was having technical problems.",
+   "services": [
+    "grants toward critical or life-saving veterinary care",
+    "application support through partner veterinarians",
+    "help for seniors, veterans, military families, students, disabled owners and people experiencing homelessness"
+   ],
+   "eligibility": "People at risk of losing a pet because of financial hardship who have exhausted other options; groups named include low-income families, seniors, veterans, military families, people experiencing homelessness, students and disabled individuals. Review the eligibility requirements on the application page.",
+   "prices": [],
+   "booking": "Download the owner and veterinary application PDFs from the Get Help page and email them with the required documents; the online application was down at last check.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://face4pets.org/",
+    "https://face4pets.org/apply"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5945,6 +5977,92 @@
      "County of San Diego Pet Care Services",
      "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais/Community-Resources/Pet-Care-Services.html",
      "page would not load"
+    ]
+   ]
+  },
+  "Danville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "FACE Foundation",
+     "https://face4pets.org/",
+     "recorded"
+    ],
+    [
+     "Town of Danville Animal Services (Contra Costa Animal Services contract)",
+     "https://danville.ca.gov/194",
+     "no prices or services published"
+    ],
+    [
+     "Contra Costa County Animal Services",
+     "https://www.contracosta.ca.gov/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group San Ramon",
+     "https://veterinaryemergencygroup.com/locations/san-ramon-ca",
+     "no prices or services published"
+    ],
+    [
+     "Joybound People and Pets (ARF)",
+     "https://joybound.org/foodshare",
+     "page would not load"
+    ],
+    [
+     "ARF mobile clinic",
+     "https://www.arflife.org/mobile-clinic",
+     "page would not load"
+    ],
+    [
+     "Animal Fix Clinic",
+     "https://animalfixclinic.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Fairbanks Ranch": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Rancho Coastal Humane Society Free Vaccine Clinic",
+     "https://rchumanesociety.org/vaccineclinic/",
+     "page would not load"
+    ],
+    [
+     "Rancho Coastal Humane Society Community Medical Program",
+     "https://rchumanesociety.org/early-success-for-the-new-community-medical-program/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Encinitas",
+     "https://www.veg.com/locations/california/encinitas",
+     "no prices or services published"
+    ],
+    [
+     "San Diego Humane Society Community Veterinary Program",
+     "https://sdhumane.org/services/community-veterinary-program",
+     "already have"
+    ],
+    [
+     "SNAP San Diego",
+     "https://www.snap-sandiego.org/",
+     "already have"
+    ],
+    [
+     "FACE Foundation",
+     "https://face4pets.org/",
+     "recorded"
+    ],
+    [
+     "Anicira San Diego",
+     "https://anicira.org/financial-help-san-diego/",
+     "already have"
     ]
    ]
   }
