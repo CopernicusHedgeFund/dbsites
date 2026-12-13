@@ -1990,6 +1990,142 @@
     "https://centrecountypaws.org/resources/medical-aid"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "PSPCA Danville Center Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Danville",
+   "street": "1467 Bloom Rd",
+   "zip": "17821",
+   "phone": "(570) 293-9200",
+   "website": "https://pspca.org/danville",
+   "service_area": "Danville and central Pennsylvania, including farm and rural communities",
+   "run_by": "Pennsylvania SPCA (nonprofit)",
+   "about": "The Pennsylvania SPCA runs a small veterinary clinic at its Danville Center, a converted farmhouse on a 5-acre site that also shelters cats, dogs, horses and farm animals. The clinic describes its mission as making sure cost is not a barrier to pet care. It currently offers spay and neuter surgery, vaccine clinics and trap-neuter-return for community cats, all by appointment. The group says it plans to add end-of-life care, wellness visits and basic sick-pet visits later. It does not provide after-hours or emergency care.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "vaccine clinic (rabies, distemper, Lyme, bordetella, leptospirosis)",
+    "microchips",
+    "trap-neuter-return (TNR) for community cats",
+    "nail trims and basic deworming at vaccine visits"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "TNR package for community cats (spay or neuter, rabies and FVRCP vaccines, flea treatment, ear tip)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rabies/distemper (cats FVRCP, dogs DHLPP) vaccine at vaccine clinic (Philadelphia price list)",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip at vaccine clinic (Philadelphia price list)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay or neuter, Prime Package (Philadelphia price list; males)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay, Prime Package (Philadelphia price list; females)",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat spay or neuter, Prime Package (Philadelphia price list)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "All services are by appointment. Email danville@pspca.org to request a spay/neuter or vaccine appointment; TNR appointments use an online request form. TNR cats must arrive in a covered humane trap, check-in 7:30am-8:30am. Spay/neuter check-in is 8:00am with pick-up at 3:30 p.m.; payment due at check-in.",
+   "hours": "Veterinary services by appointment; shelter and adoptions open 12:00 p.m.-6:00 p.m. daily",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit/debit cards and CareCredit accepted for spay/neuter; payment due at check-in.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pspca.org/danville",
+    "https://pspca.org/danvilleclinic",
+    "https://pspca.org/veterinary-care-services/spay-neuter/",
+    "https://pspca.org/veterinary-care-services/tnr/",
+    "https://www.pspca.org/vaccine-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "PSPCA Danville Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Danville",
+   "street": "1467 Bloom Rd",
+   "zip": "17821",
+   "phone": "(570) 275-0340",
+   "website": "https://pspca.org/danville",
+   "service_area": "Central Pennsylvania families",
+   "run_by": "Pennsylvania SPCA (nonprofit)",
+   "about": "The Pennsylvania SPCA's Danville Center runs a Community Pet Pantry that gives free pet food and supplies to central Pennsylvania families who need help keeping their pets at home. The pantry is listed among the services of the Danville Center, which also houses a low-cost veterinary clinic. The page does not state pantry hours or sign-up rules, so call the center before visiting.",
+   "services": [
+    "free pet food",
+    "free pet supplies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the Danville Center main line to ask about pantry pick-up; no hours are published on the page read.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pspca.org/danville"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "PAWS of PA Reduced-Fee Spay/Neuter Program (Camp Hill)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Camp Hill",
+   "street": "",
+   "zip": "17001",
+   "phone": "(717) 957-8122",
+   "website": "https://pawsofpa.org/",
+   "service_area": "Adams, Cumberland, Dauphin, Franklin, Lancaster, Lebanon, Perry and York counties (includes Mechanicsburg)",
+   "run_by": "Preservation of Animal Welfare and Safety, Inc. (nonprofit)",
+   "about": "PAWS of PA is a volunteer-run nonprofit in the Camp Hill area serving eight south-central Pennsylvania counties. It offers a reduced-fee public spay/neuter program for cats and dogs through cooperating local veterinarians, and runs low-cost and occasional free spay/neuter clinics for unowned cats. It also lends traps and supports trap-neuter-return, though it cannot trap cats for individuals. Its resources page lists other area programs, including Adams County certificates of $20 off a male neuter and $30 off a female spay at participating vets. Appointments are requested by email.",
+   "services": [
+    "reduced-fee spay/neuter for owned cats and dogs through local vets",
+    "low-cost and occasional free spay/neuter clinics for unowned cats",
+    "trap loans and TNR support",
+    "emergency care for injured or sick homeless animals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email PAWS@PAWSofPA.org to request appointments; phone (717) 957-8122, box 3, for clinics for unowned cats.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawsofpa.org/",
+    "https://pawsofpa.org/spay-neuter/",
+    "https://pawsofpa.org/resources/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
