@@ -2079,5 +2079,83 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Elgin": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Bruno's Pro-Bone-O Pet Pantry",
+     "https://www.brunospantry.com/",
+     "recorded"
+    ],
+    [
+     "Anderson Humane",
+     "https://ahconnects.org/",
+     "already have"
+    ],
+    [
+     "Fox Valley Animal Welfare League",
+     "https://www.fvawl.org/",
+     "already have"
+    ],
+    [
+     "Kane County Animal Control",
+     "https://pets.kanecountyil.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Hoof Woof & Meow Animal Rescue",
+     "https://www.hoofwoofmeow.org/",
+     "not low-cost"
+    ],
+    [
+     "Elgin Township pet food drive",
+     "https://elgintownship.com/events/elgin-township-pet-food-drive-for-senior-citizens",
+     "page would not load"
+    ],
+    [
+     "Just Animals Shelter",
+     "https://www.justanimals.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Emergency of Kane County",
+     "https://www.animalemergencykc.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bloomington": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "McLean County Animal Services",
+     "https://www.mcleancountyil.gov/940/Animal-Services",
+     "already have"
+    ],
+    [
+     "Pet Central Helps",
+     "https://www.petcentralhelps.org/",
+     "already have"
+    ],
+    [
+     "Highland Pet Hospital and Animal Emergency Clinic",
+     "https://highland-aec-website.vercel.app/",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Central Illinois",
+     "https://hsci.org/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
