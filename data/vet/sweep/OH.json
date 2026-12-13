@@ -3326,6 +3326,42 @@
     "https://www.toledohumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "The Animal Shelter Society Wellness Clinic and Low Cost Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Zanesville",
+   "street": "1430 Newark Road",
+   "zip": "43701",
+   "phone": "(740) 452-1077",
+   "website": "https://platinum-pear-fl4y.squarespace.com/services",
+   "service_area": "Muskingum County and the Zanesville area",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "The Animal Shelter Society is a private nonprofit no-kill shelter in Zanesville that runs a wellness clinic and offers spay and neuter at a reduced price. The clinic gives vaccinations and prevention care at what it calls a low cost. It works by appointment only, and prices are given by phone, not posted. Spay and neuter needs an appointment and payment in advance. Microchips are offered for dogs and cats.",
+   "services": [
+    "wellness clinic with vaccinations",
+    "heartworm and flea and tick prevention dispensed for pets seen by the vet within the past year",
+    "reduced-price spay and neuter",
+    "microchipping for dogs and cats"
+   ],
+   "eligibility": "Heartworm and flea and tick medication only if the pet has been seen by the clinic veterinarian within the past year.",
+   "prices": [],
+   "booking": "Appointments only: call (740) 452-1077 ext. 101. Spay and neuter appointments need prepayment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Fees are paid at the shelter; spay and neuter must be prepaid.",
+   "species": "dogs and cats",
+   "src": [
+    "https://platinum-pear-fl4y.squarespace.com/services",
+    "https://platinum-pear-fl4y.squarespace.com/about-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4565,6 +4601,37 @@
      "Crago Veterinary Clinic",
      "",
      "not low-cost"
+    ]
+   ]
+  },
+  "Zanesville": {
+   "date": "2026-12-13",
+   "examined": 2,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "The Animal Shelter Society Wellness Clinic and Low Cost Spay/Neuter",
+     "https://platinum-pear-fl4y.squarespace.com/services",
+     "recorded"
+    ],
+    [
+     "Muskingum County K-9 Adoption Center",
+     "https://www.muskingumcountyoh.gov/Agencies/Dog-Warden-Adoption-Center/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Lancaster": {
+   "date": "2026-12-13",
+   "examined": 1,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Fairfield County Dog Adoption Center",
+     "https://www.co.fairfield.oh.us/dog/FC-Meet-Us.html",
+     "no prices or services published"
     ]
    ]
   }
