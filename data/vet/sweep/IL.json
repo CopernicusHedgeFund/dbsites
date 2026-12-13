@@ -2318,6 +2318,64 @@
     "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Peoria County Animal Protection Services Low Cost Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Peoria",
+   "street": "2600 Northeast Perry Avenue",
+   "zip": "61603",
+   "phone": "309-672-2440",
+   "website": "https://www.peoriacounty.gov/168/Spaying-Neutering-Pets",
+   "service_area": "Peoria County residents",
+   "run_by": "Peoria County government animal protection services (PCAPS)",
+   "about": "Peoria County Animal Protection Services offers a limited low-cost spay and neuter program to county residents. Cat surgery costs $70 and includes the microchip, rabies vaccine and rabies tag. Pit bulls and pit bull mixes are done for $120, while low-cost surgery for other dog breeds is listed as not currently available. Owners enroll in person on the first Wednesday of each month, when doors open at 7:30 AM, without bringing the pet. Space is limited to one pet per household per month. Cats must be under 7 years old and healthy; dogs must be under 7 years old, under 70 pounds and healthy. The site also lists free microchipping at PCAPS.",
+   "services": [
+    "low-cost cat spay and neuter with microchip, rabies vaccine and tag",
+    "low-cost pit bull and pit bull mix spay and neuter",
+    "free microchipping (per county site)"
+   ],
+   "eligibility": "Peoria County residents with photo ID showing a county address; a signed surgical consent form obtained in person on enrollment day; owner must transport the pet. Cats under 7 years and in good health. Dogs under 7 years, under 70 pounds and in good health, pit bulls and pit bull mixes only. One pet per household per month.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (includes microchip, rabies vaccine, rabies tag)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull or pit bull mix spay or neuter",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, spayed or neutered pet, 1 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, spayed or neutered pet, 3 years",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Enroll in person on the first Wednesday of each month (second Wednesday if the first is a national holiday); doors open 7:30 AM; bring photo ID with a Peoria County address and the fee; do not bring the pet.",
+   "hours": "Enrollment first Wednesday of the month from 7:30 AM; shelter adoptions Mon-Sat 12 p.m.-5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, and pit bull type dogs",
+   "src": [
+    "https://www.peoriacounty.gov/168/Spaying-Neutering-Pets",
+    "https://www.peoriacounty.gov/176/License-Your-Pet",
+    "https://www.peoriacounty.gov/1348/Animal-Protection-Services-PCAPS",
+    "https://www.peoriacounty.gov/1218/Pet-Owners"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2459,6 +2517,77 @@
     [
      "Paws Humane Society",
      "https://www.pawshumane.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Morton": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Peoria County Animal Protection Services",
+     "https://www.peoriacounty.gov/",
+     "recorded"
+    ],
+    [
+     "Tazewell County Animal Control",
+     "https://tazewell-il.gov/animalcontrol/",
+     "no prices or services published"
+    ],
+    [
+     "Neighborhood House Critter Meals on Wheels (via Morton Community Foundation)",
+     "https://mortoncommunityfoundation.org/critter-meals-on-wheels",
+     "no prices or services published"
+    ],
+    [
+     "Tazewell Humane Society",
+     "https://www.tazewellhumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "The For Keeps Project",
+     "https://www.forkeepsproject.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Palatine": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Palatine Township Food Pantry",
+     "https://palatinetownship-il.gov/services/food-pantry-department/",
+     "not low-cost"
+    ],
+    [
+     "Village of Palatine Animal Control",
+     "https://palatine.il.us/294/Animal-Control",
+     "closed"
+    ],
+    [
+     "Paws for a Cause Vet Care",
+     "https://www.paws4acause.org/",
+     "already have"
+    ],
+    [
+     "Cook County Animal and Rabies Control Paw-Some Pets Project",
+     "https://www.cookcountyil.gov/pawsomepets",
+     "closed"
+    ],
+    [
+     "Anti-Cruelty Society pet food pantries",
+     "https://anticruelty.org/pantries",
+     "already have"
+    ],
+    [
+     "Heartland Animal Shelter",
+     "https://www.heartlandanimalshelter.org/",
      "no prices or services published"
     ]
    ]
