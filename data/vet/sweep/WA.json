@@ -1599,6 +1599,276 @@
     "https://doneycoe.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Concern for Animals",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Olympia",
+   "street": "1414 State Ave NE",
+   "zip": "98506",
+   "phone": "(360) 456-8176",
+   "website": "https://www.concernforanimals.org/",
+   "service_area": "Thurston, Mason, Lewis and Grays Harbor counties",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Concern for Animals is an Olympia nonprofit that has served pets and owners in Thurston, Mason, Lewis and Grays Harbor counties since 1980. It helps income-qualified owners pay for non-routine and emergency veterinary care through medical vouchers redeemed at a network of more than 35 partner clinics, runs a weekly pet food bank, and offers a separate voucher program for low-income seniors. Owners call first to confirm they qualify.",
+   "services": [
+    "medical vouchers for non-routine and emergency vet care",
+    "weekly pet food bank with food, litter and supplies",
+    "senior owner voucher program covering up to $300 of vet care",
+    "small animal assistance program"
+   ],
+   "eligibility": "Must live in Thurston, Mason, Lewis or Grays Harbor County and meet the group's income requirements. Vouchers cover cats, dogs, small mammals, standard reptiles and birds; not exotics or farm animals. Vouchers cannot be used for routine care such as wellness exams. The senior program also requires the owner to be 60 or older.",
+   "prices": [
+    {
+     "item": "senior owner voucher (maximum value)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (360) 456-8176 to check eligibility. Pet food bank visits need an appointment booked by Friday of the week before; held every Tuesday at the Olympia office and on the fourth Tuesday monthly in Elma and McCleary.",
+   "hours": "Office Mon-Thu 10am-4pm; phone Mon-Fri 10am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs, small mammals, birds, standard reptiles",
+   "src": [
+    "https://www.concernforanimals.org/",
+    "https://www.concernforanimals.org/pet-food-bank",
+    "https://www.concernforanimals.org/veterinary-cost-assistance",
+    "https://www.concernforanimals.org/services-for-seniors",
+    "https://www.concernforanimals.org/our-veterinary-partners"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Thurston County Food Bank Pet Food",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Olympia",
+   "street": "220 Thurston Ave NE",
+   "zip": "98501",
+   "phone": "360.352.8597",
+   "website": "https://thurstoncountyfoodbank.org/",
+   "service_area": "Olympia, Lacey, Tumwater and surrounding Thurston County",
+   "run_by": "nonprofit food bank (501(c)(3))",
+   "about": "Thurston County Food Bank gives out dog and cat food at its Olympia and Lacey food pantries as part of a full pantry visit. The pet food is supplied by regular donations from the Humane Society and from individuals. The food bank also lists baby items, birthday bags and a community kiosk with referrals for housing and health services. Pantry schedules are posted on its calendar page.",
+   "services": [
+    "pet food available during a full pantry visit",
+    "Olympia food pantry",
+    "Lacey food pantry and farm stand"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Visit the Olympia or Lacey pantry for a full visit; call 360.352.8597 for locations and schedules.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://thurstoncountyfoodbank.org/services",
+    "https://thurstoncountyfoodbank.org/services/client-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "BluePearl Pet Hospital Olympia",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Olympia",
+   "street": "2432 Heritage Ct SW",
+   "zip": "98502",
+   "phone": "360.810.8885",
+   "website": "https://bluepearlvet.com/hospital/olympia-wa/",
+   "service_area": "Olympia, Tumwater and south Puget Sound",
+   "run_by": "BluePearl emergency and specialty hospital",
+   "about": "BluePearl Olympia is an emergency and specialty hospital north of Highway 101 and west of Capitol Lake. Its website lists emergency care 24/7 with no appointment needed, and recommends calling ahead. Specialty visits are by referral and appointment on weekdays. It was formerly Olympia Veterinary Specialists and joined BluePearl in 2023. The site lists CareCredit among its payment resources.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by referral",
+    "critical care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency: walk in, calling ahead is requested at 360.810.8885. Specialty: by appointment, usually referred by your regular vet.",
+   "hours": "Emergency 24/7; specialty Mon-Fri 8am-5pm",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit listed on the site",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/olympia-wa/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pawsitive Alliance",
+   "kinds": [
+    "microchip",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Bellevue",
+   "phone": "(206) 486-4738",
+   "website": "https://pawsitivealliance.org/",
+   "service_area": "Puget Sound region and Yakima County; statewide spay/neuter support",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Pawsitive Alliance is a Bellevue nonprofit working to keep cats and dogs with their people. Its pet retention program gives free pet food, supplies, ID tags and microchips to people facing homelessness or financial strain. Its spay and neuter work expands low-cost surgery options across Washington and includes a Safety Net program that covers all or part of a cat's surgery at select clinics for owners who cannot afford it.",
+   "services": [
+    "free pet food and supplies",
+    "free pet ID tags and microchips",
+    "Safety Net spay/neuter funding for cats at select clinics",
+    "community cat spay/neuter support"
+   ],
+   "eligibility": "Pet supplies are for people experiencing housing or financial instability.",
+   "prices": [],
+   "booking": "Email info@pawsitivealliance.org or call (206) 486-4PET.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.pawsitivealliance.org/",
+    "https://pawsitivealliance.org/pet-retention-program/",
+    "https://pawsitivealliance.org/spay-and-neuter-programs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "BluePearl Pet Hospital Kirkland",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Kirkland",
+   "street": "11814 115th Ave NE Bldg. J",
+   "zip": "98034",
+   "phone": "425.823.9111",
+   "website": "https://bluepearlvet.com/hospital/kirkland-wa/",
+   "service_area": "Kirkland, Redmond, Bellevue, Bothell, Kenmore, Woodinville and nearby Eastside",
+   "run_by": "BluePearl emergency and specialty hospital",
+   "about": "BluePearl Kirkland is an emergency and specialty animal hospital in north Kirkland, just off I-405, serving the Eastside including Redmond, Bellevue, Bothell, Kenmore and Woodinville. Its website lists emergency care as 24/7 with no appointment required, and asks owners to call ahead so staff can prepare. The site advertises emergency, critical care and surgery consultations at $199 and lists a CareCredit payment option. Specialty visits are by appointment, usually on referral from a primary care vet.",
+   "services": [
+    "24/7 emergency care",
+    "critical care",
+    "surgery and specialty consultations"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "emergency, critical care and surgery consultation",
+     "price": "$199",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Emergency: no appointment, call 425.823.9111 ahead of arrival. Specialty: request an appointment.",
+   "hours": "Emergency 24/7",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit listed on the site",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/kirkland-wa/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Kirkland": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Kirkland",
+     "https://bluepearlvet.com/hospital/kirkland-wa/",
+     "recorded"
+    ],
+    [
+     "Pawsitive Alliance",
+     "https://pawsitivealliance.org/",
+     "recorded"
+    ],
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-progr",
+     "already have"
+    ],
+    [
+     "Seattle Humane",
+     "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+     "already have"
+    ],
+    [
+     "Homeward Pet Food Bank",
+     "https://www.homewardpet.org/homeward-pet-food-bank/",
+     "no prices or services published"
+    ],
+    [
+     "Pasado's Safe Haven",
+     "https://www.pasadosafehaven.org/what-we-do/pet-services/pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.goodneighborvet.org/",
+     "page would not load"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://www.seattlevetoutreach.org/",
+     "page would not load"
+    ],
+    [
+     "One Health Clinic",
+     "https://www.onehealthclinic.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Olympia": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Concern for Animals",
+     "https://www.concernforanimals.org/",
+     "recorded"
+    ],
+    [
+     "Thurston County Food Bank",
+     "https://thurstoncountyfoodbank.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Olympia",
+     "https://bluepearlvet.com/hospital/olympia-wa/",
+     "recorded"
+    ],
+    [
+     "Pasado's Safe Haven Thurston County",
+     "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/thurston-county-spay-neuter-and-vaccines/",
+     "already have"
+    ],
+    [
+     "Joint Animal Services",
+     "https://www.thurstoncountywa.gov/departments/public-health-and-social-services/animal-services",
+     "page would not load"
+    ],
+    [
+     "Humane Society for Tacoma & Pierce County",
+     "https://www.thehumanesociety.org/services-resources/spay-neuter/spay-neuter-resources/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
