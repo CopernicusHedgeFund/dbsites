@@ -2801,6 +2801,339 @@
    "state": "FL",
    "checked": "December 2026",
    "open_24h_confirmed": false
+  },
+  {
+   "name": "Humane Society of Tampa Bay Pinellas Animal Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Clearwater",
+   "street": "2907 FL-590, Ste. 5",
+   "zip": "33759",
+   "phone": "727-797-7722 ext. 100",
+   "website": "https://hstb.org/veterinary-services/",
+   "service_area": "Pinellas County; open to residents of any county",
+   "run_by": "nonprofit humane society (merged with Humane Society of Pinellas)",
+   "about": "Humane Society of Tampa Bay opened a vaccination and wellness clinic in Clearwater in November 2026 on State Road 590, near its Pinellas shelter campus. The society calls its veterinary care donor-subsidized and affordable, and both its Tampa hospital and the Clearwater clinic are open to the public with no income limits or other requirements. The Clearwater clinic is not a full hospital: it does wellness exams, vaccines, microchips and basic care for dogs and cats, and visits are by appointment only with a non-refundable deposit.",
+   "services": [
+    "vaccinations",
+    "wellness exams",
+    "microchipping",
+    "dog and cat veterinary care by appointment",
+    "vaccine special"
+   ],
+   "eligibility": "No income restrictions and no other requirements; open to anyone.",
+   "prices": [
+    {
+     "item": "rabies and distemper vaccine special (Mon-Thu), per pet",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 727-797-7722 ext. 100; veterinary services are by appointment only with a $25 non-refundable deposit.",
+   "hours": "Mon-Thu 7:00 AM-3:00 PM",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hstb.org/veterinary-services/",
+    "https://hstb.org/pet-assistance/"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "TLC PetSnip",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Lakeland",
+   "phone": "863-686-7647",
+   "website": "https://tlcpetsnip.org/",
+   "service_area": "Polk County",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "TLC PetSnip is a Lakeland-area community veterinary clinic whose stated aim is accessible, high-quality spay and neuter surgery and wellness care for pets and community animals regardless of cost barriers. Its surgery center opened on August 2, 2022 and handles high-volume surgeries. The clinic posts wellness prices for exams, vaccines, microchips and puppy and kitten packages, offers dental procedures and euthanasia, and runs a donor-funded voucher program that helps Polk County families who could not otherwise afford a spay or neuter.",
+   "services": [
+    "spay and neuter surgery",
+    "wellness and vaccine exams",
+    "puppy and kitten packages",
+    "microchip with registration",
+    "dental procedures",
+    "euthanasia",
+    "online pharmacy",
+    "TLC PetSnip voucher program"
+   ],
+   "eligibility": "Voucher program is aimed at Polk County families who may not be able to afford surgery; wellness services are posted for all clients.",
+   "prices": [
+    {
+     "item": "healthy/vaccine exam",
+     "price": "$41",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick/injured exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DA2PPv",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package #1",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package #3 (with rabies and microchip)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package #3 (with rabies, FeLV and microchip)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic annual adult canine",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic adult feline",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online through the clinic site or call 863-686-7647. Surgery drop-off 7:30 AM for dogs and 8:00 AM for cats; no food after midnight.",
+   "hours": "",
+   "payment": "CareCredit payment options mentioned on the services page.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.tlcpetsnip.com/",
+    "https://tlcpetsnip.org/spayneuter",
+    "https://tlcpetsnip.org/annual-services",
+    "https://tlcpetsnip.org/tlc-petsnip-voucher-program"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "SPCA Florida Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Lakeland",
+   "street": "5850 Brannen Rd S",
+   "zip": "33813",
+   "phone": "863-646-7722",
+   "website": "https://www.spcavetclinic.org",
+   "service_area": "Polk County and surrounding area",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA Florida Veterinary Clinic is the public clinic of the nonprofit SPCA Florida at its Brannen Road campus in Lakeland. It offers wellness exams, vaccines, microchips, dental care, X-rays and a high-volume spay and neuter service with posted weight-based prices, and sends every surgery patient home with pain medication. Backyard cat spay/neuter has its own lower fee. A scheduling deposit is taken for surgeries and exams and applied to the bill, and a biohazard disposal fee applies to most services.",
+   "services": [
+    "spay and neuter surgery",
+    "wellness exams and vaccines",
+    "puppy and kitten wellness packages",
+    "dental exams and cleanings",
+    "microchipping",
+    "X-rays and labs",
+    "in-house pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "feline spay",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$136",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "backyard cat spay/neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay up to 50 lbs",
+     "price": "$247",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 50 to 70 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 71 to 89 lbs",
+     "price": "$282",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 90 to 109 lbs",
+     "price": "$301",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 110 lbs or more",
+     "price": "$392",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter up to 50 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 50 to 70 lbs",
+     "price": "$237",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 71 to 98 lbs",
+     "price": "$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 90 lbs or more",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy wellness package",
+     "price": "$168",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten wellness package",
+     "price": "$157",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling deposit, spay/neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling deposit, physical exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "biohazard disposal fee (most services)",
+     "price": "$7.60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 863-646-7722 or email the clinic to book; a deposit is due when booking.",
+   "hours": "Mon-Fri 7:30 AM-4 PM; closed Sat and Sun",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcavetclinic.org",
+    "https://www.spcavetclinic.org/services",
+    "https://www.spcaflorida.org/"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "SPCA Florida Food Assistance Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lakeland",
+   "street": "5850 Brannen Rd S",
+   "zip": "33813",
+   "phone": "863-577-4600",
+   "website": "https://www.spcaflorida.org/food-assistance",
+   "service_area": "Polk County residents",
+   "run_by": "nonprofit SPCA",
+   "about": "SPCA Florida runs a monthly drive-up pet food distribution on its Lakeland campus for Polk County families on public assistance. The program hands out about 4,000 pounds of donated dog and cat food each month. Households qualify by showing proof of benefits such as food stamps, SSI, disabled veteran benefits or unemployment, and stay approved through the calendar year. Food is first come, first served, and all pets in the program must be spayed or neutered or show documentation within three months of signup.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "drive-up pickup"
+   ],
+   "eligibility": "Polk County residents with proof of public assistance (welfare, food stamps, Social Security or SSI disability, disabled veteran benefits, unemployment); valid Florida driver license for pickup; pets must be spayed or neutered (documentation within three months of signup); requalify each January.",
+   "prices": [],
+   "booking": "Call the SPCA to schedule an appointment; pickup is drive-up.",
+   "hours": "Fourth Sunday of every month, 9-11 a.m.",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcaflorida.org/food-assistance"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
   }
  ],
  "cities2": {
@@ -2998,6 +3331,87 @@
      "UrgentVet St. Johns",
      "https://urgentvet.com/location/st-johns",
      "not low-cost"
+    ]
+   ]
+  },
+  "Clearwater": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Tampa Bay Pinellas Clinic",
+     "https://hstb.org/",
+     "recorded"
+    ],
+    [
+     "Pinellas County Animal Services",
+     "https://pinellas.gov/pinellas-county-community-resources/",
+     "already have"
+    ],
+    [
+     "SPCA Tampa Bay",
+     "https://spcatampabay.org/pet-food-banks/",
+     "already have"
+    ],
+    [
+     "Friends of Strays",
+     "https://www.friendsofstrays.org/",
+     "not low-cost"
+    ],
+    [
+     "Pet Pal Animal Clinic",
+     "https://petpalanimalclinic.com",
+     "already have"
+    ],
+    [
+     "Humane Society of Pinellas",
+     "https://www.humanepinellas.org/",
+     "page would not load"
+    ],
+    [
+     "Operation SNIP",
+     "http://operationsnipfl.org",
+     "page would not load"
+    ]
+   ]
+  },
+  "Lakeland": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "TLC PetSnip",
+     "https://tlcpetsnip.org/",
+     "recorded"
+    ],
+    [
+     "SPCA Florida Veterinary Clinic",
+     "https://www.spcavetclinic.org",
+     "recorded"
+    ],
+    [
+     "SPCA Florida Food Assistance Program",
+     "https://www.spcaflorida.org/food-assistance",
+     "recorded"
+    ],
+    [
+     "Polk County Animal Control",
+     "https://www.polkcountyfl.net/animal-control",
+     "page would not load"
+    ],
+    [
+     "UrgentVet Lakeland",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Street Cat Project of Polk County",
+     "https://www.streetcatproject.org/",
+     "no prices or services published"
     ]
    ]
   }
