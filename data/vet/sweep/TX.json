@@ -3533,6 +3533,101 @@
     "https://texasfoundationac.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Low Cost Pet Vax",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Irving",
+   "phone": "817-282-1000",
+   "website": "https://lowcostpetvaccinations.net/",
+   "service_area": "Weekend pop-up clinics across Dallas-Fort Worth (including Arlington, Dallas, Farmers Branch, Fort Worth, Garland, Irving and Mesquite), plus Austin, San Antonio, Houston and Waco; Grand Prairie is served by a mobile stop listed by the city",
+   "run_by": "locally and family owned mobile vaccination company",
+   "about": "A fully mobile vaccination service that sets up tents in partner parking lots on weekends across Texas, with a licensed veterinarian on site at each stop. No appointment is needed: owners scan a QR code at check-in, then wait in the car. Prices are posted with no exam, office-visit or medical-waste fees. It sells single vaccines, dog and puppy packages, heartworm tests and prevention, and low-cost microchips. Typical hours are 9am to 4pm Saturdays and 10am to 4pm Sundays. Dogs must be leashed and cats in carriers.",
+   "services": [
+    "rabies vaccine (one-year)",
+    "DHPP, leptospirosis, bordetella and canine flu vaccines for dogs",
+    "FVRCP and feline leukemia vaccines for cats",
+    "heartworm tests and prevention",
+    "dog and puppy vaccine packages",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (dog)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine flu vaccine",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$29",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine (cat)",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Just Vax Plus dog package (rabies, DHPP, bordetella, leptospirosis)",
+     "price": "$69",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog Yearly Complete package (Just Vax Plus and heartworm test)",
+     "price": "$84",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip added to a package",
+     "price": "$21 (normally $35)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk up to a posted weekend clinic; no appointment. Check the schedule page for the stop nearest you.",
+   "hours": "Typically Sat 9am-4pm, Sun 10am-4pm at each stop",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lowcostpetvaccinations.net/",
+    "https://www.lowcostpetvaccinations.net/services/individual-vaccination-prices/",
+    "https://www.lowcostpetvaccinations.net/services/vaccination-packages-prices/",
+    "https://www.lowcostpetvaccinations.net/how-do-your-pet-vaccination-clinics-work/",
+    "https://www.gptx.org/Departments/Animal-Services/Animal-Services-Resources/Vaccination-Clinics"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4139,6 +4234,49 @@
      "Humane Tomorrow",
      "https://humanetomorrow.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Grand Prairie": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Low Cost Pet Vax",
+     "https://lowcostpetvaccinations.net/",
+     "recorded"
+    ],
+    [
+     "Grand Prairie Animal Services",
+     "https://www.gptx.org/Departments/Animal-Services",
+     "not low-cost"
+    ],
+    [
+     "Low Cost Pet Vet",
+     "https://lowcostpetvet.net/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Network Dallas Clinic",
+     "https://spayneuternet.org/services",
+     "already have"
+    ],
+    [
+     "SPCA of Texas Myron K. Martin Spay/Neuter and Wellness Clinic",
+     "https://spca.org/",
+     "already have"
+    ],
+    [
+     "Operation Kindness Humane Society Community Initiatives",
+     "https://www.operationkindness.org/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Grand Prairie",
+     "https://www.veg.com/locations/texas/grand-prairie",
+     "no prices or services published"
     ]
    ]
   }
