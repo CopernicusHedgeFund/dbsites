@@ -5030,6 +5030,103 @@
     "https://vcahospitals.com/california-veterinary-specialists-ontario/departments/emergency-critical-care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of San Bernardino Valley Low Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "bill_help"
+   ],
+   "city": "San Bernardino",
+   "street": "374 W. Orange Show Road",
+   "zip": "92408",
+   "phone": "909-386-1400",
+   "website": "https://hssbv.org/our-veterinary-clinic/",
+   "service_area": "San Bernardino and surrounding communities, including the Rancho Cucamonga area; senior assistance for Riverside and San Bernardino county residents",
+   "run_by": "nonprofit humane society (not a shelter or animal control agency)",
+   "about": "The Humane Society of San Bernardino Valley runs a low-cost clinic for dogs and cats that charges the same reduced prices every day. It does spay and neuter surgery, vaccines, vet exams, heartworm, parasite and FeLV/FIV tests, parasite treatment, microchips and euthanasia. Surgeries are by appointment only, booked by phone on the first business day of the month for the next month, with a deposit. Walk-in vaccines are limited, plus a walk-in Saturday shot clinic on the first and third Saturday. The society also has limited funds for seniors and for pets of people who are homeless. It is not a full-service hospital.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccines including a walk-in Saturday shot clinic",
+    "vet exams, heartworm, parasite and FeLV/FIV testing",
+    "microchip implants",
+    "euthanasia services",
+    "senior citizen and homeless pet care assistance while funding lasts"
+   ],
+   "eligibility": "Open to the public. Senior Citizen Assistance Program: age 66 and up, living in Riverside or San Bernardino County, maximum income of $3,000 a month for one person, first come first served while funding lasts. Elective surgery for bulldogs, pugs, French bulldogs and Boston terriers was temporarily suspended at last check.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$85.00 to $105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$110.00 to $135.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 30 pounds",
+     "price": "$125.00 to $150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 30 pounds",
+     "price": "$135.00 to $160.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31 to 50 pounds",
+     "price": "$150.00 to $175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31 to 50 pounds",
+     "price": "$160.00 to $188.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51 to 75 pounds",
+     "price": "$170.00 to $195.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51 to 75 pounds",
+     "price": "$180.00 to $205.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 76 pounds and over",
+     "price": "$190.00 to $215.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 76 pounds and over",
+     "price": "$200.00 to $225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable surgery deposit per dog",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 909-386-1400. Spay and neuter appointments open on the first business day of each month for the following month; vaccines and basic services by appointment or limited walk-in; Saturday shot clinic is walk-in only.",
+   "hours": "Mon-Fri 8:30 am-4:30 pm; Saturday shot clinic 1st and 3rd Saturday 8:00 am-12:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check with matching government ID, Visa, Mastercard and Discover with matching ID; no American Express; no third-party payment or phone payment.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hssbv.org/",
+    "https://hssbv.org/our-veterinary-clinic/",
+    "https://hssbv.org/financial-assistance/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6431,6 +6528,49 @@
      "El Gato Veterinary Hospital",
      "https://elgatovet.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Rancho Cucamonga": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of San Bernardino Valley",
+     "https://hssbv.org/our-veterinary-clinic/",
+     "recorded"
+    ],
+    [
+     "Inland Valley Humane Society and SPCA Low-Cost Vet",
+     "https://www.ivhsspca.org/low-cost-vet",
+     "already have"
+    ],
+    [
+     "San Bernardino County Animal Care Spay and Neuter Vouchers",
+     "https://animalcare.sbcounty.gov/?p=18979",
+     "already have"
+    ],
+    [
+     "San Bernardino County Animal Care spay and neuter resources",
+     "https://animalcare.sbcounty.gov/spay-and-neuter-resources/",
+     "page would not load"
+    ],
+    [
+     "VCA California Veterinary Specialists Ontario",
+     "https://vcahospitals.com/california-veterinary-specialists-ontario/hospital",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Rancho Cucamonga",
+     "https://veg.com/locations/california/rancho-cucamonga",
+     "no prices or services published"
+    ],
+    [
+     "City of Rancho Cucamonga Spay It Forward",
+     "https://www.cityofrc.us/events/spay-it-forward",
+     "page would not load"
     ]
    ]
   }
