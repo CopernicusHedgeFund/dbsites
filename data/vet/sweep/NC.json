@@ -2244,6 +2244,267 @@
     "https://ncvetspecialists.com/emergency/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Stand For Animals Lake Norman Nonprofit Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Mooresville",
+   "street": "2714 Charlotte Hwy",
+   "zip": "28117",
+   "phone": "(704) 970-2711",
+   "website": "https://standforanimals.org/",
+   "service_area": "Lake Norman/Mooresville area; same nonprofit also runs clinics in Charlotte (224 W. 32nd Street) and Pineville (10833 Pineville Road) with identical prices",
+   "run_by": "nonprofit veterinary clinic (operating since 2011)",
+   "about": "Stand For Animals is a nonprofit veterinary clinic network, and its Lake Norman clinic is on Charlotte Highway in Mooresville. It publishes one price list for all three of its locations: low-cost spay and neuter for dogs and cats, $20 vaccines, wellness and sick visits, dental cleanings and microchips. Walk-in appointments are offered on Tuesdays at the Lake Norman clinic. Clients can ask for no-interest payment plans that must be paid off within 90 days, and can email for financial assistance. Each clinic also keeps a pet food pantry for pet owners in emergencies, stocked with help from regional food banks.",
+   "services": [
+    "dog and cat spay and neuter",
+    "wellness exams and vaccine clinic visits",
+    "sick pet visits",
+    "dental cleanings",
+    "microchips",
+    "heartworm, FeLV/FIV and fecal testing",
+    "pet food pantry for emergencies",
+    "financial assistance and no-interest payment plans"
+   ],
+   "eligibility": "Open to the public; financial assistance is requested by email with name, phone, clinic location, the pet's needs and how much the owner can contribute. Payment plans must be paid within 90 days. A current rabies vaccine is required (given for $20 if not current).",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, 40-75 lbs",
+     "price": "+ $25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, 76-95 lbs",
+     "price": "+ $50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog surgery surcharge, over 96 lbs",
+     "price": "+ $75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Essentials annual visit",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual office visit",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick office visit",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic visit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, DHAPP or FVRCP vaccine (each)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella, leptospirosis or feline leukemia vaccine (each)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "routine dental cleaning",
+     "price": "$225+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call (704) 970-2711; walk-in appointments on Tuesdays at Lake Norman. Mention a payment plan when requesting the appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "No-interest payment plans, paid in full within 90 days; financial assistance by email request to fa@standforanimals.org.",
+   "species": "dogs and cats",
+   "src": [
+    "https://standforanimals.org/",
+    "https://standforanimals.org/services-and-products/pricing/",
+    "https://standforanimals.org/locations/",
+    "https://standforanimals.org/resources/financial-assistance/",
+    "https://standforanimals.org/about-us/why-choose-stand-for-animals/",
+    "https://standforanimals.org/support-our-work/medical-assistance-fund/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "city": "Mooresville",
+   "street": "2106 Charlotte Hwy",
+   "zip": "28117",
+   "phone": "704-663-3330",
+   "run_by": "nonprofit animal shelter",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "name": "Lake Norman Humane Low-Cost Spay and Neuter Service",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "website": "https://lakenormanhumane.org/spayneuter-services/",
+   "service_area": "Lake Norman, Mooresville and Iredell County area; open to the public",
+   "about": "Lake Norman Humane, a nonprofit shelter in Mooresville, offers low-cost spay and neuter surgery to the public through clinics held twice a month with limited space. Animals ride to the Gaston Low Cost Spay/Neuter Clinic in Gastonia at 7am and come back the same evening. Owners request an appointment through an inquiry form and a staff member follows up. Vaccines, microchips and tests are only given at the time of surgery, by the Gastonia clinic's medical staff. The shelter is also raising money for its own in-house spay/neuter clinic.",
+   "services": [
+    "cat and dog spay and neuter",
+    "rabies and distemper vaccines at surgery",
+    "microchipping at surgery",
+    "transport to and from the Gastonia surgery clinic"
+   ],
+   "eligibility": "Open to the public. Proof of current rabies and distemper (cats) or distemper/parvo (dogs) vaccination is needed before booking; otherwise vaccines are given at surgery for an extra $20 each. Feline leukemia vaccine needs a negative FIV/FeLV test.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 0-80 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 81-99 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 100+ lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper or distemper/parvo vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the online appointment inquiry form; a Lake Norman Humane representative contacts you with availability. Cancel at least 48 hours ahead or prepaid money is not refunded.",
+   "hours": "Shelter: Tue, Wed, Fri 12-7pm; Sat 11am-4pm; closed Sun, Mon, Thu",
+   "src": [
+    "https://lakenormanhumane.org/spayneuter-services/",
+    "https://lakenormanhumane.org/contact/",
+    "https://lakenormanhumane.squarespace.com/givingwithgrace"
+   ]
+  },
+  {
+   "state": "NC",
+   "city": "Mooresville",
+   "street": "2106 Charlotte Hwy",
+   "zip": "28117",
+   "phone": "704-663-3330",
+   "run_by": "nonprofit animal shelter",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "name": "Lake Norman Humane Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "website": "https://lakenormanhumane.org/food-bank/",
+   "service_area": "Iredell County residents; pickup in Statesville",
+   "about": "Lake Norman Humane runs its community pet food pantry together with Iredell County Animal Services. Since July 1, 2025 the donated food is moved weekly to the county shelter in Statesville, and Iredell County residents pick it up there. Recipients show a valid ID and may take food once a month per household while supplies last. The pantry runs on a pay-it-forward model, with donations from individuals, companies and volunteers.",
+   "services": [
+    "free pet food for Iredell County residents",
+    "monthly pickup at Iredell County Animal Services in Statesville"
+   ],
+   "eligibility": "Iredell County residents with valid ID; one visit per household per month, while supplies last.",
+   "prices": [],
+   "booking": "Go to Iredell County Animal Services, 430 Bristol Drive, Statesville with ID during pickup hours. Questions: info@lakenormanhumane.org or 704-663-3330.",
+   "hours": "Pickup Monday-Friday 12-5pm, Saturday 12-2pm (Iredell County Animal Services)",
+   "src": [
+    "https://lakenormanhumane.org/food-bank/",
+    "https://lakenormanhumane.squarespace.com/food-bank"
+   ]
   }
  ],
  "cities2": {
