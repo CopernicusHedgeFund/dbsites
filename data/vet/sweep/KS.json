@@ -317,72 +317,81 @@
    "name": "Great Plains SPCA Low Cost Public Spay/Neuter",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Merriam",
-   "street": "5428 Antioch Dr",
+   "street": "5428 Antioch Drive",
    "zip": "66202",
-   "phone": "(913) 808-3347",
+   "phone": "913-808-3347",
    "website": "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
-   "service_area": "Kansas City metro, including Overland Park, Olathe and Lenexa",
-   "run_by": "nonprofit SPCA",
+   "service_area": "Kansas City metro; animal control for Prairie Village, Leawood, Lenexa and other Johnson County cities uses this shelter",
+   "run_by": "nonprofit SPCA shelter",
    "about": "Great Plains SPCA in Merriam offers low-cost spay and neuter surgery for friendly indoor pets of the public (feral cats go through its separate TNR page). Owners reserve online with a $20 non-refundable fee, pay the surgery price at pickup, and may add vaccines. Packages include a one-year rabies vaccine for pets over 3 months and a microchip. Pets go home the same day. The program serves about 7,000 pets a year in the metro.",
    "services": [
     "spay and neuter for dogs and cats",
-    "rabies vaccine included",
-    "microchip included",
-    "add-on DA2PP, bordetella and FVRCP vaccines",
-    "microchipping through intake"
+    "one-year rabies vaccine included with surgery for pets over 3 months",
+    "microchip included with surgery",
+    "add-on DA2PP, Bordetella and FVRCP vaccines at time of surgery",
+    "umbilical hernia repair and cryptorchid surgery as add-ons"
    ],
-   "eligibility": "Friendly indoor pets; pets over 2.5 lbs and at least 2 months old. No income test stated.",
+   "eligibility": "Friendly indoor pets only; pets must be over 2.5 lbs and at least 2 months old. Feral or community cats use the TNR page instead.",
    "prices": [
     {
-     "item": "reservation fee (not applied to surgery)",
+     "item": "reservation fee (non-refundable, not applied to surgery)",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "small dog under 25 lbs",
+     "item": "small dog (under 25 lbs) spay/neuter",
      "price": "$70",
      "as_shown": "December 2026"
     },
     {
-     "item": "medium dog 25-49 lbs",
+     "item": "medium dog (25-49 lbs) spay/neuter",
      "price": "$90",
      "as_shown": "December 2026"
     },
     {
-     "item": "large dog over 50 lbs",
+     "item": "large dog (over 50 lbs) spay/neuter",
      "price": "$120",
      "as_shown": "December 2026"
     },
     {
-     "item": "X-large dog over 100 lbs",
+     "item": "X-large dog (over 100 lbs) spay/neuter",
      "price": "$155",
      "as_shown": "December 2026"
     },
     {
-     "item": "female cat",
+     "item": "female cat spay",
      "price": "$50",
      "as_shown": "December 2026"
     },
     {
-     "item": "male cat",
+     "item": "male cat neuter",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "add-on vaccine DA2PP, FVRCP or bordetella",
-     "price": "$12 plus tax",
+     "item": "umbilical hernia repair with surgery",
+     "price": "$20 additional",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid surgery",
+     "price": "$30 additional",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "add-on DA2PP, FVRCP or Bordetella vaccine",
+     "price": "$12 each plus tax",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Reserve online when appointment releases open (the page said the next release was Nov 23 at 7am); staff then confirm the date. Surgery Monday to Friday; pickup 4:00-5:00pm same day.",
-   "hours": "Admissions Sun-Mon 9am-6pm, Tue-Sat 8am-7pm",
-   "open_24h_confirmed": false,
-   "payment": "Full payment due at pickup.",
+   "booking": "Reserve online through the shelter's reservation page and pay the deposit; staff then call to set the surgery date. Drop off at the Admissions & Lost Pet building. Appointment releases are announced on the page. Surgeries Monday-Friday; pets are picked up the same day 4:00pm-5:00pm.",
+   "hours": "Surgery Monday-Friday; pickup 4:00pm-5:00pm same day",
+   "payment": "Full payment due at pickup on surgery day.",
    "species": "dogs and cats",
    "src": [
     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/"
@@ -1202,6 +1211,42 @@
     "https://www.cowleycountyhumanesociety.org/spay-nueter-clinic",
     "https://www.cowleycountyhumanesociety.org/other-services",
     "https://www.cowleycountyhumanesociety.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Great Plains SPCA Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Merriam",
+   "street": "5428 Antioch Drive",
+   "zip": "66202",
+   "phone": "913-808-3347",
+   "website": "https://www.greatplainsspca.org/admissions-lost-pets/",
+   "service_area": "Open to the public; residents of Leawood, Lenexa, Prairie Village, Lake Quivira, Mission Hills and Bonner Springs get a discount",
+   "run_by": "nonprofit SPCA shelter",
+   "about": "The Great Plains SPCA admissions and lost pet center in Merriam microchips pets for the public every day. It is the shelter that receives animals from the animal control agencies of Prairie Village, Leawood, Lenexa, Lake Quivira, Mission Hills, Bonner Springs, the Johnson County Parks Department and the Johnson County Sheriff. The public vaccine clinic is not offered; microchipping is the walk-in service.",
+   "services": [
+    "microchipping for pets",
+    "walk-in admissions and lost pet reunification center"
+   ],
+   "eligibility": "Residents of Leawood, Lenexa, Prairie Village, Lake Quivira, Mission Hills and Bonner Springs get 10% off; others pay the standard fee.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Daily microchipping between 10am and 5pm at the admissions building.",
+   "hours": "Microchipping daily 10am-5pm; admissions Monday 8:00am-6:30pm, Tuesday-Sunday 8:00am-7:00pm",
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.greatplainsspca.org/admissions-lost-pets/",
+    "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/"
    ],
    "checked": "December 2026"
   }
