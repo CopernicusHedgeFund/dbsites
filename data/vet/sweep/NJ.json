@@ -355,6 +355,168 @@
     "https://www.morriscountynj.gov/Residents/Public-Safety/Rabies-Clinics"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Wayne Township Free Rabies Vaccination Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Wayne",
+   "street": "201 Dey Road",
+   "zip": "07470",
+   "phone": "",
+   "website": "https://waynetownship.com/health-home-page/animal-control/",
+   "service_area": "Wayne Township, Passaic County",
+   "run_by": "municipal health department (animal control)",
+   "about": "Wayne Township's animal control office says the township offers free rabies shots for dogs and cats. It holds a free rabies clinic twice a year, in May and in November, at the Town Garage on Dey Road. The page ties the shots to pet licensing: a dog or cat can be licensed once it has a current rabies vaccination, and proof of the vaccine is required with each license application.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats"
+   ],
+   "eligibility": "The page says free rabies vaccinations are offered to all dogs and cats; it does not state a residency requirement for the clinic.",
+   "prices": [
+    {
+     "item": "rabies vaccination at township clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinics are held in May and November at the Town Garage, 201 Dey Road, Wayne. Check the township animal control page for the current dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://waynetownship.com/health-home-page/animal-control/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "City of Bayonne Free Rabies Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Bayonne",
+   "street": "630 Avenue C",
+   "zip": "07002",
+   "phone": "201-858-6029",
+   "website": "https://www.bayonnenj.org/Departments/health-division",
+   "service_area": "Bayonne residents only",
+   "run_by": "city government (Mayor's office and City Clerk)",
+   "about": "The City of Bayonne holds a free rabies vaccination clinic for residents' dogs and cats in front of City Hall on a Saturday in November. The notice read for this record, posted October 30, 2025, set the clinic for Saturday, November 8, with dogs seen first and cats afterward. A licensed veterinarian gives the vaccine at no charge. Dogs must be leashed, cats must be in carriers, and an adult must bring each animal.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats"
+   ],
+   "eligibility": "Only dogs and cats owned by Bayonne residents; pets must be at least four months old. Other animals are not vaccinated.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "free",
+     "as_shown": "October 2025 notice for the November 8, 2025 clinic"
+    }
+   ],
+   "booking": "Walk up on clinic day with a registration form (a form is linked on the city notice). Questions go to the Registrar in the City Clerk's Office at 201-858-6029.",
+   "hours": "November 8, 2025 clinic: dogs 9:00 a.m.-11:00 a.m., cats 11:00 a.m.-12:00 noon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bayonnenj.org/News/View/12149/free-rabies-clinic-for-residents-dogs-and-cats-in-front-of-city-hall-on-saturday-november-8"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Wayne": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Wayne Township Animal Control (free rabies clinics)",
+     "https://waynetownship.com/health-home-page/animal-control/",
+     "recorded"
+    ],
+    [
+     "Wayne Township Animal Shelter",
+     "https://waynetownship.com/health-home-page/animal-shelter-main/",
+     "no prices or services published"
+    ],
+    [
+     "Wayne Township Animal Shelter spay and neuter page (points to Passaic County mob",
+     "https://waynetownship.com/health-home-page/animal-shelter-main/animal-shelter-spay-neuter/",
+     "no prices or services published"
+    ],
+    [
+     "Passaic County SPCA Pet Pantry",
+     "https://pc-spca.org/pet-pantry",
+     "already have"
+    ],
+    [
+     "NJ Department of Health Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ],
+    [
+     "Animal Protection League of NJ low cost spay/neuter list",
+     "https://aplnj.org/find-help/low-cost-spay-neuter/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Clifton",
+     "https://www.veg.com/locations/new-jersey/clifton",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bayonne": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "City of Bayonne Free Rabies Clinic",
+     "https://www.bayonnenj.org/Departments/health-division",
+     "recorded"
+    ],
+    [
+     "City of Bayonne Animal Control (contracted to NJ Humane Society)",
+     "https://www.bayonnenj.org/Departments/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "NJ Humane Society",
+     "https://www.newjerseyhumanesociety.org/",
+     "no prices or services published"
+    ],
+    [
+     "Liberty Humane Society",
+     "https://libertyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Hoboken",
+     "https://veg.com/locations/new-jersey/hoboken",
+     "page would not load"
+    ],
+    [
+     "Hudson Regional Health Commission",
+     "https://www.hudsonregional.org/",
+     "not low-cost"
+    ],
+    [
+     "City of Bayonne trap-neuter-release notice",
+     "https://www.bayonnenj.org/News/View/10400/bayonne-asks-organizations-to-register-for-trap-neuter-release-program",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
