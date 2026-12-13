@@ -673,64 +673,82 @@
   },
   {
    "state": "CA",
-   "street": "",
-   "zip": "",
-   "phone": "",
-   "prices": [
-    {
-     "item": "spay/neuter, cat (2 lbs and up)",
-     "price": "$165",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "spay/neuter, small dog (2-30 lbs)",
-     "price": "$305",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "spay/neuter, medium dog (31-50 lbs)",
-     "price": "$365",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "spay/neuter, large dog (51-75 lbs)",
-     "price": "$425",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "spay/neuter, extra large dog (76+ lbs)",
-     "price": "$485",
-     "as_shown": "December 2026"
-    }
-   ],
-   "hours": "",
+   "checked": "December 2026",
    "open_24h_confirmed": false,
    "payment": "",
-   "eligibility": "Vaccine appointments are for residents of Pasadena Humane's service cities; proof of residence is required. Pets with a history of aggression, vaccine reactions or seizures may not be accepted for surgery or vaccines.",
-   "checked": "December 2026",
-   "service_area": "Pasadena Humane's animal care and control service cities including Altadena, Arcadia, Monrovia, San Marino and Sierra Madre",
-   "booking": "Spay/neuter via the clinic page; vaccine appointments booked online with the scheduling tool, opening the third week of each month for the next month.",
-   "city": "Pasadena",
+   "hours": "",
+   "species": "dogs and cats",
    "name": "Pasadena Humane Low-Cost Clinic",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "spay_neuter",
+    "vaccines"
    ],
-   "website": "https://pasadenahumane.org/pet-care/service-area/pasadena-ca/",
+   "city": "Pasadena",
+   "website": "https://pasadenahumane.org/services/affordable-vaccine-clinic",
+   "service_area": "Pasadena Humane's service areas: Altadena, Arcadia, Bradbury, Duarte, Glendale, La Canada-Flintridge, La Crescenta-Montrose, Monrovia, Pasadena, San Marino, Sierra Madre and South Pasadena",
    "run_by": "nonprofit humane society",
    "about": "Pasadena Humane offers a low-cost public clinic for spay and neuter surgery for dogs and cats, with a dedicated technician or veterinarian monitoring each animal and free post-op rechecks for spay or neuter concerns. It also runs an affordable vaccine clinic with low-cost vaccines, including rabies, and microchips for dogs and cats in its service cities. Vaccine appointments are limited, require proof of residence, allow a maximum of two pets per person per day, and open online in the third week of the month for the following month.",
    "services": [
-    "low-cost spay and neuter surgery for dogs and cats",
-    "low-cost vaccines including rabies",
+    "low-cost spay and neuter",
+    "rabies and core vaccines",
     "microchips",
-    "free post-surgery rechecks"
+    "dewormer and topical flea treatment"
    ],
-   "species": "dogs and cats",
+   "eligibility": "Residents of Pasadena Humane's service cities with proof of residence; pets with a history of aggression, vaccine reactions, seizures or current illness are not accepted; dogs must be licensed.",
+   "prices": [
+    {
+     "item": "rabies vaccine, dogs and cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine, dogs",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine, dogs",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cats",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyrantel dewormer",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "selamectin flea treatment",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book vaccine appointments online; spay/neuter dates are released monthly.",
    "src": [
     "https://pasadenahumane.org/pet-care/service-area/pasadena-ca/",
-    "https://pasadenahumane.org/services/affordable-vaccine-clinic"
+    "https://pasadenahumane.org/services/affordable-vaccine-clinic",
+    "https://pasadenahumane.org/?p=1537080"
    ]
   },
   {
@@ -1324,37 +1342,95 @@
   },
   {
    "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "",
+   "species": "dogs and cats",
    "name": "Mission Viejo Animal Services Low-Cost Vaccination and Microchip Clinics",
    "kinds": [
-    "vaccines",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "vaccines"
    ],
    "city": "Mission Viejo",
    "street": "28095 Hillcrest",
-   "zip": "",
-   "phone": "",
+   "zip": "92692",
+   "phone": "949-470-3045",
    "website": "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
-   "service_area": "Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita",
+   "service_area": "Residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita",
    "run_by": "city animal services",
-   "about": "Mission Viejo Animal Services holds low-cost vaccination and microchip clinics at the shelter on Hillcrest in Mission Viejo from 8:30 a.m. to 10:00 a.m., weather permitting, for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only. The city also lists drive-through pet vaccine clinics, where prices exclude a $3 per pet medical waste disposal fee, and a separate monthly clinic run by Heart4Pets that is open to all cat and dog owners by appointment only with pre-registration.",
+   "about": "Mission Viejo Animal Services holds low-cost vaccination and microchip clinics at its shelter on Hillcrest, from 8:30 to 10 a.m., weather permitting, for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only. Every vaccination carries a $2 medical disposal fee per pet. A rabies shot costs $12, the dog combination vaccine $25 and the cat FVRCP $30, and a microchip is $20. The city of Rancho Santa Margarita also lists a separate monthly appointment-only clinic run by H.E.A.R.T.",
    "services": [
-    "low-cost vaccination and microchip clinics at the Mission Viejo shelter",
-    "drive-through pet vaccine clinics",
-    "monthly Heart4Pets clinic open to all cat and dog owners by appointment"
+    "rabies and core vaccines",
+    "Bordetella, Lyme, rattlesnake and canine flu vaccines",
+    "FeLV vaccine for cats",
+    "microchips"
    ],
-   "eligibility": "Shelter clinics are for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only.",
-   "prices": [],
-   "booking": "Heart4Pets clinic: pre-register by appointment, call (714) 993-9193.",
-   "hours": "Shelter clinics 8:30 a.m. to 10:00 a.m., weather permitting",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "species": "dogs and cats",
+   "eligibility": "Residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine, dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella nasal vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella oral vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rattlesnake vaccine",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "K9 flu combo vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cats",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine, cats",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "AVID microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical disposal fee per pet",
+     "price": "$2",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Dates announced on the Mission Viejo Animal Services site; call 949-470-3045.",
    "src": [
     "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
-    "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination"
-   ],
-   "checked": "December 2026"
+    "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination",
+    "https://www.missionviejo.gov/department/animal-services"
+   ]
   },
   {
    "state": "CA",
