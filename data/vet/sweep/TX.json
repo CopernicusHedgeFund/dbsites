@@ -2170,6 +2170,357 @@
     "https://weatherfordtx.gov/3430/Trap-Neuter-Return-Program"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Mazie's Mission Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "dental",
+    "microchip"
+   ],
+   "city": "Plano",
+   "street": "6505 W Park Blvd #155",
+   "zip": "75093",
+   "phone": "972-306-2223",
+   "website": "https://www.maziesmission.org/",
+   "service_area": "Plano and North Texas; care limited to adopted shelter and rescue pets and rescue partners",
+   "run_by": "nonprofit (501(c)(3)) rescue hospital",
+   "about": "Mazie's Mission runs a full-service veterinary hospital in Plano built around homeless pets. It works with shelters, rescue groups and first responders, and is not open to the general public. People who adopted their pet from a rescue or municipal shelter can book discounted care with their adoption paperwork, and a separate heartworm program covers pets adopted from a shelter within the last 90 days. The hospital lists wellness, vaccines, spay and neuter, dental, microchips, radiographs, bloodwork and surgery.",
+   "services": [
+    "wellness exams",
+    "dog and cat vaccines",
+    "spay and neuter",
+    "dental cleaning",
+    "microchips",
+    "radiographs",
+    "in-house bloodwork",
+    "heartworm testing",
+    "heartworm treatment for shelter-adopted dogs",
+    "orthopedic and soft-tissue surgery"
+   ],
+   "eligibility": "Pets adopted from a rescue organization or municipal shelter; bring the adoption paperwork and agency ID. Not valid for pets bought from a pet store or breeder. The heartworm treatment program is only for shelter pets adopted in the last 90 days. Also serves rescue partners and first responders and military families.",
+   "prices": [
+    {
+     "item": "canine package (exam, rabies, distemper/parvo, bordetella, heartworm test, fecal)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline package (exam, rabies, FVRCP, leukemia, fecal, FeLV/FIV test)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 3-20 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 3-40 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "radiographs per view",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "two-injection heartworm treatment, dog 0-20 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the hospital to make an appointment; bring adoption paperwork and agency ID.",
+   "hours": "Mon-Fri 7am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.maziesmission.org/our-services",
+    "https://www.maziesmission.org/first-responders-program",
+    "https://www.maziesmission.org/heartworm-program",
+    "https://www.maziesmission.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SPCA of Texas Russell H. Perry Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Dallas",
+   "street": "2400 Lone Star Dr",
+   "zip": "75212",
+   "phone": "214-742-7722",
+   "website": "https://spca.org/resources/pet-needs/support-to-keep-your-pet/faqs-for-spca-of-texas-pet-pantry/",
+   "service_area": "North Texas; monthly drive-thru pantry events",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "The SPCA of Texas runs a pet food pantry for owners facing economic hardship. It holds monthly drive-thru events, listed on its site and Facebook page. Advance registration is required. Each household gets 4 to 30 pounds of pet food depending on the number of pets, while supplies last. The pantry is meant to supplement what an owner can provide, not to replace it.",
+   "services": [
+    "free dog and cat food at monthly pantry events",
+    "specialty food requests by email when possible"
+   ],
+   "eligibility": "Any pet owner experiencing economic hardship who needs temporary help feeding their pets; advance registration required.",
+   "prices": [],
+   "booking": "Register in advance for a pantry event; if you cannot attend, email helpmypet@spca.org to arrange another pickup time.",
+   "hours": "Monthly events; see the SPCA of Texas event list",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (other species sometimes available)",
+   "src": [
+    "https://spca.org/resources/pet-needs/support-to-keep-your-pet/faqs-for-spca-of-texas-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Don't Forget to Feed Me Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fort Worth",
+   "street": "",
+   "zip": "76147",
+   "phone": "817-334-0727",
+   "website": "https://dontforgettofeedme.org/",
+   "service_area": "North Texas through partner pantries (Fort Worth, Arlington, Denton, Lewisville and nearby)",
+   "run_by": "nonprofit (501(c)(3)) pet food bank",
+   "about": "Don't Forget to Feed Me collects donated pet food and passes it to partner food pantries and agencies around North Texas, which hand it out to their clients. It does not give food directly to individuals. Owners must visit a partner location and confirm eligibility there. The food is meant to keep pets in their homes, not for strays, feral colonies or fosters.",
+   "services": [
+    "pet food distributed through partner pantries",
+    "senior pet food program (Home, Not Alone)"
+   ],
+   "eligibility": "Must go through a partner location and confirm eligibility with it; food is for owned pets, not strays, ferals or fosters.",
+   "prices": [],
+   "booking": "See the partner list on the Get Help page and contact a partner pantry directly.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dontforgettofeedme.org/get-help/",
+    "https://dontforgettofeedme.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emergency Animal Hospital of Collin County",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Plano",
+   "street": "10225 Custer Rd",
+   "zip": "75025",
+   "phone": "(214) 547-9900",
+   "website": "https://www.eahcc.com/",
+   "service_area": "Collin County and surrounding area",
+   "run_by": "private emergency hospital",
+   "about": "Emergency Animal Hospital of Collin County is a private emergency and critical care hospital on Custer Road in Plano that says it has served the county for over 33 years. Its own site states it is open 24 hours a day, 7 days a week, every day of the year, and treats dogs and cats. It lists in-house diagnostics, bloodwork, radiographs, ultrasound, emergency surgery, fluid therapy, blood and plasma transfusions, oxygen kennels, endoscopy and EKGs. Patients are seen first come, first served, with life-threatening cases triaged ahead of stable ones. Payment is due in full at the time of service, and financing is accepted.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "emergency surgery",
+    "radiographs and ultrasound",
+    "bloodwork",
+    "blood and plasma transfusions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call; no appointments, patients are triaged on arrival.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "Full payment due at time of service. Accepts debit and credit cards, checks, Scratchpay and cash; CareCredit financing accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.eahcc.com/",
+    "https://www.eahcc.com/policies-payment-options"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "MedVet Frisco 24/7 Emergency and Urgent Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Frisco",
+   "street": "7030 Stonebrook Pkwy, Ste. 100",
+   "zip": "75034",
+   "phone": "972.464.1980",
+   "website": "https://www.medvet.com/frisco/",
+   "service_area": "Collin and Denton counties and surrounding communities",
+   "run_by": "MedVet hospital network",
+   "about": "MedVet Frisco is the Stonebrook Parkway hospital of the MedVet network, which runs specialty and emergency veterinary hospitals across the country. The Frisco location lists its emergency room as open 24/7 and offers two services, emergency medicine and urgent care, for pets from Collin and Denton counties and nearby communities. The hospital says it keeps the family veterinarian informed about each patient. It is a full-price emergency hospital rather than a discount clinic, so it is listed here only as a confirmed round-the-clock option.",
+   "services": [
+    "24/7 emergency medicine",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead or walk in for emergencies.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/frisco/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Collin County Animal Services Low Cost Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "McKinney",
+   "street": "4750 Community Ave",
+   "zip": "75071",
+   "phone": "(972) 547-7292",
+   "website": "https://www.collincountytx.gov/services/animal-services/clinics",
+   "service_area": "Collin County, including Plano and Frisco residents",
+   "run_by": "county government animal shelter with Texas Coalition for Animal Protection",
+   "about": "Collin County Animal Services, based at the county animal shelter in McKinney, offers low-cost pet vaccination clinics four Saturdays a year, held with the Texas Coalition for Animal Protection. The clinics normally run from 10 a.m. to 12 p.m. at the shelter. Vaccinations are first come, first served and need no appointment, while spay and neuter surgery through the program must be booked ahead. The county page links a price list and a community calendar showing the next clinic date. Residents of Plano, Frisco and the rest of the county can use the shelter.",
+   "services": [
+    "low-cost pet vaccinations",
+    "spay and neuter by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Vaccines: walk in on clinic Saturdays, no appointment. Spay/neuter: appointment required. Check the county community calendar for the next date.",
+   "hours": "Vaccine clinics normally Saturdays 10am-12pm, four times a year (quarterly). Shelter hours Tue-Fri 11am-6pm, Sat-Sun 11am-5pm, closed Monday.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.collincountytx.gov/services/animal-services/clinics"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Frisco": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "MedVet Frisco",
+     "https://www.medvet.com/frisco/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Frisco",
+     "https://www.veg.com/locations/texas/frisco",
+     "page would not load"
+    ],
+    [
+     "Frisco PAWS (Frisco Pet Partners)",
+     "https://friscopetpartners.org/",
+     "no prices or services published"
+    ],
+    [
+     "easyvet",
+     "https://www.easyvetclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Frisco Humane Society",
+     "https://www.friscohumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "City of Frisco pet registration",
+     "https://www.friscotexas.gov/856/Pet-Registration",
+     "no prices or services published"
+    ],
+    [
+     "Don't Forget to Feed Me Pet Food Bank",
+     "https://dontforgettofeedme.org/",
+     "recorded"
+    ]
+   ]
+  },
+  "Plano": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Mazie's Mission Veterinary Hospital",
+     "https://www.maziesmission.org/",
+     "recorded"
+    ],
+    [
+     "Emergency Animal Hospital of Collin County",
+     "https://www.eahcc.com/",
+     "recorded"
+    ],
+    [
+     "Collin County Animal Services",
+     "https://www.collincountytx.gov/services/animal-services/clinics",
+     "recorded"
+    ],
+    [
+     "City of Plano Animal Services",
+     "https://www.plano.gov/",
+     "no prices or services published"
+    ],
+    [
+     "SPCA of Texas",
+     "https://spca.org/",
+     "recorded"
+    ],
+    [
+     "Operation Kindness Humane Society Community Initiatives",
+     "https://operationkindness.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Legacy Humane Veterinary Clinic",
+     "https://www.legacyhumane.org/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
