@@ -1718,6 +1718,122 @@
     "https://www.chesterfield.gov/facilities/facility/details/Animal-Shelter-324"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Winchester Area SPCA Low Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Winchester",
+   "street": "1944 B Abrams Creek",
+   "zip": "22601",
+   "phone": "540-662-8616 ext. 422",
+   "website": "https://winchesterspca.org/",
+   "service_area": "Winchester and surrounding area; offered to owned pets in the community",
+   "run_by": "nonprofit SPCA",
+   "about": "The Winchester Area SPCA runs a small nonprofit clinic in a building off Abrams Creek that offers low-cost spay and neuter surgery and vaccinations for owned pets. It is not a full-service practice: the SPCA points owners to other local clinics for routine or emergency medical care. Appointments for the public are held Wednesday through Friday and must be booked and paid for online; there is no receptionist and no walk-in service. Dogs over 80 pounds cannot be accepted. The clinic also holds occasional public vaccine clinics and partners with community cat groups on affordable surgery.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccinations",
+    "periodic public vaccine clinics",
+    "e-collar and pain medication included with surgery",
+    "partnership with community cat rescues for TNR surgeries"
+   ],
+   "eligibility": "Owned pets; dogs over 80 lbs are not accepted; rabies vaccine required on surgery day if no proof of current vaccination.",
+   "prices": [
+    {
+     "item": "late pickup fee (pets not picked up by 4:30 PM)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnancy surcharge, dogs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnancy surcharge, cats",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book and pay in full through the online clinic portal; calls go to voicemail and are returned at the end of the business day. Drop-off 8:30-8:45 AM, same-day pickup. Cancellations with less than 24 hours notice forfeit the prepaid fee as a donation.",
+   "hours": "Public appointments Wednesday-Friday, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full when booking online.",
+   "species": "dogs and cats",
+   "src": [
+    "https://winchesterspca.org/vet-clinic-2/",
+    "https://winchesterspca.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Winchester Area SPCA Pets for Life Pet Retention Program",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Winchester",
+   "street": "111 Featherbed Lane",
+   "zip": "22601",
+   "phone": "540-662-8616 ext. 413",
+   "website": "https://winchesterspca.org/",
+   "service_area": "Winchester, Frederick County and Clarke County",
+   "run_by": "nonprofit SPCA",
+   "about": "Pets for Life is the Winchester Area SPCA's program for keeping pets with families facing financial hardship. Owners in Winchester, Frederick County and Clarke County can get help from the SPCA's pet food pantry and emergency financial assistance for pet-related needs, as funds allow. Owners come in for a short meeting and fill out a form so staff can understand the pet's needs. Listed supports include pet food, temporary medical assistance, pet security deposits and pet boarding. The coordinator is available Tuesday through Friday during most business hours.",
+   "services": [
+    "pet food pantry",
+    "temporary medical assistance for pets as funds allow",
+    "pet security deposits",
+    "pet boarding assistance"
+   ],
+   "eligibility": "Pet owners in financial hardship living in Winchester, Frederick or Clarke County; help is as funds allow.",
+   "prices": [],
+   "booking": "Contact the program by phone or email, then visit the Adoption Center for a brief meeting and a Pets for Life form.",
+   "hours": "Coordinator available Tuesday-Friday during most business hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://winchesterspca.org/services/pets-for-life-pet-retention-program/",
+    "https://winchesterspca.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "The Mosby Foundation",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Staunton",
+   "street": "11 N Central",
+   "zip": "24401",
+   "website": "https://themosbyfoundation.org/",
+   "service_area": "",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "The Mosby Foundation, based in Staunton, has helped dogs since 2004 by giving one-time financial aid to limited-income owners facing unexpected veterinary circumstances. Focus areas listed on its site are critical medical care, cancer, senior dogs, heart health and spay/neuter. Funding is limited, so it cannot help every applicant. It does not pay for diagnostics, imaging, routine care such as vaccines, exams or dental cleanings, or treatment already performed, and it is not set up for emergencies. A full application is required before any aid is considered.",
+   "services": [
+    "one-time financial aid for dog veterinary care",
+    "aid for critical medical care, cancer, senior dogs, heart health and spay/neuter"
+   ],
+   "eligibility": "Limited-income owners; dogs only; every dog in the household must be spayed or neutered or scheduled to be, unless the treating veterinarian confirms a medical reason; each person, family or rescue helped one time only.",
+   "prices": [],
+   "booking": "Complete the full online application before treatment; a volunteer support line for help with forms is open Wednesdays 1pm-3pm EST.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://themosbyfoundation.org/apply-for-aid/",
+    "https://themosbyfoundation.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
