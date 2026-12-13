@@ -1287,6 +1287,78 @@
     "https://southsuburbanhumane.org/low-cost-vet-clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Sangamon County Animal Control and Adoption Center Low Cost Vaccine Clinics",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Springfield",
+   "street": "2100 Shale St",
+   "zip": "62703",
+   "phone": "217-535-3065",
+   "website": "https://sangamonil.gov/departments/m-r/public-health/animal-control-and-adoption",
+   "service_area": "Sangamon County",
+   "run_by": "county public health department",
+   "about": "The Sangamon County Animal Control and Adoption Center is run by the county public health department and houses stray animals at its Shale Street shelter in Springfield. Besides adoptions and lost-pet help, it gives rabies vaccines by appointment only, handled case by case. The center also holds low cost vaccine clinics one or two times a year, weather permitting, and announces them on its county web page and its Facebook page. Adopted dogs and cats leave spayed or neutered, microchipped and vaccinated.",
+   "services": [
+    "rabies vaccines by appointment, case by case",
+    "low cost vaccine clinics once or twice a year",
+    "lost and found pet help",
+    "pet adoption including spay/neuter, microchip and vaccines"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 217-535-3065 for a rabies vaccine appointment; clinic dates are posted on the county page and the center's Facebook page.",
+   "hours": "Mon-Fri 10:30 a.m. - 4:15 p.m.; Sat 9:00 a.m. - 1:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sangamonil.gov/departments/m-r/public-health/animal-control-and-adoption"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Peoria County Animal Protection Services Free Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Peoria",
+   "street": "2600 Northeast Perry Ave",
+   "zip": "61603",
+   "phone": "309-672-2440",
+   "website": "https://www.peoriacounty.gov/1210/Animal-Protection-Services-PCAPS",
+   "service_area": "Peoria County; free microchipping is open to all pet owners",
+   "run_by": "county animal protection agency",
+   "about": "Peoria County Animal Protection Services (PCAPS) is the county animal shelter and animal control agency in Peoria. Thanks to a grant, it offers free pet microchipping to all pet owners, and it registers the chip at no charge. No appointment is needed: owners bring the animal and a photo ID to the shelter during normal hours. The county also keeps microchip scanning stations in Tower Park, Peoria Heights and at City Hall in West Peoria, where a chip can be checked.",
+   "services": [
+    "free pet microchipping and registration",
+    "microchip checks at the shelter and community scanning stations",
+    "rabies tags",
+    "adoption and lost and found pets"
+   ],
+   "eligibility": "Open to all pet owners; photo ID required.",
+   "prices": [
+    {
+     "item": "pet microchip",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during shelter hours with the pet and a photo ID; no appointment. Call 309-672-2440 with questions.",
+   "hours": "Mon-Sat 8:30 a.m. - 5:00 p.m. (closed most holidays)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.peoriacounty.gov/1193",
+    "https://www.peoriacounty.gov/CivicAlerts.aspx?AID=1361",
+    "https://www.peoriacounty.gov/1210/Animal-Protection-Services-PCAPS"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
