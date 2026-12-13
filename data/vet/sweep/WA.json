@@ -2556,6 +2556,203 @@
     "https://yakimahumane.org/locations/clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "BluePearl Pet Hospital Tacoma",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Lakewood",
+   "zip": "98499",
+   "phone": "253.474.0791",
+   "website": "https://bluepearlvet.com/hospital/tacoma-wa/",
+   "service_area": "Tacoma, Lakewood, Fircrest, University Place and south Puget Sound",
+   "run_by": "BluePearl Pet Hospital (specialty and emergency hospital network)",
+   "about": "BluePearl Pet Hospital in Lakewood, serving the Tacoma area, describes itself as a 24/7 emergency and specialty hospital. Its emergency department treats urgent problems such as trauma from accidents and animal attacks, bleeding, bloat, collapse, difficulty breathing, poisoning or swallowed objects, seizures and severe vomiting or diarrhea. Owners are told to call the hospital in a pet emergency. The page lists emergency medicine clinicians on staff, and the hospital also offers specialty services. It is a full-price hospital, recorded for its all-hours emergency availability.",
+   "services": [
+    "24/7 emergency care",
+    "trauma and injury treatment",
+    "poisoning and toxin ingestion treatment",
+    "emergency critical care",
+    "specialty referral services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 253.474.0791 in a pet emergency.",
+   "hours": "24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/tacoma-wa/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pasado's Safe Haven Pierce County Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Tacoma",
+   "street": "104 Military Rd South",
+   "zip": "98444",
+   "phone": "(360) 793-9393",
+   "website": "https://www.pasadosafehaven.org/",
+   "service_area": "Pierce County; clinic held at the Spanaway Albertsons parking area",
+   "run_by": "nonprofit animal sanctuary and advocacy group (501(c)(3))",
+   "about": "Pasado's Safe Haven holds recurring low-cost pet vaccine clinics in Pierce County on the 1st and 3rd Thursday of each month (except April 2027), from 8:30am to 12:30pm at the Spanaway Albertsons. Appointments can be booked online, and walk-ups are taken case by case depending on capacity, but not after 11am. Each client may bring up to 3 pets. Services include rabies and distemper vaccines, microchips, flea treatment and deworming. A separate drive-thru clinic with Regional Animal Services of King County is listed for December 21 in Kent, free for low-income families.",
+   "services": [
+    "rabies vaccine",
+    "distemper vaccine",
+    "microchips",
+    "flea treatment",
+    "dewormers",
+    "FeLV vaccine and FIV/FeLV test",
+    "Bordetella and lepto vaccines"
+   ],
+   "eligibility": "Open to the public at listed prices; the December 21 Kent drive-thru clinic is no cost for low-income families.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lepto vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP + Lepto combo",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear mite treatment",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tapeworm dewormer (Praziquantel, 25 lbs.)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tapeworm dewormer (Praziquantel, over 25 lbs.)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "roundworm dewormer (Pyrantel)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve a time online, or walk up (no walk-ups after 11am; subject to capacity). Max 3 pets per client.",
+   "hours": "1st and 3rd Thursday, 8:30am-12:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Tacoma & Pierce County Vaccine & Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tacoma",
+   "website": "https://www.thehumanesociety.org/",
+   "service_area": "Pierce County; income-qualifying community members",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society for Tacoma & Pierce County holds monthly Vaccine & Wellness Clinics on a Wednesday each month through the end of 2026, by appointment only. With Petco Love, it provides free DA2PP vaccines for dogs and FVRCP for cats, plus lower-cost rabies, Bordetella, dewormer, microchip and flea treatment services for income-qualifying people. The clinics cover basic wellness only and cannot diagnose or treat illness or injury. Owners request a booking link through a form, which does not guarantee a slot. The next date listed is December 16.",
+   "services": [
+    "free DA2PP vaccine for dogs",
+    "free FVRCP vaccine for cats",
+    "rabies vaccine",
+    "Bordetella vaccine",
+    "dewormer",
+    "microchips",
+    "flea treatment"
+   ],
+   "eligibility": "Services are for income-qualifying community members; see the site's qualification page. Sick pets cannot be vaccinated.",
+   "prices": [
+    {
+     "item": "DA2PP vaccine (dogs)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dogs)",
+     "price": "$20 plus tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dogs and cats)",
+     "price": "$15 plus tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer (dogs and cats)",
+     "price": "$5 plus tax",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the clinic appointment request form to get a booking link; online scheduling opens about a week before each clinic around 10:00 am.",
+   "hours": "Monthly on a Wednesday; next listed Wednesday, December 16",
+   "open_24h_confirmed": false,
+   "payment": "Debit cards, credit cards and cash; CareCredit and checks are not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thehumanesociety.org/vaccine-wellness-clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
