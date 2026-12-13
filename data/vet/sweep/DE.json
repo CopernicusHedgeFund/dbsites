@@ -404,6 +404,133 @@
     "https://bvspca.org/for-your-pet/end-of-life"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Brandywine Valley SPCA New Castle Animal Health Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "New Castle",
+   "street": "290 Churchmans Rd",
+   "zip": "19720",
+   "phone": "(302) 516-1000",
+   "website": "https://bvspca.org/",
+   "service_area": "New Castle County and northern Delaware, including Middletown and Hockessin; open to the public",
+   "run_by": "nonprofit SPCA (Brandywine Valley SPCA)",
+   "about": "The Brandywine Valley SPCA runs an Animal Health Center in New Castle that works as a full-service veterinary clinic priced below private practices. It offers wellness exams, vaccine packages, sick visits, spay and neuter, other surgeries, microchips, dental work during surgery and low-cost end-of-life care for dogs and cats. A monthly walk-in Express Pet Health clinic discounts vaccine bundles. The shelter also runs a free pet food pantry, and it joins the state's free State Spay Days in February for qualifying Delaware residents.",
+   "services": [
+    "wellness exams and vaccine packages for dogs and cats",
+    "sick visits",
+    "spay and neuter for dogs and cats",
+    "other surgeries",
+    "walk-in Express Pet Health clinic",
+    "microchips",
+    "dental cleaning during spay/neuter surgery",
+    "euthanasia and cremation options",
+    "community cat trap-neuter-vaccinate-return surgery",
+    "free pet food pantry"
+   ],
+   "eligibility": "Spay/neuter in February State Spay Days is free for qualifying Delaware residents aged 18 or older who take part in specific assistance programs, with advance registration required. The pet food pantry is for people struggling to feed their pet or a community cat colony.",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package (exam, DA2PPv, dewormer)",
+     "price": "$82",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine basic package",
+     "price": "$107",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine adult package",
+     "price": "$167",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package",
+     "price": "$82",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline basic package",
+     "price": "$107",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 40 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 40 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental during spay/neuter surgery",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express Pet Health puppy package",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express Pet Health feline package",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (Express Pet Health)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online or call; Express Pet Health walk-in clinic at New Castle is every 4th Friday 5-8pm, no appointment needed; State Spay Days require advance online registration; community cat surgery needs no appointment for one or two cats at New Castle, drop-off 8:00-8:30am.",
+   "hours": "Pet food pantry Tue-Fri noon-7:00pm, Sat-Sun 11:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter payment by credit card only (no cash or checks).",
+   "species": "dogs and cats",
+   "src": [
+    "https://bvspca.org/for-your-pet/wellness-clinic",
+    "https://bvspca.org/for-your-pet/express-wellness",
+    "https://bvspca.org/for-your-pet/spay-neuter",
+    "https://bvspca.org/for-your-pet/end-of-life",
+    "https://bvspca.org/for-your-pet/community-cats",
+    "https://bvspca.org/need-help/pet-food-assistance",
+    "https://bvspca.org/delaware-state-spay-days",
+    "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
