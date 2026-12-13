@@ -848,6 +848,229 @@
     "https://humanesocietyac.org/spay-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Red Bank Veterinary Hospital Mount Laurel",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Mount Laurel",
+   "street": "2051 Briggs Rd",
+   "zip": "08054",
+   "phone": "(856) 429-4394",
+   "website": "https://www.redbankvet.com/location/mount-laurel",
+   "service_area": "Mount Laurel, Moorestown, Cherry Hill, Marlton, Voorhees, Haddonfield and surrounding South Jersey",
+   "run_by": "private veterinary emergency and specialty hospital",
+   "about": "Red Bank Veterinary Hospital's Mount Laurel campus is an emergency and specialty animal hospital that says it is open around the clock every day of the year. Walk-ins and phone calls are handled by the emergency team at any hour. Specialty services such as cardiology, internal medicine, neurology, surgery, ophthalmology and diagnostic imaging are available Monday to Friday by referral only. The hospital lists payment options and resources for pet owners on its site, although it does not publish prices.",
+   "services": [
+    "24/7 emergency and critical care",
+    "surgery",
+    "diagnostic imaging",
+    "cardiology and internal medicine by referral",
+    "neurology and neurosurgery by referral",
+    "ophthalmology by referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or come in at any hour for emergencies; specialty care is by referral Monday to Friday.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.redbankvet.com/location/mount-laurel"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "People for Animals",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Robbinsville",
+   "street": "1 Sharon Rd",
+   "zip": "08691",
+   "phone": "(609) 208-3252",
+   "website": "https://pfaonline.org/",
+   "service_area": "Central New Jersey clinic (Robbinsville); the nonprofit also runs clinics in Hillside (973-282-0890) and Millville (856-243-5211)",
+   "run_by": "nonprofit spay/neuter and wellness clinic organization",
+   "about": "People for Animals is a New Jersey nonprofit that runs three clinics for dogs and cats, including this Robbinsville site that Burlington County shelter groups point residents to. It performs spay and neuter surgery by appointment, plus walk-in style same-day preventive care: vaccines, microchips, routine tests and deworming. Check-in for same-day services is done online from home on the morning of the visit. The clinics do not treat illness or injury and do not provide emergency care. Compassionate euthanasia is offered by appointment for suffering animals.",
+   "services": [
+    "spay and neuter surgery for dogs and cats by appointment",
+    "trap-neuter-vaccinate-return for community cats, no appointment needed",
+    "same-day vaccines",
+    "same-day microchips",
+    "fecal, heartworm and other routine tests",
+    "deworming and parasite preventives",
+    "compassionate euthanasia by appointment",
+    "financial aid resources and Whole Families social-work program"
+   ],
+   "eligibility": "Routine spay/neuter for dogs over 25 lbs up to age 7 and dogs under 25 lbs up to age 10 (bloodwork $135 required for dogs 7 and older). Not offered for English Bulldogs, Bengal cats or any animal with a history of seizures; French Bulldogs case by case; Doberman Pinschers need a $45 bleeding-time test. Same-day services cannot treat illness or injury.",
+   "prices": [
+    {
+     "item": "wellness visit fee, per animal per visit",
+     "price": "$30",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "DAPP distemper vaccine (dog)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "FVRCP distemper vaccine (cat)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "TNVR community cat surgery package",
+     "price": "$90",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "post-surgery recheck",
+     "price": "$20",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "surcharge for unaltered pets over 6 months at same-day wellness visits",
+     "price": "$25",
+     "as_shown": "January 2026"
+    }
+   ],
+   "booking": "Spay/neuter: online booking calendar (new dates added Tuesdays), phone or email robbinsville@pfaonline.org. Vaccines and microchips: no appointment, reserve a place in the online virtual line on the morning of the visit.",
+   "hours": "Spay/neuter surgery drop-off Tuesday to Friday: dogs 7:15am, cats 8:00am",
+   "open_24h_confirmed": false,
+   "payment": "Cash and Visa, Mastercard or Discover credit/debit cards; no checks or American Express.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pfaonline.org/",
+    "https://pfaonline.org/all-services-and-prices/",
+    "https://pfaonline.org/location/robbinsville/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Friends of the Burlington County Animal Shelter",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Mount Laurel",
+   "zip": "08054",
+   "website": "https://friendsofbcas.org/",
+   "service_area": "Burlington County, NJ",
+   "run_by": "nonprofit friends group supporting the county animal shelter",
+   "about": "Friends of the Burlington County Animal Shelter is a volunteer nonprofit that supports the county's only shelter and helps residents keep and fix their pets. It runs a discounted cat spay/neuter certificate through Ace of Spays for adults under an income limit, reimburses county residents for pit bull-type dog spay/neuter at the People for Animals Robbinsville clinic, lends traps and arranges community cat fixes, and stocks pet food at a county food pantry in partnership with the shelter and Oaks Integrated Care.",
+   "services": [
+    "discounted cat spay/neuter certificate program",
+    "pit bull-type dog spay/neuter reimbursement",
+    "community cat TNR help and trap loans",
+    "pet food for the Oaks pantry in Mount Holly",
+    "referrals to other low-cost spay/neuter clinics"
+   ],
+   "eligibility": "Cat certificate: adults earning under $70,000 a year per their filed IRS Form 1040 or 1040SR. Pit bull reimbursement: Burlington County residents with a pit bull-type dog.",
+   "prices": [
+    {
+     "item": "pit bull-type dog spay/neuter at People for Animals after reimbursement",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cat certificate: apply through the Friends' spay/neuter page, then book with Ace of Spays. Pit bull reimbursement: book and pay People for Animals, then email the paid receipt and home address to the Friends. TNR help: email the Friends with your name, address, phone and number of cats.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendsofbcas.org/",
+    "https://friendsofbcas.org/resources/low-cost-spay-neuter-program/",
+    "https://friendsofbcas.org/resources/pet-food-pantry/",
+    "https://friendsofbcas.org/resources/tnr/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Oaks Integrated Care Food Pantry Mt. Holly",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Mt. Holly",
+   "street": "770 Woodlane Road, Suite 16",
+   "zip": "08060",
+   "phone": "(609) 267-5928",
+   "website": "https://oaksintcare.org/services/food-pantry/",
+   "service_area": "Burlington County, NJ (also a Berlin pantry in Camden County)",
+   "run_by": "nonprofit social services agency",
+   "about": "Oaks Integrated Care runs food pantries in Mt. Holly and Berlin, New Jersey. Visitors who have a cat or dog are asked to tell staff, and pet food may be available depending on current donations. The Mt. Holly pantry is also where the Friends of the Burlington County Animal Shelter and the county shelter deliver cat and dog food each week. Anyone with a New Jersey address may visit once a week; being an Oaks client is not required.",
+   "services": [
+    "pet food when available",
+    "groceries and personal care items",
+    "baby supplies"
+   ],
+   "eligibility": "Any person with a New Jersey address; one visit per week.",
+   "prices": [],
+   "booking": "No reservation; walk in during pantry hours. The Berlin pantry is at 128 Berlin-Cross Keys Road, (856) 210-1500, open Monday to Wednesday and Friday 12-2pm.",
+   "hours": "Mon-Wed 10am-noon; Thu-Fri 1-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://oaksintcare.org/services/food-pantry/",
+    "https://friendsofbcas.org/resources/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Burlington County Animal Shelter",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Westampton",
+   "street": "35 Academy Drive",
+   "zip": "08060",
+   "phone": "609-265-5073",
+   "website": "https://www.burlingtoncountynj.gov/168/Animal-Shelter",
+   "service_area": "Burlington County, NJ (40 municipalities)",
+   "run_by": "Burlington County Health Department",
+   "about": "The Burlington County Animal Shelter is the county-run, open-admission shelter and rabies control point for all 40 municipalities in Burlington County. Its county web page lists a free rabies vaccine clinic on Wednesday, December 16, and the shelter holds recurring free rabies clinics. Veterinary technicians are on site daily, and a veterinarian is present for spay/neuter and rabies clinics. All adoptable animals are spayed or neutered before adoption. Credit cards are accepted.",
+   "services": [
+    "free rabies vaccine clinics (listed on the shelter's events calendar)",
+    "stray intake and lost-pet reunification",
+    "spay/neuter and vet care for adoptable animals",
+    "county rabies control"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Check the shelter's events list for clinic dates; call 609-265-5073.",
+   "hours": "Mon, Tue, Fri, Sat, Sun 12:00-4:00pm; Thu 12:00-7:00pm; Wed closed to walk-throughs (appointments only)",
+   "open_24h_confirmed": false,
+   "payment": "Credit cards accepted",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.burlingtoncountynj.gov/168/Animal-Shelter",
+    "https://www.burlingtoncountynj.gov/1291/Frequently-Asked-Questions"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1263,6 +1486,102 @@
      "Veterinary Emergency Group Union",
      "https://veterinaryemergencygroup.com/locations/union-nj/",
      "page would not load"
+    ]
+   ]
+  },
+  "Hackettstown": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Town of Hackettstown free rabies clinic",
+     "https://hackettstown.net/377/Free-Rabies-Clinic",
+     "no prices or services published"
+    ],
+    [
+     "Hackettstown Animal Control",
+     "https://hackettstown.net/166/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Hackettstown lost pets and shelter list",
+     "https://hackettstown.net/376/Lost-and-Found-PetsShelter-List",
+     "no prices or services published"
+    ],
+    [
+     "Warren County health department rabies clinics",
+     "https://www.warrencountynj.gov/government/health-department/animal-control-rabies-clinics",
+     "page would not load"
+    ],
+    [
+     "Common Sense for Animals",
+     "https://www.commonsenseforanimals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Warren County CART",
+     "https://www.nj.gov/agriculture/animalemergency/cart/warren.shtml",
+     "no prices or services published"
+    ],
+    [
+     "Animal Protection League of NJ",
+     "https://aplnj.org/",
+     "no prices or services published"
+    ],
+    [
+     "NJ Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ]
+   ]
+  },
+  "Mount Laurel": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Red Bank Veterinary Hospital Mount Laurel",
+     "https://www.redbankvet.com/location/mount-laurel",
+     "recorded"
+    ],
+    [
+     "People for Animals",
+     "https://pfaonline.org/",
+     "recorded"
+    ],
+    [
+     "Friends of the Burlington County Animal Shelter",
+     "https://friendsofbcas.org/",
+     "recorded"
+    ],
+    [
+     "Oaks Integrated Care Food Pantry",
+     "https://oaksintcare.org/services/food-pantry/",
+     "recorded"
+    ],
+    [
+     "Burlington County Animal Shelter",
+     "https://www.burlingtoncountynj.gov/168/Animal-Shelter",
+     "recorded"
+    ],
+    [
+     "Ace of Spays",
+     "https://aceofspays.com/",
+     "not low-cost"
+    ],
+    [
+     "Animal Welfare Association Pet Clinic",
+     "https://www.awanj.org/pet-clinic/",
+     "already have"
+    ],
+    [
+     "NJ Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
     ]
    ]
   }
