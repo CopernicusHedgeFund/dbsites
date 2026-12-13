@@ -4531,6 +4531,51 @@
     "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Austin Humane Society Community Cat Program and Pet Food Pantry",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Austin",
+   "street": "124 W. Anderson Lane",
+   "zip": "78752",
+   "phone": "(512) 646-7387",
+   "website": "https://austinhumanesociety.org/programs/pet-food-pantry/",
+   "service_area": "Travis County (community cat clinic requires cats trapped within Travis County); pet food distributions at announced Austin locations",
+   "run_by": "nonprofit humane society (Austin Humane Society)",
+   "about": "Austin Humane Society runs two assistance programs alongside its shelter. Its Community Cat Program has sterilized and vaccinated for rabies more than 90,000 cats without identified owners since 2007, for a flat fee per cat and with free humane trap rental. Its Pet Food Pantry hands out cat and dog food to people in crisis at periodic distribution events; the one listed was Thursday December 17 from 1pm to 3pm at a church on I-35 near 183, one bag per family or car, first come first served.",
+   "services": [
+    "community cat spay/neuter and rabies vaccine",
+    "free humane trap rental with card deposit",
+    "pet food pantry distributions"
+   ],
+   "eligibility": "Community cat clinic: cats without identified owners, trapped within Travis County, kittens at least 3 pounds, in covered humane traps. Pet food pantry: one bag of dog and/or cat food per family or car, supplies limited.",
+   "prices": [
+    {
+     "item": "community cat spay/neuter",
+     "price": "$25 per cat",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat arriving in something other than a trap",
+     "price": "$10 transfer fee per cat",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Community cats: appointments must be scheduled in advance, no walk-ins; payment due at intake; email communitycats@austinhumanesociety.org. Food pantry: show up at the posted distribution event, first come first served.",
+   "hours": "Shelter: Mon-Sat 12pm-7pm, Sun 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (community cat clinic); dogs and cats (food pantry)",
+   "src": [
+    "https://austinhumanesociety.org/programs/community-cat-program/",
+    "https://austinhumanesociety.org/programs/pet-food-pantry/",
+    "https://austinhumanesociety.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5332,6 +5377,49 @@
      "Animal ER of Northwest Houston",
      "https://animalernwhouston.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Jollyville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Emancipet Austin Dental and Surgical Center",
+     "https://emancipet.org/clinics/austin-dental-and-surgical-center",
+     "recorded"
+    ],
+    [
+     "Emancipet Norwood Park Clinic",
+     "https://emancipet.org/mobile",
+     "recorded"
+    ],
+    [
+     "Emancipet Mobile Clinics Central Texas",
+     "https://emancipet.org/mobile",
+     "recorded"
+    ],
+    [
+     "Austin Animal Services",
+     "https://www.austintexas.gov/animal-services/free-and-low-cost-services",
+     "recorded"
+    ],
+    [
+     "Austin Humane Society",
+     "https://austinhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Emancipet Levander Loop Clinic",
+     "https://emancipet.org/mobile",
+     "already have"
+    ],
+    [
+     "Emancipet Windermere Drive Clinic",
+     "https://emancipet.org/mobile",
+     "already have"
     ]
    ]
   }
