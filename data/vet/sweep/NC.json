@@ -1881,6 +1881,46 @@
     "https://www.hspiedmont.org/team-mission"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Alley Cats and Angels Alter an Alley Cat Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Apex",
+   "street": "",
+   "zip": "27502",
+   "phone": "919-303-3500",
+   "website": "https://alleycatsandangels.org/spay-neuter-assistance/",
+   "service_area": "Raleigh-Durham Triangle area including Wake County; community cat caregivers outside the Triangle are pointed to local groups",
+   "run_by": "volunteer-run nonprofit cat rescue",
+   "about": "Alley Cats and Angels is a volunteer-run, foster-based cat rescue near Apex. Its Alter an Alley Cat program sells low-cost spay/neuter vouchers for friendly and feral cats, with no income requirement to buy one. A voucher covers one sterilization surgery, a distemper (FVRCP) vaccine, a rabies vaccine and pain treatment for one cat over three months old and at least 3 pounds, redeemable at participating veterinarians. People on government assistance or low incomes can ask for a subsidized voucher by application. The group also lends traps for colony caretakers and places spayed, vaccinated barn and garden cats.",
+   "services": [
+    "spay/neuter vouchers for pet and feral cats",
+    "subsidized vouchers for owners with financial need",
+    "humane trap loans for community cat colonies",
+    "barn and garden cat placement"
+   ],
+   "eligibility": "Voucher purchase has no income requirement. Subsidized vouchers are for lower-income cat owners and feral cat caregivers with true financial need, by application. Cats must be at least 3 pounds, generally about 3 months old. Cats only.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher (one cat, includes FVRCP and rabies vaccines and pain treatment)",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy a voucher online and it is mailed within about a week; vouchers expire 60 days after issue. Subsidized voucher: submit the online assistance form, or mail the downloadable paper application. Friendly cats come in carriers and feral cats in traps, one per carrier or trap. Questions: call 919-303-3500 and leave a message.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Vouchers are paid online; extra medical services such as FeLV/FIV testing or antibiotics are paid by the owner directly to the vet.",
+   "species": "cats",
+   "src": [
+    "https://alleycatsandangels.org/spay-neuter-assistance/",
+    "https://alleycatsandangels.org/community-cat-management/",
+    "https://alleycatsandangels.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1967,6 +2007,59 @@
      "North Carolina Spay/Neuter Program (NCDA&CS Animal Welfare Section)",
      "https://www.ncagr.gov/divisions/veterinary/aws/Fix",
      "already have"
+    ]
+   ]
+  },
+  "Garner": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Wake County Animal Center",
+     "https://wakecountync.gov/departments-government/animal-services/wake-county-animal-center",
+     "already have"
+    ],
+    [
+     "SPCA of Wake County Saving Lives Spay/Neuter Clinic",
+     "https://spcawake.org/services/fix/",
+     "already have"
+    ],
+    [
+     "SPCA of Wake County Spay/Neuter Voucher Program",
+     "https://spcawake.org/vouchers/",
+     "already have"
+    ],
+    [
+     "SPCA of Wake County Vaccine Clinics and Pet Food Assistance",
+     "https://spcawake.org/wellness",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Cary",
+     "https://bluepearlvet.com/hospital/cary-nc/",
+     "already have"
+    ],
+    [
+     "Johnston County Animal Services",
+     "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=clinics",
+     "already have"
+    ],
+    [
+     "NC State Community Access Program",
+     "https://cvm.ncsu.edu/nc-state-community-access-program/",
+     "already have"
+    ],
+    [
+     "Alley Cats and Angels",
+     "https://alleycatsandangels.org/spay-neuter-assistance/",
+     "recorded"
+    ],
+    [
+     "Wake County Animal Center Community Pet Days",
+     "https://www.wake.gov/departments-government/animal-services/community-pet-days",
+     "page would not load"
     ]
    ]
   }
