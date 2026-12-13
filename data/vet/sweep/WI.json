@@ -1156,6 +1156,153 @@
     "https://madisoncatproject.squarespace.com/snfaq"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Precision Veterinary",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Madison",
+   "street": "6107 Odana Rd.",
+   "zip": "53719",
+   "phone": "(608) 405-3148",
+   "website": "https://precisionveterinary.com/",
+   "service_area": "Madison and Dane County",
+   "run_by": "private clinic specializing in affordable spay/neuter and wellness care",
+   "about": "Precision Veterinary is a Madison clinic that advertises itself as an affordable spay and neuter provider for cats and dogs, with routine wellness exams, vaccines, microchips and dental procedures. Appointments run on a drop-off or curbside basis, which the clinic says helps it keep prices down. The site lists standard rates and says lower community pricing is available to anyone who asks, with no application or paperwork. It also links to outside financial aid programs and a Spay It Forward fund.",
+   "services": [
+    "cat and dog spay and neuter",
+    "wellness exams",
+    "medical concern appointments",
+    "dental cleanings and extractions",
+    "rabies, DHPP and FVRCP vaccines",
+    "microchips",
+    "heartworm tests",
+    "flea and tick preventatives"
+   ],
+   "eligibility": "Community pricing is available to anyone who needs it, no application or paperwork; ask when calling. A $75 rescue dog discount applies to dogs adopted from a rescue, shelter or humane society.",
+   "prices": [
+    {
+     "item": "cat neuter (standard rate effective January 1, 2027)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (standard rate effective January 1, 2027)",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (standard rate effective January 1, 2027)",
+     "price": "$310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (standard rate effective January 1, 2027)",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam, starting at",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical concern appointment",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental procedure, grade 1 to grade 5",
+     "price": "$475-$1,175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email is preferred, otherwise phone. New spay/neuter clients complete an informed consent step first, either a pre-surgical wellness exam or a conference call for people with financial or travel limits; surgeries book out about 12 to 16 weeks after consent.",
+   "hours": "Mon-Fri 7:00 AM - 6:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://precisionveterinary.com/",
+    "https://precisionveterinary.com/services/",
+    "https://precisionveterinary.com/scheduling/",
+    "https://precisionveterinary.com/financial-aid/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Underdog Vet Services (Underdog Pet Rescue and Vet Services)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Madison",
+   "street": "2508 S Stoughton Road",
+   "zip": "53716",
+   "phone": "608-268-7060",
+   "website": "https://www.underdogpetrescue.org/",
+   "service_area": "Madison and Dane County",
+   "run_by": "nonprofit rescue with public veterinary clinic",
+   "about": "Underdog Pet Rescue of Wisconsin runs a public veterinary clinic on Madison's south side. The clinic describes its rates as affordable and offers daily wellness and sick-pet visits, spay and neuter, dental procedures, specialty soft tissue, urogenital, orthopedic and eye surgeries, plus an in-house lab, ultrasound and digital x-ray. Appointments can be requested online or by phone, and vet tech visits such as nail trims can be booked online. Weekday walk-in urgent care is offered in the afternoon for a flat exam fee.",
+   "services": [
+    "wellness and sick pet exams",
+    "spay and neuter",
+    "dental procedures",
+    "specialty surgeries",
+    "in-house lab, ultrasound and digital x-ray",
+    "vet tech appointments",
+    "weekday urgent care walk-ins"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "urgent care walk-in exam fee",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call, email or request an appointment online; call or email for surgery. Urgent care walk-ins are first come, first served.",
+   "hours": "Mon-Thu 7:45am-6:30pm; Fri 7:45am-5:00pm; closed Sat and Sun; urgent care walk-ins Mon-Fri 1pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.underdogpetrescue.org/vet-clinic",
+    "https://www.underdogpetrescue.org/contact-3"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
