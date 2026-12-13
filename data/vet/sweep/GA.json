@@ -2294,6 +2294,150 @@
     "https://www.cherokeecountyga.gov/Communications/media.php?storyID=431"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "PAWS Atlanta Low-Cost Vaccine Clinic and Pet Food Bank",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Decatur",
+   "street": "5287 Covington Hwy",
+   "zip": "30035",
+   "phone": "(770) 593-1155",
+   "website": "https://www.pawsatlanta.org/",
+   "service_area": "Metro Atlanta; open to the public",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "PAWS Atlanta is a no-kill shelter in Decatur that opens its grounds to the public for low-cost vaccine clinics roughly every other Sunday, by appointment only. Clinics run outdoors and may be cancelled for rain. The shelter also keeps a walk-in pet food bank for dog and cat owners, with one pickup allowed per household every 30 days, and sells flea, tick and heartworm preventatives at reduced prices.",
+   "services": [
+    "dog and cat vaccine packages",
+    "individual vaccines",
+    "microchips",
+    "heartworm tests",
+    "deworming",
+    "discounted flea, tick and heartworm preventatives",
+    "pet food bank"
+   ],
+   "eligibility": "Vaccine clinic is open to the public by appointment; seniors 65+, active or retired military and first responders get 15% off. Pet food bank: photo ID required, one visit every 30 days, no food for breeders. Heartworm preventatives require a negative heartworm test done by PAWS veterinary staff within the last year.",
+   "prices": [
+    {
+     "item": "dog basic package (DHPP or DHLP, Bordetella, 1-yr rabies)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog premium package (adds heartworm test)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package (DHPP or DHLP, deworming)",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat basic package (FVRCP or FVRCP/FeLV, 1-yr rabies)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat premium package (FIV/FeLV test, FVRCP, 1-yr rabies)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package (FVRCP or FVRCP/FeLV, deworming)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste disposal fee per visit",
+     "price": "$3",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TriHeart Plus heartworm prevention, 0-25 lbs, single dose",
+     "price": "$6.99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Seresto flea and tick collar (dog or cat)",
+     "price": "$59.99",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online through the clinic booking link on the vaccine page; the appointment counts only after PAWS emails a confirmation. Listed dates: December 13 and 20, 2026; January 10 and 24, 2027. Pet food bank is walk-in; call first to check stock.",
+   "hours": "Shelter and pet food bank 10:00am-5:00pm daily; vaccine clinics start at 10:00am on listed Sundays",
+   "open_24h_confirmed": false,
+   "payment": "Vaccine clinic accepts debit and credit cards only; no cash or checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pawsatlanta.org/",
+    "https://www.pawsatlanta.org/resources/vaccinations",
+    "https://www.pawsatlanta.org/resources/pet-food-bank",
+    "https://www.pawsatlanta.org/resources/discount-meds"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Pet Buddies Atlanta Pet Food Assistance and Spay/Neuter Sponsorship",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Atlanta",
+   "phone": "678-310-9858",
+   "website": "https://www.petbuddiesfoodpantry.org/",
+   "service_area": "East Atlanta for pet food; Fulton and Clayton county residents for spay/neuter sponsorship",
+   "run_by": "volunteer-run nonprofit (501(c)(3))",
+   "about": "A volunteer-run nonprofit in Atlanta that gives temporary pet food help to East Atlanta residents, with donations handed out weekly, and sponsors spay/neuter surgeries at partner clinics for low-income owners in Fulton and Clayton counties, including trap-neuter-return for community cats. The group says it has sponsored 2,100 surgeries so far and aims for 200 each year. It can only be reached by voicemail and takes applications online.",
+   "services": [
+    "pet food assistance",
+    "sponsored spay and neuter",
+    "sponsored trap-neuter-return for community cats"
+   ],
+   "eligibility": "Pet food: East Atlanta residents; pets must be spayed or neutered. Spay/neuter sponsorship: low-income families (single parents, military, disabled, unhoused, seniors, public assistance recipients) in Fulton or Clayton county; current proof of low-income or public assistance required; one application, up to 2 family-owned pets; some clinics need a small co-pay; urgent surgeries are not covered except TNR cats.",
+   "prices": [],
+   "booking": "Apply online through the pet food or spay/neuter application forms on the site. The pet food page said the program was closed until December 1 after November donations were made.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petbuddiesfoodpantry.org/",
+    "https://www.petbuddiesfoodpantry.org/apply-pet-food",
+    "https://www.petbuddiesfoodpantry.org/spayandneuter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
