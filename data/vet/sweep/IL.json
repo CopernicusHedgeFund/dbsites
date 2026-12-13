@@ -2408,6 +2408,79 @@
     "https://vetmed.illinois.edu/hospital/veterinary-teaching-hospital/emergency-24-7/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Belleville Area Humane Society Vaccine Clinics and Pet Food Pantry",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Belleville",
+   "street": "1301 S. 11th Street",
+   "zip": "62226",
+   "phone": "618-235-3712",
+   "website": "https://bahspets.org/services/",
+   "service_area": "St. Clair County, Illinois",
+   "run_by": "nonprofit humane society (donor-funded 501(c)(3) shelter)",
+   "about": "The Belleville Area Humane Society runs community outreach for St. Clair County residents. From March through November it holds wellness vaccine clinics where each shot or microchip costs $20, and a $20 deposit holds the appointment slot. Its pet food pantry gives free food to low-income county residents who qualify by income or by proof of government assistance, for up to four pets per household. Anyone else can buy pantry food by the pound. The shelter also offers trap-neuter-return for community cats and says partner veterinarians provide spay and neuter opportunities for qualifying people.",
+   "services": [
+    "wellness vaccine clinics March to November (rabies, DHPP, Bordetella, FVRCP)",
+    "microchips at vaccine clinics",
+    "free pet food pantry for low-income county residents",
+    "food sold at 50 cents per pound to anyone",
+    "trap-neuter-return for community cats",
+    "crates, food and supplies available on request"
+   ],
+   "eligibility": "Outreach services are for St. Clair County residents. Free pet food: household income under $35,000 a year or any form of government assistance such as food stamps, with proof (pay stubs, tax documents, link card, medical card or W2); free food covers four pets per household and sign-up is renewed once a year.",
+   "prices": [
+    {
+     "item": "one-year rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet food for anyone, per pound (sold in 5-lb increments)",
+     "price": "50 cents",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic appointment deposit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinics: sign up online through the link on the services page; a $20 deposit is kept as a donation if you miss your slot. Food pantry: sign up in the shelter lobby during business hours; pickup once a month in the lobby. Phone 618-235-3712.",
+   "hours": "Tue-Sat 10:00am-5:00pm, Sun 10:00am-3:00pm, closed Mondays",
+   "open_24h_confirmed": false,
+   "payment": "Cash, cards and checks accepted for pantry food purchases.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bahspets.org/services/",
+    "https://bahspets.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
