@@ -622,6 +622,173 @@
     "https://tricountyhumanesociety.org/pet-food/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "ValueCare Veterinary Clinic (Richfield)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Richfield",
+   "street": "1515 E 66th St.",
+   "zip": "55423",
+   "phone": "952-217-4365",
+   "website": "https://www.valuecarevet.com",
+   "service_area": "Richfield and Chaska area; a second clinic at 202 N Chestnut St, Chaska, moves to Shakopee in spring 2027",
+   "run_by": "private clinic",
+   "about": "ValueCare is a two-location veterinary practice that describes its mission as affordable, accessible care and posts a price list for common services on its site. Listed prices include a $65 wellness exam, $28 rabies vaccine, $195 feline neuter, $320 feline spay and canine spay and neuter prices by weight. It also advertises $25 new-patient exams on Wednesdays through December 2026 at both clinics. A barn and outdoor cat event on November 12, 2026 offered neuters for $99 and spays for $149 with rabies vaccine included. The clinic accepts CareCredit and invites owners to talk about cost options before a visit.",
+   "services": [
+    "wellness and sick exams",
+    "vaccinations",
+    "spay and neuter",
+    "microchipping",
+    "dental care",
+    "surgery and diagnostics",
+    "euthanasia and quality of life care"
+   ],
+   "eligibility": "Open to all pet owners; dogs, cats and pocket pets.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit exam",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, under 50 lb",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, under 30 lb",
+     "price": "$425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new patient exam on Wednesdays through December 2026",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (optional with outdoor cat event)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 952-217-4365 or request an appointment online.",
+   "hours": "Mon-Thu 7:30am-6pm; Fri 7:30am-4pm; Sat 8am-noon on the first Saturday of each month; otherwise closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "cash, debit, credit cards and CareCredit",
+   "species": "dogs, cats and pocket pets",
+   "src": [
+    "https://www.valuecarevet.com"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Burnsville": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Humane Society Free Pop-Up Wellness Clinics",
+     "https://www.animalhumanesociety.org/resource/pop-wellness-clinics",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Financial or Domestic Assistance list",
+     "https://www.animalhumanesociety.org/health/financial-or-domestic-assistance",
+     "no prices or services published"
+    ],
+    [
+     "Tri-County Humane Society low cost spay neuter resource list",
+     "https://tricountyhumanesociety.org/low-cost-spay-neuter/",
+     "no prices or services published"
+    ],
+    [
+     "University of Minnesota VetOUCH other services list",
+     "https://vetouch.umn.edu/other-services",
+     "no prices or services published"
+    ],
+    [
+     "Access Veterinary Care",
+     "https://www.myaccessvetcare.com",
+     "page would not load"
+    ],
+    [
+     "Dakota County Mobile Vaccine Clinics",
+     "https://www.co.dakota.mn.us/HealthFamily/HealthServices/ImmunizationClinics/Pages/mobile-vaccine-clinics.aspx",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Apple Valley": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "ValueCare Veterinary Clinic",
+     "https://www.valuecarevet.com",
+     "recorded"
+    ],
+    [
+     "My Pit Bull Is Family Community Pet Clinics",
+     "https://www.mypitbullisfamily.org/events",
+     "closed"
+    ],
+    [
+     "University of Minnesota Veterinary Medical Center Payment Options",
+     "https://vmc.umn.edu/clients/payment-options",
+     "not low-cost"
+    ],
+    [
+     "University of Minnesota Veterinary Medical Center Emergency Resources",
+     "https://vmc.umn.edu/clients/emergency-and-urgent-care-resources",
+     "no prices or services published"
+    ],
+    [
+     "South Metro Animal Emergency Care",
+     "https://petinsurancereview.com/find-a-vet/mn/apple-valley/south-metro-animal-emergency-care",
+     "no prices or services published"
+    ],
+    [
+     "Animal Humane Society Veterinary Assistance",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
