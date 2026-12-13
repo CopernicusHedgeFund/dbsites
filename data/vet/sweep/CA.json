@@ -3969,6 +3969,150 @@
     "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "city": "Ojai",
+   "street": "402 Bryant St.",
+   "zip": "93023",
+   "phone": "(805) 646-7849",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "Cash or cards at the shelter clinic; cash only at off-site clinics.",
+   "hours": "Saturdays 10 am to 2 pm at the shelter (subject to change)",
+   "name": "Humane Society of Ventura County Saturday Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "website": "https://www.hsvc.org/vaccinations/",
+   "service_area": "Ventura County; walk-in, no appointment",
+   "about": "The Humane Society of Ventura County holds a walk-in low-cost vaccine clinic at its Ojai shelter every Saturday morning to early afternoon, first come, first served. Dogs and cats can get core vaccines, a rabies shot, deworming and a microchip with registration included. Core distemper-type shots for dogs and cats were free at the time of checking thanks to a grant. Off-site clinics around the county are cash only. The shelter does not offer leptospirosis or feline leukemia shots or nail trims at these clinics.",
+   "services": [
+    "rabies vaccine",
+    "DHPP for dogs and FVRCP for cats",
+    "Bordetella intranasal vaccine for dogs",
+    "deworming",
+    "microchipping with registration"
+   ],
+   "eligibility": "Open to the public; clinics are meant to serve low-income pet owners. Dogs must be leashed and cats in carriers.",
+   "prices": [
+    {
+     "item": "Rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella intranasal vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Deworming (roundworms and hookworms)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip with registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP (dogs) and FVRCP (cats)",
+     "price": "free (grant funded when checked)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment needed; walk in.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsvc.org/vaccinations/",
+    "https://www.hsvc.org/pet-wellness-program/"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Ojai",
+   "street": "402 Bryant St.",
+   "zip": "93023",
+   "phone": "(805) 646-7849",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "Monday 7:15 am to 8:00 am drop-off for TNR cats; trap pickup 1 to 3 pm",
+   "name": "Humane Society of Ventura County Feral Cat TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "website": "https://www.hsvc.org/feral-cat-program/",
+   "service_area": "Ventura County; community (feral) cats",
+   "about": "The Humane Society of Ventura County takes feral cats for trap, neuter and return surgery at its Ojai clinic on Monday mornings, with an appointment. The cost of surgery, a distemper-type vaccine, a rabies shot for cats 12 weeks or older, and a required ear tip is subsidized by the society. Residents can borrow humane traps for two weeks with a refundable deposit. The page also lists other local sources of TNR surgery.",
+   "services": [
+    "subsidized spay/neuter for feral cats",
+    "FVRCP and rabies vaccination",
+    "ear tipping",
+    "loaner humane traps"
+   ],
+   "eligibility": "Feral or community cats brought in a humane live trap, one cat per trap; pet carriers are not accepted.",
+   "prices": [
+    {
+     "item": "Loaner trap deposit (2 weeks)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (805) 646-7849 ahead to book a Monday slot; cats without an appointment may be turned away.",
+   "species": "cats",
+   "src": [
+    "https://www.hsvc.org/feral-cat-program/"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Ojai",
+   "street": "402 Bryant St.",
+   "zip": "93023",
+   "phone": "(805) 646-7849",
+   "run_by": "nonprofit humane society",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "hours": "Saturdays 9:00 am and 2:00 pm by appointment",
+   "name": "Humane Society of Ventura County Owner Requested Euthanasia",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "website": "https://www.hsvc.org/owner-requested-euthanasia/",
+   "service_area": "Ventura County",
+   "about": "The Humane Society of Ventura County offers owner-requested euthanasia by appointment at its Ojai clinic, performed by its veterinary staff. Owners can stay with their pet or drop off. A deposit is taken at booking and goes toward the fee. Pet records from your own vet are needed ahead of time. Financial assistance may be offered with proof of hardship. Emergencies such as trouble breathing should go to a nearby emergency hospital instead.",
+   "services": [
+    "owner-requested euthanasia",
+    "owner may be present or drop off",
+    "financial assistance with proof of hardship"
+   ],
+   "eligibility": "Owned pets with veterinary records sent at least 24 hours before the visit, or other proof of ownership discussed with staff.",
+   "prices": [
+    {
+     "item": "Euthanasia appointment",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Booking deposit (applied to fee)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (805) 646-7849 to schedule; appointments offered Saturdays at 9:00 am and 2:00 pm.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsvc.org/owner-requested-euthanasia/"
+   ]
   }
  ],
  "cities2": {
@@ -4489,6 +4633,92 @@
     [
      "County of Santa Clara Animal Services",
      "https://animals.santaclaracounty.gov/node/556",
+     "page would not load"
+    ]
+   ]
+  },
+  "Tustin": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "OC Animal Care Affordable Pet Vaccine Clinic",
+     "https://animalcare.oc.gov/events/affordable-pet-vaccine-clinic-30",
+     "already have"
+    ],
+    [
+     "OC Animal Care Free Rabies Vaccine Clinic",
+     "https://ocpetinfo.com/events/free-rabies-vaccine-clinic",
+     "already have"
+    ],
+    [
+     "HEART4Pets",
+     "https://www.heart4pets.org/",
+     "already have"
+    ],
+    [
+     "City of Tustin",
+     "https://www.tustinca.org/",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Tustin",
+     "https://www.banfield.com/locations/veterinarians/ca/tustin/ivn",
+     "not low-cost"
+    ],
+    [
+     "Animal Assistance League of Orange County",
+     "https://petsofthehomeless.org/get-help/find-locations/animal-assistance-league-of-orange-county/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Ventura": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Ventura County Vaccinations",
+     "https://www.hsvc.org/vaccinations/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Ventura County Feral Cat Program",
+     "https://www.hsvc.org/feral-cat-program/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Ventura County Owner Requested Euthanasia",
+     "https://www.hsvc.org/owner-requested-euthanasia/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Ventura County Pet Wellness Program",
+     "https://www.hsvc.org/pet-wellness-program/",
+     "already have"
+    ],
+    [
+     "Humane Society of Ventura County Pet Food Pantry",
+     "https://www.hsvc.org/pantry",
+     "already have"
+    ],
+    [
+     "Ventura County Animal Services",
+     "https://animalservices.venturacounty.gov/spayandneuter",
+     "page would not load"
+    ],
+    [
+     "City of Moorpark Low-Cost Clinics",
+     "https://moorparkca.gov/414/Rabies-Vaccination-Clinics",
+     "no prices or services published"
+    ],
+    [
+     "City of Oxnard Rabies Information",
+     "https://www.oxnard.org/rabies-information/",
      "page would not load"
     ]
    ]
