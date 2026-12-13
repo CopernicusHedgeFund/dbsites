@@ -428,33 +428,90 @@
    "name": "Humane Society of Greater Dayton Spay & Neuter Clinic",
    "kinds": [
     "low_cost_vet",
-    "spay_neuter",
-    "microchip"
+    "microchip",
+    "spay_neuter"
    ],
    "city": "Dayton",
    "street": "1661 Nicholas Road",
    "zip": "45417",
    "phone": "(937) 965-4400",
    "website": "https://hsdayton.org/veterinary-care/spay-and-neuter",
-   "service_area": "Dayton and the Miami Valley region",
+   "service_area": "Dayton and the Miami Valley region, including Centerville",
    "run_by": "nonprofit humane society",
-   "about": "The Humane Society of Greater Dayton operates a high-volume spay and neuter clinic that provides low-cost surgeries for owned cats and dogs at fixed prices. It reported 9,329 animals sterilized in 2025. A Community Cat Initiative offers free or low-cost surgery for stray and feral cats, trap rentals and training. Its separate veterinary hospital provides financial assistance and accepts CareCredit and Varidi, plus cards and cash but not checks.",
+   "about": "The Humane Society of Greater Dayton runs a high-volume spay and neuter clinic that does low-cost surgery for owned cats and dogs at fixed prices, with a rabies vaccine available as an add-on. Community and feral cats can be fixed for free to $5 depending on the city or township where the cat lives, through its Community Cat Program supported by the Joanie Bernard Foundation. Owned-pet surgeries are booked by phone or an online form.",
    "services": [
     "low-cost spay and neuter for owned dogs and cats",
-    "free or low-cost trap-neuter-return for community cats",
-    "trap rentals and TNR training",
-    "veterinary hospital with financial assistance and microchipping"
+    "free or low-cost community cat spay and neuter",
+    "rabies vaccine add-on",
+    "trap rentals and TNR training"
    ],
-   "eligibility": "Serves pet owners across the region regardless of zip code or financial situation; dogs and cats only.",
-   "prices": [],
-   "booking": "Call (937) 965-4400 or use the online form; surgery check-in 8:00-9:00 a.m., pick-up 4:00-5:00 p.m.; community cat appointments through the Community Cat Coordinator.",
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "owned cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination add-on",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community or feral cat spay or neuter",
+     "price": "free to $5 depending on city or township",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 2-40 pounds",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 41-80 pounds",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 81+ pounds",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 2-40 pounds",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 41-80 pounds",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 81+ pounds",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "retained testicle surcharge",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnancy surcharge",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (937) 965-4400 and leave a message, or use the online form; surgery check-in 8:00-9:00 a.m., pick-up 4:00-5:00 p.m.",
    "hours": "Mon-Fri 8:00 a.m.-5:00 p.m.; closed Sat-Sun",
    "open_24h_confirmed": false,
-   "payment": "Hospital accepts CareCredit and Varidi, major credit cards and cash (no checks); financial assistance offered at the hospital.",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://hsdayton.org/veterinary-care/spay-and-neuter",
-    "https://hsdayton.org/veterinary-care/"
+    "https://hsdayton.org/veterinary-care/",
+    "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital"
    ],
    "checked": "December 2026"
   },
@@ -570,35 +627,37 @@
    "state": "OH",
    "name": "Dayton Humane Veterinary Hospital",
    "kinds": [
+    "dental",
     "low_cost_vet",
-    "vaccines",
     "microchip",
-    "dental"
+    "vaccines"
    ],
    "city": "Dayton",
    "street": "1661 Nicholas Road",
    "zip": "45417",
    "phone": "(937) 965-4399",
    "website": "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
-   "service_area": "Dayton region including Beavercreek and Centerville; the humane society says it serves pet owners across the region regardless of zip code",
+   "service_area": "Dayton region including Beavercreek and Centerville",
    "run_by": "nonprofit humane society (Humane Society of Greater Dayton)",
    "about": "The Dayton Humane Veterinary Hospital sits on the Humane Society of Greater Dayton campus and describes its services as low-cost. It sees dogs and cats by appointment for exams, vaccinations, microchips, lab work, X-rays, surgery and dental care, and it also runs an in-home program called Healthier at Home. It is not set up for critical care and refers emergencies to MedVet or the Care Center. Financial assistance options and payment plans are available through the hospital's customer service team, and a social-work-led One Health Program helps clients facing issues such as housing insecurity.",
    "services": [
     "physical exams",
-    "vaccinations for dogs and cats",
+    "vaccinations",
     "microchipping",
     "in-house laboratory testing",
     "X-rays",
     "general surgery",
     "dental cleanings and extractions",
-    "in-home veterinary visits (Healthier at Home)"
+    "dental X-ray",
+    "euthanasia with cremation options",
+    "in-home visits (Healthier at Home)"
    ],
-   "eligibility": "",
+   "eligibility": "Receiving public assistance such as Medicaid, SNAP, WIC or housing assistance can qualify a client for a Dayton Humane Membership giving a 20% discount on procedures and medications.",
    "prices": [],
-   "booking": "Appointments only: call (937) 965-4399 or fill out the online schedule form.",
-   "hours": "Mon-Thu 8am-5:30pm, Fri 8am-5pm; closed Sat, Sun and daily 12-1pm for lunch",
+   "booking": "Appointments only: call (937) 965-4399 and the team will reach out to schedule.",
+   "hours": "Mon-Thu 8am-5:30pm, Fri 8am-5pm; closed Sat, Sun and daily 12-1pm",
    "open_24h_confirmed": false,
-   "payment": "Financial assistance and flexible payment plans; accepts CareCredit and Varidi, major credit cards and cash (no checks).",
+   "payment": "Payment plans of up to a year; CareCredit (6-12 months same as cash on purchases over $200) and Varidi (no credit check, with a 22% upfront fee as the site describes it).",
    "species": "dogs and cats",
    "src": [
     "https://hsdayton.org/veterinary-care/",
@@ -2266,6 +2325,102 @@
     [
      "Greene County Animal Care and Control",
      "https://www.greenecountyohio.gov/245/Animal-Care-Control",
+     "page would not load"
+    ]
+   ]
+  },
+  "Boardman": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Angels for Animals Veterinary Service & Shelter",
+     "https://www.angelsforanimals.org/",
+     "already have"
+    ],
+    [
+     "Animal Charity of Ohio",
+     "https://animalcharityohio.org/",
+     "page would not load"
+    ],
+    [
+     "Little Black Cat Collective Pet Food Pantry",
+     "https://www.littleblackcatcollective.org/",
+     "page would not load"
+    ],
+    [
+     "Bummer Fund",
+     "https://www.bummerfund.org/",
+     "no prices or services published"
+    ],
+    [
+     "Ebert Animal Hospital",
+     "https://www.ebertanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Mahoning County Public Health rabies program",
+     "https://www.mahoninghealth.org/animal-health-rabies/",
+     "no prices or services published"
+    ],
+    [
+     "Love, Vincent",
+     "https://www.loveVincent.org/",
+     "not low-cost"
+    ],
+    [
+     "Friends of Fido",
+     "https://www.friendsoffidoohio.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Centerville": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Dayton Spay & Neuter Clinic",
+     "https://hsdayton.org/veterinary-care/spay-and-neuter",
+     "updated"
+    ],
+    [
+     "Dayton Humane Veterinary Hospital",
+     "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
+     "updated"
+    ],
+    [
+     "Humane Society of Greater Dayton Pets for Life",
+     "https://hsdayton.org/programs-services/pets-for-life/",
+     "already have"
+    ],
+    [
+     "MedVet Dayton",
+     "https://www.medvet.com/?p=329",
+     "already have"
+    ],
+    [
+     "Veterinary Alternatives Centerville",
+     "https://www.veterinaryalternatives.com/",
+     "not low-cost"
+    ],
+    [
+     "Care Center Dayton",
+     "https://www.carecenterdayton.com/",
+     "page would not load"
+    ],
+    [
+     "Centerville Veterinary Emergency Hospital",
+     "https://www.centervillevet.com/",
+     "page would not load"
+    ],
+    [
+     "Montgomery County Animal Resource Center",
+     "https://www.mcohio.org/government/departments/animal_resource_center/",
      "page would not load"
     ]
    ]
