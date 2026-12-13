@@ -597,6 +597,7 @@
    "state": "MN",
    "name": "Tri-County Humane Society Pet Food Pantry",
    "kinds": [
+    "microchip",
     "pet_food"
    ],
    "city": "St. Cloud",
@@ -606,20 +607,35 @@
    "website": "https://tricountyhumanesociety.org/pet-food/",
    "service_area": "St. Cloud area",
    "run_by": "independent nonprofit animal shelter",
-   "about": "Tri-County Humane Society in St. Cloud keeps a pet food pantry inside its For Pets' Sake Thrift store, next to the shelter, so owners who need a little help can keep their animals at home. Visitors take a bag of cat or dog food from a mix of full and partial bags; one bag per visit is suggested, though people may take what their household needs. Stock depends on donations left over after the shelter's own animals are fed. The thrift store is open Wednesday to Friday 12-6 p.m. and weekends 12-5 p.m.",
+   "about": "Tri-County Humane Society in St. Cloud keeps a pet food pantry inside its For Pets' Sake Thrift store, next to the shelter, so owners who need a little help can keep their animals at home. Visitors take a bag of cat or dog food from a mix of full and partial bags; one bag per visit is suggested, though people may take what their household needs. Stock depends on donations left over after the shelter's own animals are fed. The thrift store is open Wednesday to Friday 12-6 p.m. and weekends 12-5 p.m. The shelter also microchips pets for the public year-round by appointment, and it scans any pet for an existing chip for free. It holds periodic walk-in low-cost community microchip clinics in nearby cities where chips cost less than at the shelter.",
    "services": [
     "free bags of dog food",
-    "free bags of cat food"
+    "free bags of cat food",
+    "microchipping by appointment",
+    "free microchip scan",
+    "periodic walk-in low-cost microchip clinics"
    ],
    "eligibility": "Pet owners in need; no application described. One bag per visit suggested.",
-   "prices": [],
-   "booking": "Walk in during thrift store hours; if the pantry is closed, call (320) 252-0896.",
+   "prices": [
+    {
+     "item": "microchip for the public (by appointment)",
+     "price": "$20 plus tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at low-cost walk-in community clinics",
+     "price": "$10 plus tax",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during thrift store hours; if the pantry is closed, call (320) 252-0896. Microchip appointments: call (320) 252-0896; low-cost community microchip clinics are walk-in with no appointment.",
    "hours": "Wednesday-Friday 12-6 p.m.; Saturday-Sunday 12-5 p.m.; closed holidays; hours subject to volunteer availability",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://tricountyhumanesociety.org/pet-food/"
+    "https://tricountyhumanesociety.org/pet-food/",
+    "https://tricountyhumanesociety.org/microchip-services/"
    ],
    "checked": "December 2026"
   },
@@ -2337,6 +2353,54 @@
     [
      "The Bond Between Pet Food Shelf",
      "https://www.thebondbetween.org/",
+     "already have"
+    ]
+   ]
+  },
+  "St. Cloud": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Tri-County Humane Society (microchip services)",
+     "https://tricountyhumanesociety.org/microchip-services/",
+     "updated"
+    ],
+    [
+     "Tri-County Humane Society resources page",
+     "https://tricountyhumanesociety.org/for-pets-resources/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital St. Cloud",
+     "https://bluepearlvet.com/hospital/st-cloud-mn/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital St. Cloud",
+     "https://www.banfield.com/locations/veterinarians/mn/saint-cloud",
+     "not low-cost"
+    ],
+    [
+     "Granite City Pet Hospital",
+     "https://www.granitecitypethospital.com/",
+     "page would not load"
+    ],
+    [
+     "Minnesota Spay Neuter Assistance Program (MN SNAP)",
+     "https://www.mnsnap.org/",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
      "already have"
     ]
    ]
