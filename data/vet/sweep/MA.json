@@ -1731,6 +1731,84 @@
     "https://sspetfoodpantry.wixsite.com/sspfp/calendar"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Friends of the Plymouth Pound",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Plymouth",
+   "street": "2291 State Rd, 5B",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.friendsplymouthpound.org/",
+   "service_area": "South Shore of Massachusetts",
+   "run_by": "all-volunteer nonprofit animal welfare organization founded in 1984, not affiliated with the Town of Plymouth Animal Shelter",
+   "about": "Volunteer nonprofit that places rescued cats and dogs in homes and says its programs include low-cost spay and neutering for owned animals and strays, adoption and educational outreach. The site notes a move of its adoption center to a new location in Cedarville and says an earlier center offered a free pet food bank for people having trouble feeding their pets. It receives no state or local funding. Adoption fees are $450 for a dog and $200 for a cat.",
+   "services": [
+    "low-cost spay and neutering program",
+    "cat and dog adoption",
+    "foster care program",
+    "educational outreach"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog adoption fee",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat adoption fee",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Adoption center open Saturdays 10:30a-12p and by appointment; use the contact form on the site.",
+   "hours": "Saturdays 10:30a-12p and by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.friendsplymouthpound.org/who-we-are",
+    "https://www.friendsplymouthpound.org/adoption"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Standish Humane Society",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Duxbury",
+   "street": "622 Congress Street",
+   "zip": "02331",
+   "phone": "781-834-4663",
+   "website": "https://www.standishhumane.org/",
+   "service_area": "South Shore of Massachusetts including Plymouth, Duxbury and nearby towns",
+   "run_by": "volunteer-run 501(c)(3) cat shelter",
+   "about": "Volunteer-run nonprofit cat shelter whose stated mission includes assisting the local community with low-cost spay and neuter to reduce feline overpopulation on the South Shore. It also runs trap-neuter-return for feral community cat colonies, home-to-home adoptions and a feral cat fund. Its site says the shelter is open by appointment only from 9:00 am to 2:00 pm.",
+   "services": [
+    "low-cost spay and neuter assistance for cats",
+    "trap-neuter-return for community cat colonies",
+    "feral cat fund",
+    "cat adoption and foster program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 781-834-4663 or email contact@standishhumane.org; by appointment only.",
+   "hours": "By appointment only, 9:00 am to 2:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.standishhumane.org/about",
+    "https://www.standishhumane.org/contact-us",
+    "https://www.standishhumane.org/elvis-feral-fund"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2663,6 +2741,87 @@
     [
      "Luke and Lily Lerner Clinic at Tufts",
      "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program",
+     "already have"
+    ]
+   ]
+  },
+  "Plymouth": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Friends of the Plymouth Pound",
+     "https://www.friendsplymouthpound.org/",
+     "recorded"
+    ],
+    [
+     "Standish Humane Society",
+     "https://www.standishhumane.org/",
+     "recorded"
+    ],
+    [
+     "Plymouth Helping Hands for Animals",
+     "https://www.helpinghandsforpas.org/services",
+     "already have"
+    ],
+    [
+     "Plymouth Animal Control",
+     "https://plymouth-ma.gov/162/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Pembroke animal hospitals listing",
+     "https://www.pembroke-ma.gov/node/11376",
+     "page would not load"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/spay-waggin-making-difference-south-coast/",
+     "already have"
+    ]
+   ]
+  },
+  "Waltham": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "MSPCA-Angell West Emergency and Critical Care",
+     "https://www.mspca.org/waltham_services/emergency-and-critical-care/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Urgent Care",
+     "https://www.mspca.org/urgentcare",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell pet food pantry list",
+     "https://www.mspca.org/food-pantries/",
+     "already have"
+    ],
+    [
+     "Luke and Lily Lerner Clinic at Tufts",
+     "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program",
+     "already have"
+    ],
+    [
+     "Cambridge Animal Commission Veterinary Care and Pet Resources",
+     "https://www.cambridgema.gov/departments/animalcommission/veterinarycarepetresources",
      "already have"
     ]
    ]
