@@ -574,6 +574,146 @@
     "https://www.jerseycitynj.gov/animals"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Animal Welfare Association Malibu and Gus Discount Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Voorhees",
+   "street": "509 Centennial Blvd",
+   "zip": "08043",
+   "phone": "856-424-2288",
+   "website": "https://www.awanj.org/pet-clinic/malibu-gus-family-foundation-program/",
+   "service_area": "South Jersey, including Cherry Hill and the rest of Camden County",
+   "run_by": "nonprofit animal welfare association (AWA Pet Clinic)",
+   "about": "The Animal Welfare Association's pet clinic offers a foundation-funded discount spay/neuter package for cats owned by people on public assistance. A flat fee covers the surgery plus a rabies shot, FVRCP distemper vaccine, a microchip, a nail trim and an e-collar. The page says the program runs from September 2025 to August 2028 and that only a limited number of vouchers are available each month, with one cat and one voucher per household.",
+   "services": [
+    "spay/neuter surgery for pet cats",
+    "rabies vaccine",
+    "FVRCP (distemper) vaccine",
+    "microchipping",
+    "nail trim",
+    "e-collar"
+   ],
+   "eligibility": "Domestic pet cats only (feral cats go through the TNR program). The owner must receive one of: Medicaid, NJ SNAP, General Public Assistance, Rental Assistance, Aid to Families with Dependent Children, Lifeline Utility Credit, Tenants Lifeline Assistance, or Supplemental Security Income. Proof must be shown at booking, every time a surgery is booked, with SSN and other sensitive details redacted. Eligibility does not transfer with the pet.",
+   "prices": [
+    {
+     "item": "male cat neuter or female cat spay with package (eligible owners)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book through the AWA Pet Clinic's normal surgery scheduling (phone 856-424-2288 or clinic@awanj.org). Payment is due at booking and is non-refundable; one voucher per household.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full at time of booking.",
+   "species": "cats",
+   "src": [
+    "https://www.awanj.org/pet-clinic/malibu-gus-family-foundation-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Bergen County Animal Shelter Community Cats Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Teterboro",
+   "street": "100 United Lane",
+   "zip": "07608",
+   "phone": "201-229-4616",
+   "website": "https://bergencountynj.gov/bergen-county-department-of-health-services/about-animal-shelter-adoption-center/community-cats-program/",
+   "service_area": "Residents of the towns that contract with the Bergen County Animal Shelter",
+   "run_by": "county government (Department of Health Services, animal shelter)",
+   "about": "Bergen County's animal shelter runs a trap-neuter-return program for outdoor community cats. Residents of its contracted towns can have cats trapped, spayed or neutered and vaccinated. County Animal Control works with the resident on trapping and drives the cats to and from the shelter for a one-time treatment. The cats are then returned to the outdoor homes where they are cared for. The page lists no fee.",
+   "services": [
+    "trapping of community cats with Animal Control",
+    "spay/neuter for community cats",
+    "vaccination for community cats",
+    "transport to and from the shelter"
+   ],
+   "eligibility": "Residents of the shelter's contracted towns; outdoor community cats.",
+   "prices": [],
+   "booking": "Call Bergen County Animal Control at 201-229-4616 to take part.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://bergencountynj.gov/bergen-county-department-of-health-services/about-animal-shelter-adoption-center/community-cats-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "BluePearl Pet Hospital Paramus",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Paramus",
+   "street": "545 Route 17 S",
+   "zip": "07652",
+   "phone": "201-527-6699",
+   "website": "https://bluepearlvet.com/paramus-nj/",
+   "service_area": "Northern New Jersey including Bergen, Hudson and Essex counties",
+   "run_by": "veterinary emergency and specialty hospital",
+   "about": "BluePearl's Paramus hospital lists emergency care as available 24/7, with no appointment needed; clients are asked to call ahead. Specialty care is by appointment, usually by referral. The 19,000-square-foot hospital opened in 2016 and has a CT scanner, ultrasound, fluoroscopy and an on-site blood bank. It says it also serves pets from nearby Bergen County towns and from Hudson and Essex counties. The site mentions CareCredit as a payment option.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care by appointment",
+    "CT scan, ultrasound and fluoroscopy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 201-527-6699; no appointment is needed for emergencies.",
+   "hours": "Emergency: 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit listed on the BluePearl site.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/paramus-nj/",
+    "https://bluepearlvet.com/hospital/paramus-nj/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Oradell Animal Hospital Paramus 24/7 ER",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Paramus",
+   "street": "580 Winters Avenue",
+   "zip": "07652",
+   "phone": "201-262-0010",
+   "website": "https://www.oradell.com/?p=141",
+   "service_area": "Bergen County and nearby northern New Jersey",
+   "run_by": "veterinary hospital",
+   "about": "Oradell Animal Hospital's Paramus location is staffed around the clock and lists emergency hours as 24/7/365, with no appointment needed for emergencies. The same site also offers specialty consultations and primary care by appointment on weekdays and Saturday mornings. Its services include a blood bank, CT scan, cardiology and dentistry. The site also mentions a Veterinary Care Fund under its About menu.",
+   "services": [
+    "24-hour emergency care",
+    "specialty consultations by appointment",
+    "primary care by appointment",
+    "blood bank and CT scan"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies; call 201-262-0010.",
+   "hours": "Emergency 24/7/365; specialty consultations Mon-Fri 9:00am-1:00pm, 2:00pm-5:00pm; primary care Mon-Fri 9:00am-1:00pm, 2:00pm-5:00pm and Sat 9:00am-1:00pm, 2:00pm-4:00pm",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.oradell.com/?p=141"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -736,6 +876,92 @@
      "Prince Chunk Foundation",
      "https://www.princechunkfoundation.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Cherry Hill": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Welfare Association Pet Clinic",
+     "https://www.awanj.org/pet-clinic/",
+     "already have"
+    ],
+    [
+     "Animal Welfare Association Malibu and Gus Discount Spay/Neuter Program",
+     "https://www.awanj.org/pet-clinic/malibu-gus-family-foundation-program/",
+     "recorded"
+    ],
+    [
+     "Animal Welfare Association Vets on Wheels",
+     "https://www.awanj.org/programs/vets-on-wheels/",
+     "already have"
+    ],
+    [
+     "Animal Welfare Association Pet Food Pantry",
+     "https://www.awanj.org/programs/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Camden County Pet Food Pantry (county news release, undated schedule)",
+     "https://www.camdencounty.com/?p=15971",
+     "no prices or services published"
+    ],
+    [
+     "VCA Garden State Animal Hospital",
+     "https://vcahospitals.com/garden-state/hospital",
+     "not low-cost"
+    ],
+    [
+     "NJ Veterinary Medical Association emergency facilities list",
+     "https://njvma.org/emergency-veterinary-facilities",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Paramus": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bergen County Animal Shelter free rabies vaccine clinics",
+     "https://bergencountynj.gov/bergen-county-department-of-health-services/vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "Bergen County Animal Shelter Community Cats Program",
+     "https://bergencountynj.gov/bergen-county-department-of-health-services/about-animal-shelter-adoption-center/community-ca",
+     "recorded"
+    ],
+    [
+     "Bergen County Animal Shelter assistance for pet owners page",
+     "https://bergencountynj.gov/bergen-county-department-of-health-services/about-animal-shelter-adoption-center/assistance-f",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Paramus",
+     "https://bluepearlvet.com/paramus-nj/",
+     "recorded"
+    ],
+    [
+     "Oradell Animal Hospital Paramus 24/7 ER",
+     "https://www.oradell.com/?p=141",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Paramus",
+     "https://www.veg.com/locations/new-jersey/paramus",
+     "page would not load"
+    ],
+    [
+     "PetWellClinic",
+     "https://www.petwellclinic.com/",
+     "not low-cost"
     ]
    ]
   }
