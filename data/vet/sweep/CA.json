@@ -3687,6 +3687,144 @@
     "https://ssfmobileclinic.org/faq/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "City of Lake Forest Responsible Pet Ownership Program Spay/Neuter Voucher",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Lake Forest",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.lakeforestca.gov/services/animal_services.php",
+   "service_area": "Lake Forest residents only; used at participating local veterinary clinics",
+   "run_by": "city government",
+   "about": "The City of Lake Forest partners with local veterinarians to bring down the cost of spaying and neutering residents' pets. Under its Responsible Pet Ownership Program, the city gives a $100 voucher toward the procedure for pets that are not yet sterilized, redeemable at a participating clinic. Residents apply to the city online, and the city then tells the clinic directly. Lake Forest Animal Clinic says it takes part and subtracts the $100 from the bill at the appointment, with no paperwork to carry in.",
+   "services": [
+    "$100 city voucher toward spay or neuter surgery",
+    "participating private veterinary clinics in the area"
+   ],
+   "eligibility": "Open to Lake Forest residents only, for pets that are not spayed or neutered.",
+   "prices": [
+    {
+     "item": "City voucher toward spay/neuter at a participating clinic",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online through the city's spay/neuter voucher application, then book the surgery with a participating clinic such as Lake Forest Animal Clinic, (949) 837-7660.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lakeforestca.gov/services/animal_services.php",
+    "https://www.lakeforestanimalclinic.com/patient-resources/responsible-pet-ownership-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "OC Animal Allies Spay and Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "(714) 964-4445",
+   "website": "https://ocanimalallies.org/get-help/low-cost-spay-and-neuter/",
+   "service_area": "Orange County, California, including Lake Forest",
+   "run_by": "small local nonprofit",
+   "about": "OC Animal Allies runs a discount voucher program that helps low-income Orange County families pay for spaying or neutering their pets. Vouchers work only at approved hospitals that have contracts with the group, cover most of a basic surgery, and are limited to two per household. They do not cover complications, extra tests or add-ons. Applications are taken first come, first served and can take up to 60 days to process, and appointments at lower-cost hospitals are often booked two to six weeks out.",
+   "services": [
+    "spay and neuter vouchers for dogs, cats and rabbits",
+    "referrals to other voucher programs",
+    "emergency vet care assistance resources listed on its site"
+   ],
+   "eligibility": "Low-income individuals and families living in Orange County. Pets must be domestic cats, dogs or rabbits and current on vaccinations. Not issued to rescue groups, fostered pets, or animals adopted from shelters or rescues. Maximum 2 vouchers per household; not all applicants are approved.",
+   "prices": [],
+   "booking": "Apply online through the voucher application on the site; once approved, book at an approved hospital right away.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Vouchers may leave some out-of-pocket costs for complications, brachycephalic breeds, dogs 40 lbs and over, exams, bloodwork and take-home medicines.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://ocanimalallies.org/get-help/low-cost-spay-and-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sacramento SPCA PAWPantry Free Pet Food",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Sacramento",
+   "street": "6201 Florin Perkins Road",
+   "zip": "95828",
+   "phone": "916.383.7387",
+   "website": "https://sspca.org/pawpantry",
+   "service_area": "Sacramento area; open to community members in need",
+   "run_by": "nonprofit SPCA",
+   "about": "The Sacramento SPCA's PAWPantry hands out free pet food to families who cannot afford or reach food for their household pets. It gives dry adult cat food, dry adult dog food and cat litter. Clients must sign up first: the sign-up link opens each Saturday at 11:00 am for the following Friday's pantry, and each household may collect once per calendar month. There are no distributions on a fifth Friday or on holidays when the shelter is closed.",
+   "services": [
+    "free dry adult dog food",
+    "free dry adult cat food",
+    "free cat litter"
+   ],
+   "eligibility": "Open to community members in need; sign-up required; one pickup per household per calendar month.",
+   "prices": [],
+   "booking": "Use the sign-up button on the PAWPantry page; it goes live Saturdays at 11:00 am for the next Friday.",
+   "hours": "Friday distributions by sign-up (not on fifth Fridays or shelter holidays)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sspca.org/pawpantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Sacramento SPCA Feral Cat Spay/Neuter Clinics",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Sacramento",
+   "street": "6201 Florin Perkins Road",
+   "zip": "95828",
+   "phone": "916.383.7387",
+   "website": "https://www.sspca.org/feralcats",
+   "service_area": "Sacramento County and nearby; fee sponsored for cats trapped in Sacramento County",
+   "run_by": "nonprofit SPCA",
+   "about": "Four Sundays each month the Sacramento SPCA runs spay/neuter clinics only for feral and free-roaming cats, not pet cats. Cats must be trapped the day before the clinic. The fee covers surgery, a mandatory ear tip, FVRCP and rabies vaccines, and flea and ear mite treatment if needed. The SPCA says the fee is sponsored when the cat was trapped in Sacramento County. Owners reserve a spot through a form that opens on the 15th of each month for the following month.",
+   "services": [
+    "feral and community cat spay/neuter",
+    "ear tipping",
+    "FVRCP and rabies vaccines",
+    "flea and ear mite treatment if needed"
+   ],
+   "eligibility": "Feral or free-roaming cats trapped the day before the clinic; not for pet cats.",
+   "prices": [
+    {
+     "item": "Feral cat spay/neuter package (sponsored if trapped in Sacramento County)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reservation form opens the 15th of each month from 10am-1pm for the next month's Sunday clinics.",
+   "hours": "Four Sundays per month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.sspca.org/feralcats"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4056,6 +4194,82 @@
      "betterTogether Forever",
      "https://www.peopleandpetsbtf.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Elk Grove": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Elk Grove Animal Services",
+     "https://elkgrove.gov/",
+     "page would not load"
+    ],
+    [
+     "Sacramento County Animal Care",
+     "https://animalcare.saccounty.gov/us/en/spay-and-neuter.html",
+     "already have"
+    ],
+    [
+     "Sacramento SPCA",
+     "https://sspca.org/pawpantry",
+     "recorded"
+    ],
+    [
+     "Sacramento SPCA Feral and Community Cat Program",
+     "https://www.sspca.org/feralcats",
+     "recorded"
+    ],
+    [
+     "Kittel Family Veterinary Practice",
+     "https://kittelfamilyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "VCA Elk Grove Animal Hospital",
+     "https://vcahospitals.com/elk-grove/hospital",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Lake Forest": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "City of Lake Forest Animal Services",
+     "https://www.lakeforestca.gov/services/animal_services.php",
+     "recorded"
+    ],
+    [
+     "OC Animal Allies",
+     "https://ocanimalallies.org/",
+     "recorded"
+    ],
+    [
+     "OC Animal Care",
+     "https://www.ocpetinfo.com/node/356",
+     "already have"
+    ],
+    [
+     "Lake Forest Animal Clinic",
+     "https://www.lakeforestanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "The Pet Adoption Center of Orange County",
+     "https://www.adoptocpets.org/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Assistance League of Orange County",
+     "https://www.aaloc.org/",
+     "page would not load"
     ]
    ]
   }
