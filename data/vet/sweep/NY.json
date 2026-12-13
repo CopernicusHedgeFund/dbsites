@@ -2875,6 +2875,42 @@
     "https://www.livs.org/about-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Westchester County Department of Health Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Briarcliff Manor",
+   "phone": "(914) 941-2896",
+   "website": "https://health.westchestergov.com/rabies/rabies-clinic",
+   "service_area": "Westchester County residents, including Yonkers; clinics rotate between sites",
+   "run_by": "county health department",
+   "about": "The Westchester County Department of Health sets up free rabies vaccination clinics for dogs, cats and ferrets a few times a year, usually at a partner animal organization or animal hospital. The 2026 listing showed a Saturday clinic on September 26 at the SPCA of Westchester in Briarcliff Manor (9:30 a.m. to 1:30 p.m., appointment by phone or online) and one on October 18 at Stamen Animal Hospital in New Rochelle (10 a.m. to 2 p.m., call ahead). No examination is given, cats and ferrets must be in carriers, dogs leashed and aggressive dogs muzzled. Pets must be four months or older and live in Westchester County. Check the county page for the next dates.",
+   "services": [
+    "free rabies vaccination for dogs, cats and ferrets",
+    "no exam given"
+   ],
+   "eligibility": "Dogs, cats and ferrets four months of age or older that live within Westchester County. An adult must supervise each pet; cats and ferrets in carriers, dogs on a leash, aggressive dogs muzzled.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "For the SPCA of Westchester clinic make an appointment online or call (914) 941-2896 ext. 110; for Stamen Animal Hospital in New Rochelle call (914) 632-1269 in advance.",
+   "hours": "Clinic dates only; 2026 dates shown were Sept 26 and Oct 18",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://health.westchestergov.com/rabies/rabies-clinic",
+    "https://www.westchestergov.com/all-press-releases/free-rabies-vaccines-for-westchester-pets"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4051,6 +4087,92 @@
      "Bideawee feral-friendly veterinarians list",
      "https://bideawee.org/?p=61",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Troy": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mohawk Hudson Humane Society Veterinary Services",
+     "https://mohawkhumane.org/node/61",
+     "already have"
+    ],
+    [
+     "Mohawk Hudson Humane Society Furry Friends Pet Food Pantry",
+     "https://www.mohawkhumane.org/node/44",
+     "already have"
+    ],
+    [
+     "TRIP and RCHR Pop-Up Pet Food Pantry",
+     "https://triponline.org/pop-up-pet-food-pantry/",
+     "no prices or services published"
+    ],
+    [
+     "Operation Snip",
+     "https://www.petfinder.com/member/us/ny/troy/operation-snip-ny1586/",
+     "page would not load"
+    ],
+    [
+     "Capital District Veterinary Care Fund",
+     "https://nysvms.org/foundation/?p=4260",
+     "already have"
+    ],
+    [
+     "Albany County rabies clinic schedule",
+     "https://www.albanycountyny.gov/departments/health/rabies-clinic-schedule",
+     "no prices or services published"
+    ],
+    [
+     "Troy Housing rabies and distemper flyer",
+     "https://troyhousing.org/wp-content/uploads/2026/09/RabiesDistemperFlyer2026Cl.pdf",
+     "page would not load"
+    ]
+   ]
+  },
+  "Yonkers": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Westchester County Department of Health Free Rabies Vaccination Clinics",
+     "https://health.westchestergov.com/rabies/rabies-clinic",
+     "recorded"
+    ],
+    [
+     "SPCA Westchester Cody's Clinic",
+     "https://yonkerstimes.com/westchester-county-pets-can-receive-free-rabies-vaccines-at-spca-of-westchester/",
+     "already have"
+    ],
+    [
+     "Westchester/Rockland Veterinary Care Fund",
+     "https://nysvms.org/foundation/regionalfund/westchester-rockland-veterinary-care-fund/",
+     "already have"
+    ],
+    [
+     "Southampton Animal Foundation clinic",
+     "https://southamptonanimalshelter.com/wellness-clinic/",
+     "no prices or services published"
+    ],
+    [
+     "Bronx Veterinary Center",
+     "https://bronxvetcenter.com/low-cost-veterinary-options/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group White Plains",
+     "https://veterinaryemergencygroup.com/locations/white-plains-ny",
+     "no prices or services published"
+    ],
+    [
+     "Yonkers Animal Hospital (Thrive Pet Healthcare)",
+     "https://www.thrivepetcare.com/locations/new-york/yonkers/yonkers-animal-hospital",
+     "page would not load"
     ]
    ]
   }
