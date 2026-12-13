@@ -1369,6 +1369,106 @@
     "https://www.purplecatvet.com/contact-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "FixaPet (Clark County Humane Society)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Neillsville",
+   "street": "",
+   "zip": "",
+   "phone": "715-937-7770",
+   "website": "https://www.cchs-petshelter.org/fixapet",
+   "service_area": "Open to anyone from anywhere; based in Neillsville, Clark County",
+   "run_by": "nonprofit humane society",
+   "about": "FixaPet is the low-cost spay and neuter program run by the Clark County Humane Society in Neillsville. It is open to anyone from anywhere, with no residency or income limits stated, and handles dogs, cats and rabbits. The program also gives wellness exams and vaccine visits on Fridays at flat per-vaccine prices, plus microchips, bloodwork and parasite treatments. Surgeries run Monday through Thursday with morning drop-off and same-day pickup, and every booking needs a small deposit. The program reports more than 40,000 surgeries as of November 2026.",
+   "services": [
+    "dog, cat and rabbit spay and neuter",
+    "rabies and core vaccines for dogs and cats",
+    "wellness exams",
+    "microchipping with registration",
+    "heartworm, FeLV and FIV testing",
+    "bloodwork",
+    "flea, tick and heartworm preventives",
+    "pain medication and nail trim included with surgery"
+   ],
+   "eligibility": "Open to anyone from anywhere. Cats must be at least 3 months old and over 3 pounds; rabbits at least 6 months and over 3 pounds. Pre-anesthetic bloodwork is required for pets over 7 years old. Each cat or kitten needs a separate carrier.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit neuter",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine, dog or cat",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine, dog",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee per pet (wellness and vaccine visits)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit per animal (non-refundable)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or call the appointment line, 9:00 a.m.-3:30 p.m. Monday-Friday. A $10 deposit per animal is required.",
+   "hours": "Surgery Mon-Thu, drop-off 8:00-8:30 a.m., pick-up 4:30 p.m.; wellness and vaccine appointments on Fridays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.cchs-petshelter.org/fixapet"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
