@@ -5315,6 +5315,119 @@
     "https://www.paws2healthclinic.com/puppies-and-kittens"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "City of Deltona Trap-Neuter-Return (TNR) Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Deltona",
+   "street": "255 Enterprise Road (surgery drop-off site)",
+   "phone": "(386) 878-8100",
+   "website": "https://www.deltonafl.gov/767/Trap-Neuter-Return-TNR-Program",
+   "service_area": "City of Deltona",
+   "run_by": "city animal control",
+   "about": "Deltona Animal Control runs a trap-neuter-return program for unowned, outdoor feral cats within the city. Each cat that goes through the program gets free spay or neuter surgery, a rabies vaccination and a left ear-tip so it can be recognized later. Residents book one appointment per cat online. Surgeries happen Tuesday through Thursday with drop-off at 7:30 a.m. and same-day pick-up between 4:15 and 4:30 p.m. Cats must arrive in a covered trap, and a surgical consent form is needed. Pet cats are not eligible.",
+   "services": [
+    "free spay/neuter for feral cats",
+    "rabies vaccination",
+    "ear-tipping",
+    "online appointment booking",
+    "same-day pick-up"
+   ],
+   "eligibility": "Unowned outdoor feral cats only; pet cats are not eligible. Cats must arrive in a covered trap, not a carrier.",
+   "prices": [
+    {
+     "item": "TNR surgery, vaccination and ear-tip for a feral cat",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book one online appointment per cat from the program's calendar page; appointments are strongly recommended, and walk-up cats may wait 1 to 5 days.",
+   "hours": "Surgeries Tuesday-Thursday; drop-off 7:30 a.m., pick-up 4:15-4:30 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Free for feral cats in the program.",
+   "species": "cats",
+   "src": [
+    "https://www.deltonafl.gov/767/Trap-Neuter-Return-TNR-Program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Central Florida Community Pet Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "DeBary",
+   "street": "85 S. Charles Richard Beall Blvd, Suite A",
+   "zip": "32713",
+   "phone": "(386) 320-0503",
+   "website": "https://www.cflcpc.org/",
+   "service_area": "Central Florida, including Volusia County",
+   "run_by": "nonprofit clinic",
+   "about": "Central Florida Community Pet Clinic is a 501(c)(3) nonprofit clinic in DeBary that has served central Florida pet owners since 2021. It offers low-cost spay and neuter surgery for dogs and cats, walk-in wellness days, trap-neuter-return days for community cats, an online pharmacy and a payment plan option. Its open days change, so it publishes a calendar of surgery, TNR and walk-in wellness dates. Cat owners can book online, and community cat trappers fill out a consent form. The site lists its pricing on a separate page that was not readable on this check.",
+   "services": [
+    "low-cost spay and neuter",
+    "walk-in wellness days",
+    "community cat TNR days",
+    "online pharmacy",
+    "payment plans",
+    "online booking for cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Cats can be booked online; check the clinic's posted calendar for surgery, TNR and walk-in wellness days; phone 386-320-0503.",
+   "hours": "Schedule changes; see the clinic's posted calendar for open days",
+   "open_24h_confirmed": false,
+   "payment": "The site lists a payment plans page.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cflcpc.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Marion County Animal Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Ocala",
+   "street": "1705 NW 8th Ave",
+   "zip": "34475",
+   "phone": "(352) 873-8606",
+   "website": "https://thehsmc.org/clinic",
+   "service_area": "Marion County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Marion County runs a nonprofit animal clinic in Ocala that describes its care as affordable and aimed at preventing overpopulation and keeping pets healthy. It offers spay and neuter surgery for dogs and cats, feline trap-neuter-return surgeries, core and lifestyle vaccines, microchipping and wellness exams, plus an online pharmacy. New patients pay the exam fee when booking, deposits are non-refundable for no-shows, and registered 501(c)(3) rescues get a 20 percent discount. Prices are in a clinic brochure image on the site.",
+   "services": [
+    "spay/neuter for dogs and cats",
+    "feline TNR surgeries",
+    "core and lifestyle vaccines",
+    "microchipping",
+    "wellness exams",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (352) 873-8606 or send a message through the site; new patients pay the exam fee when booking and cancellations must be made by phone at least 24 hours ahead.",
+   "hours": "Monday-Friday 8:00 AM-5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Deposits are non-refundable for no-show appointments and surgeries; 20% discount for registered 501(c)(3) rescues.",
+   "species": "dogs and cats",
+   "src": [
+    "https://thehsmc.org/clinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6711,6 +6824,82 @@
      "Barky Pines Animal Rescue",
      "https://barkypinesanimalrescue.com/free-spay-neuter-program/",
      "already have"
+    ]
+   ]
+  },
+  "Deltona": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "City of Deltona TNR Program",
+     "https://www.deltonafl.gov/767/Trap-Neuter-Return-TNR-Program",
+     "recorded"
+    ],
+    [
+     "Central Florida Community Pet Clinic",
+     "https://www.cflcpc.org/",
+     "recorded"
+    ],
+    [
+     "Volusia County Animal Services Spay/Neuter",
+     "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services.stml",
+     "already have"
+    ],
+    [
+     "Pet Alliance of Greater Orlando Veterinary Care",
+     "https://petallianceorlando.org/veterinary-care/",
+     "page would not load"
+    ],
+    [
+     "Premier Veterinary Center Deltona",
+     "https://www.premierveterinarycenter.com/deltona/spaying-and-neutering-deltona-fl/",
+     "not low-cost"
+    ],
+    [
+     "VCA Deltona Boulevard Animal Hospital",
+     "https://topvet.net/practices/united-states/florida/deltona/vca-deltona-boulevard-animal-hospital-30820",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Dunnellon": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Marion County Animal Clinic",
+     "https://thehsmc.org/clinic",
+     "recorded"
+    ],
+    [
+     "VOCAL Community Clinic and Resource Center",
+     "https://vocalforpets.org/low-cost-vet-clinic-in-ocala-fl/",
+     "no prices or services published"
+    ],
+    [
+     "SPCA of Ocala Financial Assistance",
+     "https://spcaofocala.org/financial-assistance/",
+     "no prices or services published"
+    ],
+    [
+     "Marion County Animal Services Cat Programs",
+     "https://animalservices.marionfl.org/animal-center/cat-programs",
+     "page would not load"
+    ],
+    [
+     "Rainbow River Animal Hospital",
+     "https://www.rainbowrivervet.com/",
+     "not low-cost"
+    ],
+    [
+     "Dunnellon Animal Hospital",
+     "https://www.dunnellonanimalhospital.com/",
+     "not low-cost"
     ]
    ]
   }
