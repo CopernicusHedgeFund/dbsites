@@ -1188,6 +1188,38 @@
     "https://winonahumane.org/microchipping"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "VEG ER for Pets Eden Prairie (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Eden Prairie",
+   "street": "16490 W 78th St, Suite A",
+   "zip": "55346",
+   "phone": "(952) 209-0985",
+   "website": "https://veg.com/locations/minnesota/eden-prairie",
+   "service_area": "Eden Prairie, Hennepin County and the southwest Twin Cities metro",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "Emergency and urgent-care animal hospital in Eden Prairie that says it is open 24 hours a day, 7 days a week, including holidays. It runs on a walk-in basis: owners can phone and speak with a veterinarian or simply arrive, and appointments are neither needed nor taken. It treats dogs, cats, birds and exotic animals, has an open floor plan so owners can stay with their pet during treatment, and works with the family veterinarian. The hospital is at the corner of Eden Prairie Road and Arboretum Boulevard with a large parking lot, and staff will come out to help carry a pet in. No prices are published.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call ahead; no appointments needed or taken.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds and exotic animals",
+   "src": [
+    "https://www.veg.com/lp/eden-prairie-mn"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2129,6 +2161,87 @@
      "Student Initiative for Reservation Veterinary Services resources",
      "https://sirvs.umn.edu/resources",
      "no prices or services published"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ]
+   ]
+  },
+  "Saint Paul": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "University of Minnesota Companion Animal Teaching Clinic",
+     "https://vmc.umn.edu/about/hospitals-and-clinics/companion-animal-teaching-clinic",
+     "no prices or services published"
+    ],
+    [
+     "City of Saint Paul Animal Shelter Services",
+     "https://www.stpaul.gov/departments/safety-inspections/animal-control/animal-shelter-services",
+     "no prices or services published"
+    ],
+    [
+     "Animal Humane Society Free Pet Food Pantry Pop-Ups",
+     "https://www.animalhumanesociety.org/outreach/community-outreach-pet-food-distribution-locations",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ],
+    [
+     "The Bond Between Low Cost Community Pet Clinics",
+     "https://www.thebondbetween.org/community-engagement/community-pet-clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Eden Prairie": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "VEG ER for Pets Eden Prairie",
+     "https://www.veg.com/lp/eden-prairie-mn",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Eden Prairie",
+     "https://www.banfield.com/locations/veterinarians/mn/eden-prairie/ede",
+     "not low-cost"
+    ],
+    [
+     "Allied Veterinary Emergency & Referral",
+     "https://www.alliedvet.com/",
+     "page would not load"
+    ],
+    [
+     "Mission Animal Hospital",
+     "https://www.missionah.org/",
+     "already have"
+    ],
+    [
+     "ValueCare Veterinary Clinic",
+     "https://www.valuecarevet.com/",
+     "already have"
     ],
     [
      "Animal Humane Society Pet Clinics",
