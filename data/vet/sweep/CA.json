@@ -7161,6 +7161,86 @@
     "https://www.snipbus.org/mobile-medical-units"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "LA County Animal Care and Control Vet@ThePark Free Pet Wellness Clinics",
+   "kinds": [
+    "free_vet",
+    "microchip",
+    "mobile_clinic",
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Agoura Hills",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://animalcare.lacounty.gov/",
+   "service_area": "Unincorporated Los Angeles County and the 45 cities that contract with the county animal care department; clinics are held at parks and community venues",
+   "run_by": "county animal care and control department, funded mainly by the Los Angeles County Animal Care Foundation",
+   "about": "Vet@ThePark is a mobile outreach program of the Los Angeles County Department of Animal Care and Control. Two mobile veterinary clinics, staffed by county veterinarians and contracted veterinary professionals, visit parks and community venues across the county and give pets free wellness care. The department says each clinic can serve up to 400 pets at no cost to their families. The program is paid for mainly by the Animal Care Foundation with grants from groups such as ASPCA and Petco Love and with private donations, not county funds.",
+   "services": [
+    "free rabies vaccinations",
+    "free core wellness vaccines",
+    "free microchipping",
+    "free deworming",
+    "free pet food and supplies"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "all listed services",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinics are scheduled at different parks and venues across the service area; the department's low-cost vaccine clinic listing on its vaccination page shows where and when.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.lacounty.gov/news/bringing-care-to-the-community-vetthepark-earns-la-county-top-10-award/",
+    "https://animalcare.lacounty.gov/vaccination"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "City of Turlock Animal Services Microchips",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Turlock",
+   "street": "801 S. Walnut",
+   "zip": "",
+   "phone": "(209) 656-3140",
+   "website": "https://www.turlock.ca.us/animalservices",
+   "service_area": "Turlock shelter in Stanislaus County, about 15 miles north of Atwater; the page does not limit who can use it",
+   "run_by": "city animal services shelter",
+   "about": "The City of Turlock animal shelter will implant a microchip in a pet for a flat fee during its open hours. The city's page explains how a microchip works and notes that owners can also use a local veterinarian for chipping. The chip holds only a serial number, and the owner's contact details are kept by the microchip registration company.",
+   "services": [
+    "microchip implant at the shelter",
+    "guidance on how microchip registration works"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "pet microchip",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Go to the shelter when it is open; no appointment is mentioned.",
+   "hours": "Mon-Sat 10am-2pm (microchipping, per the city page)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.turlock.ca.us/animalservices/microchips"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9434,6 +9514,107 @@
      "Veterinary Emergency Group Pleasant Hill",
      "https://veterinaryemergencygroup.com/locations/pleasant-hill-ca",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Agoura": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "LA County Animal Care and Control Agoura Animal Care Center",
+     "https://animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "Los Angeles County Pets Are Family Voucher Program",
+     "https://voucher.animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "LA County Animal Care and Control Vet@ThePark",
+     "https://animalcare.lacounty.gov/news/bringing-care-to-the-community-vetthepark-earns-la-county-top-10-award/",
+     "recorded"
+    ],
+    [
+     "Healthcare for Homeless Animals",
+     "https://healthcareforhomelessanimals.squarespace.com/about-us",
+     "not low-cost"
+    ],
+    [
+     "VCA Westlake Village Animal Hospital",
+     "https://vcahospitals.com/westlake-village",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Ventura County Pet Wellness Program",
+     "https://www.hsvc.org/food",
+     "already have"
+    ],
+    [
+     "Eastwood Ranch Foundation",
+     "https://www.eastwoodranch.org",
+     "not low-cost"
+    ],
+    [
+     "Oaks Veterinary Urgent Care",
+     "https://afcurgentcare.com/agoura-hills",
+     "page would not load"
+    ],
+    [
+     "Ventura County Animal Services",
+     "https://animalservices.venturacounty.gov/",
+     "page would not load"
+    ],
+    [
+     "Little Angels Project",
+     "http://littleangelsproject.org",
+     "page would not load"
+    ]
+   ]
+  },
+  "Atwater": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Merced SPCA",
+     "https://www.mercedspca.org",
+     "already have"
+    ],
+    [
+     "City of Turlock Animal Services",
+     "https://www.turlock.ca.us/animalservices",
+     "recorded"
+    ],
+    [
+     "Merced County Food Bank",
+     "https://www.mercedcountyfoodbank.org",
+     "no prices or services published"
+    ],
+    [
+     "City of Merced Animal Control",
+     "https://www.cityofmerced.gov/public-safety/animal-control",
+     "page would not load"
+    ],
+    [
+     "Merced County Animal Control",
+     "https://www.co.merced.ca.us/1118/Animal-Control",
+     "page would not load"
+    ],
+    [
+     "Stanislaus County Animal Services",
+     "https://www.stancounty.com/animal/",
+     "page would not load"
+    ],
+    [
+     "Merced Veterinary Clinic",
+     "https://www.mercedvetclinic.com/",
+     "page would not load"
     ]
    ]
   }
