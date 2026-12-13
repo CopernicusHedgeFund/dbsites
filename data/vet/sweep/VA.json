@@ -2052,6 +2052,39 @@
     "https://henrico.gov/police/animal-protection-unit/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "VEG Chantilly Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Chantilly",
+   "street": "5009 Westone Plz",
+   "zip": "20151",
+   "phone": "(703) 775-4798",
+   "website": "https://www.veg.com/locations/virginia/chantilly",
+   "service_area": "Chantilly, Centreville, Fairfax, Reston and the rest of Fairfax County and Northern Virginia",
+   "run_by": "Veterinary Emergency Group (VEG), private emergency hospital network",
+   "about": "VEG Chantilly is an emergency and urgent care hospital for pets that serves Chantilly, Centreville and the wider Fairfax County area. Its own site says it is open 24 hours a day, 7 days a week, including weekends and holidays. Pet owners can call ahead to speak with a veterinarian or walk in at any time without an appointment. The hospital handles problems from accident wounds and vomiting to complex surgery, for any kind of pet including exotics.",
+   "services": [
+    "24/7 emergency room care",
+    "urgent care for pets",
+    "emergency surgery",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time with no appointment, or call (703) 775-4798 to speak with a veterinarian first.",
+   "hours": "Open 24 hours, 7 days a week, including weekends and holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/chantilly-va",
+    "https://www.veg.com/locations/virginia/chantilly"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2390,6 +2423,87 @@
     [
      "PETA Hampton Roads Spay/Neuter",
      "https://www.peta.org/spayneuter",
+     "already have"
+    ]
+   ]
+  },
+  "Centreville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VEG Chantilly Emergency Vet",
+     "https://www.veg.com/lp/chantilly-va",
+     "recorded"
+    ],
+    [
+     "Fairfax County Animal Services Pet Resource Center",
+     "https://www.fairfaxcounty.gov/animalservices/petresources",
+     "already have"
+    ],
+    [
+     "Fairfax County Spay/Neuter Voucher Program",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/spayneuter",
+     "already have"
+    ],
+    [
+     "Fairfax County Animal Services financial assistance list",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/financial",
+     "no prices or services published"
+    ],
+    [
+     "Pets of the Homeless Dulles South pantry",
+     "https://petsofthehomeless.org/get-help/find-locations/dulles-south-food-pantry/",
+     "no prices or services published"
+    ],
+    [
+     "Fairfax County Department of Family Services pet supply drive",
+     "https://www.fairfaxcounty.gov/familyservices/community-corner/support-dfs-pet-supply-drive",
+     "no prices or services published"
+    ],
+    [
+     "MedVet",
+     "https://www.medvet.com/?p=19936",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Falmouth": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Fred SPCA Locke Community Medical Center",
+     "https://www.fredspca.org/clinic/",
+     "already have"
+    ],
+    [
+     "Fredericksburg SPCA PETS Pantry",
+     "https://www.fredspca.org/people-empowered-through-support-program/",
+     "page would not load"
+    ],
+    [
+     "Stafford County Animal Control",
+     "https://www.staffordcountyva.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Kincheloe Low Cost Spay/Neuter",
+     "https://www.kincheloespayneuter.com/",
+     "page would not load"
+    ],
+    [
+     "Pets for Patriots",
+     "https://www.petsforpatriots.org/?p=14601",
+     "no prices or services published"
+    ],
+    [
+     "Anicira Pet Food Pantry",
+     "https://anicira.org/pet-food-pantry/",
      "already have"
     ]
    ]
