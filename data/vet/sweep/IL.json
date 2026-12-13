@@ -1463,6 +1463,75 @@
     "https://www.cookcountyil.gov/service/spay-and-neuter-program"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Evanston Animal Shelter Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Evanston",
+   "street": "2310 Oakton St",
+   "zip": "60202",
+   "phone": "847-866-5082",
+   "website": "https://evanstonanimalshelter.net/pantry/",
+   "service_area": "Evanston, Wilmette, Skokie, Lincolnwood and Rogers Park zip codes listed on the site",
+   "run_by": "nonprofit open-admission no-kill shelter (Evanston Animal Shelter Association)",
+   "about": "The Evanston Animal Shelter Association, a 501(c)(3) that runs the city's open-admission, no-kill shelter, operates a community pet pantry for local residents who need help feeding their pets. A volunteer assists each visitor during posted open hours. Stock varies and is given out while supplies last. The shelter itself keeps adoption hours on Wednesday evenings and weekend afternoons, and the pantry opens on separate posted dates, usually one weekday afternoon and one Saturday afternoon each month, so check the schedule before visiting.",
+   "services": [
+    "dry and wet cat food",
+    "dry and wet dog food",
+    "treats",
+    "cat litter",
+    "cat and dog toys",
+    "crates, scratchers, pee pads, collars and leashes as available"
+   ],
+   "eligibility": "Since 1/1/2026, proof of residence in one of these zip codes is required, plus a valid ID: Evanston 60201, 60202, 60203, 60204, 60208, 60209; Wilmette 60091; Skokie 60076, 60077; Rogers Park 60626, 60645, 60659; Lincolnwood 60712.",
+   "prices": [],
+   "booking": "No appointment stated; arrive during open hours. Questions: petpantry@evanstonanimalshelter.net.",
+   "hours": "Posted dates: Thu Dec 3 3:00-5:00 pm; Sat Dec 12 1:00-3:00 pm (earlier: Thu Nov 5 3:00-5:30 pm; Sat Nov 14 1:00-3:00 pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://evanstonanimalshelter.net/pantry/",
+    "https://evanstonanimalshelter.net/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Animal Emergency Clinic of Rockford",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Rockford",
+   "street": "7145 Spring Creek Rd",
+   "zip": "61107",
+   "phone": "815-229-7791",
+   "website": "https://www.aecrockford.com/",
+   "service_area": "Rockford and surrounding area",
+   "run_by": "private emergency animal hospital",
+   "about": "Emergency and critical care animal hospital that says it is staffed and ready around the clock, 24/7, and describes itself as the only 24-hour veterinary emergency facility on the State Line. It also takes urgent-care cases and helps when regular veterinarians are closed. It offers surgery, anesthesia, in-house laboratory and digital imaging. Its veterinarians focus on emergency medicine, and it works with local daytime practices that send patients after hours. Pet owners can call the front desk to ask whether a visit is needed before they travel.",
+   "services": [
+    "emergency and critical care",
+    "urgent care",
+    "emergency surgery",
+    "toxicity treatment",
+    "diagnostic lab and imaging"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead; phone 815-229-7791.",
+   "hours": "24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://aecrockford.com/",
+    "https://www.aecrockford.com/about-us/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
