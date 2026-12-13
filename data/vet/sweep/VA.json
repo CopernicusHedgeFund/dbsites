@@ -3247,6 +3247,141 @@
     "https://tcvccares247.com/24-hour-emergency-vet/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Stafford County Animal Shelter Rabies Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Stafford",
+   "street": "26 Frosty Lane",
+   "zip": "22554",
+   "phone": "540.658.7387",
+   "website": "https://www.staffordcountyanimalcontrol.com/rabies-clinic",
+   "service_area": "Stafford County animal shelter site; the page says everyone is welcome",
+   "run_by": "Stafford County Animal Shelter (county government)",
+   "about": "The Stafford County Animal Shelter holds a drive-thru rabies vaccine clinic once a year, usually in the spring, at the shelter on Frosty Lane. Dates and times are posted on the shelter website and Facebook page and at the Treasurer's Office. Owners register ahead online or in person at the Treasurer's Office, not at the shelter, and pay at registration. Both 1-year and 3-year vaccines are offered for dogs and cats, with no limit on how many animals one household brings.",
+   "services": [
+    "rabies vaccine for dogs and cats (1-year and 3-year)",
+    "drive-thru clinic"
+   ],
+   "eligibility": "Animals must be at least 4 months old. Proof of earlier rabies vaccination is needed for the 3-year vaccine; without it the vaccine is issued for 1 year. Dogs on leashes, cats in carriers.",
+   "prices": [
+    {
+     "item": "rabies vaccine (per animal)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pre-register online or in person at the Treasurer's Office and pay at registration; no refunds if you cannot attend. Bring vaccination history and the registration receipt.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check, money order, credit and debit cards accepted at pre-registration.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.staffordcountyanimalcontrol.com/rabies-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia Veterinary Centers Fredericksburg Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fredericksburg",
+   "street": "1301 Central Park Boulevard",
+   "zip": "22401",
+   "phone": "(540) 372-3470",
+   "website": "https://www.virginiaveterinarycenters.com/locations/fredericksburg",
+   "service_area": "Fredericksburg, Stafford, Spotsylvania and surrounding areas",
+   "run_by": "Virginia Veterinary Centers (private emergency and specialty hospital)",
+   "about": "Virginia Veterinary Centers operates a 24-hour emergency and specialty animal hospital in Fredericksburg. Its site says the emergency team is available around the clock, including overnight, weekends and holidays. Patients are seen by medical priority, then order of arrival. Critical care and diagnostic imaging are listed among its services, and owners can begin client check-in online before arriving. No prices are published.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "diagnostic imaging",
+    "blood transfusions",
+    "short-term mechanical ventilation"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call; online client check-in is available before your ER visit.",
+   "hours": "Open 24 hours, including overnight, weekends and holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.virginiaveterinarycenters.com/locations/fredericksburg",
+    "https://www.virginiaveterinarycenters.com/services/emergency"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Pender Veterinary Centre Fairfax Emergency Veterinary Centre",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fairfax",
+   "street": "",
+   "zip": "",
+   "phone": "(703) 591-3304",
+   "website": "https://www.pendervet.com/emergency-animal-hospital",
+   "service_area": "Fairfax and Northern Virginia",
+   "run_by": "Pender Veterinary Centre (private hospital)",
+   "about": "Pender Veterinary Centre offers around-the-clock emergency care for dogs, cats and exotic companion animals at its Fairfax location only; its Chantilly and Manassas offices do not provide emergency service. The site describes an on-site lab and pharmacy for emergencies. Exotic-animal emergencies use a separate phone line during exotic-practice hours and the main emergency line after hours. The hospital also advertises a 7% lifetime discount on its products and services for pets adopted from the Fairfax County Animal Shelter. No prices are published.",
+   "services": [
+    "24-hour emergency care",
+    "exotic animal emergencies",
+    "on-site lab and pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (703) 591-3304 for emergencies; exotic animals (during exotic hours): (703) 654-3100.",
+   "hours": "24/7 emergency care at the Fairfax location",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic animals",
+   "src": [
+    "https://www.pendervet.com/emergency-animal-hospital",
+    "https://www.pendervet.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "US",
+   "name": "Waggle",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.waggle.org/",
+   "service_area": "nationwide",
+   "run_by": "nonprofit 501(c)(3) crowdfunding platform",
+   "about": "Waggle is a nonprofit crowdfunding platform for veterinary bills. Pet owners who face a sick or injured pet's costs can create a campaign page and raise money from donors, and animal rescues and shelters can do the same for animals in their care. Waggle says it sends funds directly to the veterinary hospital or approved animal welfare provider, never to individuals, and that it lets the hospital know when a campaign is created and pays once it receives the invoice. A related foundation can add matching or stopgap grants for showcased pets whose campaigns fall short and whose vet costs were vetted by a Waggle veterinary partner.",
+   "services": [
+    "crowdfunding campaigns for vet bills",
+    "payment sent directly to the veterinary provider",
+    "foundation grants for showcased pets in some cases"
+   ],
+   "eligibility": "Pet owners create a campaign for a pet needing treatment; rescues must be 501(c)(3) animal welfare organizations. Grants are limited to showcased pets whose vet cost estimate was vetted by a Waggle veterinary partner.",
+   "prices": [],
+   "booking": "Sign up on the website as a pet parent or as an animal welfare organization and build a campaign.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.waggle.org/pet-caregivers",
+    "https://www.waggle.org/about-us/our-programs",
+    "https://waggle.org/about-us/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4620,6 +4755,107 @@
      "Arlington County Emergency Animal Resources",
      "https://www.arlingtonva.us/Government/Departments/Emergency-Medical-Services/Emergency-Animal-Resources",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Fairfax": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 7,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Fairfax County Animal Services Pet Resource Center",
+     "https://www.fairfaxcounty.gov/animalservices/petresources",
+     "already have"
+    ],
+    [
+     "Fairfax County Spay/Neuter Voucher Program",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/spayneuter",
+     "already have"
+    ],
+    [
+     "Fairfax County Animal Services Vaccine and Microchip Clinics",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/vaccine-and-microchip-clinic",
+     "already have"
+    ],
+    [
+     "VCA SouthPaws Veterinary Specialists and Emergency Center",
+     "https://vcahospitals.com/southpaws/for-patients/hours-information",
+     "already have"
+    ],
+    [
+     "VEG Chantilly Emergency Vet",
+     "https://www.veg.com/locations/virginia/chantilly",
+     "already have"
+    ],
+    [
+     "Pender Veterinary Centre Fairfax Emergency",
+     "https://www.pendervet.com/emergency-animal-hospital",
+     "recorded"
+    ],
+    [
+     "Waggle",
+     "https://www.waggle.org/",
+     "recorded"
+    ],
+    [
+     "Magic Bullet Fund",
+     "https://themagicbulletfund.org/",
+     "closed"
+    ],
+    [
+     "Dylan's Hearts",
+     "https://www.dylanshearts.com/",
+     "page would not load"
+    ],
+    [
+     "Anicira financial help page",
+     "https://anicira.org/financial-help-virginia/",
+     "already have"
+    ]
+   ]
+  },
+  "Fredericksburg": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 11,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Fred SPCA Locke Community Medical Center",
+     "https://fredspca.org/clinic/",
+     "already have"
+    ],
+    [
+     "Fredericksburg SPCA PETS Pantry",
+     "https://fredspca.org/petsprogram/",
+     "already have"
+    ],
+    [
+     "Stafford County Animal Shelter Rabies Clinic",
+     "https://www.staffordcountyanimalcontrol.com/rabies-clinic",
+     "recorded"
+    ],
+    [
+     "Virginia Veterinary Centers Fredericksburg",
+     "https://www.virginiaveterinarycenters.com/locations/fredericksburg",
+     "recorded"
+    ],
+    [
+     "VCA Chancellor Animal Hospital",
+     "https://vcahospitals.com/chancellor/hospital",
+     "not low-cost"
+    ],
+    [
+     "Spotsylvania County Animal Shelter",
+     "https://www.spotsylvania.va.us/",
+     "no prices or services published"
+    ],
+    [
+     "Kincheloe Low Cost Spay/Neuter",
+     "",
+     "page would not load"
     ]
    ]
   }
