@@ -2815,6 +2815,121 @@
     "https://www.burlingtonnc.gov/2508/38417/Pet-Food"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Gaston Low-Cost Spay/Neuter Clinic and Vet Care (Animal League of Gaston County)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Gastonia",
+   "street": "425 W. Franklin Blvd",
+   "zip": "28052",
+   "phone": "(704) 868-4673",
+   "website": "https://gastonspayneuter.com/",
+   "service_area": "Open to everyone; no residency or income requirement. Extra assistance for Gaston County residents on Medicaid, food stamps or WIC",
+   "run_by": "nonprofit (Animal League of Gaston County, 501(c)(3))",
+   "about": "A nonprofit clinic in Gastonia run by the Animal League of Gaston County. It does low-cost spay and neuter surgery for dogs and cats, is feral-cat friendly, and takes anyone with no residency or income test. A low-cost pet hospital in the same building now offers wellness, sick and injury visits, flea and heartworm products and wound, eye, ear and skin care. Spay/neuter packages include 1-year rabies and distemper vaccines. The group also lists a pet food pantry, a spay/neuter assistance fund and a community cat fund.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral and community cat spay/neuter",
+    "wellness exams",
+    "sick and injury exams",
+    "rabies and distemper vaccines with surgery packages",
+    "heartworm and flea preventives",
+    "minor wound care",
+    "pet food pantry"
+   ],
+   "eligibility": "No residency or income requirement. Financial assistance programs exist for Gaston County residents who receive Medicaid, food stamps or WIC and others in financial need; call for details. Spay/neuter surgery requires current rabies and distemper vaccines.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick or injury exam",
+     "price": "$55.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm preventive, 6 month supply",
+     "price": "$30-$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bravecto for dogs, 3 months",
+     "price": "$58.00-$66.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "prescriptions",
+     "price": "$15 and up",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormers",
+     "price": "$10 and up",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call to book. Prepayment is required (cash or most major cards; American Express not accepted). Surgery drop-off 7:45-8:15 AM with curbside drop-off; pickup 4:30 PM dogs, 5:00 PM cats. Surgery prices are being updated, so call for current figures.",
+   "hours": "Office Mon-Fri 9:00 AM-4:00 PM for appointments; contact page lists 7:30 AM-4:30 PM Mon-Fri",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment required by cash or most major credit cards; no American Express",
+   "species": "dogs and cats",
+   "src": [
+    "https://gastonspayneuter.com/",
+    "https://gastonspayneuter.com/prices-services/",
+    "https://gastonspayneuter.com/appointments/",
+    "https://gastonspayneuter.com/financial-assistance/",
+    "https://gastonspayneuter.com/wellness-services/",
+    "https://www.gastongov.com/597/Spay-Neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Gaston County Animal Care and Enforcement Affordable Food and Vaccine Help",
+   "kinds": [
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Gastonia",
+   "street": "",
+   "zip": "28052",
+   "phone": "(704) 866-3000",
+   "website": "https://www.gastongov.com/501/Cannot-Afford-to-Feed",
+   "service_area": "Gaston County",
+   "run_by": "county police department animal care and enforcement division",
+   "about": "Gaston County's animal shelter runs an Affordable Food program that passes donated pet food and supplies such as cat litter to people who cannot afford them; availability varies, and staff can point people to other agencies when stock is short. The county also says that twice a year its health department and animal division hold a free drive-through rabies clinic, usually limited to about 200 shots on a first come, first served basis, and tells owners to call to confirm dates.",
+   "services": [
+    "donated pet food and supplies when available",
+    "free drive-through rabies vaccination clinic about twice a year",
+    "referrals to other help agencies"
+   ],
+   "eligibility": "People who say they cannot afford pet food; drive-through rabies clinics are first come, first served.",
+   "prices": [
+    {
+     "item": "rabies vaccine at the county drive-through clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit or contact the shelter to check food availability; call Animal Care and Enforcement to confirm clinic dates.",
+   "hours": "County office Mon-Fri 8:30 AM-5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.gastongov.com/501/Cannot-Afford-to-Feed",
+    "https://www.gastongov.com/502/Cannot-Afford-to-Vaccinate",
+    "https://www.gastongov.com/500/Cannot-Afford-Medical-Care"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3312,6 +3427,29 @@
      "Johnston County Animal Services Rabies Vaccination Clinic",
      "https://www.johnstonnc.gov/animalsvcs/rbformnew.cfm",
      "recorded"
+    ]
+   ]
+  },
+  "Gastonia": {
+   "date": "2026-12-13",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Gaston Low-Cost Spay/Neuter Clinic (Animal League of Gaston County)",
+     "https://gastonspayneuter.com/",
+     "recorded"
+    ],
+    [
+     "Gaston County Animal Care and Enforcement",
+     "https://www.gastongov.com/497/Animal-Care-Enforcement",
+     "recorded"
+    ],
+    [
+     "Wilkinson Animal Hospital",
+     "https://wilkinsonvet.com/services/urgent-care",
+     "not low-cost"
     ]
    ]
   }
