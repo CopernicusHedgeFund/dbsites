@@ -4368,6 +4368,68 @@
     "https://bluepearlvet.com/your-emergency-visit/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Broward County End of Life and Cremation Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Fort Lauderdale",
+   "street": "2070 Griffin Road",
+   "zip": "33312",
+   "phone": "954.989.3977",
+   "website": "https://humanebroward.com/",
+   "service_area": "Broward County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Broward County offers owner-requested euthanasia at its Griffin Road shelter for a posted fee meant to cover its cost. The legal owner must come in with proof of ownership such as vet or vaccine records, a purchase receipt or adoption papers, and owners cannot stay with the pet during the procedure. Walk-ins are taken at the admissions department every day with no appointment. The shelter also accepts pets that died at home, and it sells private cremation priced by weight that includes a carved wooden urn. For in-home euthanasia it points owners to outside providers for pricing.",
+   "services": [
+    "owner-requested euthanasia",
+    "private cremation with urn",
+    "drop-off of pets that died at home"
+   ],
+   "eligibility": "Legal owner must be present with proof of ownership (vet or medical records, vaccine records, proof of purchase, or adoption records in the owner's name).",
+   "prices": [
+    {
+     "item": "euthanasia",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deceased pet drop-off (ashes not returned)",
+     "price": "$50 donation",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation under 30 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation 31-60 lb",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation 61-90 lb",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation 91+ lb",
+     "price": "$340",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in to the admissions department on the far west side of the building; no appointment needed. For cremation questions call 954.989.3977 and press 6.",
+   "hours": "9am-5pm, seven days a week (admissions)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://humanebroward.com/end-of-life-and-cremation-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
