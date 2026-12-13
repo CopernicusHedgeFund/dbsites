@@ -4598,6 +4598,116 @@
     "https://www.swfvs.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Florida Aid to Animals (Palm Bay and Melbourne Clinics)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "bill_help"
+   ],
+   "city": "Palm Bay",
+   "street": "3585 Bayside Lakes Blvd SE",
+   "zip": "32909",
+   "phone": "(321) 676-7777",
+   "website": "https://floridaaidtoanimals.org/",
+   "service_area": "Brevard County; second clinic at 741 Creel Street, Melbourne, FL 32935, phone (321) 242-9826",
+   "run_by": "nonprofit veterinary clinics",
+   "about": "Florida Aid to Animals is a nonprofit that runs two appointment-only clinics, one in Palm Bay and one in Melbourne, and describes its care as affordable. It does spay and neuter, vaccines, wellness exams, minor medical visits, prescriptions and dental cleanings for dogs and cats. It states it is not an emergency clinic and takes no walk-ins. New patients leave a deposit, and cash and debit avoid a card surcharge. A financial aid program is offered to eligible low-income owners who cannot afford its prices.",
+   "services": [
+    "dog and cat spay and neuter",
+    "dog and cat vaccines and wellness exams",
+    "dental cleanings for spayed or neutered pets under 10 years old",
+    "minor medical visits and prescriptions",
+    "financial aid program for eligible owners"
+   ],
+   "eligibility": "Dentals require pets under 10 years old that are spayed or neutered; surgery patients over 4 lbs need a pre-surgery doctor consult, proof of rabies vaccine and good health; pets over 6 need pre-anesthetic bloodwork (+$115); financial aid requires an application through the clinic's Financial Aid Forms page; no walk-ins or emergencies.",
+   "prices": [
+    {
+     "item": "feline spay",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 4 to 25 lbs",
+     "price": "$145.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 4 to 25 lbs",
+     "price": "$135.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 86 to 100 lbs",
+     "price": "$195.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 86 to 100 lbs",
+     "price": "$185.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine visit (doctor exam)",
+     "price": "$47.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1 year vaccine",
+     "price": "$27.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 3 year vaccine",
+     "price": "$32.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual feline vaccine package",
+     "price": "$199.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual canine vaccine package",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning (starting price)",
+     "price": "$199.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new patient deposit",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; call Palm Bay (321) 676-7777 or Melbourne (321) 242-9826; surgery drop-off 8:00am, pick-up 3:00pm; dental deposit $50.",
+   "hours": "Palm Bay: Mon, Tue, Thu, Fri 9am-4pm; Wed 9am-6pm; Sat 9am-1pm (phones closed noon-1pm)",
+   "open_24h_confirmed": false,
+   "payment": "Cash and debit have no fee; credit cards carry an extra 3% fee.",
+   "species": "dogs and cats",
+   "src": [
+    "https://floridaaidtoanimals.org/",
+    "https://floridaaidtoanimals.org/appointments/",
+    "https://floridaaidtoanimals.org/cat-vaccinations/",
+    "https://floridaaidtoanimals.org/dog-vaccinations/",
+    "https://floridaaidtoanimals.org/cat-kitten-spay-neuter/",
+    "https://floridaaidtoanimals.org/dog-puppy-spay-neuter/",
+    "https://floridaaidtoanimals.org/dog-dental-cleanings/",
+    "https://floridaaidtoanimals.org/palm-bay-2/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5573,6 +5683,49 @@
     [
      "Pet Alliance of Greater Orlando",
      "https://petallianceorlando.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Palm Bay": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Florida Aid to Animals",
+     "https://floridaaidtoanimals.org/",
+     "recorded"
+    ],
+    [
+     "Brevard Humane Society",
+     "https://brevardhumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Brevard County Sheriff Animal Services",
+     "https://brevardsheriff.com/home/commands-services/operational-services/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "Aloha Pet and Bird Hospital",
+     "https://www.alohavet.com/",
+     "no prices or services published"
+    ],
+    [
+     "Space Coast Kibble Kitchen",
+     "https://www.spacecoastkibblekitchen.org/",
+     "page would not load"
+    ],
+    [
+     "Brevard Spay/Neuter Clinic",
+     "https://www.brevardspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Viera",
+     "https://www.veg.com/locations/florida/viera",
      "no prices or services published"
     ]
    ]
