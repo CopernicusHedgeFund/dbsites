@@ -296,6 +296,114 @@
     "https://bluepearlvet.com/hospital/christiana-de/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Brandywine Valley SPCA Dover Animal Health Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Dover",
+   "street": "1757 Horsepond Road",
+   "zip": "19901",
+   "website": "https://bvspca.org/",
+   "service_area": "Kent County and surrounding Delaware; open to pet owners generally",
+   "run_by": "nonprofit SPCA (Brandywine Valley SPCA)",
+   "about": "The Dover site is one of the Brandywine Valley SPCA's Animal Health Centers in Delaware. The SPCA describes its wellness clinics as full-service practices that cost less than private practice, covering routine exams, vaccines, sick visits, spay/neuter and other surgery. A walk-in Express Pet Health clinic with discounted vaccine and preventive-care packages runs once a month, and a free pet food pantry is open at its shelters. End-of-life care and dental work are also offered.",
+   "services": [
+    "wellness exams",
+    "sick visits",
+    "core vaccines",
+    "walk-in Express Pet Health clinic",
+    "spay and neuter for dogs and cats",
+    "other surgeries",
+    "microchips",
+    "dental",
+    "euthanasia and cremation through a partner",
+    "free pet food pantry"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "regular exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express puppy package",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express canine package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express kitten package",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Express feline package",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine (Express)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (Express)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 40 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 40 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental (wellness clinic)",
+     "price": "$200 and up",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the BVSPCA site for wellness care and surgery; Express Pet Health clinics at Dover are walk-in with no appointment, every 3rd Saturday 9am-12pm.",
+   "hours": "Express Pet Health walk-in: every 3rd Saturday 9am-12pm. Pet food pantry: Tuesday-Friday noon-7:00pm, Saturday-Sunday 11:00am-5:00pm.",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter paid by credit card only (no cash or checks).",
+   "species": "dogs and cats",
+   "src": [
+    "https://bvspca.org/for-your-pet/express-wellness",
+    "https://bvspca.org/for-your-pet/spay-neuter",
+    "https://bvspca.org/for-your-pet/wellness-clinic",
+    "https://bvspca.org/need-help/pet-food-assistance",
+    "https://bvspca.org/for-your-pet/end-of-life"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
