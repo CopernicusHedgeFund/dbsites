@@ -4708,6 +4708,82 @@
     "https://floridaaidtoanimals.org/palm-bay-2/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Halifax Humane Society Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Daytona Beach",
+   "street": "600 Mason Avenue, Suite 150",
+   "zip": "32117",
+   "phone": "(386) 202-6633",
+   "website": "https://www.halifaxhumanesociety.org/spay-neuter-clinic/index",
+   "service_area": "Volusia County and surrounding area; open to owned dogs and cats",
+   "run_by": "nonprofit humane society",
+   "about": "Halifax Humane Society runs a dedicated spay and neuter clinic in Daytona Beach that it describes as affordable and high-volume, using ASPCA-trained veterinarians who follow Association of Shelter Veterinarians guidelines. Every pet gets a pre-surgical exam. The clinic does sterilization surgery for owned dogs and cats, and it also lists vaccinations, wellness services and post-operative support. Owners book through an online scheduler and can download a services and prices sheet, a pre-admitting questionnaire, an admitting form and post-op care instructions.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "vaccinations",
+    "wellness services",
+    "post-operative support",
+    "pre-surgical exam included"
+   ],
+   "eligibility": "Pets aged 3 months to 8 years with a healthy veterinary exam; weight 3 to 120 pounds.",
+   "prices": [],
+   "booking": "Book online through the clinic's scheduling link; questions by phone at (386) 202-6633; a downloadable Clinic Services and Prices PDF is posted on the clinic page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.halifaxhumanesociety.org/spay-neuter-clinic/index"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Volusia County Animal Care Clinic Trap-Neuter-Return (TNR Tuesdays)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Daytona Beach",
+   "street": "1250 Indian Lake Rd.",
+   "zip": "32124",
+   "phone": "386-248-1790",
+   "website": "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
+   "service_area": "Volusia County; no charge for unincorporated county residents",
+   "run_by": "county government animal services",
+   "about": "Volusia County Animal Services takes community cats for trap-neuter-return surgery at its Indian Lake Road clinic on Tuesdays. Cats must arrive in a trap, weigh at least 3 pounds, and are limited to one cat per trap and two cats per car for each trapping address. Drop-off is first come, first served between 7:30 and 8:30 a.m., with capacity limited, and no appointment is needed. Ear-tipping is included for identification. The clinic is closed the first Tuesday of each month.",
+   "services": [
+    "community cat trap-neuter-return surgery",
+    "ear-tipping",
+    "rabies and distemper vaccines and microchip in package"
+   ],
+   "eligibility": "Community cats in a secure trap, at least 3 lbs; limit 2 cats per car per trapping address; unincorporated county residents pay nothing; residents of the listed cities pay a per-cat fee.",
+   "prices": [
+    {
+     "item": "TNR fee per cat for residents of Port Orange, DeLand, Ponce Inlet, Daytona Beach Shores, Edgewater, Debary and Daytona Beach",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR for unincorporated county residents",
+     "price": "no charge",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment required; drop-off on Tuesdays 7:30-8:30 a.m., first come first served; check the page for cancelled dates (listed closed December 1).",
+   "hours": "TNR drop-off Tuesdays 7:30-8:30 a.m.; clinic closed the first Tuesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5726,6 +5802,49 @@
     [
      "Veterinary Emergency Group Viera",
      "https://www.veg.com/locations/florida/viera",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "South Daytona": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Halifax Humane Society Spay & Neuter Clinic",
+     "https://www.halifaxhumanesociety.org/spay-neuter-clinic/index",
+     "recorded"
+    ],
+    [
+     "Volusia County Animal Care Clinic (low-cost spay/neuter)",
+     "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
+     "already have"
+    ],
+    [
+     "Volusia County Animal Care Clinic TNR Tuesdays",
+     "https://www.volusia.org/services/public-protection/animal-services/spay-neuter-services",
+     "recorded"
+    ],
+    [
+     "VCA Daytona Animal Hospital",
+     "https://vcahospitals.com/daytona/hospital",
+     "not low-cost"
+    ],
+    [
+     "VCA Port Orange Animal Hospital",
+     "https://vcahospitals.com/port-orange/hospital",
+     "not low-cost"
+    ],
+    [
+     "City of Daytona Beach animal euthanasia providers",
+     "https://daytonabeach.gov/1424/Animal-Euthanasia-Providers",
+     "no prices or services published"
+    ],
+    [
+     "Halifax Humane Society pet help and retail pages",
+     "https://www.halifaxhumanesociety.org/pet-help-resources/",
      "no prices or services published"
     ]
    ]
