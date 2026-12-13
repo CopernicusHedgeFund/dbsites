@@ -4566,6 +4566,38 @@
     "https://discover.pbcgov.org:443/publicsafety/animalcare/Pages/localpetresources.aspx"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Southwest Florida Veterinary Specialists 24/7 Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Bonita Springs",
+   "street": "28400 Old 41 Rd 1",
+   "zip": "34135",
+   "phone": "(239) 992-8387",
+   "website": "https://www.swfvs.com/",
+   "service_area": "Bonita Springs, Estero and surrounding southwest Florida",
+   "run_by": "private specialty and emergency animal hospital",
+   "about": "Southwest Florida Veterinary Specialists is a full-service animal hospital in Bonita Springs that states its emergency veterinarians are on duty around the clock, every day including Saturdays and Sundays. Besides emergency care it houses board-certified specialists in areas such as cardiology and surgery, in-house laboratory diagnostics and CT scanning. The site has a financing options page for owners who need help spreading out costs. It treats cats and dogs and is the nearest listed 24-hour emergency hospital for Estero residents.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty care including cardiology and surgery",
+    "CT scans and in-house laboratory diagnostics",
+    "financing options page"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (239) 992-8387; emergencies seen any hour.",
+   "hours": "Open 24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "Site lists a financing options page; details not recorded.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.swfvs.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5451,6 +5483,97 @@
      "Animal Aid",
      "https://www.animal-aid.com/",
      "already have"
+    ]
+   ]
+  },
+  "Estero": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Southwest Florida Veterinary Specialists",
+     "https://www.swfvs.com/",
+     "recorded"
+    ],
+    [
+     "easyvet Estero",
+     "https://estero.easyvet.com/spay-and-neuter-estero-bonita-springs",
+     "not low-cost"
+    ],
+    [
+     "Lee County Domestic Animal Services",
+     "https://www.leegov.com/animalservices/vetservices",
+     "page would not load"
+    ],
+    [
+     "PETS SWFL",
+     "https://www.petswfl.org/",
+     "page would not load"
+    ],
+    [
+     "Voices for Lee County Animals",
+     "https://www.voicesforleecounty.org/",
+     "page would not load"
+    ],
+    [
+     "PAWS Lee County",
+     "https://www.pawsleecounty.org/",
+     "page would not load"
+    ],
+    [
+     "Florida Veterinary Referral Center",
+     "https://www.floridaveterinaryreferralcenter.com/",
+     "page would not load"
+    ],
+    [
+     "Gulf Coast Humane Society",
+     "https://gulfcoasthumanesociety.org/resources/",
+     "already have"
+    ],
+    [
+     "VEG Fort Myers",
+     "https://www.veg.com/locations/florida/fort-myers/",
+     "already have"
+    ]
+   ]
+  },
+  "Kissimmee": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Osceola County Animal Services",
+     "https://www.osceola.org/Services/Pet-and-Animal-Care",
+     "no prices or services published"
+    ],
+    [
+     "SNiP-it of Central Florida",
+     "https://snipitcentralflorida.org/",
+     "page would not load"
+    ],
+    [
+     "Kissimmee Animal Hospital",
+     "https://www.kissimmeeanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Osceola Animal Clinic",
+     "https://www.osceolaanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "VHA Kissimmee veterinarian",
+     "https://vhavets.com/kissimmee-veterinarian",
+     "not low-cost"
+    ],
+    [
+     "Pet Alliance of Greater Orlando",
+     "https://petallianceorlando.org/",
+     "no prices or services published"
     ]
    ]
   }
