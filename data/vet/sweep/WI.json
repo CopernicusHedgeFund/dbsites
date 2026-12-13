@@ -637,6 +637,92 @@
     "https://bluepearlvet.com/hospital/green-bay-wi/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "MADACC (Milwaukee Area Domestic Animal Control Commission)",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "West Milwaukee",
+   "street": "3839 West Burnham Street",
+   "zip": "53215",
+   "phone": "414-649-8640",
+   "website": "https://madacc.org/",
+   "service_area": "Milwaukee County, including Wauwatosa; low-cost vaccines are for Milwaukee County residents only",
+   "run_by": "intergovernmental animal control commission and shelter for Milwaukee County municipalities",
+   "about": "MADACC is the animal control shelter serving the municipalities of Milwaukee County. Besides lost and found pets and adoptions, it runs a weekly low-cost vaccine appointment day for dogs and cats, sells microchips with registration, and offers end-of-life services for owned animals signed over at the shelter. Pets must carry a Milwaukee County license or be licensed at the visit. Its low-cost spay and neuter program is listed on the site as not scheduling public surgeries right now, so it is not counted here.",
+   "services": [
+    "low-cost rabies and distemper combo vaccines for dogs and cats",
+    "microchipping with registration, walk-in or by appointment",
+    "euthanasia and cremation for owned pets",
+    "pet licensing in one visit with rabies shot"
+   ],
+   "eligibility": "Low-cost vaccines are for Milwaukee County residents only. Pet must be licensed or licensed at the time of the vaccine visit. Dogs on a leash, cats in a secure carrier.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat combo vaccine (DHPP/FVRCP)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies plus combo vaccine together",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia including group cremation",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat euthanasia including group cremation",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation only, dog",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation only, cat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual license, spayed or neutered dog or cat",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual license, unaltered dog or cat",
+     "price": "$24",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book vaccine and microchip appointments online through the MADACC site; payment is collected by phone to confirm. Appointments cannot be rescheduled once booked.",
+   "hours": "Shelter Mon-Fri 10am-7pm, Sat-Sun 10am-5pm; vaccine day Wednesday 9:00am-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (small animals and birds for end-of-life services)",
+   "src": [
+    "https://madacc.org/services/",
+    "https://madacc.org/vaccine-drop-in-clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
