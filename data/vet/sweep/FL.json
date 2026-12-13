@@ -5428,6 +5428,166 @@
     "https://thehsmc.org/clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Rescue Adoption Low Cost Walk-In Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fort Pierce",
+   "street": "3802 Oleander Ave",
+   "zip": "34982",
+   "phone": "(772) 265-1966",
+   "website": "https://www.rescueadoption.org/mobile-clinic-locations.php",
+   "service_area": "Fort Pierce and the Treasure Coast",
+   "run_by": "nonprofit rescue",
+   "about": "Rescue Adoption Inc, a private 501(c)(3) nonprofit in Fort Pierce, runs a low-cost walk-in clinic for preventive pet care. No appointment is needed on weekdays, and a doctor wellness exam is required for each pet. The posted menu covers rabies, distemper, bordetella, leptospirosis and feline vaccines, heartworm and fecal tests, microchips, deworming, skin scrapes, anal gland expression, ear infection treatment and flea, tick and heartworm preventives. The clinic says it does not handle emergencies and does not do X-rays, ultrasounds, diagnostics or blood work.",
+   "services": [
+    "doctor wellness exams",
+    "vaccinations",
+    "heartworm and fecal testing",
+    "microchipping",
+    "deworming",
+    "ear infection treatment",
+    "skin scrapes",
+    "anal gland expression",
+    "flea, tick and heartworm preventives"
+   ],
+   "eligibility": "Preventive care only; no emergencies, X-rays, ultrasounds, diagnostics or blood work. Dogs on a leash and cats in carriers.",
+   "prices": [
+    {
+     "item": "wellness check/doctor exam (required for each pet)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline core vaccine FRCP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test (bring a sample)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "skin scrape",
+     "price": "$20+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression",
+     "price": "$20+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog and cat microchipping",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general deworming",
+     "price": "$10+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "30 day flea/tick prevention pill",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "30 day heartworm prevention pill",
+     "price": "$10-$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat topical, 2 months, flea/tick/dewormer/heartworm",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat topical, 1 month, flea/tick",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in without an appointment; call or text 772-265-1966.",
+   "hours": "Monday-Friday 9AM-3PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.rescueadoption.org/mobile-clinic-locations.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of St. Lucie County Pawsitive Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fort Pierce",
+   "street": "8890 Glades Cut-Off Rd",
+   "phone": "(772) 238-5631",
+   "website": "https://hsslc.org/pet-food-pantry/",
+   "service_area": "St. Lucie County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of St. Lucie County runs the Pawsitive Pet Pantry, which gives free pet food to people in need so a financial setback does not break up a family and its pet. The pantry is stocked by donations from the community and local businesses and is open Tuesday through Saturday. Donated food is accepted at the shelter on Glades Cut-Off Road, and the society posts an Amazon wish list of the most needed items. The pantry page does not list income rules.",
+   "services": [
+    "free dog and cat food",
+    "food donations accepted at the shelter"
+   ],
+   "eligibility": "For people in need; no income rules listed.",
+   "prices": [
+    {
+     "item": "pet food from the pantry",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit during pantry hours; call (772) 238-5631.",
+   "hours": "Pet food pantry Tuesday-Saturday 11:00am-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Free.",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsslc.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6899,6 +7059,87 @@
     [
      "Dunnellon Animal Hospital",
      "https://www.dunnellonanimalhospital.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Forest City": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "TEARS of Seminole County Low Cost Pet Clinics list",
+     "https://www.tearsofseminolecounty.org/low-cost-pet-clinics.html",
+     "no prices or services published"
+    ],
+    [
+     "Spay N Save Animal Clinic",
+     "https://www.spaynsave.org/about-our-clinic.html",
+     "already have"
+    ],
+    [
+     "Pet Alliance of Greater Orlando Vet Clinic",
+     "https://petallianceorlando.org/vet-clinic",
+     "page would not load"
+    ],
+    [
+     "Orange County Animal Services",
+     "https://www.orangecountyanimalservicesfl.net/ProgramsServices/SpayNeuter.aspx",
+     "already have"
+    ],
+    [
+     "Forest City Veterinary Clinic",
+     "https://www.petassure.com/practices/forest-city-veterinary-clinic/",
+     "not low-cost"
+    ],
+    [
+     "Altamonte Veterinary Hospital",
+     "https://altamontevet.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Fort Pierce": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Rescue Adoption Low Cost Walk-In Clinic",
+     "https://www.rescueadoption.org/mobile-clinic-locations.php",
+     "recorded"
+    ],
+    [
+     "Humane Society of St. Lucie County Pet Food Pantry",
+     "https://hsslc.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Humane Society of St. Lucie County Emergency Medical Fund",
+     "https://hsslc.org/emergency-medical-fund/",
+     "closed"
+    ],
+    [
+     "Humane Society of the Treasure Coast Clinic",
+     "https://hstc1.org/Clinic",
+     "page would not load"
+    ],
+    [
+     "City of Fort Pierce Spay and Neuter Program",
+     "https://cityoffortpierce.com/334/Spay-Neuter-Program",
+     "page would not load"
+    ],
+    [
+     "St. Lucie County Animal Safety Medical Pet Protection",
+     "https://www.stlucieco.gov/departments-and-services/public-safety/animal-safety-service-protection/medical-pet-protection",
+     "page would not load"
+    ],
+    [
+     "Premier Veterinary Center Fort Pierce",
+     "https://www.premierveterinarycenter.com/fort-pierce/emergency-vet-fort-pierce-fl/",
      "not low-cost"
     ]
    ]
