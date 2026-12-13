@@ -6987,6 +6987,37 @@
     "https://www.petsinneed.org/petpantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "VCA Encina Veterinary Medical Center Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Walnut Creek",
+   "street": "2803 Ygnacio Valley Road",
+   "zip": "94598",
+   "phone": "925-937-5000",
+   "website": "https://vcahospitals.com/encina/specialty/hospital",
+   "service_area": "Walnut Creek and central Contra Costa County",
+   "run_by": "VCA Animal Hospitals (private emergency, specialty and primary care hospital)",
+   "about": "VCA Encina Veterinary Medical Center in Walnut Creek lists its hours on its own page as Open 24 Hours for every day of the week, Monday through Sunday. The hospital offers emergency and specialty care as well as primary care at the same address. Owners can call the main line before arriving. Prices are not published on the page and it is a full-price private hospital, recorded here only for its confirmed round-the-clock emergency hours.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care",
+    "primary care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 925-937-5000 or walk in for an emergency.",
+   "hours": "Open 24 hours, Monday-Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://vcahospitals.com/encina/specialty/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9217,6 +9248,49 @@
      "Amador County food assistance resources",
      "https://www.amadorcounty.gov/departments/health-human-services/social-services/amador-county-food-assistance-resources",
      "page would not load"
+    ]
+   ]
+  },
+  "Walnut Creek": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA Encina Veterinary Medical Center",
+     "https://vcahospitals.com/encina/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "Joybound (formerly Animal Rescue Foundation) spay and neuter services",
+     "https://joybound.org/spay-and-neuter-services",
+     "page would not load"
+    ],
+    [
+     "Joybound free pet food pantry",
+     "https://joybound.org/foodshare",
+     "page would not load"
+    ],
+    [
+     "Joybound veterinary assistance",
+     "https://joybound.org/arf-emergency-medical-fund-216",
+     "page would not load"
+    ],
+    [
+     "Joybound mobile spay neuter clinic",
+     "https://arflife.org/mobile-clinic",
+     "page would not load"
+    ],
+    [
+     "Joybound resource center",
+     "https://arflife.org/resource-center",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Pleasant Hill",
+     "https://veterinaryemergencygroup.com/locations/pleasant-hill-ca",
+     "no prices or services published"
     ]
    ]
   }
