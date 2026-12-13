@@ -7087,6 +7087,80 @@
     "https://admin.publichealth.lacounty.gov/vet/vaccination.htm"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Merced SPCA Low-Cost Clinics and Free Pet Euthanasia",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "euthanasia"
+   ],
+   "city": "Merced",
+   "street": "",
+   "zip": "95341",
+   "phone": "",
+   "website": "https://www.mercedspca.org/",
+   "service_area": "Merced County, including Atwater; mailing address is a PO box",
+   "run_by": "nonprofit SPCA (501c3, serving Merced since 1969)",
+   "about": "Merced SPCA is a volunteer-driven nonprofit animal rescue in Merced County. Besides rescuing and adopting out cats, it holds low-cost vaccination and spay/neuter clinics that are open to both cats and dogs, with sign-up done through its website. It also says it offers euthanasia at no charge when an owner's pet is at the end of life, with volunteers staying present. Its low-cost spay/neuter programs are grant funded, and the group notes that a program ends when its grant money is used up. Stray community cats go through a separate free trap-neuter-vaccinate-return program, not through these clinics.",
+   "services": [
+    "low-cost spay and neuter clinics for cats and dogs",
+    "low-cost vaccination clinics",
+    "free euthanasia for pets at end of life",
+    "free trap-neuter-vaccinate-return for stray community cats"
+   ],
+   "eligibility": "Clinics are open to cats and dogs; the free TNVR program is for stray community cats only, not owned pets.",
+   "prices": [],
+   "booking": "Register for the low-cost clinics through the Merced SPCA website; contact by email at the address on its site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.mercedspca.org/",
+    "https://www.mercedspca.org/what-we-do",
+    "https://www.mercedspca.org/about-5",
+    "https://www.mercedspca.org/recent-upcoming-events"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "SNIP Bus (Spay Neuter Imperative Project California)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.snipbus.org/",
+   "service_area": "Monterey County, Kern County and Coachella Valley, per its clinics page",
+   "run_by": "nonprofit (501c3) mobile clinic",
+   "about": "SNIP Bus is a nonprofit that runs high-volume mobile spay and neuter clinics from custom trucks with three surgery tables each, visiting low-income neighborhoods. It also offers microchipping and a range of affordable vaccinations. Prices differ from clinic to clinic depending on whether that clinic is sponsored. Dogs and cats must be at least 8 weeks old and at least 2 pounds, up to a maximum of 75 pounds, and cannot eat the morning of surgery. Appointments are booked by text to a number for each region, and a missed appointment sends the owner to the bottom of the waitlist and forfeits the deposit.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "microchipping",
+    "vaccinations",
+    "mobile surgery units"
+   ],
+   "eligibility": "Dogs and cats at least 8 weeks and 2 pounds, maximum 75 pounds.",
+   "prices": [],
+   "booking": "Text the regional number listed on the clinics page (Monterey County 925-967-1001; Kern County 925-788-1763; Coachella Valley 760-366-1100); standbys begin at 9 a.m. at clinics; dates are posted on its social pages.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snipbus.org/",
+    "https://www.snipbus.org/clinics",
+    "https://www.snipbus.org/mobile-medical-units"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
