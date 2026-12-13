@@ -4681,6 +4681,54 @@
     "https://hsuc.org/pet-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Pet Food Pantry of Eastern North Carolina",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Greenville",
+   "street": "408 West Arlington Boulevard",
+   "zip": "27834",
+   "phone": "(252) 689-6122",
+   "website": "https://petfoodpantryenc.org/",
+   "service_area": "Greenville and eastern North Carolina; spay/neuter help open to North Carolina residents",
+   "run_by": "nonprofit",
+   "about": "Pet Food Pantry of Eastern North Carolina is a Greenville nonprofit that helps struggling families keep their pets by giving supplemental dog and cat food and litter, and by arranging low or no cost spay and neuter surgery as donated funding allows. New clients apply in person at a one-time appointment on a Friday from noon to 2pm and bring a photo ID and proof of income. It also supplies pet food to seniors in the Meals on Wheels program and runs community outreach and disaster relief. It does not serve breeders, large cat colonies or independent rescuers.",
+   "services": [
+    "monthly pet food and litter assistance",
+    "low to no cost spay and neuter help",
+    "pet food for Meals on Wheels seniors",
+    "community outreach spay/neuter",
+    "disaster relief pet supplies"
+   ],
+   "eligibility": "Low-income North Carolina residents who are struggling to feed or care for pets. Bring photo ID and proof of income to a one-time in-person application on a Friday 12pm-2pm. All pets in the household must be spayed or neutered (or vet records shown). No breeders, rescues or large cat colonies.",
+   "prices": [
+    {
+     "item": "monthly pet food and litter assistance",
+     "price": "Free to approved applicants",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter help",
+     "price": "Low to no cost, reduced owner share as funding allows",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit in person any Friday 12pm-2pm; closures are posted on their Facebook page.",
+   "hours": "Fridays 12:00pm-2:00pm for applications",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://petfoodpantryenc.org/monthly-assistance",
+    "https://petfoodpantryenc.org/spay-and-neuter",
+    "https://petfoodpantryenc.org/overview"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
