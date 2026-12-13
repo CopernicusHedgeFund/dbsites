@@ -2007,6 +2007,51 @@
     "https://vbspca.com/neuter-scooter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Henrico County Police Animal Protection Unit Rabies Clinics",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Henrico",
+   "street": "4301 E. Parham Road",
+   "zip": "23228",
+   "phone": "(804) 727-8808",
+   "website": "https://henrico.gov/services/rabies-vaccination-for-domestic-animal",
+   "service_area": "Henrico County; pets from all localities are welcome",
+   "run_by": "county police Animal Protection Unit (Henrico County government)",
+   "about": "Henrico County's Animal Protection Unit, part of the county police, holds four low-cost rabies vaccination clinics every year. Owners register and pay at the cashier's office in the Administration Building, then see a veterinarian in the adjacent parking deck. The fee includes a rabies tag and certificate of inoculation, and pets from any locality can attend. Cats must come in carriers. Officers on site explain Virginia licensing and vaccination rules, and the county also sells lifetime dog licenses.",
+   "services": [
+    "rabies vaccination clinics four times a year",
+    "rabies tag and certificate of inoculation",
+    "lifetime dog licenses",
+    "licensing and vaccination guidance from animal protection officers"
+   ],
+   "eligibility": "Open to pets from all localities; Virginia law requires rabies vaccination for cats and dogs four months of age and older. Cats must be in carriers.",
+   "prices": [
+    {
+     "item": "rabies vaccination (tag and certificate included, cash only)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lifetime dog license",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment: go to a scheduled clinic, register and pay at the cashier's office in the Administration Building, then see the veterinarian. The Fall 2026 clinic was listed for Oct. 17, 2026, 9 a.m. to 1 p.m., at the Western Henrico Government Center; check the county clinic schedule for the next date. Questions: (804) 727-8808, Monday-Saturday, 10 a.m.-4:30 p.m.",
+   "hours": "Four clinics per year; unit phone line Mon-Sat 10am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash only",
+   "species": "dogs and cats",
+   "src": [
+    "https://henrico.gov/services/rabies-vaccination-for-domestic-animal",
+    "https://henrico.gov/police/animal-protection-unit/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2259,6 +2304,92 @@
     [
      "Humane Society of Loudoun County Loudoun Pet Pantry page",
      "https://humaneloudoun.org/programs/loudoun-pet-pantry/",
+     "already have"
+    ]
+   ]
+  },
+  "Short Pump": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Henrico County Police Animal Protection Unit",
+     "https://henrico.gov/services/rabies-vaccination-for-domestic-animal",
+     "recorded"
+    ],
+    [
+     "Richmond Animal League Pet Pantry",
+     "https://www.ral.org/posts/pet-pantry",
+     "already have"
+    ],
+    [
+     "Richmond Animal League Loving Spay+Neuter Clinic",
+     "https://www.ral.org/spay-neuter-clinic",
+     "already have"
+    ],
+    [
+     "Richmond Animal League vet care financial assistance list",
+     "https://www.ral.org/posts/financial-assistance-for-vet-care",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Short Pump",
+     "https://urgentvet.com/?p=10322",
+     "not low-cost"
+    ],
+    [
+     "Henrico Humane Society",
+     "https://henricohumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "Richmond SPCA Pet Pantry",
+     "https://richmondspca.org/pet-help/pet-pantry/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Suffolk": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Virginia Beach SPCA Neuter Scooter (Suffolk stops)",
+     "https://vbspca.com/neuter-scooter/",
+     "already have"
+    ],
+    [
+     "Virginia Beach SPCA Pet Pantry",
+     "https://vbspca.com/petpantry/",
+     "already have"
+    ],
+    [
+     "The COVE Center of Veterinary Expertise",
+     "https://www.thecovevets.com/",
+     "not low-cost"
+    ],
+    [
+     "Nansemond Veterinary Clinic",
+     "https://www.nansemondvet.com/emergencies.pml",
+     "not low-cost"
+    ],
+    [
+     "Suffolk Humane Society",
+     "https://suffolkhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Suffolk Animal Services",
+     "https://www.suffolkva.us/242/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "PETA Hampton Roads Spay/Neuter",
+     "https://www.peta.org/spayneuter",
      "already have"
     ]
    ]
