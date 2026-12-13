@@ -3327,6 +3327,196 @@
    "src": [
     "https://www.vehc.com/"
    ]
+  },
+  {
+   "state": "NC",
+   "name": "Adoption First Veterinary Clinic (Adoption First Animal Rescue)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Jacksonville",
+   "street": "114 Enterprise St",
+   "zip": "28546",
+   "phone": "(910) 745-6406",
+   "website": "https://adoptionfirstanimalrescue.com/vet-clinic/",
+   "service_area": "Jacksonville and Onslow County",
+   "run_by": "nonprofit animal rescue",
+   "about": "The veterinary clinic run by Adoption First Animal Rescue in Jacksonville presents itself as a low-cost spay and neuter clinic for dogs and cats. Appointments for surgery are requested online and the clinic reviews each request, then approves or declines it by email. It also sees pets for wellness visits, and every wellness visit carries an exam fee, even when the pet only needs a vaccine booster. Bloodwork is available if you ask for pricing. The clinic says it is not a full-service hospital: X-rays, ultrasound and hospitalization are not offered, and it does not handle emergencies. It rents humane traps to people who need to get feral cats fixed at any clinic they choose.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "wellness exams",
+    "vaccine boosters (exam fee applies)",
+    "bloodwork (ask for pricing)",
+    "humane trap rental for feral cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Request a spay or neuter appointment through the online scheduler on the clinic page; the clinic approves or denies each request and replies by email. Questions: call (910) 745-6406.",
+   "hours": "Mon-Fri 8am-4pm; closed Saturday and Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://adoptionfirstanimalrescue.com/vet-clinic/",
+    "https://adoptionfirstanimalrescue.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Adoption First Animal Rescue Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Jacksonville",
+   "street": "114 Enterprise St",
+   "zip": "28546",
+   "phone": "(910) 745-6406",
+   "website": "https://adoptionfirstanimalrescue.com/pet-food-pantry/",
+   "service_area": "Jacksonville and surrounding area",
+   "run_by": "nonprofit animal rescue",
+   "about": "Adoption First Animal Rescue runs a pet pantry meant to keep pets in their homes when owners face financial hardship. When stock is available it gives out free dog and cat food and pet supplies. The pantry cannot promise any particular food or item will be on hand, and it is meant as extra help rather than a pet's only food source. Use is limited to one visit a month and someone from the household must come in person. The rescue also shares information on spay and neuter resources with pantry users.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "free pet supplies when available",
+    "spay and neuter resource information"
+   ],
+   "eligibility": "Area pet owners who need help with food or supplies because of financial hardship. One visit per month; a member of the household must be present, and nobody may pick up for another household.",
+   "prices": [],
+   "booking": "Walk in during pantry hours; call (910) 745-6406 with questions.",
+   "hours": "Pantry: Mon-Fri 9:30am-5:30pm. Facility open 11am-5:30pm daily for donation drop-off.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://adoptionfirstanimalrescue.com/pet-food-pantry/",
+    "https://adoptionfirstanimalrescue.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "OC-PAW (Onslow County Partners for Animal Welfare) Spay/Neuter Vouchers",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Sneads Ferry",
+   "street": "",
+   "zip": "28460",
+   "phone": "(910) 745-7930",
+   "website": "https://www.ocpaw.com/",
+   "service_area": "Onslow County, NC; a separate matching-grant voucher is for Jacksonville only",
+   "run_by": "volunteer nonprofit (501(c)(3))",
+   "about": "OC-PAW is an all-volunteer nonprofit that sells discounted spay and neuter vouchers to qualified Onslow County residents who adopt from a shelter or who want feral cats on their property fixed. A domestic voucher is valued at $80 and costs the owner a $39.99 donation, paid first through PayPal; a feral cat voucher costs $15.00. The voucher does not cover the vet's whole bill, so owners must check the participating vet's charges and bring rabies and vaccination proof to the appointment. A grant restricted to Jacksonville funds a limited number of free feline vouchers. Vouchers are mailed by post, and OC-PAW also lends a drop trap to Onslow residents with feral cats.",
+   "services": [
+    "domestic spay/neuter vouchers",
+    "feral cat spay/neuter vouchers",
+    "limited free feline vouchers for Jacksonville residents (grant funded)",
+    "drop trap loan for feral cats",
+    "list of participating vets"
+   ],
+   "eligibility": "Qualified Onslow County residents who adopt from any shelter or who want to spay/neuter feral cats on their property. The free feline vouchers are for Jacksonville, NC only and limited in number. Bring rabies certificate and vaccination proof to the appointment.",
+   "prices": [
+    {
+     "item": "domestic spay/neuter voucher (valued at $80.00)",
+     "price": "$39.99 donation",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter voucher",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pay by PayPal first and note the transaction number, then submit the voucher application online, by mail (OCPAW, P.O. Box 745, Sneads Ferry, NC 28460) or by email to ocpawvouchers@gmail.com. Allow up to 10 business days; vouchers are mailed, not emailed.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "PayPal donation (credit or debit card accepted through PayPal)",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ocpaw.com/",
+    "https://www.ocpaw.com/spayneuter-application",
+    "https://www.ocpaw.com/feral-spayneuter-application-and-drop-trap-program",
+    "https://www.ocpaw.com/about-1",
+    "https://www.ocpaw.com/contact-information",
+    "https://www.ocpaw.com/get-to-know-ocpaw"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Lenoir County Animal Control Low-Cost Rabies Vaccinations",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Kinston",
+   "street": "",
+   "zip": "",
+   "phone": "(252) 526-4200",
+   "website": "https://lenoircountync.gov/?p=491",
+   "service_area": "Lenoir County, including La Grange and Pink Hill",
+   "run_by": "county health department animal control",
+   "about": "Lenoir County Animal Control, part of the county health department, offers $10 one-year rabies shots. Certified animal control officers can vaccinate a pet at the owner's home by appointment. The county health department also holds rabies clinics each spring and fall at participating veterinary offices in the county, where the fee is also $10 per animal. State law requires rabies vaccination for dogs, cats and ferrets over four months old.",
+   "services": [
+    "one-year rabies vaccine at the owner's residence by appointment",
+    "spring and fall countywide rabies clinics at participating vet offices"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "one-year rabies vaccine, per animal (home visit or countywide clinic)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call Animal Control at (252) 526-4200 to set up a home appointment; call your veterinarian for the dates of the spring and fall clinics.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://lenoircountync.gov/?p=491",
+    "https://kinstonnc.gov/764/Animal-Control"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Lucky Cats of Kinston (Lenoir County TNR and Low-Cost Spay/Neuter)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Kinston",
+   "street": "",
+   "zip": "",
+   "phone": "(704) 877-7779",
+   "website": "https://www.luckycats.org/",
+   "service_area": "Lenoir County region",
+   "run_by": "volunteer nonprofit",
+   "about": "Lucky Cats of Kinston is the Lenoir County branch of an all-volunteer community-cat nonprofit. It arranges trap-neuter-return for community cats and coordinates affordable or subsidized spay and neuter when funding allows, and sometimes helps with affordable surgery for owned cats. It lends humane traps with instructions, moves cats between a drop-off point and the clinic, and makes sure cats in traps get rabies and FVRCP vaccines and an ear tip. It does not pay vet bills for owned pets, run a food bank or take in cats. A Kinston fix-a-thon this fall is already full.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "affordable or subsidized spay/neuter when funding permits",
+    "humane trap loans",
+    "transport to and from clinic drop-off point",
+    "rabies and FVRCP vaccines for trapped community cats"
+   ],
+   "eligibility": "Community cats and, when available, owned cats of low-income owners; the group does not pay vet bills or help with food.",
+   "prices": [],
+   "booking": "Email info@luckycats.org or call (704) 877-7779 and say you need Lenoir County help; the group asks callers to read its what-we-do and what-we-don't-do pages first.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.luckycats.org/",
+    "https://www.luckycats.org/our-work",
+    "https://www.luckycats.org/projects-8",
+    "https://www.luckycats.org/contact"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4235,6 +4425,97 @@
      "Banfield Pet Hospital Harrisburg",
      "https://www.banfield.com/locations/veterinarians/nc/harrisburg/har/service-pricing",
      "not low-cost"
+    ]
+   ]
+  },
+  "Jacksonville": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Adoption First Animal Rescue / Veterinary Clinic",
+     "https://adoptionfirstanimalrescue.com/",
+     "recorded"
+    ],
+    [
+     "Adoption First Animal Rescue Pet Food Pantry",
+     "https://adoptionfirstanimalrescue.com/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "OC-PAW Onslow County Partners for Animal Welfare",
+     "https://www.ocpaw.com/",
+     "recorded"
+    ],
+    [
+     "Onslow County Animal Services",
+     "https://www.onslowcountync.gov/",
+     "page would not load"
+    ],
+    [
+     "Carolina Animal Protection Society of Onslow County",
+     "http://www.capsrescue.com/",
+     "not low-cost"
+    ],
+    [
+     "Coastal Veterinary Emergency Clinic",
+     "https://coastalvetemergency.com/",
+     "not low-cost"
+    ],
+    [
+     "Carolina Forest Animal Clinic",
+     "https://carolinaforestanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Animal Hospital of Onslow County",
+     "https://www.onslowcountyvets.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Kinston": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lenoir County Animal Control / Health Department rabies program",
+     "https://lenoircountync.gov/?p=491",
+     "recorded"
+    ],
+    [
+     "Lucky Cats of Kinston",
+     "https://www.luckycats.org/",
+     "recorded"
+    ],
+    [
+     "Lenoir County SPCA",
+     "https://mushroom-cowbell-jyc5.squarespace.com",
+     "no prices or services published"
+    ],
+    [
+     "Kinston Police Animal Control page",
+     "https://kinstonnc.gov/764/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "Five Oaks Animal Hospital",
+     "https://www.fiveoaksah.com/site/home",
+     "not low-cost"
+    ],
+    [
+     "Riverbank Animal Hospital",
+     "https://www.riverbankpet.com/faqs/",
+     "not low-cost"
+    ],
+    [
+     "Lenoir County Cooperative Extension",
+     "https://lenoir.ces.ncsu.edu/2021/02/help-feed-the-hungry-2/",
+     "no prices or services published"
     ]
    ]
   }
