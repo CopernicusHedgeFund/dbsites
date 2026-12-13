@@ -1481,6 +1481,239 @@
     "https://www.ocraleigh.org/contact-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Johnston County Animal Services Rabies Vaccination Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Smithfield",
+   "street": "115 Shelter Way",
+   "zip": "27577",
+   "phone": "919-934-8474",
+   "website": "https://www.johnstonnc.gov/animalsvcs/",
+   "service_area": "Johnston County including Clayton",
+   "run_by": "county animal services department",
+   "about": "Johnston County Animal Services runs the county shelter and animal control from Smithfield and holds a low-cost rabies vaccination clinic at the shelter. The 2026 clinic took place on April 18, 2026, with pre-registration closing the day before. Each rabies shot costs a flat fee and payment is cash only. Dogs and cats three months and older can take part. Owners who missed the clinic are told to contact the shelter directly to arrange vaccination. State law requires rabies vaccination of every dog and cat over four months old.",
+   "services": [
+    "low-cost rabies vaccination clinic for dogs and cats",
+    "shelter and animal control for the county",
+    "adoptions with spay/neuter deposit"
+   ],
+   "eligibility": "Dogs and cats three months of age and older; owners register online before the clinic.",
+   "prices": [
+    {
+     "item": "rabies shot (each)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for the annual clinic before the deadline posted on the clinic page; otherwise call the shelter to arrange vaccination.",
+   "hours": "Shelter open Mon-Fri 8:00 am-5:00 pm, closed 12:00-1:00 pm daily",
+   "open_24h_confirmed": false,
+   "payment": "Cash only for clinic rabies shots.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=clinics",
+    "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=hal"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Johnston County Animal Protection League JoCoPETS Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Smithfield",
+   "phone": "",
+   "website": "https://www.jcapl.org/",
+   "service_area": "Johnston County and nearby; the program states no geographical restrictions",
+   "run_by": "all-volunteer nonprofit",
+   "about": "The Johnston County Animal Protection League is an all-volunteer nonprofit founded in 2001 to place dogs and cats in homes and cut pet overpopulation. Its JoCoPETS program issues spay/neuter vouchers that lower the cost of surgery for owners who cannot afford it and for people helping homeless dogs, homeless cats or cat colonies. Surgeries are done at a partner animal hospital in Four Oaks, and the owner pays a fixed co-payment that includes a rabies vaccination. A separate Neuter/Spay Repay reimbursement program is on hold while funds are rebuilt.",
+   "services": [
+    "spay/neuter vouchers for dogs and cats",
+    "rabies vaccination included with surgery co-payment",
+    "help for cat colonies and homeless animals",
+    "Neuter/Spay Repay reimbursement (on hold)"
+   ],
+   "eligibility": "No financial or geographical restrictions stated; intended for people who cannot afford surgery without help. Pets must be healthy enough for surgery; extra charges apply for aged, overweight, in-heat, pregnant or lactating females and cryptorchid males.",
+   "prices": [
+    {
+     "item": "cat spay/neuter co-payment",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter co-payment",
+     "price": "$95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online or by emailed or mailed PDF application; you are contacted when a certificate is available. Wait for a voucher can be about 3 months.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Co-payment due the morning of surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://jcapl.org/blog/spay-neuter-assistance/",
+    "https://jcapl.org/blog/neuter-spay-repay/",
+    "https://www.jcapl.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Wagon Tails Farm Rescue Pop-Up Vaccine Clinics and Pet Pantry",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "Kenansville",
+   "zip": "28349",
+   "phone": "",
+   "website": "https://wagontailsfarm.org/",
+   "service_area": "Southeastern North Carolina; pop-up clinic dates and places are posted on the clinics page",
+   "run_by": "501(c)(3) rescue",
+   "about": "Wagon Tails Farm Rescue is a nonprofit rescue that runs pop-up pet vaccine clinics with partners and a free pet food pantry. At the clinics, volunteer veterinarians give distemper/parvo vaccines at no charge and rabies shots, microchips, bordetella, leptospirosis vaccines and flea and tick prevention at listed prices. All pets must be registered, services are first come first served and payment is due at the time of service. The pet pantry opened in June 2025 and runs on donations, so stock varies week to week.",
+   "services": [
+    "pop-up vaccine clinics for dogs and cats",
+    "microchipping",
+    "flea and tick prevention",
+    "pet food pantry"
+   ],
+   "eligibility": "Pets must be registered for a clinic and kept on leash or in a carrier. The pantry site does not list income rules.",
+   "prices": [
+    {
+     "item": "distemper/parvo vaccine (dog or cat)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog or cat)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea/tick prevention (dog or cat, size based)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online through the clinics page for each pop-up clinic. Pet pantry open Sundays 9a-11a at 114 Courthouse Plaza, Kenansville.",
+   "hours": "Pantry: Sundays 9a-11a",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Venmo, CashApp, PayPal or credit card; $2.00 extra on credit card and PayPal; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://wagontailsfarm.org/clinics",
+    "https://wagontailsfarm.org/pantry",
+    "https://wagontailsfarm.org/programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Wilmington Animal Centrix",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Wilmington",
+   "phone": "",
+   "website": "https://www.wilmingtonanimalcentrix.org/",
+   "service_area": "New Hanover County and surrounding communities including Pender, Brunswick and Onslow",
+   "run_by": "501(c)(3) community outreach nonprofit",
+   "about": "Wilmington Animal Centrix is a nonprofit that works to cut pet homelessness in New Hanover County and nearby communities by linking local rescues with residents. Its Spay & Neuter Initiative Program issues vouchers redeemed at partner clinics. Applications are currently closed for the season and reopen in spring, while existing unexpired vouchers are still honored. A Trap-Neuter-Return program offers free feral cat package vouchers, and the Paw Provisions program supplies pet food to owners in critical need.",
+   "services": [
+    "spay/neuter vouchers (applications closed for the season)",
+    "free feral cat package vouchers for community cats",
+    "trap-neuter-return trapping for colonies under 10 cats",
+    "Paw Provisions pet food program"
+   ],
+   "eligibility": "Paw Provisions requires owners to show a critical need and agree to have animals spayed or neutered (with the group's help if needed). Voucher applications are not accepted until spring.",
+   "prices": [],
+   "booking": "Apply for a voucher through the website when applications reopen in spring.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wilmingtonanimalcentrix.org/cmd/place",
+    "https://www.wilmingtonanimalcentrix.org/pawprovisions",
+    "https://www.wilmingtonanimalcentrix.org/trapneuterreturn",
+    "https://www.wilmingtonanimalcentrix.org/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Wilmington": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 15,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Wilmington Animal Centrix",
+     "https://www.wilmingtonanimalcentrix.org/",
+     "recorded"
+    ],
+    [
+     "Wagon Tails Farm Rescue",
+     "https://wagontailsfarm.org/",
+     "recorded"
+    ],
+    [
+     "New Hanover Humane Society",
+     "https://newhanoverhumanesociety.org/",
+     "not low-cost"
+    ],
+    [
+     "Rescue Allies Wilmington Animal Food Pantry",
+     "https://rescueallies.com/wilmington-animal-food-pantry/",
+     "no prices or services published"
+    ],
+    [
+     "VCA Wrightsville Beach Animal Hospital",
+     "https://vcahospitals.com/wrightsville-beach",
+     "not low-cost"
+    ],
+    [
+     "Fix a Friend Spay Neuter Clinic",
+     "https://fixafriendclinic.org/",
+     "already have"
+    ],
+    [
+     "Cape Fear Spay Neuter Clinic",
+     "https://www.capefearspayneuter.com/",
+     "page would not load"
+    ],
+    [
+     "Heidis Hope",
+     "https://www.heidishope.com/",
+     "not low-cost"
+    ]
+   ]
+  }
+ }
 }
