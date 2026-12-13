@@ -5418,6 +5418,38 @@
     "https://www.veterinaryemergencygroup.com/lp/san-ramon"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Berkeley Animal Shelter Spay/Neuter Vouchers",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Berkeley",
+   "street": "1 Bolivar Dr",
+   "zip": "94710",
+   "phone": "(510) 981-6600",
+   "website": "https://berkeleyca.gov/community-recreation/animal-care-services/animal-shelter",
+   "service_area": "Berkeley residents; the shelter also takes in homeless pets from Albany, Piedmont and Emeryville",
+   "run_by": "city animal shelter (City of Berkeley)",
+   "about": "The City of Berkeley's animal shelter serves homeless pets from Berkeley, Albany, Piedmont and Emeryville. Besides adoptions, licensing and lost and found reports, it offers free or low-cost spay and neuter vouchers for dogs and cats owned by Berkeley residents. The city page says the vouchers are available through Animal Fix Clinic, whose number is (510) 215-9300. The shelter is open every day, with the longest hours on Wednesday, and the city notes that some non-essential city services were closed on December 11, 2026 as a cost-saving measure, so it advises calling before visiting.",
+   "services": [
+    "free or low-cost spay/neuter vouchers for Berkeley residents' dogs and cats",
+    "pet licenses",
+    "lost and found pet reports",
+    "adoptions"
+   ],
+   "eligibility": "Vouchers are for dogs and cats of Berkeley residents.",
+   "prices": [],
+   "booking": "Call Animal Fix Clinic at (510) 215-9300 for a Spay Neuter Your Pet voucher, or call the shelter at (510) 981-6600.",
+   "hours": "Mon-Tue 10-4, Wed 10-7, Thu-Sat 10-4, Sun 11-3",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://berkeleyca.gov/community-recreation/animal-care-services/animal-shelter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6904,6 +6936,92 @@
     [
      "Long Beach Animal Emergency",
      "https://thrivepetcare.com/locations/california/long-beach/long-beach-animal-emergency",
+     "page would not load"
+    ]
+   ]
+  },
+  "San Ramon": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Veterinary Emergency Group San Ramon",
+     "https://www.veterinaryemergencygroup.com/lp/san-ramon",
+     "recorded"
+    ],
+    [
+     "SAGE Veterinary Centers Dublin",
+     "https://sagecenters.com/dublin",
+     "already have"
+    ],
+    [
+     "Valley Humane Society",
+     "https://www.valleyhumane.org/",
+     "already have"
+    ],
+    [
+     "VCA Encina Veterinary Medical Center",
+     "https://vcahospitals.com/bay-area-specialists/contact-us",
+     "not low-cost"
+    ],
+    [
+     "Joybound People & Pets",
+     "https://joybound.org/",
+     "page would not load"
+    ],
+    [
+     "Contra Costa Animal Services (via City of San Ramon animal services page)",
+     "https://www.sanramon.ca.gov/our_city/departments_and_divisions/police/services/animal_services",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Albany": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Berkeley Humane",
+     "https://berkeleyhumane.org/",
+     "recorded"
+    ],
+    [
+     "Vets in Vans",
+     "https://www.vetsinvans.org/",
+     "recorded"
+    ],
+    [
+     "Berkeley Animal Shelter",
+     "https://berkeleyca.gov/community-recreation/animal-care-services/animal-shelter",
+     "recorded"
+    ],
+    [
+     "Friends of the Alameda Animal Shelter",
+     "https://www.alamedaanimalshelter.org/",
+     "recorded"
+    ],
+    [
+     "VCA Bay Area Animal Hospital",
+     "https://vcahospitals.com/albany/hospital",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Albany",
+     "https://banfield.com/veterinarians/ca/albany/aby",
+     "not low-cost"
+    ],
+    [
+     "Joybound People & Pets",
+     "https://joybound.org/",
+     "page would not load"
+    ],
+    [
+     "Oakland Animal Services",
+     "https://oaklandanimalservices.org/resources/low-cost-vet-services",
      "page would not load"
     ]
    ]
