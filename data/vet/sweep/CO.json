@@ -1450,6 +1450,47 @@
     "https://foothillsanimalshelter.org/end-of-life/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "CVMA Foundation Care Grants",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Denver",
+   "street": "2000 S. Colorado Blvd, Tower 1, Suite 2000-#250",
+   "zip": "80222",
+   "phone": "(303) 318-0447",
+   "website": "https://colovma.org/care-grants/",
+   "service_area": "Rural and frontier counties of Colorado (counties without a city of 50,000 or more, or with six or fewer people per square mile); not available in metro areas such as Aurora or Parker",
+   "run_by": "Colorado Veterinary Medical Association Foundation",
+   "about": "A grant program of the Colorado veterinary association's foundation that tops up the charitable care a veterinarian gives to pets of vulnerable owners in rural and frontier Colorado counties. It is a last-resort, one-time funding source for a surgical or medical treatment of a pet with a good to excellent prognosis. The veterinary clinic, not the owner, files the application after an exam and treatment plan exist, and the clinic must discount its own fees for the case. Payment goes straight to the clinic.",
+   "services": [
+    "grants toward one-time surgery or medical treatment",
+    "emergency funding for treatable conditions such as parvovirus, fractures, foreign bodies, wounds and acute dental problems"
+   ],
+   "eligibility": "Clinic must serve a rural or frontier Colorado county, submit the application itself, discount its services and supply records if asked. Owner must live in the clinic's service area, show financial need, pay part of the cost, show a strong bond with the pet and be able to provide follow-up care. Not for exams, diagnostics, routine or preventive care, chronic conditions, chemotherapy or private cremation; spay/neuter only if essential to the animal's health.",
+   "prices": [
+    {
+     "item": "maximum grant per case",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "maximum per veterinary practice per calendar year",
+     "price": "$2,500",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Owners ask their veterinarian to apply; the clinic submits the Veterinary Clinic Application online or by email to the association. Decisions are sent to the clinic by phone or email within three business days and payment follows within 30 days of approval.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant paid directly to the veterinary clinic; limited to one grant per household unless an exemption is given.",
+   "species": "companion animals",
+   "src": [
+    "https://colovma.org/care-grants/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
