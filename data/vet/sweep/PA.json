@@ -1996,9 +1996,9 @@
    "name": "PSPCA Danville Center Veterinary Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Danville",
    "street": "1467 Bloom Rd",
@@ -2096,8 +2096,8 @@
    "state": "PA",
    "name": "PAWS of PA Reduced-Fee Spay/Neuter Program (Camp Hill)",
    "kinds": [
-    "spay_neuter",
-    "low_cost_vet"
+    "low_cost_vet",
+    "spay_neuter"
    ],
    "city": "Camp Hill",
    "street": "",
@@ -2106,16 +2106,16 @@
    "website": "https://pawsofpa.org/",
    "service_area": "Adams, Cumberland, Dauphin, Franklin, Lancaster, Lebanon, Perry and York counties (includes Mechanicsburg)",
    "run_by": "Preservation of Animal Welfare and Safety, Inc. (nonprofit)",
-   "about": "PAWS of PA is a volunteer-run nonprofit in the Camp Hill area serving eight south-central Pennsylvania counties. It offers a reduced-fee public spay/neuter program for cats and dogs through cooperating local veterinarians, and runs low-cost and occasional free spay/neuter clinics for unowned cats. It also lends traps and supports trap-neuter-return, though it cannot trap cats for individuals. Its resources page lists other area programs, including Adams County certificates of $20 off a male neuter and $30 off a female spay at participating vets. Appointments are requested by email.",
+   "about": "PAWS of PA is a volunteer-run nonprofit in the Camp Hill area serving eight south-central Pennsylvania counties. It offers a reduced-fee public spay/neuter program for cats and dogs through cooperating local veterinarians, and runs low-cost and occasional free spay/neuter clinics for unowned cats. It also lends traps and supports trap-neuter-return, though it cannot trap cats for individuals. Its resources page lists other area programs, including Adams County certificates of $20 off a male neuter and $30 off a female spay at participating vets. Appointments are requested by email. Its TNR program includes surgery, rabies and distemper vaccines, ear tipping and parasite treatment; donations are requested.",
    "services": [
     "reduced-fee spay/neuter for owned cats and dogs through local vets",
     "low-cost and occasional free spay/neuter clinics for unowned cats",
     "trap loans and TNR support",
     "emergency care for injured or sick homeless animals"
    ],
-   "eligibility": "",
+   "eligibility": "The reduced-fee voucher program has some pre-qualifying requirements based on income and financial situation (per the Central PA Animal Alliance resource list); the TNR program is for feral and stray cats, requires the caller to commit to providing permanent shelter, food and water, and cats must be at least six months old.",
    "prices": [],
-   "booking": "Email PAWS@PAWSofPA.org to request appointments; phone (717) 957-8122, box 3, for clinics for unowned cats.",
+   "booking": "Email PAWS@PAWSofPA.org to request appointments; or call (717) 957-8122, Box 3, and leave a message for the voucher program or TNR clinics for unowned cats.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
@@ -2123,9 +2123,78 @@
    "src": [
     "https://pawsofpa.org/",
     "https://pawsofpa.org/spay-neuter/",
-    "https://pawsofpa.org/resources/"
+    "https://pawsofpa.org/resources/",
+    "https://centralpaanimalalliance.org/spay-and-neuter-resources"
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Mechanicsburg": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "PAWS of PA",
+     "https://pawsofpa.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Harrisburg Area",
+     "https://www.humanesocietyhbg.org/",
+     "already have"
+    ],
+    [
+     "Rossmoyne Animal Hospital",
+     "https://www.rossmoyneanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Central Pennsylvania Animal Alliance",
+     "https://centralpaanimalalliance.org/",
+     "not low-cost"
+    ],
+    [
+     "Benny's Pet Foundation",
+     "https://www.bennyspetfoundation.org/",
+     "not low-cost"
+    ],
+    [
+     "The Merrick Fund Foundation",
+     "https://www.merrickfund.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Danville": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "PSPCA Danville Center",
+     "https://pspca.org/danville",
+     "recorded"
+    ],
+    [
+     "PA PETS (Bloomsburg)",
+     "https://www.papets.org/",
+     "page would not load"
+    ],
+    [
+     "Sun Pets Pennsylvania",
+     "https://www.sunpetspa.org/",
+     "page would not load"
+    ],
+    [
+     "Leighow Veterinary Hospital",
+     "https://www.leighowvet.com/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
