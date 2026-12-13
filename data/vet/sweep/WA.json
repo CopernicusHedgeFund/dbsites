@@ -4019,6 +4019,143 @@
     "https://www.pawsitiveoutreach.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Kitsap Humane Society Euthanasia and Cremation Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Silverdale",
+   "street": "9167 Dickey Road NW",
+   "zip": "98383",
+   "phone": "(360) 692-6977",
+   "website": "https://www.kitsap-humane.org/vet-services/euthanasia-cremation/",
+   "service_area": "Kitsap County, including Port Orchard and Poulsbo",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Kitsap Humane Society offers humane euthanasia at reduced fees through its Silverdale veterinary center, by appointment only, with fees set by the pet's weight. Group cremation (no ashes returned) and private cremation (ashes returned in two to three weeks) are available, and cremation of pets that have already died is handled on a walk-in basis every day. Owners cannot be present during the procedure. Taking a pet home for burial after euthanasia carries no fee. Appointments are currently booking two to three weeks ahead.",
+   "services": [
+    "low-cost euthanasia by appointment",
+    "group cremation",
+    "private cremation with ashes returned",
+    "walk-in cremation for pets already deceased",
+    "engraved cremation box"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "euthanasia, 0-15 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, 16-50 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, 51-100 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, 101-150 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 0-15 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 16-50 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 51-100 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 101-150 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation, 0-15 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation, 16-50 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation, 51-100 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "group cremation, 101-150 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "behavior euthanasia consult fee",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "engraved cremation box",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (360) 692-6977 ext. 2023 and leave a voicemail, or email the clinic; appointments only for euthanasia. Cremation of already deceased pets is walk-in, 11 a.m. to 4 p.m., seven days a week.",
+   "hours": "Cremation walk-in 11 a.m.-4 p.m. daily",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats and other pets (over 150 lbs: call for pricing)",
+   "src": [
+    "https://www.kitsap-humane.org/vet-services/euthanasia-cremation/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Animal Emergency & Specialty Center Poulsbo",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Poulsbo",
+   "street": "980 NW Reliance Street",
+   "zip": "98370",
+   "phone": "(360) 697-7771",
+   "website": "https://myaetc.com/",
+   "service_area": "Poulsbo, Bainbridge Island, Bremerton, Silverdale, Port Orchard area and all of Kitsap County",
+   "run_by": "private emergency and specialty animal hospital",
+   "about": "Animal Emergency & Specialty Center is an emergency animal hospital in Poulsbo that says it has served Kitsap County since 1993. Its site lists it as open 24 hours on every day of the week and says it treats trauma, critical care and complicated medical problems when a family veterinarian is closed. It also offers internal medicine and surgery by specialty appointment request. Kitsap Humane Society names it as an emergency referral for cases its low-cost clinic cannot take. No prices or payment terms are published on the home page.",
+   "services": [
+    "24-hour emergency care",
+    "trauma and critical care",
+    "internal medicine by appointment request",
+    "surgery by appointment request"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (360) 697-7771; emergency walk-in care. Specialty visits through the appointment request form on the site.",
+   "hours": "Open 24 hours, every day",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://myaetc.com/",
+    "https://www.kitsap-humane.org/vet-services/vlc/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5222,6 +5359,92 @@
     [
      "Purrfect Pals",
      "https://purrfectpals.networkforgood.com/projects/74547-free-spay-neuter-voucher-program",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Port Orchard": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kitsap Humane Society",
+     "https://www.kitsap-humane.org/",
+     "updated"
+    ],
+    [
+     "PAWS of Bremerton",
+     "https://www.pawsofbremerton.org/",
+     "already have"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.petinsurancereview.com/find-a-vet/wa/port-orchard/good-neighbor-vet",
+     "already have"
+    ],
+    [
+     "Animal Emergency & Specialty Center Poulsbo",
+     "https://myaetc.com/",
+     "recorded"
+    ],
+    [
+     "VCA Central Kitsap Animal Hospital",
+     "https://vcahospitals.com/central-kitsap/hospital",
+     "not low-cost"
+    ],
+    [
+     "PawDoc Urgent Care",
+     "https://www.pawdocurgentcare.com/",
+     "page would not load"
+    ],
+    [
+     "West Sound PAWS",
+     "https://westsoundpaws.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Poulsbo": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Kitsap Humane Society",
+     "https://www.kitsap-humane.org/",
+     "updated"
+    ],
+    [
+     "Animal Emergency & Specialty Center Poulsbo",
+     "https://myaetc.com/",
+     "recorded"
+    ],
+    [
+     "Center Valley Animal Rescue",
+     "https://centervalleyanimalrescue.org/",
+     "already have"
+    ],
+    [
+     "PAWS of Bainbridge Island and North Kitsap",
+     "https://www.pawsbi.org/",
+     "page would not load"
+    ],
+    [
+     "West Sound PAWS",
+     "https://westsoundpaws.org/",
+     "already have"
+    ],
+    [
+     "PAWS of Bremerton",
+     "https://www.pawsofbremerton.org/",
+     "already have"
+    ],
+    [
+     "Their Voice",
+     "https://www.kitsapgreatgive.org/organization/Their-Voice",
      "no prices or services published"
     ]
    ]
