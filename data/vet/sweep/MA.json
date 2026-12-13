@@ -758,6 +758,76 @@
     "https://www.mspca.org/companion/2025-fall/article-care-where-needed.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Arlington Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Arlington",
+   "street": "",
+   "zip": "",
+   "phone": "781-399-8377",
+   "website": "https://arlingtonpetfoodpantry.com/",
+   "service_area": "Arlington and surrounding communities",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Arlington Pet Food Pantry is a volunteer nonprofit that has been handing out pet food and basic supplies since February 2020. It gives new, unopened food and supplies to families, individuals, seniors, veterans, people with disabilities, and also to rescues, shelters, foster networks, food pantries and animal control officers. Supplies depend on donations, so brands and formulas vary. Pickup is arranged at a public location, and delivery may be possible for Arlington residents who have trouble getting around.",
+   "services": [
+    "free pet food for dogs and cats",
+    "pet supplies such as litter, leashes, collars and bowls when available",
+    "pickup at scheduled distribution events",
+    "delivery for Arlington residents with mobility limits"
+   ],
+   "eligibility": "Open to people and groups facing financial hardship or temporary need in Arlington and nearby towns; first-time customers must contact the pantry in advance. Prescription food must be approved by the pet's veterinarian.",
+   "prices": [],
+   "booking": "Check the website and Facebook page for distribution dates. First-time customers contact the pantry first; requests are made through an online form. As of this check the form said requests were temporarily paused until new distribution dates are set. Groups and agencies call 781-856-9647.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.arlingtonpetfoodpantry.com/",
+    "https://arlingtonpetfoodpantry.com/get-help"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Merwin Memorial Free Clinic for Animals",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Allston",
+   "street": "542 Cambridge St",
+   "zip": "02134",
+   "phone": "(617) 782-5420",
+   "website": "https://www.merwinclinic.org/",
+   "service_area": "Greater Boston, including Arlington and Watertown; walk-in, no residency rule stated",
+   "run_by": "charitable 501(c)(3) clinic",
+   "about": "Merwin is a charitable walk-in clinic in Allston that has operated since 1932 on the idea that no pet should go without care because the owner cannot pay. Office visits and outpatient services are free. Medicines, including antibiotics, heartworm preventives and vaccines, are sold at reduced rates. The clinic takes no appointments and sees people first come, first served during its limited weekly hours, which expanded to include Fridays in May 2026.",
+   "services": [
+    "free office visits",
+    "free routine physical exams",
+    "outpatient veterinary services",
+    "reduced-rate medicines such as antibiotics",
+    "reduced-rate heartworm preventive",
+    "reduced-rate vaccines"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in; the clinic does not accept appointments and helps people first come, first served as hours allow.",
+   "hours": "Tue 11am-3pm; Wed 10:30am-4pm; Thu 11am-3pm; Fri 10am-2pm; closed Sun, Mon, Sat",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.merwinclinic.org/",
+    "https://www.cambridgema.gov/departments/animalcommission/veterinarycarepetresources"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
