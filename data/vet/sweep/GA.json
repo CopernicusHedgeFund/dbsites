@@ -1546,6 +1546,178 @@
     "https://www.lifelineanimal.org/pet-care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Good Mews Animal Foundation Spay/Neuter Clinic and TNVR",
+   "kinds": [
+    "spay_neuter",
+    "pet_food",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Marietta",
+   "street": "3805 Robinson Road",
+   "zip": "30068",
+   "phone": "(770) 499-2287",
+   "website": "https://www.goodmews.org/",
+   "service_area": "Cobb County and metro Atlanta; community-cat surgeries accepted from outside Cobb for a fee",
+   "run_by": "nonprofit cat shelter",
+   "about": "Good Mews is a no-kill, cage-free cat shelter in Marietta that also runs an affordable spay and neuter clinic for owned cats and a trap-neuter-vaccinate-return program for community cats. Owned-cat surgery packages bundle a rabies vaccine, microchip, 24-hour pain medication and tattoo, and every cat gets a pre-surgical exam. The shelter also built free pet food pantries in Cobb County, currently in Smyrna, Powder Springs and Acworth.",
+   "services": [
+    "spay and neuter for owned cats",
+    "trap-neuter-vaccinate-return for community cats",
+    "rabies vaccine included with surgery",
+    "microchip included with surgery",
+    "trap rentals with refundable deposit",
+    "free pet food pantries in Smyrna, Powder Springs and Acworth"
+   ],
+   "eligibility": "Owned cats only at the clinic (no feral or outdoor community cats); cats must weigh at least two pounds, kittens must be at least eight weeks old and adult cats under seven years. Community cats go through the separate TNVR program by appointment. Pet pantries are open to anyone who needs help feeding pets.",
+   "prices": [
+    {
+     "item": "community cat TNVR package, cat from Cobb County",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNVR package, cat from outside Cobb County",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book owned-cat surgery online through the clinic page; drop off by 7:15 AM and pick up at 3:00 PM in a secure carrier. TNVR appointments by email to spayneuter@goodmews.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.goodmews.org/spay-neuter/",
+    "https://www.goodmews.org/tnvr/",
+    "https://www.goodmews.org/pet-pantries/",
+    "https://www.goodmews.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "LifeLine Animal Project Veterinary Clinics and Vaccine Events",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "dental"
+   ],
+   "city": "Atlanta",
+   "street": "3180 Presidential Drive",
+   "zip": "30340",
+   "phone": "(404) 292-8800",
+   "website": "https://lifelineanimal.org/",
+   "service_area": "Metro Atlanta; also runs the clinic at Fulton County Animal Services (1251 Fulton Industrial Blvd NW) and a mobile clinic",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "LifeLine Animal Project runs affordable veterinary care for pets in metro Atlanta: a full-service Community Animal Center clinic in Atlanta, a spay and neuter clinic in College Park, wellness and vaccine appointments at the Fulton County Animal Services building, and a mobile veterinary clinic. Low-cost vaccine packages are offered at scheduled vaccine events, and free spay or neuter appointments are offered to DeKalb County residents.",
+   "services": [
+    "wellness and sick exams",
+    "vaccines",
+    "spay and neuter",
+    "low-cost vaccine event packages",
+    "dental cleaning",
+    "x-rays",
+    "community cat trap-neuter-return",
+    "mobile veterinary clinic"
+   ],
+   "eligibility": "Free spay or neuter is for DeKalb County residents. Vaccine event packages are given only during vaccine clinic events; the mobile clinic requires an appointment.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick emergency exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy or kitten vaccine event package",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or dog basic vaccine event package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or dog deluxe vaccine event package",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter under 50 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay under 50 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay over 90 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine or feline dental cleaning",
+     "price": "from $400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "x-rays, three views",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointment booking for the clinics; vaccine clinics at the Community Animal Center and College Park are first come, first served; the mobile clinic needs an appointment by email to mobileclinic@lifelineanimal.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit or credit card, Cherry, Scratchpay and CareCredit (financing only for wellness services at the Community Animal Center and Fulton County Animal Services clinics).",
+   "species": "dogs and cats",
+   "src": [
+    "https://lifelineanimal.org/pet-care"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
