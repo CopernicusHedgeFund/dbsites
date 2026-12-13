@@ -1110,6 +1110,42 @@
     "https://www.veg.com/lp/woodbury-mn"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Como Park Animal Hospital and AfterHours Veterinary Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Roseville",
+   "street": "621 Larpenteur Ave W",
+   "zip": "55113",
+   "phone": "(651) 487-3255",
+   "website": "https://www.comoparkanimalhospital.com/",
+   "service_area": "Roseville, St. Paul and the northern Twin Cities metro",
+   "run_by": "private veterinary hospital",
+   "about": "Como Park Animal Hospital in Roseville combines scheduled primary care with an emergency room under one roof. Its site says the hospital is open 24 hours a day, 365 days a year, and gives a phone line staffed around the clock plus a separate text number. Regular appointments run on posted daytime hours, while emergencies are handled at any hour. Beyond emergency and sick-pet care it lists diagnostics, surgery, dentistry, birds and exotics, boarding and an on-site pharmacy. It sits at the corner of Dale Street and Larpenteur Avenue West. No prices are published on the home page.",
+   "services": [
+    "24-hour emergency care",
+    "sick pet care",
+    "diagnostics",
+    "surgery",
+    "dentistry",
+    "birds and exotics",
+    "boarding",
+    "on-site pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (651) 487-3255 at any hour for emergencies; text line (651) 349-4934; appointments for primary care online or by phone.",
+   "hours": "Emergency care 24 hours a day, 7 days a week; primary care appointments Mon-Thu 8:00 am-8:00 pm, Fri 8:00 am-6:00 pm, Sat 8:00 am-2:00 pm",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds and exotics",
+   "src": [
+    "https://www.comoparkanimalhospital.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1726,6 +1762,92 @@
     [
      "Animal Humane Society Pet Clinics",
      "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ]
+   ]
+  },
+  "Roseville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Como Park Animal Hospital",
+     "https://www.comoparkanimalhospital.com/",
+     "recorded"
+    ],
+    [
+     "Livewell Animal Urgent Care of Shoreview",
+     "https://www.livewellanimal.com/our-locations/minneapolis-mn/shoreview/contact/",
+     "not low-cost"
+    ],
+    [
+     "St. Francis Animal Hospital",
+     "https://www.stfrancisanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Animal Humane Society Free Pet Food Pantry Pop-Ups",
+     "https://www.animalhumanesociety.org/resource/pet-food-pantry-pop-ups",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ],
+    [
+     "The Bond Between Low Cost Community Pet Clinics",
+     "https://www.thebondbetween.org/community-engagement/community-pet-clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Savage": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Banfield Pet Hospital Savage",
+     "https://banfield.com/locations/veterinarians/mn/savage/sav",
+     "not low-cost"
+    ],
+    [
+     "Gentle Doctor Veterinary Clinic",
+     "https://www.gentledoctorvet.com/",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare Community Clinic",
+     "https://www.vippetcare.com/",
+     "page would not load"
+    ],
+    [
+     "Dakota County food shelves",
+     "https://www.co.dakota.mn.us/HealthFamily/PersonalFinance/FinancialCrisis/Pages/food-shelves.aspx",
+     "page would not load"
+    ],
+    [
+     "Animal Humane Society Free Pet Food Pantry Pop-Ups",
+     "https://www.animalhumanesociety.org/resource/pet-food-pantry-pop-ups",
+     "already have"
+    ],
+    [
+     "Mission Animal Hospital",
+     "https://www.missionah.org/",
+     "already have"
+    ],
+    [
+     "ValueCare Veterinary Clinic",
+     "https://www.valuecarevet.com/",
      "already have"
     ]
    ]
