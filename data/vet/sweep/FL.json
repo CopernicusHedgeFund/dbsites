@@ -3134,6 +3134,195 @@
    "state": "FL",
    "checked": "December 2026",
    "open_24h_confirmed": false
+  },
+  {
+   "name": "Palm Beach County Animal Care and Control Glades/Pahokee Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pahokee",
+   "street": "3615 State Rd 715",
+   "zip": "33476",
+   "phone": "(561) 924-5657",
+   "website": "https://discover.pbc.gov/publicsafety/animalcare/Pages/WestCountyClinicServices.aspx",
+   "service_area": "West Palm Beach County: Belle Glade, South Bay, Pahokee and Canal Point",
+   "run_by": "county animal care and control",
+   "about": "Palm Beach County Animal Care and Control runs a low-cost spay and neuter clinic at its West County facility in Pahokee for owned pets living in Belle Glade, South Bay, Pahokee and Canal Point. Surgery is by appointment on Wednesdays, with pets dropped off in the morning and released that afternoon. Every spay/neuter package includes the surgery, a microchip, a rabies vaccination and a rabies license tag. Residents on public assistance, large mixed breeds, community cats and shelter-defined at-risk dogs are fixed free. Vaccines, microchips and tags can also be bought as walk-ins on Wednesday mornings.",
+   "services": [
+    "spay/neuter surgery package with microchip, rabies vaccine and license tag",
+    "free surgery for qualifying pets",
+    "walk-in vaccines",
+    "walk-in microchips",
+    "rabies license tags"
+   ],
+   "eligibility": "Owned pets of residents of Belle Glade, South Bay, Pahokee and Canal Point. Free for at-risk dogs as defined by the shelter, West County residents on public assistance, large mix breeds and community cats (community cats exempt from license tags).",
+   "prices": [
+    {
+     "item": "at-risk dogs, public-assistance residents, large mix breeds, community cats",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dogs over 35 pounds spay/neuter",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dogs 35 pounds and under spay/neuter",
+     "price": "$225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat spay/neuter",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 561-924-5657 to schedule; appointments required, no walk-ins for surgery.",
+   "hours": "Spay/neuter by appointment Wednesdays; vaccines, microchips and tags walk-in Wednesday 10:00 a.m.-1:00 p.m. (limited hours)",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://discover.pbc.gov/publicsafety/animalcare/Pages/WestCountyClinicServices.aspx"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "Paws 2 Help",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "bill_help"
+   ],
+   "city": "West Palm Beach",
+   "street": "2693 Forest Hill Blvd",
+   "zip": "33406",
+   "phone": "561-712-1911",
+   "website": "https://paws2help.org/",
+   "service_area": "West Palm Beach and Jupiter; financial assistance for South Florida residents",
+   "run_by": "not-for-profit veterinary practice",
+   "about": "Paws 2 Help is a not-for-profit veterinary practice offering affordable care for dogs and cats at clinics in West Palm Beach and Jupiter. It does wellness visits, vaccines, surgery, diagnostics and spay/neuter by online or emailed booking, with walk-ins at the West Palm Beach site on posted hours. A grant-funded financial assistance program covers care for South Florida residents in need, including spay/neuter for people in hardship, veterans and displaced households, after the owner applies for CareCredit or Scratchpay and submits ID, a pet photo and a short explanation.",
+   "services": [
+    "spay and neuter",
+    "wellness exams and vaccines",
+    "pet surgery",
+    "diagnostics",
+    "financial assistance program",
+    "online pharmacy"
+   ],
+   "eligibility": "Financial assistance is for South Florida residents only: apply for CareCredit and/or Scratchpay and email the approval or denial, with a copy of ID, a photo of the pet and an explanation of why help is needed. Spay/neuter surgery requires proof of rabies vaccination (or vaccine given that day); pets 6 or older need exam and pre-op bloodwork, 10 or older also X-rays.",
+   "prices": [],
+   "booking": "Book online (spay/neuter booking page or Calendly) or call 561-712-1911; Jupiter location at 185 E. Indiantown Rd., (561) 712-1911 ext. 4.",
+   "hours": "West Palm Beach walk-ins 10 am-3 pm as can be accommodated",
+   "payment": "CareCredit and Scratchpay applications are part of the assistance process.",
+   "species": "dogs and cats",
+   "src": [
+    "https://paws2help.org/",
+    "https://paws2help.org/financial-assistance/",
+    "https://paws2help.org/spay-neuter-appointment-in-west-palm-beach-fl/",
+    "https://discover.pbcgov.org/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "Justin Bartlett Animal Hospital (Royal Palm Beach, Greenacres, Deerfield Beach)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Royal Palm Beach",
+   "street": "10405 Southern Blvd",
+   "zip": "33411",
+   "phone": "(561) 795-9999",
+   "website": "https://justinbartlettanimalhospital.org/",
+   "service_area": "Palm Beach County and nearby; also Greenacres (6344 Forest Hill Blvd) and Deerfield Beach",
+   "run_by": "non-profit veterinary hospital",
+   "about": "Justin Bartlett Animal Hospital describes itself as a non-profit veterinary facility offering low-cost, affordable prices, with clinics in Royal Palm Beach, Greenacres and Deerfield Beach on one phone number. Its site lists wellness checkups, vaccines, spay and neuter, surgery, dental care with digital X-ray, microchipping, parasite prevention, bloodwork, radiology and euthanasia. Surgery is confirmed only after a $50 non-refundable deposit, and online payment is offered. Palm Beach County Animal Care and Control lists the hospital among low-cost local clinics.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "spay and neuter",
+    "surgery",
+    "dental with digital X-ray",
+    "microchipping",
+    "parasite prevention",
+    "bloodwork and radiology",
+    "euthanasia"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "surgery deposit (non-refundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (561) 795-9999 or use the site's appointment request; surgery confirmed when the $50 deposit is received.",
+   "hours": "",
+   "payment": "Pay online option on site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://justinbartlettanimalhospital.org/",
+    "https://justinbartlettanimalhospital.org/spaying-or-neutering-your-pet",
+    "https://discover.pbcgov.org/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
+  },
+  {
+   "name": "Barky Pines Animal Rescue Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "mobile_clinic"
+   ],
+   "city": "Loxahatchee",
+   "street": "6521 Carol St",
+   "zip": "33470",
+   "phone": "(561) 402-1451",
+   "website": "https://barkypinesanimalrescue.com/clinic-at-barky-pines/",
+   "service_area": "Palm Beach County",
+   "run_by": "nonprofit animal rescue and sanctuary",
+   "about": "Barky Pines Animal Rescue and Sanctuary opened a low-cost veterinary clinic in early 2022, built around a converted bus, to help families in need keep their pets. It does spay and neuter, vaccinations, X-rays, dental care, bloodwork, ultrasounds, pyometra surgery and intestinal blockage treatment. Grants have paid for hundreds of free spay/neuter surgeries for pit bull-type and chihuahua dogs; as of February 2025 the grant program covered pit bull-type dogs only until funds ran out. The rescue also announced a free spay/neuter program for qualified Palm Beach County residents.",
+   "services": [
+    "spay and neuter",
+    "vaccinations",
+    "X-rays",
+    "dental care",
+    "bloodwork",
+    "ultrasounds",
+    "pyometra surgery",
+    "intestinal blockage treatment",
+    "free spay/neuter grant program"
+   ],
+   "eligibility": "Grant-funded free surgeries: pit bull-type dogs only as of February 2025, until funds are exhausted; the planned free program is for qualified Palm Beach County residents.",
+   "prices": [],
+   "booking": "Email clinic@barkypines.org with owner name, address, phone and pet name, age, breed and service needed; first come, first served; arrive 8:30-9:00 AM at the Antoinette St. gate.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://barkypinesanimalrescue.com/clinic-at-barky-pines/",
+    "https://barkypinesanimalrescue.com/free-spay-neuter-program/"
+   ],
+   "state": "FL",
+   "checked": "December 2026",
+   "open_24h_confirmed": false
   }
  ],
  "cities2": {
@@ -3412,6 +3601,82 @@
      "Street Cat Project of Polk County",
      "https://www.streetcatproject.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Boca Raton": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Palm Beach County Animal Care and Control",
+     "https://discover.pbcgov.org/publicsafety/animalcare",
+     "recorded"
+    ],
+    [
+     "Justin Bartlett Animal Hospital",
+     "https://justinbartlettanimalhospital.org/",
+     "recorded"
+    ],
+    [
+     "Tri-County Animal Rescue",
+     "https://tricountyanimalrescue.com/",
+     "no prices or services published"
+    ],
+    [
+     "Peggy Adams Animal Rescue League",
+     "https://www.peggyadams.org/",
+     "already have"
+    ],
+    [
+     "UrgentVet Boca Raton",
+     "https://urgentvet.com/location/boca-raton",
+     "not low-cost"
+    ],
+    [
+     "Helen Pecco Humane Society of Boca Raton",
+     "https://www.hsbocaraton.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Boynton Beach": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Paws 2 Help",
+     "https://paws2help.org/",
+     "recorded"
+    ],
+    [
+     "Barky Pines Animal Rescue",
+     "https://barkypinesanimalrescue.com/",
+     "recorded"
+    ],
+    [
+     "Furry Friends Adoption Clinic and Ranch",
+     "https://furryfriendsadoption.org/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Boynton Beach",
+     "https://veterinaryemergencygroup.com/locations/boynton-beach-fl",
+     "not low-cost"
+    ],
+    [
+     "Peggy Adams Animal Rescue League Community Clinic",
+     "https://peggyadams.org/safety-net-rbi-community-clinic/",
+     "already have"
+    ],
+    [
+     "Palm Beach County Animal Care and Control Pet Food Bank",
+     "https://discover.pbcgov.org/publicsafety/animalcare/Pages/Pet_Food.aspx",
+     "already have"
     ]
    ]
   }
