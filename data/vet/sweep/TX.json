@@ -2730,6 +2730,127 @@
     "https://www.furrbabyfoodpantry.org/requesting-items"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "MedVet Dallas Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Dallas",
+   "street": "11333 N. Central Exwy",
+   "zip": "75243",
+   "phone": "(972) 994-9110",
+   "website": "https://www.medvet.com/location/dallas/",
+   "service_area": "Dallas, Richardson, Addison and the surrounding North Texas area",
+   "run_by": "private emergency and specialty hospital group (MedVet)",
+   "about": "MedVet Dallas is an emergency and specialty animal hospital on North Central Expressway that says its emergency room is open 24 hours a day, 365 days a year. Pet owners can walk in without an appointment during a crisis. Besides emergency medicine and critical care, the hospital lists specialty departments and a veterinary social work team that supports families. It is a full-price hospital, not a low-cost clinic, so it is listed here only as a round-the-clock emergency option for Richardson and Addison residents.",
+   "services": [
+    "24/7 emergency care with no appointment needed",
+    "critical care",
+    "urgent care",
+    "surgery",
+    "internal medicine",
+    "cardiology",
+    "neurology and neurosurgery",
+    "medical oncology",
+    "ophthalmology",
+    "anesthesia and pain management",
+    "veterinary social work support"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time for emergencies; no appointment needed. Phone ahead on (972) 994-9110.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/location/dallas/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Dallas Animal Services Pet Food Pantry and Low-Cost Wellness Clinics",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Dallas",
+   "street": "1818 North Westmoreland Road",
+   "zip": "75212",
+   "phone": "",
+   "website": "https://bedallas90.org/",
+   "service_area": "City of Dallas; the city shelter also lists partner programs for nearby North Texas residents",
+   "run_by": "City of Dallas animal services department",
+   "about": "Dallas Animal Services is the City of Dallas animal shelter and field services department. Its website keeps a calendar of free pet food pantry distributions held with Operation Kindness and the SPCA of Texas, plus a monthly Saturday low-cost vaccine and wellness clinic run with the Texas Coalition for Animal Protection at the shelter. Its spay and neuter page points owners to free and low-cost partner clinics, and it lists a microchipping page. The calendar currently runs through mid 2027.",
+   "services": [
+    "pet food pantry distribution dates",
+    "monthly low-cost pet vaccine and wellness clinic with TCAP",
+    "referrals to free and low-cost spay and neuter partners",
+    "microchipping information",
+    "Fix It Ticket compliance help for failure to spay, neuter, vaccinate or microchip citations"
+   ],
+   "eligibility": "Free spay and neuter for dogs through Operation Kindness is limited to Dallas residents in zip codes 75217, 75216, 75212, 75211, 75227, 75241, 75224, 75228, 75232 and 75208; other Dallas residents can book low-cost surgery.",
+   "prices": [
+    {
+     "item": "rabies vaccine at TCAP partner clinic",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay or neuter at TCAP partner clinic",
+     "price": "$35-$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness clinic dates are posted on the DAS site, for example December 19, 2026, January 16, 2027 and February 20, 2027; TCAP says walk-in vaccine and wellness needs no appointment. For partner spay and neuter, call (972) 418-7297 or book through the partner.",
+   "hours": "Shelter and pet support hours: Sun 11am-6pm; Mon, Tue, Thu, Fri 11am-7pm; Wed 1pm-7pm; Sat 11am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dallasanimalservices.org",
+    "https://bedallas90.org/category/pet-food-pantry/",
+    "https://bedallas90.org/category/community-wellness/",
+    "https://bedallas90.org/spayneuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Humane Society of Dallas County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Dallas",
+   "street": "2719 Manor Way",
+   "zip": "75235",
+   "phone": "",
+   "website": "https://hsdallascounty.org/",
+   "service_area": "Dallas County and the Dallas area",
+   "run_by": "nonprofit humane society (Dog and Kitty City Animal Sanctuary)",
+   "about": "The Humane Society of Dallas County runs an animal sanctuary and shelter on Manor Way in Dallas. Its community resources page says that, when supplies are available, it gives out pet food on a first come, first served basis, and owners ask for help by emailing the shelter. The same page lists partner programs for low-cost veterinary care, community cats and emergency boarding for pets of domestic violence survivors, which helps Richardson and Addison owners find other options.",
+   "services": [
+    "pet food assistance when supplies are available",
+    "community resource list for low-cost vet care",
+    "community cat resource referrals",
+    "emergency boarding referrals for domestic violence situations"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Email the shelter to request pet food assistance; help is first come, first served and depends on supplies.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dognkittycity.org/community-resources",
+    "https://hsdallascounty.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2816,6 +2937,117 @@
      "Legacy Humane Veterinary Clinic",
      "https://www.legacyhumane.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Richardson": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Richardson Animal Shelter (City of Richardson)",
+     "https://www.cor.net/departments/animal-services",
+     "page would not load"
+    ],
+    [
+     "SPCA of Texas Clinic",
+     "https://spca.org/resources/clinic/clinic-services/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://www.spayneuternet.org",
+     "already have"
+    ],
+    [
+     "Operation Kindness Humane Society",
+     "https://www.operationkindness.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Dallas Animal Services",
+     "https://www.dallasanimalservices.org",
+     "recorded"
+    ],
+    [
+     "Humane Society of Dallas County",
+     "https://hsdallascounty.org/",
+     "recorded"
+    ],
+    [
+     "MedVet Dallas",
+     "https://www.medvet.com/location/dallas/",
+     "recorded"
+    ],
+    [
+     "CityVet Richardson",
+     "https://www.cityvet.com/richardson/",
+     "not low-cost"
+    ],
+    [
+     "Dallas Pets Alive",
+     "https://dallaspetsalive.org/pet-support/low-cost-vet-care-resources/",
+     "no prices or services published"
+    ],
+    [
+     "Feral Friends Community Cat Alliance",
+     "https://feralfriends.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Addison": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Modern Animal Addison",
+     "https://modernanimal.com/clinics/addison",
+     "not low-cost"
+    ],
+    [
+     "CityVet Addison",
+     "https://www.cityvet.com/cityvet/addison/",
+     "not low-cost"
+    ],
+    [
+     "Vetsavers Pet Hospital",
+     "https://www.vetsavers.com",
+     "page would not load"
+    ],
+    [
+     "MedVet Dallas",
+     "https://www.medvet.com/location/dallas/",
+     "recorded"
+    ],
+    [
+     "Dallas Animal Services",
+     "https://www.dallasanimalservices.org",
+     "recorded"
+    ],
+    [
+     "Humane Society of Dallas County",
+     "https://hsdallascounty.org/",
+     "recorded"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://www.spayneuternet.org",
+     "already have"
+    ],
+    [
+     "SPCA of Texas Clinic",
+     "https://spca.org/resources/clinic/clinic-services/",
+     "already have"
+    ],
+    [
+     "Operation Kindness Humane Society",
+     "https://www.operationkindness.org/community-initiatives/",
+     "already have"
     ]
    ]
   }
