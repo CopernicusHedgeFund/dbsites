@@ -2789,6 +2789,190 @@
     "https://vospca.squarespace.com/faqs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "SAGE Veterinary Centers Campbell",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Campbell",
+   "street": "",
+   "zip": "",
+   "phone": "(408) 343-7243",
+   "website": "https://www.sagecenters.com/campbell/",
+   "service_area": "Campbell, Los Gatos, Santa Clara, San Jose and the surrounding South Bay",
+   "run_by": "private specialty and emergency hospital group",
+   "about": "SAGE Campbell is an emergency and specialty animal hospital serving the South Bay. Its own site says it is open around the clock, seven days a week including holidays, with a critical care unit for hospitalized patients. Specialists in surgery, cardiology, internal medicine, neurology, oncology and rehabilitation work under one roof. It is a full-price hospital, listed here only for its confirmed 24-hour emergency hours.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "internal medicine",
+    "cardiology",
+    "neurology",
+    "oncology",
+    "physical rehabilitation",
+    "end of life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or drive in for emergencies; appointment requests for specialty care are taken through the website.",
+   "hours": "Open 24 hours, Mon-Sun",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.sagecenters.com/campbell/",
+    "https://www.sagecenters.com/locations/campbell/services"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Los Angeles": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 7,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lange Foundation",
+     "https://langefoundation.org/low-cost-veterinary-services",
+     "no prices or services published"
+    ],
+    [
+     "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "ASPCA Los Angeles Spay/Neuter Clinics",
+     "https://www.aspca.org/los-angeles-initiative/aspca-en-el-monte",
+     "already have"
+    ],
+    [
+     "betterTogether Forever",
+     "https://www.peopleandpetsbtf.org/",
+     "no prices or services published"
+    ],
+    [
+     "Fix'n Fidos",
+     "https://www.fixnfidos.com/",
+     "closed"
+    ],
+    [
+     "CAMP LA",
+     "https://www.campla.org/",
+     "already have"
+    ],
+    [
+     "Westside Pet Clinic",
+     "https://www.westsidepetclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Modern Animal West LA",
+     "https://www.modernanimal.com/clinics/west-la",
+     "not low-cost"
+    ],
+    [
+     "Pets of the Homeless PAWS Los Angeles",
+     "https://petsofthehomeless.org/get-help/find-locations/paws-los-angeles-2/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Campbell": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "SAGE Veterinary Centers Campbell",
+     "https://www.sagecenters.com/campbell/",
+     "recorded"
+    ],
+    [
+     "MedVet",
+     "https://www.medvet.com/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group San Jose",
+     "https://www.veg.com/locations/san-jose-ca/",
+     "no prices or services published"
+    ],
+    [
+     "Palo Alto Humane",
+     "https://www.paloaltohumane.org/pet-health-assistance/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley",
+     "https://www.hssv.org/spay-neuter-vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "Banfield Campbell",
+     "https://www.banfield.com/locations/veterinarians/ca/campbell/cam",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Westwood": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lange Foundation",
+     "https://langefoundation.org/low-cost-veterinary-services",
+     "no prices or services published"
+    ],
+    [
+     "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "ASPCA Los Angeles Spay/Neuter Clinics",
+     "https://www.aspca.org/los-angeles-initiative/aspca-en-el-monte",
+     "already have"
+    ],
+    [
+     "betterTogether Forever",
+     "https://www.peopleandpetsbtf.org/",
+     "no prices or services published"
+    ],
+    [
+     "Fix'n Fidos",
+     "https://www.fixnfidos.com/",
+     "closed"
+    ],
+    [
+     "CAMP LA",
+     "https://www.campla.org/",
+     "already have"
+    ],
+    [
+     "Westside Pet Clinic",
+     "https://www.westsidepetclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Modern Animal West LA",
+     "https://www.modernanimal.com/clinics/west-la",
+     "not low-cost"
+    ],
+    [
+     "Pets of the Homeless PAWS Los Angeles",
+     "https://petsofthehomeless.org/get-help/find-locations/paws-los-angeles-2/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
