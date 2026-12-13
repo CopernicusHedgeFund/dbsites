@@ -3179,12 +3179,13 @@
    "zip": "99337",
    "phone": "509-374-4235",
    "website": "https://www.bfhs.com/contact/",
-   "service_area": "Tri-Cities area",
+   "service_area": "Tri-Cities area including Pasco",
    "run_by": "nonprofit humane society",
-   "about": "The Benton Franklin Humane Society, a private nonprofit shelter in Kennewick, lists a pet food bank among the services open to the public during its regular shelter hours, alongside adoption viewing and a service it calls Pup Stop. The site does not describe who qualifies, what is stocked or how much owners can take, so people should call before visiting. The shelter is closed on Mondays.",
+   "about": "The Benton Franklin Humane Society, a private nonprofit founded in 1966 that takes no government funding, runs a pet food bank at its Kennewick shelter. The food bank and a Pup Stop are available during the shelter's regular business hours along with dog and cat viewing and adoptions. The shelter is closed Mondays and open 11am to 4pm the other six days, so Pasco residents can visit across the river any of those days.",
    "services": [
     "pet food bank",
-    "walk-in access during shelter hours, Tuesday through Sunday"
+    "walk-in access during shelter hours",
+    "Pup Stop"
    ],
    "eligibility": "",
    "prices": [],
@@ -3194,7 +3195,8 @@
    "payment": "",
    "species": "",
    "src": [
-    "https://www.bfhs.com/contact/"
+    "https://www.bfhs.com/contact/",
+    "https://www.bfhs.com/"
    ],
    "checked": "December 2026"
   },
@@ -4384,6 +4386,84 @@
    "src": [
     "https://www.pfb.org/get-help",
     "https://ccwa.doh.wa.gov/search/e93e28d9-7819-56d3-8274-d5b2123e2c93"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pasado's Safe Haven Feral and Community Cat Spay/Neuter",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "Sultan",
+   "street": "",
+   "zip": "",
+   "phone": "(360) 793-9393",
+   "website": "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/feral-community-cat-care/",
+   "service_area": "Pierce County clinics (Puyallup, Spanaway, Yelm, Bonney Lake, Lacey, Lakewood, Lakebay) Monday-Thursday; also Thurston County and Renton",
+   "run_by": "nonprofit animal sanctuary and advocacy group (501(c)(3))",
+   "about": "Pasado's Safe Haven runs mobile Spay Station clinics that fix feral and community cats at no charge. Each cat brought in a trap gets spay or neuter surgery, a 24-hour pain injection, rabies and FVRCP vaccines, flea treatment and an ear tip. Caregivers sign a consent form and agree to keep the cat in a safe, warm place for at least 24 hours after surgery. Appointments are booked from a waitlist, or caregivers can try a walk-up at a Pierce County clinic with a printed form, with no guarantee of being seen. Extra services such as more vaccines or a microchip are available at cost.",
+   "services": [
+    "free spay and neuter for feral and community cats",
+    "rabies and FVRCP vaccination for community cats",
+    "ear tip and flea treatment",
+    "optional at-cost microchip and extra vaccines"
+   ],
+   "eligibility": "For feral and community (unowned, outdoor) cats brought in a trap; caregivers must complete a consent form and follow post-surgery care rules.",
+   "prices": [
+    {
+     "item": "community cat spay or neuter (includes ear tip)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Join the feral/community cat waitlist and wait for a scheduler to call (wait can be 6 to 8 weeks); do not trap before securing an appointment. Pierce County walk-ups: fill out the form, email the day before to learn the clinic location, arrive at 8am Monday-Thursday and expect a wait of up to an hour. Email early if a cat may be pregnant.",
+   "hours": "Pierce County clinics Monday-Thursday; walk-ups arrive at 8am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/feral-community-cat-care/",
+    "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/voucher-client-partnerships/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Tacoma & Pierce County Targeted TNR",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tacoma",
+   "street": "2608 Center Street",
+   "zip": "98409",
+   "phone": "(253) 383-2733",
+   "website": "https://www.thehumanesociety.org/targeted-tnr/",
+   "service_area": "Pierce County colonies selected by the program, including Puyallup area neighborhoods",
+   "run_by": "nonprofit humane society",
+   "about": "Tacoma Humane's Targeted Trap-Neuter-Return program works with community caregivers to fix most or all of the unowned outdoor cats in a chosen colony. Cats are trapped, examined, spayed or neutered, vaccinated, microchipped, ear-tipped and returned to where they were found. Surgery and shots come to the colony through the S.P.O.T. mobile veterinary unit. It is not a walk-in surgery service: caregivers file an online colony report, and the team reviews location, cat numbers, caregiver support and current capacity. Submitting a report does not guarantee services.",
+   "services": [
+    "trap-neuter-return for community cat colonies",
+    "vaccination and ear tipping of colony cats",
+    "microchipping of colony cats",
+    "support and supplies for community caregivers"
+   ],
+   "eligibility": "Unowned community cats in Pierce County colonies, referred through an online colony report; larger colonies are the focus; not for owned pets.",
+   "prices": [],
+   "booking": "Submit the online colony report form on the Tacoma Humane website and wait for staff review; no walk-ins.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.thehumanesociety.org/targeted-tnr/",
+    "https://www.thehumanesociety.org/services-resources/community-cats/"
    ],
    "checked": "December 2026"
   }
@@ -5843,6 +5923,82 @@
      "Mill Creek pet food pantry news item",
      "https://millcreekwa.gov/city_government/communications___marketing/news/pet_food_pantry_to_open_in_mill_creek",
      "no prices or services published"
+    ]
+   ]
+  },
+  "South Hill": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society for Tacoma & Pierce County",
+     "https://www.thehumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Pasado's Safe Haven",
+     "https://www.pasadosafehaven.org/",
+     "recorded"
+    ],
+    [
+     "Northwest Spay & Neuter Center",
+     "https://auburnvalleyhs.org/nwsn/",
+     "already have"
+    ],
+    [
+     "Old Growth Veterinary Emergency & Critical Care",
+     "https://ogvecc.com/",
+     "already have"
+    ],
+    [
+     "Puyallup Food Bank Pet Supplies",
+     "https://www.pfb.org/",
+     "already have"
+    ],
+    [
+     "Pierce County Auditor Pet Licensing",
+     "https://www.piercecountywa.gov/pets",
+     "not low-cost"
+    ]
+   ]
+  },
+  "West Pasco": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "POPP TriCities",
+     "https://www.popptricities.org/",
+     "already have"
+    ],
+    [
+     "Benton Franklin Humane Society",
+     "https://www.bfhs.com/",
+     "updated"
+    ],
+    [
+     "Mid-Columbia Pet Emergency Service",
+     "https://www.petemergencyservices.com/",
+     "already have"
+    ],
+    [
+     "Blue Mountain Humane Society",
+     "https://bluemountainhumane.org/",
+     "already have"
+    ],
+    [
+     "WSU Healthy People + Healthy Pets",
+     "https://vetmed.wsu.edu/departments/veterinary-clinical-sciences/healthy-people-healthy-pets/",
+     "already have"
+    ],
+    [
+     "Tri-Cities Animal Shelter",
+     "https://www.tri-cityanimalshelter.org/",
+     "page would not load"
     ]
    ]
   }
