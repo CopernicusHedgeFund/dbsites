@@ -1592,6 +1592,73 @@
     "https://www.helpfeedpets.org/get-help"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Bay State Veterinary Emergency and Specialty Services",
+   "kinds": [
+    "emergency_24h",
+    "bill_help"
+   ],
+   "city": "Swansea",
+   "street": "463 Swansea Mall Dr",
+   "zip": "02777",
+   "phone": "(508) 379-1233",
+   "website": "https://www.bsvess.com/",
+   "service_area": "Swansea and the South Coast of Massachusetts and nearby Rhode Island",
+   "run_by": "private emergency and specialty animal hospital",
+   "about": "Emergency and specialty animal hospital in Swansea that says it is open around the clock every day of the year. Its site lists emergency surgery, an intensive care unit, on-site diagnostics and pain management. Payment is due when services are provided, and the hospital points owners who cannot cover advanced care to a set of assistance funds, including the Paw it Forward Fund and the Companion Animal Foundation, which it describes as limited and need-based.",
+   "services": [
+    "24-hour emergency care",
+    "emergency surgery",
+    "veterinary intensive care unit",
+    "on-site diagnostics",
+    "pain management",
+    "specialty services"
+   ],
+   "eligibility": "Assistance funds are limited and are for clients who qualify; the site says to ask the attending veterinarian.",
+   "prices": [],
+   "booking": "Walk-in emergency care; phone (508) 379-1233.",
+   "hours": "Open 24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "Payment due at time of service; deposit equal to the low end of the estimate if a pet is admitted; cash, checks and credit cards accepted; no payment plans offered; financing through CareCredit and Scratchpay; limited assistance funds for clients who qualify.",
+   "species": "",
+   "src": [
+    "https://www.bsvess.com/contact/",
+    "https://www.bsvess.com/payment-polices",
+    "https://www.bsvess.com/assistance-funds"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Paw it Forward Fund (Frankie's Friends) at Bay State Veterinary Emergency",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Swansea",
+   "street": "",
+   "zip": "02777",
+   "phone": "(508) 379-1233",
+   "website": "https://www.bsvess.com/assistance-funds",
+   "service_area": "Families in zip codes 02777 and 02818 whose pets are treated at the partner hospitals",
+   "run_by": "Frankie's Friends, a national 501(c)(3) nonprofit, with partner hospitals Bay State Veterinary Emergency and Specialty Services and Ocean State Veterinary Specialists",
+   "about": "A grant fund that helps owners who cannot pay the full cost of lifesaving emergency or specialty treatment for a family-owned pet. It is set up by the founders of the Swansea emergency hospital and managed by Frankie's Friends. Grants go to families with demonstrated financial need whose pets have a good prognosis for long-term recovery. It does not pay for primary or preventive care, diagnostic testing, the initial exam or ongoing monthly medications.",
+   "services": [
+    "grants toward emergency or specialty treatment",
+    "financial assistance for pets with a good prognosis for recovery"
+   ],
+   "eligibility": "Family-owned pets treated at a partner hospital that gives a discount under the Frankie's Friends partnership; owners in zip codes 02777 or 02818; demonstrated financial need; pet has a good prognosis. Does not cover primary or preventive care, diagnostics, the initial exam or ongoing monthly medications.",
+   "prices": [],
+   "booking": "Ask the attending veterinarian at the partner hospital; donations and details on the hospital's assistance funds page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "family-owned pets",
+   "src": [
+    "https://www.bsvess.com/assistance-funds"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2252,6 +2319,97 @@
      "Quincy Animal Care Center Pet Pantry",
      "https://www.quincyma.gov/departments/animal_care/pet_food_bank.php",
      "recorded"
+    ]
+   ]
+  },
+  "Saugus": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Saugus Animal Hospital",
+     "https://www.saugusanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Vetco Animal Hospital at Petco Saugus",
+     "https://stores.petco.com/ma/saugus/vet-hospital-saugus-ma-3795.html",
+     "no prices or services published"
+    ],
+    [
+     "MSPCA-Angell Clinic Northeast",
+     "https://www.mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Community Veterinary Services",
+     "https://www.arlboston.org/?p=27645",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell pet food pantry list",
+     "https://www.mspca.org/food-pantries/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Pet Care Assistance Fund",
+     "https://www.mspca.org/angell-at-essex-discounted-services-for-low-income-clients/",
+     "already have"
+    ],
+    [
+     "Veterinary Urgent Care Center Saugus",
+     "https://www.veturgentcare.com/locations/saugus/",
+     "page would not load"
+    ],
+    [
+     "Saugus Animal Control",
+     "https://www.saugus-ma.gov/node/19",
+     "page would not load"
+    ]
+   ]
+  },
+  "Swansea": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bay State Veterinary Emergency and Specialty Services",
+     "https://www.bsvess.com/",
+     "recorded"
+    ],
+    [
+     "Paw it Forward Fund (Frankie's Friends)",
+     "https://www.bsvess.com/assistance-funds",
+     "recorded"
+    ],
+    [
+     "Mass-RI Veterinary ER",
+     "https://massriveterinary.com/",
+     "not low-cost"
+    ],
+    [
+     "Luke and Lily Lerner Clinic at Tufts",
+     "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/spay-waggin-making-difference-south-coast/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Spay and Neuter Services",
+     "https://www.mspca.org/snap",
+     "already have"
+    ],
+    [
+     "Swansea Animal Control",
+     "https://swanseama.gov/residents/animal_control/",
+     "page would not load"
     ]
    ]
   }
