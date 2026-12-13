@@ -4466,6 +4466,40 @@
     "https://www.thehumanesociety.org/services-resources/community-cats/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Animal Emergency Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Bellingham",
+   "street": "4176 Meridian Street",
+   "zip": "98226",
+   "phone": "(360) 758-2200",
+   "website": "https://www.animalemergencycare.net/",
+   "service_area": "Whatcom, Skagit and Island counties and southwest British Columbia",
+   "run_by": "emergency hospital owned cooperatively by local veterinarians",
+   "about": "Animal Emergency Care is an emergency-only animal hospital in Bellingham that says it is open 24 hours a day, 7 days a week, 365 days a year, for dogs and cats. It was set up by local veterinarians and is owned cooperatively by area family vets, and it states that revenue covers operating costs only. Pet owners are asked to call ahead and fill out the online admit form on the way. Arriving pets are triaged, with unstable patients seen first. Payment is due at the time of service, and the hospital lists several financing and payment-plan options.",
+   "services": [
+    "24-hour emergency care for dogs and cats",
+    "triage on arrival",
+    "online admit form",
+    "coordination with Boundary Bay Veterinary Specialty Hospital"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment: call (360) 758-2200 before arriving if possible and complete the online admit form.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "Payment due at time of service; accepts major credit cards, cash and checks with CrossCheck approval; offers Cherry (no hard credit check), All Pet Card and CareCredit financing.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalemergencycare.net/",
+    "https://animalemergencycare.net/payment-options/",
+    "https://animalemergencycare.net/emergency-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5998,6 +6032,49 @@
     [
      "Tri-Cities Animal Shelter",
      "https://www.tri-cityanimalshelter.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bellingham": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Whatcom Humane Society",
+     "https://whatcomhumane.org/",
+     "already have"
+    ],
+    [
+     "Animal Emergency Care",
+     "https://www.animalemergencycare.net/",
+     "recorded"
+    ],
+    [
+     "Whatcom Education Spay & Neuter Impact Program",
+     "https://wesnip.org/",
+     "page would not load"
+    ],
+    [
+     "Whatcom Feline Alliance",
+     "https://www.whatcomfelinealliance.org/",
+     "page would not load"
+    ],
+    [
+     "Village Veterinary Hospital",
+     "https://www.villagevetbellingham.com/",
+     "page would not load"
+    ],
+    [
+     "Boundary Bay Veterinary Specialty Hospital",
+     "https://www.boundarybayvet.com/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Skagit Valley",
+     "https://www.humanesocietyskagit.org/",
      "page would not load"
     ]
    ]
