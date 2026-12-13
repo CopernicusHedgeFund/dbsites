@@ -3168,6 +3168,165 @@
    "src": [
     "https://www.hsgcnc.org/"
    ]
+  },
+  {
+   "state": "NC",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Cabarrus Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Concord",
+   "street": "413 Church St N",
+   "zip": "28025",
+   "phone": "704-784-6304",
+   "website": "https://cabarrusspayneuterclinic.org/",
+   "service_area": "Cabarrus County and nearby; open to the public by appointment",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "Cabarrus Spay & Neuter Clinic in Concord does surgery for the public at set low prices: dog and cat spay and neuter, dental cleanings and some other surgeries. It takes no walk-ins for pet surgery, and full payment is needed to book. It does not give stand-alone wellness visits or vaccines, but needed vaccines and a microchip can be added on surgery day. Pets must be at least 16 weeks old, and Great Danes are not seen. Community cats can be brought in traps Monday to Wednesday at 7am for a TNR price with no appointment.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "community cat TNR surgery",
+    "dental cleaning",
+    "vaccines and microchip added on surgery day"
+   ],
+   "eligibility": "Pets 16 weeks or older; dogs must be current on rabies, distemper and Bordetella, cats on rabies and FVRCP, or get them at surgery.",
+   "prices": [
+    {
+     "item": "female dog spay under 40 lb",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay over 40 lb",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay with rabies vaccine and ear tip",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat neuter with rabies vaccine and ear tip",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or use the online Request Appointment form; no walk-ins for pet surgery. Drop-off 7am, pickup 2pm same day. Feral cats in traps: Mon-Wed 7am, no appointment, two per household per day.",
+   "hours": "Mon-Thu 7am-3pm; closed Fri-Sun",
+   "payment": "Cash, Visa, Mastercard or Discover (3% card fee); no checks; no CareCredit; Rowan County vouchers accepted",
+   "src": [
+    "https://cabarrusspayneuterclinic.org/dog-spay-neuter-concord-nc/",
+    "https://cabarrusspayneuterclinic.org/cat-spay-neuter-concord-nc/",
+    "https://cabarrusspayneuterclinic.org/feral-cats-concord-nc/",
+    "https://cabarrusspayneuterclinic.org/cabarrus-spay-neuter-clinic-payment-options/",
+    "https://cabarrusspayneuterclinic.org/faqs/"
+   ]
+  },
+  {
+   "state": "NC",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Humane Society of Concord Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Concord",
+   "street": "2010 Wilshire Court SW",
+   "zip": "28025",
+   "phone": "704-784-7387",
+   "website": "https://humanesocietyofconcord.org/rms-food-bank",
+   "service_area": "Cabarrus County residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Concord runs a pet food bank at its Ruth's Memorial Shelter for Cabarrus County residents who are short of money for a short time, such as between paychecks. It gives out dog and cat food only, with no litter or treats. Because it lives on donations, it says it cannot be a steady source of food. An application with a valid ID is needed, and only one person per household may apply. It is closed on major holidays.",
+   "services": [
+    "free dog food",
+    "free cat food"
+   ],
+   "eligibility": "Cabarrus County residents with temporary hardship; application with valid ID; one applicant per household.",
+   "prices": [
+    {
+     "item": "pet food",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the application at the shelter with valid ID.",
+   "hours": "12pm-4pm; closed major holidays",
+   "payment": "",
+   "src": [
+    "https://humanesocietyofconcord.org/rms-food-bank"
+   ]
+  },
+  {
+   "state": "NC",
+   "open_24h_confirmed": true,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Veterinary Emergency Hospital of Concord (VEHC)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Concord",
+   "street": "8014 Myint Ln",
+   "zip": "28027",
+   "phone": "980-350-8342",
+   "website": "https://www.vehc.com/",
+   "service_area": "Concord, Harrisburg, Kannapolis and nearby",
+   "run_by": "privately owned emergency hospital",
+   "about": "Veterinary Emergency Hospital of Concord says it is open all day and night, every day including federal holidays, with no appointment needed. It treats the most critical pets first. On site it offers emergency care, intensive care with ventilator and oxygen support, surgery such as foreign body removal and bloat correction, and overnight monitoring. Its site lists a payment options page but this record has no prices, since the hospital does not publish them on its home page.",
+   "services": [
+    "24/7 emergency triage and treatment",
+    "intensive care",
+    "emergency surgery",
+    "overnight monitoring"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call ahead; no appointment needed.",
+   "hours": "Open 24 hours, 7 days, including holidays",
+   "payment": "",
+   "src": [
+    "https://www.vehc.com/"
+   ]
   }
  ],
  "cities2": {
@@ -4020,6 +4179,62 @@
      "Granville County rabies clinic page",
      "https://www.granvillecounty.org/Calendar.aspx?EID=3044",
      "page would not load"
+    ]
+   ]
+  },
+  "Elkin": {
+   "date": "2026-12-13",
+   "examined": 2,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Ark Veterinary Hospital",
+     "https://animalarkelkin.com/resources",
+     "not low-cost"
+    ],
+    [
+     "PetVet at Tractor Supply Elkin",
+     "https://locations.petvet.vippetcare.com/nc/elkin/1925-n-bridge-st/1643/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Harrisburg": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cabarrus Spay & Neuter Clinic",
+     "https://cabarrusspayneuterclinic.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Concord Community Pet Food Bank",
+     "https://humanesocietyofconcord.org/rms-food-bank",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Hospital of Concord (VEHC)",
+     "https://www.vehc.com/",
+     "recorded"
+    ],
+    [
+     "Cabarrus Meals on Wheels Pet Food Assistance",
+     "https://cabarrusmow.org/pet-food-assistance/",
+     "no prices or services published"
+    ],
+    [
+     "Cabarrus Emergency Veterinary Clinic",
+     "https://cabarrusevc.com/financing",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Harrisburg",
+     "https://www.banfield.com/locations/veterinarians/nc/harrisburg/har/service-pricing",
+     "not low-cost"
     ]
    ]
   }
