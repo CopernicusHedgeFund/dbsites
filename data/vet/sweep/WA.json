@@ -3957,6 +3957,36 @@
     "https://www.wenatcheehumane.org/services2"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Four Paws Lifeline",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Lake Stevens",
+   "street": "",
+   "zip": "98258",
+   "phone": "",
+   "website": "http://fourpawslifeline.org/",
+   "service_area": "Snohomish County, Washington area",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Four Paws Lifeline is a small nonprofit that helps pet owners who cannot afford critical or emergency veterinary care. Its stated aim is that a pet's life should not depend on the owner's ability to pay, and that animals are not surrendered or euthanized for cost alone. The charity is funded entirely by individual donations and community giving programs, so it builds its funds slowly. Its site warns that its ability to accept applications is random, and says the best way to reach it is by email. It publishes no income limits or award amounts.",
+   "services": [
+    "financial assistance toward critical and emergency veterinary care",
+    "application process for pet owners who cannot afford treatment"
+   ],
+   "eligibility": "Pet owners who cannot afford critical or emergency veterinary care; no income limits published. The site says applications are accepted only at times when funds allow.",
+   "prices": [],
+   "booking": "Contact by email (address on the site) and use the How to Apply page; the site says it accepts applications only at times, depending on funds.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "http://fourpawslifeline.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5085,6 +5115,82 @@
      "Tacoma Animal Hospital",
      "https://www.tacomaanimalhospital.com/value-pet-clinic-tacoma",
      "not low-cost"
+    ]
+   ]
+  },
+  "Lake Forest Park": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Seattle Veterinary Outreach",
+     "https://www.seattlevetoutreach.org/",
+     "already have"
+    ],
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/zh-cn/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-pr",
+     "already have"
+    ],
+    [
+     "Homeward Pet Food Bank Program",
+     "https://www.homewardpet.org/food-bank-assistance/",
+     "already have"
+    ],
+    [
+     "City of Shoreline animal services",
+     "https://www.shorelinewa.gov/services/animal-services",
+     "page would not load"
+    ],
+    [
+     "Bella's Voice Pet Food Bank",
+     "https://www.idealist.org/",
+     "already have"
+    ],
+    [
+     "Seattle Humane",
+     "https://www.seattlehumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Mill Creek": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Four Paws Lifeline",
+     "http://fourpawslifeline.org/",
+     "recorded"
+    ],
+    [
+     "Paddywack pet food pantry",
+     "https://www.heraldnet.com/news/an-out-paw-ring-of-support-mill-creek-pantry-feeds-pets-day-or-night/",
+     "no prices or services published"
+    ],
+    [
+     "VEG ER for Pets Lynnwood",
+     "https://www.veg.com/locations/washington/lynnwood",
+     "no prices or services published"
+    ],
+    [
+     "Homeward Pet Public Spay & Neuter Clinic",
+     "https://www.homewardpet.org/",
+     "already have"
+    ],
+    [
+     "Feral Cat Spay/Neuter Project",
+     "https://www.homewardpet.org/wp-content/uploads/2026/05/Financial-Assistance-Programs-for-Veterinary-Care-2026.pdf",
+     "already have"
+    ],
+    [
+     "Purrfect Pals",
+     "https://purrfectpals.networkforgood.com/projects/74547-free-spay-neuter-voucher-program",
+     "no prices or services published"
     ]
    ]
   }
