@@ -2237,6 +2237,294 @@
     "https://thinkingoutsidethecage.org/vet-clinic/financial-aid/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Humane Society of Westmoreland County Low Cost Spay/Neuter and Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Greensburg",
+   "street": "139 Humane Society Rd",
+   "zip": "15601",
+   "phone": "(724) 837-3779",
+   "website": "https://westmorelandhumanesociety.com/",
+   "service_area": "Westmoreland County, including Murrysville; community pets and other rescue groups",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Humane Society of Westmoreland County runs a community veterinary program from its shelter in Hempfield Township near Greensburg. It sells low-cost spay and neuter surgery for owned dogs and cats and for other rescue groups, plus vaccines, microchips, cat FeLV/FIV testing and dog heartworm and tick-disease testing. Surgery days run through the week and spots are booked by phone. The society is a no-kill 501(c)(3) that says it takes no tax money. Its site says wellness exams and vaccination clinics restart on a seasonal basis and will be announced on its site and Facebook page.",
+   "services": [
+    "low-cost spay and neuter for dogs up to 60 lbs and cats",
+    "rabies and distemper vaccines for dogs and cats",
+    "bordetella and leptospirosis vaccines for dogs",
+    "FeLV/FIV testing for cats",
+    "4Dx testing for dogs",
+    "microchips",
+    "dewormer, flea treatment and nail trims",
+    "pre-surgical bloodwork"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-30 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-30 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "IDEXX 4Dx test (dog)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical bloodwork",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "AVID microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear tipping (cats)",
+     "price": "No charge",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (724) 837-3779 and leave your name, phone number and pet's name; calls are returned within 24 to 48 hours. Surgery is available through the week by appointment.",
+   "hours": "Mon-Sat 10:00 AM-4:00 PM; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit or debit card; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://westmorelandhumanesociety.com/about-us/",
+    "https://westmorelandhumanesociety.com/spay-neuter/",
+    "https://westmorelandhumanesociety.com/contact-us/",
+    "https://westmorelandhumanesociety.com/vet-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Cumberland Valley Animal Shelter Monthly Cat Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Chambersburg",
+   "street": "5051 Letterkenny Road West",
+   "zip": "17201",
+   "phone": "717-263-5791",
+   "website": "https://cvas-pets.org/",
+   "service_area": "Chambersburg and Franklin County; open to the public",
+   "run_by": "nonprofit animal shelter",
+   "about": "Cumberland Valley Animal Shelter holds a public spay and neuter clinic once a month, except December, for pet cats only. Spots are given by lottery after online registration opens on the first Monday of the month at 11:00 AM and closes when full. The package price covers surgery, a microchip, a rabies vaccine and FeLV/FIV testing. Owners pay and sign surgery paperwork at the shelter. Feral or trapped cats and dogs are not served.",
+   "services": [
+    "cat spay and neuter",
+    "microchip",
+    "rabies vaccine",
+    "FeLV/FIV test",
+    "optional distemper vaccine, ear cleaning and flea or all-in-one topical treatment"
+   ],
+   "eligibility": "Domesticated, handleable cats only; cats must be at least 13 weeks old and at least 3 lbs. No feral cats or cats arriving in live traps; no dogs. Bring medical records if services are already done.",
+   "prices": [
+    {
+     "item": "cat spay package (spay, microchip, rabies, FeLV/FIV test)",
+     "price": "$90.90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter package (neuter, microchip, rabies, FeLV/FIV test)",
+     "price": "$75.90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine add-on",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning add-on",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-month topical flea/tick treatment add-on",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-month all-in-one topical treatment add-on",
+     "price": "$12.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online (Google Form linked from the clinic page) on the first Monday of the month at 11:00 AM; lottery system, no walk-in sign-ups. Confirmation comes by email; pay and complete paperwork at the shelter before surgery.",
+   "hours": "Shelter: Mon, Tue, Thu, Fri 11:00 AM-5:00 PM; Sat 11:00 AM-3:00 PM; Wed and Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Cash or card only; no checks; no payment by phone.",
+   "species": "cats",
+   "src": [
+    "https://cvas-pets.org/our-services/spayandneuterclinic/",
+    "https://cvas-pets.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Vetco Vaccination Clinic at Petco Chambersburg",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Chambersburg",
+   "street": "1320 Lincoln Way E",
+   "zip": "17202",
+   "phone": "(717) 753-6248",
+   "website": "https://stores.petco.com/pa/chambersburg/vaccinations-chambersburg-pa-3803.html",
+   "service_area": "Chambersburg and Franklin County",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on Lincoln Way East in Chambersburg. The page is titled low-cost pet vaccinations and lists dog vaccine packages and single-vaccine prices. Clinic availability varies, so the page says to book an appointment to be sure a clinic is onsite. Only routine vaccines and preventive tests are given, and emergencies are referred elsewhere.",
+   "services": [
+    "dog and puppy vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test (in dog packages)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$269",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page (Book Now). Rabies license fees and state or local tax are extra.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 10:00 AM-7:00 PM; vaccine clinic availability varies, book ahead",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/pa/chambersburg/vaccinations-chambersburg-pa-3803.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Animal Protectors of Allegheny Valley Pet Food and Supplies Pickup",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "New Kensington",
+   "street": "730 Church St",
+   "zip": "15068",
+   "phone": "724-339-7388",
+   "website": "https://www.animalprotectors.net/",
+   "service_area": "Allegheny-Kiski Valley, including New Kensington in Westmoreland County",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "Animal Protectors of Allegheny Valley, a nonprofit no-kill shelter in New Kensington, lets people in need pick up pet food and supplies. Its FAQ says pickup is daily from 12:00 PM to 6:00 PM and that stock depends on donations and cannot be guaranteed. The shelter says it does not offer vaccine or spay/neuter services to community pets outside specific clinics announced on its events page and social media.",
+   "services": [
+    "pet food pickup for individuals in need",
+    "pet supplies pickup for individuals in need"
+   ],
+   "eligibility": "The FAQ says individuals in need; no income limit or proof is stated.",
+   "prices": [],
+   "booking": "Walk in during pickup hours; call 724-339-7388 with questions. Shelter visits and services are otherwise by appointment.",
+   "hours": "Shelter: Tue-Fri 11:00 AM-6:00 PM; Sat-Sun 12:00 PM-5:00 PM; Mon closed. Supplies pickup per FAQ: 12:00 PM-6:00 PM daily",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalprotectors.net/faq.html",
+    "https://www.animalprotectors.net/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2303,6 +2591,87 @@
      "Leighow Veterinary Hospital",
      "https://www.leighowvet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Murrysville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Westmoreland County",
+     "https://westmorelandhumanesociety.com/",
+     "recorded"
+    ],
+    [
+     "Animal Protectors of Allegheny Valley",
+     "https://www.animalprotectors.net/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Monroeville",
+     "https://bluepearlvet.com/hospital/monroeville-pa/",
+     "not low-cost"
+    ],
+    [
+     "Pet Vets USA Murrysville",
+     "https://www.petvetsusa.com/murrysville/spaying-and-neutering-murrysville-pa/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Friends Animal Wellness Center",
+     "https://www.thinkingoutsidethecage.org/",
+     "already have"
+    ],
+    [
+     "Humane Animal Rescue of Pittsburgh Veterinary Centers",
+     "https://humaneanimalrescue.org/veterinary-care/",
+     "already have"
+    ],
+    [
+     "MedVet Pittsburgh Emergency and Specialty Hospital",
+     "https://www.medvet.com/location/pittsburgh/",
+     "already have"
+    ]
+   ]
+  },
+  "Chambersburg": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Cumberland Valley Animal Shelter",
+     "https://cvas-pets.org/",
+     "recorded"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Chambersburg",
+     "https://stores.petco.com/pa/chambersburg/vaccinations-chambersburg-pa-3803.html",
+     "recorded"
+    ],
+    [
+     "CareVet of Lincoln Way",
+     "https://www.carevet.com/lincolnway/",
+     "not low-cost"
+    ],
+    [
+     "PetVet at Tractor Supply Chambersburg",
+     "https://locations.petvet.vippetcare.com/pa/chambersburg/1733-lincoln-way-east/1947/",
+     "page would not load"
+    ],
+    [
+     "Vetco Clinics Chambersburg page",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/chambersburg-pennsylvania-vaccination-c",
+     "page would not load"
+    ],
+    [
+     "Franklin County Save a Vet Save a Pet program",
+     "https://franklincountypa.gov/",
+     "not low-cost"
     ]
    ]
   }
