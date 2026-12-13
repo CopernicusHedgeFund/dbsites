@@ -5735,6 +5735,186 @@
    "phone": "",
    "payment": "",
    "eligibility": ""
+  },
+  {
+   "name": "VCA West Coast Specialty and Emergency Animal Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fountain Valley",
+   "street": "18300 Euclid Street",
+   "zip": "92708",
+   "phone": "714-241-9001",
+   "website": "https://vcahospitals.com/west-coast/hospital",
+   "service_area": "Orange County",
+   "run_by": "private specialty and emergency hospital",
+   "about": "VCA West Coast Specialty and Emergency Animal Hospital is a full price referral and emergency hospital on Euclid Street in Fountain Valley. Its hours page lists it as open 24 hours every day of the week, and the hospital says its doors are open 24 hours a day, 7 days a week, 365 days a year for emergencies. Its specialists are also available to primary care veterinarians. It is listed so owners know where overnight emergency care is in the area; it is not a low-cost clinic.",
+   "services": [
+    "24-hour emergency care",
+    "emergency and critical care",
+    "emergency surgery",
+    "specialty care"
+   ],
+   "hours": "Open 24 hours, Monday to Sunday",
+   "open_24h_confirmed": true,
+   "species": "dogs and cats",
+   "booking": "Walk in or call any time.",
+   "src": [
+    "https://vcahospitals.com/west-coast/hospital"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "payment": "",
+   "eligibility": "",
+   "prices": []
+  },
+  {
+   "name": "Veterinary Emergency Group Costa Mesa",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Costa Mesa",
+   "street": "2800 Harbor Boulevard",
+   "zip": "92626",
+   "phone": "(949) 776-0825",
+   "website": "https://www.veg.com/lp/costa-mesa-ca",
+   "service_area": "Orange County, including Fountain Valley and Huntington Beach",
+   "run_by": "private emergency hospital",
+   "about": "Veterinary Emergency Group's Costa Mesa hospital is an emergency room and urgent care clinic for pets on Harbor Boulevard. Its own page says it is open 24 hours, 7 days a week, with no appointments taken and walk-ins welcome at any time. It treats all kinds of pets, including exotics, and handles everything from injuries and vomiting to complex surgeries. It is a full price emergency hospital, listed so owners know where overnight emergency care is in the area.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "species": "dogs, cats and exotic pets",
+   "booking": "Walk in or call any time; no appointments.",
+   "src": [
+    "https://www.veg.com/lp/costa-mesa-ca"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "payment": "",
+   "eligibility": "",
+   "prices": []
+  },
+  {
+   "name": "Animal Assistance League of Orange County Helpline",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Midway City",
+   "street": "15102 Jackson Street",
+   "zip": "92655",
+   "phone": "714-893-4393",
+   "website": "https://www.aaloc.org/helpline/",
+   "service_area": "Orange County residents only",
+   "run_by": "nonprofit no-kill shelter and rescue",
+   "about": "The Animal Assistance League of Orange County runs a helpline with three kinds of help for Orange County owners. Pet Aid gives small financial pledges, when funds exist, to low income, elderly and disabled owners facing emergency or routine vet bills. Pet Food Aid gives pet food to residents in financial hardship. Spay and neuter aid offers a limited number of vouchers each month for use at contracted vet offices, and a limited number of free vouchers for feral cats. Proof of Orange County residency is required, and proof of income or need is asked for.",
+   "services": [
+    "vet bill pledges for low-income, elderly and disabled owners",
+    "pet food aid",
+    "spay/neuter vouchers",
+    "free feral cat spay/neuter vouchers",
+    "referrals to low-cost clinics"
+   ],
+   "eligibility": "Orange County residents only, with proof of residency; Pet Aid is for low-income, elderly and disabled owners and asks for proof of income and photo ID.",
+   "booking": "Fill in the application on the Pet Aid, Pet Food Aid or Spay-Neuter Aid page, or call the helpline at 714-893-4393 or email aaloc@aaloc.org; office visits by appointment only.",
+   "hours": "Sun-Sat by appointment only",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.aaloc.org/helpline/pet-aid/",
+    "https://www.aaloc.org/helpline/pet-food-aid/",
+    "https://www.aaloc.org/helpline/spay-neuter-aid/",
+    "https://www.aaloc.org/helpline/low-cost-clinics/"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "prices": []
+  },
+  {
+   "name": "OC Animal Care Free Microchip Clinic and Family Fur-st Pet Food Pantry",
+   "kinds": [
+    "microchip",
+    "pet_food",
+    "free_vet"
+   ],
+   "city": "",
+   "website": "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
+   "service_area": "OC Animal Care contract cities, including Fountain Valley, Huntington Beach and Anaheim, plus unincorporated Orange County",
+   "run_by": "county animal care agency",
+   "about": "OC Animal Care runs a monthly Family Fur-st drive-thru pet food pantry for families in need on the second Saturday of each month from 8 a.m. to 10 a.m. It also holds an annual free microchip clinic, sponsored by Noble Friends Foundation, for the first 100 dogs and cats, limited to 2 pets per household. Residents of its contract cities or the unincorporated county need proof of residency. The agency's site also lists monthly low-cost vaccine clinics with H.E.A.R.T. and Vet Care Pet Clinic.",
+   "services": [
+    "monthly drive-thru pet food pantry",
+    "free annual microchip clinic",
+    "hosts low-cost vaccine clinics with partners"
+   ],
+   "eligibility": "Microchip clinic: residents of an OC Animal Care contract city (including Fountain Valley) or unincorporated Orange County with photo ID and proof of residency; pets 8+ weeks old; 2 pets per household; first 100 pets.",
+   "prices": [
+    {
+     "item": "microchip at annual clinic (first 100 pets)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: drive-thru second Saturday monthly 8-10am. Microchip clinic: date announced on the OC Animal Care site.",
+   "hours": "Pantry second Saturday monthly 8am-10am",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
+    "https://animalcare.oc.gov/education-resources/microchip-clinic",
+    "https://animalcare.oc.gov/education-resources/spayneuter-vaccination-clinics"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "payment": ""
+  },
+  {
+   "name": "City of Hollister Animal Care and Services Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Hollister",
+   "street": "1331 South Street",
+   "zip": "95023",
+   "phone": "(831) 636-4320",
+   "website": "https://files.hollister.ca.gov/government/departments/police/animalservicesfaq.php",
+   "service_area": "City of Hollister and San Benito County",
+   "run_by": "city police department animal care bureau",
+   "about": "The Hollister Animal Shelter, run by the city police department's Animal Care and Services Bureau, microchips dogs and cats for a fee of $15 and registers the chip under AKC Reunite. The shelter does not offer medical services to the public, and its FAQ page instead lists local veterinarians and a mobile vaccination service that holds low-cost clinics on the 1st, 2nd and 4th Saturdays at a pet store on McCray Street. The lobby is open Monday to Friday afternoons.",
+   "services": [
+    "pet microchip implant and registration",
+    "referral list for low-cost vaccination clinics"
+   ],
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit the shelter during lobby hours or call (831) 636-4320.",
+   "hours": "Mon-Fri 12:00pm-5:00pm; closed Sat and Sun",
+   "species": "dogs and cats",
+   "src": [
+    "https://files.hollister.ca.gov/government/departments/police/animalservicesfaq.php",
+    "https://files.hollister.ca.gov/government/departments/police/animal_care_and_services.php"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "eligibility": ""
   }
  ],
  "cities2": {
@@ -7394,6 +7574,44 @@
      "VetCo Clinics",
      "https://www.vetcoclinics.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Fountain Valley": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA West Coast Specialty and Emergency Animal Hospital",
+     "https://vcahospitals.com/west-coast/hospital",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Costa Mesa",
+     "https://www.veg.com/lp/costa-mesa-ca",
+     "recorded"
+    ],
+    [
+     "OC Animal Care",
+     "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
+     "recorded"
+    ],
+    [
+     "Animal Assistance League of Orange County",
+     "https://www.aaloc.org/",
+     "recorded"
+    ],
+    [
+     "City of Santa Ana spay and neuter program",
+     "https://www.santa-ana.org/spay-neuter-program",
+     "already have"
+    ],
+    [
+     "Lange Foundation",
+     "https://langefoundation.org/",
+     "no prices or services published"
     ]
    ]
   }
