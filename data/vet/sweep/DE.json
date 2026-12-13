@@ -409,116 +409,35 @@
    "state": "DE",
    "name": "Brandywine Valley SPCA New Castle Animal Health Center",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
     "dental",
     "euthanasia",
-    "pet_food"
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "New Castle",
    "street": "290 Churchmans Rd",
    "zip": "19720",
    "phone": "(302) 516-1000",
    "website": "https://bvspca.org/",
-   "service_area": "New Castle County and northern Delaware, including Middletown and Hockessin; open to the public",
+   "service_area": "New Castle County and northern Delaware; open to the public",
    "run_by": "nonprofit SPCA (Brandywine Valley SPCA)",
    "about": "The Brandywine Valley SPCA runs an Animal Health Center in New Castle that works as a full-service veterinary clinic priced below private practices. It offers wellness exams, vaccine packages, sick visits, spay and neuter, other surgeries, microchips, dental work during surgery and low-cost end-of-life care for dogs and cats. A monthly walk-in Express Pet Health clinic discounts vaccine bundles. The shelter also runs a free pet food pantry, and it joins the state's free State Spay Days in February for qualifying Delaware residents.",
    "services": [
-    "wellness exams and vaccine packages for dogs and cats",
-    "sick visits",
-    "spay and neuter for dogs and cats",
-    "other surgeries",
-    "walk-in Express Pet Health clinic",
-    "microchips",
-    "dental cleaning during spay/neuter surgery",
-    "euthanasia and cremation options",
-    "community cat trap-neuter-vaccinate-return surgery",
-    "free pet food pantry"
+    "community cat trap-neuter-vaccinate-return surgery with rabies and FVRCP vaccines and ear tip",
+    "humane live trap rentals",
+    "working cat adoption program",
+    "free pet food pantry",
+    "Animeals pet food for Delaware Meals on Wheels clients"
    ],
-   "eligibility": "Spay/neuter in February State Spay Days is free for qualifying Delaware residents aged 18 or older who take part in specific assistance programs, with advance registration required. The pet food pantry is for people struggling to feed their pet or a community cat colony.",
-   "prices": [
-    {
-     "item": "physical exam",
-     "price": "$55",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "puppy package (exam, DA2PPv, dewormer)",
-     "price": "$82",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "canine basic package",
-     "price": "$107",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "canine adult package",
-     "price": "$167",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "kitten package",
-     "price": "$82",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "feline basic package",
-     "price": "$107",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "1 year rabies vaccine",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$70",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay",
-     "price": "$80",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter under 40 lbs",
-     "price": "$160",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay under 40 lbs",
-     "price": "$180",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dental during spay/neuter surgery",
-     "price": "$200",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express Pet Health puppy package",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express Pet Health feline package",
-     "price": "$45",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip (Express Pet Health)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Request an appointment online or call; Express Pet Health walk-in clinic at New Castle is every 4th Friday 5-8pm, no appointment needed; State Spay Days require advance online registration; community cat surgery needs no appointment for one or two cats at New Castle, drop-off 8:00-8:30am.",
-   "hours": "Pet food pantry Tue-Fri noon-7:00pm, Sat-Sun 11:00am-5:00pm",
+   "eligibility": "Community cat surgery: cats must arrive in humane live-release traps; people with one or two cats and community cat groups need no appointment at New Castle.",
+   "prices": [],
+   "booking": "Community cat surgery at New Castle: call (302) 516-1004; no appointment needed for one or two trapped cats. Drop off 8:00 a.m. to 8:30 a.m. in Delaware, pick up 4:00 p.m. to 5:00 p.m., usually same day.",
+   "hours": "Pet food pantry Tue-Fri noon-7pm; Sat-Sun 11am-5pm",
    "open_24h_confirmed": false,
-   "payment": "Spay/neuter payment by credit card only (no cash or checks).",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://bvspca.org/for-your-pet/wellness-clinic",
@@ -528,7 +447,43 @@
     "https://bvspca.org/for-your-pet/community-cats",
     "https://bvspca.org/need-help/pet-food-assistance",
     "https://bvspca.org/delaware-state-spay-days",
-    "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/"
+    "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
+    "https://bvspca.org/hospital/community-cats/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DE",
+   "name": "Humane Animal Partners Pet Retention Support (Reggie's Fund, Mooshie's Fund, Pets for the Elderly)",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Wilmington",
+   "street": "701 A Street",
+   "zip": "19801",
+   "phone": "(302) 571-0111",
+   "website": "https://www.humaneanimalpartners.org/services/pet-retention-and-support/",
+   "service_area": "Delaware; programs run through the Wilmington, Stanton/Christiana (Newark) and Rehoboth Beach centers",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Animal Partners runs a pet retention program meant to keep animals with their families when money is tight. Donor-backed funds offset veterinary costs for owners in need, including Reggie's Fund, a cat-only Mooshie's Fund for public and free-roaming cats, and a partnership with Pets for the Elderly that helps owners aged 60 and over pay for a dog's or cat's care. A donation-based pet food pantry hands out free dog and cat food during regular business hours at the Wilmington, Stanton/Christiana and Rehoboth centers.",
+   "services": [
+    "veterinary bill assistance through Reggie's Fund",
+    "cat-only veterinary help through Mooshie's Fund",
+    "Pets for the Elderly veterinary cost support for owners 60 and over",
+    "free dog and cat food pantry",
+    "occasional drive-through pet food pantry events"
+   ],
+   "eligibility": "Pets for the Elderly: owners aged 60 or over who cannot afford a veterinary service for their dog or cat. Mooshie's Fund: cats only. Reggie's Fund: pet owners in need. Pantry food is donation-based, so type and amount are not guaranteed.",
+   "prices": [],
+   "booking": "Fund and Pets for the Elderly requests: contact the organization's Director of Animal Welfare (details on the program page). Pantry: visit the Wilmington (701 A Street), Stanton/Christiana (455 Stanton Christiana Road, Newark, (302) 998-2281) or Rehoboth Beach center during regular business hours; questions by email to info@hapde.org.",
+   "hours": "Pantry: regular business hours at each center",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humaneanimalpartners.org/services/pet-retention-and-support/",
+    "https://delawarehumane.org/"
    ],
    "checked": "December 2026"
   }
@@ -582,6 +537,87 @@
      "Delaware Office of Animal Welfare find-a-vet list",
      "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
      "already have"
+    ]
+   ]
+  },
+  "Wilmington": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Animal Partners",
+     "https://www.humaneanimalpartners.org/",
+     "updated"
+    ],
+    [
+     "Brandywine Valley SPCA New Castle",
+     "https://bvspca.org/",
+     "updated"
+    ],
+    [
+     "Delaware Office of Animal Welfare find a vet and spay neuter programs",
+     "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
+     "already have"
+    ],
+    [
+     "Faithful Friends Animal Society",
+     "https://faithfulfriends.us/veterinary-care/",
+     "already have"
+    ],
+    [
+     "PetVet365 North Wilmington",
+     "https://www.petvet365.com/north-wilmington",
+     "not low-cost"
+    ],
+    [
+     "CareVet of Newport Pike",
+     "https://www.carevet.com/newportpike/",
+     "not low-cost"
+    ],
+    [
+     "Rescue Allies Wilmington Animal Food Pantry",
+     "https://rescueallies.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Newark": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Christiana",
+     "https://bluepearlvet.com/hospital/christiana-de/",
+     "already have"
+    ],
+    [
+     "First State Urgent Vet",
+     "https://www.firststateurgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "VCA Newark Animal Hospital",
+     "https://vcahospitals.com/newark/hospital",
+     "not low-cost"
+    ],
+    [
+     "VCA Kirkwood Animal Hospital",
+     "https://vcahospitals.com/kirkwood/hospital",
+     "not low-cost"
+    ],
+    [
+     "Humane Animal Partners Stanton/Christiana",
+     "https://www.humaneanimalpartners.org/",
+     "already have"
+    ],
+    [
+     "Petco Vetco clinics",
+     "https://vetcoclinics.com/",
+     "page would not load"
     ]
    ]
   }
