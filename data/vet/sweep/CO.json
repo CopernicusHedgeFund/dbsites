@@ -1492,6 +1492,241 @@
     "https://colovma.org/care-grants/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Seven Hills Veterinary Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Aurora",
+   "street": "18325 E Girard Ave",
+   "zip": "80013",
+   "phone": "(303) 699-1600",
+   "website": "https://www.7hillsvet.com/",
+   "service_area": "Aurora and the Denver metro area",
+   "run_by": "private veterinary hospital",
+   "about": "Seven Hills is a full-service, AAHA-accredited animal hospital in Aurora that has operated since 1985. Its own site says it provides emergency veterinary care 24 hours a day, 7 days a week, staffed around the clock by veterinarians and technicians, and calls itself the only 24-hour emergency hospital in Aurora. Emergency work includes trauma, breathing problems, poisoning, seizures and urinary blockages, backed by an in-house lab, digital radiology, ultrasound and an intensive care unit. Regular wellness appointments run on a weekday schedule.",
+   "services": [
+    "24-hour emergency and urgent care",
+    "intensive care unit",
+    "emergency surgery",
+    "in-house laboratory, digital radiology and ultrasound",
+    "wellness exams and vaccinations"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: call or come in. Regular visits: request an appointment online or by phone.",
+   "hours": "General hours Mon-Fri 8:00 AM-6:00 PM, Sat 8:00 AM-2:00 PM, Sun emergencies only; emergency care 24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "Payment due at time of service. Accepts cash, checks, debit and major credit cards; financing through providers that may include CareCredit, Scratchpay and All Pet Card.",
+   "species": "dogs and cats",
+   "src": [
+    "https://7hillsvet.com/emergency-vet-care-aurora-co/",
+    "https://7hillsvet.com/payment-options/",
+    "https://www.7hillsvet.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Emergency & Specialty Center - Parker",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Parker",
+   "street": "17701 Cottonwood Dr",
+   "zip": "80134",
+   "phone": "(720) 842-5050",
+   "website": "https://aescparker.com/",
+   "service_area": "Parker, Castle Rock, Centennial and surrounding areas",
+   "run_by": "private emergency and specialty hospital",
+   "about": "Animal Emergency & Specialty Center in Parker is a 24-hour emergency and specialty animal hospital serving Parker, Castle Rock, Centennial and nearby communities. Its hours listing shows it open 24 hours every day of the week. No appointment is needed for emergency care, although calling ahead helps the team prepare. Besides emergency and critical care it offers specialty services such as surgery, internal medicine, cardiology, neurology, oncology and diagnostic imaging. It publishes a financial page describing payment methods and financing.",
+   "services": [
+    "24/7 emergency and critical care",
+    "surgery",
+    "internal medicine",
+    "cardiology",
+    "neurology",
+    "oncology",
+    "diagnostic imaging"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: walk in anytime, no appointment needed; calling ahead is optional. Specialty visits by consultation booking.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "Accepts cash, Visa, MasterCard, Discover, American Express, CareCredit, Scratchpay and many forms of pet insurance. Does not accept checks.",
+   "species": "cats and dogs",
+   "src": [
+    "https://aescparker.com/",
+    "https://www.aescparker.com/services/emergency",
+    "https://www.aescparker.com/pet-owners"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "The Feline Fix",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Commerce City",
+   "street": "6075 Parkway Drive, Unit 185",
+   "zip": "80022",
+   "phone": "(303) 202-3516",
+   "website": "https://www.thefelinefix.org/",
+   "service_area": "Denver metro area, including Aurora; serves pet cats and free-roaming community cats",
+   "run_by": "nonprofit cat welfare organization",
+   "about": "The Feline Fix is a Commerce City nonprofit that has worked for more than two decades on cat welfare. Its affordable spay and neuter clinic handles pet cats and free-roaming community cats by appointment, with drop-off in the morning and pickup the same afternoon. It also rents traps for trap-neuter-return and runs a foster-based kitten adoption program. The clinic is not a shelter, does not provide emergency care or dental cleanings, and does not serve purebred cats.",
+   "services": [
+    "spay and neuter for pet cats",
+    "spay and neuter for feral and community cats",
+    "vaccines",
+    "FIV/FeLV testing",
+    "microchips",
+    "TNR trap rental"
+   ],
+   "eligibility": "Cats only. Purebred cats and cats from non-registered breeders are not accepted for surgery; the clinic may decline any patient.",
+   "prices": [
+    {
+     "item": "pet cat spay or neuter",
+     "price": "$85",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "pet cat vaccine, each",
+     "price": "$20",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "pet cat FIV/FeLV test",
+     "price": "$35",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "pet cat microchip",
+     "price": "$35",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter (includes vaccines)",
+     "price": "$55",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "feral cat FIV/FeLV test",
+     "price": "$35",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "feral cat microchip",
+     "price": "$35",
+     "as_shown": "fees effective March 1, 2025, page read December 2026"
+    },
+    {
+     "item": "late pickup fee after 3:30pm",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery by appointment only, scheduled online; a deposit is required when scheduling. Drop-off 7:30am-8am, pickup by 3:30pm. Phone is not answered on surgery days (Thursday and Saturday); email info@thefelinefix.org.",
+   "hours": "Spay and neuter clinic Thu and Sat 7:30 AM-4:00 PM; tech clinic Wed and Fri 9:00 AM-4:00 PM; office Wed-Sat 9:00 AM-4:00 PM; closed Sun-Tue; closed Dec 23-Jan 1",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.thefelinefix.org/",
+    "https://www.thefelinefix.org/spay-and-neuter",
+    "https://www.thefelinefix.org/faqs"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Aurora": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 0,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Aurora Animal Services",
+     "https://www.auroragov.org/AnimalServices",
+     "no prices or services published"
+    ],
+    [
+     "CityVet Aurora",
+     "https://www.cityvet.com/aurora/",
+     "not low-cost"
+    ],
+    [
+     "Seven Hills Veterinary Hospital",
+     "https://www.7hillsvet.com/",
+     "recorded"
+    ],
+    [
+     "Pet Care Coalition",
+     "https://www.petcareco.org/",
+     "page would not load"
+    ],
+    [
+     "Barker Road Spay and Neuter",
+     "https://www.barkerroadspayneuter.com/",
+     "page would not load"
+    ],
+    [
+     "Humane Colorado Community Vaccine Clinics",
+     "https://humanecolorado.org/services/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "The Feline Fix",
+     "https://www.thefelinefix.org/",
+     "recorded"
+    ]
+   ]
+  },
+  "Parker": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 0,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Emergency & Specialty Center - Parker",
+     "https://aescparker.com/",
+     "recorded"
+    ],
+    [
+     "UrgentVet Parker",
+     "https://urgentvet.com/location/parker",
+     "not low-cost"
+    ],
+    [
+     "VCA Animal Clinic of Parker",
+     "https://vcahospitals.com/animal-clinic-parker/hospital",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Parker",
+     "https://www.banfield.com/veterinarians/co/parker/pkr",
+     "not low-cost"
+    ],
+    [
+     "VCA Douglas County Animal Hospital",
+     "https://vcahospitals.com/douglas-county/hospital",
+     "not low-cost"
+    ],
+    [
+     "Humane Colorado Buddy Center",
+     "https://humanecolorado.org/location/buddy-center/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
