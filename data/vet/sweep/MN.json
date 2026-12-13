@@ -711,6 +711,44 @@
     "https://www.valuecarevet.com"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "VeTouch (University of Minnesota veterinary student clinic)",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Minneapolis",
+   "street": "2501 Minnehaha Ave",
+   "zip": "55404",
+   "phone": "(612) 440-6147",
+   "website": "https://vetouch.umn.edu/",
+   "service_area": "Twin Cities residents with low or no income or experiencing houselessness",
+   "run_by": "University of Minnesota veterinary student club, supervised by veterinarians and technicians",
+   "about": "VeTouch is a volunteer, student-run nonprofit club at the University of Minnesota that holds a monthly pet wellness clinic on the first Sunday of the month. Veterinary students examine pets under the supervision of veterinarians and technicians, and the clinic provides physical exams, rabies and distemper vaccines and flea, tick and heartworm preventatives at no cost. It serves pets of Twin Cities residents with low or no income or who are experiencing houselessness. It does not offer spays or neuters and cannot see sick pets or serious conditions. Appointments are required and book about a month ahead through an email request form.",
+   "services": [
+    "free physical exams",
+    "free rabies and distemper vaccines",
+    "free flea, tick and heartworm preventatives"
+   ],
+   "eligibility": "Pets of Twin Cities residents with low or no income or experiencing houselessness. Maximum two pets per owner per clinic; pets older than one year must be spayed or neutered after their first visit to be seen again; no breeding animals or litters.",
+   "prices": [
+    {
+     "item": "exams, rabies and distemper vaccines, preventatives",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only: email the clinic to receive the sign-up form; requests open the morning after each monthly clinic and the clinic books about one month out. Phone (612) 440-6147.",
+   "hours": "First Sunday of each month (varies on holidays)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetouch.umn.edu/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -787,6 +825,49 @@
      "Animal Humane Society Veterinary Assistance",
      "https://www.animalhumanesociety.org/veterinary-assistance",
      "already have"
+    ]
+   ]
+  },
+  "Bloomington": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/",
+     "recorded"
+    ],
+    [
+     "University of Minnesota VetOUCH other services list",
+     "https://vetouch.umn.edu/other-services",
+     "no prices or services published"
+    ],
+    [
+     "City of Bloomington Animal Shelter",
+     "https://www.bloomingtonmn.gov/node/5898",
+     "no prices or services published"
+    ],
+    [
+     "Tri-County Humane Society resources for pets list",
+     "https://tricountyhumanesociety.org/for-pets-resources/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Humane Society Vaccine Clinics",
+     "https://www.animalhumanesociety.org/health/vaccine-clinics",
+     "already have"
+    ],
+    [
+     "City of Minneapolis Vaccines and Microchips",
+     "https://minneapolismn.gov/resident-services/animals-pets/vaccines-microchips",
+     "no prices or services published"
+    ],
+    [
+     "Access Veterinary Care",
+     "https://www.myaccessvetcare.com",
+     "page would not load"
     ]
    ]
   }
