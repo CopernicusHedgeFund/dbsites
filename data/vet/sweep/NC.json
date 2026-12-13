@@ -3836,6 +3836,136 @@
     "https://mercyrescue.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Moore County Sheriff's Office Animal Services Rabies Vaccinations",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Carthage",
+   "street": "5235 U.S.-15 501 Highway",
+   "zip": "28327",
+   "phone": "(910) 947-2858",
+   "website": "https://moorecountync.gov/466/Rabies",
+   "service_area": "Moore County, NC, including Southern Pines, Pinehurst and Aberdeen",
+   "run_by": "county sheriff's office animal services",
+   "about": "The Moore County Sheriff's Office Animal Services counter in Carthage gives one-year rabies shots for $10. Shots are given on weekdays and Saturday during posted hours. Animal Services also loans traps, scans for microchips and will send an officer for a home visit if you call. State and county law require dogs and cats to be vaccinated against rabies by four months of age. The county's separate spay/neuter assistance program is recorded on its own entry.",
+   "services": [
+    "one-year rabies vaccination",
+    "home visit by an animal control officer on request",
+    "microchip scanning",
+    "trap loans"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "one-year rabies vaccination",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during posted hours or call (910) 947-2858 to request a home visit.",
+   "hours": "Mon-Fri 10am-4pm; Sat 10am-2pm (the Rabies page misprints Saturday as 10 pm to 2 pm; the Animal Services page says 10 am to 2 pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://moorecountync.gov/466/Rabies",
+    "https://moorecountync.gov/194/Animal-Services",
+    "https://moorecountync.gov/467/SpayNeuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Sheets Pet Clinic Low-Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Greensboro",
+   "street": "809 Chimney Rock Ct",
+   "zip": "27409",
+   "phone": "(336) 852-8488",
+   "website": "http://www.sheetspetclinic.com/",
+   "service_area": "Greensboro and the Triad; open to the public",
+   "run_by": "private full-service veterinary clinic",
+   "about": "Sheets Pet Clinic in Greensboro is a full-service vet that also runs a low-cost spay/neuter clinic open to the public, plus feral cat surgery in traps. Surgery is by appointment, weekdays, with check-in between 7:30am and 8:30am and pick-up between 3pm and 5pm. Surgery prices include pain medication and one laser therapy session, and it posts a public rate and a lower 'at surgery' rate for vaccines, tests and microchips. A rabies shot is included in the feral cat fee. If a pet has no rabies certificate at check-in, a one-year rabies shot is added for $15. It also offers reduced rates for registered animal nonprofits and keeps a feral cat fund and cat adoption program.",
+   "services": [
+    "low-cost dog and cat spay/neuter",
+    "feral cat spay/neuter with rabies vaccine",
+    "rabbit spay/neuter",
+    "vaccines and heartworm tests at a lower rate when done with surgery",
+    "microchips",
+    "rescue rates for registered nonprofits"
+   ],
+   "eligibility": "Open to the public. Feral cats must arrive in a humane trap.",
+   "prices": [
+    {
+     "item": "spay, female cat",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter, male cat",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay, female dog under 25 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter, male dog under 25 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay, female dog 26-60 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter, male dog 26-60 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay with standard rabies vaccine",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat neuter with standard rabies vaccine",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year (public rate / at surgery)",
+     "price": "$26.50 / $14",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (public rate / at surgery)",
+     "price": "$40 / $34",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery by appointment only, Monday-Friday; call (336) 852-8488 for current pricing and to book. Check in 7:30-8:30am.",
+   "hours": "Surgery check-in 7:30am-8:30am; pick-up 3pm-5pm (Mon-Fri)",
+   "open_24h_confirmed": false,
+   "payment": "Payment options page on the site.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "http://www.sheetspetclinic.com/",
+    "http://www.sheetspetclinic.com/low-cost-spay-neuter/price-list.html",
+    "http://www.sheetspetclinic.com/low-cost-spay-neuter/admission-and-discharge.html",
+    "http://www.sheetspetclinic.com/about-us/directions.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4953,6 +5083,92 @@
     [
      "Veterinary Emergency Group Charlotte",
      "https://www.veg.com/locations/north-carolina/charlotte",
+     "page would not load"
+    ]
+   ]
+  },
+  "Southern Pines": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Moore County Sheriff's Office Animal Services",
+     "https://moorecountync.gov/194/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Moore County Sheriff's Office Animal Services Local Spay Neuter Assistance Progr",
+     "https://moorecountync.gov/467/SpayNeuter",
+     "already have"
+    ],
+    [
+     "Spay Neuter Veterinary Clinic of the Sandhills",
+     "https://spayurpet.org",
+     "already have"
+    ],
+    [
+     "Companion Animal Clinic Foundation",
+     "https://harp-salmon-srz3.squarespace.com/",
+     "already have"
+    ],
+    [
+     "Urgent Vets For Pets",
+     "https://sandhillssentinel.com/emergency-clinic-for-pets-opens-in-southern-pines-2/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Southern Pines",
+     "https://www.banfield.com/locations/veterinarians/nc/southern-pines/abg",
+     "not low-cost"
+    ],
+    [
+     "VCA Whispering Pines Animal Hospital",
+     "https://vcahospitals.com/whispering-pines/hospital",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Summerfield": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sheets Pet Clinic",
+     "http://www.sheetspetclinic.com/",
+     "recorded"
+    ],
+    [
+     "Guilford County Animal Services",
+     "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/owner-surrenders",
+     "already have"
+    ],
+    [
+     "Humane Society of the Piedmont",
+     "https://www.hspiedmont.org/",
+     "already have"
+    ],
+    [
+     "Carolina Veterinary Specialists Greensboro Emergency Hospital",
+     "https://www.greensboro.carolinavet.com/site/emergency-care",
+     "already have"
+    ],
+    [
+     "The Haley Graves Foundation",
+     "https://thehaleygravesfoundation.com/",
+     "no prices or services published"
+    ],
+    [
+     "The Sergei Foundation",
+     "https://sergeifoundation.org/",
+     "closed"
+    ],
+    [
+     "Piedmont Community Wellness Clinic",
+     "https://pcspayneuter.com/",
      "page would not load"
     ]
    ]
