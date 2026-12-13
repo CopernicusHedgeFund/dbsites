@@ -1696,6 +1696,41 @@
     "https://www.veshmass.com/services/urgent-care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "South Shore Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Weymouth",
+   "street": "",
+   "zip": "02189",
+   "phone": "781-277-4981",
+   "website": "https://sspetfoodpantry.wixsite.com/sspfp",
+   "service_area": "South Shore of Massachusetts: Weymouth, Quincy, Pembroke, South Boston; the Saturday Weymouth distribution is for Weymouth residents",
+   "run_by": "all-volunteer 501(c)(3) nonprofit, founded October 2016 as the Weymouth Pet Food Pantry",
+   "about": "All-volunteer nonprofit that supplies donated dry and canned cat and dog food through partner food pantries on the South Shore, so families can keep their pets in hard times. It also gives low-cost veterinary referrals and pet-care information. It distributes itself every Saturday at the Weymouth Food Pantry pop-up and supplies pet food to pantries in Quincy, Pembroke and South Boston.",
+   "services": [
+    "free supplemental dog and cat food at partner pantries",
+    "Saturday pet food distribution in Weymouth",
+    "low-cost veterinary referrals",
+    "pet owner resource list"
+   ],
+   "eligibility": "Saturday Weymouth distribution: must be a Weymouth resident, no income qualification, first come first served. Partner pantries set their own schedules and qualifications.",
+   "prices": [],
+   "booking": "Walk up on Saturdays 10 am - 11 am at Old South Union Church, 25 Columbian St, Weymouth; other pantries listed on the site calendar; email southshorepetfoodpantry@gmail.com or call 781-277-4981.",
+   "hours": "Weymouth pop-up pantry: every Saturday 10 am - 11 am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sspetfoodpantry.wixsite.com/sspfp",
+    "https://sspetfoodpantry.wixsite.com/sspfp/about-us",
+    "https://sspetfoodpantry.wixsite.com/sspfp/pantry-locations",
+    "https://sspetfoodpantry.wixsite.com/sspfp/calendar"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2537,6 +2572,97 @@
     [
      "MSPCA-Angell mobile spay and neuter services",
      "https://www.mspca.org/press-releases/mspca-angell-launches-mobile-spay-and-neuter-services-for-dogs-and-cats/",
+     "already have"
+    ]
+   ]
+  },
+  "Weymouth": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "South Shore Pet Food Pantry",
+     "https://sspetfoodpantry.wixsite.com/sspfp",
+     "recorded"
+    ],
+    [
+     "VCA South Shore (Weymouth) Animal Hospital",
+     "https://vcahospitals.com/south-shore-weymouth/primary/first-exam-25",
+     "already have"
+    ],
+    [
+     "Weymouth Animal Control",
+     "https://www.weymouth.ma.us/node/65043",
+     "page would not load"
+    ],
+    [
+     "Animal Protection Center of Southeastern Massachusetts",
+     "https://www.apcsm.org/faq",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Spay and Neuter Services",
+     "https://www.mspca.org/snap",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Community Veterinary Services",
+     "https://www.arlboston.org/?p=27645",
+     "already have"
+    ],
+    [
+     "Luke and Lily Lerner Clinic at Tufts",
+     "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program",
+     "already have"
+    ]
+   ]
+  },
+  "Arlington": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Arlington Animal Hospital",
+     "https://www.thearlingtonvet.com/emergency/",
+     "not low-cost"
+    ],
+    [
+     "Cambridge Animal Commission Veterinary Care and Pet Resources",
+     "https://www.cambridgema.gov/departments/animalcommission/veterinarycarepetresources",
+     "already have"
+    ],
+    [
+     "Arlington Pet Food Pantry",
+     "https://www.mspca.org/food-pantries/",
+     "already have"
+    ],
+    [
+     "Arlington Town Animal Control",
+     "https://www.arlingtonma.gov/home/showpublisheddocument/56988/638852547347600000",
+     "page would not load"
+    ],
+    [
+     "Arlington Council on Aging",
+     "https://arlingtonma.gov/departments/health-human-services/council-on-aging/social-services-programs-and-activities",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of Boston Community Veterinary Services",
+     "https://www.arlboston.org/?p=27645",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Luke and Lily Lerner Clinic at Tufts",
+     "https://vet.tufts.edu/luke-and-lily-lerner-clinic/services/massachusetts-animal-fund-maf-voucher-program",
      "already have"
     ]
    ]
