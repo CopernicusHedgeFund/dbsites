@@ -832,6 +832,112 @@
     "https://www.cornerofkindness.org/community-beyond"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Feline Rescue (Cat Support Services)",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "St. Paul",
+   "street": "593 Fairview Avenue N",
+   "zip": "55104",
+   "phone": "612-900-2757",
+   "website": "https://www.felinerescue.org/",
+   "service_area": "Twin Cities area",
+   "run_by": "nonprofit cat rescue",
+   "about": "Feline Rescue is a St. Paul cat rescue that also runs programs to help cat owners afford care. Qualifying households may receive vouchers toward spay/neuter surgery and core vaccines, a Medical Miracle fund helps with acute illness or injury in owned cats, and a Meow Market Community Shelf gives out cat food, litter and supplies on a pay-what-you-can basis. It does not run a public vet clinic. Monthly claw clipping clinics are offered for a suggested fee.",
+   "services": [
+    "spay/neuter and core vaccine vouchers for qualifying households",
+    "Medical Miracle financial assistance for owned cats with acute illness or injury",
+    "Meow Market Community Shelf: cat food, litter, treats, toys and supplies, pay what you can",
+    "monthly cat claw clipping clinics",
+    "list of low-cost veterinary clinics in the Twin Cities"
+   ],
+   "eligibility": "Vouchers and Medical Miracle funds require meeting eligibility requirements and depend on available funding; funding is limited. Apply through the Cat Support Services form. Does not provide wellness exams, sick visits, emergency care, surgery or dental for privately owned cats.",
+   "prices": [
+    {
+     "item": "cat claw clipping clinic (suggested fee per cat)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the Cat Support Services form on the website; shop hours apply for the Meow Market shelf.",
+   "hours": "Sun 11:00 am-1:00 pm and 3:00 pm-7:00 pm; Mon-Fri 3:00 pm-7:00 pm; Sat 11:00 am-1:00 pm and 3:00 pm-5:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "Meow Market items are pay what you can, including nothing at all.",
+   "species": "cats",
+   "src": [
+    "https://www.felinerescue.org/",
+    "https://www.felinerescue.org/resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Pet Haven Spay/Neuter Initiative Program (SNIP Grant)",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "St. Paul",
+   "street": "505 Minnehaha Ave West",
+   "zip": "55103",
+   "phone": "(952) 831-3825",
+   "website": "https://pethavenmn.org/",
+   "service_area": "Minnesota",
+   "run_by": "foster-based nonprofit dog and cat rescue",
+   "about": "Pet Haven is a Minnesota foster-based rescue. Its Spay/Neuter Initiative Program (SNIP) gives grants as needed to individual pet owners and yearly to small Minnesota animal welfare groups to pay for spay and neuter surgery. Individual grants are delivered through MN SNAP, so owners must meet MN SNAP qualifications. Since 2005 the program has funded more than $250,000 in grants.",
+   "services": [
+    "spay/neuter grants for individual pet owners",
+    "grants to Minnesota 501(c)(3) animal welfare groups for spay/neuter, pre-operative exams, pain management and surgery-related emergency care"
+   ],
+   "eligibility": "Individuals must email Pet Haven about their pet and circumstances and must meet MN SNAP qualifications. Organizations must be Minnesota 501(c)(3) nonprofits; grants range from $500 to $5,000.",
+   "prices": [],
+   "booking": "Individuals email Pet Haven with pet and circumstance details; organizations send a Letter of Intent to the Medical Team. The phone line is voicemail only and email gets a quicker reply.",
+   "hours": "Facility open Wed 11-5:30, Thu 3:00-7:00, Fri 11-5:30, Sat 10:00-2:00 (donation drop-off hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pethavenmn.org/about-us/programs/snip-grant/",
+    "https://pethavenmn.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Animal Emergency & Referral Center of Minnesota (AERC) St. Paul",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "St. Paul",
+   "street": "1542 7th St W",
+   "zip": "55102",
+   "phone": "(651) 293-1800",
+   "website": "https://www.aercmn.com/",
+   "service_area": "Seven-county Twin Cities metro",
+   "run_by": "locally owned veterinary emergency hospital",
+   "about": "AERC is a locally owned veterinary emergency practice in the Twin Cities with two hospitals, one in St. Paul and one in Oakdale. The St. Paul hospital handles urgent and emergency care and lists its hours as 24/7, always open. Specialty services are by appointment only at the Oakdale location. The practice asks owners to call ahead when they can, so staff can prepare paperwork and a treatment area and meet the car to carry the pet inside. It serves the seven-county metro area.",
+   "services": [
+    "emergency and critical care",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at (651) 293-1800 or come in directly.",
+   "hours": "24/7, always open",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://aercmn.com/locations-hours/st-paul/",
+    "https://www.aercmn.com/for-pet-owners/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1042,6 +1148,54 @@
      "Animal Emergency and Referral Center of Minnesota",
      "https://www.aercmn.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "St. Paul": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 9,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Feline Rescue",
+     "https://www.felinerescue.org/",
+     "recorded"
+    ],
+    [
+     "Pet Haven",
+     "https://pethavenmn.org/",
+     "recorded"
+    ],
+    [
+     "AERC St. Paul",
+     "https://aercmn.com/locations-hours/st-paul/",
+     "recorded"
+    ],
+    [
+     "University of Minnesota Companion Animal Teaching Clinic",
+     "https://vmc.umn.edu/about/hospitals-and-clinics/companion-animal-teaching-clinic",
+     "not low-cost"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Free Pop-Up Wellness Clinics",
+     "https://www.animalhumanesociety.org/health/vaccine-clinics",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Food Pantry Pop-Ups",
+     "https://www.animalhumanesociety.org/outreach/community-outreach-pet-food-distribution-locations",
+     "already have"
+    ],
+    [
+     "Vetco Clinics Minnesota",
+     "https://www.vetcoclinics.com/services-and-clinics/vaccination-clinics-by-state/minnesota-vaccination-clinics/",
+     "page would not load"
     ]
    ]
   }
