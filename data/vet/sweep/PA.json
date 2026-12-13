@@ -3317,6 +3317,105 @@
     "https://stores.petco.com/pa/bethel-park/vaccinations-bethelpark-pa-1819.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Valley Central Veterinary Referral and Emergency Center",
+   "kinds": [
+    "emergency_24h",
+    "bill_help"
+   ],
+   "city": "Whitehall",
+   "street": "210 Fullerton Avenue",
+   "zip": "",
+   "phone": "610-435-1553",
+   "website": "https://www.vcvrec.com/",
+   "service_area": "Lehigh Valley, including Whitehall, Allentown and Bethlehem",
+   "run_by": "private emergency and specialty hospital",
+   "about": "Valley Central Veterinary Referral and Emergency Center is an emergency and specialty animal hospital on Fullerton Avenue in Whitehall. Its home page says emergency care runs 24/7/365 and that the hospital is open 24 hours a day, 365 days a year, with specialty services by appointment. It also describes the Save a Paw Foundation, set up with the Veterinary Care Foundation as a charitable fund that gives small grants on an as-needed basis to pets that qualify, and says the hospital gives financial help each year to rescues and owners in hardship.",
+   "services": [
+    "24-hour emergency medicine",
+    "critical care",
+    "internal medicine",
+    "surgery",
+    "CT imaging",
+    "oncology",
+    "cardiology",
+    "Save a Paw Foundation small grants"
+   ],
+   "eligibility": "Save a Paw Foundation grants go to pets that qualify under its program; see the foundation page for details.",
+   "prices": [],
+   "booking": "Call 610-435-1553 or use ER check-in on the site; specialty services by appointment.",
+   "hours": "Open 24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.vcvrec.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Vetco Vaccination Clinic at Petco Bethlehem",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Bethlehem",
+   "street": "2920 Easton Ave",
+   "zip": "18017",
+   "phone": "(610) 861-8040",
+   "website": "https://stores.petco.com/pa/bethlehem/vaccinations-bethlehem-pa-2853.html",
+   "service_area": "Bethlehem and the Lehigh Valley",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on Easton Avenue in Bethlehem. The page is titled low-cost pet vaccinations and lists dog vaccine packages and single vaccine prices, along with heartworm and tick-borne disease testing. Clinic availability varies, so the page says to book an appointment to make sure one is onsite. Only routine vaccines and preventive tests are given; emergencies go to the nearest emergency hospital.",
+   "services": [
+    "dog vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 10:00 AM-7:00 PM; clinic availability varies",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/pa/bethlehem/vaccinations-bethlehem-pa-2853.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3707,6 +3806,92 @@
      "MedVet Pittsburgh Emergency and Specialty Hospital",
      "https://www.medvet.com/location/pittsburgh/",
      "already have"
+    ]
+   ]
+  },
+  "Bethlehem": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Bethlehem",
+     "https://stores.petco.com/pa/bethlehem/vaccinations-bethlehem-pa-2853.html",
+     "recorded"
+    ],
+    [
+     "Valley Central Veterinary Referral and Emergency Center",
+     "https://www.vcvrec.com/",
+     "recorded"
+    ],
+    [
+     "Center for Animal Health and Welfare",
+     "https://healthyanimalcenter.org/",
+     "page would not load"
+    ],
+    [
+     "Lehigh Valley Humane Society Community Vet Clinic",
+     "https://lehighvalleyhumanesociety.org/clinic-services",
+     "already have"
+    ],
+    [
+     "Animal Food Bank of the Lehigh Valley",
+     "http://www.afblv.com/",
+     "already have"
+    ],
+    [
+     "Spike's Pet Food Pantry (Humane Pennsylvania)",
+     "https://humanepa.org/services/spikes-pet-pantry/",
+     "already have"
+    ],
+    [
+     "Humane Pennsylvania Affordable Spay/Neuter and Pay-What-You-Can Clinics",
+     "https://humanepa.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Chadds Ford": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Veterinary Hospital",
+     "https://brandywinevet.com/",
+     "page would not load"
+    ],
+    [
+     "Old Ridge Veterinary Hospital",
+     "https://oldridgevet.com/spay-and-neuter/",
+     "no prices or services published"
+    ],
+    [
+     "Brandywine Valley SPCA Wellness Clinic",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Brandywine Valley SPCA Spay and Neuter Services",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Providence Animal Center",
+     "https://providenceac.org/",
+     "already have"
+    ],
+    [
+     "Animal House Project Chester County Pet Food Pantry",
+     "https://animalhouseproject.org/companion-pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Vetco Clinics West Chester page",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/west-chester-pennsylvania-vaccination-c",
+     "page would not load"
     ]
    ]
   }
