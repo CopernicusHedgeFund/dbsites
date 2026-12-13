@@ -423,34 +423,123 @@
   },
   {
    "state": "CA",
-   "street": "",
-   "zip": "",
-   "phone": "",
-   "prices": [],
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "eligibility": "",
-   "checked": "December 2026",
-   "service_area": "Los Angeles; focus on historically excluded areas",
-   "booking": "",
    "name": "CAMP LA (Community Animal Medicine Project)",
    "kinds": [
+    "dental",
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Los Angeles",
-   "website": "https://www.snpla.org/",
+   "street": "3612 11th Ave.",
+   "zip": "90018",
+   "phone": "(310) 574-5555",
+   "website": "https://www.campla.org/",
+   "service_area": "Los Angeles area; clinics in Los Angeles, San Pedro, Van Nuys, Northridge and Cerritos, plus mobile clinics",
    "run_by": "501(c)(3) nonprofit, formerly Spay Neuter Project of Los Angeles",
-   "about": "CAMP, the Community Animal Medicine Project, is a Los Angeles nonprofit formerly known as the Spay Neuter Project of Los Angeles. It provides access to affordable veterinary services in historically excluded areas so pets stay with their families rather than being turned in to shelters. The organization says it has spayed and neutered more than 350,000 cats and dogs and helped cut the euthanasia rate in half at Los Angeles city shelters. Its tagline is low-cost, high quality veterinary care accessible to all.",
+   "about": "CAMP, the Community Animal Medicine Project (formerly Spay Neuter Project of Los Angeles), is a nonprofit that offers low-cost spay/neuter, vaccines, microchips, dental care and basic wellness care for dogs and cats in historically underserved areas of Los Angeles. It says it has spayed or neutered over 350,000 pets. Its Los Angeles clinic on 11th Avenue offers all services: surgery by appointment Monday, Friday, Saturday and Sunday, wellness visits by appointment Tuesday to Thursday, and a walk-in vaccine clinic every day.",
    "services": [
-    "low-cost spay and neuter",
-    "affordable veterinary services in underserved Los Angeles communities"
+    "spay and neuter for dogs and cats",
+    "walk-in vaccine clinic",
+    "microchips",
+    "wellness exams",
+    "low-cost dental exams and cleanings",
+    "end of life counseling and euthanasia",
+    "mobile vaccine clinics and Wellness Waggin' mobile clinic"
    ],
+   "eligibility": "Qualified-income spay/neuter pricing needs proof of household income under $40,000 per year, and an appointment must be booked before asking for financial assistance. Cats must come in a separate secure carrier, one cat per carrier, and dogs on a leash.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (regular / qualified income)",
+     "price": "$140 / $120",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay or neuter under 40 lbs (regular / qualified income)",
+     "price": "$225 / $195",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay or neuter 40 lbs and over (regular / qualified income)",
+     "price": "$275 / $220",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "surgery service fee per pet",
+     "price": "$10",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "extra fee for dogs over 100 pounds",
+     "price": "$100",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "extra fee for inguinal cryptorchid / abdominal cryptorchid",
+     "price": "$113 / $180",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine combo (DA2PP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline combo (FVRCP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "microchip",
+     "price": "$30 ($26 when spayed or neutered at the clinic)",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "vaccine clinic service fee per pet",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "general wellness office visit",
+     "price": "$65",
+     "as_shown": "prices effective July 1, 2025"
+    }
+   ],
+   "booking": "Request an appointment online or call (310) 574-5555; vaccines are walk-in with no appointment.",
+   "hours": "Los Angeles clinic: spay/neuter surgery by appointment Mon, Fri, Sat, Sun 9:00 AM-4:00 PM; wellness clinic by appointment Tue-Thu 9:00 AM-4:00 PM; vaccine clinic walk-in daily 9:00 AM-3:45 PM",
+   "open_24h_confirmed": false,
+   "payment": "Accepts Scratchpay payment plans, AlignCare and Varidi (pay-later, no credit check), as listed on its Discounts and Specials page; cash and card at mobile clinics",
    "species": "dogs and cats",
    "src": [
-    "https://www.snpla.org/"
-   ]
+    "https://www.snpla.org/",
+    "https://www.campla.org/",
+    "https://www.campla.org/clinics",
+    "https://www.campla.org/pricing",
+    "https://www.campla.org/financial-aid"
+   ],
+   "checked": "December 2026"
   },
   {
    "state": "CA",
@@ -6271,6 +6360,375 @@
     "https://bluepearlvet.com/hospital/irvine-ca/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "CAMP San Pedro Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "San Pedro",
+   "street": "957 North Gaffey St.",
+   "zip": "90731",
+   "phone": "(310) 574-5555",
+   "website": "https://www.campla.org/clinics",
+   "service_area": "San Pedro and the Los Angeles Harbor area; open to any pet owner who books",
+   "run_by": "501(c)(3) nonprofit (Community Animal Medicine Project, formerly Spay Neuter Project of Los Angeles)",
+   "about": "This San Pedro location on North Gaffey Street is also the corporate headquarters of the Community Animal Medicine Project. It runs spay and neuter surgery for dogs and cats by appointment every day, and a walk-in vaccine clinic every day with no appointment needed. A separate CAMP community medicine clinic on West 7th Street handles wellness visits. Published prices apply across CAMP clinics, with a lower surgery price for households earning under $40,000 a year.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in vaccine clinic",
+    "microchips"
+   ],
+   "eligibility": "Qualified-income spay/neuter pricing needs proof of household income under $40,000 per year, and an appointment must be booked before asking for financial assistance. Cats must come in a separate secure carrier, one cat per carrier, and dogs on a leash.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (regular / qualified income)",
+     "price": "$140 / $120",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay or neuter under 40 lbs (regular / qualified income)",
+     "price": "$225 / $195",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay or neuter 40 lbs and over (regular / qualified income)",
+     "price": "$275 / $220",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "surgery service fee per pet",
+     "price": "$10",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "extra fee for dogs over 100 pounds",
+     "price": "$100",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "extra fee for inguinal cryptorchid / abdominal cryptorchid",
+     "price": "$113 / $180",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine combo (DA2PP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline combo (FVRCP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "microchip",
+     "price": "$30 ($26 when spayed or neutered at the clinic)",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "vaccine clinic service fee per pet",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    }
+   ],
+   "booking": "Book spay/neuter online or call (310) 574-5555; vaccines are walk-in.",
+   "hours": "Spay/neuter surgery by appointment Mon-Sun 9:00 AM-4:00 PM; vaccine clinic walk-in Mon-Sun 9:00 AM-3:45 PM",
+   "open_24h_confirmed": false,
+   "payment": "Accepts Scratchpay payment plans, AlignCare and Varidi (pay-later, no credit check), as listed on its Discounts and Specials page; cash and card at mobile clinics",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.campla.org/",
+    "https://www.campla.org/clinics",
+    "https://www.campla.org/pricing",
+    "https://www.campla.org/financial-aid"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "CAMP San Pedro Community Medicine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "San Pedro",
+   "street": "395 West 7th St.",
+   "zip": "90731",
+   "phone": "(310) 574-5555",
+   "website": "https://www.campla.org/community-medicine",
+   "service_area": "San Pedro and the Los Angeles Harbor area",
+   "run_by": "501(c)(3) nonprofit (Community Animal Medicine Project)",
+   "about": "CAMP's San Pedro community medicine clinic on West 7th Street offers low-cost wellness care for dogs and cats by appointment every day, plus a walk-in vaccine clinic. Services listed include vaccines, deworming, wound care, skin and ear problems, eye conditions, blood tests, dental cleanings and extractions, soft-tissue surgeries, and end of life counseling and euthanasia. CAMP says it is not a full-service or specialty clinic and will refer pets it cannot treat. Its listed prices are already set to help low-income families.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "deworming",
+    "wound care",
+    "dental cleanings and extractions",
+    "blood tests",
+    "soft tissue surgeries",
+    "end of life counseling and euthanasia",
+    "low-cost flea treatment and prescriptions"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "general wellness office visit (total treatment cost is set after the exam)",
+     "price": "$65",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine combo (DA2PP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feline combo (FVRCP) vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "microchip",
+     "price": "$30 ($26 when spayed or neutered at the clinic)",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "vaccine clinic service fee per pet",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    }
+   ],
+   "booking": "Wellness visits by appointment online or at (310) 574-5555; vaccine clinic is walk-in.",
+   "hours": "Wellness clinic by appointment Mon-Sun 9:00 AM-4:00 PM; vaccine clinic walk-in Mon-Sun 9:00 AM-3:45 PM",
+   "open_24h_confirmed": false,
+   "payment": "Accepts Scratchpay payment plans, AlignCare and Varidi (pay-later, no credit check), as listed on its Discounts and Specials page; cash and card at mobile clinics",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.campla.org/clinics",
+    "https://www.campla.org/community-medicine",
+    "https://www.campla.org/dental",
+    "https://www.campla.org/pricing",
+    "https://www.campla.org/financial-aid"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "CAMP Mobile Vaccine Clinics",
+   "kinds": [
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "San Pedro",
+   "street": "",
+   "zip": "90731",
+   "phone": "(310) 574-5555",
+   "website": "https://www.campla.org/mobile-vaccine-clinic",
+   "service_area": "Los Angeles area locations on a published online calendar",
+   "run_by": "501(c)(3) nonprofit (Community Animal Medicine Project)",
+   "about": "CAMP runs mobile vaccine clinics at changing Los Angeles-area locations listed on an online calendar. Clinics are walk-in with no appointment, for vaccines and basic wellness services only such as deworming, flea treatment and nail trims. Spay/neuter surgery is not done at mobile vaccine clinics but is available by appointment from the separate CAMP Wellness Waggin' clinic. The mobile clinics have no limit on the number of pets per client and accept cash and card.",
+   "services": [
+    "rabies and combo vaccines",
+    "microchips",
+    "deworming",
+    "flea and tick treatment",
+    "nail trims"
+   ],
+   "eligibility": "Dogs must be leashed and cats in a carrier, one cat per carrier. Bring past vaccine records.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "DA2PP or Bordetella (dogs), FVRCP (cats)",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "round worm treatment",
+     "price": "$17",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "tape worm treatment",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "flea/tick treatment",
+     "price": "$22 - $67",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "nail trim",
+     "price": "$23",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "service fee per pet",
+     "price": "$15",
+     "as_shown": "prices effective July 1, 2025"
+    }
+   ],
+   "booking": "Walk in, no appointment; see the online calendar for dates and locations.",
+   "hours": "See the mobile clinic calendar on the website",
+   "open_24h_confirmed": false,
+   "payment": "Cash and card",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.campla.org/mobile-vaccine-clinic",
+    "https://www.campla.org/wellness-waggin"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Peter Zippi Memorial Fund Spay-Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Hermosa Beach",
+   "street": "",
+   "zip": "90254",
+   "phone": "",
+   "website": "https://peterzippifund.org/spay-neuter",
+   "service_area": "Los Angeles County residents; vouchers are used at eight partner clinics including CAMP San Pedro, CAMP Los Angeles and a clinic in Torrance",
+   "run_by": "nonprofit cat rescue and spay/neuter fund (volunteer run)",
+   "about": "The Peter Zippi Memorial Fund, a volunteer nonprofit active since 1977, pledges partial spay and neuter vouchers for Los Angeles County pet owners, independent rescuers and community cat caretakers, as funding allows. Vouchers can be used only at its contracted clinics: five CAMP clinics, Golden State Humane Society in Long Beach, Western Vet Group in Torrance (cats only) and AM PM Spay & Neuter Clinic in Norwalk. The owner must book the clinic appointment first, then submit the voucher form at least 72 hours ahead. The voucher leaves a balance the owner pays to the clinic. The fund also points city residents to other free programs.",
+   "services": [
+    "spay and neuter vouchers for cats, dogs and rabbits",
+    "vouchers for feral and stray cats"
+   ],
+   "eligibility": "Los Angeles County residents. The higher cat pledge is for feral and stray cats or low-income LA County residents; non-low-income residents with domestic cats get the smaller pledge. Book the clinic appointment first; pledges cannot be issued the same day as surgery.",
+   "prices": [
+    {
+     "item": "voucher pledge: feral/stray cats or low-income LA County residents' cats",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher pledge: cats of non-low-income residents",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher pledge: dogs and rabbits",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment at a partner clinic, then submit the voucher form on the fund's spay-neuter page; allow at least 72 hours for processing.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Voucher covers part of the cost; the owner pays the remaining balance to the clinic",
+   "species": "cats, dogs and rabbits",
+   "src": [
+    "https://peterzippifund.org/spay-neuter",
+    "https://peterzippifund.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pedro Pet Pals Low Cost Spay and Neuter Clinics",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "San Pedro",
+   "street": "",
+   "zip": "90731",
+   "phone": "",
+   "website": "https://www.pedropetpals.com/",
+   "service_area": "San Pedro and Wilmington, Los Angeles; clinics held at announced dates and locations",
+   "run_by": "nonprofit pet adoption and fostering group",
+   "about": "Pedro Pet Pals is a San Pedro nonprofit that connects pets with families through adoption and fostering. With the Latino Alliance For Animal Care Foundation it also hosts low-cost spay and neuter clinic days. Its cat clinic in San Pedro lists male and female cat surgery at $130, with limited appointments, and the December 7, 2026 date showed as sold out. The dog clinic in Wilmington is free for people using City of Los Angeles resident vouchers, reduced for qualifying county residents, and priced as listed for others; its December date was rescheduled to January 10, 2027.",
+   "services": [
+    "low cost cat spay and neuter mobile clinic",
+    "low cost dog spay and neuter clinic"
+   ],
+   "eligibility": "Dog clinic: no charge with city resident vouchers; reduced fee for qualifying county residents; listed prices for everyone else. Appointments are limited.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (male or female)",
+     "price": "$130",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments are limited and booked by text message to the numbers on its events page; check the events page for new clinic dates.",
+   "hours": "Clinic days only; dog clinic rescheduled to Sunday, January 10, 2027, 5:45 AM in Wilmington",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pedropetpals.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8303,6 +8761,69 @@
     [
      "Animal Emergency of South Orange County",
      "https://www.thrivepetcare.com/locations/california/mission-viejo/animal-urgent-care-soc",
+     "page would not load"
+    ]
+   ]
+  },
+  "San Pedro": {
+   "date": "2026-12-13",
+   "examined": 11,
+   "searches": 6,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "CAMP LA (Community Animal Medicine Project)",
+     "https://www.campla.org/",
+     "updated"
+    ],
+    [
+     "CAMP San Pedro Spay/Neuter and Vaccine Clinic",
+     "https://www.campla.org/clinics",
+     "recorded"
+    ],
+    [
+     "CAMP San Pedro Community Medicine Clinic",
+     "https://www.campla.org/community-medicine",
+     "recorded"
+    ],
+    [
+     "CAMP Mobile Vaccine Clinics",
+     "https://www.campla.org/mobile-vaccine-clinic",
+     "recorded"
+    ],
+    [
+     "Peter Zippi Memorial Fund",
+     "https://peterzippifund.org/spay-neuter",
+     "recorded"
+    ],
+    [
+     "Pedro Pet Pals",
+     "https://www.pedropetpals.com/",
+     "recorded"
+    ],
+    [
+     "betterTogether Forever",
+     "https://www.peopleandpetsbtf.org/",
+     "no prices or services published"
+    ],
+    [
+     "Quality Animal Clinic",
+     "https://www.qualityanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Lange Foundation Low Cost Veterinary Services list",
+     "https://langefoundation.org/low-cost-veterinary-services",
+     "no prices or services published"
+    ],
+    [
+     "City of Long Beach Animal Care Services resources",
+     "https://www.longbeach.gov/acs/resources/i-need-help-with-my-pet/",
+     "already have"
+    ],
+    [
+     "Los Angeles Animal Services",
+     "https://www.laanimalservices.com/spay-and-neuter",
      "page would not load"
     ]
    ]
