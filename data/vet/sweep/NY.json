@@ -2507,6 +2507,110 @@
     "https://www.lowcostvet.org/low-cost-vet-mobile-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Helping PAW",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "East Meadow",
+   "street": "220 East Meadow Avenue",
+   "zip": "11554",
+   "phone": "",
+   "website": "https://helping-paw.org/services",
+   "service_area": "Nassau County, Suffolk County and surrounding communities",
+   "run_by": "Helping Promote Animal Welfare, Inc.",
+   "about": "Helping PAW is a nonprofit veterinary clinic in East Meadow that publishes its fees online. It offers spay and neuter for dogs, cats and rabbits, 45 dollar wellness or non-urgent sick-pet exams, individually priced vaccines, microchips and a 100 dollar community cat TNR package. Clients on government assistance, veterans and active military get an extra 20 percent off eligible services. Appointments are required and are requested through an online form; the team says it replies within about 72 hours.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "wellness and non-urgent illness exams",
+    "vaccines and diagnostic testing",
+    "community cat TNR package",
+    "microchips"
+   ],
+   "eligibility": "Open to owned pets, community cats and rescues. Extra 20 percent discount for active military, veterans and clients receiving government assistance (ID required).",
+   "prices": [
+    {
+     "item": "Wellness or sick-pet exam",
+     "price": "$45",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Cat spay or neuter",
+     "price": "$200",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Rabbit spay or neuter",
+     "price": "$250",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Dog spay or neuter, 0-25 lb",
+     "price": "$270",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Dog spay or neuter, 151+ lb",
+     "price": "$420",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Community cat TNR package",
+     "price": "$100",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Rabies, 1 year, dogs",
+     "price": "$30",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Rabies, 1 year, cats",
+     "price": "$35",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Rabies, 3 year",
+     "price": "$40",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "DA2PP, 1 year",
+     "price": "$35",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "FVRCP, 1 year",
+     "price": "$35",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Microchip including registration",
+     "price": "$35",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "FeLV/FIV test, in house",
+     "price": "$35",
+     "as_shown": "October 2026"
+    }
+   ],
+   "booking": "Request an appointment online; appointments are required. Email info@helping-paw.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards and CareCredit",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://helping-paw.org/services",
+    "https://helping-paw.org/low-cost-spay-neuter",
+    "https://helping-paw.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3270,6 +3374,44 @@
     [
      "IAC Urgent Vets",
      "https://urgent-vets.com/home",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Great Neck": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Helping PAW",
+     "https://helping-paw.org/services",
+     "recorded"
+    ],
+    [
+     "Humane Urban Group veterinary care list",
+     "https://www.humaneurbangroup.org/veterinary-care",
+     "no prices or services published"
+    ],
+    [
+     "Long Island Cares Baxter's Pet Pantry",
+     "https://www.licares.org/our-programs/pets",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Medical Center of Long Island",
+     "https://www.vmcli.com/site/financing-options",
+     "not low-cost"
+    ],
+    [
+     "Kent Animal Shelter Spay/Neuter Clinic",
+     "https://kentanimalshelter.com/clinic/",
+     "no prices or services published"
+    ],
+    [
+     "NYC Office of Animal Welfare Support for People with Pets",
+     "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page",
      "no prices or services published"
     ]
    ]
