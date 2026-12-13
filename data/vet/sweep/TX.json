@@ -2433,6 +2433,269 @@
     "https://www.collincountytx.gov/services/animal-services/clinics"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "PETS Clinic of Amarillo",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Amarillo",
+   "street": "2500 SW 6th Ave.",
+   "zip": "79106",
+   "phone": "(806) 680-7049",
+   "website": "https://www.petsclinic.org/locations/amarillo",
+   "service_area": "Amarillo and the Texas Panhandle; no residency requirement",
+   "run_by": "501(c)(3) nonprofit (PETS Clinic)",
+   "about": "The Amarillo location of PETS Clinic, a nonprofit that offers low-cost spay and neuter surgery plus walk-in preventative care for dogs and cats. It does not treat illness or injury and is not an emergency hospital, so owners are asked to keep a regular veterinarian. Feral and free-roaming community cats can be sterilized through trap-neuter-return, with ear-notching included.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "core vaccines including rabies",
+    "microchips",
+    "flea and tick prevention",
+    "heartworm testing and prevention",
+    "wellness exams on monthly Saturday clinics",
+    "feral and community cat trap-neuter-return"
+   ],
+   "eligibility": "No income limit, no income verification and no residency requirement.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam (monthly Saturday clinic, deposit required)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year (altered / unaltered)",
+     "price": "$15 / $20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAV2PPv + L4 vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter is by appointment only (request form on the website) Monday to Thursday. Vaccines, microchips and other wellness care are walk-in, with appointments prioritized. Wellness exams are by appointment at monthly Saturday clinics with a deposit.",
+   "hours": "Wellness and preventative care Mon-Thu 10:00am-1:30pm; 3rd Saturday of each month 10:00am-1:30pm; spay and neuter Mon-Thu by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsclinic.org/",
+    "https://www.petsclinic.org/locations/amarillo",
+    "https://www.petsclinic.org/locations/amarillo/services",
+    "https://www.petsclinic.org/services/spay-neuter",
+    "https://www.petsclinic.org/services/feral-community-cats-tnr"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "PETS Clinic of Lubbock",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lubbock",
+   "street": "2207 34th St.",
+   "zip": "79411",
+   "phone": "(806) 507-0836",
+   "website": "https://www.petsclinic.org/locations/lubbock",
+   "service_area": "Lubbock and the South Plains; no residency requirement",
+   "run_by": "501(c)(3) nonprofit (PETS Clinic)",
+   "about": "The Lubbock location of PETS Clinic, a nonprofit offering low-cost spay and neuter surgery and walk-in preventative care for dogs and cats. Surgery starts with an appointment request form, while vaccines and similar services are walk-in with no appointment. It is not an emergency hospital and does not treat illness or injury. Feral and free-roaming cats are brought in on Wednesday and Thursday mornings for trap-neuter-return.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "core vaccines including rabies",
+    "microchips",
+    "flea and tick prevention",
+    "heartworm testing and prevention",
+    "wellness exams",
+    "feral and community cat trap-neuter-return"
+   ],
+   "eligibility": "No income limit, no income verification and no residency requirement.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year (altered / unaltered)",
+     "price": "$15 / $20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAV2PPv + L4 vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment request form on the website. Vaccines and preventative care are walk-in, no appointment needed.",
+   "hours": "Walk-in wellness and preventative care Mon 8:00am-12:00pm and 4:00pm-7:00pm; Tue-Thu 9:00am-2:00pm; 3rd Saturday of each month 10:00am-2:00pm. Wellness exams Mon 4:00pm-7:00pm and 3rd Saturday 10:00am-2:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsclinic.org/",
+    "https://www.petsclinic.org/locations/lubbock",
+    "https://www.petsclinic.org/locations/lubbock/services",
+    "https://www.petsclinic.org/services/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Amarillo Animal Management and Welfare Pet Pantry",
+   "kinds": [
+    "pet_food",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Amarillo",
+   "street": "3501 S Osage St",
+   "zip": "79118",
+   "phone": "806-378-9032",
+   "website": "https://www.amarillo.gov/animal-management-welfare/pet-pantry/",
+   "service_area": "City of Amarillo",
+   "run_by": "City of Amarillo animal shelter and animal control department",
+   "about": "The city animal shelter runs a pet food pantry that has operated since 2020, giving dog and cat food to residents who need help. Residents ask at the counter of the Intake Office during regular shelter hours. The shelter also microchips owned pets for a flat fee with no appointment, and offers owner-requested euthanasia for pets of people living inside Amarillo city limits.",
+   "services": [
+    "free pet food from the pet pantry",
+    "microchips for owned pets",
+    "owner-requested euthanasia within city limits"
+   ],
+   "eligibility": "Euthanasia service is for pet owners within Amarillo city limits. Pantry requirements are not stated.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$10 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia",
+     "price": "$25 per animal",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: come to the Intake Office counter during shelter hours and a staff member will help. Microchips: no appointment needed.",
+   "hours": "Tuesday-Saturday 10:00 am-6:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.amarillo.gov/animal-management-welfare/pet-pantry/",
+    "https://www.amarillo.gov/animal-management-welfare/microchips/",
+    "https://www.amarillo.gov/animal-management-welfare/humane-end-of-life/",
+    "https://www.amarillo.gov/animal-management-welfare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Lubbock Small Animal Emergency Clinic",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Lubbock",
+   "street": "6305 66th St #300",
+   "zip": "79424",
+   "phone": "(806) 797-6483",
+   "website": "https://lubbockemergencyvets.com/",
+   "service_area": "Lubbock and a 200 mile radius",
+   "run_by": "private emergency veterinary hospital",
+   "about": "Emergency-only small animal hospital in Lubbock that states it is open 24 hours a day, 7 days a week, 365 days a year, and is the only 24-hour emergency veterinary hospital within 200 miles. It lists emergency care, digital X-ray, ultrasound, breathing support and monitoring, full surgical facilities, an in-house pharmacy and CT scans. A payment options page is listed on the site.",
+   "services": [
+    "emergency care",
+    "digital radiology (X-ray)",
+    "ultrasound",
+    "breathing support and monitoring",
+    "surgery",
+    "in-house pharmacy",
+    "CT scans"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (806) 797-6483 or text the same number.",
+   "hours": "Open 24/7/365",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "small animals",
+   "src": [
+    "https://lubbockemergencyvets.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
