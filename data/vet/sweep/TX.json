@@ -3018,6 +3018,344 @@
     "https://veshpf.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Low Cost Pet Vet",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Irving",
+   "street": "3202 W Irving Blvd, Ste 102",
+   "zip": "75061",
+   "phone": "(817) 617-7387",
+   "website": "https://www.lowcostpetvet.net/",
+   "service_area": "Irving and the Dallas-Fort Worth area",
+   "run_by": "private low-cost veterinary clinic",
+   "about": "A bilingual full-service veterinary clinic in Irving whose stated mission is affordable pet care. It publishes flat prices for exams, annual vaccine and wellness packages, spay and neuter surgery by weight, and dental cleanings. A separate Low Cost Pet Vax outdoor vaccination clinic runs every Sunday with no office-visit fee and no exam. The clinic partners with Scratchpay for payment plans. It sees mostly by appointment and says it is not an emergency facility.",
+   "services": [
+    "wellness exams",
+    "annual dog and cat vaccine packages",
+    "puppy and kitten packages",
+    "spay and neuter for dogs and cats",
+    "dental cleanings",
+    "heartworm treatment",
+    "tumor removal consultations",
+    "urgent same-day visits when available",
+    "Sunday vaccine clinic"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "healthy pet exam at Sunday vaccine clinics",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam (discounted with preventative care)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent-care office visit and comprehensive exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual dog package (rabies, DA2PP, Bordetella, Leptospirosis, heartworm test, exam)",
+     "price": "$128",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual cat package 1 (rabies, FeLV, FVRCP, exam)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual cat package 2 (adds 2 months flea, tick and heartworm prevention)",
+     "price": "$133",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Sunday clinic yearly dog vaccines and heartworm test (rabies, DHPP, Bordetella, Lepto)",
+     "price": "$79",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Sunday clinic yearly cat vaccines (rabies, FVRCP, FeLV)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package 1 (6-8 weeks)",
+     "price": "$74",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package 1 (6-8 weeks)",
+     "price": "$69",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 20 lbs",
+     "price": "$211",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 20 lbs",
+     "price": "$203",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 50-59.9 lbs",
+     "price": "$283",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 50-59.9 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (all sizes)",
+     "price": "$203",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (all sizes)",
+     "price": "$182",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning, dogs under 20 lbs (starting price)",
+     "price": "$259",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online or call (817) 617-7387. Surgeries need a deposit to hold the date. The Sunday vaccine clinic is first come, first served with no appointment. The site says the clinic is not currently taking walk-ins.",
+   "hours": "Mon-Fri 8:00am-5:00pm; Sunday vaccine clinic 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Scratchpay payment plans; the site says eligible clients may get rates as low as 0%. Sunday vaccine clinics take cash, credit and debit and do not offer payment plans.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lowcostpetvet.net/",
+    "https://www.lowcostpetvet.net/services/pets/spay-neuter/",
+    "https://www.lowcostpetvet.net/about-us/vaccine-clinics/",
+    "https://www.lowcostpetvet.net/payment-plans/",
+    "https://www.lowcostpetvet.net/services/pets/affordable-vaccinations-and-wellness/",
+    "https://www.lowcostpetvet.net/services/pets/urgent-care/",
+    "https://www.lowcostpetvet.net/services/pets/affordable-pet-dental-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Petmobile Pet Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "Mesquite",
+   "street": "1900 Oates Dr, Ste 150",
+   "zip": "75150",
+   "phone": "(972) 423-7387",
+   "website": "https://www.petmobile.com/",
+   "service_area": "Mesquite hospital plus low-cost mobile clinics in Richardson, North Dallas, North Garland, Plano, Balch Springs, Rowlett and Royse City",
+   "run_by": "private low-cost veterinary hospital with mobile clinics",
+   "about": "A Mesquite veterinary hospital that describes its care as low cost and says it has served the community for over 28 years. Besides appointment-based care, it runs walk-in low-cost vaccination clinics at the hospital several days a week and takes a mobile clinic to scheduled stops around the Dallas area, mostly on a monthly Saturday or Tuesday. It publishes flat prices for vaccines and tests, and spay and neuter prices by weight.",
+   "services": [
+    "low-cost vaccination clinics",
+    "low-cost mobile clinics",
+    "spay and neuter for dogs and cats",
+    "wellness exams",
+    "microchipping",
+    "dental cleanings",
+    "diagnostics and surgery",
+    "health certificates"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella",
+     "price": "$18.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 4-way Lepto",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP+C",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat leukemia vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (all weights)",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (all weights)",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 1-25 lbs",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 1-25 lbs",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 26-50 lbs",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 26-50 lbs",
+     "price": "$195.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccination clinics at the hospital: Tuesdays 11am-3pm, Thursdays 11am-3pm and 5pm-8pm, Saturdays 9am-2pm; sign-in starts an hour before the posted time. Surgery and other care are by appointment, with limited walk-ins. Mobile clinic dates are posted on the site.",
+   "hours": "Mon 9am-6pm; Tue 11am-8pm; Wed 9am-6pm; Thu 11am-8pm; Fri 11am-6pm; Sat 9am-2pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Visa, Mastercard, Discover, American Express, cash, CareCredit (with matching ID) and check (with valid ID).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petmobile.com/",
+    "https://www.petmobile.com/vaccinations-services",
+    "https://www.petmobile.com/spaying-neutering",
+    "https://www.petmobile.com/mobile-clinics",
+    "https://www.petmobile.com/microchipping",
+    "https://www.petmobile.com/in-hopital-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "DFW Humane Society",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Irving",
+   "street": "4140 Valley View Lane",
+   "zip": "75038",
+   "phone": "972-721-7788",
+   "website": "https://www.dfwhumane.com/",
+   "service_area": "Irving; the free spay/neuter voucher program is for qualifying Irving residents",
+   "run_by": "nonprofit humane society (501c3)",
+   "about": "An Irving animal shelter, founded in 1967, that runs a pet food pantry for families struggling to feed their pets and, with Irving Animal Services, a donation-funded voucher program for free spay or neuter, microchip and rabies vaccination for owned dogs and cats of qualifying Irving residents. Vouchers are used at participating partner clinics, which the site lists as Spay Neuter Network and Texas Coalition for Animal Protection.",
+   "services": [
+    "pet food pantry",
+    "free spay and neuter vouchers for qualifying Irving residents",
+    "free microchip through the voucher program",
+    "free rabies vaccination through the voucher program"
+   ],
+   "eligibility": "Pantry: no application or qualification required; supplies depend on donations. Voucher program: owned dogs and cats of qualifying Irving residents; pets must be 5 years old or younger and weigh less than 80 pounds; a voucher must be obtained first, used before its expiration date and presented at the clinic.",
+   "prices": [],
+   "booking": "Pantry: call 972-721-7788 or visit during open hours to check current supplies. Vouchers: obtain a voucher, then contact a participating clinic to schedule.",
+   "hours": "Tue-Fri 11:00am-6:00pm; Sat 10:00am-5:00pm; Sun and Mon closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dfwhumane.com/pet-food-assistance",
+    "https://www.dfwhumane.com/spay-and-neuter-options",
+    "https://www.dfwhumane.com/contact",
+    "https://www.dfwhumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Mesquite Animal Services",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Mesquite",
+   "street": "1650 Gross Rd",
+   "zip": "75149",
+   "phone": "972-216-6283",
+   "website": "https://www.cityofmesquite.com/130/Animal-Services",
+   "service_area": "Mesquite",
+   "run_by": "City of Mesquite",
+   "about": "The City of Mesquite runs its animal shelter and animal control from a facility on Gross Road. Members of the public can get a pet microchipped on a walk-in basis whenever the shelter is open to the public; the fee covers the chip and its first registration. The city's pet-owner resources page also points residents to outside providers for low-cost spay, neuter and vaccination services. Pets adopted from the shelter go home sterilized, vaccinated and microchipped.",
+   "services": [
+    "walk-in microchipping",
+    "adoptions with spay or neuter, rabies vaccine and microchip included"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip with initial registration",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adoption, pre-altered cat or dog",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adoption, cat",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adoption, dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in for a microchip during public shelter hours.",
+   "hours": "Mon 11am-5:30pm; Tue 11am-5:30pm; Wed closed; Thu 11am-5:30pm; Fri 11am-5:30pm; Sat 1pm-5:30pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityofmesquite.com/130/Animal-Services",
+    "https://www.cityofmesquite.com/133/How-to-Adopt",
+    "https://www.cityofmesquite.com/1164/Resources-for-Pet-Owners"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3412,6 +3750,127 @@
      "Veterinary Emergency Group Dallas",
      "https://www.veg.com/locations/dallas-tx",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Irving": {
+   "date": "2026-12-13",
+   "examined": 11,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "DFW Humane Society",
+     "https://www.dfwhumane.com/",
+     "recorded"
+    ],
+    [
+     "Low Cost Pet Vet",
+     "https://www.lowcostpetvet.net/",
+     "recorded"
+    ],
+    [
+     "VCA Metroplex Animal Hospital & Pet Lodge",
+     "https://vcahospitals.com/metroplex",
+     "not low-cost"
+    ],
+    [
+     "Irving Animal Services",
+     "https://www.cityofirving.org/",
+     "page would not load"
+    ],
+    [
+     "Irving Cares",
+     "https://www.irvingcares.org/",
+     "not low-cost"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://spayneuternet.org/",
+     "already have"
+    ],
+    [
+     "Texas Coalition for Animal Protection",
+     "https://www.texasforthem.org/",
+     "already have"
+    ],
+    [
+     "Dallas Pets Alive",
+     "https://dallaspetsalive.org/",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Dallas County",
+     "https://hsdallascounty.org/",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Irving",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Vetsavers Pet Hospital",
+     "https://vetsaverspethospital.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Mesquite": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Mesquite Animal Services",
+     "https://www.cityofmesquite.com/130/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Petmobile Pet Hospital",
+     "https://www.petmobile.com/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital East Dallas (Mesquite)",
+     "https://bluepearlvet.com/hospital/mesquite-tx/",
+     "not low-cost"
+    ],
+    [
+     "Mesquite Animal Pawtners",
+     "https://www.mesquiteanimalpawtners.org/",
+     "no prices or services published"
+    ],
+    [
+     "Premier Vet Care Animal Clinic",
+     "http://premiervetcareanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Thrive Pet Healthcare Mesquite Urgent Care",
+     "https://www.thrivepetcare.com/locations/texas/mesquite/mesquite-urgent-care",
+     "page would not load"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://spayneuternet.org/",
+     "already have"
+    ],
+    [
+     "SPCA of Texas",
+     "https://spca.org/resources/clinic/clinic-services/",
+     "already have"
+    ],
+    [
+     "Operation Kindness",
+     "https://www.operationkindness.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Texas Coalition for Animal Protection",
+     "https://www.texasforthem.org/",
+     "already have"
     ]
    ]
   }
