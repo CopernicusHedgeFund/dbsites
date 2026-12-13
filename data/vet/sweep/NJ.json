@@ -714,6 +714,76 @@
     "https://www.oradell.com/?p=141"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Veterinary Emergency Group Clifton",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Clifton",
+   "street": "790 New Jersey 3",
+   "zip": "07012",
+   "phone": "(201) 431-4085",
+   "website": "https://www.veg.com/locations/new-jersey/clifton",
+   "service_area": "Passaic County and nearby towns including Bloomfield, Hackensack, Montclair, Nutley and Passaic",
+   "run_by": "veterinary emergency hospital chain",
+   "about": "VEG's Clifton hospital describes itself as an ER and urgent care clinic for pets that is open 24/7, including holidays, with walk-in service. It treats dogs, cats, birds, rabbits and exotic pets. The site says it sits near the Promenade Shops at Clifton, with the main parking entrance off Route 3 and Allwood Road, and that staff will come to the door if an owner calls ahead for help carrying a pet inside.",
+   "services": [
+    "24-hour walk-in emergency care",
+    "urgent care",
+    "surgery",
+    "care for dogs, cats, birds, rabbits and exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call ahead at (201) 431-4085.",
+   "hours": "Open 24/7, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, rabbits and exotics",
+   "src": [
+    "https://www.veg.com/lp/clifton"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "East Brunswick Township Free Rabies Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "East Brunswick",
+   "street": "721 Cranbury Road",
+   "zip": "",
+   "phone": "732-390-6850",
+   "website": "https://www.eastbrunswick.org/CivicAlerts.aspx",
+   "service_area": "East Brunswick Township",
+   "run_by": "municipal government",
+   "about": "East Brunswick Township announced on December 1, 2026 that it will hold a free rabies clinic for dogs and cats on Wednesday, February 17, 2027, from 3:00 PM to 7:00 PM at the Community Arts Center on Cranbury Road. The township will also take 2026 animal license renewals at the clinic, so owners should bring their renewal letters and payment. Dogs must be leashed and accompanied by an adult, and cats must be in carriers or leashed.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats",
+    "animal license renewals accepted at the clinic"
+   ],
+   "eligibility": "The notice invites residents to bring dogs and cats; it does not describe other requirements.",
+   "prices": [
+    {
+     "item": "rabies vaccination at township clinic",
+     "price": "free",
+     "as_shown": "December 2026 notice for the February 17, 2027 clinic"
+    }
+   ],
+   "booking": "Walk-in event; call 732-390-6850 for details.",
+   "hours": "Wednesday, February 17, 2027, 3:00 PM-7:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "License renewal payment is accepted at the clinic (bring renewal letter).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.eastbrunswick.org/CivicAlerts.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -962,6 +1032,92 @@
      "PetWellClinic",
      "https://www.petwellclinic.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Clifton": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Veterinary Emergency Group Clifton",
+     "https://www.veg.com/lp/clifton",
+     "recorded"
+    ],
+    [
+     "City of Clifton website",
+     "https://www.cliftonnj.org/",
+     "no prices or services published"
+    ],
+    [
+     "Little Falls/Clifton rabies clinic press release",
+     "https://lfnj.com/sites/default/files/field/files-docs/calendar/fall_2024_rabies_clinics_press_release.pdf",
+     "page would not load"
+    ],
+    [
+     "Little Falls rabies clinics notice",
+     "https://www.lfnj.com/node/632",
+     "page would not load"
+    ],
+    [
+     "NJ Department of Health Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ],
+    [
+     "Passaic County SPCA Pet Pantry",
+     "https://pc-spca.org/pet-pantry",
+     "already have"
+    ],
+    [
+     "Friends of the Clifton Animal Shelter",
+     "https://www.petfinder.com/member/us/nj/clifton/friends-of-the-clifton-animal-shelter-nj37",
+     "page would not load"
+    ]
+   ]
+  },
+  "East Brunswick": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "East Brunswick Township free rabies clinic",
+     "https://www.eastbrunswick.org/CivicAlerts.aspx",
+     "recorded"
+    ],
+    [
+     "East Brunswick Township animal control page",
+     "https://www.eastbrunswick.org/Departments/Animal-Control",
+     "page would not load"
+    ],
+    [
+     "Middlesex County rabies clinics",
+     "https://www.middlesexcountynj.gov/government/departments/department-of-public-safety-and-health/office-of-health-service",
+     "page would not load"
+    ],
+    [
+     "Middlesex County rabies clinic event page",
+     "https://www.middlesexcountynj.gov/Home/Components/Calendar/Event/5209/660",
+     "page would not load"
+    ],
+    [
+     "Garden State Veterinary Specialists (page reached via East Brunswick address is ",
+     "https://www.gsvs.org/eastbrunswick/",
+     "no prices or services published"
+    ],
+    [
+     "Middlesex County CART",
+     "https://www.nj.gov/agriculture/animalemergency/cart/middlesex.shtml",
+     "no prices or services published"
+    ],
+    [
+     "NJ Department of Health Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
     ]
    ]
   }
