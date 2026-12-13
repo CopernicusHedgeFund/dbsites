@@ -7833,6 +7833,42 @@
     "pet_food"
    ],
    "city": "Richmond"
+  },
+  {
+   "state": "CA",
+   "name": "City of Corona Animal Shelter Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Corona",
+   "street": "1330 Magnolia Avenue",
+   "zip": "92879",
+   "phone": "(951) 279-3618",
+   "website": "https://coronaca.gov/departments/animal-services/microchipping",
+   "service_area": "City of Corona residents",
+   "run_by": "city animal services department",
+   "about": "The City of Corona animal shelter microchips dogs and cats owned by Corona residents for a flat fee of $25.00 during its regular hours, with no appointment needed. The shelter is at 1330 Magnolia Avenue and is open Monday through Saturday from 11:00 a.m. to 5:30 p.m. Its main number is (951) 279-3618 for adoptions and general questions, field service calls go to (951) 736-2330 option 2, and dog licensing questions go to (951) 739-4802.",
+   "services": [
+    "dog microchipping",
+    "cat microchipping"
+   ],
+   "eligibility": "Offered to City of Corona residents.",
+   "prices": [
+    {
+     "item": "microchip for a dog or cat",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during regular business hours; no appointment necessary.",
+   "hours": "Mon-Sat 11:00am-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://coronaca.gov/departments/animal-services/microchipping"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
