@@ -4112,6 +4112,77 @@
     "https://www.ci.boerne.tx.us/93/ACS-Services-and-Fees"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "BluePearl Pet Hospital Katy Emergency and Specialty",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Katy",
+   "street": "19450 Katy Fwy Ste 200",
+   "zip": "77094",
+   "phone": "(281) 675-6000",
+   "website": "https://bluepearlvet.com/hospital/katy-tx/",
+   "service_area": "Katy and west Houston, including Cinco Ranch, Cypress, Fulshear, Sugar Land, Rosenberg and Brookshire",
+   "run_by": "BluePearl Pet Hospital (private emergency and specialty hospital)",
+   "about": "Private emergency and specialty animal hospital on the Katy Freeway that says it is open 24 hours a day, 365 days a year, including holidays. Emergencies need no appointment and walk-ins are welcome, though the hospital asks owners to call ahead when they can. It has in-house diagnostics and intensive care, and specialists see patients by referral or appointment. This is a full-price hospital, listed for its round-the-clock emergency care. Owners can submit an intake form online before arriving.",
+   "services": [
+    "24-hour emergency care",
+    "intensive care",
+    "in-house diagnostics including CT, ultrasound and digital radiography",
+    "specialty care by referral or appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: walk in any time, calling ahead is requested. Specialty visits: by referral or appointment.",
+   "hours": "Open 24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "The site has a Pay with CareCredit link.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/hospital/katy-tx/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.pct3.com/petservices",
+   "service_area": "Harris County residents; registration opens first to Precinct 3 residents two weeks before each event, then to all of Harris County",
+   "run_by": "Harris County Precinct 3 with PetSet and Harris County Public Health (county government)",
+   "about": "County-funded spay and neuter events run by the Harris County Precinct 3 commissioner's office together with PetSet and Harris County Public Health, supported by a yearly investment in the county public health veterinary division. For a flat fee the pet is spayed or neutered, microchipped and brought up to date on core vaccines. Registration is required. Events move between community centers; the next one listed was December 6, 2026 at a community center in Huffman.",
+   "services": [
+    "spay and neuter surgery",
+    "microchip",
+    "core vaccines"
+   ],
+   "eligibility": "Owner must be 18 or older and show ID at drop-off and pick-up. Harris County residents only. Pet must be owned (no rescue or foster animals, strays or TNR cats). Limit of two animals per owner per calendar year. Pet must weigh more than 4 pounds and under 80 pounds.",
+   "prices": [
+    {
+     "item": "spay or neuter with microchip and core vaccines",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online through the requirements and registration link on the Precinct 3 pet services page; registration is required.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pct3.com/petservices"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4826,6 +4897,49 @@
     [
      "Texas Spay and Neuter Program (state)",
      "https://www.dshs.texas.gov/news-alerts/dshs-launches-low-cost-spay-and-neuter-program-dogs-and-cats",
+     "already have"
+    ]
+   ]
+  },
+  "Cinco Ranch": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Katy Emergency and Specialty",
+     "https://bluepearlvet.com/hospital/katy-tx/",
+     "recorded"
+    ],
+    [
+     "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+     "https://www.pct3.com/petservices",
+     "recorded"
+    ],
+    [
+     "Fort Bend County Animal Services",
+     "https://www.fortbendcountytx.gov/government/departments/health-and-human-services/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://www.houstonhumane.org/clinic",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Katy",
+     "https://www.veg.com/locations/texas/katy",
+     "page would not load"
+    ],
+    [
+     "Citizens for Animal Protection",
+     "https://www.cap4pets.org/",
      "already have"
     ]
    ]
