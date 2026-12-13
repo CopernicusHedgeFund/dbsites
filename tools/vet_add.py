@@ -60,6 +60,22 @@ def main():
     for c in batch.get("done_cities", []):
         s["cities"].setdefault(c, today)
     if batch.get("state_done"): s["state_done"] = True
+    # Second pass (Dec 13, 2026): a city only counts as done with proof of the work: at least 6 organizations examined,
+    # or at least 12 searches when fewer than 6 organizations exist to examine.
+    bad2 = []
+    for c in batch.get("done_cities2", []):
+        ex = [e for e in (batch.get("examined", {}).get(c) or []) if isinstance(e, dict) and e.get("name") and e.get("outcome")]
+        sr = [q for q in (batch.get("searches", {}).get(c) or []) if isinstance(q, str) and len(q) > 8]
+        if len(ex) >= 6 or (len(set(sr)) >= 12):
+            n_rec = sum(1 for r in s["records"] if (r.get("city") or "").lower() == c.lower())
+            s.setdefault("cities2", {})[c] = {"date": today, "examined": len(ex), "searches": len(set(sr)), "records_now": n_rec,
+                                              "outcomes": [[e["name"][:80], e.get("website", "")[:120], e["outcome"][:60]] for e in ex][:40]}
+        else:
+            bad2.append(f"{c}: second pass needs 6+ organizations in examined[{c!r}] (name, website, outcome) or 12+ different searches in searches[{c!r}]; got {len(ex)} and {len(set(sr))}")
+    if batch.get("done_cities2") is not None:
+        f.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+        print(f"{st}: second pass, {len(s.get('cities2', {}))} cities done")
+        for x in bad2: print("  NOT COUNTED", x)
     f.write_text(json.dumps(s, indent=1, ensure_ascii=False))
     print(f"{st}: +{added} new, {merged} merged, {len(refused)} refused; file now has {len(s['records'])} records, {len(s['cities'])} cities done")
     for x in refused: print("  REFUSED", x)

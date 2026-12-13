@@ -20,7 +20,26 @@ for st in states:
     if rest and not todo:
         todo = ("CITIES", st, rest[:n])
 if not todo:
-    print("ALL DONE for lane", lane)
+    # Second pass (Dec 13, 2026): the first pass was fast and thin (640 records, 49 cities with 3 or more, none in DC).
+    # Every city with fewer than 3 records is researched again, 2 at a time, emptiest first, by the deeper method in
+    # tools/vet_sweep.md ("Second pass").
+    left2, pick = 0, None
+    for st in states:
+        f = D / "sweep" / f"{st}.json"
+        s = json.loads(f.read_text()) if f.exists() else {}
+        cnt = {}
+        for r in s.get("records", []):
+            cnt[(r.get("city") or "").lower()] = cnt.get((r.get("city") or "").lower(), 0) + 1
+        rest = [c for c in cities.get(st, []) if c not in s.get("cities2", {}) and cnt.get(c.lower(), 0) < 3]
+        rest.sort(key=lambda c: cnt.get(c.lower(), 0))
+        left2 += len(rest)
+        if rest and not pick:
+            pick = (st, rest[:2], sorted({r["name"] for r in s.get("records", [])}))
+    if not pick:
+        print("ALL DONE for lane", lane)
+    else:
+        print(f"NEXT (SECOND PASS): cities in {pick[0]}: " + " | ".join(pick[1]) + f"   (second-pass cities left for this lane: {left2})")
+        print("Already recorded in this state (do not re-research these; note them as outcome 'already have'): " + "; ".join(pick[2]))
 elif todo[0] == "STATE":
     print(f"NEXT: statewide step for {todo[1]}   (pieces left for this lane: {left})")
 else:

@@ -103,5 +103,38 @@ dogs), national spay/neuter referral programs, national pet-food assistance prog
 clinics list, and financing options described factually (what it is, who offers it; no rates unless published, no advice).
 Save with `python3 tools/vet_add.py US /tmp/batch.json`, then carry on with `vet_next.py 1`.
 
+## Second pass (added Dec 13, 2026): when `vet_next.py` prints "NEXT (SECOND PASS)"
+The first pass moved too fast and missed a lot: only 640 records nationwide, none at all in Washington DC, none in Anchorage,
+and most cities have one record or none. Real cities have several low-cost options. The second pass redoes every city that has
+fewer than 3 records, **2 cities per piece, slowly and properly**. Quality beats speed: one piece (2 cities) per run is fine.
+
+For each city:
+1. **Search at least 12 different ways** (city + state, and again with the county name and the metro name):
+   "low cost vet", "affordable vet clinic", "sliding scale vet", "nonprofit veterinary clinic", "humane society clinic",
+   "low cost spay neuter", "spay neuter voucher <county>", "free spay neuter", "low cost vaccine clinic", "free rabies clinic <county>",
+   "low cost microchip", "24 hour emergency vet", "animal emergency hospital", "pet food bank", "pet food pantry", "free pet food",
+   "help with vet bills", "free vet clinic homeless OR seniors OR veterans", "low cost dog dental", "low cost pet euthanasia",
+   "mobile vet clinic low cost", "community cat TNR <city>", "animal services clinic <county>".
+2. **Always check these by name**: the city or county animal services department (clinics, vouchers, free rabies or microchip
+   days); every humane society and SPCA in the county; the nearest veterinary school's community clinic; the local food bank's
+   pet food program; any 24-hour emergency hospital in or next to the city (record only with `open_24h_confirmed`).
+3. **Examine at least 6 organizations per city** on their own sites with the page reader (home page, then services, prices,
+   eligibility, hours pages). Record every one that qualifies, with exact prices where published. A regional program that serves
+   the city is recorded once with the city where it is based and a clear `service_area`.
+4. Save with `tools/vet_add.py` as before, and in the same batch report the work for each finished city:
+```json
+{"records": [ ... ],
+ "done_cities2": ["Anchorage", "Fairbanks"],
+ "examined": {"Anchorage": [{"name": "Example SPCA Clinic", "website": "https://example.org/", "outcome": "recorded"},
+                             {"name": "Example Animal Hospital", "website": "https://example.com/", "outcome": "not low-cost"}]},
+ "searches": {"Anchorage": ["low cost vet Anchorage AK", "..."]}}
+```
+   Outcomes: `recorded`, `already have`, `updated`, `not low-cost`, `closed`, `page would not load`, `no prices or services published`.
+   A city is only counted when it has 6 or more examined organizations, or 12 or more different searches where fewer than 6
+   organizations exist. Never pad the list: it is audited against the reader's logs.
+5. Existing records for the city: if you read their site again and find prices, eligibility or hours the record lacks, send the
+   fuller record (same name and city) and it is merged.
+All the rules above (exact, own words, never guess, no people, sources) apply unchanged.
+
 ## End of run
 Reply with exact counts: pieces done, records added by kind, cities finished, what is left (`python3 tools/vet_next.py N`).
