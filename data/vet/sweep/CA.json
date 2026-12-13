@@ -4200,6 +4200,70 @@
     "https://www.afv.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "SAGE Veterinary Centers Dublin",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Dublin",
+   "street": "",
+   "zip": "",
+   "phone": "(925) 627-7243",
+   "website": "https://www.sagecenters.com/dublin/",
+   "service_area": "Dublin, Pleasanton, Livermore and the Tri-Valley",
+   "run_by": "private specialty and emergency hospital group",
+   "about": "SAGE Dublin is an emergency and specialty animal hospital serving the Tri-Valley. Its own page says the hospital is open around the clock for emergencies, with specialists in surgery, oncology and critical care working under one roof. It is a full-price hospital, listed here only because it is the nearest confirmed 24-hour emergency option for Dublin and Livermore pet owners.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "oncology",
+    "specialty referrals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or drive in for emergencies.",
+   "hours": "Open 24 hours for emergencies",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.sagecenters.com/dublin/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "East Bay SPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Oakland",
+   "street": "8323 Baldwin Street",
+   "zip": "",
+   "phone": "",
+   "website": "https://eastbayspca.org/resources/pet-food-pantry",
+   "service_area": "Pickup events in Oakland; East Bay SPCA serves Alameda and Contra Costa counties",
+   "run_by": "nonprofit SPCA",
+   "about": "East Bay SPCA gives away dry dog and cat food at registration-only pickup days held roughly monthly, on Tuesdays from noon to 2 p.m. at its Baldwin Street site in Oakland. Registration opens a few days before each event and closes when full. Each household gets about five pounds of dry food per cat, ten pounds per dog under 30 pounds, or fifteen pounds per larger dog, plus canned food when available. Staff can also refer people to partner food banks. Food donations are collected at the Oakland and Dublin adoption centers.",
+   "services": [
+    "free dry dog and cat food",
+    "free canned food when in stock",
+    "referral to partner pet food banks"
+   ],
+   "eligibility": "Register online before each pickup day; registration opens at 10 a.m. on the listed dates and closes when full.",
+   "prices": [],
+   "booking": "Register online on the pantry page before each distribution day; email HumaneAdvocate@eastbayspca.org for a referral to a partner pantry.",
+   "hours": "Pickup days on Tuesdays, noon to 2 p.m.; next listed date December 15",
+   "open_24h_confirmed": false,
+   "payment": "Free.",
+   "species": "dogs and cats",
+   "src": [
+    "https://eastbayspca.org/resources/pet-food-pantry"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4969,6 +5033,92 @@
      "Sacramento County Additional Local Pet Wellness Resources",
      "https://animalcare.saccounty.gov/Pages/Additional-Local-Pet-Wellness-Resources.aspx",
      "page would not load"
+    ]
+   ]
+  },
+  "Costa Mesa": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Costa Mesa Spay/Neuter Your Pet",
+     "https://www.costamesaca.gov/government/departments-and-divisions/police/animal-services-unit/spay-neuter-your-pet",
+     "page would not load"
+    ],
+    [
+     "City of Mission Viejo Drive-Through Pet Vaccine Clinics",
+     "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination",
+     "already have"
+    ],
+    [
+     "OC Animal Care Low-Cost Vaccination Clinic Information",
+     "https://www.ocpetinfo.com/node/356",
+     "already have"
+    ],
+    [
+     "OC Animal Care Free Rabies Vaccine Clinic",
+     "https://ocpetinfo.com/events/free-rabies-vaccine-clinic",
+     "already have"
+    ],
+    [
+     "HEART",
+     "https://www.heart4pets.org/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Costa Mesa North",
+     "https://www.banfield.com/veterinarians/ca/costa-mesa/coa",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Costa Mesa",
+     "https://www.veg.com/locations/california/costa-mesa",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Dublin": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "SAGE Veterinary Centers Dublin",
+     "https://www.sagecenters.com/dublin/",
+     "recorded"
+    ],
+    [
+     "East Bay SPCA Pet Food Pantry",
+     "https://eastbayspca.org/resources/pet-food-pantry",
+     "recorded"
+    ],
+    [
+     "East Bay SPCA Pet Care Financial Assistance",
+     "https://eastbayspca.org/resources/pet-care-financial-assistance",
+     "already have"
+    ],
+    [
+     "East Bay SPCA Feral and Community Cat Program",
+     "https://eastbayspca.org/vet-clinic/feral-community-cat-program",
+     "already have"
+    ],
+    [
+     "East Bay SPCA Vaccine Clinics",
+     "https://eastbayspca.org/vaccine-clinics-proof",
+     "page would not load"
+    ],
+    [
+     "Alameda County Sheriff Animal Services",
+     "https://alamedasheriff.gov/community/adopt-a-pet",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Dublin",
+     "https://www.banfield.com/veterinarians/ca/dublin/dub",
+     "not low-cost"
     ]
    ]
   }
