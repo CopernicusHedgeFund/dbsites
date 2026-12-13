@@ -1359,6 +1359,74 @@
     "https://www.peoriacounty.gov/1210/Animal-Protection-Services-PCAPS"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Tree House Veterinary Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Chicago",
+   "street": "7225 N. Western Ave.",
+   "zip": "60645",
+   "phone": "872-302-4671",
+   "website": "https://treehouseanimals.org/veterinary-wellness-center/",
+   "service_area": "Chicago",
+   "run_by": "nonprofit humane society (Tree House Humane Society)",
+   "about": "The Veterinary Wellness Center is the affordable-care arm of Tree House Humane Society, a Chicago cat-focused nonprofit. It is a wellness facility rather than a full-service practice, offering spay and neuter surgery, vaccinations and testing for dogs and cats, plus trap-neuter-vaccinate-return surgeries for community cats. Pricing is tiered, and a lower accessible tier is open to people who show proof of financial assistance. Surgery patients are dropped off in the morning and picked up the same day.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccinations",
+    "testing",
+    "trap-neuter-vaccinate-return surgeries for community cats",
+    "online pet pharmacy partnership"
+   ],
+   "eligibility": "Accessible pricing tier is available to anyone who can provide proof of financial assistance, including SNAP, SSDI, WIC and Medical Card; bring the proof and a matching photo ID. Spay/neuter pets must be at least 8 weeks old and 2 pounds, current on rabies vaccine or vaccinated at surgery, and cats must come in a carrier and dogs on a leash or harness.",
+   "prices": [],
+   "booking": "Book online (a $20 deposit is required for vaccine appointments and $50 for spay/neuter, applied to the total); TNVR surgeries are booked by phone or email.",
+   "hours": "Surgery drop-off: dogs from 7:45 am, cats and TNVR from 8 am; pick-up: dogs from 3:30 pm, cats from 5 pm, TNVR from 5:30 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://treehouseanimals.org/veterinary-wellness-center/",
+    "https://treehouseanimals.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "BluePearl Pet Hospital Skokie Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Skokie",
+   "street": "3735 Dempster St",
+   "zip": "60076",
+   "phone": "847.673.9110",
+   "website": "https://bluepearlvet.com/hospital/skokie-il/",
+   "service_area": "Skokie, Lincolnwood, Evanston, Wilmette, Park Ridge, Des Plaines and Chicago",
+   "run_by": "BluePearl Pet Hospital (private emergency hospital)",
+   "about": "BluePearl Pet Hospital in Skokie is an emergency-only animal hospital whose own page lists 24/7 emergency hours. It treats serious injuries and illnesses as well as urgent care cases, and uses diagnostics such as ultrasound and x-ray. No appointment is needed to see an emergency vet, though the hospital asks owners to call ahead when they can. It serves Skokie and the northern suburbs including Lincolnwood, Evanston, Wilmette, Park Ridge and Des Plaines. Patients needing specialty care are referred to its sister hospital in Northfield.",
+   "services": [
+    "24/7 emergency care",
+    "critical care",
+    "urgent care",
+    "ultrasound and x-ray diagnostics"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed; call ahead if possible.",
+   "hours": "24/7",
+   "open_24h_confirmed": true,
+   "payment": "Site lists a Pay with CareCredit option.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/skokie-il/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
