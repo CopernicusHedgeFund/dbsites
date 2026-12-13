@@ -2857,6 +2857,92 @@
     "https://www.starkcountypetfoodpantry.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Diley Hill",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Canal Winchester",
+   "street": "9695 Basil Western Rd.",
+   "zip": "43110",
+   "phone": "614.829.6444",
+   "website": "https://www.medvet.com/location/diley-hill/",
+   "service_area": "Southeast Columbus, Fairfield and Franklin counties",
+   "run_by": "MedVet emergency and specialty hospital group",
+   "about": "MedVet Diley Hill is an emergency animal hospital in Canal Winchester whose location page lists the ER as open 24/7. It says it serves more than 15,000 patients a year from southeast Columbus and Fairfield and Franklin counties, and that pets in an emergency can come straight in with no appointment. Listed services are emergency medicine and urgent care. It is a full-price hospital, recorded here for after-hours emergencies.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time with no appointment; phone 614.829.6444.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.medvet.com/location/diley-hill/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Licking County Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Heath",
+   "street": "825 Thornwood Drive",
+   "zip": "43056",
+   "phone": "(740) 323-2100",
+   "website": "https://lchspets.org/",
+   "service_area": "Licking County and nearby central Ohio",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Licking County Humane Society runs a low-cost spay and neuter clinic on Tuesdays and Thursdays, a low-cost wellness clinic for vaccines and preventive care, and a pet food pantry that gives one bag a month with photo ID. Spay and neuter must be booked and paid in full at the shelter. The wellness clinic requires a non-refundable exam fee to sign up and cannot treat sick or injured pets. A separate Bright Spot Clinic serves unsheltered owners and income-qualified Licking County families.",
+   "services": [
+    "low-cost spay and neuter clinic",
+    "low-cost wellness and vaccine clinic",
+    "pet food pantry (one bag per month)",
+    "Bright Spot Clinic for unsheltered and income-qualified owners",
+    "Meals on Wheels pet food for seniors"
+   ],
+   "eligibility": "Pet food pantry requires photo ID. Spay/neuter: dogs over 65 pounds and several breeds including French Bulldogs, English Bulldogs, Pugs and Boston Terriers cannot be done; seniors 8+ need bloodwork. Bright Spot Clinic is for unsheltered owners and income-qualified families in Licking County.",
+   "prices": [
+    {
+     "item": "wellness clinic vet exam fee, non-refundable, due at sign-up",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine for spay/neuter pets without current proof",
+     "price": "$16.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "overnight boarding if pet is not picked up from spay/neuter clinic",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: visit the shelter to book and pay in full. Wellness clinic: online sign-up, maximum two pets per family per clinic. Pantry: visit the shelter with photo ID.",
+   "hours": "Mon 12-6pm, Tue 12-7pm, Wed closed, Thu 12-6pm, Fri-Sun 12-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check and credit accepted at the wellness clinic; a 3% surcharge applies to credit card purchases at the spay/neuter clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://lchspets.org/",
+    "https://lchspets.org/?p=12770",
+    "https://lchspets.org/wellness-clinic/",
+    "https://lchspets.org/bright-spot-clinic/",
+    "https://lchspets.org/?p=13706"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3365,6 +3451,92 @@
      "City of Parma",
      "https://www.parmaoh.gov/",
      "page would not load"
+    ]
+   ]
+  },
+  "Reynoldsburg": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "The Animal Health Organization (TAHO)",
+     "https://animalhealth.org/reynoldsburg",
+     "already have"
+    ],
+    [
+     "Licking County Humane Society",
+     "https://lchspets.org/",
+     "recorded"
+    ],
+    [
+     "MedVet Diley Hill",
+     "https://www.medvet.com/location/diley-hill/",
+     "recorded"
+    ],
+    [
+     "Columbus Humane Essential Care Center",
+     "https://www.columbushumane.org/petfood",
+     "already have"
+    ],
+    [
+     "Columbus Dog Connection",
+     "https://columbusdogconnection.com/",
+     "already have"
+    ],
+    [
+     "Cat Welfare Association",
+     "https://catwelfareassociation.squarespace.com/spay-neuter",
+     "already have"
+    ],
+    [
+     "Columbus Humane Free Pet Vaccine and Pet Food Clinics",
+     "https://www.columbushumane.org/lowcostvaccineclinics",
+     "already have"
+    ]
+   ]
+  },
+  "Canal Winchester": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "MedVet Diley Hill",
+     "https://www.medvet.com/location/diley-hill/",
+     "recorded"
+    ],
+    [
+     "Licking County Humane Society",
+     "https://lchspets.org/",
+     "recorded"
+    ],
+    [
+     "The Animal Health Organization (TAHO)",
+     "https://animalhealth.org/reynoldsburg",
+     "already have"
+    ],
+    [
+     "Columbus Humane Essential Care Center",
+     "https://www.columbushumane.org/petfood",
+     "already have"
+    ],
+    [
+     "Columbus Dog Connection",
+     "https://columbusdogconnection.com/",
+     "already have"
+    ],
+    [
+     "Cat Welfare Association",
+     "https://catwelfareassociation.squarespace.com/spay-neuter",
+     "already have"
+    ],
+    [
+     "Franklin County Dog Shelter Community Pet Pantry",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry",
+     "already have"
     ]
    ]
   }
