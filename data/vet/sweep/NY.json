@@ -2911,6 +2911,84 @@
     "https://www.westchestergov.com/all-press-releases/free-rabies-vaccines-for-westchester-pets"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Astoria Animal Society",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Astoria",
+   "street": "30-89 38 Street",
+   "zip": "11103",
+   "phone": "718-752-1488",
+   "website": "https://astoriaanimals.com/",
+   "service_area": "Astoria and western Queens",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "Astoria Animal Society describes itself as a community-centered nonprofit veterinary clinic that works to remove cost barriers to pet care. Its pages promote affordable veterinary care and ask visitors to support affordable care through donations. Services listed include wellness and sick visits, vaccinations, spay and neuter, dental care, surgery, lab work, ultrasound, microchipping, hospice and euthanasia, parasite prevention and senior care. New clients are welcome, and the clinic treats domestic pets, exotics and farm animals. No prices are posted on the pages read, so owners should phone or book online for costs.",
+   "services": [
+    "wellness and sick exams",
+    "vaccinations",
+    "spay and neuter",
+    "dental care",
+    "surgery",
+    "laboratory services",
+    "ultrasound",
+    "microchipping",
+    "hospice and euthanasia",
+    "parasite prevention",
+    "senior pet care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online through the clinic's scheduling page or call 718-752-1488. An appointment request does not guarantee a slot until staff confirm it.",
+   "hours": "Mon call for availability; Tue 10am-5pm; Wed 10am-5pm; Thu 12pm-6pm; Fri 10am-5pm; Sat 10am-3pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats, exotics and farm animals",
+   "src": [
+    "https://astoriaanimals.com/",
+    "https://astoriaanimals.com/about-us/",
+    "https://astoriaanimals.com/services/",
+    "https://astoriaanimals.com/new-client-information/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "PAWS NY (Pets Are Wonderful Support)",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "New York",
+   "street": "134 W. 29th Street, Suite 802",
+   "zip": "10001",
+   "phone": "212-203-4760",
+   "website": "https://pawsny.org/",
+   "service_area": "New York City, including Queens",
+   "run_by": "nonprofit",
+   "about": "PAWS NY helps low-income New Yorkers who have trouble caring for their pets because of age, disability or illness. Its Housecall Program sends volunteers to visit homes for dog walking, litter care, medication and food and water, and members also get help with veterinary care, free pet food and supplies, and foster care during medical emergencies. Separate public Pet Pantry events give out free pet food in Manhattan, Queens, Brooklyn and the Bronx; when this page was read it said upcoming events would be listed later. The group also offers emergency foster care for people in the hospital, in substance use treatment or leaving domestic violence.",
+   "services": [
+    "Housecall Program pet care visits",
+    "assistance with veterinary care for program members",
+    "free pet food and supplies",
+    "free pet food distribution events",
+    "emergency foster care"
+   ],
+   "eligibility": "Housecall Program: lives in New York City, needs ongoing housecall services, has impaired mobility from age, disability or illness, gross monthly income of no more than $2,970 for a single adult in 2026 (30% of area median income, adjusted for household size), and no more than four pets.",
+   "prices": [],
+   "booking": "Email or call 212-203-4760 ext. 306 to apply or refer someone; Pet Pantry event dates are posted on the website when scheduled.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other household pets",
+   "src": [
+    "https://pawsny.org/housecall/",
+    "https://pawsny.org/overview-of-programs/",
+    "https://pawsny.org/pet-pantry-events/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4173,6 +4251,97 @@
      "Yonkers Animal Hospital (Thrive Pet Healthcare)",
      "https://www.thrivepetcare.com/locations/new-york/yonkers/yonkers-animal-hospital",
      "page would not load"
+    ]
+   ]
+  },
+  "Long Island City": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "ASPCA Community Veterinary Clinic - Long Island City",
+     "https://clinic.aspca.org/clinics/new-york-city/long-island-city",
+     "already have"
+    ],
+    [
+     "ASPCA Spay/Neuter Services NYC",
+     "https://www.aspca.org/nyc/spay-neuter-services",
+     "already have"
+    ],
+    [
+     "NYC Health Department Low-Cost Spay/Neuter Program",
+     "https://www.nyc.gov/spayneuter",
+     "already have"
+    ],
+    [
+     "Neighborhood Cats Spay/Neuter Assistance Program (SNAP)",
+     "https://www.neighborhoodcats.org/tnr-in-nyc/spay-neuter",
+     "already have"
+    ],
+    [
+     "PAWS NY (Pets Are Wonderful Support)",
+     "https://pawsny.org/",
+     "recorded"
+    ],
+    [
+     "Animal Care Centers of NYC Community Resources",
+     "https://www.nycacc.org/FoundAStray",
+     "already have"
+    ],
+    [
+     "NYC pet food pantries map",
+     "https://www.nyc.gov/assets/hra/downloads/pdf/services/efap/NYC-Pet-Food-Pantries-Map.pdf",
+     "page would not load"
+    ],
+    [
+     "Toby Project",
+     "https://www.tobyproject.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Astoria": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Astoria Animal Society",
+     "https://astoriaanimals.com/",
+     "recorded"
+    ],
+    [
+     "Queens Low Cost Veterinary Center",
+     "https://queensvet.online",
+     "already have"
+    ],
+    [
+     "Low Cost Vet Mobile",
+     "https://www.lowcostvet.org/",
+     "already have"
+    ],
+    [
+     "Vet Wheels Mobile Veterinary Clinic",
+     "https://vetwheels.com/",
+     "already have"
+    ],
+    [
+     "PAWS NY (Pets Are Wonderful Support)",
+     "https://pawsny.org/",
+     "recorded"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic - Queens",
+     "https://aspca.org/queens",
+     "already have"
+    ],
+    [
+     "ASPCA Mobile Spay/Neuter NYC",
+     "https://aspca.org/spaynyc",
+     "already have"
     ]
    ]
   }
