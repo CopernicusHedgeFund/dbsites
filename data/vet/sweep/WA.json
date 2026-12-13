@@ -4500,6 +4500,41 @@
     "https://animalemergencycare.net/emergency-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Washington Health Outreach",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "mobile_clinic"
+   ],
+   "city": "Seattle",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.wahealthoutreach.org/",
+   "service_area": "Puget Sound community sites, including pop-up clinics at the Renton Library (100 Mill Ave S, Renton)",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Washington Health Outreach is a nonprofit that says it provides free and low-cost veterinary, health and social services for people and their pets. It runs recurring walk-in clinics at community sites; a Tukwila city calendar entry lists one at the Renton Library on December 13, 11am to 2pm. Everyone who meets the income levels is welcome, and every client must attest in writing to meeting the income qualification before using any clinic. Its site keeps a clinic schedule and lists spay/neuter, pet food and veterinary financial-assistance referrals for people it cannot serve directly.",
+   "services": [
+    "free and low-cost veterinary clinics at community sites",
+    "walk-in care, first come first served",
+    "referral lists for spay/neuter, pet food and veterinary bill help"
+   ],
+   "eligibility": "Income-qualified clients only; each client must attest in writing to meeting the income levels shown on the clinic schedule page.",
+   "prices": [],
+   "booking": "Walk-in and first come, first served; check the Schedule & Services page for dates, places and hours.",
+   "hours": "Varies by clinic; Renton Library clinic listed 11am-2pm on December 13",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wahealthoutreach.org/",
+    "https://www.wahealthoutreach.org/schedule",
+    "https://www.tukwilawa.gov/?p=41325"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6075,6 +6110,92 @@
     [
      "Humane Society of Skagit Valley",
      "https://www.humanesocietyskagit.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Renton": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Washington Health Outreach",
+     "https://www.wahealthoutreach.org/",
+     "recorded"
+    ],
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-progr",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Tukwila",
+     "https://bluepearlvet.com/hospital/renton-wa/",
+     "already have"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://www.seattlevet.org/",
+     "already have"
+    ],
+    [
+     "South County Cats Spay and Neuter Clinic",
+     "https://www.southcountycats.org/",
+     "already have"
+    ],
+    [
+     "Seattle Humane Community Clinic",
+     "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+     "already have"
+    ],
+    [
+     "Seattle Animal Shelter",
+     "https://www.seattle.gov/animal-shelter/resources/low-cost-pet-services-and-support",
+     "already have"
+    ],
+    [
+     "South Seattle Veterinary Hospital",
+     "https://www.southseattlevet.com/24-hour-animal-hospital",
+     "page would not load"
+    ]
+   ]
+  },
+  "Yelm": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pasado's Safe Haven",
+     "https://www.pasadosafehaven.org/",
+     "already have"
+    ],
+    [
+     "Concern for Animals",
+     "https://www.concernforanimals.org/",
+     "already have"
+    ],
+    [
+     "Thurston County Food Bank",
+     "https://thurstoncountyfoodbank.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Olympia",
+     "https://bluepearlvet.com/hospital/olympia-wa/",
+     "already have"
+    ],
+    [
+     "Yelm city news page on food resources",
+     "https://yelmwa.gov/news_detail_T10_R295.php",
+     "page would not load"
+    ],
+    [
+     "Yelm Community Services",
+     "https://www.yelmcommunityservices.org/",
      "page would not load"
     ]
    ]
