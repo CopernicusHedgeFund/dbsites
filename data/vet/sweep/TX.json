@@ -4218,6 +4218,111 @@
     "https://burlesonanimaler.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "El Paso Animal Services",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "El Paso",
+   "street": "5001 Fred Wilson Ave",
+   "zip": "79906",
+   "phone": "(915) 212-7297",
+   "website": "https://elpasoanimalservices.org/",
+   "service_area": "City of El Paso (spay/neuter program); pop-up vaccine, microchip and pet food events across El Paso",
+   "run_by": "City of El Paso animal services department",
+   "about": "The City of El Paso's animal shelter runs several affordable-care programs. Its community spay/neuter program books low-cost surgeries for city residents at partner clinics, and each surgery bundles vaccines, a microchip, a city license and pain medication. It also holds pop-up events with free microchips and low-cost vaccines, and a pet pantry gives free dog and cat food to families who apply. A community cat program handles trap-neuter-return, and its pet support pages list financial help and other resources.",
+   "services": [
+    "community spay and neuter program at partner clinics",
+    "free microchip events",
+    "low-cost vaccine pop-up events",
+    "free pet pantry food for approved families",
+    "community cat trap-neuter-return program",
+    "pet support and resource referrals"
+   ],
+   "eligibility": "Spay/neuter program: El Paso city residents only, valid photo ID required, pet at least 3 months old and at least 2 pounds. Pet pantry: apply online or on paper; supplies depend on donations.",
+   "prices": [
+    {
+     "item": "male cat spay/neuter, over 3 months",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay, over 3 months",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, under 40 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, under 40 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 40+ lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 40+ lbs",
+     "price": "$145",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: submit the online appointment request; staff phone you to take payment and schedule, first come first served, and payment is due when scheduling. Pet pantry: online or paper application, then an appointment. Vaccine and microchip events are on the city events calendar.",
+   "hours": "Adoption and foster hours: seven days a week, 11am to 6pm (main campus)",
+   "open_24h_confirmed": false,
+   "payment": "Credit card processing fees may apply to spay/neuter payments. Appointments cannot be rescheduled or refunded.",
+   "species": "dogs and cats",
+   "src": [
+    "https://elpasoanimalservices.org/services/fixmypet",
+    "https://elpasoanimalservices.org/services/vaccines-and-microchipping",
+    "https://elpasoanimalservices.org/resources/helpful-resources/pet-support-and-resources",
+    "https://elpasoanimalservices.org/about/contact",
+    "https://events.elpasotexas.gov/index.php?departments%5B%5D=15"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Borderland Rescue Fund Public Pet Pantries",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "El Paso",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://epcf.org/borderlandrescuefund",
+   "service_area": "El Paso, with a West Texas pantry serving neighboring counties",
+   "run_by": "El Paso Community Foundation (Borderland Rescue Fund), with the City of El Paso",
+   "about": "A network of free public pet pantries run by the Borderland Rescue Fund of the El Paso Community Foundation together with the City of El Paso. There is one pantry at each of the 14 El Paso Public Library branches, stocked weekly and open during regular library hours. Anyone can take pet food and supplies, one bag at a time, with no paperwork or eligibility requirements. The fund also runs pop-up pet food distributions and a rescue pantry for local animal welfare groups, and reports having distributed more than 450,000 pounds of food and supplies.",
+   "services": [
+    "free pet food and supplies at 14 public library pantries",
+    "pop-up pet food distributions",
+    "West Texas pantry for neighboring counties",
+    "rescue pantry for animal welfare organizations"
+   ],
+   "eligibility": "Open to anyone; no paperwork or eligibility requirements. Take one bag at a time.",
+   "prices": [],
+   "booking": "Walk in during regular library hours at any El Paso Public Library branch pantry.",
+   "hours": "Regular El Paso Public Library branch hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://epcf.org/borderlandrescuefund"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
