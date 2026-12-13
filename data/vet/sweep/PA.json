@@ -3737,6 +3737,98 @@
     "https://www.humanecambria.org/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Hickory Veterinary and Specialty Hospital Emergency Room",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Plymouth Meeting",
+   "street": "2303 Hickory Road",
+   "zip": "19462",
+   "phone": "610-828-3054",
+   "website": "https://metro-vet.com/hvsh/",
+   "service_area": "Montgomery County, PA, including King of Prussia, Conshohocken, Norristown and Blue Bell",
+   "run_by": "private veterinary hospital group (Metropolitan Veterinary Associates)",
+   "about": "Hickory Veterinary and Specialty Hospital runs a walk-in emergency room that its site says is open every hour of every day of the year, for dogs and cats only. Patients are seen on a triage system, so the most urgent cases go first, and the hospital asks owners to call ahead if they can. It also offers board-certified specialty care by appointment. The hospital is an ordinary full-price practice; it is listed because it is the 24-hour emergency option for the King of Prussia area.",
+   "services": [
+    "24/7 walk-in emergency care for dogs and cats",
+    "board-certified specialty care by appointment",
+    "critical care",
+    "surgery"
+   ],
+   "eligibility": "Dogs and cats only.",
+   "prices": [],
+   "booking": "Walk in at any hour; calling ahead is requested. Emergency line 610-828-3054; general line 610-839-8538.",
+   "hours": "Open 24/7/365 for emergencies",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://metro-vet.com/hvsh/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "BluePearl Pet Hospital Conshohocken Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Conshohocken",
+   "street": "625 Ridge Pike, Bldg. B",
+   "zip": "19428",
+   "phone": "484-567-7999",
+   "website": "https://bluepearlvet.com/hospital/conshohocken-pa/specialties-services/emergency-medicine/",
+   "service_area": "Montgomery County, PA, including King of Prussia and Conshohocken",
+   "run_by": "private veterinary emergency and specialty hospital network (BluePearl)",
+   "about": "BluePearl's Conshohocken hospital lists its emergency service as available 24/7, with specialty care by appointment. The hospital's site offers an online intake form and a CareCredit payment option for pet owners. It is a full-price emergency and specialty hospital, listed for owners who need an emergency vet at night, on weekends or on holidays near King of Prussia.",
+   "services": [
+    "24/7 emergency medicine",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 484-567-7999 or use the online intake form for emergencies; specialty visits are by appointment.",
+   "hours": "Emergency: 24/7. Specialty: by appointment",
+   "open_24h_confirmed": true,
+   "payment": "The site links to paying with CareCredit.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/conshohocken-pa/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "The Barbara Barrett Fund at Hickory Veterinary",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Plymouth Meeting",
+   "street": "2303 Hickory Road",
+   "zip": "19462",
+   "phone": "610-839-8538",
+   "website": "https://metro-vet.com/barbara-barrett-fund/",
+   "service_area": "Pets treated at Hickory Veterinary and Specialty Hospital, Plymouth Meeting, PA",
+   "run_by": "hospital-linked fund held with the Veterinary Care Foundation (501(c)(3))",
+   "about": "The Barbara Barrett Fund gives small, needs-based grants toward life-saving emergency treatment for pets at Hickory Veterinary and Specialty Hospital. It is set up through a partnership with the Veterinary Care Foundation, a charity, and donations go only to animals in need. Grants are for pets treated at Hickory whose owners face significant financial hardship, and for Good Samaritan cases.",
+   "services": [
+    "small needs-based grants for emergency veterinary treatment",
+    "help for Good Samaritan cases involving injured animals"
+   ],
+   "eligibility": "The pet must be receiving care at Hickory Veterinary and be either a Good Samaritan case or belong to an owner facing significant financial hardship. Applicants need a Hickory treatment plan and estimate and must show that other payment options are used up: personal finances, directed donations and fundraising efforts.",
+   "prices": [],
+   "booking": "Ask the Hickory Veterinary team about the fund when getting a treatment plan and estimate; phone 610-839-8538.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://metro-vet.com/barbara-barrett-fund/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4370,6 +4462,54 @@
      "Greater Pittsburgh Community Food Bank pet resources",
      "https://pittsburghfoodbank.org/resource_types/pets/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "King of Prussia": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hickory Veterinary and Specialty Hospital",
+     "https://metro-vet.com/hvsh/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Conshohocken",
+     "https://bluepearlvet.com/hospital/conshohocken-pa/specialties-services/emergency-medicine/",
+     "recorded"
+    ],
+    [
+     "Barbara Barrett Fund at Hickory Veterinary",
+     "https://metro-vet.com/barbara-barrett-fund/",
+     "recorded"
+    ],
+    [
+     "Cat Crew (Norristown)",
+     "https://www.catcrew.org/",
+     "no prices or services published"
+    ],
+    [
+     "Finding Shelter Animal Rescue",
+     "https://www.findingshelter.org/",
+     "not low-cost"
+    ],
+    [
+     "Philadoptables",
+     "https://www.philadoptables.org/",
+     "no prices or services published"
+    ],
+    [
+     "Montgomery County PA government site",
+     "https://www.montcopa.org/",
+     "no prices or services published"
+    ],
+    [
+     "Pennsylvania SPCA Philadelphia Vaccine Clinic",
+     "https://www.pspca.org/vaccine-clinics",
+     "already have"
     ]
    ]
   }
