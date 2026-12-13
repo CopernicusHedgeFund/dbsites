@@ -6061,6 +6061,75 @@
    "src": [
     "https://www.kinder4rescue.org/"
    ]
+  },
+  {
+   "state": "CA",
+   "name": "City of Torrance Low Cost Pet Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Torrance",
+   "street": "2200 Crenshaw Boulevard",
+   "zip": "90501",
+   "phone": "(310) 328-5310",
+   "website": "https://www.torranceca.gov/Our-Community/Events/Low-Cost-Pet-Vaccine-Clinic",
+   "service_area": "Held at Charles H. Wilson Park in Torrance, in the South Bay near Lawndale",
+   "run_by": "City of Torrance event listing",
+   "about": "The City of Torrance lists a recurring low-cost pet vaccine and microchip clinic on the fourth Sunday of every month, from noon to 2 PM, at Charles H. Wilson Park. The listing shows the 2026 dates through December 27. The page does not publish prices, eligibility rules or the organization that staffs the clinic, so check with the city before attending.",
+   "services": [
+    "low-cost pet vaccines",
+    "microchipping"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No booking details are published on the event page; the city's main phone line is (310) 328-5310.",
+   "hours": "Fourth Sunday of every month, 12:00 PM-2:00 PM; next date shown: Sunday, December 27, 2026",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (vaccines and microchips)",
+   "src": [
+    "https://www.torranceca.gov/Our-Community/Events/Low-Cost-Pet-Vaccine-Clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "MedVet Silicon Valley 24/7 Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "San Jose",
+   "street": "7090 Santa Teresa Blvd.",
+   "zip": "95139",
+   "phone": "408.649.7070",
+   "website": "https://www.medvet.com/?p=16111",
+   "service_area": "San Jose and Bay Area pets; located in south San Jose",
+   "run_by": "MedVet (private emergency and specialty hospital group)",
+   "about": "MedVet Silicon Valley is an emergency and specialty animal hospital in south San Jose. Its own page says the emergency room is open 24 hours a day, 365 days a year, with no appointment needed. It lists emergency medicine, critical care, urgent care, cardiology, internal medicine, medical oncology, neurology and neurosurgery, radiology and surgery, and says it offers dialysis. The page states more than 15,000 patients are seen each year.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "urgent care",
+    "surgery",
+    "internal medicine",
+    "cardiology",
+    "medical oncology",
+    "neurology and neurosurgery",
+    "radiology",
+    "dialysis"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies; no appointment needed.",
+   "hours": "ER open 24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.medvet.com/?p=16111"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7838,6 +7907,112 @@
     [
      "Banfield Pet Hospital Laguna Niguel",
      "https://www.banfield.com/veterinarians/ca/laguna-niguel/rnn",
+     "page would not load"
+    ]
+   ]
+  },
+  "Lawndale": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "ASPCA Community Veterinary Clinic South Bay",
+     "https://clinic.aspca.org/clinics/los-angeles/south-bay",
+     "already have"
+    ],
+    [
+     "Los Angeles County Pets Are Family Voucher Program",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "Spay4LA Mobile Spay/Neuter",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "City of Torrance Low Cost Pet Vaccine Clinic",
+     "https://www.torranceca.gov/Our-Community/Events/Low-Cost-Pet-Vaccine-Clinic",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Hawthorne",
+     "https://www.banfield.com/locations/veterinarians/ca/hawthorne/haw",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Torrance",
+     "https://www.veg.com/locations/california/torrance",
+     "no prices or services published"
+    ],
+    [
+     "ACCESS South Bay Emergency Care",
+     "https://www.thrivepetcare.com/locations/california/torrance/access-specialty-animal-hospitals-south-bay/access-south-bay",
+     "page would not load"
+    ],
+    [
+     "Los Angeles Regional Food Bank pet food",
+     "https://www.lafoodbank.org/stories/more-than-kibble-a-lifeline-for-pets-at-the-food-bank/",
+     "no prices or services published"
+    ],
+    [
+     "Pets of the Homeless Pet Food Bank",
+     "https://petsofthehomeless.org/get-help/find-locations/the-pet-food-bank/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Morgan Hill": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
+     "https://www.hssv.org/mobile-sn/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Vaccine and Microchip Clinics",
+     "https://www.hssv.org/vaccine-and-wellness/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Spay and Neuter",
+     "https://www.hssv.org/spay-neuter-vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "City of Morgan Hill Animal Services",
+     "https://www.morganhill.ca.gov/130/Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "MedVet Silicon Valley",
+     "https://www.medvet.com/?p=16111",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group San Jose",
+     "https://www.veterinaryemergencygroup.com/locations/california/san-jose",
+     "no prices or services published"
+    ],
+    [
+     "Santa Clara County Animal Services",
+     "https://animals.santaclaracounty.gov",
+     "page would not load"
+    ],
+    [
+     "Silicon Valley Veterinary Specialists",
+     "https://my.vetmatrix.com/0010617",
+     "page would not load"
+    ],
+    [
+     "Petco Veterinary Hospital Morgan Hill",
+     "https://stores.petco.com/ca/morganhill/vet-hospital-morganhill-ca-1329.html",
      "page would not load"
     ]
    ]
