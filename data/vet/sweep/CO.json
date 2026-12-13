@@ -1644,6 +1644,262 @@
     "https://www.thefelinefix.org/faqs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Guardian Angel Veterinary Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Westminster",
+   "street": "7243 Federal Blvd, Unit 150",
+   "zip": "80030",
+   "phone": "",
+   "website": "https://gavccolorado.com/",
+   "service_area": "Westminster, Denver, Thornton and the rest of Colorado",
+   "run_by": "private low-cost surgery, dental and vaccine clinic",
+   "about": "Guardian Angel Veterinary Care is a Westminster clinic focused on low-cost spay and neuter, surgery, dental care and vaccinations for dogs and cats. It publishes a full itemized price list and a cost estimator on its website. It does not offer sick visits, wellness exams or regular checkups, and it refers those to full-service clinics. Spay and neuter prices include general anesthesia and three days of pain medication. Contact is by text message only, and surgeries need a confirmed appointment.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "surgery",
+    "dental care",
+    "vaccinations",
+    "deworming"
+   ],
+   "eligibility": "Pets must be spayed or neutered before or during surgery to use the low-cost surgery pricing; this does not apply to vaccines. Spay and neuter pets age 7 or older need an upgrade package. Cats and dogs only; no wellness or sick visits.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs",
+     "price": "$170",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog spay 25-50 lbs",
+     "price": "$205",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog spay 51-100 lbs",
+     "price": "$260",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog spay over 100 lbs",
+     "price": "$345",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs",
+     "price": "$160",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog neuter 25-50 lbs",
+     "price": "$185",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog neuter 51-100 lbs",
+     "price": "$255",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "dog neuter over 100 lbs",
+     "price": "$295",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "upgrade package (required age 7+ for spay/neuter)",
+     "price": "$175",
+     "as_shown": "December 9, 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine for dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine for dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine for dogs",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline panleukopenia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine walk-in fee per pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay, neuter and vaccine appointments are booked through the online client portal; surgery can also be scheduled by text. No walk-in surgeries. Vaccine walk-ins accepted with an extra fee per pet (estimated wait 1-3 hours). Text-only line, replies during business hours.",
+   "hours": "Monday-Saturday 8 am-5 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, major credit cards and Apple Pay; accepts CareCredit, ScratchPay and Cherry financing. No in-house payment plan. No checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://gavccolorado.com/",
+    "https://gavccolorado.com/pricing/",
+    "https://gavccolorado.com/services/spay-neuter/",
+    "https://gavccolorado.com/services/vaccinations/",
+    "https://gavccolorado.com/frequently-asked-questions/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Monarch Animal Health Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Westminster",
+   "street": "5044 W 92nd Ave, Unit C1",
+   "zip": "80031",
+   "phone": "(720) 998-0896",
+   "website": "https://monarchanimal.com/",
+   "service_area": "Westminster and the Denver metro area; community TNR groups",
+   "run_by": "community veterinary clinic",
+   "about": "Monarch Animal Health Center is a Westminster clinic that describes its mission as accessible, affordable care for community dogs and cats. It runs scheduled spay and neuter surgery days, typically Monday, Friday and Saturday, and weekly vaccine clinics. A published price list covers weight-tiered dog surgery, cat surgery, tests and vaccines. Surgeries include pain medication, an e-collar and a nail trim. It also takes feral cats for community trap-neuter-return programs at discounted rates, by emailed arrangement.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "weekly vaccine clinics",
+    "microchips",
+    "FeLV/FIV testing",
+    "trap-neuter-return surgeries"
+   ],
+   "eligibility": "Feral cat TNR drop-offs must arrive in traps and be arranged by email in advance; cats in carriers or declining ear-tips are charged the pet-cat fee.",
+   "prices": [
+    {
+     "item": "dog spay or neuter 2-20 lbs",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 21-60 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 61-100 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 100-150 lbs",
+     "price": "$395",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 150-250 lbs",
+     "price": "$495",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal analysis",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (pyrantel)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies and DAPP, dog",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies and FVRCP, cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online through the clinic's online booking link; TNR groups email the clinic with trap counts and details. Feral cat drop-off 7:30-8:00 am on TNR days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://monarchanimal.com/",
+    "https://monarchanimal.com/pricing/",
+    "https://monarchanimal.com/tnr/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1725,6 +1981,49 @@
      "Humane Colorado Buddy Center",
      "https://humanecolorado.org/location/buddy-center/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Westminster": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 0,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Guardian Angel Veterinary Care",
+     "https://gavccolorado.com/",
+     "recorded"
+    ],
+    [
+     "Monarch Animal Health Center",
+     "https://monarchanimal.com/",
+     "recorded"
+    ],
+    [
+     "CityVet Westminster",
+     "https://www.cityvet.com/location/westminster/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Westminster",
+     "https://www.banfield.com/veterinarians/co/westminster/wtm",
+     "not low-cost"
+    ],
+    [
+     "Foothills Animal Shelter Better Together Program",
+     "https://foothillsanimalshelter.org/better-together/",
+     "already have"
+    ],
+    [
+     "Second Chances Veterinary Care",
+     "https://secondchancesvetcare.com/",
+     "page would not load"
+    ],
+    [
+     "City of Westminster pet food bank notice",
+     "https://www.westminsterco.gov/News/struggling-to-provide-food-for-your-pet",
+     "page would not load"
     ]
    ]
   }
