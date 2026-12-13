@@ -1365,6 +1365,37 @@
     "https://www.secondchanceanimals.org/pet-food-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Veterinary Emergency Group Cambridge",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cambridge",
+   "street": "357-359 Fresh Pond Pkwy",
+   "zip": "02138",
+   "phone": "617-804-0103",
+   "website": "https://veterinaryemergencygroup.com/locations/cambridge-ma",
+   "service_area": "Cambridge and Greater Boston",
+   "run_by": "Veterinary Emergency Group, emergency animal hospital chain",
+   "about": "Veterinary Emergency Group runs an emergency animal hospital on Fresh Pond Parkway in Cambridge. The hospital's own web page is titled as a 24 hour emergency vet that is open 24/7, and the City of Cambridge Animal Commission lists it first among the 24-hour emergency veterinary clinics for residents. It is a full-price emergency hospital rather than a low-cost clinic, recorded so owners in the Cambridge, Somerville and Boston area know where to go for urgent overnight and weekend care.",
+   "services": [
+    "24-hour emergency veterinary care",
+    "urgent care for illness and injury"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 617-804-0103 or go to the hospital; the hospital page states it is open 24/7.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://veterinaryemergencygroup.com/locations/cambridge-ma",
+    "https://cambridgema.gov/Departments/animalcommission/veterinarycarepetresources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1885,6 +1916,49 @@
     [
      "Second Chance Animal Services Community Veterinary Hospitals",
      "https://www.secondchanceanimals.org/s-n/",
+     "already have"
+    ]
+   ]
+  },
+  "Newton": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Veterinary Emergency Group Newton",
+     "https://veterinaryemergencygroup.com/locations/newton-ma",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Cambridge",
+     "https://veterinaryemergencygroup.com/locations/cambridge-ma",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Newton",
+     "https://www.banfield.com/veterinarians/ma/newton/net",
+     "not low-cost"
+    ],
+    [
+     "Small Door Veterinary Newton Centre",
+     "https://smalldoorvet.com/locations/boston/newton-centre",
+     "not low-cost"
+    ],
+    [
+     "Newton Animal Hospital (Thrive)",
+     "https://thrivepetcare.com/locations/massachusetts/newton/newton-animal-hospital",
+     "page would not load"
+    ],
+    [
+     "City of Newton food resources",
+     "https://newtonma.gov/government/health-human-services/social-services/food-resources",
+     "page would not load"
+    ],
+    [
+     "MSPCA-Angell Emergency and Critical Care",
+     "https://www.mspca.org/angell_services/247-emergency-and-critical-care-medicine/",
      "already have"
     ]
    ]
