@@ -1303,6 +1303,38 @@
     "https://southshorehumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "BluePearl Pet Hospital Framingham",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Framingham",
+   "street": "659 Worcester Rd #9",
+   "zip": "01701",
+   "phone": "781-684-8387",
+   "website": "https://bluepearlvet.com/hospital/framingham-ma/specialties-services/emergency-medicine/",
+   "service_area": "MetroWest Massachusetts",
+   "run_by": "BluePearl Pet Hospital, veterinary specialty and emergency hospital group",
+   "about": "BluePearl Pet Hospital in Framingham is an emergency and specialty animal hospital on Worcester Road. Its own site lists emergency care as available 24 hours a day, every day, with specialty services seen by appointment. The emergency team treats urgent illness and injury in pets. A cardiology practice shares the building and also lists the hospital as offering round-the-clock emergency services. This is a full-price hospital, recorded here so owners know where to find overnight and weekend emergency care in the Framingham area.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty services by appointment",
+    "critical care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 781-684-8387 or visit the hospital; emergencies are seen 24/7.",
+   "hours": "Emergency: 24/7; specialty: by appointment",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/hospital/framingham-ma/specialties-services/emergency-medicine/",
+    "https://www.cvcavets.com/locations/framingham/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1671,6 +1703,82 @@
     [
      "Merwin Memorial Free Clinic for Animals",
      "https://www.mspca.org/clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Fall River": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Rescue League of Boston Spay Waggin (Fall River clinics)",
+     "https://www.arlboston.org/arl-partners-with-maf-for-fall-river-spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society Southcoast",
+     "https://www.humanesocietysouthcoast.org/",
+     "page would not load"
+    ],
+    [
+     "Faxon Animal Care and Adoption Center",
+     "https://faxonanimalcare.org/",
+     "page would not load"
+    ],
+    [
+     "Forever Paws Animal Shelter",
+     "https://www.foreverpawsanimalshelter.org/",
+     "page would not load"
+    ],
+    [
+     "City of Fall River",
+     "https://www.fallriverma.gov/",
+     "no prices or services published"
+    ],
+    [
+     "ShotVet",
+     "https://www.shotvet.com/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Framingham": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Framingham",
+     "https://bluepearlvet.com/hospital/framingham-ma/specialties-services/emergency-medicine/",
+     "recorded"
+    ],
+    [
+     "CVCA Framingham",
+     "https://www.cvcavets.com/locations/framingham/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Framingham",
+     "https://www.banfield.com/locations/veterinarians/ma/framingham/frh",
+     "not low-cost"
+    ],
+    [
+     "Tufts Lerner Clinic HQHV",
+     "https://vetmed.tufts.edu/specialty-services-0/hqhv-clinic",
+     "already have"
+    ],
+    [
+     "MetroWest Humane Society",
+     "https://metrowesthumanesociety.org/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
      "already have"
     ]
    ]
