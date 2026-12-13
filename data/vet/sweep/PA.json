@@ -3706,6 +3706,37 @@
     "https://projecteaston.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Humane Society of Cambria County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Johnstown",
+   "street": "743 Galleria Drive Extension",
+   "zip": "15904",
+   "phone": "(814) 535-6116",
+   "website": "https://www.humanecambria.org/pet-food-assistance/",
+   "service_area": "Cambria County, PA",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Cambria County keeps a food pantry for people who need dog or cat food. Pickup is in the shelter lobby on the first Wednesday of each month, while supplies last. Each person or family is asked to take food only once every four weeks so the pantry can reach more households, and the shelter describes the pantry as a short-term bridge between paychecks or during sudden hardship, not an ongoing food source. People with a pet food emergency can call the shelter.",
+   "services": [
+    "free dog and cat food pickup",
+    "emergency pet food by phone request"
+   ],
+   "eligibility": "For people in need of dog or cat food; limit of one pickup per person or family every four weeks.",
+   "prices": [],
+   "booking": "Walk in to the shelter lobby on pickup day; call 814-535-6116 for a pet food emergency.",
+   "hours": "Food pickup: first Wednesday of every month, 12-5 PM, while supplies last. Shelter hours: Tue 12-5, Wed 12-5, Thu 12-7, Fri 12-5, Sat 12-4, closed Sun and Mon.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanecambria.org/pet-food-assistance/",
+    "https://www.humanecambria.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4258,6 +4289,87 @@
      "Eastern Pennsylvania Veterinary Medical Center",
      "https://www.epvmc.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Johnstown": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Cambria County",
+     "https://www.humanecambria.org/",
+     "recorded"
+    ],
+    [
+     "Johnstown Animal Welfare Society",
+     "https://www.zeffy.com/en-US/ticketing/spay-and-neuter-clinic",
+     "page would not load"
+    ],
+    [
+     "St. Mark's Episcopal Church Pet Food Pantry",
+     "https://www.stmarksjohnstown.org/",
+     "page would not load"
+    ],
+    [
+     "Cambria Veterinary Care",
+     "https://www.cambriaveterinarycare.com/",
+     "page would not load"
+    ],
+    [
+     "PetVet Johnstown",
+     "https://locations.petvet.vippetcare.com/pa/johnstown/640-galleria-dr/1656/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Franklin Park": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Friends Animal Wellness Center",
+     "https://thinkingoutsidethecage.org/",
+     "already have"
+    ],
+    [
+     "Animal Friends Chow Wagon Pet Food Pantry",
+     "https://thinkingoutsidethecage.org/programs-services/chow-wagon/",
+     "already have"
+    ],
+    [
+     "Humane Animal Rescue of Pittsburgh Veterinary Centers",
+     "https://humaneanimalrescue.org/veterinary-care/",
+     "already have"
+    ],
+    [
+     "Ellie's Pet Pantry (Humane Animal Rescue of Pittsburgh)",
+     "https://humaneanimalrescue.org/feeding-pittsburgh-pets/",
+     "already have"
+    ],
+    [
+     "City of Pittsburgh Spay and Neuter Programs",
+     "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program",
+     "already have"
+    ],
+    [
+     "MedVet Pittsburgh Emergency and Specialty Hospital",
+     "https://www.medvet.com/location/pittsburgh/",
+     "already have"
+    ],
+    [
+     "VEG Cranberry Emergency Vet",
+     "https://www.veg.com/locations/pennsylvania/cranberry",
+     "already have"
+    ],
+    [
+     "Greater Pittsburgh Community Food Bank pet resources",
+     "https://pittsburghfoodbank.org/resource_types/pets/",
+     "no prices or services published"
     ]
    ]
   }
