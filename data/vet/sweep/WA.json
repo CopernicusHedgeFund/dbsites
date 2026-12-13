@@ -4190,6 +4190,107 @@
     "https://www.petemergencyservices.com/emergency"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Snohomish Community Food Bank Pet Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Snohomish",
+   "street": "1330 Ferguson Park Road",
+   "zip": "98290",
+   "phone": "(360) 568-7993",
+   "website": "https://snohomishfoodbank.org/",
+   "service_area": "Snohomish area; food bank visits once a week per client",
+   "run_by": "nonprofit food bank (501(c)(3))",
+   "about": "The Snohomish Community Food Bank is a nonprofit that serves nutritious food to families in need, and its Pet Food Program supplies dog and cat food to clients alongside regular groceries. The food bank sits behind the National Guard Armory, fire station and Haggen grocery complex off Avenue D. Clients may visit once each week during two grocery services, with the first hour of each reserved for seniors aged 62 and older. The site does not state income rules or how much pet food is given per visit; the director can be reached for program questions.",
+   "services": [
+    "dog and cat food through the Pet Food Program",
+    "grocery shopping services twice a week",
+    "senior-first shopping hour for ages 62+",
+    "pre-pack groceries for unhoused clients"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during shopping hours; one visit per client each week. Questions: call (360) 568-7993.",
+   "hours": "Seniors 62+: Tue 3-4 pm, Fri 10-11 am. General: Tue 4-6 pm, Fri 11 am-1 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://snohomishfoodbank.org/programs/",
+    "https://snohomishfoodbank.org/get-help/",
+    "https://snohomishfoodbank.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "HappyPaws Farm Humane Society",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Arlington",
+   "street": "19933 Old Burn Rd",
+   "zip": "",
+   "phone": "(360) 652-5844",
+   "website": "https://www.dogscats.org/",
+   "service_area": "Arlington, Stanwood and surrounding northern Snohomish County",
+   "run_by": "nonprofit no-kill humane society sanctuary (501(c)(3))",
+   "about": "HappyPaws Farm is a no-kill nonprofit animal sanctuary in Arlington. Besides sheltering dogs and cats, it runs a pet food bank for low-income households and people on food stamps, and puts spay and neuter surgery for owned pets of low-income people among its major goals. Its programs page says it also provides free veterinary care for people on SSI, welfare or similar assistance, as funding allows, plus help with flea control, wormings, dog houses and fencing. No prices or income limits are published, so contact the sanctuary to ask what is available.",
+   "services": [
+    "pet food bank for low-income owners",
+    "spay and neuter for pets of low-income owners",
+    "free veterinary care for people on SSI or welfare as funding allows",
+    "flea control and worming help"
+   ],
+   "eligibility": "Pet food bank: low-income households on food stamps who have animals. Free vet care: people on SSI, welfare or similar assistance, as funding allows. No income figures published.",
+   "prices": [],
+   "booking": "Call (360) 652-5844 or email the sanctuary; the facility is open Saturday and Sunday afternoons and weekdays by afternoon appointment only.",
+   "hours": "Sat 1-5 pm, Sun 2-5 pm, weekdays by afternoon appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dogscats.org/",
+    "https://www.dogscats.org/programs.htm",
+    "https://www.dogscats.org/contactus.htm"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Purrfect Pals Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "360-652-9611",
+   "website": "https://purrfectpals.org/foodbank/",
+   "service_area": "Puget Sound Region; cat food for owned or free-roaming cats, also passed to local food banks",
+   "run_by": "nonprofit cat sanctuary and adoption organization",
+   "about": "Purrfect Pals, a cat organization working in the Puget Sound region since 1988, collects donated pet food and supplies and gives them to community members who need help feeding owned cats and dogs or free-roaming cats. It also passes cat and kitten food to local food banks. The stated goal is to keep cats from landing in shelters when their owners hit a crisis. The pages read do not give pickup hours, an address, or any income rule, so ask by phone or email before visiting.",
+   "services": [
+    "pet food and supplies for people who need help feeding cats",
+    "cat food passed to local food banks",
+    "humane trap rental"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the organization at 360-652-9611 or cats@purrfectpals.org to ask about help; donation questions go to the engagement manager.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats mainly; owned dogs also mentioned",
+   "src": [
+    "https://purrfectpals.org/foodbank/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5560,6 +5661,92 @@
     [
      "Clark County spay and neuter information page",
      "https://clark.wa.gov/community-development/spaying-or-neutering",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Smokey Point": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "HappyPaws Farm Humane Society",
+     "https://www.dogscats.org/",
+     "recorded"
+    ],
+    [
+     "Purrfect Pals Community Pet Food Bank",
+     "https://purrfectpals.org/foodbank/",
+     "recorded"
+    ],
+    [
+     "Snohomish Community Food Bank Pet Food Program",
+     "https://snohomishfoodbank.org/",
+     "recorded"
+    ],
+    [
+     "Everett Animal Shelter",
+     "https://www.everettwa.gov/1190/Animal-Shelter",
+     "page would not load"
+    ],
+    [
+     "Pilchuck Veterinary Hospital",
+     "https://thrivepetcare.com/locations/washington/snohomish/pilchuck-veterinary-hospital",
+     "page would not load"
+    ],
+    [
+     "VEG Lynnwood emergency hospital",
+     "https://www.veg.com/locations/washington/lynnwood",
+     "not low-cost"
+    ],
+    [
+     "Snohomish County food resources",
+     "https://www.snohomishcountywa.gov/6751/Food-Resources-in-Snohomish-County",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Snohomish": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Snohomish Community Food Bank Pet Food Program",
+     "https://snohomishfoodbank.org/",
+     "recorded"
+    ],
+    [
+     "HappyPaws Farm Humane Society",
+     "https://www.dogscats.org/",
+     "recorded"
+    ],
+    [
+     "Purrfect Pals Community Pet Food Bank",
+     "https://purrfectpals.org/foodbank/",
+     "recorded"
+    ],
+    [
+     "City of Snohomish food resources",
+     "https://www.snohomishwa.gov/925/Food-Resources",
+     "no prices or services published"
+    ],
+    [
+     "Snohomish County food resources",
+     "https://www.snohomishcountywa.gov/6751/Food-Resources-in-Snohomish-County",
+     "no prices or services published"
+    ],
+    [
+     "VEG Lynnwood emergency hospital",
+     "https://www.veg.com/locations/washington/lynnwood",
+     "not low-cost"
+    ],
+    [
+     "Mill Creek pet food pantry news item",
+     "https://millcreekwa.gov/city_government/communications___marketing/news/pet_food_pantry_to_open_in_mill_creek",
      "no prices or services published"
     ]
    ]
