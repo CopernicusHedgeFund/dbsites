@@ -2199,6 +2199,124 @@
     "https://bluepearlvet.com/hospital/buffalo-ny/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Broome County Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Binghamton",
+   "street": "167 Conklin Ave",
+   "zip": "13903",
+   "phone": "(607) 724-3709",
+   "website": "https://bchumanesoc.com/services/spay-neuter/",
+   "service_area": "Broome County",
+   "run_by": "Broome County Humane Society",
+   "about": "The Broome County Humane Society in Binghamton runs a low-cost spay and neuter program with Shelter Outreach Services for residents who cannot afford the fees at a regular vet. It also hosts a free monthly rabies and distemper vaccine clinic on Tuesday evenings, with a 10 dollar cash donation requested but not required, and a public pet pantry every Wednesday morning at the grooming entrance on Hall Street. Dog applications can face longer waits than cats.",
+   "services": [
+    "low-cost spay and neuter by application",
+    "free monthly rabies and distemper vaccine clinic",
+    "public pet pantry on Wednesdays 10am to noon",
+    "microchips"
+   ],
+   "eligibility": "Spay/neuter is for residents who cannot afford regular vet fees; apply online or at the shelter. Vaccine clinic: one dog or crate per person, dogs leashed, cats crated.",
+   "prices": [
+    {
+     "item": "Dog spay",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog neuter (extra charge for large dogs)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat spay",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat neuter",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Extra charge if in heat, pregnant or cryptorchid",
+     "price": "up to $85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rabies vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Distemper vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip, cats",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip, dogs",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Monthly vaccine clinic, per vaccination (donation requested, not required)",
+     "price": "$10 cash donation",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online or at the shelter; scheduler 607-724-3709 ext. 106. Vaccine clinics are walk-in, Tuesdays 5:30 to 7:00pm on posted dates.",
+   "hours": "Tue-Fri 12-5pm, Sat 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card for surgery fees, due at drop-off",
+   "species": "dogs and cats",
+   "src": [
+    "https://bchumanesoc.com/services/spay-neuter/",
+    "https://bchumanesoc.com/services/vaccine-clinic/",
+    "https://bchumanesoc.com/event/3730/all/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Green Acres Veterinary Center Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Tonawanda",
+   "street": "2060 Niagara Falls Blvd",
+   "zip": "14150",
+   "phone": "(716) 694-0122",
+   "website": "https://greenacresveterinarycenter.com/emergency/",
+   "service_area": "Buffalo area and Niagara Frontier",
+   "run_by": "Buffalo Veterinary Group",
+   "about": "Green Acres Veterinary Center in Tonawanda runs a veterinary emergency center that states it is open 24 hours a day, 7 days a week, 365 days a year, including holidays. No appointment is needed; owners are asked to head to the hospital and call the front desk so staff can prepare for arrival. It is a full-price hospital, recorded here as an emergency option, and its site also lists a page of non-profit emergency funds.",
+   "services": [
+    "24/7 emergency care",
+    "walk-in emergencies with a call to the front desk"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment; call (716) 694-0122 on the way.",
+   "hours": "Emergency 24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://greenacresveterinarycenter.com/emergency/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2849,6 +2967,82 @@
      "Rochester Emergency Veterinary Services",
      "https://rocemergencyvet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Amherst": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Green Acres Veterinary Center Emergency",
+     "https://greenacresveterinarycenter.com/emergency/",
+     "recorded"
+    ],
+    [
+     "West Side Pet Clinic Buffalo",
+     "https://www.westsidepetsbuffalo.com/about/our-hospital/",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Buffalo (Cheektowaga)",
+     "https://bluepearlvet.com/hospital/buffalo-ny/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Vaccine and Microchip Clinics",
+     "https://yourspca.org/petfoodpantry/",
+     "already have"
+    ],
+    [
+     "Operation PETS Spay/Neuter Clinic of Western New York",
+     "https://www.operationpets.org/",
+     "already have"
+    ],
+    [
+     "Erie County Department of Health rabies clinics",
+     "https://www3.erie.gov/envhealth/rabies-vaccination-clinics-pet-health",
+     "page would not load"
+    ]
+   ]
+  },
+  "Binghamton": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Broome County Humane Society",
+     "https://bchumanesoc.com/services/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "S.P.E.A.K. Animal Hospital",
+     "https://speakanimalhospital.org/",
+     "not low-cost"
+    ],
+    [
+     "Dickin Memorial Animal Hospital",
+     "https://dickinmemorialanimalhospital.com/pet-emergency-services-endicott-binghampton-apalachin/",
+     "not low-cost"
+    ],
+    [
+     "Broome County Health Department Rabies Program",
+     "https://broomecountyny.gov/shelter/rabies",
+     "no prices or services published"
+    ],
+    [
+     "Community Foundation for South Central New York Emergency Animal Care Response F",
+     "https://donorswhocare.org/emergency-animal-care-response-fund/",
+     "no prices or services published"
+    ],
+    [
+     "Cornell Southside Healthy Pet Clinic",
+     "https://www.vet.cornell.edu/impact/community-impact/southside-community-clinic",
+     "no prices or services published"
     ]
    ]
   }
