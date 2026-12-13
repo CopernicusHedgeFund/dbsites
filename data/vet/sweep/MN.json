@@ -1077,6 +1077,39 @@
     "https://cesmn.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "VEG ER for Pets Woodbury (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Woodbury",
+   "street": "720 Commons Drive, Suite 130",
+   "zip": "55125",
+   "phone": "(651) 615-1392",
+   "website": "https://www.veg.com/locations/minnesota/woodbury",
+   "service_area": "Woodbury and the east Twin Cities metro, including Cottage Grove, Maplewood and Oakdale",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "VEG ER for Pets in Woodbury is an emergency and urgent-care animal hospital that says it is open around the clock, every day, including weekends and holidays. It works on a walk-in basis only: appointments are neither needed nor taken, though pet owners may phone ahead or ask staff to meet them at the door for help getting an animal inside. It sees dogs, cats, birds and exotic pets, keeps surgical and hospitalized patients overnight, and coordinates with the family veterinarian. It sits on Commons Drive off Tamarack Road, east of Minneapolis, close to Cottage Grove, Maplewood and Oakdale. The site publishes no prices.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "overnight hospitalization",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call ahead; no appointments needed or taken.",
+   "hours": "Open 24 hours, 7 days a week, including weekends and holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/woodbury-mn"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1425,6 +1458,102 @@
     [
      "Tri-County Humane Society",
      "https://tricountyhumanesociety.org/low-cost-spay-neuter/",
+     "already have"
+    ]
+   ]
+  },
+  "Woodbury": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VEG ER for Pets Woodbury",
+     "https://www.veg.com/lp/woodbury-mn",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Woodbury",
+     "https://www.banfield.com/locations/veterinarians/mn/woodbury/woo",
+     "not low-cost"
+    ],
+    [
+     "Well Haven Pet Health",
+     "https://www.wellhavenpethealth.com/",
+     "not low-cost"
+    ],
+    [
+     "Carver Lake Veterinary Center",
+     "https://www.carverlakevet.com/",
+     "not low-cost"
+    ],
+    [
+     "Valley Creek Animal Hospital",
+     "https://www.valleycreekanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Hudson Road Animal Hospital",
+     "https://www.hudsonroadanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/vetcenters",
+     "already have"
+    ],
+    [
+     "The Bond Between Low Cost Community Pet Clinics",
+     "https://www.thebondbetween.org/community-engagement/community-pet-clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Edina": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Banfield Pet Hospital Edina",
+     "https://www.banfield.com/veterinarians/mn/edina/edi",
+     "not low-cost"
+    ],
+    [
+     "Edina Pet Hospital",
+     "https://www.edinapethospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Southdale Pet Hospital",
+     "https://www.southdalepethospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Vet Partners Edina",
+     "https://www.vetpartnersedina.com/",
+     "page would not load"
+    ],
+    [
+     "Mission Animal Hospital",
+     "https://www.missionah.org/",
+     "already have"
+    ],
+    [
+     "ValueCare Veterinary Clinic",
+     "https://www.valuecarevet.com/",
+     "already have"
+    ],
+    [
+     "Animal Care Foundation of Minnesota",
+     "https://animalcarefoundation.org/",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
      "already have"
     ]
    ]
