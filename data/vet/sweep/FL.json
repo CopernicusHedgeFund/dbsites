@@ -194,11 +194,15 @@
    "state": "FL",
    "name": "Humane Society of Greater Miami Wags & Wellness Care Clinic",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
    "city": "North Miami Beach",
+   "street": "16101 West Dixie Highway",
+   "zip": "33160",
    "phone": "(305) 696-0800",
    "website": "https://www.humanesocietymiami.org/",
    "service_area": "Miami-Dade County",
@@ -207,28 +211,70 @@
    "services": [
     "annual veterinarian exams",
     "vaccinations",
+    "microchips",
     "heartworm, FIV and FeLV testing",
     "heartworm and flea prevention",
     "Miami-Dade rabies tags",
     "bloodwork",
     "heartworm treatment",
-    "spay/neuter surgery"
+    "spay/neuter surgery",
+    "euthanasia for dogs"
    ],
-   "eligibility": "",
+   "eligibility": "Not equipped for sick or injured animals; community cats are seen for spay/neuter only; Miami-Dade low-income rabies tag rate requires qualifying benefits.",
    "prices": [
     {
      "item": "DVM exam",
-     "price": "$45",
+     "price": "$45.00",
      "as_shown": "December 2026"
     },
     {
      "item": "walk-in DVM exam",
-     "price": "$55",
+     "price": "$55.00",
      "as_shown": "December 2026"
     },
     {
      "item": "tech exam (anal glands, nail trim, ear cleaning)",
      "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog or cat)",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine 1 year",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP",
+     "price": "$34.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$38.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine 1 year",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$38.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FIV/FeLV/heartworm test",
+     "price": "$50.00",
      "as_shown": "December 2026"
     },
     {
@@ -242,13 +288,38 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "basic feline wellness bloodwork",
-     "price": "$139",
+     "item": "all-in-one growing kitty wellness package",
+     "price": "$355",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "all-in-one growing puppy wellness package",
+     "price": "$348",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic wellness bloodwork (dog or cat)",
+     "price": "$139.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia injection (dogs)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Miami-Dade 1-year rabies tag, spayed/neutered dog",
+     "price": "$36.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Miami-Dade rabies tag, low-income benefits, spayed/neutered",
+     "price": "$6.00",
      "as_shown": "December 2026"
     }
    ],
    "booking": "Book an appointment online (non-refundable $25 deposit) or walk in. Enter through the shelter main doors and check in at the front counter; dogs on leash, cats in carriers. Spay/neuter appointments are booked separately.",
-   "hours": "Tuesday-Saturday 8:00 AM-12:00 PM and 1:00 PM-4:00 PM",
+   "hours": "Tuesday-Saturday 8:00 AM-12:00 PM and 1:00 PM-4:00 PM (closed 12-1 for lunch)",
    "open_24h_confirmed": false,
    "payment": "Clinic financing options page listed on the site.",
    "species": "dogs and cats",
@@ -4814,6 +4885,37 @@
     "https://www.cindyspets.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Greater Miami Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "North Miami Beach",
+   "street": "16101 West Dixie Highway",
+   "zip": "33160",
+   "phone": "(305) 696-0800",
+   "website": "https://www.humanesocietymiami.org/",
+   "service_area": "Miami-Dade County; open to pet owners and community cat caretakers",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Greater Miami runs a Community Pet Support Program and Pet Pantry for families who are struggling with the cost of keeping their animals. The pantry is open to the public every day at the Soffer and Fine Adoption Center in North Miami Beach. Pet owners and community cat caretakers can pick up as much as two weeks of supplies at a time. Items can include wet or dry food, treats, carriers, crates and leashes, depending on what donors have given.",
+   "services": [
+    "free pet food and supplies",
+    "community cat caretaker supplies",
+    "carriers, crates and leashes when available"
+   ],
+   "eligibility": "Open to the public; pet owners and community cat caretakers; maximum of two weeks of supplies at a time; offerings vary with donations.",
+   "prices": [],
+   "booking": "Walk in at the Soffer and Fine Adoption Center; no appointment mentioned.",
+   "hours": "Daily 9:00am-7:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietymiami.org/?p=2156"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5941,6 +6043,92 @@
     [
      "Sebastian Animal and Bird Hospital",
      "https://www.sebastianveterinarian.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Aventura": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Miami Wags & Wellness Care Clinic",
+     "https://www.humanesocietymiami.org/?p=2004685",
+     "updated"
+    ],
+    [
+     "Humane Society of Greater Miami Community Pet Pantry",
+     "https://www.humanesocietymiami.org/?p=2156",
+     "recorded"
+    ],
+    [
+     "ASPCA Miami Community Veterinary Center",
+     "https://www.aspca.org/miami-initiative/faq-resources-miami-dade-county-residents",
+     "already have"
+    ],
+    [
+     "City of Miami Beach and Miami-Dade Animal Services WOW Mobile",
+     "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach",
+     "already have"
+    ],
+    [
+     "Miami-Dade Animal Services",
+     "https://www.miamidade.gov/global/animals/home.page",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Miami",
+     "https://www.veg.com/locations/florida/miami",
+     "no prices or services published"
+    ],
+    [
+     "Thrive Pet Healthcare Specialists Miami Emergency",
+     "https://www.thrivepetcare.com/locations/florida/miami/miami-specialty-emergency/tphs-miami-emergency-care",
+     "page would not load"
+    ],
+    [
+     "Petfolk North Miami Biscayne",
+     "https://petfolk.com/north-miami-biscayne-vet-clinic",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Vineyards": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SNIP Collier Naples Clinic",
+     "https://snipcollier.org/naples-clinic",
+     "already have"
+    ],
+    [
+     "SNIP Collier Immokalee Clinic",
+     "https://snipcollier.org/immokalee-clinic",
+     "already have"
+    ],
+    [
+     "Collier County Domestic Animal Services",
+     "https://www.collier.gov/Resident-Resources/Domestic-Animal-Services",
+     "already have"
+    ],
+    [
+     "Humane Society Naples",
+     "https://www.humanesocietynaples.org/",
+     "already have"
+    ],
+    [
+     "Affordable Petcare Hospital",
+     "https://affordablepetcarehospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Emergency Pet Hospital of Collier County",
+     "https://www.paradisecoast.com/de/node/6606",
      "page would not load"
     ]
    ]
