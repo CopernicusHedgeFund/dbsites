@@ -3220,6 +3220,67 @@
     "https://form.jotform.com/260906797181063"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Athens County Humane Society Low Cost Spay and Neuter Clinics",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Athens",
+   "phone": "740-592-6047",
+   "website": "https://www.athenshumane.org/",
+   "service_area": "Athens County, Ohio (low-income residents only)",
+   "run_by": "nonprofit humane society",
+   "about": "The Athens County Humane Society, volunteer-run since 1910, holds reduced-cost spay and neuter clinics for pets of low-income Athens County residents. Owners sign up through an online registration form, a volunteer then phones to set a clinic date, and a deposit is taken at sign-up. The society also runs a trap-neuter-return program for community cats and employs the county humane agent. It is funded by donations and does not receive tax dollars.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine on surgery day",
+    "trap-neuter-return program for community cats"
+   ],
+   "eligibility": "Only low-income residents of Athens County. Proof of Athens County residency (photo ID, utility bill or similar) plus proof of assistance: Ohio Works First letter, Ohio Direction Card, WIC card, Section 8 voucher, Ohio Medicaid card, Veterans Benefits Administration letter acknowledging service-related disability, SSI benefits letter, Social Security disability letter, or a current tax return showing family income not above 150% of the federal poverty guidelines (bank statements and pay stubs do not qualify).",
+   "prices": [
+    {
+     "item": "dog neuter (male)",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (female)",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine on day of surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable sign-up deposit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the online registration form on the website; a volunteer contacts you to schedule a clinic date. Bring a rabies certificate or vet invoice if the pet is already vaccinated (a tag is not accepted). Missing a confirmed date forfeits the $25 deposit and requires re-registering.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.athenshumane.org/spay-neuter/",
+    "https://www.athenshumane.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4024,6 +4085,87 @@
      "Spay Neuter Allen County",
      "https://bestfriends.org/partners/spay-neuter-allen-county",
      "page would not load"
+    ]
+   ]
+  },
+  "Logan": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Athens County Humane Society",
+     "https://www.athenshumane.org/",
+     "recorded"
+    ],
+    [
+     "Licking County Humane Society",
+     "https://lchspets.org/",
+     "already have"
+    ],
+    [
+     "Hocking County Humane Society",
+     "",
+     "page would not load"
+    ],
+    [
+     "Hocking Hills Animal Clinic",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "Logan Animal Clinic",
+     "",
+     "not low-cost"
+    ],
+    [
+     "Friendly Paws Pet Supply",
+     "https://friendlypawspetsupply.squarespace.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Loveland": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "United Coalition for Animals (UCAN) Spay/Neuter and Vaccine Clinic",
+     "https://ucancincinnati.org/",
+     "already have"
+    ],
+    [
+     "Cincinnati Animal CARE Community Medical Care Program",
+     "https://cincinnatianimalcare.org/",
+     "already have"
+    ],
+    [
+     "SPCA Cincinnati Chow Now Pantry",
+     "https://www.spcacincinnati.org/",
+     "already have"
+    ],
+    [
+     "Clermont County Animal Shelter",
+     "https://clermontcountyohio.gov/animal-shelter",
+     "no prices or services published"
+    ],
+    [
+     "Ohio Alleycat Resource and Spay/Neuter Clinic",
+     "https://ohioalleycat.squarespace.com/",
+     "page would not load"
+    ],
+    [
+     "Pets In Need of Greater Cincinnati",
+     "",
+     "page would not load"
+    ],
+    [
+     "MedVet Cincinnati",
+     "https://www.medvet.com/location/cincinnati/",
+     "already have"
     ]
    ]
   }
