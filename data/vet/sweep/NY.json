@@ -3064,6 +3064,36 @@
     "https://chemungcountyny.gov/CivicAlerts.asp?AID=286"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Princess Bubblegum Foundation (Bronx Veterinary Center)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Bronx",
+   "street": "2460 Webster Avenue",
+   "zip": "10458",
+   "phone": "718-933-1002",
+   "website": "https://bronxvetcenter.com/low-cost-veterinary-options/",
+   "service_area": "Bronx Veterinary Center clients in the Bronx",
+   "run_by": "Veterinary Care Foundation with Bronx Veterinary Center",
+   "about": "The Princess Bubblegum Foundation is a partnership between the Veterinary Care Foundation and Bronx Veterinary Center. It was created after a pet's owners faced euthanasia because they could not afford treatment. The fund is entirely donation-backed and offers funding for discounted and no-charge cases when all other options have failed. The hospital says it cannot offer free care generally, and it points owners who need help to other low-cost options such as the ASPCA community clinics. Owners should ask the hospital directly how to be considered; the page gives no application steps or dollar limits.",
+   "services": [
+    "donation-funded grants for discounted or no-charge veterinary cases",
+    "referrals to other low-cost veterinary options"
+   ],
+   "eligibility": "For cases where all other options have failed; no further criteria published.",
+   "prices": [],
+   "booking": "Call Bronx Veterinary Center at 718-933-1002 (Webster Avenue) or 718-215-7387 (Eastchester Road).",
+   "hours": "Webster Ave: Mon-Thu 9am-6pm; Fri 9am-5pm; Sat 9am-3:30pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bronxvetcenter.com/low-cost-veterinary-options/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4583,6 +4613,97 @@
     [
      "Chemung County Humane Society and SPCA (Adopt-a-Pet)",
      "https://www.adoptapet.com/shelter/86159-chemung-county-humane-society-and-spca-elmira",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bronx": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Princess Bubblegum Foundation (Bronx Veterinary Center)",
+     "https://bronxvetcenter.com/low-cost-veterinary-options/",
+     "recorded"
+    ],
+    [
+     "ASPCA Bronx Community Veterinary Clinic",
+     "https://bronxvetcenter.com/low-cost-veterinary-options/",
+     "already have"
+    ],
+    [
+     "ASPCA Animal Hospital",
+     "https://bronxvetcenter.com/low-cost-veterinary-options/",
+     "already have"
+    ],
+    [
+     "Humane Society of New York Veterinary Hospital",
+     "https://bronxvetcenter.com/low-cost-veterinary-options/",
+     "already have"
+    ],
+    [
+     "NYC Animal Welfare Support for People with Pets",
+     "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page",
+     "no prices or services published"
+    ],
+    [
+     "Animal Alliance NYC Free Pet Food and Supplies",
+     "https://animalalliancenyc.org/need-help/food",
+     "no prices or services published"
+    ],
+    [
+     "Animal Alliance NYC Reduced-Cost Veterinary Care",
+     "https://www.animalalliancenyc.org/needhelp/vetcare.htm",
+     "page would not load"
+    ]
+   ]
+  },
+  "Fairport": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lollypop Farm Vaccination Clinics",
+     "https://lollypop.org/resources/vaccination-clinics",
+     "closed"
+    ],
+    [
+     "Lollypop Farm Additional Resources",
+     "https://www.lollypop.org/resources/additional-resources/",
+     "no prices or services published"
+    ],
+    [
+     "Lollypop Farm Emergency Veterinary Services list",
+     "https://www.lollypop.org/?p=33102",
+     "no prices or services published"
+    ],
+    [
+     "Lollypop Farm Spay/Neuter Incentive Program (SNIP)",
+     "https://www.lollypop.org/services/spayneuter-assistance/",
+     "already have"
+    ],
+    [
+     "Lollypop Farm Pet Pantry",
+     "https://lollypop.org/?p=14539",
+     "already have"
+    ],
+    [
+     "Meals on Wheels Pet Food Program (URMC Home Care)",
+     "https://www.urmc.rochester.edu/home-care/meals-on-wheels/pet-food-program",
+     "already have"
+    ],
+    [
+     "Rochester Community Animal Clinic",
+     "https://www.thrivepetcare.com/locations/new-york/rochester/rochester-community-animal-clinic",
+     "page would not load"
+    ],
+    [
+     "City of Rochester Animal Services Community Pet",
+     "https://cityofrochester.gov/departments/department-recreation-and-human-services-drhs/rochester-animal-services-communit",
      "page would not load"
     ]
    ]
