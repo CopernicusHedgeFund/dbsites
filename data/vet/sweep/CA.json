@@ -7660,6 +7660,179 @@
     "emergency_24h"
    ],
    "city": "Carlsbad"
+  },
+  {
+   "state": "CA",
+   "street": "3341 Vincent Road",
+   "zip": "94523",
+   "phone": "(925) 279-2247",
+   "website": "https://cchumane.org/programs/spayneuter-assistance-program/",
+   "service_area": "Contra Costa County residents",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Contra Costa Humane Society runs a Spay/Neuter Assistance Program for Contra Costa County residents who need affordable spay or neuter surgery. With International Veterinary Outreach and Contra Costa Animal Services it offers a low-cost clinic once a month, and owners apply through a form to see if they qualify. Fees effective February 1, 2026 are $75 for cats, $150 for dogs under 50 pounds and $200 for dogs over 50 pounds, and they include a distemper-type vaccine and a microchip. Owners who cannot pay those fees are invited to get in touch so the society can try to work something out.",
+   "services": [
+    "monthly low-cost spay/neuter clinic for dogs and cats",
+    "FVRCP or DHPP vaccination included",
+    "microchip included"
+   ],
+   "eligibility": "Contra Costa County residents; owners complete an application form to see if they qualify for upcoming clinics.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog under 50 lbs spay/neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 50 lbs spay/neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the application form on the program page; questions to snap@cchumane.org or (925) 279-2247.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Owners who cannot pay the fees are asked to reach out; the society says it will try to work with them.",
+   "species": "dogs and cats",
+   "src": [
+    "https://cchumane.org/programs/spayneuter-assistance-program/"
+   ],
+   "checked": "December 2026",
+   "name": "Contra Costa Humane Society Spay/Neuter Assistance Program (SNAP)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pleasant Hill"
+  },
+  {
+   "state": "CA",
+   "street": "3341 Vincent Road",
+   "zip": "94523",
+   "phone": "(925) 279-2247",
+   "website": "https://cchumane.org/programs/animeals-2/",
+   "service_area": "Contra Costa County",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "AniMeals is a volunteer-run program of Contra Costa Humane Society, started in 2012, that gives supplemental dog and cat food to pet owners in need across Contra Costa County. Volunteers pack bags of food that are handed out through the month at several community locations, and the program says it hands out over 40,000 pounds a year to more than 5,000 pet owners. Partners include Concord Feed Pet Supply, Food Bank of Contra Costa & Solano, Pet Food Express, Target and VCA Encina Veterinary Medical Center. The dates and sites are on the program's distribution schedule, such as a listing at 1301 Alhambra Ave in Martinez.",
+   "services": [
+    "free supplemental dog and cat food",
+    "distribution at several community sites during the month"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "pet food",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the distribution schedule on the AniMeals page for the next date and location.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cchumane.org/programs/animeals-2/"
+   ],
+   "checked": "December 2026",
+   "name": "Contra Costa Humane Society AniMeals Pet Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pleasant Hill"
+  },
+  {
+   "state": "CA",
+   "street": "148 Broadway",
+   "zip": "94804",
+   "phone": "510-573-4660",
+   "website": "https://houserabbit.org/medical",
+   "service_area": "SF Bay Area; the spay/neuter clinic is open to all California residents",
+   "run_by": "nonprofit rabbit welfare organization",
+   "about": "House Rabbit Society's SF Bay Area center in Richmond offers low-cost medical services for pet rabbits that are open to the public. Services are spay and neuter surgery, microchipping and vaccination, all booked online with a signed medical waiver. Rabbit spay and neuter surgeries are usually held on Wednesdays, with the rabbit staying for the day and pickup around 5pm. Appointments are posted quarterly. The center also vaccinates against RHDV2 in a two-shot series 21 days apart, plus an annual booster.",
+   "services": [
+    "low-cost rabbit spay and neuter",
+    "RHDV2 rabbit vaccination",
+    "microchipping",
+    "online scheduling"
+   ],
+   "eligibility": "Spay/neuter clinic is open to all California residents; RHDV2 vaccine for rabbits at least 7 weeks old; medical waiver required.",
+   "prices": [
+    {
+     "item": "rabbit spay or neuter (with $50 non-refundable deposit at scheduling)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "RHDV2 vaccine two-dose series",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "RHDV2 annual booster",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online, then sign the medical waiver; surgeries usually Wednesdays.",
+   "hours": "Spay/neuter surgeries typically Wednesdays, pickup around 5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "rabbits",
+   "src": [
+    "https://houserabbit.org/medical",
+    "https://houserabbit.org/low-cost-spay-and-neuter"
+   ],
+   "checked": "December 2026",
+   "name": "House Rabbit Society Low-Cost Rabbit Medical Services (Richmond)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Richmond"
+  },
+  {
+   "state": "CA",
+   "street": "148 Broadway",
+   "zip": "94804",
+   "phone": "510-573-4660",
+   "website": "https://houserabbit.org/pantry",
+   "service_area": "SF Bay Area",
+   "run_by": "nonprofit rabbit welfare organization",
+   "about": "House Rabbit Society holds a free monthly pantry in Richmond for rabbit owners who are struggling with the cost of care. Each household can take one 5 lb bag of rabbit food pellets, 2 flakes of hay and 10 lbs of litter pellets, and other items such as other pellets, hay varieties, litter boxes, housing supplies and toys are given when available, first come first served. The pantry has no requirements beyond signing in.",
+   "services": [
+    "free rabbit food pellets, hay and litter",
+    "extra housing supplies and toys when available"
+   ],
+   "eligibility": "None; sign in at the pantry.",
+   "prices": [
+    {
+     "item": "rabbit essentials per household",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in and sign in; no application.",
+   "hours": "Every 1st Saturday of the month, 12pm-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "rabbits",
+   "src": [
+    "https://houserabbit.org/pantry"
+   ],
+   "checked": "December 2026",
+   "name": "House Rabbit Society Monthly Rabbit Essentials Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Richmond"
   }
  ],
  "cities2": {
@@ -10120,6 +10293,59 @@
      "County of San Diego Animal Services",
      "https://www.sandiegocounty.gov/content/sdc/das/license-laws/clinic-schedule.html",
      "page would not load"
+    ]
+   ]
+  },
+  "Concord": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Contra Costa Humane Society",
+     "https://www.cchumane.org",
+     "recorded"
+    ],
+    [
+     "House Rabbit Society",
+     "https://houserabbit.org",
+     "recorded"
+    ],
+    [
+     "East Bay SPCA",
+     "https://eastbayspca.org/resources/pet-care-financial-assistance",
+     "already have"
+    ],
+    [
+     "Berkeley Humane",
+     "https://berkeleyhumane.org/community-resources/low-cost-resources/",
+     "already have"
+    ],
+    [
+     "Contra Costa County Animal Services",
+     "https://www.contracosta.ca.gov/4740/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "Joybound (formerly Animal Rescue Foundation)",
+     "https://joybound.org/services/get-help/",
+     "page would not load"
+    ],
+    [
+     "Contra Costa SPCA",
+     "https://www.spcacc.org",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Pleasant Hill",
+     "https://veterinaryemergencygroup.com/locations/pleasant-hill-ca",
+     "no prices or services published"
+    ],
+    [
+     "City of San Ramon Animal Services",
+     "https://www.sanramon.ca.gov/our_city/departments_and_divisions/police/services/animal_services",
+     "no prices or services published"
     ]
    ]
   }
