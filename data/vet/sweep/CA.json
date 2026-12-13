@@ -3825,6 +3825,150 @@
     "https://www.sspca.org/feralcats"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Merced SPCA Free TNVR Program for Community Cats",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Merced",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.mercedspca.org/about-5",
+   "service_area": "Merced; stray community cats only",
+   "run_by": "nonprofit SPCA (501(c)(3), serving Merced County since 1969)",
+   "about": "Merced SPCA runs a free trap-neuter-vaccinate-return program for stray community cats, backed entirely by donations. Each cat gets combo disease testing, spay or neuter surgery, all vaccinations including feline leukemia, and a microchip with a photo on record. Volunteer colony caretakers already look after more than 60 stray cat colonies in Merced. The program is not for pet cats; owners who need a pet fixed are pointed to the group's low-cost clinic sign-up on its website. Appointments are held at the SPCA or a partner vet in Turlock.",
+   "services": [
+    "free trap-neuter-vaccinate-return for stray community cats",
+    "combo testing for common feline diseases",
+    "all vaccinations including FeLV",
+    "microchipping with photo documentation",
+    "humane traps and resources for caretakers"
+   ],
+   "eligibility": "Healthy stray community cats only, trapped by colony caretakers or the public; not for owned pets.",
+   "prices": [],
+   "booking": "Email the SPCA to begin TNVR, identify the cats, choose an appointment location (Merced SPCA for trappers and colony caretakers, or a Turlock vet for the public), then trap safely.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Program is 100% funded by donations.",
+   "species": "cats",
+   "src": [
+    "https://www.mercedspca.org/about-5",
+    "https://www.mercedspca.org/what-we-do"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Milpitas",
+   "street": "901 Ames Ave.",
+   "zip": "95035",
+   "phone": "",
+   "website": "https://www.hssv.org/mobile-sn/",
+   "service_area": "Santa Clara County neighborhoods (locations vary); for owned cats and dogs",
+   "run_by": "nonprofit humane society",
+   "about": "Humane Society Silicon Valley's Wellness Waggin' mobile clinics hold neighborhood spay/neuter days, by appointment on Sundays, at changing locations around Santa Clara County. They serve families who struggle to afford or reach basic veterinary care. Licensed veterinarians and technicians staff them. Prices are bundled: the dog package covers the exam, surgery, vaccines, e-collar, post-op medication, microchip, flea and tick treatment, nail trim and dewormer. The society says it will work with owners who need more financial help.",
+   "services": [
+    "spay and neuter for owned dogs under 40 lbs and cats",
+    "bundled exam, surgery, vaccines and microchip",
+    "flea/tick treatment and dewormer",
+    "sliding help for owners who need more financial support"
+   ],
+   "eligibility": "Residents of Santa Clara County who struggle to provide basic veterinary care because of financial or geographic hardship. Owned cats and dogs only, dogs under 40 lbs (larger dogs use a separate large dog program). Not for stray or community cats.",
+   "prices": [
+    {
+     "item": "Dog or puppy under 40 lbs, bundled spay/neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat or kitten, bundled spay/neuter",
+     "price": "$250",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the form on the HSSV page; appointments only, on Sundays.",
+   "hours": "Sundays by appointment; locations vary",
+   "open_24h_confirmed": false,
+   "payment": "The site says financial help can be arranged on request.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hssv.org/mobile-sn/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Palo Alto Humane Emergency Veterinary Help Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Palo Alto",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.paloaltohumane.org/pet-health-assistance/pet-help/",
+   "service_area": "Santa Clara County residents",
+   "run_by": "nonprofit humane organization",
+   "about": "Palo Alto Humane's Emergency Veterinary Help Program gives one-time grants to people in Santa Clara County who cannot cover an urgent vet bill for a pet with a life-threatening or life-compromising problem. Grants are paid directly to a veterinary clinic in the group's partner network. Applicants must first be turned down by CareCredit and ScratchPay and must show low income. Applicants hear back within 24 hours. It also helps injured community animals and strays through a separate application.",
+   "services": [
+    "one-time grants toward emergency veterinary care",
+    "payments sent directly to the partner veterinary clinic",
+    "help for injured stray and community animals"
+   ],
+   "eligibility": "Pet must be a companion animal with an immediate life-threatening or life-compromising injury or illness and a good to excellent prognosis after a single treatment. Owner must be a Santa Clara County resident, 18 or older, with no Palo Alto Humane help in the last 12 months, rejected by CareCredit and ScratchPay (proof of denial required), and able to show low income, photo ID and photos of the pet. Excludes routine care, non-urgent care and chronic conditions.",
+   "prices": [],
+   "booking": "Complete the online application or print, sign and email the PDF to animalsupport@paloaltohumane.org, or mail it to PO Box 60715, Palo Alto CA 94306; use a partner-network vet.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant paid by check or credit card directly to the veterinary provider.",
+   "species": "companion animals",
+   "src": [
+    "https://www.paloaltohumane.org/pet-health-assistance/pet-help/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Palo Alto Humane Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Palo Alto",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/",
+   "service_area": "Santa Clara County residents; community cats and companion animals",
+   "run_by": "nonprofit humane organization",
+   "about": "Palo Alto Humane offers low-cost and subsidized spay and neuter through partner veterinarians for community cats, companion cats and dogs. A voucher can cover part or all of the surgery plus a rabies vaccine, and is only valid at a partner clinic. Households may fix up to two pets in a calendar year. Rescuers and individuals who help strays can also apply, with a cap per month. The group reports funding more than 600 spays and neuters so far in 2025.",
+   "services": [
+    "spay/neuter vouchers, reduced cost or fully subsidized",
+    "rabies vaccine with surgery",
+    "grants for community cats and strays"
+   ],
+   "eligibility": "Pet parent must live in Santa Clara County and be 18 or older. Cats at least 3.5 lbs or 12 weeks old; males with both testicles descended; female dogs not in heat; no other medical issues blocking surgery. Up to 2 pets per household per year; stray program caps rescuers at 2 felines or exotics or 1 dog per month.",
+   "prices": [],
+   "booking": "Complete the online spay/neuter voucher application, then book at a partner veterinary clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4269,6 +4413,82 @@
     [
      "Animal Assistance League of Orange County",
      "https://www.aaloc.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Merced": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Merced SPCA",
+     "https://www.mercedspca.org/",
+     "recorded"
+    ],
+    [
+     "City of Merced Animal Control",
+     "https://www.cityofmerced.gov/public-safety/animal-control",
+     "page would not load"
+    ],
+    [
+     "Merced County government",
+     "https://www.co.merced.ca.us/",
+     "page would not load"
+    ],
+    [
+     "Valley Animal Hospital of Merced",
+     "https://valleyanimalmerced.com/",
+     "not low-cost"
+    ],
+    [
+     "Mercer Veterinary Clinic for the Homeless",
+     "https://aggielife.ucdavis.edu/MERCER",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Sunnyvale": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
+     "https://www.hssv.org/mobile-sn/",
+     "recorded"
+    ],
+    [
+     "Humane Society Silicon Valley Vaccine Clinics",
+     "https://www.hssv.org/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Pet Pantry",
+     "https://www.hssv.org/pet-pantry/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Mobile Wellness Clinics",
+     "https://www.hssv.org/mobilewellness",
+     "no prices or services published"
+    ],
+    [
+     "Palo Alto Humane Emergency Veterinary Help",
+     "https://www.paloaltohumane.org/pet-health-assistance/pet-help/",
+     "recorded"
+    ],
+    [
+     "Palo Alto Humane Spay and Neuter Program",
+     "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "County of Santa Clara Animal Services",
+     "https://animals.santaclaracounty.gov/node/556",
      "page would not load"
     ]
    ]
