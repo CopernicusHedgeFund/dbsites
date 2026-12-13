@@ -302,5 +302,15 @@
   "checked": "December 9, 2026",
   "terms_url": "",
   "note": "Facts only (names, addresses, phone numbers, hours, services, published prices and eligibility rules), written in our own words with a link to the organization. Read one page at a time by tools/vet_reader.py, which obeys robots.txt, paces requests, refuses directory and social sites and skips bot-check pages. An organization that asks to be removed is removed."
+ },
+ "openstreetmap": {
+  "name": "OpenStreetMap",
+  "sites": [
+   "vet"
+  ],
+  "verdict": "cleared",
+  "checked": "December 13, 2026",
+  "terms_url": "https://www.openstreetmap.org/copyright",
+  "note": "OpenStreetMap data is open data under the Open Database License (ODbL) 1.0. It may be copied and used with credit to OpenStreetMap and its contributors and a link to the license, which pages that use it carry. Used only for the general list of veterinary clinics (name, address, phone, website, hours); names of people are not used."
  }
 }
