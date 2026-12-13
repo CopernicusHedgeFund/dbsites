@@ -248,26 +248,52 @@
    "zip": "15237",
    "phone": "412-847-7004",
    "website": "https://thinkingoutsidethecage.org/vet-clinic/schedule-vet-clinic/",
-   "service_area": "Pittsburgh area",
+   "service_area": "Pittsburgh area, including Butler County residents served by its mobile surgery unit",
    "run_by": "nonprofit animal welfare organization",
-   "about": "Animal Friends, a Pittsburgh nonprofit, runs the Howard Ash Animal Wellness Center on its Camp Horne Road campus. The clinic says spay and neuter, vaccinations and basic wellness care should be accessible and affordable for all pet owners. Care is by appointment only, with no walk-ins and no emergency care, and scheduling fees are collected when booking. Owned cats can be booked for surgery online through a pet portal. Community cat surgeries are currently free, and a separate free spay and neuter program exists for qualifying owners.",
+   "about": "Animal Friends, a Pittsburgh nonprofit, runs the Animal Wellness Center on its Camp Horne Road campus. The clinic offers spay and neuter surgery for owned cats, owned dogs and community cats, plus vaccines and wellness visits, by appointment only. Owned pets pay a scheduling fee that is refundable only with 48 hours notice of cancellation. Surgery prices are posted on its site and cover a brief exam and injectable pain medication; vaccines cost extra. Pediatric surgery is available from 8 weeks of age, though the clinic suggests asking your regular vet first.",
    "services": [
     "spay and neuter for owned cats and dogs",
-    "free surgery for community cats",
+    "feral and outdoor cat package",
     "wellness exams",
-    "vaccinations",
-    "pharmacy"
+    "vaccinations"
    ],
-   "eligibility": "Free spay/neuter program for owned pets has its own qualification page on the site; community cat surgeries are currently free through a foundation grant.",
-   "prices": [],
-   "booking": "New clients register in the online pet portal to book owned-cat surgery; for wellness, vaccines, dogs or community cats email ClinicServices@ThinkingOutsideTheCage.org or call 412-847-7004. Surgery check-in is 7:30-8:30 AM.",
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "owned cat spay or neuter",
+     "price": "$87",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral or outdoor cat package (trapped cats only; includes rabies, FVRCP, ear tip, flea treatment)",
+     "price": "$78",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (male)",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (female)",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling fee for owned pet surgery",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 412-847-7004 to schedule spay/neuter for owned dogs, owned cats or community cats.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "A scheduling fee is required when booking.",
+   "payment": "A $50 scheduling fee is required to book an owned pet's surgery.",
    "species": "dogs and cats",
    "src": [
     "https://thinkingoutsidethecage.org/vet-clinic/schedule-vet-clinic/",
-    "https://thinkingoutsidethecage.org/about-us"
+    "https://thinkingoutsidethecage.org/about-us",
+    "https://thinkingoutsidethecage.org/vet-clinic/services/"
    ],
    "checked": "December 2026"
   },
