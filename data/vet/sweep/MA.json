@@ -1335,6 +1335,36 @@
     "https://www.cvcavets.com/locations/framingham/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Second Chance Animal Services Pet Food Pantry Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "East Brookfield",
+   "street": "111 Young Rd",
+   "zip": "01515",
+   "phone": "(508) 867-5525",
+   "website": "https://www.secondchanceanimals.org/pet-food-pantry/",
+   "service_area": "Central Massachusetts: Worcester County and nearby towns, through partner food pantries including Catholic Charities pantries in Leominster, Milford, Southbridge and Worcester",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Second Chance Animal Services runs a pet food pantry program so people who are struggling can keep feeding their pets instead of surrendering them. Donated pet food is collected at its adoption center and community veterinary hospitals and supplied to a long list of partner food pantries across central Massachusetts, among them Catholic Charities pantries in Leominster, Milford, Southbridge and Worcester, Wachusett Food Pantry, Hubbardston Senior Center and Worcester County Food Bank. Households pick pet food up at the partner pantry that serves them.",
+   "services": [
+    "pet food supplied to partner food pantries",
+    "food and cash donation drop-off at Second Chance locations"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact a partner pantry listed on the program page, or call the adoption center at (508) 867-5525.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.secondchanceanimals.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1779,6 +1809,82 @@
     [
      "MSPCA-Angell Low Cost Clinics",
      "https://mspca.org/clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Franklin": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Town of Franklin food assistance",
+     "https://franklinma.gov/1147/Food-Assistance",
+     "no prices or services published"
+    ],
+    [
+     "Franklin Animal Control rabies clinic",
+     "https://www.franklinma.gov/animal-control/events/423781",
+     "page would not load"
+    ],
+    [
+     "MetroWest Humane Society",
+     "https://metrowesthumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Tufts Lerner Clinic HQHV",
+     "https://vetmed.tufts.edu/specialty-services-0/hqhv-clinic",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Dakin Humane Society",
+     "https://www.dakinhumane.org/surgery-for-dogs.html",
+     "already have"
+    ]
+   ]
+  },
+  "Leominster": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Second Chance Animal Services Pet Food Pantry Program",
+     "https://www.secondchanceanimals.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Leominster",
+     "https://www.banfield.com/locations/veterinarians/ma/leominster/leo",
+     "not low-cost"
+    ],
+    [
+     "MSPCA-Angell Clinic at Worcester Animal Rescue League",
+     "https://www.mspca.org/programs-resources/mspca-worcester-spay-neuter/",
+     "already have"
+    ],
+    [
+     "City of Gardner Quick Fix Clinics",
+     "https://www.gardner-ma.gov/DocumentCenter/View/528/Quick-Fix-Clinics-PDF",
+     "page would not load"
+    ],
+    [
+     "Mid-State Mobile Veterinary Clinic",
+     "https://petsapp.com/clinics/worcester-county/leominster/mid-state-mobile-veterinary-clinic",
+     "page would not load"
+    ],
+    [
+     "Second Chance Animal Services Community Veterinary Hospitals",
+     "https://www.secondchanceanimals.org/s-n/",
      "already have"
     ]
    ]
