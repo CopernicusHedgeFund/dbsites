@@ -3730,6 +3730,173 @@
     "dogs",
     "cats"
    ]
+  },
+  {
+   "state": "WA",
+   "name": "PAWS of Bremerton",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Bremerton",
+   "street": "",
+   "zip": "",
+   "phone": "(360) 373-7043",
+   "website": "https://www.pawsofbremerton.org/",
+   "service_area": "Kitsap County",
+   "run_by": "volunteer-led nonprofit cat shelter (501c3)",
+   "about": "PAWS of Bremerton is a volunteer-led nonprofit in East Bremerton that has run a cat shelter for more than 50 years. Alongside adoptions it runs a community clinic for low-income households in Kitsap County. The clinic does cat-only spay and neuter surgery and holds scheduled vaccine and microchip days, with set prices posted on its site. Walk-in services at the shelter include discounted flea treatment for pets of several species, community resource recommendations and emergency aid toward veterinary care.",
+   "services": [
+    "cat spay and neuter for low-income households",
+    "rabies and FVRCP vaccines",
+    "microchip with lifetime registration",
+    "FeLV/FIV snap test",
+    "discounted flea treatment",
+    "veterinary care emergency aid"
+   ],
+   "eligibility": "Clinic is for low-income households; the site gives no income figures. Surgery clinic is cats only; healthy cats only.",
+   "prices": [
+    {
+     "item": "cat spay (includes rabies and FVRCP vaccines, pain medication)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (includes rabies and FVRCP vaccines, pain medication)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "NexGard Combo (flea, worm, mite)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNAP test (FeLV/FIV)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning and nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment, cats 4-9 lb or small dogs 4-11 lb",
+     "price": "$3.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment, cats 9.1 lb and up",
+     "price": "$6.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment, dogs 55 lb and up",
+     "price": "$14.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact the clinic at 253-237-3543 or clinic@pawsofbremerton.org. Vaccine days are scheduled events (the site listed Sunday December 13, 2026, 10am-2pm, as the final clinic of 2026). Post-surgery collars and suits need a $10 deposit, refundable on return. Other services by appointment only.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (surgery); dogs, cats, rabbits and ferrets (flea treatment)",
+   "src": [
+    "https://www.pawsofbremerton.org/",
+    "https://www.pawsofbremerton.org/veterinary-services/",
+    "https://www.pawsofbremerton.org/upcoming-vaccine-clinics/",
+    "https://www.pawsofbremerton.org/services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "West Sound PAWS",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Bainbridge Island",
+   "street": "4688 Lynwood Center Rd NE, Suite 110",
+   "zip": "98110",
+   "phone": "206-842-2451",
+   "website": "https://westsoundpaws.org/",
+   "service_area": "Bainbridge Island, Suquamish, Kingston, Hansville, Indianola, Poulsbo and Silverdale",
+   "run_by": "grassroots nonprofit animal welfare organization (501c)",
+   "about": "West Sound PAWS is a nonprofit on Bainbridge Island that helps people in North and Central Kitsap keep their pets. Its veterinary assistance program gives low-income families emergency financial aid for illness or injury, through partner vet clinics or a paper application. A separate spay and neuter assistance program helps owners whose finances are tight, and covers the full cost for enrolled Suquamish and Port Gamble S'Klallam tribal members. It also supplies donated cat and dog food to food banks on Bainbridge Island and in North Kitsap.",
+   "services": [
+    "emergency veterinary financial aid for low-income families",
+    "spay and neuter financial assistance for cats and dogs",
+    "pet food supplied through local food banks",
+    "30 days of complimentary cat boarding (Safe Harbor)"
+   ],
+   "eligibility": "Low-income families in the listed service area. Spay/neuter grants fully cover enrolled Suquamish and Port Gamble S'Klallam tribal members. No income figures published.",
+   "prices": [],
+   "booking": "Pick up an application at North Kitsap Fishline (Poulsbo), ShareNet (Kingston), Central Kitsap Food Bank (Silverdale), Helpline House (Bainbridge Island), or the Port Gamble S'Klallam or Suquamish tribal centers. Or call 206-842-2451 and leave a mailing address, or ask a partner vet clinic. For pet food, visit the food banks the site lists.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://westsoundpaws.org/services-resources/",
+    "https://westsoundpaws.org/veterinary-assistance/",
+    "https://westsoundpaws.org/services-resources/spay-and-neuter/",
+    "https://westsoundpaws.org/services-resources/pet-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Kodi Cares",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.kodicares.org/",
+   "service_area": "Kitsap County, Washington",
+   "run_by": "local pet-help organization",
+   "about": "Kodi Cares is a small Kitsap County group that helps owners who cannot afford emergency pet care. By its own description it arranges medical help so people do not have to surrender or euthanize a pet over cost, and it supplies food to hungry pets. It also runs an outreach for homeless pet owners with food and medical help, scans found pets for microchips, and assists with searches for lost dogs. Contact is by email through the site; the site publishes no income rules or prices.",
+   "services": [
+    "help with emergency medical costs for pets",
+    "pet food for owners who cannot afford it",
+    "outreach for homeless pet owners",
+    "microchip scanning of found pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact through the form or email address on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (not further specified)",
+   "src": [
+    "https://www.kodicares.org/",
+    "https://www.kodicares.org/needing-urgent-help"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4691,6 +4858,92 @@
      "Pacific NW Pet ER and Specialty Center",
      "https://www.pnwpet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Bothell": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Seattle Humane",
+     "https://www.seattlehumane.org/",
+     "already have"
+    ],
+    [
+     "Seattle Animal Shelter",
+     "https://www.seattle.gov/animal-shelter/",
+     "already have"
+    ],
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/spay-neuter-resources",
+     "already have"
+    ],
+    [
+     "PAWS Lynnwood Spay/Neuter Clinic",
+     "https://paws.org/",
+     "closed"
+    ],
+    [
+     "Feral Cat Spay/Neuter Project",
+     "https://www.thehumanesociety.org/services-resources/spay-neuter/spay-neuter-resources/",
+     "already have"
+    ],
+    [
+     "Everett Animal Shelter",
+     "https://www.liveineverett.com/cal//weekly-low-cost-pet-vaccine-clinic",
+     "no prices or services published"
+    ],
+    [
+     "Homeward Pet",
+     "https://www.homewardpet.org/?p=2227",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bremerton": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Kitsap Humane Society",
+     "https://www.kitsap-humane.org/",
+     "already have"
+    ],
+    [
+     "PAWS of Bremerton",
+     "https://www.pawsofbremerton.org/",
+     "recorded"
+    ],
+    [
+     "West Sound PAWS",
+     "https://westsoundpaws.org/",
+     "recorded"
+    ],
+    [
+     "Kodi Cares",
+     "https://www.kodicares.org/",
+     "recorded"
+    ],
+    [
+     "Puget Sound Pet Food Bank",
+     "http://pugetsoundpetfoodbank.org/",
+     "closed"
+    ],
+    [
+     "Animal Rescue Families",
+     "http://animalrescuefamilies.org",
+     "page would not load"
+    ],
+    [
+     "Kitsap Animal Rescue and Education",
+     "https://nwkare.org/",
+     "not low-cost"
     ]
    ]
   }
