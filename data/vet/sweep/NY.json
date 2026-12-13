@@ -1816,6 +1816,36 @@
     "https://www.urmc.rochester.edu/home-care/meals-on-wheels/pet-food-program"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "BluePearl Pet Hospital Queens (Forest Hills)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Forest Hills",
+   "street": "107-28 71st Rd",
+   "zip": "11375",
+   "phone": "718.263.0099",
+   "website": "https://bluepearlvet.com/hospital/queens-ny/specialties-services/emergency-care/",
+   "service_area": "Queens and New York City",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl's Queens hospital in Forest Hills lists its emergency service as available 24/7 on its own hospital page, with specialty care by appointment. Owners can call the hospital or request an appointment through the BluePearl website. It is part of a national hospital group and is not a discount or sliding-scale clinic, so it is recorded here only for round-the-clock emergency access for Queens pet owners.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 718.263.0099 or request an appointment on the BluePearl website.",
+   "hours": "Emergency 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/queens-ny/specialties-services/emergency-care/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2017,6 +2047,87 @@
     [
      "NYC Health Department TNR program",
      "https://www.nyc.gov/site/doh/health/health-topics/trap-neuter-return-of-feral-cats-in-nyc.page",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Borough of Queens": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Queens",
+     "https://bluepearlvet.com/hospital/queens-ny/specialties-services/emergency-care/",
+     "recorded"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic - Long Island City",
+     "https://aspca.org/queens",
+     "already have"
+    ],
+    [
+     "Queens Low Cost Veterinary Center",
+     "https://www.petinsurancereview.com/find-a-vet/ny/queens/queens-low-cost-veterinary-center",
+     "already have"
+    ],
+    [
+     "ACC Community Pets Program",
+     "https://www.nycacc.org/FoundAStray",
+     "already have"
+    ],
+    [
+     "PAWS NY Pet Pantry",
+     "https://pawsny.org/expanding-pet-pantry/",
+     "page would not load"
+    ],
+    [
+     "ASPCA Mobile Spay & Neuter NYC",
+     "https://aspca.org/spaynyc",
+     "already have"
+    ]
+   ]
+  },
+  "Latham": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mohawk Hudson Humane Society Veterinary Services",
+     "https://mohawkhumane.org/node/61",
+     "already have"
+    ],
+    [
+     "Mohawk Hudson Humane Society Furry Friends Pet Food Pantry",
+     "https://www.mohawkhumane.org/node/44",
+     "already have"
+    ],
+    [
+     "Capital District Veterinary Care Fund",
+     "https://nysvms.org/foundation/?p=4260",
+     "recorded"
+    ],
+    [
+     "Albany County Department of Health rabies clinics",
+     "https://www.albanycountyny.gov/departments/health/rabies-clinic-schedule",
+     "no prices or services published"
+    ],
+    [
+     "The Village Animal Clinic",
+     "https://thevillageanimalclinic.com/pet-emergency-services-voorheesville-ny",
+     "not low-cost"
+    ],
+    [
+     "Capital District Veterinary Referral Hospital",
+     "https://capitaldistrict.ethosvet.com",
+     "page would not load"
+    ],
+    [
+     "FURever Friends of Albany",
+     "https://form.jotform.com/260526323140041",
      "no prices or services published"
     ]
    ]
