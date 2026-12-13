@@ -284,29 +284,31 @@
    "state": "OH",
    "name": "Cleveland APL Community Pet Clinic",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
+    "dental",
     "euthanasia",
-    "dental"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Cleveland",
-   "street": "1729 Willey Ave",
+   "street": "1729 Willey Avenue",
    "zip": "44113",
-   "phone": "216-255-5022",
-   "website": "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
-   "service_area": "Cleveland and East Cleveland residents on assistance; qualifying Cuyahoga County residents",
-   "run_by": "nonprofit (Cleveland Animal Protective League)",
+   "phone": "216-771-4616",
+   "website": "https://clevelandapl.org/?p=13846",
+   "service_area": "Cleveland and Cuyahoga County",
+   "run_by": "nonprofit animal protective league",
    "about": "The Cleveland APL's Community Pet Clinic provides veterinary care for pets of qualifying owners, aiming to remove cost barriers so families can keep their pets. Qualifying members get extra discounts on vaccines, microchips, flea treatment, worming and spay/neuter, and access to free pet food. It offers routine care, spay/neuter, dentistry, general surgery, lab work, radiology, euthanasia and cremation. The APL says it does not believe pets should be euthanized solely for economic reasons.",
    "services": [
-    "vaccines and exams",
-    "spay and neuter for cats, dogs and rabbits",
+    "wellness exams",
+    "core and non-core vaccines",
     "microchipping",
-    "dentistry and general surgery",
+    "spay and neuter for cats, dogs and rabbits",
+    "general surgery and dentistry",
+    "laboratory diagnostics and radiology",
     "euthanasia and cremation"
    ],
-   "eligibility": "Pets of Cleveland and East Cleveland residents on financial assistance (SNAP, Medicaid, CHIP, subsidized housing, SSI, TANF, EITC and similar) or unable to access care due to hardship; Cuyahoga County residents seeking euthanasia, living in shelters or public housing, or referred by clinics or agencies; 44113 Neighborhood Pass holders; adopters of APL animals.",
+   "eligibility": "",
    "prices": [
     {
      "item": "veterinarian exam and consultation",
@@ -314,7 +316,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine 1 or 3 year",
+     "item": "technician exam",
      "price": "$15",
      "as_shown": "December 2026"
     },
@@ -324,17 +326,52 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "rabies vaccine 1 year or 3 year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine for dogs",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine for cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lepto or Bordetella vaccine",
+     "price": "$15 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "cat spay or neuter",
      "price": "$80",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay up to 45 lbs",
+     "item": "dog spay up to 45 pounds",
      "price": "$160",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog neuter up to 45 lbs",
+     "item": "dog neuter up to 45 pounds",
      "price": "$100",
      "as_shown": "December 2026"
     },
@@ -344,24 +381,25 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "euthanasia, cat",
+     "item": "cat euthanasia",
      "price": "$60",
      "as_shown": "December 2026"
     },
     {
-     "item": "euthanasia, dog",
+     "item": "dog euthanasia",
      "price": "$100",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call or email the clinic to schedule.",
+   "booking": "Call to schedule; surgery and dental work begin with a consultation appointment.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "Mentions that declined CareCredit or Scratchpay applications can show hardship for eligibility.",
-   "species": "dogs, cats and rabbits",
+   "payment": "",
+   "species": "cats, dogs and rabbits",
    "src": [
     "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
-    "https://clevelandapl.org/community-pet-clinic/veterinary-services/"
+    "https://clevelandapl.org/community-pet-clinic/veterinary-services/",
+    "https://clevelandapl.org/?p=13846"
    ],
    "checked": "December 2026"
   },
@@ -2943,6 +2981,43 @@
     "https://lchspets.org/?p=13706"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "City of Cleveland Division of Animal Care and Control",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Cleveland",
+   "street": "9203 Detroit Ave.",
+   "zip": "44102",
+   "phone": "216.664.3069",
+   "website": "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs",
+   "service_area": "City of Cleveland",
+   "run_by": "city government",
+   "about": "Cleveland's city animal control division sells pet identification microchips at its kennel for a flat fee and recommends calling ahead to check availability. It does not run a spay or neuter service itself but offers a low-cost spay and neuter referral line and lists nonprofit clinics that do. It also points owners to the Cleveland Animal Protective League's trap-neuter-return program for stray cats.",
+   "services": [
+    "pet microchips",
+    "low-cost spay/neuter referral line (216.664.2759)",
+    "referrals to the Cleveland APL trap-neuter-return program"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "pet microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 216.664.3069 to check microchip availability before visiting the kennel.",
+   "hours": "Kennel opens at 10am daily; closes 3pm Mon, Wed, Fri, Sat, Sun and 6pm Tue and Thu",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3536,6 +3611,92 @@
     [
      "Franklin County Dog Shelter Community Pet Pantry",
      "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry",
+     "already have"
+    ]
+   ]
+  },
+  "Cleveland Heights": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cleveland APL Community Pet Clinic",
+     "https://clevelandapl.org/?p=13846",
+     "updated"
+    ],
+    [
+     "Cleveland APL Project CARE",
+     "https://clevelandapl.org/programs-services-resources/project-care/",
+     "already have"
+    ],
+    [
+     "Cleveland APL Trap-Neuter-Return Program",
+     "https://clevelandapl.org/programs-services-resources/trap-neuter-return-program",
+     "already have"
+    ],
+    [
+     "City of Cleveland Division of Animal Care and Control",
+     "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs",
+     "recorded"
+    ],
+    [
+     "Cuyahoga County Animal Shelter",
+     "https://cuyahogacounty.gov/animal-shelter",
+     "page would not load"
+    ],
+    [
+     "Winston Foundation",
+     "https://winstonfoundation.squarespace.com/vetcare",
+     "page would not load"
+    ],
+    [
+     "MedVet Cleveland",
+     "https://www.medvet.com/locations/cleveland/",
+     "already have"
+    ]
+   ]
+  },
+  "Fairfax": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cleveland APL Community Pet Clinic",
+     "https://clevelandapl.org/?p=13846",
+     "updated"
+    ],
+    [
+     "Cleveland APL Project CARE",
+     "https://clevelandapl.org/programs-services-resources/project-care/",
+     "already have"
+    ],
+    [
+     "Cleveland APL Trap-Neuter-Return Program",
+     "https://clevelandapl.org/programs-services-resources/trap-neuter-return-program",
+     "already have"
+    ],
+    [
+     "City of Cleveland Division of Animal Care and Control",
+     "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs",
+     "recorded"
+    ],
+    [
+     "Cuyahoga County Animal Shelter",
+     "https://cuyahogacounty.gov/animal-shelter",
+     "page would not load"
+    ],
+    [
+     "Winston Foundation",
+     "https://winstonfoundation.squarespace.com/vetcare",
+     "page would not load"
+    ],
+    [
+     "MedVet Cleveland",
+     "https://www.medvet.com/locations/cleveland/",
      "already have"
     ]
    ]
