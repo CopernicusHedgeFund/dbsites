@@ -4292,6 +4292,202 @@
     "https://www.veg.com/lp/asheville-nc"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "city": "Hendersonville",
+   "street": "88 Centipede Lane",
+   "zip": "28792",
+   "phone": "(828) 393-5832",
+   "website": "https://www.blueridgehumane.org/community-services/",
+   "run_by": "nonprofit humane society",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Blue Ridge Humane Society Spay Neuter Incentive Program (SNIP) and Low-Cost Clinics",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "service_area": "Henderson County, NC (residents only for SNIP); clinics at the Hendersonville adoption center and the Mills River community support center",
+   "about": "Blue Ridge Humane Society, with Henderson County support, runs the Spay Neuter Incentive Program for county residents. Sign-up forms are posted when surgery openings come available, usually about once a month, and the pet is transported to a medical partner for surgery. The society also offers one-year rabies vaccines by appointment at set clinic dates in Hendersonville and Mills River, plus periodic free nail trim clinics and a helpline for low-cost routine care. Dogs that are overweight, flat-faced or have other medical problems must call instead of using the online form.",
+   "services": [
+    "low-cost spay and neuter through SNIP",
+    "one-year rabies vaccine appointments",
+    "microchips and add-on vaccines with surgery",
+    "free nail trim clinics",
+    "pet helpline for low-cost routine care"
+   ],
+   "eligibility": "SNIP is only for Henderson County residents, who must upload proof of residency (NC license or ID, utility bill, benefits statement, real estate tax statement, bank statement or similar; a post office box is not accepted). Overweight, brachycephalic or medically complex dogs must call before applying.",
+   "prices": [
+    {
+     "item": "SNIP surgery appointment fee (non-refundable, includes surgery and rabies vaccine)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine appointment (1 year)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with SNIP surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar with SNIP surgery",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kennel cough vaccine with SNIP surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper vaccine with SNIP surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper vaccine with SNIP surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "PetHub ID tag with SNIP surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "topical flea and tick dose with SNIP surgery",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the SNIP page on Monday afternoons for sign-up forms and attach proof of residency; rabies appointments are booked through the registration form; helpline (828) 393-5832 or pethelpline@blueridgehumane.org.",
+   "hours": "Adoption center Tue-Sat 10am-6pm (closed 12pm-1pm); rabies clinic dates posted on site",
+   "payment": "$10 SNIP fee due when the appointment is made.",
+   "src": [
+    "https://www.blueridgehumane.org/community-services/snip/",
+    "https://www.blueridgehumane.org/community-services/low-cost-clinics/",
+    "https://www.blueridgehumane.org/about-us/hours-locations/"
+   ]
+  },
+  {
+   "state": "NC",
+   "city": "Mills River",
+   "street": "353 Banner Farm Rd",
+   "zip": "28759",
+   "phone": "(828) 393-5832",
+   "website": "https://www.blueridgehumane.org/community-services/vet-assistance/",
+   "run_by": "nonprofit humane society",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Blue Ridge Humane Society Vet Assistance",
+   "kinds": [
+    "bill_help"
+   ],
+   "service_area": "Henderson County, NC residents",
+   "about": "Blue Ridge Humane Society offers medical vouchers to Henderson County pet owners facing a veterinary emergency during economic hardship. The voucher is issued before the visit; the society cannot pay bills that already exist. Help is limited to one pet per household in any four-month period and tops out at $150 depending on funding. Routine care such as vaccines, microchips and flea, tick and heartworm products is not covered, and owners are pointed to the low-cost clinics or a pet help request form for that.",
+   "services": [
+    "emergency veterinary vouchers",
+    "referrals to additional vet assistance resources",
+    "pet cremation assistance and pet loss support"
+   ],
+   "eligibility": "Henderson County residents with a pet in a medical emergency; proof of residency required (NC license or ID, utility bill, benefits statement, tax statement, bank statement or similar; no post office boxes). One pet per household per 4 months; no reimbursement for past expenses.",
+   "prices": [
+    {
+     "item": "maximum emergency voucher",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the Vet Assistance Request Form, then email a photo of the residency document to pethelpline@blueridgehumane.org; requests processed Mon-Fri 8am-4pm; questions at (828) 393-5832.",
+   "hours": "Requests processed Monday-Friday 8:00 AM - 4:00 PM",
+   "payment": "Voucher paid to the veterinarian before the visit, up to the cap.",
+   "src": [
+    "https://www.blueridgehumane.org/community-services/vet-assistance/"
+   ]
+  },
+  {
+   "state": "NC",
+   "city": "Mills River",
+   "street": "353 Banner Farm Rd",
+   "zip": "28759",
+   "phone": "(828) 692-2639",
+   "website": "https://www.blueridgehumane.org/community-services/community-pet-food/",
+   "run_by": "nonprofit humane society",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "species": "dogs and cats",
+   "name": "Blue Ridge Humane Society Community Support Market and Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "service_area": "Henderson County, NC, including Hendersonville",
+   "about": "Blue Ridge Humane Society gives out pet food, litter, treats and supplies through a walk-in Community Support Market at its Mills River center every Tuesday afternoon, with no appointment needed. It also holds a monthly free pet food giveaway on the fourth Saturday at the Boys and Girls Club in Hendersonville, plus pop-up giveaways as needed, and works with local food banks and pantries that stock pet food. The site lists partner pantries with their addresses and open days, and notes that times can change with weather and holidays.",
+   "services": [
+    "weekly walk-in pet food and supplies market",
+    "monthly free pet food giveaway",
+    "partner food pantry list",
+    "litter and treats"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "pet food and supplies",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in on Tuesdays 1:00-4:00 PM, or attend the fourth-Saturday giveaway 10:00 AM-12:00 PM; call (828) 692-2639 with questions.",
+   "hours": "Tuesdays 1:00 PM - 4:00 PM; monthly giveaway 4th Saturday 10:00 AM - 12:00 PM",
+   "payment": "",
+   "src": [
+    "https://www.blueridgehumane.org/community-services/community-pet-food/"
+   ]
+  },
+  {
+   "state": "NC",
+   "name": "Points East Veterinary Emergency Hospital of Fayetteville 24-Hour Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fayetteville",
+   "street": "1731 Convoy Lane",
+   "zip": "28303",
+   "phone": "(910) 864-2844",
+   "website": "https://pointseastveh.com/",
+   "service_area": "Fayetteville and surrounding counties",
+   "run_by": "Points East Veterinary (private emergency hospital)",
+   "about": "Points East Veterinary Emergency Hospital in Fayetteville says on its own site that it is open 24 hours every day, including major holidays, treating everything from cut paws to life-threatening trauma. Its team handles emergency triage and emergency surgery around the clock, and it works as an extension of a pet's regular veterinarian. Owners can fill in registration and consent paperwork online ahead of arrival. It is a full-price emergency hospital; prices are not listed, but the site has a payment options page.",
+   "services": [
+    "24-hour emergency care",
+    "emergency surgery",
+    "triage services",
+    "online patient registration"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (910) 864-2844 or walk in; registration paperwork can be completed online first.",
+   "hours": "Open 24 hours every day, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "The site lists payment options on its own page.",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://pointseastveh.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
