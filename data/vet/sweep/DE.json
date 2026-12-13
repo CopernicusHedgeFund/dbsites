@@ -532,5 +532,58 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Middletown": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA New Castle Animal Health Center",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Humane Animal Partners",
+     "https://delawarehumane.org/",
+     "already have"
+    ],
+    [
+     "Delaware Office of Animal Welfare find-a-vet list",
+     "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
+     "already have"
+    ],
+    [
+     "Delaware Animal Services community resources",
+     "https://animalservices.delaware.gov/detail/21",
+     "already have"
+    ]
+   ]
+  },
+  "Hockessin": {
+   "date": "2026-12-13",
+   "examined": 3,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA New Castle Animal Health Center",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Faithful Friends Animal Society",
+     "https://www.faithfulfriends.us/",
+     "already have"
+    ],
+    [
+     "Delaware Office of Animal Welfare find-a-vet list",
+     "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
