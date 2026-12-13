@@ -1747,6 +1747,168 @@
     "https://www.hsdmc.org/about-us.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Anderson Humane Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "South Elgin",
+   "street": "1000 S. La Fox Street",
+   "zip": "60177",
+   "phone": "(847) 697-2880",
+   "website": "https://ahconnects.org/",
+   "service_area": "Elgin and the Fox Valley; booking is open to the public",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Anderson Humane is a nonprofit animal shelter in South Elgin that runs an affordable veterinary clinic on the shelter campus. The clinic sells bundled dog and cat packages that combine spay or neuter surgery with vaccines and parasite prevention, plus single vaccines, heartworm and FeLV/FIV tests, microchips and pre-surgical bloodwork. Cat nail trims are offered once a month. A separate pet food pantry on site hands out food and supplies without an appointment while supplies last.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "bundled spay/neuter and vaccine packages",
+    "dog and cat vaccines including rabies",
+    "heartworm and FeLV/FIV testing",
+    "microchips",
+    "pre-anesthetic bloodwork",
+    "monthly kitty nail trims",
+    "pet food pantry"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay/neuter package (surgery, 1-yr rabies, DAPP, leptospirosis, bordetella, heartworm test, 6-mo Nexgard Plus)",
+     "price": "$585",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter package (surgery, 1-yr rabies, FVRCP, FeLV/FIV test, 6-mo Nexgard Combo)",
+     "price": "$385",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog vaccine package",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat vaccine package",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog prevention package (heartworm test, 6-mo Nexgard Plus)",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter up to 49 lbs",
+     "price": "$240.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 50-99 lbs",
+     "price": "$305.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay up to 49 lbs",
+     "price": "$300.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 50-99 lbs",
+     "price": "$365.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$140.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$220.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper combo",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme disease vaccine",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia vaccine",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-anesthetic bloodwork",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-operative senior bloodwork (required age 7 and up)",
+     "price": "$155",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book through the online form on the clinic page; questions go to lowcost@ahconnects.org. Some vaccines need a booster in 3 to 4 weeks. Pet food pantry: no appointment needed.",
+   "hours": "Pet food pantry open daily during shelter adoption hours at the South Elgin location; kitty nail trims second Sunday of each month 11 a.m.-1 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ahconnects.org/veterinary-care/",
+    "https://ahconnects.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
