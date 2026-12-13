@@ -4365,6 +4365,172 @@
     "https://www.countypets.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Austin Dental and Surgical Center",
+   "kinds": [
+    "low_cost_vet",
+    "dental",
+    "spay_neuter"
+   ],
+   "city": "Austin",
+   "street": "1030 Norwood Park Blvd Suite 312",
+   "zip": "78753",
+   "phone": "(512) 587-7729",
+   "website": "https://emancipet.org/clinics/austin-dental-and-surgical-center",
+   "service_area": "Austin and north Austin near 183 and I-35; Central Texas pet owners",
+   "run_by": "nonprofit (Emancipet)",
+   "about": "Emancipet's north Austin clinic for low-cost dental and surgical care, described by the nonprofit as the first of its kind in the country. It does soft tissue surgeries, dental cleanings and extractions, and heartworm treatment, all by appointment. It is not a full-service clinic and does not treat sick or injured pets, including chronic disease, infections, coughing, vomiting, diarrhea or wounds. Owners should have medical records ready when booking. Healthy pet services and dental care are also offered first-come, first-served during business hours.",
+   "services": [
+    "low-cost dental cleanings and extractions",
+    "soft tissue surgery",
+    "heartworm testing and treatment for dogs",
+    "spay and neuter by appointment",
+    "healthy pet services such as vaccines and microchips"
+   ],
+   "eligibility": "Dogs and cats; healthy pets only for routine services; bring medical records when scheduling.",
+   "prices": [
+    {
+     "item": "dog surgery (range)",
+     "price": "$350 - $650",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical consultation",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm treatment",
+     "price": "Starting at $225",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only for surgery; call (512) 587-7729 before visiting. Heartworm evaluations can be booked online.",
+   "hours": "Mon-Thu, by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/austin-dental-and-surgical-center",
+    "https://emancipet.org/mobile"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Norwood Park Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Austin",
+   "street": "1030 Norwood Park Blvd Suite 316",
+   "zip": "78753",
+   "phone": "(512) 587-7729",
+   "website": "https://emancipet.org/mobile",
+   "service_area": "Austin and Central Texas",
+   "run_by": "nonprofit (Emancipet)",
+   "about": "North Austin location of Emancipet, a nonprofit that provides low-cost veterinary care. Emancipet clinics offer checkups, vaccines, microchips, flea and tick preventatives, spay and neuter surgery by appointment, and other low-cost services. The organization notes its clinics are not full-service and do not treat sick or injured pets. Call the number listed before visiting to confirm services and book surgery.",
+   "services": [
+    "healthy pet checkups",
+    "vaccines",
+    "microchips",
+    "flea and tick preventative",
+    "spay and neuter by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Spay/neuter requires an appointment; call (512) 587-7729.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/mobile",
+    "https://emancipet.org/clinics/austin-dental-and-surgical-center"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Mobile Clinics Central Texas",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Austin",
+   "street": "",
+   "zip": "",
+   "phone": "(512) 587-7729",
+   "website": "https://emancipet.org/mobile",
+   "service_area": "Central Texas; Austin Free Days clinic for City of Austin and Travis County residents, regional clinic for communities beyond Travis County",
+   "run_by": "nonprofit (Emancipet), with Austin Animal Services sponsoring free days",
+   "about": "Emancipet's mobile veterinary clinics bring first-come, first-served care to Central Texas. The Austin Free Days mobile clinic offers free or discounted services for pets living in the City of Austin or Travis County. A regional low-cost mobile clinic serves communities beyond Austin and Travis County with spay and neuter surgery by appointment. Services listed for the mobile clinics include vaccines such as rabies, DAP, bordetella and leptospirosis plus intestinal dewormer.",
+   "services": [
+    "free or discounted services at Austin Free Days",
+    "regional low-cost spay and neuter by appointment",
+    "rabies, DAP, bordetella and leptospirosis vaccines",
+    "intestinal parasite dewormer"
+   ],
+   "eligibility": "Austin Free Days: pets living in the City of Austin or Travis County.",
+   "prices": [],
+   "booking": "Mobile clinics are first-come, first-served; the regional spay/neuter clinic is by appointment. See the Emancipet mobile page for the schedule.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/mobile"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Austin Animal Services Free and Low-Cost Services",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Austin",
+   "street": "",
+   "zip": "",
+   "phone": "(512) 974-2000",
+   "website": "https://www.austintexas.gov/animal-services/free-and-low-cost-services",
+   "service_area": "City of Austin and unincorporated Travis County",
+   "run_by": "City of Austin animal services department",
+   "about": "The city animal services department runs several no-cost and low-cost programs for residents of Austin and unincorporated Travis County. It gives free microchips and pet ID tags to dogs and cats, and will send an Animal Protection Officer to chip a pet at home for people without transportation. It pays for free owned-pet spay and neuter days, with vaccines and a microchip included, run through Emancipet, and it sponsors Emancipet mobile clinics for low-cost vaccines and surgery. It also funds community cat sterilization through the Austin Humane Society.",
+   "services": [
+    "free microchips and pet ID tags",
+    "free microchip visit at home on request",
+    "free owned-pet spay and neuter days through Emancipet",
+    "sponsored Emancipet mobile clinics for low-cost vaccines",
+    "community cat trap-neuter-return and shelter-neuter-return funding",
+    "fencing and dog house assistance"
+   ],
+   "eligibility": "Residents of the City of Austin and unincorporated Travis County. Dogs must be on leash and cats in carriers.",
+   "prices": [
+    {
+     "item": "microchip and pet ID tag",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit for a free microchip Monday to Friday 11am-7pm. For a home microchip visit call 3-1-1 or (512) 974-2000. Free spay/neuter days are booked through Emancipet.",
+   "hours": "Free microchips: Mon-Fri 11am-7pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.austintexas.gov/animal-services/free-and-low-cost-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
