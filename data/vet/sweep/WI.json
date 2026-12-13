@@ -936,6 +936,108 @@
     "https://eccha.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Chequamegon Humane Association",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Ashland",
+   "street": "923 Rail Drive",
+   "zip": "54806",
+   "phone": "715-682-9744",
+   "website": "https://chaadopt.org/",
+   "service_area": "Chequamegon Bay area: Ashland, Washburn, Bayfield and surrounding communities",
+   "run_by": "nonprofit humane association and animal shelter",
+   "about": "Chequamegon Humane Association is the animal shelter in Ashland. Besides adoptions it runs owner services for people with limited means: a free pet food pantry for households facing hardship, a spay and neuter assistance program for lower-income households that pays for surgery at partner veterinary clinics, and a feline trap-neuter-return program as funding and space allow. When its own assistance is full it points owners to other low-cost providers.",
+   "services": [
+    "free supplemental cat and dog food through a pet food pantry",
+    "spay and neuter assistance through partner clinics in Drummond and Hayward",
+    "trap-neuter-return for feral and community cats as funding allows",
+    "owner surrender help"
+   ],
+   "eligibility": "Pet food pantry: proof of income (for example Social Security award letter, unemployment papers, disability letter or medical card) and a photo ID; pets must be spayed or neutered, and the shelter offers help if a pet is not altered. Spay/neuter assistance: household income under $40,000 a year, pet at least 3 months old; unaltered female dogs are helped regardless of income as space allows.",
+   "prices": [],
+   "booking": "Call 715-682-9744 or email chaadopt@yahoo.com to check availability for the pet food pantry, spay/neuter assistance or TNR. Food is given when available, based on donations and stock.",
+   "hours": "Adoption hours Wednesday-Sunday 12:00 PM to 4:00 PM; closed Monday and Tuesday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://chaadopt.org/owner-services/",
+    "https://chaadopt.org/about-our-shelter/",
+    "https://www.chaadopt.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Purple Cat Vet (Hayward)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Hayward",
+   "street": "10186 WI-27",
+   "zip": "54843",
+   "phone": "",
+   "website": "https://www.purplecatvet.com/",
+   "service_area": "Northwest Wisconsin and eastern Minnesota; also has clinics in Baldwin and Eau Claire",
+   "run_by": "nonprofit high-volume low-cost cat spay and neuter clinic (Purple Cat People 501(c)3)",
+   "about": "Purple Cat Vet is a high-volume, low-cost clinic that spays and neuters cats only and gives select vaccines at the time of surgery. The Hayward location opened in December 2025, alongside clinics in Baldwin and Eau Claire. There are no income requirements. Friendly cats must be vaccinated against distemper before surgery; feral and farm cats come in live traps and are ear-tipped. Limited financial help is available by email for owners who cannot afford the listed prices.",
+   "services": [
+    "cat spay and neuter",
+    "feral and farm cat package with ear tip, rabies and distemper vaccines",
+    "rabies and distemper vaccines at surgery",
+    "ear mite and flea treatment, nail trim at surgery"
+   ],
+   "eligibility": "No income requirements. Cats only. Friendly cats must be under 7 years old (farm and TNR cats excluded) and vaccinated for FVRCP distemper before surgery. $25 non-refundable deposit.",
+   "prices": [
+    {
+     "item": "pet cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "farm or feral cat surgery with mandatory ear tip and vaccines",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP distemper booster",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the website; the $25 deposit is paid by card. Surgery drop-off 8:00-9:30 am, pick-up 12-3 pm the same day.",
+   "hours": "Surgery drop-off 8:00 a.m.-9:30 a.m., pick-up 12 p.m.-3 p.m. on surgery days",
+   "open_24h_confirmed": false,
+   "payment": "Remainder of surgery charges paid at pick-up; limited financial assistance by email request",
+   "species": "cats only",
+   "src": [
+    "https://www.purplecatvet.com/",
+    "https://www.purplecatvet.com/services/",
+    "https://www.purplecatvet.com/about/",
+    "https://www.purplecatvet.com/contact-us/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
