@@ -4113,6 +4113,57 @@
    "src": [
     "https://www.hsvc.org/owner-requested-euthanasia/"
    ]
+  },
+  {
+   "state": "CA",
+   "name": "East Bay SPCA Feral and Community Cat Program for Livermore Residents",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Livermore",
+   "street": "",
+   "zip": "",
+   "phone": "(510) 639-7387",
+   "website": "https://eastbayspca.org/vet-clinic/feral-community-cat-program",
+   "service_area": "Livermore and San Leandro residents; feral cats only",
+   "run_by": "nonprofit SPCA",
+   "about": "Under a partnership with the city of Livermore, East Bay SPCA offers a limited number of trap-neuter-return appointments for feral cats at its spay and neuter clinic, open to Livermore residents since July 2025. A single flat fee covers the surgery, an ear tip, a tattoo, pain medication, and distemper and rabies vaccines. Cats are returned to where they were trapped after recovery. Feral cat visits can only be booked by phone, and owners are asked not to trap tame strays or ear-tipped cats.",
+   "services": [
+    "feral cat spay or neuter",
+    "ear tip and tattoo",
+    "FVRCP and rabies vaccines",
+    "pain medication",
+    "FeLV/FIV testing"
+   ],
+   "eligibility": "Feral (not tame or owned) cats from Livermore or San Leandro, brought in a humane trap. Appointments are limited.",
+   "prices": [
+    {
+     "item": "Feral cat spay or neuter (includes ear tip, tattoo, pain medication, FVRCP and rabies vaccines)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pregnant, in heat, umbilical hernia or inguinal cryptorchid surcharge",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (510) 639-7387; all feral appointments are booked by phone.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://eastbayspca.org/vet-clinic/feral-community-cat-program",
+    "https://eastbayspca.org/livermore-san-leandro-residents"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4720,6 +4771,92 @@
      "City of Oxnard Rabies Information",
      "https://www.oxnard.org/rabies-information/",
      "page would not load"
+    ]
+   ]
+  },
+  "Livermore": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "East Bay SPCA Feral and Community Cat Program",
+     "https://eastbayspca.org/vet-clinic/feral-community-cat-program",
+     "recorded"
+    ],
+    [
+     "East Bay SPCA Livermore and San Leandro Residents",
+     "https://eastbayspca.org/livermore-san-leandro-residents",
+     "already have"
+    ],
+    [
+     "East Bay SPCA Pet Care Financial Assistance",
+     "https://eastbayspca.org/resources/pet-care-financial-assistance",
+     "already have"
+    ],
+    [
+     "Valley Humane Society",
+     "https://www.valleyhumane.org/",
+     "already have"
+    ],
+    [
+     "Paws In Need",
+     "https://www.sharethespiriteastbay.org/2025-paws-in-need/",
+     "no prices or services published"
+    ],
+    [
+     "Joybound",
+     "https://joybound.org/services/get-help/financial-assistance-for-veterinary-care/",
+     "page would not load"
+    ],
+    [
+     "Livermore Police Animal Control",
+     "https://police.livermoreca.gov/about-us/animal-control/animal-control-information",
+     "page would not load"
+    ]
+   ]
+  },
+  "Orange": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "OC Animal Care Low-Cost Vaccination Clinics",
+     "https://www.ocpetinfo.com/node/356",
+     "already have"
+    ],
+    [
+     "OC Animal Care Free Rabies Vaccine Clinic",
+     "https://ocpetinfo.com/events/free-rabies-vaccine-clinic",
+     "already have"
+    ],
+    [
+     "OC Animal Allies Spay and Neuter Vouchers",
+     "https://www.alleycat.org/listing/orange-county-animal-allies-vouchers/",
+     "already have"
+    ],
+    [
+     "Golden State Humane Society",
+     "https://www.goldenstatehumane.org/",
+     "already have"
+    ],
+    [
+     "HEART",
+     "https://www.heart4pets.org/",
+     "already have"
+    ],
+    [
+     "Affordable Animal Hospital of Orange",
+     "https://local.demandforce.com/b/welbyah",
+     "no prices or services published"
+    ],
+    [
+     "VCA Orange County Veterinary Specialists",
+     "https://vcahospitals.com/orange-county-veterinary-specialists/hospital",
+     "not low-cost"
     ]
    ]
   }
