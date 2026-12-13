@@ -4164,6 +4164,42 @@
     "https://eastbayspca.org/livermore-san-leandro-residents"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Animal Friends of the Valleys Low-Cost Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Wildomar",
+   "street": "",
+   "zip": "92595",
+   "phone": "951-674-0618",
+   "website": "https://www.afv.org/spay-neuter/",
+   "service_area": "Lake Elsinore, Canyon Lake, Wildomar, Menifee, Murrieta and Temecula",
+   "run_by": "nonprofit animal shelter (501(c)(3))",
+   "about": "Animal Friends of the Valleys runs a low-cost clinic for dogs and cats from the six cities its shelter serves, including Temecula. Spay and neuter surgery is by online appointment only, and slots fill quickly because the calendar is updated monthly. The vaccine clinic takes walk-ins with no appointment. Surgery is offered from about 2 months and 2 pounds, and the clinic uses absorbable stitches closed with tissue glue. Flat-faced breeds such as pugs and bulldogs are no longer operated on there. The page lists other clinics to try when the calendar is full. Prices are not shown on the page.",
+   "services": [
+    "low-cost spay and neuter",
+    "walk-in vaccine clinic",
+    "microchipping",
+    "services needed for a pet license (licenses issued at the shelter)"
+   ],
+   "eligibility": "Open to pet owners; surgery is not offered for brachycephalic breeds such as pugs, bulldogs and Pekingese. No sick-pet exams or other care, only vaccines, spays and neuters.",
+   "prices": [],
+   "booking": "Book spay/neuter online only (the clinic asks people not to call to schedule); vaccines are walk-in.",
+   "hours": "Vaccine clinic walk-ins Tuesday to Saturday, hours vary (page lists 9:00 am to 2:00 pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.afv.org/spay-neuter/",
+    "https://www.afv.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4857,6 +4893,82 @@
      "VCA Orange County Veterinary Specialists",
      "https://vcahospitals.com/orange-county-veterinary-specialists/hospital",
      "not low-cost"
+    ]
+   ]
+  },
+  "Temecula": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Friends of the Valleys Low-Cost Spay/Neuter and Vaccine Clinic",
+     "https://www.afv.org/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "Riverside County Department of Animal Services",
+     "https://rcdas.org/node/4236",
+     "page would not load"
+    ],
+    [
+     "FTA Spay (For the Animals)",
+     "https://www.ftaspay.org/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Temecula",
+     "https://banfield.com/veterinarians/ca/temecula/tca",
+     "not low-cost"
+    ],
+    [
+     "Emergency Pet Clinic of Temecula",
+     "https://www.petinsurancereview.com/find-a-vet/ca/temecula/emergency-pet-clinic",
+     "no prices or services published"
+    ],
+    [
+     "VCA Pet Medical Center Temecula",
+     "https://www.vcahospitals.com/pet-medical-center/hospital",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Citrus Heights": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sacramento County Bradshaw Animal Shelter Pet Pantry",
+     "https://animalcare.saccounty.gov/us/en/support/pet-owners-in-need.html",
+     "already have"
+    ],
+    [
+     "Sacramento County PAWS Mobile Clinic",
+     "https://animalcare.saccounty.gov/Pages/PAWS-PetAidWellnessServicesMobileClinic.aspx",
+     "already have"
+    ],
+    [
+     "Sacramento County Low-Cost Spay and Neuter Resources",
+     "https://animalcare.saccounty.gov/us/en/spay-and-neuter.html",
+     "already have"
+    ],
+    [
+     "Sacramento SPCA Vaccination and Microchip Clinic",
+     "https://sspca.org/vaccinations",
+     "already have"
+    ],
+    [
+     "FieldHaven Feline Center / Citrus Heights feline clinic plan",
+     "https://www.citrusheightsmessenger.com/2026/01/13/560378/affordable-feline-center-coming-to-citrus-heights",
+     "page would not load"
+    ],
+    [
+     "Sacramento County Additional Local Pet Wellness Resources",
+     "https://animalcare.saccounty.gov/Pages/Additional-Local-Pet-Wellness-Resources.aspx",
+     "page would not load"
     ]
    ]
   }
