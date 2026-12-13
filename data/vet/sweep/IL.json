@@ -1619,6 +1619,94 @@
     "https://petcentralhelps.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "VEG Buffalo Grove Emergency and Urgent Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Buffalo Grove",
+   "street": "43 McHenry Rd",
+   "zip": "60089",
+   "phone": "(847) 750-3212",
+   "website": "https://www.veg.com/locations/illinois/buffalo-grove",
+   "service_area": "Buffalo Grove, Lake County and Cook County",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "VEG Buffalo Grove is a walk-in emergency and urgent care animal hospital at McHenry Rd in Buffalo Grove. The hospital's own page says it is open 24 hours a day, 7 days a week, and serves pets from Lake County and Cook County. Owners can phone ahead to speak with a veterinarian about whether a pet needs to come in. It treats dogs, cats, birds and exotic pets, from accident wounds and vomiting to complex surgeries. Parking is reached from McHenry Rd on Route 83, Lake Cook Rd and Weiland Rd. Prices are not published on the page.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "emergency surgery",
+    "care for dogs, cats, birds and exotics",
+    "phone advice from a veterinarian"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time, or call ahead to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds and exotic pets",
+   "src": [
+    "https://www.veg.com/locations/illinois/buffalo-grove",
+    "https://www.veg.com/lp/buffalo-grove"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "McLean County Animal Services Pet Population Control Fund",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Shirley",
+   "street": "13060 E. 850 North Rd.",
+   "zip": "61772",
+   "phone": "(309) 888-5060",
+   "website": "https://www.mcleancountyil.gov/940/Animal-Services",
+   "service_area": "McLean County residents, including Bloomington and Normal",
+   "run_by": "McLean County government animal services department",
+   "about": "McLean County Animal Services runs a Pet Population Control Fund, paid for by the higher registration fee on unaltered dogs and cats. When money is in the fund, it gives vouchers that cover part of a spay or neuter for dogs and cats adopted from the county shelter, with the amount set by the animal's weight. Residents who meet income limits may also apply for help to spay or neuter an owned dog or cat that was not adopted from the shelter. Vouchers are accepted only by participating McLean County veterinarians, and the owner pays any remaining balance to the vet. The center also registers rabies-vaccinated pets.",
+   "services": [
+    "spay and neuter vouchers for adopted shelter pets",
+    "income-based spay and neuter help for owned dogs and cats",
+    "rabies tag registration for dogs and cats"
+   ],
+   "eligibility": "Help is offered only if funds are available. Owned pets not adopted from the shelter require McLean County residency and meeting the program's income eligibility; ask the center for the limits.",
+   "prices": [
+    {
+     "item": "1-year rabies tag, spayed or neutered pet, paid within 30 days",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies tag, unaltered pet, paid within 30 days",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies tag, spayed or neutered pet, paid within 30 days",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies tag, unaltered pet, paid within 30 days",
+     "price": "$115",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the Animal Services Center to ask about the fund and income eligibility; vouchers are used at participating McLean County veterinarians.",
+   "hours": "Mon-Fri 9:00 a.m. to 4:00 p.m.; Sat 9:00 a.m. to 12:00 p.m.; closed Sundays and holidays",
+   "open_24h_confirmed": false,
+   "payment": "Registration fees can be paid in person, by mail or online (online adds a convenience fee).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mcleancountyil.gov/959",
+    "https://www.mcleancountyil.gov/940/Animal-Services",
+    "https://www.mcleancountyil.gov/942/Animal-Registration"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
