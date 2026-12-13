@@ -1754,6 +1754,40 @@
     "https://www.cancercare.org/paw"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Greater Staten Island Veterinary Services Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Staten Island",
+   "street": "3135 Victory Boulevard",
+   "zip": "10314",
+   "phone": "917-830-1380",
+   "website": "https://gsvs.org/staten-island-ny",
+   "service_area": "Staten Island",
+   "run_by": "Garden State Veterinary Specialists network",
+   "about": "Greater Staten Island Veterinary Services, part of the GSVS hospital network, runs a specialty and emergency hospital on Victory Boulevard in Staten Island. Its own site says it is open 24 hours a day, 365 days a year, and that emergency patients need no referral or appointment. Specialists in cardiology and surgery are also on staff. It is a full-price hospital, recorded here only for round-the-clock emergency access.",
+   "services": [
+    "24/7 emergency care",
+    "walk-in emergencies",
+    "cardiology",
+    "surgery",
+    "on-site diagnostics"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in at any hour for emergencies, or call 917-830-1380 for a specialist appointment.",
+   "hours": "24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://gsvs.org/staten-island-ny",
+    "https://gsvs.org/staten-island-ny/emergency-vet"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1875,6 +1909,87 @@
      "CancerCare PAW",
      "https://www.cancercare.org/paw",
      "recorded"
+    ]
+   ]
+  },
+  "Rochester": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lollypop Farm Humane Society of Greater Rochester",
+     "https://www.lollypop.org/",
+     "already have"
+    ],
+    [
+     "Lollypop Farm Pet Pantry",
+     "https://www.lollypop.org/resources/community-resources/",
+     "already have"
+    ],
+    [
+     "Lollypop Farm Spay/Neuter Incentive Program",
+     "https://www.lollypop.org/resources/additional-resources/",
+     "already have"
+    ],
+    [
+     "Meals on Wheels Pet Food Program (URMC)",
+     "https://www.urmc.rochester.edu/home-care/meals-on-wheels/pet-food-program",
+     "recorded"
+    ],
+    [
+     "City of Rochester Animal Services",
+     "https://cityofrochester.gov/PetAssistance.aspx",
+     "page would not load"
+    ],
+    [
+     "Rochester Community Animal Clinic",
+     "https://www.thrivepetcare.com/locations/new-york/rochester/rochester-community-animal-clinic",
+     "page would not load"
+    ],
+    [
+     "Monroe County Health Department rabies clinics",
+     "https://monroecounty.gov/eh-rabies",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Staten Island": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Greater Staten Island Veterinary Services",
+     "https://gsvs.org/staten-island-ny",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group New Dorp",
+     "https://www.veg.com/locations/new-york/new-dorp",
+     "no prices or services published"
+    ],
+    [
+     "VCA Staten Island Animal Hospital",
+     "https://vcahospitals.com/staten-island/hospital/community-partners",
+     "not low-cost"
+    ],
+    [
+     "Staten Island Council for Animal Welfare",
+     "https://www.nokillnetwork.org/d/New-York/Staten-Island-Council-for-Animal-Welfare-(SICAW)~12900/",
+     "page would not load"
+    ],
+    [
+     "ASPCA Community Engagement NYC",
+     "https://www.aspca.org/nyc/community-engagement",
+     "already have"
+    ],
+    [
+     "NYC Health Department TNR program",
+     "https://www.nyc.gov/site/doh/health/health-topics/trap-neuter-return-of-feral-cats-in-nyc.page",
+     "no prices or services published"
     ]
    ]
   }
