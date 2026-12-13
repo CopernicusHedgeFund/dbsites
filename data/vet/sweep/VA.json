@@ -400,24 +400,27 @@
   },
   {
    "state": "VA",
-   "name": "Animal Welfare League of Alexandria Spay/Neuter Voucher Program",
-   "kinds": [
-    "spay_neuter",
-    "bill_help"
-   ],
    "city": "Alexandria",
    "street": "4101 Eisenhower Ave",
    "zip": "22304",
    "phone": "703-746-4774",
-   "website": "https://alexandriaanimals.org/programs-and-services/snassist",
-   "service_area": "Northern Virginia partner clinics; vouchers sold in person in Alexandria",
    "run_by": "nonprofit animal welfare league",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "name": "Animal Welfare League of Alexandria Spay/Neuter Voucher Program",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "website": "https://alexandriaanimals.org/programs-and-services/snassist",
+   "service_area": "Northern Virginia partner clinics (Fairfax, Manassas, Lorton, Alexandria)",
    "about": "The Animal Welfare League of Alexandria sells subsidized spay/neuter vouchers to pet owners with household income under $60,000 who have no other means to pay. The voucher is bought in person with photo ID and used at a chosen partner veterinary clinic in northern Virginia within three months. The fee covers surgery, take-home pain medication and an e-collar if needed, but not vaccines, microchips or complications. The league also helps low-income Alexandria residents with emergency vet costs as funding allows.",
    "services": [
-    "spay and neuter vouchers",
-    "limited help with emergency vet bills for low-income Alexandria residents"
+    "voucher for dog spay and neuter",
+    "voucher for cat spay and neuter",
+    "partner clinics: Potomac Valley Veterinary Hospital (Fairfax), Anicira Vet Center (Manassas), Gunston Animal Hospital (Lorton, cat neuters only), Livewell Animal Hospital (Alexandria)"
    ],
-   "eligibility": "Age 18+, household income under $60,000, no other means to pay; photo ID. Cats must have current rabies and FVRCP; dogs rabies and distemper. No vouchers for English or French bulldogs; extra fee for flat-faced breeds. Bill help is for low-income Alexandria residents.",
+   "eligibility": "Household income under $60,000 per year, no other means to get the pet spayed or neutered, buyer at least 18 years old, photo ID. Cats must be current on rabies and FVRCP; dogs on rabies and distemper. Blood work required for animals 7 and older at extra cost. Vaccines, microchips, medications and complicated-surgery fees are not included.",
    "prices": [
     {
      "item": "male dog neuter voucher",
@@ -440,16 +443,14 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Buy voucher in person during business hours (cash, check or card), then book surgery with the partner clinic; vouchers expire after three months and are non-refundable. Bill help: community@AlexandriaAnimals.org or 703-746-4774.",
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
+   "booking": "Buy the voucher in person during business hours at 4101 Eisenhower Ave (cash, check or card), then make your own appointment at the chosen partner clinic and bring ID.",
+   "hours": "Mon, Tue, Thu, Fri 9am-7pm; Sat-Sun 11am-5pm; closed Wednesday",
+   "payment": "Cash, check or card for the voucher.",
    "species": "dogs and cats",
    "src": [
     "https://alexandriaanimals.org/programs-and-services/snassist",
     "https://alexandriaanimals.org/other-community-services"
-   ],
-   "checked": "December 2026"
+   ]
   },
   {
    "state": "VA",
@@ -2757,6 +2758,107 @@
     "https://www.fairfaxcounty.gov/familyservices/community-corner/support-dfs-pet-supply-drive"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "city": "Alexandria",
+   "street": "4101 Eisenhower Ave",
+   "zip": "22304",
+   "phone": "703-746-4774",
+   "run_by": "nonprofit animal welfare league",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "name": "Animal Welfare League of Alexandria Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "website": "https://alexandriaanimals.org/?p=17831",
+   "service_area": "Alexandria and surrounding area",
+   "about": "The league holds a drive-up low-cost rabies, distemper and microchip clinic on the first Wednesday of every month, 5:30-7:30 p.m., at its Eisenhower Avenue shelter. Registration is required and opens at noon ten days before each clinic; spots fill quickly. Four times a year (a Saturday in April, May, September and October) it also runs free Pets & People Community Wellness events around the city with free dog and cat vaccines for rabies, parvovirus and distemper, nail trims, pet food and behavior advice.",
+   "services": [
+    "rabies vaccine for dogs and cats",
+    "DA2PP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "PetLink Microfindr microchips",
+    "free community wellness events with vaccines"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Register online for each monthly clinic (opens noon 10 days earlier). Bring a copy of the current rabies certificate to get a 3-year rabies vaccine. Check the event calendar for wellness event dates.",
+   "hours": "Monthly clinic: first Wednesday, 5:30-7:30 p.m.",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://alexandriaanimals.org/?p=17831"
+   ]
+  },
+  {
+   "state": "VA",
+   "city": "Alexandria",
+   "street": "4101 Eisenhower Ave",
+   "zip": "22304",
+   "phone": "703-746-4774",
+   "run_by": "nonprofit animal welfare league",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "name": "Animal Welfare League of Alexandria Chunk & Buzz Earl-Ramirez Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "website": "https://alexandriaanimals.org/?p=16248",
+   "service_area": "Alexandria and Northern Virginia pet families; AniMeals delivery for City of Alexandria residents 60 and over",
+   "about": "The league's community pet pantry began in 2019 to help essential workers during the pandemic and now supplies food and supplies to any pet family in the community whose funds run low. Owners contact the league by email or phone to ask for help. Through the AniMeals partnership with Senior Services of Alexandria, eligible residents aged 60 and older get a free monthly pet food delivery, on the second Thursday of each month.",
+   "services": [
+    "pet food and supplies",
+    "AniMeals monthly pet food delivery for seniors"
+   ],
+   "eligibility": "Pantry open to pet families in need. AniMeals: City of Alexandria residents age 60 and over; register with Senior Services of Alexandria at 703-836-4414 ext. 113.",
+   "prices": [],
+   "booking": "Email Community@AlexandriaAnimals.org or call 703-746-4774.",
+   "hours": "Mon, Tue, Thu, Fri 9am-7pm; Sat-Sun 11am-5pm; closed Wednesday",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://alexandriaanimals.org/?p=16248",
+    "https://alexandriaanimals.org/other-community-services"
+   ]
+  },
+  {
+   "state": "VA",
+   "name": "Chesapeake Health Department $10 Rabies Vaccination Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Chesapeake",
+   "street": "748 Battlefield Blvd. N",
+   "zip": "23320",
+   "phone": "",
+   "website": "https://www.vdh.virginia.gov/news/?p=18095",
+   "service_area": "Chesapeake",
+   "run_by": "state health department (Chesapeake Health Department)",
+   "about": "The Chesapeake Health Department holds seasonal $10 rabies vaccination clinics for pets at its office; the spring 2026 clinic was Saturday, April 25, 2026, 10 a.m. to noon. One-year rabies shots are given to pets without a current certificate and three-year shots to pets with a current certificate needing renewal. Proceeds go to Chesapeake Animal Services. Pets must be leashed or crated. Next dates are announced in health department news releases.",
+   "services": [
+    "one-year rabies vaccine",
+    "three-year rabies vaccine for pets with a current certificate"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine per pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "First come, first served while supplies last; a limited number of pre-registrations accepted by email.",
+   "hours": "Spring 2026 clinic: Saturday April 25, 10:00 a.m.-noon",
+   "open_24h_confirmed": false,
+   "payment": "$10 cash only per pet.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.vdh.virginia.gov/news/?p=18095"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3773,6 +3875,92 @@
     [
      "VIP Petcare",
      "https://www.vippetcare.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Chesapeake": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Chesapeake Humane Society",
+     "https://www.chesapeakehumane.org/",
+     "already have"
+    ],
+    [
+     "Chesapeake Health Department Rabies Clinic",
+     "https://www.vdh.virginia.gov/news/?p=18095",
+     "recorded"
+    ],
+    [
+     "PETA Hampton Roads spay/neuter",
+     "https://www.peta.org/about-peta/learn-about-peta/helping-animals-in-hampton-roads/snip/",
+     "already have"
+    ],
+    [
+     "Virginia Beach SPCA Neuter Scooter",
+     "https://vbspca.com/neuter-scooter/",
+     "already have"
+    ],
+    [
+     "UrgentVet Chesapeake",
+     "https://urgentvet.com/?p=7881",
+     "not low-cost"
+    ],
+    [
+     "Chesapeake city animal services",
+     "https://www.chesapeakeva.gov/1032/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "Chesapeake Humane Society pet pantry page",
+     "https://www.chesapeakehumane.org/pet-pantry",
+     "page would not load"
+    ]
+   ]
+  },
+  "Alexandria": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Animal Welfare League of Alexandria Spay/Neuter Voucher Program",
+     "https://alexandriaanimals.org/programs-and-services/snassist",
+     "updated"
+    ],
+    [
+     "Animal Welfare League of Alexandria Vaccine and Microchip Clinics",
+     "https://alexandriaanimals.org/?p=17831",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Alexandria Community Pet Pantry",
+     "https://alexandriaanimals.org/?p=16248",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Alexandria Veterinary Assistance",
+     "https://alexandriaanimals.org/other-community-services",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Arlington",
+     "https://www.awla.org/services/for-pets/clinics/",
+     "already have"
+    ],
+    [
+     "Anicira Manassas",
+     "https://anicira.org/services/dental-services/",
+     "already have"
+    ],
+    [
+     "VEG Alexandria",
+     "https://www.veg.com/locations/virginia/alexandria",
      "page would not load"
     ]
    ]
