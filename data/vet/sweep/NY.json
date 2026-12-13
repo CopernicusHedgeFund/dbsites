@@ -2778,6 +2778,70 @@
     "https://vcahospitals.com/westbury/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Westchester/Rockland Veterinary Care Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Albany",
+   "phone": "(518) 869-7867",
+   "website": "https://nysvms.org/foundation/regionalfund/westchester-rockland-veterinary-care-fund/",
+   "service_area": "Westchester and Rockland Counties, NY",
+   "run_by": "regional campaign of the New York State Veterinary Care Fund, a grant program of the NYSVMS Education Foundation, backed by the Westchester/Rockland Veterinary Medical Association",
+   "about": "The Westchester/Rockland Veterinary Care Fund gathers donations that are turned into grants for member veterinarians in Westchester and Rockland Counties. The practices use the grants to give needed veterinary care to animals whose owners face financial obstacles and could not otherwise pay. The fund is run through the NYSVMS Education Foundation, and the regional veterinary association behind it has around 200 member veterinarians. Owners do not apply on the campaign page itself, so the practical route is to ask a local veterinary practice, or to call the foundation, about help for a particular pet.",
+   "services": [
+    "grants to participating Westchester and Rockland veterinary practices to help cover care for owners who cannot afford it",
+    "donation-funded care for animals whose owners face financial obstacles"
+   ],
+   "eligibility": "Not stated on the campaign page; help is arranged through participating veterinary practices.",
+   "prices": [],
+   "booking": "Ask a local Westchester or Rockland veterinary practice about the fund, or call the NYSVMS Foundation at (518) 869-7867.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://nysvms.org/foundation/regionalfund/westchester-rockland-veterinary-care-fund/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Niagara County Department of Health Free Rabies Immunization Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Lockport",
+   "street": "175 Hawley St",
+   "phone": "716-439-7490",
+   "website": "https://www.niagaracounty.com/rabiesclinic",
+   "service_area": "Niagara County, including Niagara Falls and North Tonawanda; clinics rotate between town and city sites",
+   "run_by": "county health department",
+   "about": "The Niagara County Department of Health runs several free rabies immunization clinics each year for cats, dogs and domesticated ferrets. The 2026 schedule lists Saturday morning clinics (9 a.m. to 12 p.m.) in Somerset on April 11, Hyde Park pavilion on June 6, Wilson on July 11, Lockport on September 12 and North Tonawanda on December 5. Pre-registration is mandatory through the state's online scheduling system, opening at 9:00 a.m. on the first working day of the week of each clinic, and walk-ups without an appointment are turned away. Animals arriving without proof of a prior rabies shot receive a one-year certificate, while those with proof receive a three-year certificate for dogs and cats.",
+   "services": [
+    "free rabies vaccination for cats, dogs and ferrets",
+    "one-year or three-year rabies certificate"
+   ],
+   "eligibility": "Cats, dogs and domesticated ferrets at least four months old. Pre-registration is mandatory for each animal. Bring proof of prior rabies vaccination for a three-year certificate; metal tags do not count as proof. Ferrets are vaccinated annually regardless.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve a time slot for each animal through the NYS health department scheduling page (www.health.ny.gov/go2Clinic/32). For help with registration call 716-439-7490 on the first business day of registration.",
+   "hours": "Saturdays 9 a.m. to 12 p.m. on clinic dates",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs and ferrets",
+   "src": [
+    "https://www.niagaracounty.com/rabiesclinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3680,6 +3744,97 @@
     [
      "Elmhurst Animal Emergency Hospital",
      "https://www.petinsurancereview.com/find-a-vet/ny/elmhurst/elmhurst-animal-emergency-hospital",
+     "page would not load"
+    ]
+   ]
+  },
+  "Nanuet": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Westchester/Rockland Veterinary Care Fund",
+     "https://nysvms.org/foundation/regionalfund/westchester-rockland-veterinary-care-fund/",
+     "recorded"
+    ],
+    [
+     "Hi Tor Animal Care Center",
+     "https://www.hitor.org/",
+     "not low-cost"
+    ],
+    [
+     "P.A.W. on Patrol / Putnam Animal Wellness",
+     "https://rcbizjournal.com/2019/07/21/entrepreneur-vet-team-brings-low-cost-animal-care-to-rockland/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Nanuet",
+     "https://www.veg.com/locations/new-york/nanuet",
+     "no prices or services published"
+    ],
+    [
+     "Rockland County Health Department rabies clinics",
+     "https://www.rocklandcountyny.gov/departments/health/environmental-health/rabies",
+     "page would not load"
+    ],
+    [
+     "Town of Orangetown neuter program flyer",
+     "https://www.orangetown.com/wp-content/uploads/2021/09/Neuter-Flyer.pdf",
+     "page would not load"
+    ],
+    [
+     "Orangetown food pantries list",
+     "https://www.orangetown.com/food-pantries",
+     "page would not load"
+    ]
+   ]
+  },
+  "Niagara Falls": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Niagara County Department of Health Free Rabies Immunization Clinics",
+     "https://www.niagaracounty.com/rabiesclinic",
+     "recorded"
+    ],
+    [
+     "SPCA Serving Erie County Vaccine and Microchip Clinics",
+     "https://yourspca.org/vaccine-microchip-clinics/",
+     "already have"
+    ],
+    [
+     "Lipsey Veterinary Clinic at the SPCA Serving Erie County",
+     "https://yourspca.org/assistance-with-veterinary-care/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Pet Food Pantry",
+     "https://yourspca.org/packthepantry/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Buffalo (Cheektowaga)",
+     "https://bluepearlvet.com/hospital/buffalo-ny/",
+     "already have"
+    ],
+    [
+     "Mario's Pet Food Pantry",
+     "https://wkbw.com/news/pet-food-pantry-helps-pet-owners-in-need",
+     "no prices or services published"
+    ],
+    [
+     "WNY Food 4 Paws",
+     "https://wnyfood4paws.org/",
+     "page would not load"
+    ],
+    [
+     "Niagara County SPCA",
+     "https://www.adoptapet.com/shelter/83530",
      "page would not load"
     ]
    ]
