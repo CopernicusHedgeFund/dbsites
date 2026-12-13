@@ -1900,6 +1900,39 @@
     "https://monarchanimal.com/tnr/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Food Bank for Larimer County Loveland Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Loveland",
+   "street": "2600 N Lincoln Ave",
+   "zip": "80538",
+   "phone": "(970) 493-4477",
+   "website": "https://foodbanklarimer.org/",
+   "service_area": "Loveland and Larimer County",
+   "run_by": "nonprofit food bank hosting the Colorado Pet Pantry",
+   "about": "The Food Bank for Larimer County says that once a month the Colorado Pet Pantry visits its Loveland No Cost Market location to hand out free pet food, toys, bedding and supplies to pet owners. The Colorado Pet Pantry's own calendar lists the Loveland pet food distribution at the food bank's North Lincoln Avenue site, including a rescheduled holiday distribution on Saturday, December 19 from 9 AM to 11 AM. The food bank's main office is a separate address on Wright Drive in Loveland.",
+   "services": [
+    "free pet food distribution once a month",
+    "free pet toys, bedding and supplies",
+    "human food at the Loveland No Cost Market"
+   ],
+   "eligibility": "The food bank's No Cost Market asks first-time visitors for a valid ID and proof of Larimer County residence such as a bill or mail. The pet pantry's own eligibility is not stated on the pages read.",
+   "prices": [],
+   "booking": "Pet food is handed out at monthly distributions; check the Colorado Pet Pantry event calendar for the exact date and time.",
+   "hours": "Pet distribution once a month (December 2026: Saturday, December 19, 9 AM-11 AM). No Cost Market shopping hours Tue, Thu, Fri, Sat 10am-3pm; Wed 12pm-3pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://foodbanklarimer.org/essential-services",
+    "https://foodbanklarimer.org/no-cost-markets/",
+    "https://coloradopetpantry.org/events/category/pet-food-banks/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2024,6 +2057,49 @@
      "City of Westminster pet food bank notice",
      "https://www.westminsterco.gov/News/struggling-to-provide-food-for-your-pet",
      "page would not load"
+    ]
+   ]
+  },
+  "Loveland": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 0,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Food Bank for Larimer County Loveland Pet Food Pantry",
+     "https://foodbanklarimer.org/",
+     "recorded"
+    ],
+    [
+     "NOCO Humane Larimer Campus",
+     "https://www.nocohumane.org/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Loveland",
+     "https://www.banfield.com/locations/veterinarians/co/loveland/lnd",
+     "not low-cost"
+    ],
+    [
+     "Four Seasons Veterinary Specialists",
+     "https://www.fsvs.vet/",
+     "page would not load"
+    ],
+    [
+     "Animal Friends Alliance",
+     "https://www.animalfriendsalliance.org/",
+     "already have"
+    ],
+    [
+     "CSU Veterinary Teaching Hospital Emergency and Critical Care",
+     "https://vetmedbiosci.colostate.edu/vth/services/emergency/",
+     "already have"
+    ],
+    [
+     "Larimer County food pantries list",
+     "https://www.larimer.gov/sites/default/files/food_pantries_in_larimer_county.pdf",
+     "no prices or services published"
     ]
    ]
   }
