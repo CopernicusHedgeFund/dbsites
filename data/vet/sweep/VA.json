@@ -521,80 +521,93 @@
   },
   {
    "state": "VA",
+   "city": "Manassas",
+   "street": "9975 Pennsylvania Avenue",
+   "zip": "20110",
+   "phone": "571-208-0199",
+   "run_by": "nonprofit veterinary center",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
    "name": "Anicira Veterinary Center of Manassas",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "bill_help",
-    "microchip",
     "dental",
-    "euthanasia"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
-   "city": "Manassas",
-   "street": "9975 Pennsylvania Ave",
    "website": "https://anicira.org/services/spay-neuter-surgery-manassas/",
-   "service_area": "Manassas, Manassas Park and Prince William County (including Woodbridge); financial help limited to those areas",
-   "run_by": "nonprofit veterinary hospital (Anicira)",
+   "service_area": "Northern Virginia; Prince William County, Manassas and Manassas Park programs",
    "about": "Anicira's Manassas hospital was founded in 2012 to bring affordable spay/neuter to Northern Virginia and has since added vaccines, microchips, dentistry, surgery and end-of-life care. Spay/neuter is offered to everyone at posted prices, with discounted rates for registered animal welfare and rescue groups. At the time of the pages, sick and wellness care was limited to established clients. Residents of Manassas and Prince William County with income at or below 200% of the federal poverty level may get reduced-cost or free spay/neuter, and a Pit Fix program offers $40 surgery for pit bull type dogs.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "vaccines and microchips",
-    "wellness and sick visits for established clients",
-    "dentistry and surgery",
-    "end-of-life care",
-    "discounted rescue spay/neuter"
+    "cat and dog spay and neuter",
+    "feral cat package with rabies and distemper vaccines and ear tip",
+    "rabbit spay and neuter",
+    "vaccines, testing and microchips at surgery",
+    "umbilical hernia repair",
+    "financial assistance programs"
    ],
-   "eligibility": "Reduced-cost or free spay/neuter for Manassas or Prince William County residents on assistance programs (SNAP, TANF, public housing) or with income at or below 200% of the federal poverty level, shown by documents such as a tax return. Sashi's Fund helps Medicaid-qualified pet families in Manassas, Manassas Park and Prince William County. Pet must be at least 8 weeks old and 2 pounds. Sick and wellness care for established clients only.",
+   "eligibility": "Pet at least 8 weeks old and at least 2 lbs. Discounted rates available for 501(c)(3) rescue organizations.",
    "prices": [
     {
-     "item": "spay, female",
+     "item": "cat spay (female)",
      "price": "$269",
      "as_shown": "December 2026"
     },
     {
-     "item": "neuter, male",
+     "item": "cat neuter (male)",
      "price": "$189",
      "as_shown": "December 2026"
     },
     {
-     "item": "Pit Fix spay/neuter, pit bull and mixes",
-     "price": "$40",
+     "item": "dog spay/neuter under 50 pounds",
+     "price": "$309",
      "as_shown": "December 2026"
     },
     {
-     "item": "well office visit",
-     "price": "$61",
+     "item": "dog spay/neuter 50-75 pounds",
+     "price": "$349",
      "as_shown": "December 2026"
     },
     {
-     "item": "sick office visit",
-     "price": "$81",
+     "item": "dog spay/neuter 76-100 pounds",
+     "price": "$409",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
-     "price": "$31",
+     "item": "dog spay/neuter over 100 pounds",
+     "price": "$489",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
-     "price": "$39",
+     "item": "feral cat package in humane trap",
+     "price": "$119",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay/neuter",
+     "price": "$399",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair with surgery",
+     "price": "$131",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the hospital to discuss help paying for surgery or to schedule; a deposit is required for surgery.",
+   "booking": "Request an appointment through the Anicira website; call (760) 290-4955 to discuss help if you cannot afford surgery.",
    "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "Payment plans through Cherry, Scratchpay, Varidi and CareCredit",
-   "species": "dogs and cats",
+   "payment": "Payment plans listed on its site include Cherry, Scratch Pay, Varidi and CareCredit.",
+   "species": "dogs, cats and rabbits",
    "src": [
     "https://anicira.org/services/spay-neuter-surgery-manassas/",
     "https://anicira.org/services/primary-and-preventive-care-manassas/",
     "https://anicira.org/financial-help-manassas/",
-    "https://anicira.org/locations/anicira-manassas/"
-   ],
-   "checked": "December 2026"
+    "https://anicira.org/locations/anicira-manassas/",
+    "https://anicira.org/manassas-financial-assistance/"
+   ]
   },
   {
    "state": "VA",
@@ -2889,6 +2902,142 @@
    "src": [
     "https://alexandriaanimals.org/other-community-services"
    ]
+  },
+  {
+   "state": "VA",
+   "name": "Animal Care Assistance Program (ACAP)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Louisa",
+   "street": "",
+   "zip": "23093",
+   "phone": "540-850-2680",
+   "website": "https://acapva.org/",
+   "service_area": "Albemarle, Augusta, Buckingham, Fluvanna, Greene, Louisa and Nelson counties plus Charlottesville, Staunton and Waynesboro",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "ACAP is a nonprofit, founded in 2015, that pays for veterinary care and medications for the pets of low-income and disadvantaged people in central Virginia. It works through low-cost veterinary clinics and helps with preventive and interventional care for cats and dogs, and when possible with emergency and end-of-life care. Because funds are limited it usually cannot cover specialist clinics, alternative therapies or species other than cats and dogs, and it cannot respond instantly, so true emergencies often cannot be handled. Applicants apply online and send proof of income.",
+   "services": [
+    "funding for veterinary care and medications for low-income owners",
+    "preventive and interventional care for cats and dogs",
+    "help with emergency and end-of-life care when possible"
+   ],
+   "eligibility": "Low-income residents of Albemarle, Augusta, Buckingham, Fluvanna, Greene, Louisa and Nelson counties and the cities of Charlottesville, Staunton and Waynesboro; applicant must own the pet; proof of income such as SNAP, Medicaid, TANF, disability or earnings statement required. Cats and dogs only; pets should be spayed or neutered or the owner agrees to do so.",
+   "prices": [],
+   "booking": "Complete the online assistance application and send proof of income; after submitting, text or leave a voicemail with your name at 540-251-1236 to confirm it arrived. Message line 540-850-2680 (do not text it).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "ACAP pays approved amounts directly to clinics.",
+   "species": "cats and dogs",
+   "src": [
+    "https://acapva.org/",
+    "https://acapva.org/about",
+    "https://acapva.org/assistance-application",
+    "https://acapva.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "city": "Manassas",
+   "street": "9975 Pennsylvania Avenue",
+   "zip": "20110",
+   "phone": "571-208-0199",
+   "run_by": "nonprofit veterinary center",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "name": "Anicira Manassas Pit Fix Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "website": "https://anicira.org/manassas-financial-assistance/",
+   "service_area": "Manassas, Manassas Park and Prince William County",
+   "about": "Pit Fix is a program of the Anicira Veterinary Center in Manassas that offers a flat-price spay or neuter surgery to Pit Bull Terriers and Pit Bull mixes living in Manassas, Manassas Park and Prince William County. It is listed among Anicira's financial assistance programs alongside payment plans and a Medicaid-linked fund. Owners should contact the clinic or check the program page on Anicira's site for how to enroll.",
+   "services": [
+    "$40 spay/neuter surgery for Pit Bull Terriers and mixes",
+    "referral to other Anicira financial assistance programs"
+   ],
+   "eligibility": "Pit Bull Terriers and Pit Bull mixes living in Manassas, Manassas Park or Prince William County.",
+   "prices": [
+    {
+     "item": "spay/neuter through Pit Fix",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact Anicira Manassas at 571-208-0199.",
+   "hours": "",
+   "payment": "",
+   "species": "dogs (Pit Bull type)",
+   "src": [
+    "https://anicira.org/manassas-financial-assistance/"
+   ]
+  },
+  {
+   "state": "VA",
+   "city": "Manassas",
+   "street": "9975 Pennsylvania Avenue",
+   "zip": "20110",
+   "phone": "571-208-0199",
+   "run_by": "nonprofit veterinary center",
+   "open_24h_confirmed": false,
+   "checked": "December 2026",
+   "name": "Anicira Manassas Sashi's Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "website": "https://anicira.org/manassas-financial-assistance/",
+   "service_area": "Manassas, Manassas Park and Prince William County",
+   "about": "Sashi's Fund is one of the financial assistance programs run by the Anicira Veterinary Center in Manassas. It helps pet families who qualify for Medicaid get veterinary care in Manassas, Manassas Park and Prince William County, and proof of eligibility is required. Anicira also lists payment plans and points owners to outside crowdfunding sites and national grant programs when its own help does not fit.",
+   "services": [
+    "help with veterinary care for Medicaid-qualified pet families",
+    "payment plans",
+    "referrals to national assistance programs"
+   ],
+   "eligibility": "Pet families in Manassas, Manassas Park or Prince William County who qualify for Medicaid; proof of eligibility required.",
+   "prices": [],
+   "booking": "Contact Anicira Manassas at 571-208-0199.",
+   "hours": "",
+   "payment": "Payment plans listed on its site include Cherry, Scratch Pay, Varidi and CareCredit.",
+   "species": "pets",
+   "src": [
+    "https://anicira.org/manassas-financial-assistance/"
+   ]
+  },
+  {
+   "state": "VA",
+   "name": "MedVet Northern Virginia Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Manassas",
+   "street": "8614 Centreville Rd.",
+   "zip": "20110",
+   "phone": "703.361.8287",
+   "website": "https://www.medvet.com/?p=19936",
+   "service_area": "Manassas and Northern Virginia",
+   "run_by": "private emergency and specialty hospital",
+   "about": "MedVet Northern Virginia is an emergency and specialty animal hospital on Centreville Road in Manassas. Its own location page lists the emergency room as open 24/7 and describes the hospital as an extension of a family veterinarian's care for middle-of-the-night emergencies and advanced specialty needs. Services named on the page are emergency medicine, urgent care, internal medicine, medical oncology, ophthalmology and surgery. No prices are published there, so owners should phone ahead for an estimate.",
+   "services": [
+    "24/7 emergency room",
+    "emergency medicine",
+    "urgent care",
+    "internal medicine",
+    "medical oncology",
+    "ophthalmology",
+    "surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Phone 703.361.8287 or email info.nova@medvet.com; emergency room open 24/7.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.medvet.com/?p=19936"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3991,6 +4140,82 @@
     [
      "VEG Alexandria",
      "https://www.veg.com/locations/virginia/alexandria",
+     "page would not load"
+    ]
+   ]
+  },
+  "Charlottesville": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Care Assistance Program (ACAP)",
+     "https://acapva.org/",
+     "recorded"
+    ],
+    [
+     "Charlottesville-Albemarle SPCA",
+     "https://www.caspca.org/",
+     "already have"
+    ],
+    [
+     "Old Dominion Animal Hospital",
+     "https://www.olddominionanimalhospital.com/?p=247",
+     "not low-cost"
+    ],
+    [
+     "Compassionate Care Clinic at Sunrise Community Center",
+     "https://irp.cdn-website.com/d9eb352a/files/uploaded/Compassionate_Care_Clinic_at_Sunrise_Community_Center.pdf",
+     "page would not load"
+    ],
+    [
+     "Greenbrier Emergency Animal Hospital",
+     "https://www.petinsurancereview.com/find-a-vet/va/charlottesville/greenbrier-emergency-animal-hospital",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Manassas": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "MedVet Northern Virginia",
+     "https://www.medvet.com/?p=19936",
+     "recorded"
+    ],
+    [
+     "Anicira Veterinary Center of Manassas",
+     "https://anicira.org/services/spay-neuter-surgery-manassas/",
+     "updated"
+    ],
+    [
+     "Anicira Manassas Pit Fix",
+     "https://anicira.org/manassas-financial-assistance/",
+     "recorded"
+    ],
+    [
+     "Anicira Manassas Sashi's Fund",
+     "https://anicira.org/manassas-financial-assistance/",
+     "recorded"
+    ],
+    [
+     "Prince William County Animal Services Bureau",
+     "https://www.pwcva.gov/department/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "City of Manassas Animal Shelter",
+     "https://www.manassasva.gov/animal_control/index.php",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless Manassas",
+     "https://petsofthehomeless.org/get-help/find-locations/manassas-city-animal-adoption-center-2/",
      "page would not load"
     ]
    ]
