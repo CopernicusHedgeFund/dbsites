@@ -1154,6 +1154,37 @@
     "https://www.hswestmi.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Michigan Community Street Clinic (MSU College of Veterinary Medicine student clinic)",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lansing",
+   "website": "https://cvm.msu.edu/",
+   "service_area": "Lansing area (events held at Reutter Park); no residency rule stated",
+   "run_by": "student-run program of the Michigan State University College of Veterinary Medicine",
+   "about": "A student-run pop-up clinic organized through the Michigan State University College of Veterinary Medicine that gives free veterinary services to pet owners in need twice a year. Veterinary students work under faculty supervision in tents at Reutter Park in Lansing. The spring 2026 event saw 100 animals (67 dogs and 33 cats) for 56 clients, with 77 rabies vaccines and 28 microchips given. Medical students also offered basic health checks to the owners.",
+   "services": [
+    "free exams for dogs and cats",
+    "rabies and other vaccines",
+    "microchipping",
+    "health screenings for pet owners (blood pressure, glucose)"
+   ],
+   "eligibility": "Aimed at pet owners facing financial hardship or housing insecurity; no income test or proof requirement is described.",
+   "prices": [],
+   "booking": "Held twice a year in the park, with check-in on site; watch the College of Veterinary Medicine news and events pages for the next date.",
+   "hours": "Twice a year; the spring 2026 event was held on a Sunday morning in March",
+   "open_24h_confirmed": false,
+   "payment": "Free of charge",
+   "species": "dogs and cats",
+   "src": [
+    "https://cvm.msu.edu/vetschool-tails/more-than-medicine-michigan-community-street-clinic-brings-veterinary-care-and-compassion-to-those-who-need-it-most"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1455,6 +1486,82 @@
      "Michigan Humane TNR Program",
      "https://michiganhumane.org/tnr/",
      "page would not load"
+    ]
+   ]
+  },
+  "Okemos": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Michigan Community Street Clinic (MSU)",
+     "https://cvm.msu.edu/vetschool-tails/more-than-medicine-michigan-community-street-clinic-brings-veterinary-care-and-compa",
+     "recorded"
+    ],
+    [
+     "Ingham County Animal Control & Shelter vaccine clinics",
+     "https://ac.ingham.org/community_outreach/vaccine_clinics.php",
+     "already have"
+    ],
+    [
+     "Ingham County Animal Control & Shelter spay and neuter assistance",
+     "https://ac.ingham.org/community_outreach/spay___neuter.php",
+     "already have"
+    ],
+    [
+     "MSU Community Medicine Program",
+     "https://cvm.msu.edu/hospital/services/community-medicine/faqs-community-medicine",
+     "not low-cost"
+    ],
+    [
+     "Constellation Cat Cafe",
+     "https://constellationcatcafe.com/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Okemos",
+     "https://www.banfield.com/veterinarians/mi/okemos/okm",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Rochester Hills": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Michigan Humane Rochester Hills Veterinary Center",
+     "https://michiganhumane.org/rochester-hills-veterinary-clinic/",
+     "not low-cost"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://www.michiganhumane.org/pet-pantry-program",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "Oakland County Animal Shelter and Pet Adoption Center",
+     "https://www.oaklandcountymi.gov/community/pet-adoption",
+     "not low-cost"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Huron Valley Veterinary Clinic",
+     "https://www.hshv.org/clinic/",
+     "already have"
     ]
    ]
   }
