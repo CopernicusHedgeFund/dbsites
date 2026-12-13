@@ -992,6 +992,153 @@
     "https://bluepearlvet.com/hospital/charlestown-ma/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Somerville Animal Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Somerville",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.communities.rescueallies.com/",
+   "service_area": "Somerville, Medford and Cambridge",
+   "run_by": "program of the nonprofit Rescue Allies Inc.",
+   "about": "A free pet food and supply program run under the Rescue Allies Inc. nonprofit for families who are struggling to pay for food or supplies for their animals. It has no storefront: owners submit an online request, pick a distribution date, and the items are delivered to them. The program says its aim is to keep animals in their homes and out of shelters. It also takes donations of unopened pet food and supplies such as crates, collars and cat carriers.",
+   "services": [
+    "free dog food (dry and wet)",
+    "free puppy food (dry and wet)",
+    "free cat food (dry and wet)",
+    "free kitten food (dry and wet)",
+    "free cat litter",
+    "delivery to the owner's home"
+   ],
+   "eligibility": "For families who are struggling to pay for food or supplies for their animals. No proof of need is required; the program says it operates on the honor system.",
+   "prices": [],
+   "booking": "Fill out the online request form on the Rescue Allies community programs site, choose the local program and a distribution date; items are delivered on that date and a confirmation email is sent. Questions: hello@rescueallies.com.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.communities.rescueallies.com/find-a-program",
+    "https://www.communities.rescueallies.com/request-assistance",
+    "https://www.communities.rescueallies.com/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Animal Rescue League of Boston Community Surgical Clinic (Dedham)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Dedham",
+   "street": "55 Anna's Place",
+   "zip": "02026",
+   "phone": "(877) 590-7729",
+   "website": "https://arlboston.org/services/community-vet-services/",
+   "service_area": "Massachusetts Animal Fund voucher holders; local animal shelters",
+   "run_by": "nonprofit humane society",
+   "about": "The Animal Rescue League of Boston runs a once-weekly surgical clinic at its Dedham Animal Care and Adoption Center. It performs low-cost spay and neuter surgery for cats and dogs whose owners hold a Massachusetts Animal Fund voucher, and it also helps local shelters with surgeries for animals in their care. The clinic does not hand out vouchers; owners get them in advance from their local animal control officer. Surgeries are by appointment only.",
+   "services": [
+    "spay and neuter surgery for dogs and cats with a Massachusetts Animal Fund voucher",
+    "surgeries for local shelter animals",
+    "community cat program surgeries"
+   ],
+   "eligibility": "Owners must hold a Massachusetts Animal Fund voucher from their local animal control officer before booking. Dogs between 2 months and 7 years old and up to 100 lbs; cats between 2 months and 10 years old.",
+   "prices": [],
+   "booking": "Get a Massachusetts Animal Fund voucher from your local animal control officer, then call (877) 590-7729 or email spaywaggin@arlboston.org to book. Appointments only.",
+   "hours": "Once weekly, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://arlboston.org/services/community-vet-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Dedham Rabies and Microchip Clinic (Animal Rescue League of Boston and Town of Dedham)",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Dedham",
+   "street": "10 Anna's Place",
+   "zip": "02026",
+   "phone": "(617) 426-9170",
+   "website": "https://www.arlboston.org/event/dedham-rabies-microchip-clinic/",
+   "service_area": "Dedham residents; non-residents also served",
+   "run_by": "nonprofit humane society with the Town of Dedham",
+   "about": "The Animal Rescue League of Boston and the Town of Dedham host a walk-in rabies vaccine and microchip clinic outside ARL's Dedham administration building, and ARL describes it as an annual tradition. The most recent listing found was for Saturday, May 17, 2025, 10am to 2pm. Dog licensing was offered on site, and a rabies certificate is required for licensing. Dogs must be leashed, cats must be in carriers, and aggressive dogs must be muzzled. Check ARL's events page for the next date.",
+   "services": [
+    "rabies vaccine",
+    "microchips",
+    "on-site dog licensing (rabies certificate required)"
+   ],
+   "eligibility": "Free rabies vaccine for Dedham residents; non-residents pay. Walk-ins welcome, no appointment needed.",
+   "prices": [
+    {
+     "item": "rabies vaccine, Dedham residents",
+     "price": "Free",
+     "as_shown": "May 2025 event listing"
+    },
+    {
+     "item": "rabies vaccine, non-residents",
+     "price": "$10",
+     "as_shown": "May 2025 event listing"
+    },
+    {
+     "item": "microchip, all attendees",
+     "price": "$10",
+     "as_shown": "May 2025 event listing"
+    }
+   ],
+   "booking": "Walk-in, no appointment. Watch the ARL events page for the next clinic date.",
+   "hours": "May 17, 2025 listing: Saturday 10am-2pm (date-specific event)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www.arlboston.org/?p=39499",
+    "https://www.arlboston.org/arl-hosts-rabies-vaccine-and-microchip-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Animal Rescue League of Boston Keep Pets S.A.F.E. Pet Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Boston",
+   "street": "",
+   "zip": "",
+   "phone": "(857) 350-8730",
+   "website": "https://www.arlboston.org/safe/",
+   "service_area": "Dorchester, Roxbury, Mattapan and Hyde Park; food drop-off at ARL Boston, Dedham and Brewster locations",
+   "run_by": "nonprofit humane society",
+   "about": "Keep Pets S.A.F.E. (Supporting Animals and Families Everyday) is a program of the Animal Rescue League of Boston for owners facing an emergency, medical or financial reason that could force them to give up a pet. For residents of Dorchester, Roxbury, Mattapan and Hyde Park it delivers pet food and other essential supplies to homes and partner-supported community housing. ARL says it has zero government funding and stocks its pet food pantry from donations.",
+   "services": [
+    "pet food delivery",
+    "essential pet supplies delivery"
+   ],
+   "eligibility": "Residents of Dorchester, Roxbury, Mattapan and Hyde Park who need help keeping their pet.",
+   "prices": [],
+   "booking": "Call the Keep Pets S.A.F.E. hotline or use the online request form for pet food and supplies.",
+   "hours": "Hotline Monday-Saturday 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.arlboston.org/safe/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1077,6 +1224,102 @@
     [
      "MSPCA-Angell Clinic Cape Cod",
      "https://www.mspca.org/programs-resources/mspca-angell-clinic-cape-cod/",
+     "already have"
+    ]
+   ]
+  },
+  "Somerville": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Somerville Animal Food Pantry",
+     "https://www.communities.rescueallies.com/",
+     "recorded"
+    ],
+    [
+     "City of Somerville Animal Control",
+     "https://www.somervillema.gov/animalcontrol",
+     "no prices or services published"
+    ],
+    [
+     "Bond Vet Somerville",
+     "https://bondvet.com/c/somerville-animal-hospital",
+     "not low-cost"
+    ],
+    [
+     "Alliance for Animals Metro Action Clinic",
+     "https://www.allianceforanimals.org/",
+     "page would not load"
+    ],
+    [
+     "The STOP Clinic",
+     "https://thestopclinic.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/spay-waggin/",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Pet Wellness Waggin",
+     "https://www.arlboston.org/wellness-waggin/",
+     "already have"
+    ],
+    [
+     "Merwin Memorial Free Clinic for Animals",
+     "https://www.cambridgema.gov/departments/animalcommission/veterinarycarepetresources",
+     "already have"
+    ]
+   ]
+  },
+  "Dedham": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Animal Rescue League of Boston Community Surgical Clinic (Dedham)",
+     "https://arlboston.org/services/community-vet-services/",
+     "recorded"
+    ],
+    [
+     "Dedham Rabies and Microchip Clinic (Animal Rescue League of Boston and Town of D",
+     "https://www.arlboston.org/?p=39499",
+     "recorded"
+    ],
+    [
+     "Animal Rescue League of Boston Keep Pets S.A.F.E. Pet Food Program",
+     "https://www.arlboston.org/safe/",
+     "recorded"
+    ],
+    [
+     "Vetco Total Care Animal Hospital Dedham",
+     "https://stores.petco.com/ma/dedham/vet-hospital-dedham-ma-2706.html",
+     "not low-cost"
+    ],
+    [
+     "Town of Dedham Animal Control",
+     "https://www.dedham-ma.gov/town-departments/police-department/department-divisions/animal-control",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of Boston Pet Wellness Waggin",
+     "https://www.arlboston.org/wellness-waggin/",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/spay-waggin/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Clinic Boston (Larson Kelly Community Clinic)",
+     "https://www.mspca.org/clinics",
      "already have"
     ]
    ]
