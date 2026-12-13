@@ -2115,11 +2115,11 @@
    "state": "FL",
    "name": "St. Augustine Humane Society Spay/Neuter and Wellness Clinic",
    "kinds": [
+    "free_vet",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "pet_food",
-    "free_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "St. Augustine",
    "street": "1665 Old Moultrie Rd.",
@@ -2140,12 +2140,37 @@
    "eligibility": "Grant-funded discounts need enrollment in a listed assistance program (Section 8, USDA subsidized housing, SSI, WIC, KidCare, Medicaid, food stamps, Healthy Kids, MediPass, MediKids, Wildflower Clinic) or gross household income under $16,245 a year for 1 person, $21,855 for 2, $27,465 for 3, $33,075 for 4, $38,685 for 5. Free services require applying in person. Pet must be registered as a patient before surgery is scheduled.",
    "prices": [
     {
-     "item": "feral cat package (surgery, rabies and distemper vaccines, ear-tip)",
+     "item": "cat spay or neuter (starting price)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter (starting price)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at time of surgery, if no current rabies shot within 1 year",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "admin fee on every surgery appointment",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat regular fee (surgery, rabies and distemper vaccines, ear tip), in a humane trap",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package on the TNVR page (surgery, rabies and distemper vaccines, ear-tip)",
      "price": "$45",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Appointments are made in advance by phone at (904) 829-2737 or email. Spay/neuter clinic: Tuesdays and Thursdays, check-in 8:00am. Dog spays were booked 2-3 months out when checked.",
+   "booking": "Call (904) 829-2737 (press 1 for surgery) or email to pre-register and pre-pay during business hours. Spay/neuter clinic runs Tuesdays and Thursdays with check-in at 8:00am. Pet cats must come in hard-sided crates; feral cats must be in humane traps (one cat or two small kittens per trap). Dog spays were booked 2-3 months out when checked. The society lends traps from a trap depot with a refundable deposit.",
    "hours": "Office Mon-Fri 9:00am-4:00pm, closed 12:30pm-1:30pm; community wellness clinic Wed-Fri 9:00am-4:00pm",
    "open_24h_confirmed": false,
    "payment": "Financing through Scratchpay, plans as low as 0% APR per the site.",
@@ -2155,7 +2180,11 @@
     "https://www.staughumane.org/lowcostspayneuter/spayneuterclinic.html",
     "https://www.staughumane.org/services/wellnessclinic.html",
     "https://www.staughumane.org/aboutsahs/lowincomeassistance.html",
-    "https://www.staughumane.org/lowcostspayneuter/feralcatstnvr.html"
+    "https://www.staughumane.org/lowcostspayneuter/feralcatstnvr.html",
+    "https://staughumane.org/",
+    "https://staughumane.org/lowcostspayneuter/spayneuterclinic.html",
+    "https://staughumane.org/lowcostspayneuter/feralcatstnvr.html",
+    "https://staughumane.org/services/wellnessclinic.html"
    ],
    "checked": "December 2026"
   },
@@ -3570,6 +3599,219 @@
    "state": "FL",
    "checked": "December 2026",
    "open_24h_confirmed": false
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Broward County Vaccination Clinic and Microchipping",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Fort Lauderdale",
+   "street": "2070 Griffin Rd",
+   "zip": "33312",
+   "phone": "954-989-3977",
+   "website": "https://humanebroward.com/?p=6499",
+   "service_area": "Broward County, including Pembroke Pines",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Broward County runs a walk-in vaccine clinic at its Griffin Road campus that sells low-cost vaccine packages and single shots for dogs and cats, plus microchips, FeLV/FIV and heartworm tests and fecal testing. No appointments are taken. Dogs must be on a leash and cats in carriers, and a consent form can be printed and filled out ahead of time. Rabies tags are issued by the society only for pets vaccinated there; pets vaccinated elsewhere get their tag from Broward County Animal Care and Adoption.",
+   "services": [
+    "puppy and kitten vaccine packages",
+    "adult dog and cat vaccine packages",
+    "individual vaccines (rabies, FVRCP, bordetella, leptospirosis, influenza)",
+    "canine influenza vaccine (2 doses)",
+    "microchipping",
+    "FeLV/FIV test",
+    "heartworm test",
+    "fecal test",
+    "rabies tags"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "puppy package 1 (vet exam, DA2PP, dewormer/heartworm prevention)",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package 2 (DA2PP, bordetella, dewormer/heartworm prevention)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package 3 (DA2PP, rabies, dewormer/heartworm prevention)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult dog package (DA2PP, bordetella, rabies)",
+     "price": "$90.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult dog deluxe package (adds heartworm test)",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package 1 (vet exam, FVRCP, dewormer)",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult cat package (FVRCP, rabies, dewormer)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult cat deluxe package (adds FeLV/FIV test)",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine, per dose",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (plus tax)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, microchipped pet",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, pet not microchipped",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in only, no advance appointments. Bring a leash or carrier and, if you like, the printed consent form.",
+   "hours": "Mon-Sat 8:30am-5:30pm, closed daily 11:40am-1:00pm; canine flu shots walk-in Mon-Sat 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanebroward.com/?p=6499",
+    "https://humanebroward.com/services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Animal Aid Walk-In Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Oakland Park",
+   "street": "571 NE 44th St",
+   "zip": "33334",
+   "phone": "754-223-5378",
+   "website": "https://www.animal-aid.com/",
+   "service_area": "Broward County",
+   "run_by": "nonprofit animal rescue",
+   "about": "Animal Aid is a donation-supported rescue and recovery center in Oakland Park that also runs a walk-in vaccine clinic for the public. The clinic is open Thursday and Friday from 11 to 2 with no appointment, and sells dog and cat vaccines and microchips at posted prices. The site shows conflicting notes about spay and neuter surgery (one note says it ended in August 2024, another lists surgery prices), so surgery is not recorded here.",
+   "services": [
+    "walk-in vaccines for dogs and cats",
+    "microchipping"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "4-way vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during clinic hours; no appointment needed for vaccines.",
+   "hours": "Thu and Fri 11am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animal-aid.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Cats Exclusive Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Margate",
+   "street": "6350 West Atlantic Blvd",
+   "zip": "33063",
+   "phone": "954-975-8349",
+   "website": "http://catsexclusive.org/",
+   "service_area": "Broward County",
+   "run_by": "nonprofit cat rescue",
+   "about": "Cats Exclusive is a nonprofit cat rescue and adoption center in Margate that has served Broward County since 1979. Its on-site clinic describes itself as an affordable veterinary clinic open to the public for cats and kittens, covering spay and neuter, general care for sick cats, vaccinations, surgery and prescription refills. Appointments are made by phone. The site publishes no prices.",
+   "services": [
+    "spay and neuter for cats and kittens",
+    "general care and treatment",
+    "vaccinations",
+    "surgery",
+    "prescription refills"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 954-975-8349 to schedule a clinic appointment.",
+   "hours": "Clinic Mon, Tue, Thu, Fri, Sat 8:00am-4:00pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "http://catsexclusive.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3989,6 +4231,102 @@
     [
      "Flagler Humane Society (alternate site)",
      "https://www.flaglerhumane.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Pembroke Pines": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Broward County",
+     "https://humanebroward.com/",
+     "recorded"
+    ],
+    [
+     "Animal Aid",
+     "https://www.animal-aid.com/",
+     "recorded"
+    ],
+    [
+     "Cats Exclusive",
+     "http://catsexclusive.org/",
+     "recorded"
+    ],
+    [
+     "Saving Sage Animal Rescue clinic",
+     "https://savingsagerescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "Pet Population Control (PPC)",
+     "http://www.petpopulationcontrol.com/",
+     "already have"
+    ],
+    [
+     "VCA Pines West Animal Hospital",
+     "https://vcahospitals.com/pines-west/hospital",
+     "not low-cost"
+    ],
+    [
+     "Broward County Animal Care and Adoption",
+     "https://www.broward.org/Animal",
+     "page would not load"
+    ],
+    [
+     "City of Pembroke Pines Animal Assistance Program",
+     "https://fl-pembrokepines.civicplus.com/539/Animal-Assistance-Program",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Pembroke Pines",
+     "https://www.veg.com/locations/florida/pembroke-pines",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Saint Augustine": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "St. Augustine Humane Society",
+     "https://staughumane.org/",
+     "updated"
+    ],
+    [
+     "St. Johns County Pet Center",
+     "https://www.sjcfl.us/?p=2443",
+     "already have"
+    ],
+    [
+     "CareVet of Ancient City",
+     "https://www.carevet.com/ancient-city/",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet St. Johns",
+     "https://urgentvet.com/location/st-johns",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital St. Augustine",
+     "https://www.banfield.com/locations/veterinarians/fl/st--augustine/gus",
+     "not low-cost"
+    ],
+    [
+     "Florida Animal Friend",
+     "https://floridaanimalfriend.org/",
+     "no prices or services published"
+    ],
+    [
+     "ECoVets Veterinary Specialists and Emergency",
+     "https://ecovets.com/",
      "page would not load"
     ]
    ]
