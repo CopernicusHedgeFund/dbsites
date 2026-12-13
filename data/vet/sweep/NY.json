@@ -2082,6 +2082,93 @@
     "https://verg-brooklyn.com/24-7-emergency/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Operation PETS Spay/Neuter Clinic of Western New York",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Buffalo",
+   "street": "3443 South Park Ave",
+   "zip": "14219",
+   "phone": "716-783-8998",
+   "website": "https://www.operationpets.org/",
+   "service_area": "Buffalo and Western New York",
+   "run_by": "nonprofit spay/neuter clinic (501(c)(3), open since 2008)",
+   "about": "Operation PETS is a high-volume, low-cost spay/neuter clinic on South Park Avenue serving Buffalo and Western New York. It does only sterilization plus bundled shots, not full veterinary care, which keeps fees down, and it works Monday through Friday. Clients must qualify: income-qualified owners get reduced pricing, while a Spay It Forward program lets owners who miss the income limits pay a higher package price when the schedule allows. Feral cats are accepted in humane traps from educated caregivers with no income test. Surgery is prepaid and booked by phone or, for cats, an online request.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies vaccine included with surgery",
+    "DA2PPV or FVRCP vaccine included with surgery",
+    "flea control included with surgery",
+    "feral cat trap-neuter-vaccinate-return with ear tip",
+    "FIV/FeLV testing for owned pets"
+   ],
+   "eligibility": "Income-qualified owners need a New York State Benefit ID card for food stamps, proof of HEAP, or household income at or below HEAP guidelines, and must bring documents the morning of the appointment. Owners above the limits may use Spay It Forward. Feral cats need no income test but need an educated caregiver and a humane trap. Dog appointments are currently restricted to small-breed dogs and qualified pit bulls (maximum 75 lbs, maximum age 5 years); cats must be at least 12 weeks old and 3 lbs.",
+   "prices": [
+    {
+     "item": "cat spay/neuter, Spay It Forward (non income-qualified)",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, exotic breeds",
+     "price": "$250.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 30 lbs, Spay It Forward",
+     "price": "$400.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 31-50 lbs, Spay It Forward (pit bull/mix only)",
+     "price": "$440.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 51-75 lbs, Spay It Forward (pit bull/mix only)",
+     "price": "$490.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 30 lbs, income-qualified",
+     "price": "$180.00 - $400.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test (privately owned pets)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Advantage (dog) or Revolution (cat)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check eligibility online first. Cats: request an appointment online. Dogs: call 716-783-8998. Surgery must be prepaid and is refunded with 24 hours notice.",
+   "hours": "Monday-Friday",
+   "open_24h_confirmed": false,
+   "payment": "Credit/debit card, money order or cash; no personal checks; prepayment required for routine surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.operationpets.org/",
+    "https://operationpets.org/services/",
+    "https://operationpets.org/cat-eligibility/",
+    "https://operationpets.org/dog-eligibility/",
+    "https://operationpets.org/feral-cats/",
+    "https://operationpets.org/frequently-asked-questions/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2522,6 +2609,92 @@
      "Town of Phelps rabies clinic page",
      "https://phelpsny.com/town-of-phelps/news/ontario-county-rabies-prevention-clinic",
      "page would not load"
+    ]
+   ]
+  },
+  "Hamburg": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Operation PETS",
+     "https://www.operationpets.org/",
+     "recorded"
+    ],
+    [
+     "SPCA Serving Erie County Lipsey Veterinary Clinic",
+     "https://yourspca.org/assistance-with-veterinary-care/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Pet Food Pantry",
+     "https://yourspca.org/petfoodpantry/",
+     "already have"
+    ],
+    [
+     "SPCA Serving Erie County Vaccine and Microchip Clinics",
+     "https://yourspca.org/communityclinics/",
+     "already have"
+    ],
+    [
+     "Erie County Department of Health rabies clinics",
+     "https://www3.erie.gov/envhealth/rabies-vaccination-clinics-pet-health",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Buffalo",
+     "https://bluepearlvet.com/hospital/buffalo-ny/",
+     "recorded"
+    ],
+    [
+     "Pets Alive WNY",
+     "https://www.petsalivewny.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Springville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Operation PETS",
+     "https://www.operationpets.org/",
+     "recorded"
+    ],
+    [
+     "SPCA Serving Erie County",
+     "https://yourspca.org/assistance-with-veterinary-care/",
+     "already have"
+    ],
+    [
+     "Erie County Department of Health rabies clinics",
+     "https://www3.erie.gov/envhealth/rabies-vaccination-clinics-pet-health",
+     "already have"
+    ],
+    [
+     "WNY Food 4 Paws",
+     "https://www.wnyfood4paws.org/",
+     "page would not load"
+    ],
+    [
+     "Encompass Animal Care and Health",
+     "https://www.encompassanimalcare.com/",
+     "page would not load"
+    ],
+    [
+     "Pets Alive WNY",
+     "https://www.petsalivewny.org/",
+     "no prices or services published"
+    ],
+    [
+     "New York State Veterinary Medical Foundation For Animals Together",
+     "https://www.nysvms.org/foundation/?p=5317",
+     "no prices or services published"
     ]
    ]
   }
