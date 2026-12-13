@@ -1075,6 +1075,53 @@
     "https://hsgkc.org/pet-food-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas Humane Society End of Life Care",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Wichita",
+   "street": "3313 N Hillside",
+   "zip": "67219",
+   "phone": "(316) 524-9196",
+   "website": "https://kshumane.org/end-of-life/",
+   "service_area": "Wichita area, including Andover and Butler County residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Kansas Humane Society in Wichita offers owner-requested pet euthanasia through its intake department. Appointments are required, and owners are not present for the procedure. The site lists a flat euthanasia fee, plus lower fees for accepting the remains of a pet that has already passed away. It also arranges cremation through KHS Forever Family Cremations, which people can request through their own veterinary clinic or directly from the shelter. The page lists the shelter phone number and the extension used to book euthanasia appointments.",
+   "services": [
+    "owner-requested pet euthanasia by appointment",
+    "aftercare: accepting remains of pets that have already passed",
+    "pet cremation arrangements"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "owner-requested euthanasia",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "aftercare, dogs and cats (remains accepted without appointment)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "aftercare, small animals",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; call (316) 524-9196 ext. 207.",
+   "hours": "Euthanasia appointments Mon-Sat 12:00 pm-4:00 pm, Sun 1:00 pm-4:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://kshumane.org/end-of-life/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1367,6 +1414,87 @@
     [
      "Kansas Department of Agriculture Spay Neuter Cost Share Program",
      "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ]
+   ]
+  },
+  "Andover": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kansas Humane Society",
+     "https://kshumane.org/",
+     "updated"
+    ],
+    [
+     "Kansas Humane Society End of Life Care",
+     "https://kshumane.org/end-of-life/",
+     "recorded"
+    ],
+    [
+     "Kansas Department of Agriculture Spay Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ],
+    [
+     "Spay & Neuter Kansas Inc",
+     "https://spayneuterkansas.org/",
+     "page would not load"
+    ],
+    [
+     "Heartstrings Animal Advocates",
+     "https://www.heartstringsanimaladvocates.org/",
+     "page would not load"
+    ],
+    [
+     "Paws in Oz",
+     "https://sites.google.com/view/pawsinozinc/spayneuter-needs",
+     "page would not load"
+    ],
+    [
+     "Sedgwick County Animal Control",
+     "https://www.sedgwickcounty.org/animal-control/rabies/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Hays": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kansas Humane Society",
+     "https://kshumane.org/",
+     "updated"
+    ],
+    [
+     "Kansas Humane Society End of Life Care",
+     "https://kshumane.org/end-of-life/",
+     "recorded"
+    ],
+    [
+     "Kansas Department of Agriculture Spay Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ],
+    [
+     "Humane Society of the High Plains",
+     "https://hshp.org/",
+     "page would not load"
+    ],
+    [
+     "Hays Veterinary Hospital",
+     "https://haysvethosp.com/",
+     "not low-cost"
+    ],
+    [
+     "Western Plains Animal Refuge",
+     "https://www.westernplainsanimalrefuge.org/",
      "page would not load"
     ]
    ]
