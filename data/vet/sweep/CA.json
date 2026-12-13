@@ -4874,6 +4874,68 @@
     "https://www.eldoradocounty.ca.gov/Services/Animal-Services/Pet-Food-Program"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "San Diego Humane Society Community Pet Pantry (San Diego Campus)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "San Diego",
+   "street": "5480 Gaines Street",
+   "zip": "92110",
+   "phone": "619-299-7012",
+   "website": "https://sdhumane.org/services/community-pet-pantry/",
+   "service_area": "Central and South San Diego, including La Jolla and Coronado residents who travel to the campus; neighborhood distribution in Sherman Heights",
+   "run_by": "nonprofit humane society",
+   "about": "San Diego Humane Society runs a Community Pet Pantry for pet families that need extra help, and the San Diego campus on Gaines Street is one pickup site, along with a neighborhood distribution on the 2nd Wednesday of each month from 9 to 11 a.m. at the Sherman Heights Community Center, 2258 Island Ave. Anyone can stop by during open hours to pick up a free bag of dog or cat food plus other supplies while they last, with no appointment needed. The society reports giving more than 1.5 million meals to pet families in need this year. The page also lists other county pet pantries, including Chula Vista Animal Care Facility, Helen Woodward AniMeals and Rancho Coastal Humane Society.",
+   "services": [
+    "free bag of dog or cat food",
+    "other pet supplies as available",
+    "no appointment needed"
+   ],
+   "eligibility": "Open to anyone; no appointment required.",
+   "prices": [],
+   "booking": "Walk in during open hours.",
+   "hours": "Tuesday-Sunday, 10 a.m.-6 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sdhumane.org/services/community-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "San Diego Humane Society Community Pet Pantry (Oceanside Campus)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Oceanside",
+   "street": "572 Airport Road",
+   "zip": "92058",
+   "phone": "619-299-7012",
+   "website": "https://sdhumane.org/services/community-pet-pantry/",
+   "service_area": "North San Diego County coast: Carlsbad, Del Mar, Encinitas, Oceanside, Solana Beach and Vista campus area",
+   "run_by": "nonprofit humane society",
+   "about": "San Diego Humane Society runs a Community Pet Pantry for pet families that need extra help, and the Oceanside campus on Airport Road is one of its pickup sites. Anyone can stop by during open hours to pick up a free bag of dog or cat food plus other supplies while they last, with no appointment needed. The society reports giving more than 1.5 million meals to pet families in need this year. The page also lists other county pet pantries, including Chula Vista Animal Care Facility, Helen Woodward AniMeals and Rancho Coastal Humane Society.",
+   "services": [
+    "free bag of dog or cat food",
+    "other pet supplies as available",
+    "no appointment needed"
+   ],
+   "eligibility": "Open to anyone; no appointment required.",
+   "prices": [],
+   "booking": "Walk in during open hours.",
+   "hours": "Tuesday-Sunday, 10 a.m.-6 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sdhumane.org/services/community-pet-pantry/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6140,6 +6202,54 @@
     [
      "Veterinary Emergency Group Folsom",
      "https://www.veg.com/locations/california/folsom/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "La Jolla": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "San Diego Humane Society Community Pet Pantry",
+     "https://sdhumane.org/services/community-pet-pantry/",
+     "recorded"
+    ],
+    [
+     "San Diego Humane Society Vaccination Services",
+     "https://sdhumane.org/resources/vaccination-services/",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Community Veterinary Program",
+     "https://sdhumane.org/services/community-veterinary-program",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Financial Assistance for Veterinary Care",
+     "https://sdhumane.org/resources/financial-assistance-for-veterinary-care/",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Lower Cost Pet Dental Care list",
+     "https://sdhumane.org/resources/lower-cost-pet-dental-care/",
+     "no prices or services published"
+    ],
+    [
+     "Rancho Coastal Humane Society Pet Food Bank",
+     "https://rchumanesociety.org/pet-food-bank/",
+     "already have"
+    ],
+    [
+     "FACE Foundation",
+     "https://face4pets.org/",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Community Cat Program",
+     "https://sdhumane.org/programs/community-cat-program/",
      "no prices or services published"
     ]
    ]
