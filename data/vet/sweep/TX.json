@@ -3628,6 +3628,94 @@
     "https://www.gptx.org/Departments/Animal-Services/Animal-Services-Resources/Vaccination-Clinics"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Longview PAWS",
+   "kinds": [
+    "free_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Longview",
+   "service_area": "Gregg County, including Longview, Kilgore, Gladewater and White Oak",
+   "website": "https://longviewpaws.org/",
+   "run_by": "501(c)(3) nonprofit supporting the Longview Animal Care and Adoption Center",
+   "about": "Longview PAWS (Pets Are Worth Saving) is a nonprofit founded in 2016 that backs the city shelter and serves as an animal welfare resource for Gregg County. With the shelter it runs the Spay It Forward voucher program, which pays $100 toward spay or neuter at participating veterinarians for households earning under $50,000 a year. It also holds free mass spay and neuter clinics called The Big Fix, free drive-thru vaccine and microchip clinics called The Nina Effect clinics, and keeps an emergency pet pantry of dog and cat food, leashes and collars for residents in need.",
+   "services": [
+    "Spay It Forward vouchers toward spay and neuter",
+    "free high-volume spay and neuter clinics (The Big Fix)",
+    "free drive-thru vaccine and microchip clinics (The Nina Effect)",
+    "emergency pet food, collars and leashes"
+   ],
+   "eligibility": "Spay It Forward: households with annual income under $50,000, residents of Gregg County or a city served by the shelter (Longview, Kilgore, Gladewater, White Oak); income documents required; 2 vouchers per household every 6 months; owned animals only, not rescues or fosters. The Big Fix: Gregg County residents, income under $50,000 verified, government ID showing county residency, 2 pets per household per clinic, owned animals only; the clinic package includes vaccines and a required microchip.",
+   "prices": [
+    {
+     "item": "Spay It Forward voucher value toward spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "The Big Fix spay or neuter clinic for eligible Gregg County residents",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vouchers are applied for in person in the shelter's adoption lobby (Tue-Sat noon-5pm); there is no online or phone application. Clinic dates and appointments are posted on the PAWS website. Pet pantry items are given out through the shelter.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://longviewpaws.org/",
+    "https://longviewpaws.org/spay-it-forward",
+    "https://longviewpaws.org/the-big-fix",
+    "https://longviewpaws.org/the-nina-effect-clinics",
+    "https://longviewpaws.org/paws-pet-pantry"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Longview Animal Care and Adoption Center Spay It Forward Program",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Longview",
+   "street": "303 H.G. Mosley Pkwy",
+   "zip": "75604",
+   "phone": "903-297-7387",
+   "website": "https://www.longviewtexas.gov/animalcare",
+   "service_area": "Gregg County, Longview, Kilgore, Gladewater and White Oak",
+   "run_by": "city animal shelter (City of Longview)",
+   "about": "The city-run open-admission shelter issues Spay It Forward vouchers for owned dogs and cats in partnership with Longview PAWS. Local nonprofits provided the initial funding and the program depends on donations. Residents apply in person at the shelter lobby, show income documents and receive vouchers to use at participating veterinarians. Households already on Social Security, disability, Medicaid or Medicare are handed a flyer for a separate Humane Society of Northeast Texas endowment fund, which they are told to call first. The shelter also holds an emergency supply of pet food through the PAWS pantry.",
+   "services": [
+    "Spay It Forward spay and neuter vouchers",
+    "emergency pet food through the PAWS pantry"
+   ],
+   "eligibility": "Gregg County residents with household income under $50,000 a year; income verification by W-2 or 1099, pay stubs, last year's tax return or two months of bank statements; 2 vouchers per household every 6 months; vouchers are non-transferable and only for owned animals, not rescues or fosters.",
+   "prices": [
+    {
+     "item": "Spay It Forward voucher value toward spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "In person only, in the adoption lobby, Tuesday to Saturday noon to 5pm; no online or phone application. Call 903-297-7387 with questions.",
+   "hours": "Tue-Sat 12pm-5pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.longviewtexas.gov/4124/Spay-It-Forward",
+    "https://www.longviewtexas.gov/animalcare",
+    "https://www.longviewtexas.gov/3184/Shelter-Services",
+    "https://longviewpaws.org/spay-it-forward"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4277,6 +4365,39 @@
      "Veterinary Emergency Group Grand Prairie",
      "https://www.veg.com/locations/texas/grand-prairie",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Longview": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Longview PAWS",
+     "https://longviewpaws.org/",
+     "recorded"
+    ],
+    [
+     "Longview Animal Care and Adoption Center Spay It Forward Program",
+     "https://www.longviewtexas.gov/animalcare",
+     "recorded"
+    ],
+    [
+     "East Texas Pet Emergency Clinic",
+     "https://www.easttexaspetemergency.com/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Protection League",
+     "https://www.apleaguetx.org/",
+     "page would not load"
+    ],
+    [
+     "East Texas Food Bank",
+     "https://etfb.org/",
+     "page would not load"
     ]
    ]
   }
