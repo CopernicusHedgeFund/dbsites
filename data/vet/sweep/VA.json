@@ -1558,5 +1558,83 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Woodbridge": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Prince William County Animal Services",
+     "https://www.pwcva.gov/department/animal-services",
+     "not low-cost"
+    ],
+    [
+     "Deepwood Veterinary Clinic",
+     "https://deepwoodveterinaryclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "VCA Woodbridge Animal Hospital",
+     "https://vcahospitals.com/woodbridge/hospital",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Woodbridge",
+     "https://banfield.com/locations/veterinarians/va/woodbridge/wbg",
+     "not low-cost"
+    ],
+    [
+     "Anicira Veterinary Center of Manassas",
+     "https://anicira.org/financial-help-manassas/",
+     "already have"
+    ],
+    [
+     "Virginia Department of Health Prince William Health District low-cost clinics li",
+     "https://www.vdh.virginia.gov/content/uploads/sites/24/Low-Cost-Clinics-in-Greater-Prince-William-2026.pdf",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Mechanicsville": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Richmond SPCA Smoky's Spay & Neuter Clinic",
+     "https://richmondspca.org/pet-help/veterinary-services/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "Richmond Animal League Pet Pantry",
+     "https://www.ral.org/pet-food-resources",
+     "recorded"
+    ],
+    [
+     "Richmond Animal League Loving Spay + Neuter Clinic",
+     "https://www.ral.org/spay-neuter-clinic",
+     "already have"
+    ],
+    [
+     "Richmond SPCA Pet Pantry",
+     "https://richmondspca.org/pet-help/pet-pantry/",
+     "already have"
+    ],
+    [
+     "Hanover Humane Society",
+     "https://hanoverhumanesociety.org/",
+     "not low-cost"
+    ],
+    [
+     "Chickahominy Health District Rabies Program (Hanover County)",
+     "https://www.vdh.virginia.gov/chickahominy/rabies/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
