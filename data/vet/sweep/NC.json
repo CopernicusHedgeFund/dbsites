@@ -2930,6 +2930,100 @@
     "https://www.gastongov.com/500/Cannot-Afford-Medical-Care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Orange County Animal Services Low-Cost Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chapel Hill",
+   "street": "1601 Eubanks Road",
+   "zip": "27516",
+   "phone": "919-942-7387",
+   "website": "https://orangecountync.gov/308/Low-Cost-Clinics",
+   "service_area": "Orange County events at the shelter in Chapel Hill and at parks in Hillsborough; anyone may attend, no Orange County residency needed",
+   "run_by": "county animal services department",
+   "about": "Orange County Animal Services holds low-cost vaccine events through the year, at the shelter on Eubanks Road and at Hillsborough parks. In 2026 there were six events. The three shelter events (February, June and November) also gave free distemper combination vaccines for dogs and cats. The three Hillsborough park events offered rabies shots and microchips only. People from outside the county are welcome. The county said 2027 dates were still to be posted.",
+   "services": [
+    "1-year and 3-year rabies vaccines",
+    "free DA2PPV and FVRCP vaccines at shelter events",
+    "microchips",
+    "microchip-only or rabies-only visits"
+   ],
+   "eligibility": "Open to all; a previous rabies certificate is needed for the 3-year vaccine (a tag alone is not enough).",
+   "prices": [
+    {
+     "item": "rabies vaccine (1-year or 3-year)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV or FVRCP vaccine at shelter events",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment: walk up. Dogs on leashes, cats in carriers, one pet per person at a time. Check the page near event dates for changes.",
+   "hours": "2026 events: Sat Feb 21, Jun 27 and Nov 14, 9am-noon at the shelter; Wed Apr 15, Aug 5 and Oct 7, 3pm-6pm at Fairview Park, Hillsborough",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit card",
+   "species": "dogs and cats",
+   "src": [
+    "https://orangecountync.gov/308/Low-Cost-Clinics",
+    "https://orangecountync.gov/3645/Microchips"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Orange County Animal Services Free-Roaming Cat Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Chapel Hill",
+   "street": "1601 Eubanks Road",
+   "zip": "27516",
+   "phone": "919-942-7387",
+   "website": "https://orangecountync.gov/360/Spay-Neuter",
+   "service_area": "Orange County",
+   "run_by": "county animal services department",
+   "about": "Orange County Animal Services runs a program to spay or neuter free-roaming community cats, which are mostly feral or semi-feral and live in small groups on a property. Eligible Orange County caretakers may get surgery for these cats for free. The program is not for socialized house cats or pets. A caretaker should help with trapping, and a refundable cash-or-check deposit is taken for each trap. Owners of pets can ask for spay/neuter vouchers through a separate inquiry form.",
+   "services": [
+    "free spay/neuter for community cats",
+    "trap loan with refundable deposit",
+    "spay/neuter voucher inquiry for pets",
+    "affordable spay/neuter events for pet rabbits"
+   ],
+   "eligibility": "Orange County residents caring for free-roaming cats on their property. Pet voucher help depends on DSS enrollment or income.",
+   "prices": [
+    {
+     "item": "refundable trap deposit (cash or check only)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online free-roaming cat inquiry form or call the shelter. Voucher requests can take up to 2 months to process.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://orangecountync.gov/360/Spay-Neuter",
+    "https://orangecountync.gov/1904/How-to-help-free-roaming-cats"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3630,6 +3724,77 @@
      "City of Raleigh rabies and microchipping clinics",
      "https://raleighnc.gov/safety/events/rabies-and-microchipping-clinic-pets-2",
      "page would not load"
+    ]
+   ]
+  },
+  "Belmont": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Gaston Low-Cost Spay/Neuter Clinic (Animal League of Gaston County)",
+     "https://gastonspayneuter.com/",
+     "already have"
+    ],
+    [
+     "Gaston County Animal Care and Enforcement",
+     "https://www.gastongov.com/497/Animal-Care-Enforcement",
+     "already have"
+    ],
+    [
+     "UrgentVet Belmont",
+     "https://urgentvet.com/?p=4225",
+     "not low-cost"
+    ],
+    [
+     "Wilkinson Animal Hospital",
+     "https://wilkinsonvet.com/services/urgent-care",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Carrboro": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Orange County Community Animal Clinic",
+     "https://orangecountync.gov/3802/Animal-Clinic",
+     "already have"
+    ],
+    [
+     "Orange County Animal Services Spay/Neuter Voucher Assistance",
+     "https://orangecountync.gov/360/Spay-Neuter",
+     "already have"
+    ],
+    [
+     "Orange County Animal Services Pet Food Assistance",
+     "https://orangecountync.gov/2414/Pet-Food-Assistance",
+     "already have"
+    ],
+    [
+     "Orange County Animal Services Low-Cost Vaccine and Microchip Clinics",
+     "https://orangecountync.gov/308/Low-Cost-Clinics",
+     "recorded"
+    ],
+    [
+     "Orange County Animal Services Free-Roaming Cat Spay/Neuter Program",
+     "https://orangecountync.gov/1904/How-to-help-free-roaming-cats",
+     "recorded"
+    ],
+    [
+     "Orange County Veterinary Care Assistance Program",
+     "https://orangecountync.gov/2538/Veterinary-Care-Assistance-Program",
+     "closed"
+    ],
+    [
+     "VEG Chapel Hill",
+     "https://www.veg.com/locations/north-carolina/chapel-hill",
+     "no prices or services published"
     ]
    ]
   }
