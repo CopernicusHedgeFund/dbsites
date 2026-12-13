@@ -784,6 +784,356 @@
     "https://biglakehumane.org/connect-with-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Little Traverse Bay Humane Society Veterinary Clinic",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Harbor Springs",
+   "street": "1320 West Conway Rd",
+   "zip": "49740",
+   "phone": "231-622-6363",
+   "website": "https://ltbhs.org/",
+   "service_area": "Northern Michigan (Emmet, Cheboygan, Charlevoix counties and nearby, including Traverse City-area owners willing to travel)",
+   "run_by": "nonprofit humane society",
+   "about": "The humane society runs a full veterinary clinic in Harbor Springs and funds reduced-fee sterilizations for owned dogs and cats through its For the People Fund. Surgeries are by appointment only. A pet without a current rabies vaccination gets one at surgery for no extra charge. Owners fill out an online voucher form, then call the clinic to book the surgery and pay for the voucher.",
+   "services": [
+    "low-cost spay and neuter for owned dogs and cats",
+    "rabies vaccine included at surgery if not current",
+    "vaccinations",
+    "wellness and preventive care",
+    "dental care",
+    "diagnostic imaging and lab"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "low-cost dog spay/neuter (base price)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost cat spay/neuter (base price)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online dog or cat spay/neuter voucher form, then call 231-622-6363 to schedule and purchase the voucher; surgeries by appointment only.",
+   "hours": "Mon-Thu 7:30am-5:30pm, Fri 7:30am-5pm, Sat-Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ltbhs.org/lowcost",
+    "https://ltbhs.org/vetclinic",
+    "https://ltbhs.org/vcservices"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "1 CAT Spay & Neuter Clinic",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Interlochen",
+   "street": "2472 J Maddy Parkway",
+   "zip": "49643",
+   "phone": "(231) 883-2959",
+   "website": "https://www.1cat.org/",
+   "service_area": "Grand Traverse area and northwest Michigan",
+   "run_by": "spay/neuter clinic (self-described affordable clinic)",
+   "about": "An affordable spay and neuter clinic in Interlochen that currently does spay and neuter surgery for cats only. It also offers vaccines, nail trims, and microchipping for dogs. Clinic dates are limited to three to five days a month, and the clinic says it will schedule owners as soon as it can. It does not book by text or anonymous email.",
+   "services": [
+    "cat spay and neuter",
+    "microchipping",
+    "rabies, FVRCP (cats) and DAPP (dogs) vaccines",
+    "FeLV/FIV vaccine on request after a negative combo test",
+    "ear cleaning and ear mite treatment",
+    "nail trims for cats and dogs",
+    "flea treatment",
+    "general wormer and tapeworm treatment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (231) 883-2959 to schedule; clinic days vary and number 3 to 5 a month. No appointments by text or anonymous email.",
+   "hours": "7:00am-5:00pm on clinic days; days vary",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (spay/neuter); cats and dogs (vaccines, nail trims, microchips)",
+   "src": [
+    "https://www.1cat.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Hoop's Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Traverse City",
+   "website": "https://www.hoopspfp.org/",
+   "service_area": "Traverse City and surrounding area",
+   "run_by": "community nonprofit pantry",
+   "about": "A neighbor-run pet food pantry that gives free pet food and supplies to families who cannot afford them, so owners do not have to choose between feeding themselves and their pets. It collects donated food, raises money to buy food, and distributes through scheduled pickups, pop-up pantries and partner organizations. The pantry says it feeds more than 700 pets a month. Donation drop-off points include Square Deal Country Store and Pet Supplies Plus.",
+   "services": [
+    "free pet food",
+    "pet supplies",
+    "pop-up pantries"
+   ],
+   "eligibility": "Families who need help feeding their pets; request food through the website.",
+   "prices": [],
+   "booking": "Use the Request Food button on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hoopspfp.org/",
+    "https://hoopspfp.org/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Kalamazoo Humane Society Emergency Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Kalamazoo",
+   "street": "2272 River Street",
+   "zip": "49048",
+   "phone": "(269) 345-1181",
+   "website": "https://www.kazoohumane.org/",
+   "service_area": "Kalamazoo area",
+   "run_by": "nonprofit humane society (non-sheltering)",
+   "about": "The Kalamazoo Humane Society, a non-sheltering animal welfare organization, runs an Emergency Pet Food Bank that gives temporary help with pet food and supplies to owners in short-term financial hardship. Food bank hours are Tuesday and Thursday. The society also builds dog houses and supplies straw for pets living outdoors, and offers discreet pet sheltering for people leaving domestic violence through a referral program.",
+   "services": [
+    "emergency pet food and cat litter",
+    "dog houses and straw for outdoor pets",
+    "pet sheltering for domestic violence victims (referral based)"
+   ],
+   "eligibility": "Temporary help for pet owners facing short-term financial hardship.",
+   "prices": [],
+   "booking": "Visit during food bank hours; call (269) 345-1181 with questions.",
+   "hours": "Pet food bank Tue and Thu 10am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kazoohumane.org/petfoodbank",
+    "https://www.kazoohumane.org/",
+    "https://www.kazoohumane.org/doghouses",
+    "https://www.kazoohumane.org/domesticviolence"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "LeDoulx Veterinary Clinic at Missaukee Humane Society",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Lake City",
+   "street": "5310 W. Houghton Lake Rd",
+   "zip": "49651",
+   "phone": "(231) 839-3800",
+   "website": "https://mhspets.org/",
+   "service_area": "Missaukee County and Northern Michigan; no residency restriction",
+   "run_by": "nonprofit humane society",
+   "about": "The Missaukee Humane Society opened its LeDoulx Veterinary Clinic in 2025. The clinic describes its spay and neuter surgeries as safe and affordable, and also offers exams, vaccinations, microchipping, dental care, digital x-rays, ultrasound and lab testing. It serves clients from across Northern Michigan with no residency requirement. It is not an emergency hospital, so owners with a pet in crisis need to go to an emergency facility instead. Appointments are made by phone, and a receptionist can explain services, pricing and what to expect during a visit before the first booking is confirmed.",
+   "services": [
+    "spay and neuter surgery",
+    "exams and wellness care",
+    "vaccinations and microchipping",
+    "oral care and dental x-rays",
+    "digital radiography and ultrasound",
+    "laboratory testing",
+    "pet pharmacy"
+   ],
+   "eligibility": "No residency restrictions; open to clients from any county.",
+   "prices": [],
+   "booking": "Call (231) 839-3800 option 2; a $30 non-refundable deposit is required to hold most appointments.",
+   "hours": "Mon 8am-5pm, Tue-Thu 7am-5pm, Fri 8am-5pm, weekends closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mhspets.org/veterinary-care/",
+    "https://mhspets.org/faqs/",
+    "https://www.mhspets.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Northern Michigan Community Pet Center",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Grawn",
+   "street": "4470 Norton Rd",
+   "phone": "231-493-8144",
+   "website": "https://www.nmcpetcenter.com/",
+   "service_area": "Grand Traverse area",
+   "run_by": "private community pet center",
+   "about": "The pet center lists a veterinary office, cold laser, and what it calls a low cost spay and neuter clinic, along with grooming, dog obedience and a kitten rescue. The site is brief and gives no prices, hours or eligibility, so call to confirm what is currently offered. The center sits in Grawn, west of Traverse City, and also lists grooming, training and a cat rescue partner on the same property. Reading the site, it is unclear how often the spay and neuter clinic runs, so owners should ask about dates and costs by phone first.",
+   "services": [
+    "low cost spay and neuter clinic",
+    "veterinary office",
+    "vaccinations",
+    "diagnostics"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 231-493-8144.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.nmcpetcenter.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "VCA Veterinary Specialty & Emergency Center of Kalamazoo",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Portage",
+   "street": "5348 S. Westnedge Avenue",
+   "zip": "49002",
+   "phone": "269-381-5228",
+   "website": "https://vcahospitals.com/kalamazoo",
+   "service_area": "Kalamazoo and southwest Michigan",
+   "run_by": "private emergency and specialty hospital",
+   "about": "A veterinary specialty and emergency hospital in Portage that lists itself as open 24 hours every day of the week. It is a full-price hospital and is recorded here for owners who need after-hours emergency care near Kalamazoo. The hospital's own page shows the same open-24-hours status for each day from Monday through Sunday, and lists a phone number for reaching the emergency team. Fees are not published on the pages read, so ask about estimates and payment options when you call ahead.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call 269-381-5228.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/kalamazoo/for-patients/hours-information",
+    "https://vcahospitals.com/kalamazoo/hospital"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Traverse City": {
+   "date": "2026-12-13",
+   "examined": 11,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Cherryland Humane Society",
+     "https://www.cherrylandhumane.org/",
+     "not low-cost"
+    ],
+    [
+     "Great Lakes Humane Society",
+     "https://www.greatlakeshs.com/",
+     "not low-cost"
+    ],
+    [
+     "Omnivet Veterinary Urgent Care",
+     "https://omnivet.org/",
+     "not low-cost"
+    ],
+    [
+     "Grand Traverse County Animal Control",
+     "https://gtcountymi.gov/771",
+     "not low-cost"
+    ],
+    [
+     "Hoop's Pet Food Pantry",
+     "https://www.hoopspfp.org/",
+     "recorded"
+    ],
+    [
+     "1 CAT Spay & Neuter Clinic",
+     "https://www.1cat.org/",
+     "recorded"
+    ],
+    [
+     "Little Traverse Bay Humane Society Veterinary Clinic",
+     "https://ltbhs.org/",
+     "recorded"
+    ],
+    [
+     "Missaukee Humane Society LeDoulx Veterinary Clinic",
+     "https://mhspets.org/",
+     "recorded"
+    ],
+    [
+     "Northern Michigan Community Pet Center",
+     "https://www.nmcpetcenter.com/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Traverse City",
+     "https://www.banfield.com/veterinarians/mi/traverse-city/tvc",
+     "not low-cost"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Kalamazoo": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Kalamazoo Humane Society",
+     "https://www.kazoohumane.org/",
+     "recorded"
+    ],
+    [
+     "VCA Veterinary Specialty & Emergency Center of Kalamazoo",
+     "https://vcahospitals.com/kalamazoo",
+     "recorded"
+    ],
+    [
+     "Kalamazoo County Animal Services and Enforcement",
+     "https://www.kalcounty.com/ac/",
+     "page would not load"
+    ],
+    [
+     "MSU Community Medicine Program",
+     "https://cvm.msu.edu/hospital/services/community-medicine/faqs-community-medicine",
+     "not low-cost"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "already have"
+    ],
+    [
+     "Kalamazoo Humane Society veterinary clinic (spay/neuter, wellness)",
+     "https://www.kazoohumane.org/spayneuter",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
