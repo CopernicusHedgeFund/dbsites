@@ -301,107 +301,47 @@
    "state": "DE",
    "name": "Brandywine Valley SPCA Dover Animal Health Center",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "pet_food",
-    "microchip",
     "dental",
-    "euthanasia"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Dover",
    "street": "1757 Horsepond Road",
    "zip": "19901",
+   "phone": "(302) 516-1004",
    "website": "https://bvspca.org/",
    "service_area": "Kent County and surrounding Delaware; open to pet owners generally",
    "run_by": "nonprofit SPCA (Brandywine Valley SPCA)",
-   "about": "The Dover site is one of the Brandywine Valley SPCA's Animal Health Centers in Delaware. The SPCA describes its wellness clinics as full-service practices that cost less than private practice, covering routine exams, vaccines, sick visits, spay/neuter and other surgery. A walk-in Express Pet Health clinic with discounted vaccine and preventive-care packages runs once a month, and a free pet food pantry is open at its shelters. End-of-life care and dental work are also offered.",
+   "about": "The Dover site is one of the Brandywine Valley SPCA's Animal Health Centers in Delaware. The SPCA describes its wellness clinics as full-service practices that cost less than private practice, covering routine exams, vaccines, sick visits, spay/neuter and other surgery. Wellness visits at Dover run Mondays and Thursdays by appointment, and spay/neuter surgery is by appointment on Tuesdays and Wednesdays with an early morning drop-off. A free pet food pantry is open at the shelter, and community cat trap-neuter-vaccinate-return surgery is offered.",
    "services": [
     "wellness exams",
     "sick visits",
     "core vaccines",
-    "walk-in Express Pet Health clinic",
+    "microchipping",
     "spay and neuter for dogs and cats",
-    "other surgeries",
-    "microchips",
-    "dental",
-    "euthanasia and cremation through a partner",
+    "surgical procedures",
+    "community cat TNVR",
+    "humane euthanasia",
     "free pet food pantry"
    ],
    "eligibility": "",
-   "prices": [
-    {
-     "item": "regular exam",
-     "price": "$55",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express puppy package",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express canine package",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express kitten package",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Express feline package",
-     "price": "$45",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "1-year rabies vaccine (Express)",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip (Express)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$70",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay",
-     "price": "$80",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter under 40 lbs",
-     "price": "$160",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay under 40 lbs",
-     "price": "$180",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dental (wellness clinic)",
-     "price": "$200 and up",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Request an appointment on the BVSPCA site for wellness care and surgery; Express Pet Health clinics at Dover are walk-in with no appointment, every 3rd Saturday 9am-12pm.",
-   "hours": "Express Pet Health walk-in: every 3rd Saturday 9am-12pm. Pet food pantry: Tuesday-Friday noon-7:00pm, Saturday-Sunday 11:00am-5:00pm.",
+   "prices": [],
+   "booking": "Wellness: Mon and Thu 9:00 am-6:00 pm by appointment. Spay/neuter: Tue and Wed by appointment only, drop-off 8:00 am-8:30 am. Animal Health Center phone (302) 516-1004; shelter phone (302) 601-7000. Sick or urgent pets: call and the clinic will try to accommodate during open clinic hours.",
+   "hours": "Shelter: Tue-Fri 12:00 pm-7:00 pm, Sat-Sun 11:00 am-5:00 pm, closed Mon. Pet food pantry open during shelter hours.",
    "open_24h_confirmed": false,
-   "payment": "Spay/neuter paid by credit card only (no cash or checks).",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://bvspca.org/for-your-pet/express-wellness",
     "https://bvspca.org/for-your-pet/spay-neuter",
     "https://bvspca.org/for-your-pet/wellness-clinic",
     "https://bvspca.org/need-help/pet-food-assistance",
-    "https://bvspca.org/for-your-pet/end-of-life"
+    "https://bvspca.org/for-your-pet/end-of-life",
+    "https://bvspca.org/locations/dover"
    ],
    "checked": "December 2026"
   },
@@ -618,6 +558,49 @@
      "Petco Vetco clinics",
      "https://vetcoclinics.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Dover": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA Dover Animal Health Center",
+     "https://bvspca.org/locations/dover",
+     "updated"
+    ],
+    [
+     "First State Animal Center and SPCA Veterinary & Wellness Clinic",
+     "https://fsac-spca.org/veterinary-clinic/",
+     "already have"
+    ],
+    [
+     "Town of Camden free rabies vaccine clinic with First State Animal Center",
+     "https://camden.delaware.gov/events/free-rabies-vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "VCA Dover Animal Hospital",
+     "https://vcahospitals.com/dover/hospital",
+     "not low-cost"
+    ],
+    [
+     "Delmarva Animal Emergency Center",
+     "https://www.delmarvaanimalemergency.com/",
+     "page would not load"
+    ],
+    [
+     "Delaware Office of Animal Welfare",
+     "https://dhss.delaware.gov/dph/homepage/about/sections/oaw/find-a-vet/",
+     "already have"
+    ],
+    [
+     "Pets for Patriots",
+     "https://www.petsforpatriots.org/help-with-pet-veterinary-costs/",
+     "already have"
     ]
    ]
   }
