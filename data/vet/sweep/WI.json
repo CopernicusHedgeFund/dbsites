@@ -1469,6 +1469,120 @@
     "https://www.cchs-petshelter.org/fixapet"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Heart2Heart Pet Lifeline",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "La Crosse",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.heart2heartpet.org/",
+   "service_area": "La Crosse County, Wisconsin (income-eligible residents)",
+   "run_by": "nonprofit charity (501(c)(3))",
+   "about": "Heart2Heart Pet Lifeline is a donation-funded charity that helps income-eligible La Crosse County pet owners pay for urgent veterinary care, spay/neuter surgery, emergency boarding and dog training, so pets can stay in their homes. Grants are decided and processed through Coulee Region Humane Society, and money is paid straight to the veterinarian or business providing the service, never to the owner. It also lists three free pet food pantries in La Crosse.",
+   "services": [
+    "emergency and urgent veterinary care grants",
+    "spay/neuter grants usable at any area veterinary clinic",
+    "emergency boarding grants to prevent surrender",
+    "vaccination and licensing help for unsheltered pet owners",
+    "help with pet licensing when moving into government or transitional housing",
+    "dog training grants",
+    "free pet food pantries"
+   ],
+   "eligibility": "Applicant must live in La Crosse County and show proof of financial need (programs such as SSI, unemployment or Wisconsin Works are given as examples). Needs a diagnosis, treatment plan and cost estimate from the veterinarian before applying. One grant per 12 months. Does not cover treatment already completed, outstanding bills, routine care such as monthly preventatives, vaccinations or dental cleanings, elective surgery, farm animals, breeders' animals or research animals.",
+   "prices": [
+    {
+     "item": "veterinary care grant maximum",
+     "price": "$500 (owner pays $25 co-payment)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter grant",
+     "price": "up to $100, no co-payment",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "boarding grant maximum",
+     "price": "$500 ($25 co-payment)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog training grant",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the grant application and email it to Coulee Region Humane Society (frontdesk@couleehumane.com); staff review it against Heart2Heart guidelines. Funding is available for 30 days after approval; a spay/neuter appointment must be booked within 30 days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats and other domestic companion animals",
+   "src": [
+    "https://www.heart2heartpet.org/grants",
+    "https://www.heart2heartpet.org/about",
+    "https://www.couleehumane.com/heart2heart-pet-lifeline-grant"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Coulee Region Humane Society",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Onalaska",
+   "street": "911 Critter Court",
+   "zip": "54650",
+   "phone": "608-781-4014",
+   "website": "https://www.couleehumane.com/",
+   "service_area": "La Crosse County, Wisconsin",
+   "run_by": "nonprofit humane society",
+   "about": "Coulee Region Humane Society has cared for La Crosse County pets and strays since 1971 and also handles animal control, licensing and wildlife rehabilitation. For owners who struggle with costs it runs or administers three assistance programs: the Heart2Heart Pet Lifeline grant, the Franke Fund no-interest emergency loan, and SNAP for low-cost spay/neuter and vaccinations. It points owners to outside programs for medication and chronic-illness help and publishes a list of spay/neuter options.",
+   "services": [
+    "Heart2Heart grant applications for emergency vet care, spay/neuter and boarding",
+    "Franke Fund no-interest loan for immediate or emergency veterinary care",
+    "SNAP low-cost spay/neuter and vaccination assistance for qualifying residents",
+    "help with cat and dog vaccinations and spay/neuter for people experiencing homelessness in La Crosse County",
+    "La Crosse County trap-neuter-vaccinate-return information"
+   ],
+   "eligibility": "Heart2Heart and SNAP require La Crosse County residency and income verification; the Franke Fund loan requires repayment and no income verification. The loan can be combined with a Heart2Heart grant for qualifying emergency care.",
+   "prices": [
+    {
+     "item": "Franke Fund emergency loan maximum",
+     "price": "$200 (no interest, repayment required)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Heart2Heart veterinary grant maximum",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Heart2Heart spay/neuter grant",
+     "price": "up to $100 per pet",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Applications for each program are linked from the Financial Assistance page; completed Heart2Heart applications are emailed to the front desk. Phone 608-781-4014.",
+   "hours": "Weekdays 9 a.m. - 5 p.m.; Saturday and Sunday 1 p.m. - 5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.couleehumane.com/financial-assistance",
+    "https://www.couleehumane.com/contact",
+    "https://www.couleehumane.com/heart2heart-pet-lifeline-grant",
+    "https://www.couleehumane.com/our-mission"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
