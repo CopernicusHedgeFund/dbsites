@@ -4071,6 +4071,106 @@
     "https://vcahospitals.com/hollywood/specialty/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "UF Veterinary Hospital at WEC Small Animal Emergency Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Ocala",
+   "street": "1156 NW 81st Terrace Road",
+   "zip": "34482",
+   "phone": "(352) 414-3858",
+   "website": "https://pets.vethospitals.ufl.edu",
+   "service_area": "Ocala and Marion County",
+   "run_by": "University of Florida College of Veterinary Medicine",
+   "about": "The University of Florida's small animal hospital at the World Equestrian Center in Ocala states that it handles emergencies 24 hours a day, 7 days a week, and welcomes walk-ins. Staffed by UF veterinarians and technicians, it treats problems such as poisonings, breathing trouble, seizures, fractures, bloat, wounds and severe bleeding. During the day it also offers primary care by appointment, including exams, vaccines, dentistry and end-of-life care. It is a full-price teaching-university hospital, listed here for round-the-clock emergency access, not as a discount clinic.",
+   "services": [
+    "24/7 emergency care",
+    "annual exams",
+    "vaccination",
+    "dentistry",
+    "end-of-life care",
+    "ophthalmology",
+    "boarding and grooming"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: walk-ins welcome at any hour. Primary care: call (352) 414-3858 for an appointment; pre-registration for dogs and cats is online.",
+   "hours": "Emergency care open 24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pets.vethospitals.ufl.edu"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pensacola Humane Society Pet Pantry and Spay It Forward",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Pensacola",
+   "street": "5 North Q Street",
+   "zip": "32505",
+   "phone": "850-432-4250",
+   "website": "https://pensacolahumane.org/",
+   "service_area": "Pensacola area and Escambia County",
+   "run_by": "nonprofit humane society",
+   "about": "Pensacola Humane Society runs a free pet food and supply pantry for owners facing financial hardship, held on set days at its building on North Q Street, with photo ID required. It also runs Spay It Forward with Gull Point Animal Hospital, which gives vouchers for reduced-price spay and neuter surgery for personally owned dogs and cats. Applicants pay a low co-pay, send one application per animal, and openings depend on periodic quotas announced online and on social media. Feral and stray animals are not covered.",
+   "services": [
+    "free pet food pantry",
+    "pet supplies",
+    "Spay It Forward reduced-cost spay and neuter vouchers"
+   ],
+   "eligibility": "Pantry: valid ID required. Spay It Forward: personally owned pets only (not feral or stray); one application per animal; Escambia County pet owners; limited voucher quota.",
+   "prices": [],
+   "booking": "Pantry: attend a distribution day with ID. Spay It Forward: apply online when applications are open; approved applicants receive a voucher to use at Gull Point Animal Hospital.",
+   "hours": "Shelter Mon 10AM-4PM, Tue 10AM-4PM, Wed 10AM-6PM, Thu 10AM-6PM, Fri 10AM-4PM, Sat 10AM-2PM, Sun closed. Pet pantry 2nd and 4th Thursdays 10AM-1PM.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pensacolahumane.org/",
+    "https://pensacolahumane.org/spay-and-neuter-resources-faqs/",
+    "https://weartv.com/news/local/pensacola-humane-society-starts-new-program-to-help-with-spayneuter-costs-overpopulation"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Jo Jo's Paws Pet Pantry (Escambia County Animal Welfare)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pensacola",
+   "street": "200 W. Fairfield Drive",
+   "zip": "",
+   "phone": "",
+   "website": "https://myescambia.com/news/news-article/2026/02/09/jo-jo-s-paws-distributes-43-000-pounds-of-pet-food-through-county-partnership",
+   "service_area": "Escambia County",
+   "run_by": "local nonprofit in partnership with Escambia County Animal Welfare",
+   "about": "Jo Jo's Paws is a local nonprofit that runs a free pet food pantry inside the Escambia County Animal Welfare and Adoption Center on Fairfield Drive. It provides free cat and dog food plus essential pet items and resources to county residents in need. The county reports it gave out roughly 43,828 pounds of food in 2025 and helped an average of 236 families a month. The pantry is open Mondays, Wednesdays and Fridays, and donations of food and supplies are accepted at the shelter during business hours.",
+   "services": [
+    "free cat and dog food",
+    "pet supplies and resources"
+   ],
+   "eligibility": "Escambia County residents with a valid driver's license; exceptions are sometimes made depending on circumstances and donations on hand.",
+   "prices": [],
+   "booking": "Walk in during pantry hours with a valid driver's license.",
+   "hours": "Mon, Wed, Fri 10am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://myescambia.com/news/news-article/2026/02/09/jo-jo-s-paws-distributes-43-000-pounds-of-pet-food-through-county-partnership",
+    "https://myescambia.com/news/news-article/2023/11/22/new-pet-pantry-at-escambia-county-animal-welfare-helps-feed-pets-in-need"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4677,6 +4777,82 @@
     [
      "City of Tamarac pet food pantry",
      "https://www.tamarac.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Ocala": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "UF Veterinary Hospital at WEC",
+     "https://pets.vethospitals.ufl.edu",
+     "recorded"
+    ],
+    [
+     "Marion County Animal Services",
+     "https://animalservices.marionfl.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Marion County",
+     "https://www.hsmcocala.org/",
+     "page would not load"
+    ],
+    [
+     "VOCAL Community Clinic and Resource Center",
+     "https://vocalocala.org/",
+     "page would not load"
+    ],
+    [
+     "Paddock Park Animal Care Center",
+     "https://www.paddockparkvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Marion County Neuter Commuter",
+     "https://animalservices.marionfl.org/animal-center/animal-center-services/neuter-commuter",
+     "page would not load"
+    ]
+   ]
+  },
+  "Pensacola": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Pensacola Humane Society",
+     "https://pensacolahumane.org/",
+     "recorded"
+    ],
+    [
+     "Jo Jo's Paws Pet Pantry",
+     "https://myescambia.com/news/news-article/2026/02/09/jo-jo-s-paws-distributes-43-000-pounds-of-pet-food-through-county-pa",
+     "recorded"
+    ],
+    [
+     "Escambia County Animal Welfare",
+     "https://myescambia.com/our-services/animal-welfare/animal-shelter/animal-welfare-fees",
+     "no prices or services published"
+    ],
+    [
+     "Gull Point Animal Hospital",
+     "https://pensacolahumane.org/spay-and-neuter-resources-faqs/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Allies Florida",
+     "https://www.animalalliesfl.org/",
+     "page would not load"
+    ],
+    [
+     "Everett Animal Welfare Group",
+     "https://pensacolahumane.org/spay-and-neuter-resources-faqs/",
      "no prices or services published"
     ]
    ]
