@@ -3829,6 +3829,71 @@
     "https://metro-vet.com/barbara-barrett-fund/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "BluePearl Pet Hospital Langhorne Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Langhorne",
+   "street": "2010 Cabot Blvd. W, Ste. D",
+   "zip": "19047",
+   "phone": "215-750-2774",
+   "website": "https://bluepearlvet.com/hospital/langhorne-pa/",
+   "service_area": "Lower Bucks County, PA, including Langhorne and Levittown; also Philadelphia and Doylestown",
+   "run_by": "private veterinary emergency and specialty hospital network (BluePearl)",
+   "about": "BluePearl's Langhorne hospital lists emergency care as available 24/7, with specialty care by appointment. It sits near the I-295 and Route 1 interchange and says it also serves pets from Philadelphia, Levittown and Doylestown. The site offers an online intake form and a CareCredit payment link. It is a full-price emergency and specialty hospital, listed for owners who need an emergency vet at night or on weekends and holidays.",
+   "services": [
+    "24/7 emergency medicine",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 215-750-2774 or use the online intake form for emergencies; specialty visits are by appointment.",
+   "hours": "Emergency: 24/7. Specialty: by appointment",
+   "open_24h_confirmed": true,
+   "payment": "The site links to paying with CareCredit.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/langhorne-pa/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Brandywine Valley SPCA Community Cat Spay/Neuter and Vaccination (Malvern)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Malvern",
+   "street": "9 Coffman Avenue",
+   "zip": "19355",
+   "phone": "(610) 482-4289",
+   "website": "https://bvspca.org/hospital/community-cats/",
+   "service_area": "Chester County, PA and nearby; community cats brought in by individuals or trapping groups",
+   "run_by": "nonprofit SPCA",
+   "about": "The Brandywine Valley SPCA offers trap, neuter, vaccinate, return (TNVR) surgery for community cats at an affordable price at its Malvern animal health center. Each cat gets spay or neuter surgery, rabies and FVRCP vaccines and an ear tip. The group also rents out humane live traps and supports other rescue groups' TNVR work. Grant funding may be available. Cats must arrive in humane live-release traps and are usually released the same day.",
+   "services": [
+    "community cat spay and neuter surgery",
+    "rabies and FVRCP vaccines for community cats",
+    "ear tipping",
+    "humane trap rentals",
+    "support for rescue group TNVR programs"
+   ],
+   "eligibility": "Community (feral or outdoor) cats brought in humane live-release traps.",
+   "prices": [],
+   "booking": "At Malvern, no appointment is needed for an individual or trapping group bringing one or two community cats; larger groups should call (610) 482-4289. Drop off in the morning, pick up in the late afternoon.",
+   "hours": "PA drop-off 9:00-9:30 a.m.; pick-up 4:00-5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://bvspca.org/hospital/community-cats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4510,6 +4575,87 @@
      "Pennsylvania SPCA Philadelphia Vaccine Clinic",
      "https://www.pspca.org/vaccine-clinics",
      "already have"
+    ]
+   ]
+  },
+  "Langhorne": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Langhorne",
+     "https://bluepearlvet.com/hospital/langhorne-pa/",
+     "recorded"
+    ],
+    [
+     "The Bridge Clinic (Bensalem)",
+     "https://bluepearlvet.com/",
+     "already have"
+    ],
+    [
+     "VCA Delaware Valley Animal Hospital",
+     "https://vcahospitals.com/delaware-valley/hospital",
+     "not low-cost"
+    ],
+    [
+     "Lower Southampton Pet Food Pantry (Lower Southampton Township)",
+     "https://lowersouthamptontownship.org/?p=16419",
+     "closed"
+    ],
+    [
+     "Bucks County SPCA",
+     "https://www.bucksspca.org/",
+     "page would not load"
+    ],
+    [
+     "Pennsylvania SPCA TNR",
+     "https://www.pspca.org/tnr",
+     "already have"
+    ]
+   ]
+  },
+  "Kennett Square": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA Wellness Clinic",
+     "https://bvspca.org/hospital",
+     "already have"
+    ],
+    [
+     "Brandywine Valley SPCA Community Cats",
+     "https://bvspca.org/hospital/community-cats/",
+     "recorded"
+    ],
+    [
+     "Brandywine Valley SPCA Pet Food Pantry",
+     "https://bvspca.org/need-help/pet-food-assistance",
+     "already have"
+    ],
+    [
+     "Animal House Project Chester County Pet Food Pantry",
+     "https://animalhouseproject.org/",
+     "already have"
+    ],
+    [
+     "TreeTops Animal Rescue",
+     "https://www.treetopsanimalrescue.org/",
+     "page would not load"
+    ],
+    [
+     "Chester County Health Department",
+     "https://www.chesco.org/rabies",
+     "no prices or services published"
+    ],
+    [
+     "Henry's Helping Paws of Chester County Fund",
+     "https://chescocf.org/fund/henrys-helping-paw-fund/",
+     "no prices or services published"
     ]
    ]
   }
