@@ -718,6 +718,132 @@
     "https://greatplainsspca.org/programs/pet-food-pantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Great Plains SPCA TNR Services",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Merriam",
+   "street": "5428 Antioch Dr",
+   "zip": "66202",
+   "phone": "(913) 808-3347",
+   "website": "https://www.gpspca.org/tnr-services/",
+   "service_area": "Kansas City metro, including Overland Park, Olathe and Lenexa",
+   "run_by": "nonprofit SPCA",
+   "about": "Great Plains SPCA runs a trap-neuter-return program for community (feral) cats alongside its public spay and neuter service. Caretakers bring cats in live traps to scheduled TNR clinics, which are announced as dates open and filled first come, first served. Each cat is sterilized, ear-tipped on the left ear, tattooed, given a one-year rabies vaccine if over three months old and treated with topical flea prevention. Cats stay overnight and go back to the caretaker the next morning. The shelter also rents a limited number of live traps.",
+   "services": [
+    "trap-neuter-return clinics for community cats",
+    "spay and neuter with left ear-tip and tattoo",
+    "one-year rabies vaccine for cats over three months",
+    "topical flea prevention",
+    "live trap rental (limited number)"
+   ],
+   "eligibility": "Community or feral cats brought by caretakers; every cat must arrive in a live trap, including friendly ones, or it is turned away. Friendly indoor pets use the separate low-cost spay/neuter service.",
+   "prices": [],
+   "booking": "Watch for the announced TNR clinic date and reserve a spot; drop-off and pick-up times are given at reservation. Email the shelter's TNR contact for questions or trap rental.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.gpspca.org/tnr-services/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Olathe": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Great Plains SPCA Low Cost Public Spay/Neuter",
+     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+     "already have"
+    ],
+    [
+     "Great Plains SPCA HERO Outreach Team",
+     "https://www.greatplainsspca.org/programs/hero-team/",
+     "already have"
+    ],
+    [
+     "Great Plains SPCA TNR Services",
+     "https://www.gpspca.org/tnr-services/",
+     "recorded"
+    ],
+    [
+     "City of Olathe Animal Care and Control",
+     "https://www.olatheks.gov/government/animal-care-control",
+     "page would not load"
+    ],
+    [
+     "Kansas Department of Agriculture Spay/Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ],
+    [
+     "Jewish Family Services of Greater Kansas City",
+     "https://www.jfskc.org/",
+     "no prices or services published"
+    ],
+    [
+     "Vetco Clinics Olathe",
+     "https://vetcoclinics.com/",
+     "page would not load"
+    ],
+    [
+     "VCA Olathe Animal Hospital",
+     "https://www.vcahospitals.com/olathe/hospital",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Lenexa": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mariposa Veterinary Wellness Center",
+     "https://www.mariposavet.com/",
+     "not low-cost"
+    ],
+    [
+     "City of Lenexa Animal Control",
+     "https://www.lenexa.com/City-Services/Animals-and-Pets/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Overland Park",
+     "https://www.veg.com/locations/kansas/overland-park",
+     "no prices or services published"
+    ],
+    [
+     "Johnson County Department of Health and Environment",
+     "https://www.jocogov.org/department/health/immunizations",
+     "not low-cost"
+    ],
+    [
+     "Kansas City Pet Project",
+     "https://kcpetproject.org/services/community-cats/",
+     "no prices or services published"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://petresourcecenterkc.org/",
+     "no prices or services published"
+    ],
+    [
+     "Great Plains SPCA Low Cost Public Spay/Neuter",
+     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
