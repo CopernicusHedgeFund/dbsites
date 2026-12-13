@@ -1776,6 +1776,130 @@
     "https://bluepearlvet.com/hospital/kirkland-wa/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Area Feline Rescue Community Wellness, Spay/Neuter and Pet Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Shoreline",
+   "street": "20226 Ballinger Way NE",
+   "zip": "98155",
+   "phone": "(206) 659-6220",
+   "website": "https://seattleareafelinerescue.org/",
+   "service_area": "Shoreline and the Seattle area",
+   "run_by": "no-kill cat rescue nonprofit",
+   "about": "Seattle Area Feline Rescue (SAFe) is a no-kill cat rescue in Shoreline that also serves owned cats. Its Community Wellness Clinics give low-income households exams, vaccines, microchips and parasite treatment by appointment, and it offers cat spay and neuter surgery on a drop-off schedule. Its Stay SAFe Pet Pantry hands out donated food and supplies on Thursday afternoons and by monthly appointment. Clinics treat cats only and do not handle sick or injured animals.",
+   "services": [
+    "wellness exam and vaccines for cats",
+    "microchip implantation",
+    "flea treatment and dewormer",
+    "FIV/FeLV testing",
+    "cat spay and neuter surgery",
+    "pet pantry food and supplies"
+   ],
+   "eligibility": "Wellness clinic and surgery: household income must be under the posted limit (for example under $77,700 a year for 1 person, $88,800 for 2, $99,900 for 3, $110,950 for 4). Cats only. Unhoused clients have service fees waived for wellness clinics. Pet pantry is for low-income owners and families facing economic hardship. Spay/neuter vouchers are not accepted.",
+   "prices": [
+    {
+     "item": "wellness exam (required first)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implantation",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV combo test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "clinic deposit per cat (nonrefundable)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness clinics and surgeries are booked online by appointment about a month ahead; standby or unhoused appointments by email clinic@seattleareafelinerescue.org or (206) 582-2622. Surgery drop-off 8:00 a.m., pick-up 4:00-4:30 p.m. Pet pantry drop-by Thursdays 12:00-3:00 p.m.; monthly pickups by application.",
+   "hours": "Pet pantry drop-by Thursdays 12:00-3:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Fees may be lowered on request for those needing more help.",
+   "species": "cats",
+   "src": [
+    "https://seattleareafelinerescue.org/resources/community-wellness-clinics/",
+    "https://seattleareafelinerescue.org/resources/spay-neuter-for-cats/",
+    "https://seattleareafelinerescue.org/resources/stay-safe-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Bella's Voice Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Shoreline",
+   "street": "18420 Aurora Ave N",
+   "zip": "98133",
+   "phone": "(425) 409-1961",
+   "website": "https://www.bellasvoice.org/",
+   "service_area": "Shoreline, Lynnwood and south Snohomish County",
+   "run_by": "nonprofit funded by donation-based thrift stores",
+   "about": "Bella's Voice is a nonprofit whose donation-based thrift stores in Shoreline and Lynnwood fund programs that keep pets with their families. Its pet food bank supplies dog and cat food to local food banks and also to individual pet families who apply through an assistance form. A Pet Resource Center at the Shoreline store is open Tuesday through Sunday. An emergency vet bill program, giving up to $500 for appointments and $1000 for surgery, is closed for 2026 and listed to return in 2027.",
+   "services": [
+    "pet food bank for individual families",
+    "pet food supply to partner food banks",
+    "pet resource center"
+   ],
+   "eligibility": "Families apply for pet food through an online assistance form; no other criteria stated.",
+   "prices": [],
+   "booking": "Fill out the assistance form on the pet food bank page or call (425) 409-1961.",
+   "hours": "Pet Resource Center Tue-Sun 10:00 AM-2:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.bellasvoice.org/",
+    "https://bellasvoice.org/pet-food-bank/",
+    "https://bellasvoice.org/emergency-vet-bill-program/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1867,6 +1991,97 @@
      "Humane Society for Tacoma & Pierce County",
      "https://www.thehumanesociety.org/services-resources/spay-neuter/spay-neuter-resources/",
      "already have"
+    ]
+   ]
+  },
+  "Shoreline": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Seattle Area Feline Rescue",
+     "https://seattleareafelinerescue.org/",
+     "recorded"
+    ],
+    [
+     "Bella's Voice",
+     "https://www.bellasvoice.org/",
+     "recorded"
+    ],
+    [
+     "Seattle Animal Shelter",
+     "https://www.seattle.gov/animal-shelter/resources/low-cost-pet-services-and-support",
+     "already have"
+    ],
+    [
+     "Seattle Humane Pet Food Bank",
+     "https://seattlehumane.org/pet-food-bank",
+     "already have"
+    ],
+    [
+     "Pasado's Safe Haven",
+     "https://www.pasadosafehaven.org/wp-content/uploads/2026/05/Low-Cost-Community-Resources-Summer-2026.pdf",
+     "already have"
+    ],
+    [
+     "Homeward Pet Food Bank",
+     "https://www.homewardpet.org/homeward-pet-food-bank/",
+     "no prices or services published"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://www.seattlevetoutreach.org/",
+     "page would not load"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.goodneighborvet.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Lacey": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Concern for Animals",
+     "https://www.concernforanimals.org/",
+     "already have"
+    ],
+    [
+     "Thurston County Food Bank",
+     "https://thurstoncountyfoodbank.org/",
+     "already have"
+    ],
+    [
+     "Pasado's Safe Haven Thurston County",
+     "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/thurston-county-spay-neuter-and-vaccines/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Olympia",
+     "https://bluepearlvet.com/hospital/olympia-wa/",
+     "already have"
+    ],
+    [
+     "Kitty Klinic",
+     "https://www.kittyklinicolympia.com/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Mason County",
+     "https://www.hsmasoncounty.org/",
+     "page would not load"
+    ],
+    [
+     "Joint Animal Services",
+     "https://www.thurstoncountywa.gov/departments/public-health-and-social-services/animal-services",
+     "page would not load"
     ]
    ]
   }
