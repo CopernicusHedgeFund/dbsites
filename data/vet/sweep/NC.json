@@ -4230,6 +4230,68 @@
     "https://www.aspca.org/aspca-spay-neuter-alliance"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "VEG ER for Pets Cary (Veterinary Emergency Group) 24-Hour Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cary",
+   "street": "2030 Kildaire Farm Road",
+   "zip": "27518",
+   "phone": "(984) 345-0287",
+   "website": "https://www.veg.com/lp/cary",
+   "service_area": "Cary area; walk-in, no appointments",
+   "run_by": "Veterinary Emergency Group (private emergency practice)",
+   "about": "Veterinary Emergency Group runs a Cary, North Carolina emergency and urgent care hospital that its own site says is open 24 hours a day, 7 days a week, including holidays. It treats dogs, cats, birds, rodents and exotic pets for accident wounds, vomiting, dehydration and surgical emergencies. Owners can call or walk in; the page says no appointments are needed or taken. It is a full-price emergency hospital, listed here so owners know where round-the-clock care is available; prices are not published on the page.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care for dogs, cats and exotic pets",
+    "emergency surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call ahead; no appointments are taken.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, rodents and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/cary"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "VEG ER for Pets Asheville (Veterinary Emergency Group) 24-Hour Emergency Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Asheville",
+   "street": "1856 Hendersonville Road",
+   "zip": "28803",
+   "phone": "(828) 470-1463",
+   "website": "https://www.veg.com/lp/asheville-nc",
+   "service_area": "Asheville area; walk-in, no appointments",
+   "run_by": "Veterinary Emergency Group (private emergency practice)",
+   "about": "Veterinary Emergency Group runs a Asheville, North Carolina emergency and urgent care hospital that its own site says is open 24 hours a day, 7 days a week, including holidays. It treats dogs, cats, birds, rodents and exotic pets for accident wounds, vomiting, dehydration and surgical emergencies. Owners can call or walk in; the page says no appointments are needed or taken. It is a full-price emergency hospital, listed here so owners know where round-the-clock care is available; prices are not published on the page.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care for dogs, cats and exotic pets",
+    "emergency surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call ahead; no appointments are taken.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, rodents and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/asheville-nc"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5515,6 +5577,92 @@
      "Open Door Veterinary Care",
      "https://www.opendoorveterinarycare.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Winston Salem": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Forsyth Humane Society Low-Cost Spay/Neuter Clinic",
+     "https://forsythhumane.org/clinic/",
+     "already have"
+    ],
+    [
+     "Forsyth Humane Society Pet Food Assistance Program",
+     "https://forsythhumane.org/petfoodpantry/",
+     "already have"
+    ],
+    [
+     "SpayKind (Humane Solution)",
+     "https://spaykind.org/",
+     "already have"
+    ],
+    [
+     "Fur-Ever Friends of North Carolina",
+     "https://fureverfriendsnc.org/",
+     "already have"
+    ],
+    [
+     "Carolina Veterinary Specialists Winston-Salem Emergency Hospital",
+     "https://www.winston-salem.carolinavet.com/site/emergency-care",
+     "already have"
+    ],
+    [
+     "Forsyth County Animal Shelter",
+     "https://forsyth.cc/AnimalShelter/default.aspx",
+     "no prices or services published"
+    ],
+    [
+     "UNchain Winston",
+     "https://forsythhumane.org/unchain-winston/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Cary": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "SPCA of Wake County Saving Lives Spay/Neuter Clinic",
+     "https://spcawake.org/fix",
+     "already have"
+    ],
+    [
+     "SPCA of Wake County Vaccine Clinics and Pet Food Assistance",
+     "https://spcawake.org/food-barrel-location/",
+     "already have"
+    ],
+    [
+     "Wake County Animal Center",
+     "https://www.wake.gov/departments-government/animal-services/pet-owners",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Cary",
+     "https://bluepearlvet.com/hospital/cary-nc/",
+     "already have"
+    ],
+    [
+     "VEG ER for Pets Cary",
+     "https://www.veg.com/lp/cary",
+     "recorded"
+    ],
+    [
+     "UrgentVet Cary",
+     "https://urgentvet.com/location/cary-nc/emergency-vet",
+     "not low-cost"
+    ],
+    [
+     "Operation Catnip",
+     "https://operationcatnip.org/",
+     "already have"
     ]
    ]
   }
