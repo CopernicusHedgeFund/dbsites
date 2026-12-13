@@ -3100,6 +3100,223 @@
     "https://www.avets.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Sam's Hope Veterinary Care Assistance and Pet Food Program",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Wyndmoor",
+   "street": "",
+   "zip": "19038",
+   "phone": "",
+   "website": "https://samshope.org/programs_vet_care.htm",
+   "service_area": "Bucks, Montgomery and Philadelphia Counties, PA",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Sam's Hope is a nonprofit that serves financially struggling pet owners in Bucks, Montgomery and Philadelphia Counties. Its veterinary care assistance program pays grants straight to the treating veterinarian, never to the owner, for non-emergency care when funds allow. It also runs a pet food program with pickups at a Warminster location on the first Tuesday of even-numbered months. The site says new pet food applications were temporarily paused because of demand. The mailing address is not a physical location.",
+   "services": [
+    "veterinary care assistance grants paid to the treating vet",
+    "temporary pet food assistance",
+    "pet food distribution first Tuesday of February, April, June, August, October and December"
+   ],
+   "eligibility": "Resident of Bucks, Montgomery or Philadelphia County, low income (family of 1: $14,540 a year; family of 4: $30,000; family of 8: $50,560; +$5,140 per extra child), and unemployed or underemployed, on government assistance, disabled or senior on fixed income, or homeless. Needs photo ID, proof of income for all adults, proof of benefits. Vet grants also need a diagnosis and treatment plan, a CareCredit decision, six pet photos and the vet's details, and are not given for emergencies, elective surgery, reimbursement, terminal illness, or repeat help. Food: all pets spayed/neutered, up to three pets.",
+   "prices": [],
+   "booking": "Download or fill out the online application on the site and email or mail it with the required proof; funding depends on available money. Questions: samshope.org@gmail.com.",
+   "hours": "Food pickup 10 AM on first Tuesday of distribution months",
+   "open_24h_confirmed": false,
+   "payment": "Grants are paid directly to the veterinarian.",
+   "species": "dogs and cats",
+   "src": [
+    "https://samshope.org/programs_vet_care.htm",
+    "https://samshope.org/requirements_vet_care.htm",
+    "https://samshope.org/programs_pet_food.htm",
+    "https://samshope.org/requirements_food_assistance.htm",
+    "https://samshope.org/contact_us.htm"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Citizens for a No-Kill Philadelphia Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Philadelphia",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.phillynokill.org/petpantry",
+   "service_area": "Philadelphia, rotating neighborhoods each month",
+   "run_by": "nonprofit in partnership with PAWS (Philadelphia Animal Welfare Society)",
+   "about": "Citizens for a No-Kill Philadelphia, working with PAWS, runs a Community Pet Pantry that gives free supplemental pet food and supplies to low-income individuals and families in Philadelphia. The pantry targets specific neighborhoods each month; dates and places are posted on a calendar on its page. Households complete an application and agreement, and repeat participants need to be willing to spay or neuter their pets, with help pointed to low-cost vet partners.",
+   "services": [
+    "free supplemental pet food and supplies",
+    "referrals to low-cost vet care partners for spay/neuter"
+   ],
+   "eligibility": "Low-income households; valid ID or driver's license, proof of residency, proof of number of pets (vaccination proof or photos); one applicant per household; pets kept primarily indoors; not for breeding; no food for community cat feeding; spay/neuter preferred and required to be a repeat participant.",
+   "prices": [],
+   "booking": "Complete the application and Pet Pantry Agreement; see the calendar for dates; email info@phillynokill.org.",
+   "hours": "See posted pantry calendar",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.phillynokill.org/petpantry",
+    "https://www.phillynokill.org/pet-pantry-eligibility"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Edgebrook Veterinary Clinic Spay and Neuter Programs",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Pittsburgh",
+   "street": "1405 Saw Mill Run Blvd",
+   "zip": "15210",
+   "phone": "412-621-2369",
+   "website": "https://www.edgebrookveterinaryclinic.com/spaying-and-neutering-programs",
+   "service_area": "Pittsburgh and South Hills",
+   "run_by": "private veterinary clinic",
+   "about": "Edgebrook Veterinary Clinic in Pittsburgh describes its dog and cat spay and neuter surgery as low-cost and posts surgical estimates on its site. Prices include medication. A presurgical exam and required bloodwork are billed separately, and pets must be current on rabies and distemper vaccines. The clinic says it is not an emergency facility and lists nearby emergency hospitals. It started accepting CareCredit.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "dental cleaning and extractions",
+    "soft tissue mass removal",
+    "office visits with vaccines"
+   ],
+   "eligibility": "Pets must be up to date on rabies and distemper vaccines before surgery.",
+   "prices": [
+    {
+     "item": "canine spay 1-50 lbs",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 50-100 lbs",
+     "price": "$580",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 1-50 lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 50-100 lbs",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$380",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "presurgical exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "presurgery bloodwork",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$550",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit with vaccines",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit without vaccination",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 412-621-2369.",
+   "hours": "Mon 1:00-7:30 PM; Tue 4:00-7:30 PM; Wed 1:00-7:30 PM; Thu 1:00-7:30 PM; Fri 1:00-4:30 PM; Sat closed; Sun 10:00 AM-3:30 PM (no new clients on Sundays)",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.edgebrookveterinaryclinic.com/spaying-and-neutering-programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Vetco Vaccination Clinic at Petco Bethel Park",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Bethel Park",
+   "street": "59 Fort Couch Rd",
+   "zip": "15241",
+   "phone": "(412) 835-6008",
+   "website": "https://stores.petco.com/pa/bethel-park/vaccinations-bethelpark-pa-1819.html",
+   "service_area": "Bethel Park and Pittsburgh South Hills",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on Fort Couch Road in Bethel Park. The page is titled low-cost pet vaccinations and lists dog vaccine packages and single vaccine prices, along with heartworm and tick-borne disease testing. Availability varies, so the page tells owners to book an appointment to be sure a clinic is onsite. Only routine vaccines and preventive tests are given.",
+   "services": [
+    "dog vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$41",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$54",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$53",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 9:00 AM-8:00 PM; clinic availability varies",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/pa/bethel-park/vaccinations-bethelpark-pa-1819.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3409,6 +3626,87 @@
      "No Kill Lehigh Valley resource page",
      "https://nokilllv.yourwebsitespace.com/spay_neuter",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Bala-Cynwyd": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sam's Hope",
+     "https://samshope.org/",
+     "recorded"
+    ],
+    [
+     "Citizens for a No-Kill Philadelphia Community Pet Pantry",
+     "https://www.phillynokill.org/petpantry",
+     "recorded"
+    ],
+    [
+     "Montgomery County Humane Society (Maryland)",
+     "https://www.mchumane.org/low-cost-clinic",
+     "not low-cost"
+    ],
+    [
+     "Philly Pet Pantry",
+     "https://www.phillypetpantry.com/",
+     "page would not load"
+    ],
+    [
+     "Montgomery County PAW",
+     "https://mcpaw.org/programs/",
+     "page would not load"
+    ],
+    [
+     "Animal House Project",
+     "https://animalhouseproject.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Bethel Park": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Bethel Park",
+     "https://stores.petco.com/pa/bethel-park/vaccinations-bethelpark-pa-1819.html",
+     "recorded"
+    ],
+    [
+     "Edgebrook Veterinary Clinic",
+     "https://www.edgebrookveterinaryclinic.com/spaying-and-neutering-programs",
+     "recorded"
+    ],
+    [
+     "A Step Up Veterinary Clinic",
+     "http://www.astepupvet.net/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Friends Animal Wellness Center",
+     "https://thinkingoutsidethecage.org/",
+     "already have"
+    ],
+    [
+     "Humane Animal Rescue of Pittsburgh Veterinary Centers",
+     "https://humaneanimalrescue.org/veterinary-care/",
+     "already have"
+    ],
+    [
+     "Animal Friends Chow Wagon Pet Food Pantry",
+     "https://thinkingoutsidethecage.org/programs-services/chow-wagon/",
+     "already have"
+    ],
+    [
+     "MedVet Pittsburgh Emergency and Specialty Hospital",
+     "https://www.medvet.com/location/pittsburgh/",
+     "already have"
     ]
    ]
   }
