@@ -2851,6 +2851,38 @@
     "https://hsdallascounty.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Williamson County Regional Animal Shelter Low-Cost Clinics",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Georgetown",
+   "service_area": "Georgetown and Williamson County",
+   "run_by": "county animal shelter (Williamson County Regional Animal Shelter)",
+   "website": "https://www.wilcotx.gov/",
+   "about": "The Williamson County Regional Animal Shelter took over animal services for Georgetown in July 2025, when the Georgetown shelter merged into it. The City of Georgetown's help page says residents can use its weekly trap-neuter-vaccinate-return clinics for community cats, low-cost spay and neuter clinics, quarterly vaccine clinics, microchipping, pet registration and pet ID tags. Dog adoptions run from the former Georgetown shelter site, now called the Red Poppy Adoptique, and cat services are at the main shelter.",
+   "services": [
+    "low-cost spay and neuter clinics",
+    "quarterly vaccine clinics",
+    "weekly trap-neuter-vaccinate-return clinics for community cats",
+    "microchipping",
+    "pet registration and ID tags"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the shelter's own site or call the shelter for clinic dates; prices were not published on the pages read.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://georgetowntexas.qscend.com/askgtx/knowledgebase/article/6294"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3047,6 +3079,97 @@
     [
      "Operation Kindness Humane Society",
      "https://www.operationkindness.org/community-initiatives/",
+     "already have"
+    ]
+   ]
+  },
+  "Cedar Park": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Williamson County Regional Animal Shelter",
+     "https://www.wilcotx.gov/",
+     "recorded"
+    ],
+    [
+     "Emancipet",
+     "https://www.hellogeorgetown.com/?p=21363",
+     "already have"
+    ],
+    [
+     "Texas Humane Heroes",
+     "https://humaneheroes.org/low-cost-clinics/",
+     "already have"
+    ],
+    [
+     "Austin Animal Services",
+     "https://www.austintexas.gov/animal-services/free-and-low-cost-services",
+     "no prices or services published"
+    ],
+    [
+     "Furrbaby Food Pantry",
+     "https://www.centraltexasfoodbank.org/service/food-pantry",
+     "already have"
+    ],
+    [
+     "Cypress Creek Pet Care (Thrive)",
+     "https://www.thrivepetcare.com/locations/texas/cedar-park/cypress-creek-pet-care",
+     "page would not load"
+    ],
+    [
+     "VEG ER for Pets Cedar Park",
+     "https://veterinaryemergencygroup.com/locations/texas/cedar-park",
+     "no prices or services published"
+    ],
+    [
+     "Central Texas Food Bank",
+     "https://www.centraltexasfoodbank.org/service/food-pantry",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Allen": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Collin County Animal Services",
+     "https://www.collincountytx.gov/services/animal-services/clinics",
+     "already have"
+    ],
+    [
+     "Texas Coalition for Animal Protection Allen",
+     "https://texasforthem.org/",
+     "page would not load"
+    ],
+    [
+     "VEG ER for Pets Allen",
+     "https://veterinaryemergencygroup.com/locations/texas/allen",
+     "no prices or services published"
+    ],
+    [
+     "City of McKinney Animal Services",
+     "https://www.mckinneytexas.org/3441/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "Operation Kindness Humane Society",
+     "https://www.operationkindness.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://www.spayneuternet.org",
+     "already have"
+    ],
+    [
+     "SPCA of Texas",
+     "https://spca.org/resources/pet-needs/support-to-keep-your-pet/",
      "already have"
     ]
    ]
