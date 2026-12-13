@@ -2085,6 +2085,147 @@
     "https://www.veg.com/locations/virginia/chantilly"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Lynchburg Humane Society Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lynchburg",
+   "street": "1211 Old Graves Mill Road",
+   "phone": "434-448-0088",
+   "website": "https://lynchburghumane.org/pet-owner-support/community-pet-pantry/",
+   "service_area": "Lynchburg and surrounding communities; the page states no residency rule",
+   "run_by": "nonprofit humane society (Lynchburg Humane Society)",
+   "about": "The Lynchburg Humane Society keeps a free dog and cat food pantry at its Center for Pets. Pet owners who need help feeding their animals can stop by once every 30 days to pick up food or litter to last the month. The pantry is stocked with donated pet food that the shelter's own animals cannot eat because it keeps them on a consistent diet. The society also sends pet food to seniors through a Meals on Wheels program that delivers pet food to people who cannot travel to the Center.",
+   "services": [
+    "free dog and cat food",
+    "free cat litter",
+    "pet food delivered to seniors through a Meals on Wheels partnership"
+   ],
+   "eligibility": "The page states no income test or residency rule; owners can come by every 30 days.",
+   "prices": [],
+   "booking": "Visit the Center for Pets about once every 30 days; the Community Resource Office (434-448-0088 ext. 100, by appointment) handles extra assistance questions.",
+   "hours": "Adoption Center hours Mon-Fri 12pm-7pm, Sat-Sun 11am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lynchburghumane.org/pet-owner-support/community-pet-pantry/",
+    "https://www.lynchburghumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Lynchburg Humane Society Low-Cost End-of-Life Services",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "city": "Lynchburg",
+   "street": "1211 Old Graves Mill Road",
+   "phone": "434-448-0088 ext. 100",
+   "website": "https://lynchburghumane.org/pet-owner-support/pet-end-of-life-services/",
+   "service_area": "Open to the public",
+   "run_by": "nonprofit humane society (Lynchburg Humane Society)",
+   "about": "The Lynchburg Humane Society says it has long offered professional, low-cost end-of-life services to the public, priced well below typical rates. An on-site crematory is used for private, representative and general cremation, and euthanasia is available by appointment only because there is no walk-in service. Cremation clients are accepted weekdays 12:00 pm to 7:00 pm and weekends 11:00 am to 4:30 pm. Prices differ for dogs and cats versus small pets and birds.",
+   "services": [
+    "euthanasia for dogs, cats and small pets",
+    "private cremation with ashes returned in a tin",
+    "representative cremation with a portion of ashes returned",
+    "general cremation with no ashes returned"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "euthanasia, dog or cat",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, small pet",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, dog or cat",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, small pet or bird",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "representative cremation, dog or cat",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "representative cremation, small pet or bird",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general cremation, dogs, cats and small pets",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Euthanasia by appointment only, no walk-ins: email or call 434-329-7944. Cremation questions: 434-448-0088 ext. 100.",
+   "hours": "Cremation clients: Mon-Fri 12pm-7pm, Sat-Sun 11am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats, small pets and birds",
+   "src": [
+    "https://lynchburghumane.org/pet-owner-support/pet-end-of-life-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Loudoun Community Cat Coalition",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Leesburg",
+   "phone": "703-687-6009",
+   "website": "https://loudouncommunitycats.squarespace.com",
+   "service_area": "Loudoun County, Virginia (including South Riding, Ashburn and Leesburg)",
+   "run_by": "volunteer-run nonprofit",
+   "about": "The Loudoun Community Cat Coalition is a Leesburg-based nonprofit working to make trap-neuter-return affordable and accessible for outdoor community cats in Loudoun County. Every cat in its programs gets spay or neuter surgery, rabies and distemper vaccines, parasite treatment, an ear tip, a microchip, needed antibiotics and an exam. It hosts mass Fix Me spay/neuter clinics a few times a year, books Fix Me Now appointments at partner veterinary hospitals in between, lends traps for a refundable deposit and sends volunteer trappers. Grants and donations subsidize the cost, and caretakers are asked to give what they can.",
+   "services": [
+    "community cat spay/neuter, vaccines, ear tip and microchip package",
+    "mass Fix Me TNR clinics",
+    "Fix Me Now appointments at partner veterinary hospitals",
+    "trap loans and volunteer trappers",
+    "trapping workshops and training"
+   ],
+   "eligibility": "For outdoor community cats in Loudoun County; request help through the TNR assistance form. In an emergency or suspected abuse, call Loudoun County Animal Services.",
+   "prices": [
+    {
+     "item": "trap loan refundable deposit",
+     "price": "$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the Request TNR Assistance form; a volunteer lead calls within 24 hours to assess the situation, decide between a mass Fix Me clinic and a Fix Me Now vet appointment, and set fees. Subsidized fees are donation-based when funds are available.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grants and donations subsidize the care package; caretakers are asked to give what they can",
+   "species": "community (outdoor) cats",
+   "src": [
+    "https://loudouncommunitycats.squarespace.com/programs-services",
+    "https://loudouncommunitycats.squarespace.com/fix-me-now-tnr",
+    "https://loudouncommunitycats.squarespace.com/caretaker-assistance",
+    "https://loudouncommunitycats.squarespace.com/request-tnr-assistance"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2505,6 +2646,82 @@
      "Anicira Pet Food Pantry",
      "https://anicira.org/pet-food-pantry/",
      "already have"
+    ]
+   ]
+  },
+  "Lynchburg": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lynchburg Humane Society Spay/Neuter Clinic",
+     "https://lynchburghumane.org/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Lynchburg Humane Society Community Pet Pantry",
+     "https://lynchburghumane.org/pet-owner-support/community-pet-pantry/",
+     "recorded"
+    ],
+    [
+     "Lynchburg Humane Society End-of-Life Services",
+     "https://lynchburghumane.org/pet-owner-support/pet-end-of-life-services/",
+     "recorded"
+    ],
+    [
+     "Lynchburg Humane Society Regional Veterinary Clinic Campaign",
+     "https://lynchburghumane.org/about/our-regional-veterinary-clinic-campaign/",
+     "no prices or services published"
+    ],
+    [
+     "Anicira Pet Food Pantry",
+     "https://anicira.org/pet-food-pantry/",
+     "already have"
+    ]
+   ]
+  },
+  "South Riding": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Loudoun Community Cat Coalition",
+     "https://loudouncommunitycats.squarespace.com/programs-services",
+     "recorded"
+    ],
+    [
+     "Loudoun County Animal Services Low-Cost Clinics",
+     "https://www.loudoun.gov/animalresources",
+     "already have"
+    ],
+    [
+     "Loudoun Pet Pantry",
+     "https://www.loudoun.gov/petpantry",
+     "already have"
+    ],
+    [
+     "Humane Society of Loudoun County Financial Assistance Program",
+     "https://humaneloudoun.org/?p=1472",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Arlington",
+     "https://www.awla.org/?p=1617",
+     "already have"
+    ],
+    [
+     "Washington Animal Rescue League",
+     "https://www.warl.org/",
+     "no prices or services published"
+    ],
+    [
+     "Dulles South Veterinary Center",
+     "https://www.thrivepetcare.com/locations/virginia/south-riding/dulles-south-veterinary-center",
+     "page would not load"
     ]
    ]
   }
