@@ -1609,6 +1609,387 @@
     "https://www.spcaluzernecounty.org/about-us/hours-location-directions.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Erie Humane Society Pet Wellness Clinic",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Erie",
+   "street": "2433 Zimmerly Road",
+   "zip": "16506",
+   "phone": "(814) 315-9854",
+   "website": "https://eriehumanesociety.org/clinic/",
+   "service_area": "Erie, PA and surrounding communities; for owned pets",
+   "run_by": "nonprofit humane society (Erie Humane Society)",
+   "about": "The Erie Humane Society opened this affordable pet wellness clinic in January 2017 next door to its shelter. It serves owned pets with set-price spay and neuter surgery, vaccinations, parasite screening and prevention, microchips, nail trims, grooming and private or general cremation. Prices are published online by weight and species. Surgery has limits on dog age, weight and certain flat-faced breeds.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccinations",
+    "microchips",
+    "fecal and heartworm testing",
+    "flea, tick and heartworm preventives",
+    "nail trims",
+    "grooming by appointment",
+    "private and general pet cremation"
+   ],
+   "eligibility": "For owned pets. Spay not offered for female dogs over 5 years or over 50 lbs; neuter not offered for dogs over 100 lbs; spay/neuter not offered for brachycephalic dog breeds such as Pug, Boxer, Bulldog, French Bulldog, Shih Tzu. 3-year rabies requires proof of previous rabies vaccine.",
+   "prices": [
+    {
+     "item": "dog spay 0-25 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 26-50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-25 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 26-50 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-75 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 76-100 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for heat, pregnancy, cryptorchid or umbilical hernia",
+     "price": "+ $25 - $50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1 year plus doctor's fee (dog or cat)",
+     "price": "$25 + $15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 3 year plus doctor's fee (dog or cat)",
+     "price": "$35 + $15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP/Leptospirosis",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog or cat)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general cremation, 0-25 lbs",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 0-25 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the clinic at (814) 315-9854 to schedule an appointment.",
+   "hours": "Mon-Fri 7AM-3PM; closed Sat and Sun; grooming by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://eriehumanesociety.org/clinic/overview.html",
+    "https://eriehumanesociety.org/clinic/clinic-services/vaccinations.html",
+    "https://eriehumanesociety.org/clinic/clinic-services/spayneuter-services.html",
+    "https://eriehumanesociety.org/clinic/clinic-services/other-services.html",
+    "https://eriehumanesociety.org/clinic/pet-loss-services/cremation-services.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Centre County PAWS Spay and Neuter Assistance (Vouchers and Cat Clinics)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "State College",
+   "street": "1401 Trout Road",
+   "zip": "16801",
+   "phone": "(814) 237-8722",
+   "website": "https://centrecountypaws.org/help/spay-neuter-assistance",
+   "service_area": "Centre County, PA (vouchers); cat clinics open to all Pennsylvania residents",
+   "run_by": "nonprofit animal shelter (Centre County PAWS)",
+   "about": "Centre County PAWS runs a Spay and Neuter Assistance Program that gives Centre County residents no-cost vouchers for dogs, non-feral cats and feral cats. A voucher takes a set amount off the cost of surgery at participating vets, including Allegheny Spay/Neuter Clinic in State College and Woodland, and Oak Hollow Animal Hospital. PAWS also holds periodic low-cost spay/neuter clinics for cats.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "feral cat spay/neuter vouchers",
+    "periodic low-cost cat spay/neuter clinics"
+   ],
+   "eligibility": "Vouchers: Centre County residents; up to 6 vouchers per household per calendar year for non-feral cats and dogs, no limit for feral cats living in Centre County. Applicants for owned pets must already have a surgery date booked with a participating vet. Vouchers are valid for 90 days, and holders pay any cost above the voucher value. Cat clinics: open to all Pennsylvania residents, registration limited.",
+   "prices": [],
+   "booking": "Apply online (cat, dog or feral cat form) within 90 days of the appointment, or ask for a paper form; call (814) 237-8722 ext. 4 or email the spay/neuter contact on the site. Cat clinic registration opens 1 week before each clinic date (2026 clinics: Feb 18 and Apr 22).",
+   "hours": "Tue-Fri 12pm-6pm; Sat-Sun 11am-4pm; Mon by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://centrecountypaws.org/help/spay-neuter-assistance",
+    "https://centrecountypaws.org/help/spay-neuter-assistance/vouchers",
+    "https://centrecountypaws.org/help/spay-neuter-assistance/spay-neuter-clinics",
+    "https://centrecountypaws.org/about/hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Virginia Walker Pet Pantry (Centre County PAWS)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "State College",
+   "street": "1401 Trout Road",
+   "zip": "16801",
+   "phone": "(814) 237-8722",
+   "website": "https://centrecountypaws.org/help/pet-food-assistance",
+   "service_area": "Centre County, PA",
+   "run_by": "nonprofit animal shelter (Centre County PAWS)",
+   "about": "Centre County PAWS keeps a public pet pantry that gives out dry cat and dog food to people who need it, during the shelter's regular open hours. Extra supplies such as non-clumping litter, treats, crates, collars and coats are often available on request. PAWS also works with State College Meals on Wheels to deliver pet food to enrolled clients and points to Pet Pantry of Centre County in Bellefonte, which offers wet or dry food to Centre County residents as donated.",
+   "services": [
+    "dry cat and dog food",
+    "pet supplies on request",
+    "delivery to Meals on Wheels clients"
+   ],
+   "eligibility": "Open to people who need help; Meals on Wheels delivery only for enrolled clients.",
+   "prices": [],
+   "booking": "Visit during open hours or call (814) 237-8722.",
+   "hours": "Tue-Fri 12pm-6pm; Sat-Sun 11am-4pm; Mon by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://centrecountypaws.org/help/pet-food-assistance",
+    "https://centrecountypaws.org/about/hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Central Pennsylvania Veterinary Emergency Treatment Services (CPVETS)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "State College",
+   "street": "100 Oakwood Ave., Suite 700",
+   "zip": "16803",
+   "phone": "814-237-4670",
+   "website": "https://www.cpvets.net/",
+   "service_area": "State College and central Pennsylvania",
+   "run_by": "private emergency and critical care hospital",
+   "about": "CPVETS is an emergency and critical care animal hospital in State College that says it is open 24 hours, Monday through Sunday, including holidays, with a doctor and medical support staff on the premises at all times. Payment is expected when services are given. It accepts cash and major credit cards and offers CareCredit financing with 6 monthly installments. It moved to a larger building at 100 Oakwood Avenue, behind Texas Roadhouse, and accepts referrals from primary care vets, sending records back after discharge.",
+   "services": [
+    "emergency care",
+    "critical care and ICU",
+    "diagnostic imaging",
+    "in-house laboratory",
+    "soft tissue surgery",
+    "pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 814-237-4670 or toll-free 866-694-7844.",
+   "hours": "Open 24 hours, Mon-Sun, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "Payment due at time of service; cash, Visa, Mastercard, American Express, Discover; CareCredit offered (6 monthly installments).",
+   "species": "",
+   "src": [
+    "https://www.cpvets.net/",
+    "https://www.cpvets.net/contact-us.html",
+    "https://www.cpvets.net/payment-options.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Centre County PAWS Low-Cost Vaccine and Microchip Clinics",
+   "kinds": [
+    "microchip",
+    "vaccines"
+   ],
+   "city": "State College",
+   "street": "1401 Trout Road",
+   "zip": "16801",
+   "phone": "(814) 237-8722",
+   "website": "https://centrecountypaws.org/help/vaccine-clinics",
+   "service_area": "Centre County, PA and nearby",
+   "run_by": "nonprofit animal shelter (Centre County PAWS)",
+   "about": "Centre County PAWS holds walk-in, first-come low-cost vaccine and microchip clinics several times a year. Prices are flat and published. Clinics may be cancelled for bad weather. For a three-year rabies shot, owners must bring proof of the last rabies vaccination. The clinics are held at the PAWS Adoption and Education Center on Trout Road in State College, and the shelter is a 501(c)(3) nonprofit that also offers spay/neuter help and a pet pantry.",
+   "services": [
+    "rabies vaccine",
+    "distemper vaccines for cats and dogs",
+    "leptospirosis vaccine",
+    "Bordetella vaccine",
+    "microchips"
+   ],
+   "eligibility": "Walk-in, first-come, first-served. Proof of last rabies vaccination needed for a 3-year rabies vaccine.",
+   "prices": [
+    {
+     "item": "cat or dog rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper (FVRCP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper + lepto (DHLPP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog lepto only",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella (kennel cough)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in. 2026 dates listed: Oct 18 11am-2pm, Nov 19 3-5pm, Dec 17 3-5pm.",
+   "hours": "Clinic dates only; shelter Tue-Fri 12pm-6pm, Sat-Sun 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://centrecountypaws.org/help/vaccine-clinics",
+    "https://centrecountypaws.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "ANNA Shelter Pet Food Pantry (ANNA CARES)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Erie",
+   "street": "1555 East 10th Street",
+   "zip": "16511",
+   "phone": "814-451-0230",
+   "website": "https://www.theannashelter.com/anna-cares-program",
+   "service_area": "Erie, PA community",
+   "run_by": "private nonprofit no-kill shelter (The ANNA Shelter)",
+   "about": "The ANNA Shelter runs a pet food bank as part of its ANNA CARES outreach, for pet owners who need help feeding their animals when times are hard. It works with the Erie Animal Network. Supply depends on donations, so the amount of food available at any time is limited. The shelter is a private nonprofit no-kill shelter on East 10th Street in Erie. Its outreach program, ANNA CARES, also covers school visits, nursing home visits and a Pets for Vets program for veterans.",
+   "services": [
+    "pet food bank",
+    "community outreach through ANNA CARES"
+   ],
+   "eligibility": "Not stated beyond being a pet owner who needs help; food is limited to what is available.",
+   "prices": [],
+   "booking": "Contact the shelter at 814-451-0230; shelter public hours Mon and Wed 12-7, Tue, Thu and Fri 12-5, Sat 12-4.",
+   "hours": "Mon & Wed 12-7; Tue, Thu & Fri 12-5; Sat 12-4",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.theannashelter.com/anna-cares-program",
+    "https://www.theannashelter.com/contact-us",
+    "https://www.theannashelter.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Dr. John Thomas Veterinary Emergency Treatment (VET) Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "State College",
+   "street": "1401 Trout Road",
+   "zip": "16801",
+   "phone": "(814) 237-8722",
+   "website": "https://centrecountypaws.org/resources/medical-aid/dr-thomas-vet-fund",
+   "service_area": "Centre County and surrounding Pennsylvania counties",
+   "run_by": "nonprofit animal shelter (Centre County PAWS)",
+   "about": "A community fund run by Centre County PAWS that gives a limited number of monthly grants toward non-routine or emergency vet care for dogs and cats whose owners have exhausted other options. Centre County residents and referrals from Allegheny Spay/Neuter Clinic get priority. Routine care, cosmetic procedures and animals owned by breeders do not qualify. The fund also supports local rescue groups working mainly in Centre County, which can apply for up to $1,000 per quarter for an animal with extraordinary medical needs. Applicants are asked to share a written vet estimate.",
+   "services": [
+    "grants toward emergency and non-routine vet care for dogs and cats",
+    "grants for local rescue groups caring for animals with extraordinary medical needs"
+   ],
+   "eligibility": "Full-time residents or students of Centre County or a surrounding county (Centre County and Allegheny Spay/Neuter referrals prioritized); legal owner; animal must be spayed or neutered; prognosis fair or better with 50% or better survival beyond 6 months; owner must have applied for CareCredit and been declined or approved for under $1,000; about one request per household per year; owner pays 25% of the estimate.",
+   "prices": [],
+   "booking": "Get a vet diagnosis and estimate from a Centre County vet, apply for CareCredit, then submit the online application; PAWS contacts the vet and answers within 48 hours. Not for true emergencies.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://centrecountypaws.org/resources/medical-aid/dr-thomas-vet-fund",
+    "https://centrecountypaws.org/resources/medical-aid"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
