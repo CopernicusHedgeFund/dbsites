@@ -1512,31 +1512,31 @@
    "street": "115 Shelter Way",
    "zip": "27577",
    "phone": "919-934-8474",
-   "website": "https://www.johnstonnc.gov/animalsvcs/",
-   "service_area": "Johnston County including Clayton",
+   "website": "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=clinics",
+   "service_area": "Johnston County, including Benson",
    "run_by": "county animal services department",
    "about": "Johnston County Animal Services runs the county shelter and animal control from Smithfield and holds a low-cost rabies vaccination clinic at the shelter. The 2026 clinic took place on April 18, 2026, with pre-registration closing the day before. Each rabies shot costs a flat fee and payment is cash only. Dogs and cats three months and older can take part. Owners who missed the clinic are told to contact the shelter directly to arrange vaccination. State law requires rabies vaccination of every dog and cat over four months old.",
    "services": [
-    "low-cost rabies vaccination clinic for dogs and cats",
-    "shelter and animal control for the county",
-    "adoptions with spay/neuter deposit"
+    "annual rabies vaccination clinic",
+    "year-round rabies vaccination by appointment at the shelter"
    ],
-   "eligibility": "Dogs and cats three months of age and older; owners register online before the clinic.",
+   "eligibility": "Dogs and cats three months and older.",
    "prices": [
     {
-     "item": "rabies shot (each)",
-     "price": "$5.00",
+     "item": "rabies shot at the April 18, 2026 clinic (cash only)",
+     "price": "$5",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Register online for the annual clinic before the deadline posted on the clinic page; otherwise call the shelter to arrange vaccination.",
-   "hours": "Shelter open Mon-Fri 8:00 am-5:00 pm, closed 12:00-1:00 pm daily",
+   "booking": "Register online before the annual clinic; otherwise call the shelter to schedule an appointment.",
+   "hours": "Shelter Mon-Fri 8:00am-5:00pm, closed noon-1pm",
    "open_24h_confirmed": false,
-   "payment": "Cash only for clinic rabies shots.",
+   "payment": "Cash only at the annual clinic",
    "species": "dogs and cats",
    "src": [
     "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=clinics",
-    "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=hal"
+    "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=hal",
+    "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=rabies26"
    ],
    "checked": "December 2026"
   },
@@ -2596,6 +2596,225 @@
     "https://wake.gov/news/wake-county-community-pet-days-continue-provide-low-cost-care-struggling-families"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Burlington Animal Services BAS Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Burlington",
+   "street": "221 Stone Quarry Rd",
+   "zip": "27217",
+   "phone": "(336) 578-0343",
+   "website": "https://www.burlingtonnc.gov/basclinic",
+   "service_area": "Open to all pet owners regardless of county; BASFIX assistance limited to Alamance County residents",
+   "run_by": "city animal services department (City of Burlington)",
+   "about": "The BAS Clinic is the veterinary arm of Burlington Animal Services, inside the Burlington Pet Adoption and Resource Center. It books spay and neuter surgery for dogs and cats, and offers basic wellness services such as vaccines and preventives when they are added to a surgery appointment. Anyone can use it, whatever county they live in. Eligible Alamance County households can pair surgery with the BASFIX assistance program for a small co-pay. The city also publishes a separate 2026 fee flyer for the clinic.",
+   "services": [
+    "dog and cat spay and neuter by appointment",
+    "vaccines and preventives with a spay/neuter appointment",
+    "Big Dog FIX program",
+    "BASFIX assistance co-pay surgeries"
+   ],
+   "eligibility": "Open to all regardless of county. For the BASFIX co-pay: residents of Alamance County and the non-Alamance parts of Burlington, Gibsonville or Mebane whose income qualifies.",
+   "prices": [
+    {
+     "item": "spay or neuter for a cat or any size dog through BASFIX (co-pay, as little as)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointment scheduling through the city's clinic booking page; wellness-only visits go to The Spay & Neuter Clinic of Alamance County.",
+   "hours": "Facility hours from Nov 1, 2026: Mon, Wed, Fri 8am-noon and 2pm-5pm; Tue and Thu 8am-noon and 2pm-6pm; Sat 10am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.burlingtonnc.gov/basclinic",
+    "https://www.burlingtonnc.gov/1539/More",
+    "https://www.burlingtonnc.gov/2510/Low-Cost-Spay-Neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "The Spay & Neuter Clinic of Alamance County",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Burlington",
+   "street": "1919 S. Church St",
+   "zip": "27215",
+   "phone": "",
+   "website": "https://burlingtonnc.gov/2940/The-Spay-Neuter-Clinic-of-Alamance-Count/sncac",
+   "service_area": "Open to all pet owners regardless of county",
+   "run_by": "City of Burlington Animal Services",
+   "about": "A city-managed low-cost clinic in Burlington that currently books pet wellness visits such as exams, vaccines and preventive care. Surgery for spay and neuter is booked through the BAS Clinic instead. The city says more than 2,500 pets a year get low-cost sterilization and wellness care through this clinic. It is open to people from any county.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "preventive care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Online appointment scheduling through the City of Burlington; spay/neuter appointments go to the BAS Clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://burlingtonnc.gov/2940/The-Spay-Neuter-Clinic-of-Alamance-Count/sncac",
+    "https://www.burlingtonnc.gov/1539/More"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Burlington Animal Services Pet Help Resource Clinics",
+   "kinds": [
+    "vaccines",
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Burlington",
+   "street": "221 Stone Quarry Rd",
+   "zip": "27217",
+   "phone": "(336) 578-0343",
+   "website": "https://www.burlingtonnc.gov/2890/Pet-Help-Resource-Clinics",
+   "service_area": "Alamance County, at rotating community sites",
+   "run_by": "city animal services department",
+   "about": "Burlington Animal Services holds community pet help clinics several times a year at different places around Alamance County. A licensed veterinarian, vet tech or certified rabies vaccinator is on site. Visitors can get a rabies shot, free pet food while supplies last, and information on low-cost or free spay/neuter. No appointment is needed. The 2026 list had seven Friday events from March to November; no 2027 dates were posted yet.",
+   "services": [
+    "rabies vaccination",
+    "free pet food while supplies last",
+    "spay/neuter resource information"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (free when a sponsorship or grant is available)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up, no appointment. Dogs on leashes, cats in carriers.",
+   "hours": "3pm-5pm on event days (2026 events: Mar 6, Apr 10, May 1, Jun 5, Sep 4, Oct 2, Nov 6)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.burlingtonnc.gov/2890/Pet-Help-Resource-Clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Humane Society of Alamance County No More Empty Bowls and Emily's Fund",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Burlington",
+   "street": "2213 Edgewood Ave",
+   "zip": "27215",
+   "phone": "336-438-2023",
+   "website": "https://www.hsaconline.org/community-programs.html",
+   "service_area": "Alamance County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Alamance County, founded in 1971, runs a pet food pantry called No More Empty Bowls and a medical assistance fund called Emily's Fund. The pantry gives low-income families a small supplement of food for up to two pets per household, handed out on the first Friday of each month. Emily's Fund works with partner vet clinics to help pay for care after minor accidents or sudden illness, as far as funds allow. The society is supported by donations and grants, not government money.",
+   "services": [
+    "pet food pantry (up to two pets per household)",
+    "help with vet care for accidents or sudden illness",
+    "spay/neuter referral list",
+    "community cat TNR"
+   ],
+   "eligibility": "Pantry: apply at the office with verified household income proof or enrollment in a NC state aid program such as EBT, Social Security or Disability Income; all pets in the household must be spayed or neutered and have a current rabies vaccination. Emily's Fund: pets must be spayed/neutered and current on vaccines.",
+   "prices": [],
+   "booking": "Pantry: apply at the office; food distribution is the first Friday of each month. Emily's Fund: contact the office.",
+   "hours": "Office open Tuesday and Thursday 11am-3:30pm or by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsaconline.org/community-programs.html",
+    "https://www.hsaconline.org/",
+    "https://www.hsaconline.org/spay--neuter.html",
+    "https://www.hsaconline.org/financial-aid.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "BASFIX Spay/Neuter Assistance (Burlington Animal Services)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Burlington",
+   "street": "221 Stone Quarry Rd",
+   "zip": "27217",
+   "phone": "(336) 578-1386",
+   "website": "https://burlingtonnc.gov/2850/BASFIX-SpayNeuter-Assistance",
+   "service_area": "Alamance County: Burlington, Elon, Gibsonville, Graham, Green Level, Haw River, Mebane, Ossipee, Swepsonville, Alamance Village and unincorporated areas",
+   "run_by": "city animal services, funded by private donors and the State of North Carolina Spay/Neuter Fund",
+   "about": "BASFIX is an income-based voucher program that pays most of the cost of spaying or neutering a pet cat or dog owned by an Alamance County household. After eligibility is verified, the household gets a voucher valid for 30 days at a participating veterinarian and pays a co-pay at the appointment. As of December 2026 all 2026 vouchers are claimed and requests are closed; the page says second-quarter 2027 appointments open after March 1.",
+   "services": [
+    "spay/neuter vouchers for owned dogs and cats",
+    "eligibility verification and voucher issue by city staff",
+    "referral to participating veterinarians"
+   ],
+   "eligibility": "Must live in the service area and own the pet. Household must take part in Adult Medicaid, Child Medicaid (Health Choice) or Food Stamps, or have combined gross household income at or below 100% of the Federal Poverty Guidelines. College students supported by parents qualify only if the parents do. Community and stray cats go through the Mighty Mousers program instead.",
+   "prices": [
+    {
+     "item": "co-pay per spay or neuter",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the BASFIX request form, staff verify eligibility, a voucher is issued, then book with a participating vet within 30 days. Request form closed until 2027.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://burlingtonnc.gov/2850/BASFIX-SpayNeuter-Assistance",
+    "https://www.burlingtonnc.gov/2510/Low-Cost-Spay-Neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Burlington Animal Services Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Burlington",
+   "street": "221 Stone Quarry Rd",
+   "zip": "27217",
+   "phone": "(336) 578-0343",
+   "website": "https://www.burlingtonnc.gov/2508/38417/Pet-Food",
+   "service_area": "Alamance County, Burlington, Elon, Gibsonville, Graham, Green Level, Haw River, Mebane, Ossipee, Swepsonville, Alamance Village",
+   "run_by": "city animal services department, with business sponsors",
+   "about": "The City of Burlington's animal services department runs a community pet food pantry that gives emergency pet food to families living in Alamance County and the towns of Burlington, Elon, Gibsonville, Graham, Green Level, Haw River, Mebane, Ossipee, Swepsonville and Alamance Village. Households choose a pick-up time on an online calendar posted on the city page. Each household may book one appointment per month, and food is for up to three pets. Local business sponsors, including Publix and Chewy, help supply the pantry. The pantry sits within the animal services department's resource center in Burlington.",
+   "services": [
+    "emergency pet food pick-up by appointment",
+    "monthly pick-up for up to three pets"
+   ],
+   "eligibility": "Residents of Alamance County and the listed municipalities.",
+   "prices": [],
+   "booking": "Schedule a pick-up time on the online calendar on the city page; one appointment per month for up to three pets.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.burlingtonnc.gov/2508/38417/Pet-Food"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3032,6 +3251,67 @@
      "Wake County Animal Center Community Pet Days",
      "https://wake.gov/news/wake-county-launches-fall-community-pet-days-support-pet-wellness",
      "already have"
+    ]
+   ]
+  },
+  "Burlington": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 6,
+   "outcomes": [
+    [
+     "Burlington Animal Services BAS Clinic",
+     "https://www.burlingtonnc.gov/basclinic",
+     "recorded"
+    ],
+    [
+     "The Spay & Neuter Clinic of Alamance County",
+     "https://burlingtonnc.gov/2940/The-Spay-Neuter-Clinic-of-Alamance-Count/sncac",
+     "recorded"
+    ],
+    [
+     "BASFIX Spay/Neuter Assistance",
+     "https://burlingtonnc.gov/2850/BASFIX-SpayNeuter-Assistance",
+     "recorded"
+    ],
+    [
+     "Burlington Animal Services Pet Help Resource Clinics",
+     "https://www.burlingtonnc.gov/2890/Pet-Help-Resource-Clinics",
+     "recorded"
+    ],
+    [
+     "Burlington Animal Services Community Pet Food Pantry",
+     "https://www.burlingtonnc.gov/2508/38417/Pet-Food",
+     "recorded"
+    ],
+    [
+     "Humane Society of Alamance County",
+     "https://www.hsaconline.org/",
+     "recorded"
+    ]
+   ]
+  },
+  "Benson": {
+   "date": "2026-12-13",
+   "examined": 3,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Johnston County Animal Services",
+     "https://www.johnstonnc.gov/animalsvcs/content.cfm?pageid=clinics",
+     "recorded"
+    ],
+    [
+     "Johnston County Animal Protection League JoCoPETS",
+     "",
+     "already have"
+    ],
+    [
+     "Johnston County Animal Services Rabies Vaccination Clinic",
+     "https://www.johnstonnc.gov/animalsvcs/rbformnew.cfm",
+     "recorded"
     ]
    ]
   }
