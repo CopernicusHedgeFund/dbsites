@@ -1848,6 +1848,168 @@
     "https://www.thatswhatfriendsarefor.org/Contact-Us.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Atlanta Humane Society Marietta Low-Cost Vaccine and Spay/Neuter",
+   "kinds": [
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Marietta",
+   "street": "553 Waterman St SE",
+   "zip": "30060",
+   "phone": "404-875-5331",
+   "website": "https://atlantahumane.org/who-we-are/our-locations/marietta/",
+   "service_area": "Marietta and metro Atlanta; no proof of income asked at vaccine clinics",
+   "run_by": "nonprofit humane society",
+   "about": "The Marietta site of Atlanta Humane Society runs weekly walk-in-friendly vaccine clinics for dogs and cats and offers spay and neuter surgery by appointment. Vaccine clinic prices are the same as at the society's Atlanta and Roswell clinics. Surgery packages are paid in full when booking and include needed vaccines and a microchip. At this location the online spay/neuter booking is listed for cats only.",
+   "services": [
+    "low-cost vaccine clinic for dogs and cats",
+    "rabies vaccine",
+    "DA2PP and FVRCP vaccines",
+    "bordetella and leptospirosis vaccines for dogs",
+    "microchips",
+    "puppy and kitten dewormer",
+    "flea and tick prevention",
+    "spay and neuter by appointment"
+   ],
+   "eligibility": "Everyone is welcome at vaccine clinics; no proof of income is asked. Rabies vaccine for pets over 12 weeks of age; microchips for pets over 2 pounds. Dogs must be leashed and cats in carriers.",
+   "prices": [
+    {
+     "item": "DA2PP (dogs) or FVRCP (cats) vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dogs)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Leptospirosis vaccine (dogs)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Intestinal dewormer, puppies or kittens",
+     "price": "$5 per dose",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "One month flea and tick prevention",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat spay or neuter (includes vaccinations and microchip)",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay or neuter, 5 to 40 lbs (Atlanta and Marietta price list)",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay or neuter, 41 to 80 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay or neuter, 81 lbs or more",
+     "price": "$300",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines: online booking opens two weeks ahead, walk-ins welcome but may wait. Spay/neuter: appointment request online, full payment at booking, approval email follows.",
+   "hours": "Location open Tue-Sun 12 p.m.-6 p.m., closed Mondays. Vaccine clinics Mondays and Wednesdays 12 p.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Full payment due at booking for spay/neuter.",
+   "species": "dogs and cats",
+   "src": [
+    "https://atlantahumane.org/who-we-are/our-locations/marietta/",
+    "https://www.atlantahumane.org/resources/low-cost-vaccine-clinics-in-atlanta/",
+    "https://atlantahumane.org/resources/low-cost-spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Healthy Canines Inc. Vet Bill Grants and Pet Food Bank",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Atlanta",
+   "street": "2870 Peachtree Road, Suite 295",
+   "zip": "30305",
+   "phone": "(404) 836-6393",
+   "website": "https://www.healthycanines.org/",
+   "service_area": "Georgia residents statewide",
+   "run_by": "all-volunteer nonprofit (501(c)(3))",
+   "about": "Healthy Canines is a small all-volunteer charity based in Atlanta that helps Georgia dog owners with qualifying income pay for veterinary treatment of an illness, injury, medication or medical equipment. Grants run from $100 to $500 and are sent as a check straight to the veterinary practice after an online application with documents. The charity also gives away dog food once a month, on the third Saturday, to Georgia residents who are 18 or older. At the time of reading, its site said the grant fund had temporarily run out of money and asked people not to apply.",
+   "services": [
+    "grants for dog illness, injury, medication and medical equipment",
+    "free dog food distribution"
+   ],
+   "eligibility": "Grants: Georgia residents with income that qualifies, dogs only, pet owner must contribute toward the bill, no emergencies, no newly acquired pets, no bills over $1,200, no routine or preventive care, diagnostics or euthanasia. Food: must be 18+, Georgia resident with government photo ID, no proof of income required, one bag per household.",
+   "prices": [],
+   "booking": "Grants: online application with required documents; approved grants are paid by check to the vet. Food: distributions on the third Saturday of each month, location posted on its social media and email list, first come first served.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grants of $100 to $500 paid directly to the veterinary practice; not currently awarding as of December 2026.",
+   "species": "dogs",
+   "src": [
+    "https://www.healthycanines.org/",
+    "https://www.healthycanines.org/apply",
+    "https://www.healthycanines.org/faq",
+    "https://www.healthycanines.org/pet-food-bank",
+    "https://www.healthycanines.org/approval-process"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Kudzu Cat Alliance",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Smyrna",
+   "service_area": "Cobb County, mainly Smyrna, Austell, Mableton, Marietta and Powder Springs",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Kudzu Cat Alliance is a volunteer nonprofit founded in October 2019 that works to reduce the number of free-roaming community cats in Cobb County by trapping them, taking them for spay or neuter surgery and vaccination, and returning them to their colony. The service is free to the caretaker, although donations are welcome. The group also arranges care for sick or injured community cats, helps caretakers in need with food, loans traps and offers TNR training. A waiting list exists, and cases with danger to the cats or medical problems are handled first.",
+   "services": [
+    "free trap-neuter-return for community cats",
+    "trap loans",
+    "TNR training",
+    "food support for caretakers"
+   ],
+   "eligibility": "Community (free-roaming, unowned) cats in Cobb County; requests from outside the area are referred to other volunteers when possible.",
+   "prices": [],
+   "booking": "Submit the online TNR request form; a volunteer follows up; waiting list applies.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Services are free; donations welcome.",
+   "species": "community cats",
+   "src": [
+    "https://www.kudzucatalliance.org/",
+    "https://www.kudzucatalliance.org/tnr-request/",
+    "https://www.kudzucatalliance.org/about-us/"
+   ],
+   "checked": "December 2026",
+   "website": "https://www.kudzucatalliance.org/"
   }
  ],
  "cities2": {
