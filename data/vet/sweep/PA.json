@@ -2525,6 +2525,366 @@
     "https://www.animalprotectors.net/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Providence Animal Center Wellness Clinic and Spay/Neuter Surgery",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Media",
+   "street": "555 Sandy Bank Road",
+   "zip": "19063",
+   "phone": "610-566-1370",
+   "website": "https://providenceac.org/",
+   "service_area": "Delaware County and surrounding area; open to all dog and cat owners",
+   "run_by": "nonprofit animal shelter",
+   "about": "Providence Animal Center, a nonprofit shelter in Media, runs a low-cost wellness clinic and a day-surgery spay/neuter service for dogs and cats. The clinic needs an appointment and charges a required exam fee, then lists vaccines, tests and a microchip separately. Its preventative packages bundle an exam with vaccines and bloodwork. Surgery is dropped off in the morning and picked up the same afternoon. Military veterans living in Delaware County can get sponsored free services for one pet. Payment plans are offered through Scratch Pay.",
+   "services": [
+    "wellness exams",
+    "vaccines for dogs and cats",
+    "preventative packages by age",
+    "heartworm, Lyme, FIV/FeLV and 4Dx testing",
+    "microchip with lifetime registration",
+    "spay and neuter surgery",
+    "dewormer",
+    "pet pharmacy"
+   ],
+   "eligibility": "Open to all dog and cat owners. Free services under the Pets for Veterans program are for military veterans residing in Delaware County, one pet per participant, with a Military Veteran ID. Surgery: pets must be at least 4 months old with proof of rabies vaccination; the clinic cannot treat emergencies.",
+   "prices": [
+    {
+     "item": "wellness exam (required)",
+     "price": "$55-$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1-year or 3-year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year Purevax rabies vaccine for cats",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4Dx test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alley cat spay or neuter special",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter under 40 lbs",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 40-69 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 70-89 lbs",
+     "price": "$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter over 90 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic breed surcharge",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness clinic: appointment only, book online or text 610-566-1370. Surgery: appointment required; drop-off sign-in 9:00-9:30 AM, pickup 4-5 PM same day.",
+   "hours": "Wellness Clinic: Mon, Wed, Thu, Fri 10:00 AM-5:30 PM; Tue 10:00 AM-2:00 PM; Sat-Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Cash, money order, credit or debit card; payment plans through Scratch Pay; no personal checks or CareCredit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://providenceac.org/vet-services/",
+    "https://providenceac.org/vet-services/clinic/",
+    "https://providenceac.org/vet-services/surgery/",
+    "https://providenceac.org/vet-services/vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Providence Animal Center Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Media",
+   "street": "555 Sandy Bank Road",
+   "zip": "19063",
+   "phone": "610-566-1370",
+   "website": "https://providenceac.org/vet-services/vaccine-clinics/",
+   "service_area": "Delaware County; onsite Tuesdays plus monthly weekend community clinics",
+   "run_by": "nonprofit animal shelter",
+   "about": "Providence Animal Center holds low-cost vaccine and microchip clinics every Tuesday from 4 to 5 PM at its Media center and on weekends once a month in the community. No vet exam fee is charged, but pre-registration is required. Clinic-day arrivals are first come within the posted hours. Pets with a history of vaccine reactions or aggression and cats not in carriers cannot be seen.",
+   "services": [
+    "bordetella (dogs)",
+    "distemper (dogs and cats)",
+    "feline leukemia",
+    "leptospirosis",
+    "Lyme",
+    "1-year rabies",
+    "dewormer",
+    "microchip with lifetime registration"
+   ],
+   "eligibility": "Pre-registration required; no vet fee. Pets with vaccine-reaction history or aggression toward people or pets are not accepted; cats must be in carriers.",
+   "prices": [
+    {
+     "item": "vaccines, each",
+     "price": "$10-$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$38",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a date through the online scheduler on the Vaccine Clinics page (onsite every Tuesday or offsite per the calendar).",
+   "hours": "Onsite clinic Tuesdays 4:00-5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://providenceac.org/vet-services/vaccine-clinics/",
+    "https://providenceac.org/vet-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Fido Fixers Mobile Spay/Neuter Van (Providence Animal Center)",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Media",
+   "street": "",
+   "zip": "19063",
+   "phone": "610-566-1370",
+   "website": "https://providenceac.org/vet-services/surgery/fidofixers/",
+   "service_area": "Weekly stops at changing locations in Delaware County, Philadelphia region",
+   "run_by": "nonprofit animal shelter",
+   "about": "Providence Animal Center owns the Fido Fixers program and runs a 26-foot medically equipped van in the Philadelphia region. Its page says the van offers low- or no-cost spay/neuter and vaccines for community members in need and visits different Delaware County locations every week. Scheduling is online. Free vaccine clinics with core vaccines, flea/tick preventative and dewormer run on various Wednesdays each month.",
+   "services": [
+    "low- or no-cost spay and neuter on a mobile van",
+    "free vaccine clinic: rabies and distemper, flea/tick preventative and dewormer"
+   ],
+   "eligibility": "For community members in need; no income limit is stated on the page.",
+   "prices": [],
+   "booking": "Schedule through the online links on the Fido Fixers page; locations change weekly.",
+   "hours": "Free vaccine clinics on various Wednesdays; van locations change weekly",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://providenceac.org/vet-services/surgery/fidofixers/",
+    "https://providenceac.org/vet-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Animal House Project Chester County Pet Food Pantry",
+   "kinds": [
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Pottstown",
+   "street": "72 Robinson Street",
+   "zip": "19464",
+   "phone": "(484) 558-0467",
+   "website": "https://animalhouseproject.org/companion-pet-food-pantry/",
+   "service_area": "Chester County pet food pantry; Pennsylvania residents",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Animal House Project, which does business as the Chester County Pet Food Pantry, gives donated pet food and supplies to households in financial hardship so pets stay out of shelters. Each application is reviewed. The pantry covers dogs, cats, horses, rabbits, ferrets, guinea pigs, birds and reptiles. When available it also offers pet care products, a low-cost vaccination clinic and access to low-cost spay/neuter through grants. Pantry dates and places are sent to its mailing list.",
+   "services": [
+    "supplemental pet food and supplies",
+    "pet care products when available",
+    "low-cost vaccination clinic when available",
+    "spay/neuter access through grants"
+   ],
+   "eligibility": "Federal taxable income within 200% of Federal Poverty Guidelines; no more than 6 pets at home (up to 4 cats/dogs plus small animals); proof of financial need or crisis; copy of a valid Pennsylvania photo ID with matching address; pets for companionship only; proof pets are spayed or neutered; commitment to veterinary care including vaccines.",
+   "prices": [],
+   "booking": "Download and submit the Assistance Application from the site; call (484) 558-0467 to leave a message.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other companion animals",
+   "src": [
+    "https://animalhouseproject.org/companion-pet-food-pantry/",
+    "https://animalhouseproject.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Providence Animal Center Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Media",
+   "street": "555 Sandy Bank Road",
+   "zip": "19063",
+   "phone": "610-566-4575",
+   "website": "https://providenceac.org/programs/loaves-fishes-pet-food-pantry/",
+   "service_area": "Delaware County families in need",
+   "run_by": "nonprofit animal shelter with Loaves and Fishes Food Pantry",
+   "about": "Providence Animal Center, a nonprofit shelter in Media, runs a pet food bank together with the Loaves and Fishes Food Pantry. The program gives free pet food to families in need, for up to 400 pets a month, so that people can keep their animals at home instead of surrendering them to a shelter. The shelter's page also says pantry clients receive annual free spay/neuter and vaccinations, along with holiday treats. Families can ask about related help on the shelter's Pet Retention page.",
+   "services": [
+    "free pet food for families in need",
+    "annual free spay/neuter and vaccinations for pantry clients"
+   ],
+   "eligibility": "Families in need; no income limit or documents are stated on the page.",
+   "prices": [],
+   "booking": "See the Pet Retention page or call the shelter.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://providenceac.org/programs/loaves-fishes-pet-food-pantry/",
+    "https://providenceac.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Vetco Vaccination Clinic at Petco Media",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Media",
+   "street": "1087 W Baltimore Pike",
+   "zip": "19063",
+   "phone": "(215) 594-4290",
+   "website": "https://stores.petco.com/pa/media/vaccinations-media-pa-3840.html",
+   "service_area": "Media and Delaware County",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on West Baltimore Pike in Media. The page is titled low-cost pet vaccinations and lists dog vaccine packages and single vaccine prices, along with heartworm and tick-borne disease testing. Clinic availability varies by day, so the page says to book an appointment to make sure a clinic is onsite. Only routine vaccines and preventive tests are given, and people with emergencies are told to go to the nearest emergency vet hospital instead.",
+   "services": [
+    "dog vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 9:00 AM-7:00 PM; clinic availability varies",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/pa/media/vaccinations-media-pa-3840.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2672,6 +3032,87 @@
      "Franklin County Save a Vet Save a Pet program",
      "https://franklincountypa.gov/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Exton": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pet Urgent Care Exton",
+     "https://peturgentcares.com/",
+     "not low-cost"
+    ],
+    [
+     "West Chester Mobile Vet",
+     "https://westchestermobilevet.com/",
+     "not low-cost"
+    ],
+    [
+     "Chester County Cat Hospital (Spay and Save listing)",
+     "https://spayandsave.org/chester-county-cat-hospital-west-chester-pa-cats-only/",
+     "not low-cost"
+    ],
+    [
+     "Brandywine Valley SPCA Wellness Clinic",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Brandywine Valley SPCA Spay and Neuter Services",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Animal House Project Chester County Pet Food Pantry",
+     "https://animalhouseproject.org/companion-pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Vetco clinic West Chester page",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/west-chester-pennsylvania-vaccination-c",
+     "page would not load"
+    ]
+   ]
+  },
+  "Media": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Providence Animal Center",
+     "https://providenceac.org/",
+     "recorded"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Media",
+     "https://stores.petco.com/pa/media/vaccinations-media-pa-3840.html",
+     "recorded"
+    ],
+    [
+     "Town and Country Veterinary Hospital",
+     "https://www.tcvhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Brandywine Valley SPCA",
+     "https://bvspca.org/",
+     "already have"
+    ],
+    [
+     "Animal House Project",
+     "https://animalhouseproject.org/",
+     "recorded"
+    ],
+    [
+     "Spay and Save",
+     "https://spayandsave.org/",
+     "no prices or services published"
     ]
    ]
   }
