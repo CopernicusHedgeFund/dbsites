@@ -804,36 +804,57 @@
    "state": "VA",
    "name": "Animal Welfare League of Arlington Low-Cost Pet Services",
    "kinds": [
-    "vaccines",
+    "bill_help",
+    "low_cost_vet",
     "microchip",
     "spay_neuter",
-    "bill_help"
+    "vaccines"
    ],
    "city": "Arlington",
    "street": "2650 S Arlington Mill Dr",
+   "zip": "22206",
    "phone": "(703) 931-9241",
    "website": "https://www.awla.org/services/for-pets/",
-   "service_area": "Arlington County and Northern Virginia",
+   "service_area": "Arlington County and Northern Virginia; vaccine clinics open to any pet owner",
    "run_by": "nonprofit animal welfare league",
-   "about": "The Animal Welfare League of Arlington offers rabies and distemper vaccines and microchips at low-cost clinics held through the year, Community Care Clinics that provide pet care alongside human wellness resources, low-cost spay/neuter vouchers redeemed at partner veterinarians, and a Veterinary Assistance Program that helps owners who cannot afford emergency veterinary care. Its event calendar lists recurring vaccine and microchip sessions at the shelter. It also runs a pet pantry for local families.",
+   "about": "The Animal Welfare League of Arlington holds low-cost vaccine and microchip clinics eight times a year for any pet owner, by reservation only, with sign-ups opening about a week before each date. Rabies shots cost $20, distemper shots are free and microchips cost $35, with payment due at the clinic. Its Community Care Clinics move around the county and offer free or low-cost wellness exams, vaccines, deworming, flea and tick preventatives, grooming, pet food and human support referrals. Arlington County residents with low income can also ask about the Veterinary Assistance Program for emergency or chronic conditions, and the league sells spay/neuter vouchers.",
    "services": [
-    "low-cost rabies and distemper vaccines",
+    "low-cost rabies and distemper vaccine clinics",
     "microchipping",
-    "Community Care Clinics",
+    "Community Care Clinics with wellness exams, deworming and flea/tick preventatives",
     "spay/neuter vouchers",
-    "Veterinary Assistance Program for emergency care",
+    "Veterinary Assistance Program for emergency and chronic conditions",
     "pet pantry"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "See the events page for vaccine and microchip dates; call the front desk at (703) 931-9241 about vouchers and assistance.",
-   "hours": "",
+   "eligibility": "Vaccine and microchip clinics are open to all pet owners. Veterinary Assistance Program: low-income Arlington County residents only; it does not cover routine or wellness care, vaccines, dental, cancer, orthopedic surgery or euthanasia.",
+   "prices": [
+    {
+     "item": "rabies vaccine at AWLA clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine (DAPPv, HCPCh) at AWLA clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at AWLA clinic",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve a time online; sign-ups open at noon about a week before each clinic (next listed: Jan 16, Mar 13, Apr 17 and Jun 12, 2027). Call (703) 931-9241 about vouchers and assistance.",
+   "hours": "Shelter: Tue-Fri 12pm-7pm",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Payment due at the clinic.",
    "species": "dogs and cats",
    "src": [
     "https://www.awla.org/services/for-pets/",
-    "https://www.awla.org/event"
+    "https://www.awla.org/event",
+    "https://www.awla.org/services/for-pets/clinics/",
+    "https://www.awla.org/services/for-pets/communitycare/",
+    "https://www.awla.org/services/for-pets/veterinary-assistance/"
    ],
    "checked": "December 2026"
   },
@@ -1588,6 +1609,115 @@
     "https://www.awla.org/services/for-you/pet-support-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "VEG Falls Church 24-Hour Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Falls Church",
+   "street": "7500 Leesburg Pike",
+   "zip": "22043",
+   "phone": "(571) 732-1005",
+   "website": "https://veterinaryemergencygroup.com/locations/falls-church-va",
+   "service_area": "Falls Church, Arlington, Bailey's Crossroads and Lincolnia area",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "Veterinary Emergency Group runs a walk-in emergency hospital on Leesburg Pike in Falls Church that says it is open 24 hours a day, seven days a week, including holidays. It treats dogs, cats and exotic pets such as birds, ferrets and reptiles, and on-site services listed on its page include diagnostic testing, endoscopy, x-rays, surgery and overnight hospitalization. The hospital sits in the Tysons Station shopping center parking lot, and staff will come out to help carry a pet inside if you call ahead. This is a full-price emergency hospital, listed for after-hours care; no prices are published.",
+   "services": [
+    "24-hour walk-in emergency care",
+    "diagnostic testing and x-rays",
+    "surgery",
+    "overnight hospitalization",
+    "emergency care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call (571) 732-1005 to speak with a veterinarian first.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://veterinaryemergencygroup.com/lp/falls-church-va"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "VCA SouthPaws Veterinary Specialists and Emergency Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fairfax",
+   "street": "8500 Arlington Blvd",
+   "zip": "22031",
+   "phone": "703-752-9100",
+   "website": "https://vcahospitals.com/southpaws/hospital",
+   "service_area": "Northern Virginia including Falls Church",
+   "run_by": "VCA (private specialty and emergency hospital)",
+   "about": "VCA SouthPaws is a specialty and emergency hospital on Arlington Boulevard in Fairfax, a short drive from Falls Church. Its hospital page lists every day of the week, Monday through Sunday, as open 24 hours, so the emergency center can be reached at any hour. It is a full-price specialty and emergency hospital rather than a low-cost clinic, so it is listed here only as an around-the-clock option when a regular veterinarian is closed. Call ahead on the main number before driving over with an injured or very sick pet.",
+   "services": [
+    "24-hour emergency care",
+    "specialty veterinary care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 703-752-9100 or arrive for emergency care.",
+   "hours": "Mon-Sun: open 24 hours",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/southpaws/hospital"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Chesterfield County Animal Services Rabies Clinics and Pet Food Support",
+   "kinds": [
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Chesterfield",
+   "street": "9300 Public Works Road",
+   "zip": "23832",
+   "phone": "804-748-1683",
+   "website": "https://www.chesterfield.gov/439/Animal-Services",
+   "service_area": "Chesterfield County including Brandermill and Midlothian; rabies clinics are open to non-residents",
+   "run_by": "county government animal services",
+   "about": "Chesterfield County Animal Services, working with the Chesterfield Health Department, holds rabies vaccination clinics at the county fairgrounds twice a year. The 2026 clinics were on May 16 and September 26. People did not need to live in Chesterfield or register, the fee was $10 cash only, and lifetime dog licenses were sold on site for another $10 cash. Dogs must be leashed and cats crated. The county also names Chesterfield Animal Services as one of the local pet food pantries and lists low-cost vet, financial and spay/neuter resources for owners at risk of giving up a pet. Next dates are not yet posted.",
+   "services": [
+    "rabies vaccination clinics",
+    "lifetime dog licenses sold at clinics",
+    "pet food pantry support",
+    "referrals to low-cost veterinary and spay/neuter resources"
+   ],
+   "eligibility": "Rabies clinics are open to anyone; Chesterfield residency is not required and registration is not required.",
+   "prices": [
+    {
+     "item": "rabies vaccine at county clinic",
+     "price": "$10 cash only",
+     "as_shown": "2026 clinics (May 16 and September 26)"
+    },
+    {
+     "item": "lifetime dog license sold at clinic",
+     "price": "$10 cash only",
+     "as_shown": "May 2026"
+    }
+   ],
+   "booking": "No registration for rabies clinics; check the county calendar for the next date. Call 804-748-1683, option 2, for pantry and resource questions.",
+   "hours": "Shelter: Mon-Fri 10:30am-5pm, Sat 10:30am-4pm, closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash only at rabies clinics.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.chesterfield.gov/Calendar.aspx?EID=6105",
+    "https://www.chesterfield.gov/5988/Rehoming-a-Pet",
+    "https://www.chesterfield.gov/facilities/facility/details/Animal-Shelter-324"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1664,6 +1794,102 @@
      "Chickahominy Health District Rabies Program (Hanover County)",
      "https://www.vdh.virginia.gov/chickahominy/rabies/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Brandermill": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Chesterfield County Animal Services",
+     "https://www.chesterfield.gov/439/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Richmond Animal League Loving Spay + Neuter Clinic",
+     "https://www.ral.org/spay-neuter-clinic",
+     "already have"
+    ],
+    [
+     "Richmond Animal League Pet Pantry",
+     "https://ral.org/pet-food-resources",
+     "already have"
+    ],
+    [
+     "Richmond SPCA Susan M. Markel Veterinary Hospital",
+     "https://richmondspca.org/pet-help/veterinary-services/full-service-hospital/",
+     "already have"
+    ],
+    [
+     "Richmond SPCA Smoky's Spay & Neuter Clinic",
+     "https://richmondspca.org/snip/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Richmond",
+     "https://bluepearlvet.com/?p=126848",
+     "not low-cost"
+    ],
+    [
+     "Richmond Animal Care and Control",
+     "https://www.rva.gov/animal-care-control",
+     "no prices or services published"
+    ],
+    [
+     "Jones Veterinary Care",
+     "https://www.jonesvetcare.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Falls Church": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VEG Falls Church",
+     "https://veterinaryemergencygroup.com/locations/falls-church-va",
+     "recorded"
+    ],
+    [
+     "VCA SouthPaws Veterinary Specialists and Emergency Center",
+     "https://vcahospitals.com/southpaws/hospital",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Arlington Low-Cost Pet Services",
+     "https://www.awla.org/services/for-pets/clinics/",
+     "updated"
+    ],
+    [
+     "Animal Welfare League of Arlington Pet Pantry",
+     "https://www.awla.org/services/for-you/pet-support-pantry/",
+     "already have"
+    ],
+    [
+     "Fairfax County Animal Services Vaccine and Microchip Clinics",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/vaccine-and-microchip-clinic",
+     "already have"
+    ],
+    [
+     "Fairfax County Spay/Neuter Voucher Program",
+     "https://www.fairfaxcounty.gov/animalservices/spay-and-neuter-voucher-program",
+     "already have"
+    ],
+    [
+     "Value Vet",
+     "https://valuevet.net/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Welfare League of Alexandria Community Pet Pantry",
+     "https://alexandriaanimals.org/communitypetpantry/",
+     "page would not load"
     ]
    ]
   }
