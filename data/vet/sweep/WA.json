@@ -814,31 +814,35 @@
    "name": "Seattle Humane Community Clinic",
    "kinds": [
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "Bellevue",
    "street": "13212 SE Eastgate Way",
    "zip": "98005",
-   "phone": "425-649-7560",
+   "phone": "(425) 649-7560",
    "website": "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
-   "service_area": "Greater Seattle area, including the Eastside and north King County; income-qualified households",
+   "service_area": "Greater Seattle area and Eastside, including Redmond",
    "run_by": "nonprofit humane society",
-   "about": "Seattle Humane's Community Clinic offers reduced-cost wellness exams, vaccines, microchips and parasite control to income-qualified households. It also treats some mild conditions such as itchy skin or ears, stomach upset and upper respiratory infections, but it does not handle chronic conditions or emergencies and has limited diagnostics. No government ID or paperwork is required, and some vaccines can be free through a partner grant. Pet owners in zip codes 98108, 98106 and 98146 can use a separate Pets for Life program.",
+   "about": "The Community Clinic at Seattle Humane in Bellevue offers reduced-cost wellness care, vaccinations and microchips to income-qualifying pet owners in the greater Seattle area. Visits include a physical exam, parasite control and optional FeLV/FIV and heartworm testing, and the clinic can treat mild problems such as itchy skin or ears, stomach upset and upper respiratory infections. It is not a full-service hospital and cannot handle emergencies or chronic conditions. Some clients can receive vaccines free through a Petco Love partnership.",
    "services": [
     "wellness exams",
-    "minor sick visits",
-    "vaccines",
+    "vaccinations",
     "microchips",
-    "deworming",
-    "flea treatment",
-    "FeLV/FIV and heartworm tests"
+    "parasite treatment",
+    "treatment of mild conditions",
+    "FeLV/FIV and heartworm testing"
    ],
-   "eligibility": "Household income at or below: 1 person $81,700; 2 people $93,350; 3 people $105,000; 4 people $116,650; 5 people $126,000. Income must be met to schedule. Not for chronic conditions or emergencies.",
+   "eligibility": "Household income must be at or below: 1 person $81,700; 2 people $93,350; 3 people $105,000; 4 people $116,650; 5 people $126,000. Income must be met to book. No government ID or documentation required.",
    "prices": [
     {
-     "item": "annual/wellness exam",
+     "item": "annual or wellness exam",
      "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "litter exam",
+     "price": "$100",
      "as_shown": "December 2026"
     },
     {
@@ -852,28 +856,28 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
-     "price": "$15",
+     "item": "pre-surgical consultation",
+     "price": "$65",
      "as_shown": "December 2026"
     },
     {
-     "item": "DHPP vaccine",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "FVRCP vaccine",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "bordetella vaccine",
-     "price": "$15",
+     "item": "vaccine booster",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
      "item": "microchip",
      "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tapeworm treatment",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
@@ -885,10 +889,30 @@
      "item": "heartworm test",
      "price": "$45",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule an appointment after confirming household income qualifies; exam fees are required and non-refundable.",
-   "hours": "",
+   "booking": "Open seven days a week by appointment only; book online or call (425) 649-7560 or email vets@seattlehumane.org.",
+   "hours": "Seven days a week by appointment",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -1900,6 +1924,228 @@
     "https://bellasvoice.org/emergency-vet-bill-program/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Tacoma Humane S.P.O.T. Mobile Veterinary Care",
+   "kinds": [
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Tacoma",
+   "street": "2608 Center Street",
+   "zip": "98409",
+   "phone": "(253) 383-2733",
+   "website": "https://www.thehumanesociety.org/spot/",
+   "service_area": "Pierce County, including Puyallup; appears at the Tacoma shelter campus and selected community and partner sites",
+   "run_by": "nonprofit humane society",
+   "about": "S.P.O.T. is the mobile veterinary unit of the Humane Society for Tacoma & Pierce County, partly paid for by the Puyallup Tribe of Indians and shelter donors. It travels to the shelter campus, community clinics, partner organizations and neighborhood events around Pierce County. On its visits it can provide vaccines, microchips and parasite prevention, and its surgery suite supports spay/neuter and vaccination work for selected community cat colonies. It does not make house calls, does not treat emergencies and does not appear every day, so owners should read the details of each event first.",
+   "services": [
+    "vaccine and wellness clinics at community sites",
+    "microchips",
+    "parasite prevention",
+    "targeted trap-neuter-return surgery for unowned community cats",
+    "outreach events at partner sites"
+   ],
+   "eligibility": "Services for owned pets are offered only through designated Tacoma Humane programs or events; the unit's targeted TNR work is for unowned community cats. Some services are free or grant-funded, others have fees.",
+   "prices": [],
+   "booking": "Check the upcoming clinics list on the Tacoma Humane site; community partners may submit an outreach or event request. Vaccine and wellness clinic bookings go through an online request form.",
+   "hours": "Follows the program, clinic and outreach schedule; not open every day",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thehumanesociety.org/spot/",
+    "https://www.thehumanesociety.org/vaccine-wellness-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Humane Financial Assistance and Pet Resource Center",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Bellevue",
+   "street": "13212 SE Eastgate Way",
+   "zip": "98005",
+   "phone": "(425) 649-7566",
+   "website": "https://www.seattlehumane.org/services/financial-assistance",
+   "service_area": "King County, including Redmond and the Eastside",
+   "run_by": "nonprofit humane society",
+   "about": "Seattle Humane runs a Pet Resource Center in Bellevue that helps King County pet owners facing financial hardship, displacement or unstable housing. Through one online application, families can ask for help with veterinary care in their community, pet food and supplies, fence repair, cremation and other pet care costs. The shelter also points families to its income-based Community Clinic and spay/neuter program and to Oogie's Ohana Pet Food Bank. A separate fund, Svanee's Last Chance Fund, can cover certain urgent treatable conditions. No government ID or documentation is required.",
+   "services": [
+    "financial assistance for veterinary care",
+    "pet food and supplies help",
+    "help with fence repair",
+    "help with cremation costs",
+    "Svanee's Last Chance Fund for urgent treatable conditions",
+    "Pets for Life free spay/neuter and vaccines in zip codes 98108, 98106 and 98146"
+   ],
+   "eligibility": "Pet families residing in King County who are in financial hardship; apply online. No government ID or documentation required. Svanee's Last Chance Fund covers only diagnosed parvovirus, panleukopenia, urethral obstruction (cats only), fractures needing amputation, GI obstruction or pyometra. A PetSmart Charities-funded program offers free spay/neuter and vaccines to Latino/Hispanic residents of 98146, 98168 or 98188 who meet income limits.",
+   "prices": [],
+   "booking": "Fill out the online Application for Assistance; questions to the Pet Resource Team at (425) 649-7566 or pethelp@seattlehumane.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.seattlehumane.org/services/financial-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Seattle Veterinary Outreach",
+   "kinds": [
+    "mobile_clinic"
+   ],
+   "city": "Seattle",
+   "website": "https://www.seattlevet.org/",
+   "service_area": "Seattle area; see the clinic calendar for current locations",
+   "run_by": "nonprofit (operates as a DBA of Unify Seattle)",
+   "about": "Seattle Veterinary Outreach provides veterinary services through mobile outreach clinics for people in under-resourced communities, with a focus on unhoused neighbors and their pets. Its stated belief is that people should be able to keep the bond with their animals regardless of income. Clinics pair veterinary care with community outreach and human services, and the group publishes a clinic calendar and a resource list covering spay/neuter, veterinary care, food, lost pets and end of life. Its site also mentions a voucher program.",
+   "services": [
+    "mobile veterinary outreach clinics",
+    "community and human services outreach",
+    "published clinic calendar",
+    "resource lists for spay/neuter, veterinary care, food and end of life"
+   ],
+   "eligibility": "Aimed at under-resourced communities and unhoused people with pets; check the clinic calendar and FAQ for specifics.",
+   "prices": [],
+   "booking": "See the Clinic Calendar page on the organization's site for dates and places.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.seattlevet.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Homeward Pet Food Bank Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Woodinville",
+   "street": "13132 NE 177th Place",
+   "zip": "98072",
+   "phone": "(425) 488-4444",
+   "website": "https://www.homewardpet.org/homeward-pet-food-bank/",
+   "service_area": "Eastside and greater Seattle, including Redmond; food reaches the public through partner food banks",
+   "run_by": "nonprofit adoption center",
+   "about": "Homeward Pet Adoption Center collects donated pet food and supplies at more than 30 retail drop sites and sends it to partner food banks and rescues rather than handing it out at the shelter. In 2025 it sent over 63,000 pounds to 21 food banks and rescue partners, and says its donations feed more than 1,300 families' pets each week. Owners who need pet food use a directory of partner food banks on its Food Bank Assistance page, which includes a Hopelink location in Redmond at 8990 154th Avenue Northeast.",
+   "services": [
+    "pet food collection at retail partner sites",
+    "pet food and supplies supplied to partner food banks",
+    "directory of food banks that may have pet food"
+   ],
+   "eligibility": "Contact the listed food banks directly; the shelter does not distribute food to the public from its own building.",
+   "prices": [],
+   "booking": "Use the Food Bank Assistance page to find a nearby partner (Hopelink Redmond: (425) 869-6000).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.homewardpet.org/homeward-pet-food-bank/",
+    "https://www.homewardpet.org/food-bank-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Good Neighbor Vet",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "",
+   "website": "https://www.goodneighborvet.com/",
+   "phone": "(888) 234-1350",
+   "service_area": "Clinics in Washington and Oregon; enter a zip code on the site to find the nearest",
+   "run_by": "private veterinary clinic group",
+   "about": "Good Neighbor Vet describes itself as an affordable vaccine clinic provider serving Oregon and Washington. Its clinics are first come, first served: pets wait outside the service line until seen, cats must be in carriers and dogs on leashes. Services listed include wellness exams, heartworm testing, vaccinations, immediate care and veterinary care, and the site sells flea and heartworm preventives online. Locate a clinic by entering a zip code.",
+   "services": [
+    "wellness exams",
+    "heartworm testing",
+    "vaccinations",
+    "immediate care",
+    "pet medications online"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "Heartgard Plus",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "NexGard",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Simparica",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "NexGard PLUS",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Find a clinic by zip code; appointment request form on the site; the home page reviews describe first-come, first-served visits.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.goodneighborvet.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Homeward Pet Adoption Center Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Woodinville",
+   "street": "13132 NE 177th Place",
+   "zip": "98072",
+   "phone": "(425) 488-4444",
+   "website": "https://homewardpet.org/microchipping",
+   "service_area": "Open to Eastside and Seattle-area owners, including Redmond",
+   "run_by": "nonprofit adoption center",
+   "about": "Homeward Pet Adoption Center in Woodinville microchips and registers cats and dogs for a flat fee on a walk-in basis. Owners bring the pet any Tuesday between 10AM and 2PM and no appointment is needed. Payment is cash only. Every dog or cat brought in for a chip must already be spayed or neutered. The shelter is in Woodinville, and its other public clinic services are listed separately on this site.",
+   "services": [
+    "microchip implant and registration for dogs",
+    "microchip implant and registration for cats"
+   ],
+   "eligibility": "Dogs and cats must be spayed or neutered.",
+   "prices": [
+    {
+     "item": "microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in any Tuesday 10AM-2PM; no appointment.",
+   "hours": "Tuesdays 10AM-2PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash only",
+   "species": "dogs and cats",
+   "src": [
+    "https://homewardpet.org/microchipping"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2082,6 +2328,97 @@
      "Joint Animal Services",
      "https://www.thurstoncountywa.gov/departments/public-health-and-social-services/animal-services",
      "page would not load"
+    ]
+   ]
+  },
+  "Puyallup": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society for Tacoma & Pierce County",
+     "https://www.thehumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Tacoma Humane S.P.O.T. Mobile Veterinary Care",
+     "https://www.thehumanesociety.org/spot/",
+     "recorded"
+    ],
+    [
+     "Pasado's Safe Haven",
+     "https://www.pasadosafehaven.org/",
+     "already have"
+    ],
+    [
+     "Pierce County Auditor Pet Licensing",
+     "https://www.piercecountywa.gov/pets",
+     "not low-cost"
+    ],
+    [
+     "Old Growth Veterinary Emergency & Critical Care",
+     "https://www.oldgrowthvet.com/",
+     "page would not load"
+    ],
+    [
+     "BoosterPet Puyallup",
+     "https://boosterpet.squarespace.com/vet-clinic-puyallup-south-hill",
+     "page would not load"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.goodneighborvet.com/",
+     "recorded"
+    ]
+   ]
+  },
+  "Redmond": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Seattle Humane Community Clinic",
+     "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+     "updated"
+    ],
+    [
+     "Seattle Humane Financial Assistance and Pet Resource Center",
+     "https://www.seattlehumane.org/services/financial-assistance",
+     "recorded"
+    ],
+    [
+     "Homeward Pet Food Bank Program",
+     "https://www.homewardpet.org/homeward-pet-food-bank/",
+     "recorded"
+    ],
+    [
+     "Homeward Pet Adoption Center Microchipping",
+     "https://homewardpet.org/microchipping",
+     "recorded"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://www.seattlevet.org/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Redmond",
+     "https://veterinaryemergencygroup.com/locations/redmond-wa",
+     "no prices or services published"
+    ],
+    [
+     "VCA Redmond Animal Hospital",
+     "https://vcahospitals.com/redmond/hospital",
+     "not low-cost"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.goodneighborvet.com/",
+     "recorded"
     ]
    ]
   }
