@@ -1430,6 +1430,175 @@
     "https://vetmed.wsu.edu/departments/veterinary-clinical-sciences/healthy-people-healthy-pets/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Whatcom Humane Society Community Pet Food Bank and Low-Cost Microchip",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Bellingham",
+   "street": "2172 Division St",
+   "zip": "98226",
+   "phone": "(360) 733-2080",
+   "website": "https://whatcomhumane.org/",
+   "service_area": "Whatcom County",
+   "run_by": "nonprofit humane society",
+   "about": "Whatcom Humane Society is the open-admission shelter and animal control provider for Whatcom County. Its community pet food bank gives food to owners in need during shelter hours, and the shelter offers a walk-in low-cost microchip service. Staff also point food bank households to spay/neuter help through the shelter's SNAP program and to vouchers from Spay Neuter Northwest and Snip Snip Hooray.",
+   "services": [
+    "community pet food bank",
+    "low-cost microchip, no appointment needed",
+    "referrals to spay/neuter assistance (SNAP program and vouchers)"
+   ],
+   "eligibility": "Food bank: photo ID required at every visit; a driver's license with full name and address is needed on the first visit to open an account; one person per household; food can be received once every 30 calendar days. Households receiving food must provide proof of spay or neuter for all dogs and cats in the home.",
+   "prices": [],
+   "booking": "Pet food bank: visit the shelter during open hours. Microchips: walk in, no appointment necessary.",
+   "hours": "Tue-Sun 11am-6pm; closed Mondays and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (food bank)",
+   "src": [
+    "https://whatcomhumane.org/",
+    "https://whatcomhumane.org/resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Snip Snip Hooray",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Ferndale",
+   "street": "",
+   "zip": "98248",
+   "phone": "(360) 306-4889",
+   "website": "https://www.snipsniphooray.org/",
+   "service_area": "Whatcom County residents",
+   "run_by": "nonprofit",
+   "about": "Snip Snip Hooray is a Whatcom County nonprofit that pays for spay and neuter surgery for income-qualified pet owners. Approved owners book surgery with their own vet, Spay Neuter Northwest or another participating clinic from a partner list of 15 clinics. The program covers the surgery itself, IV catheter and fluids, and post-op pain medication, and it does not provide transport.",
+   "services": [
+    "financial assistance for dog and cat spay/neuter surgery",
+    "covers surgery, IV/catheter/fluids and post-op pain meds"
+   ],
+   "eligibility": "Approval is based on income and assets. Applicant must be a Whatcom County resident, at least 18 years old, and the owner of the dog or cat.",
+   "prices": [],
+   "booking": "Call (360) 306-4889 or email to get an application mailed or emailed; once approved, book surgery at a partner clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snipsniphooray.org/",
+    "https://www.snipsniphooray.org/general-5"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "South County Cats Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Renton",
+   "street": "2000 Benson Rd S, Suite 115",
+   "zip": "98055",
+   "phone": "425-673-2287",
+   "website": "https://www.southcountycats.org/",
+   "service_area": "South King County",
+   "run_by": "nonprofit",
+   "about": "South County Cats is a 501(c)(3) nonprofit that says it has facilitated more than 37,000 spay/neuters since 2006. It runs a spay and neuter clinic in Renton for cats and lists voucher programs and spay/neuter resources on its site. King County's spay/neuter resource list describes the clinic as cats only and for qualified low-income households.",
+   "services": [
+    "cat spay and neuter clinic",
+    "voucher program information",
+    "feral and community cat resources"
+   ],
+   "eligibility": "Cats only; qualified low-income households only (per King County resource list).",
+   "prices": [],
+   "booking": "See the clinic page on the South County Cats site or call.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.southcountycats.org/",
+    "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/spay-neuter-resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "BluePearl Pet Hospital Tukwila",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Tukwila",
+   "street": "402 Baker Blvd",
+   "zip": "98188",
+   "phone": "425.496.1000",
+   "website": "https://bluepearlvet.com/hospital/renton-wa/",
+   "service_area": "South King County including Renton, Kent, Auburn, Burien and Federal Way",
+   "run_by": "private emergency and specialty hospital",
+   "about": "BluePearl Tukwila is a 24/7 emergency and specialty hospital formerly called Animal Critical Care and Emergency Services (ACCES Renton). It takes emergency patients without an appointment and asks owners to call ahead. The site lists emergency, critical care and surgery consultations at $199 and accepts CareCredit. Specialty visits are usually by referral and appointment. The hospital sits about three miles east of Seattle-Tacoma International Airport off Baker Boulevard and is certified at the highest level by the Veterinary Emergency and Critical Care Society, according to its site.",
+   "services": [
+    "24/7 emergency care",
+    "critical care",
+    "specialty consultations by appointment",
+    "digital x-ray, ultrasound, CT"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "emergency, critical care and surgery consultation",
+     "price": "$199",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Emergency: call ahead, no appointment needed. Specialty: appointment, usually by referral.",
+   "hours": "Emergency 24/7/365",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit (pay with CareCredit link on site)",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/renton-wa/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Doney Coe Pet Clinic",
+   "kinds": [
+    "free_vet"
+   ],
+   "city": "Seattle",
+   "street": "1101 Airport Way S",
+   "zip": "98134",
+   "phone": "",
+   "website": "https://doneycoe.org/",
+   "service_area": "Washington; qualifying low-income and unhoused owners",
+   "run_by": "volunteer-run nonprofit clinic",
+   "about": "Doney Coe is a volunteer-powered nonprofit clinic that gives no-cost veterinary care to companion animals of qualifying low-income and unhoused people across Washington. It offers essential medical care with limited diagnostics and treatment and says it never charges for services. Spay and neuter is required as part of its care. The clinic is run by volunteer veterinarians, technicians and assistants and funded by community donations, and it operates from Airport Way South in Seattle.",
+   "services": [
+    "no-cost veterinary care",
+    "limited diagnostics and treatment",
+    "medication refills",
+    "food and supplies",
+    "spay/neuter resources"
+   ],
+   "eligibility": "Companion animals of qualifying low-income and unhoused individuals; spay and neuter is required.",
+   "prices": [],
+   "booking": "See Services and Service Eligibility pages on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "No charge for services",
+   "species": "companion animals",
+   "src": [
+    "https://doneycoe.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
