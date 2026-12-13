@@ -5176,6 +5176,145 @@
     "https://www.clayhumane.org/mobile-veterinary-unit"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Paws 2 Health Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "West Palm Beach",
+   "street": "2800 N Military Trail, Suite 121",
+   "zip": "33409",
+   "phone": "(561) 328-3577",
+   "website": "https://www.paws2healthclinic.com",
+   "service_area": "Palm Beach County",
+   "run_by": "private veterinary practice",
+   "about": "Paws 2 Health is a small full-service veterinary clinic in West Palm Beach that describes its goal as affordable care, with many services provided at shelter costs and short waits. Its website lists general exams, vaccinations, low-cost spay and neuter, dental cleanings, digital X-rays, ultrasound and in-house bloodwork with results in under 30 minutes, plus orthopedic and soft tissue surgery. Spay and neuter prices include a rabies vaccine, and discounted puppy and kitten vaccine packages are posted. Walk-ins are accepted on weekday mornings when the clinic can fit them in.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "puppy and kitten vaccine packages",
+    "spay and neuter surgery",
+    "dental cleaning",
+    "digital X-rays",
+    "ultrasound",
+    "in-house bloodwork",
+    "orthopedic and soft tissue surgery"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "general exam with the doctor",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "post-op recheck",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "digital X-rays",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "CBC/chemistry bloodwork",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "additional vaccines",
+     "price": "$20 - $40 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm or feline combo test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ultrasound",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter (includes rabies vaccine)",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter under 20 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 20.1-40 lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 40.1-60 lbs",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 60.1-80 lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 80.1 lbs and up",
+     "price": "$500 and above",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip added to surgery",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bloodwork for pets 4 years and older having surgery",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "starting at $350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy vaccine package (each of 3 visits)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten vaccine package (each of 2 visits)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's appointment page or call 561-328-3577; spay/neuter deposits are non-refundable.",
+   "hours": "Monday-Thursday 9am-5pm; Friday 9am-2pm; walk-ins Monday-Thursday 9am-11am as they can accommodate; Saturday and Sunday closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.paws2healthclinic.com",
+    "https://www.paws2healthclinic.com/prices",
+    "https://www.paws2healthclinic.com/spay-neuter",
+    "https://www.paws2healthclinic.com/puppies-and-kittens"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6486,6 +6625,92 @@
      "SHARP Polk County Pet Pantry",
      "https://sharprescue.org/sharp-store/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Davie": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "DPC Veterinary Hospital",
+     "https://dpcvet.com/services/spaying-neutering/",
+     "no prices or services published"
+    ],
+    [
+     "Broward County Animal Care",
+     "https://www.broward.org/animal/ProgramServices/snipprogram",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Broward County",
+     "https://humanebroward.com/low-cost-spay-neuter/",
+     "already have"
+    ],
+    [
+     "Pet Population Control (PPC)",
+     "http://www.petpopulationcontrol.com/surgery.html",
+     "already have"
+    ],
+    [
+     "SPCA Florida Veterinary Clinic",
+     "https://www.spcavetclinic.org/services",
+     "already have"
+    ],
+    [
+     "Premier Veterinary Center Davie",
+     "https://www.premierveterinarycenter.com/davie/veterinarian-clinic-davie-fl/",
+     "not low-cost"
+    ],
+    [
+     "Paws 2 Health Veterinary Clinic",
+     "https://www.paws2healthclinic.com/",
+     "recorded"
+    ]
+   ]
+  },
+  "Delray Beach": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Paws 2 Health Veterinary Clinic",
+     "https://www.paws2healthclinic.com/",
+     "recorded"
+    ],
+    [
+     "Peggy Adams Animal Rescue League",
+     "https://peggyadams.org/services/pet-resources/spay-or-neuter/",
+     "already have"
+    ],
+    [
+     "Palm Beach County Animal Care and Control",
+     "https://discover.pbcgov.org/publicsafety/animalcare/Pages/Spay.aspx",
+     "already have"
+    ],
+    [
+     "Animal Emergency Clinic of Deerfield Beach Delray Beach",
+     "https://aec-d.com/locations/delray-beach/",
+     "page would not load"
+    ],
+    [
+     "Delray Beach Urgent Pet Care",
+     "https://www.animalemergencyurgentcare.com/locations/delray-beach/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Delray Beach",
+     "https://www.banfield.com/locations/veterinarians/fl/delray-beach/drb",
+     "not low-cost"
+    ],
+    [
+     "Barky Pines Animal Rescue",
+     "https://barkypinesanimalrescue.com/free-spay-neuter-program/",
+     "already have"
     ]
    ]
   }
