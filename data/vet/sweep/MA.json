@@ -1495,6 +1495,75 @@
     "https://stmartinsnb.org/food-pet-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Quincy Animal Care Center Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Quincy",
+   "street": "99 Quarry St",
+   "zip": "02169",
+   "phone": "(508) 936-3663",
+   "website": "https://www.quincyma.gov/departments/animal_care/pet_food_bank.php",
+   "service_area": "City of Quincy residents; emergency requests from outside Quincy are evaluated case by case",
+   "run_by": "City of Quincy Animal Care Center (municipal)",
+   "about": "The pet pantry run by the City of Quincy's Animal Care Center gives donated pet food and basic supplies to local families who are having trouble providing for their animals, with the aim of keeping pets in their homes. Requests are placed by phone or text, a short request form is completed, and pickup instructions are sent once the request is processed. Delivery may be possible when transportation is a problem. Stock depends on donations, so particular brands, treats, litter or supplies may not always be on hand. The center also says staff can point owners to low-cost spay/neuter programs and vaccine clinics.",
+   "services": [
+    "free pet food",
+    "basic pet supplies",
+    "referrals to low-cost spay/neuter programs and vaccine clinics"
+   ],
+   "eligibility": "Currently assisting Quincy residents only; people outside Quincy with an emergency may contact the pantry and are evaluated case by case. No walk-ins.",
+   "prices": [],
+   "booking": "Call or text (508) 936-3663 to place a pantry order, complete a short request form, then follow the pickup instructions provided. No walk-ins; delivery may be available in some circumstances.",
+   "hours": "Animal Care Center office hours: Tue-Sat 11:00 AM to 4:00 PM, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats and other pets (food and supplies depend on donations)",
+   "src": [
+    "https://www.quincyma.gov/departments/animal_care/pet_food_bank.php",
+    "https://www.quincyma.gov/departments/animal_care/index.php",
+    "https://interfaithsocialservices.org/pet-food/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "VCA South Shore (Weymouth) Animal Hospital Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "South Weymouth",
+   "street": "595 Columbian Street",
+   "zip": "02190",
+   "phone": "781-337-6622",
+   "website": "https://vcahospitals.com/south-shore-weymouth/specialty/departments/emergency-critical-care/emergency-critical-care-services-overview",
+   "service_area": "South Shore; nearest 24-hour emergency hospital listed for Quincy, Braintree and Randolph area",
+   "run_by": "VCA Animal Hospitals (private hospital group)",
+   "about": "Emergency and critical care department of a VCA hospital in South Weymouth. The hospital's site lists it as open 24 hours every day of the week and says the emergency team is available 24/7, 365 days a year. It has an intensive care unit with round-the-clock supervision of critically ill pets, oxygen therapy, cardiac monitoring, blood transfusions and onsite diagnostics. Its emergency page offers a virtual waiting room. This is a full-price emergency hospital; no prices are published there.",
+   "services": [
+    "24-hour emergency care",
+    "intensive care unit",
+    "oxygen therapy",
+    "cardiac monitoring",
+    "blood transfusions",
+    "onsite diagnostics",
+    "emergency surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call for emergencies; the site also offers a virtual waiting room to join online.",
+   "hours": "Open 24 hours, Mon-Sun",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/south-shore-weymouth/specialty/departments/emergency-critical-care/emergency-critical-care-services-overview",
+    "https://vcahospitals.com/south-shore-weymouth/primary/hospital/hours-information"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2059,6 +2128,102 @@
      "MSPCA-Angell Emergency and Critical Care",
      "https://www.mspca.org/angell_services/247-emergency-and-critical-care-medicine/",
      "already have"
+    ]
+   ]
+  },
+  "Quincy": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Quincy Animal Care Center Pet Pantry",
+     "https://www.quincyma.gov/departments/animal_care/pet_food_bank.php",
+     "recorded"
+    ],
+    [
+     "South Shore Pet Food Pantry",
+     "https://www.southshorepetfoodpantry.com/",
+     "closed"
+    ],
+    [
+     "Interfaith Social Services",
+     "https://interfaithsocialservices.org/pet-food/",
+     "closed"
+    ],
+    [
+     "VCA South Shore (Weymouth) Animal Hospital Emergency",
+     "https://vcahospitals.com/south-shore-weymouth/specialty/departments/emergency-critical-care/emergency-critical-care-serv",
+     "recorded"
+    ],
+    [
+     "VCA South Shore (Quincy) Animal Hospital",
+     "https://vcahospitals.com/south-shore-quincy/hospital",
+     "not low-cost"
+    ],
+    [
+     "Quincy Animal Shelter",
+     "https://quincy-animal-shelter.siteflint.com/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/services/spay-waggin/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Community Clinics",
+     "https://www.mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Petco Vetco Clinic",
+     "https://stores.petco.com/vaccination-clinics",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Randolph": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Randolph Animal Control",
+     "https://randolph-ma.gov/158/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Animal Rescue League of Boston Spay Waggin",
+     "https://www.arlboston.org/services/spay-waggin/",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Community Surgical Clinic (Dedham)",
+     "https://arlboston.org/services/community-vet-services/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Community Clinics",
+     "https://www.mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Boston Pet Wellness Waggin",
+     "https://www.arlboston.org/wellness-waggin/",
+     "already have"
+    ],
+    [
+     "VCA South Shore (Weymouth) Animal Hospital Emergency",
+     "https://vcahospitals.com/south-shore-weymouth/specialty/departments/emergency-critical-care/emergency-critical-care-serv",
+     "recorded"
+    ],
+    [
+     "Quincy Animal Care Center Pet Pantry",
+     "https://www.quincyma.gov/departments/animal_care/pet_food_bank.php",
+     "recorded"
     ]
    ]
   }
