@@ -2125,6 +2125,150 @@
     "https://www.angelsforanimals.org/grooming-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "SICSA Pet Adoption and Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Dayton",
+   "street": "8172 Washington Church Rd",
+   "zip": "45458",
+   "phone": "937-965-8590",
+   "website": "https://sicsa.org/",
+   "service_area": "Dayton area (Miami Valley); community clinics held at set sites around Dayton",
+   "run_by": "nonprofit no-kill animal welfare organization",
+   "about": "Nonprofit pet adoption and wellness center in Washington Township that runs a veterinary wellness clinic and a spay/neuter clinic, with reduced rates for most surgeries and extra discounts for owners on federal assistance. It also holds off-site Community Veterinary Care wellness days in underserved Dayton neighborhoods at a flat low fee. Wellness clinic does not handle emergencies or conditions needing hospitalization.",
+   "services": [
+    "wellness exams",
+    "vaccinations for dogs and cats",
+    "spay and neuter for pet dogs, pet cats and community cats",
+    "trap-neuter-return for community cats",
+    "microchipping",
+    "flea prevention and deworming",
+    "euthanasia appointments",
+    "off-site community wellness clinics"
+   ],
+   "eligibility": "Discounted spay/neuter and discounts on diagnostics and medications (not office visit or vaccines) for owners who show proof of one of: Housing Choice Voucher, Medicaid, SNAP, SSI; WIC also counts for spay/neuter. Community clinic visits are for eligible families, one $20 visit per pet per year, wellness only.",
+   "prices": [
+    {
+     "item": "Community Veterinary Clinic wellness visit (exam, core vaccines, flea preventive, deworming)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia appointment",
+     "price": "$120",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Wellness and spay/neuter appointments booked online (spay/neuter up to 30 days ahead) or by phone; spay/neuter line 937-294-6505 ext. 16; community clinic cancellations 937-294-6505 ext. 62.",
+   "hours": "Veterinary services Mon-Fri 8am-5pm; Adoption and Help Center Mon-Sat 12-7pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sicsa.org/",
+    "https://sicsa.org/wellness-clinic/",
+    "https://sicsa.org/spay-neuter/",
+    "https://sicsa.org/community-veterinary-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Humane Society of Greene County Spay/Neuter Subsidy Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Xenia",
+   "street": "187 Bellbrook Ave",
+   "zip": "45385",
+   "phone": "937-376-3001",
+   "website": "https://www.humanesocietygreenecounty.com/",
+   "service_area": "Greene County, Ohio (including Beavercreek, Xenia, Fairborn)",
+   "run_by": "independent all-volunteer nonprofit humane society (no shelter)",
+   "about": "The Humane Society of Greene County is an independent, all-volunteer nonprofit that has existed since 1961. It does not run a shelter or its own surgical clinic. Instead it subsidizes spay and neuter surgery for pet dogs and cats owned by Greene County residents, with prices starting as low as $50.00 for cats and $70.00 for dogs depending on weight. Owners call the volunteer line to learn whether they qualify and to arrange an appointment. The society also investigates livestock neglect under Ohio law.",
+   "services": [
+    "subsidized spay and neuter for cats",
+    "subsidized spay and neuter for dogs (price based on weight)"
+   ],
+   "eligibility": "Program is for Greene County residents; call to see if your family qualifies.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (as low as)",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, based on weight (as low as)",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 937-376-3001 and leave a message if no one answers; a volunteer calls back to set the appointment and discuss options.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietygreenecounty.com/spayneuter.html",
+    "https://www.humanesocietygreenecounty.com/info.html",
+    "https://www.humanesocietygreenecounty.com/contact-us.html"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Beavercreek": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greene County",
+     "https://www.humanesocietygreenecounty.com/",
+     "recorded"
+    ],
+    [
+     "SICSA Pet Adoption and Wellness Center",
+     "https://sicsa.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Greater Dayton",
+     "https://hsdayton.org/",
+     "already have"
+    ],
+    [
+     "VCA Beavercreek Animal Hospital",
+     "https://vcahospitals.com/beavercreek/hospital",
+     "not low-cost"
+    ],
+    [
+     "Tipp City Veterinary Hospital",
+     "https://tippvet.com/",
+     "not low-cost"
+    ],
+    [
+     "AcutePet Urgent Care Beavercreek",
+     "https://acutepeturgentcare.com/",
+     "page would not load"
+    ],
+    [
+     "Care Center Dayton",
+     "https://www.carecentervets.com/",
+     "page would not load"
+    ],
+    [
+     "Greene County Animal Care and Control",
+     "https://www.greenecountyohio.gov/245/Animal-Care-Control",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
