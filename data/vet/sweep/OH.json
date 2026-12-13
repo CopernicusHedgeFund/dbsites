@@ -3018,6 +3018,37 @@
     "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "MedVet Cincinnati",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fairfax",
+   "street": "3964 Red Bank Rd.",
+   "zip": "45227",
+   "phone": "513.561.0069",
+   "website": "https://www.medvet.com/?p=332",
+   "service_area": "Greater Cincinnati",
+   "run_by": "MedVet emergency and specialty hospital group",
+   "about": "MedVet Cincinnati is an emergency and specialty animal hospital in the Cincinnati suburb of Fairfax, and its own location page lists the ER as open 24/7. Besides emergency medicine it lists specialties such as critical care, internal medicine, cardiology, oncology, neurology, dentistry and oral surgery. It is a full-price hospital, so it is recorded here for after-hours emergencies, not for reduced-fee care.",
+   "services": [
+    "24/7 emergency care",
+    "critical care",
+    "specialty services including internal medicine, cardiology and oncology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 513.561.0069 or come in for an emergency.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.medvet.com/?p=332"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3698,6 +3729,87 @@
      "MedVet Cleveland",
      "https://www.medvet.com/locations/cleveland/",
      "already have"
+    ]
+   ]
+  },
+  "Kettering": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Dayton Spay & Neuter Clinic",
+     "https://hsdayton.org/veterinary-care/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "Dayton Humane Veterinary Hospital",
+     "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
+     "already have"
+    ],
+    [
+     "Humane Society of Greater Dayton Pets for Life",
+     "https://hsdayton.org/programs-services/pets-for-life/",
+     "already have"
+    ],
+    [
+     "MedVet Dayton",
+     "https://www.medvet.com/?p=329",
+     "already have"
+    ],
+    [
+     "Sinclair College Veterinary Technology Mobile Vet Clinic",
+     "https://sinclair.edu/academics/divisions/hs/vet/sinclair-veterinary-technology-mobile-vet-clinic/",
+     "already have"
+    ],
+    [
+     "Have A Gay Day Pet Pantry",
+     "https://haveagayday.org/pet-pantry/",
+     "already have"
+    ],
+    [
+     "City of Kettering Police Animal Control",
+     "https://www.ketteringoh.org/animal-control",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Landen": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "MedVet Cincinnati",
+     "https://www.medvet.com/?p=332",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group West Chester",
+     "https://www.veg.com/locations/ohio/west-chester",
+     "no prices or services published"
+    ],
+    [
+     "UCAN Cincinnati",
+     "https://ucancincinnati.org/",
+     "page would not load"
+    ],
+    [
+     "Cincinnati Animal CARE",
+     "https://cincinnatianimalcare.org/",
+     "page would not load"
+    ],
+    [
+     "SPCA Cincinnati",
+     "https://www.spcacincinnati.org/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Cincinnati",
+     "https://www.humanecincinnati.org/",
+     "page would not load"
     ]
    ]
   }
