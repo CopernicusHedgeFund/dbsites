@@ -4156,6 +4156,40 @@
     "https://www.kitsap-humane.org/vet-services/vlc/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Mid-Columbia Pet Emergency Service",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Pasco",
+   "street": "8913 Sandifur Parkway",
+   "zip": "99301",
+   "phone": "(509) 547-3577",
+   "website": "https://www.petemergencyservices.com/",
+   "service_area": "Tri-Cities including Richland, Kennewick and Pasco",
+   "run_by": "private emergency animal hospital",
+   "about": "Mid-Columbia Pet Emergency Service is a Pasco animal hospital that says it has provided care since 1996 and is open 24 hours a day, seven days a week, with no appointment needed. It serves pets across the Tri-Cities, including Richland and Kennewick, when regular veterinary offices are closed. The site lists digital radiology, diagnostic ultrasound and laboratory services, and says urgent care hours are also offered on weekdays from 8 a.m. to 3:30 p.m. through an online waitlist. The site has a Payment Options page, but no prices are published on the pages read.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care weekdays 8 a.m. to 3:30 p.m. with online waitlist",
+    "digital radiology",
+    "diagnostic ultrasound",
+    "laboratory services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (509) 547-3577 or walk in; no appointment needed for emergencies. Urgent care through the Join the Waitlist button.",
+   "hours": "Open 24/7; urgent care Mon-Fri 8 a.m.-3:30 p.m.",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.petemergencyservices.com/",
+    "https://www.petemergencyservices.com/emergency"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5445,6 +5479,87 @@
     [
      "Their Voice",
      "https://www.kitsapgreatgive.org/organization/Their-Voice",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Richland": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mid-Columbia Pet Emergency Service",
+     "https://www.petemergencyservices.com/",
+     "recorded"
+    ],
+    [
+     "POPP TriCities Spay & Neuter Clinic",
+     "https://www.popptricities.org/",
+     "already have"
+    ],
+    [
+     "Benton Franklin Humane Society Pet Food Bank",
+     "https://www.benton-franklin-humane.org/",
+     "already have"
+    ],
+    [
+     "Prevent Homeless Pets",
+     "https://www.preventhomelesspets.org/",
+     "already have"
+    ],
+    [
+     "VCA Meadow Hills Animal Hospital",
+     "https://vcahospitals.com/meadow-hills/hospital",
+     "not low-cost"
+    ],
+    [
+     "Horse Heaven Hills Pet Urgent Care",
+     "https://www.horseheavenhillspeturgentcare.com/",
+     "page would not load"
+    ],
+    [
+     "Desert Veterinary Clinic",
+     "https://www.desertvetclinic.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Ridgefield": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society for Southwest Washington Community Veterinary Clinic",
+     "https://southwesthumane.org/services/community-medicine",
+     "already have"
+    ],
+    [
+     "Humane Society for Southwest Washington HELP Initiative",
+     "https://southwesthumane.org/services/financial-support",
+     "already have"
+    ],
+    [
+     "Humane Society for Southwest Washington CHOW Pet Food Assistance",
+     "https://southwesthumane.org/services/pet-food-assistance",
+     "already have"
+    ],
+    [
+     "Humane Society for Southwest Washington End of Life Services",
+     "https://southwesthumane.org/services/end-of-life-services",
+     "already have"
+    ],
+    [
+     "MedVet Vancouver",
+     "https://www.medvet.com/?p=24526",
+     "already have"
+    ],
+    [
+     "Clark County spay and neuter information page",
+     "https://clark.wa.gov/community-development/spaying-or-neutering",
      "no prices or services published"
     ]
    ]
