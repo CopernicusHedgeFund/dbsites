@@ -1271,6 +1271,38 @@
     "https://www.giffordcatshelter.org/visit"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "South Shore Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Braintree",
+   "phone": "(781) 843-5838",
+   "website": "https://southshorehumane.org/",
+   "service_area": "South Shore of Massachusetts",
+   "run_by": "nonprofit humane society",
+   "about": "South Shore Humane Society, based in Braintree, helps South Shore owners find affordable spay and neuter surgery. It runs a certificate program with a partner animal hospital in Hanover for cats and dogs: the owner gives the pet's details and a dog's weight, receives an application with the price, returns a money order, and then receives a certificate to book directly with the hospital. The certificate excludes heartworm testing and pills and pre-operative bloodwork. The society also offers information and limited funding for rabbit spay and neuter, and loans humane traps for feral cat trapping.",
+   "services": [
+    "spay and neuter certificate program for cats and dogs",
+    "limited funding for rabbit spay and neuter",
+    "humane trap loans for feral cats",
+    "guidance on Massachusetts Animal Fund vouchers and mobile spay clinics"
+   ],
+   "eligibility": "Dogs: owner demographics and the dog's weight are collected and the price is set from the weight; the Massachusetts Animal Fund voucher is for owners on state aid and is requested through the town animal control officer.",
+   "prices": [],
+   "booking": "Contact the society by phone or email (South.Shore.Humane.Society@gmail.com), complete the application, pay by money order made out to South Shore Humane Society, then call the vet with the certificate.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Money order only for certificate program.",
+   "species": "cats, dogs and rabbits",
+   "src": [
+    "https://southshorehumane.org/affordable-spay-neuter/",
+    "https://southshorehumane.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1511,6 +1543,54 @@
      "Massachusetts Animal Fund voucher program",
      "https://www.mass.gov/info-details/spayneuter-voucher-program",
      "page would not load"
+    ]
+   ]
+  },
+  "Braintree": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "South Shore Humane Society",
+     "https://southshorehumane.org/",
+     "recorded"
+    ],
+    [
+     "Massachusetts Humane Society",
+     "https://www.masshumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Braintree",
+     "https://www.banfield.com/locations/veterinarians/ma/braintree/afd",
+     "not low-cost"
+    ],
+    [
+     "VCA South Shore Animal Hospital Weymouth",
+     "https://vcahospitals.com/south-shore-weymouth/specialty/hospital",
+     "not low-cost"
+    ],
+    [
+     "Pets of the Homeless Pet Pantry",
+     "https://petsofthehomeless.org/",
+     "page would not load"
+    ],
+    [
+     "South Shore Pet Food Pantry",
+     "https://www.southshorepetfoodpantry.org/",
+     "page would not load"
+    ],
+    [
+     "MSPCA-Angell Brockton spay/neuter programs",
+     "https://www.mspca.org/programs-resources/spay-neuter-services/mspca-brockton-spayneuter-programs/",
+     "already have"
+    ],
+    [
+     "Town of Braintree dog registration",
+     "https://braintreema.gov/790/Dog-Registration",
+     "no prices or services published"
     ]
    ]
   }
