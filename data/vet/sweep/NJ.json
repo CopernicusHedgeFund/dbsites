@@ -784,6 +784,37 @@
     "https://www.eastbrunswick.org/CivicAlerts.aspx"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "St. Hubert's Animal Welfare Center Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Madison",
+   "street": "575 Woodland Avenue",
+   "zip": "07940",
+   "phone": "973-377-2295",
+   "website": "https://sthuberts.org/food-bank",
+   "service_area": "Distribution at partner sites in Dover and Morris Plains, NJ; emergency needs handled by request",
+   "run_by": "nonprofit animal welfare center",
+   "about": "St. Hubert's community programs team collects dog and cat food and supplies to help owners who are struggling financially, so families are not forced to give up pets. Dry and wet food and treats are given out at two partner sites on a monthly schedule and the team says it stands by for emergency needs. Donations of canned food, unopened dry food and treats can be dropped off in the lobby of the Madison shelter every day from 10 AM to 6 PM.",
+   "services": [
+    "free dog and cat food and treats",
+    "emergency pet food on request",
+    "distribution at partner food pantry sites"
+   ],
+   "eligibility": "The Dover site says attendees do not need to be a client; the Morris Plains pantry site asks callers to phone (973) 538-8049 about qualifying for assistance.",
+   "prices": [],
+   "booking": "No sign-up described for the Dover site; for specific items or immediate help call 973-377-2295 or email pethelp@sthuberts.org.",
+   "hours": "Salvation Army Dover Corps, 76 N. Bergen Street, Dover: third Friday of the month 10:30 AM-12 PM. Interfaith Food Pantry, 2 Executive Drive, Morris Plains: first Saturday of the month 10 AM-12 PM. Donation drop-off at Madison shelter daily 10 AM-6 PM.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sthuberts.org/food-bank"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1118,6 +1149,87 @@
      "NJ Department of Health Animal Population Control Low-Cost Spay/Neuter Program",
      "https://www.nj.gov/health/vph/pop-control/index.shtml",
      "already have"
+    ]
+   ]
+  },
+  "Edgewater": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Edgewater Borough rabies clinic page (free vaccines via Bergen County Animal She",
+     "https://www.edgewaternj.org/747/Rabies-Clinic",
+     "already have"
+    ],
+    [
+     "Bergen County Animal Shelter free rabies vaccine clinics",
+     "https://bergencountynj.gov/bergen-county-department-of-health-services/vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "Edgewater Borough dog and cat licensing page",
+     "https://www.edgewaternj.org/444/Dog-Cat-Licensing",
+     "no prices or services published"
+    ],
+    [
+     "Edgewater Borough resources page",
+     "https://www.edgewaternj.org/445/Resources",
+     "no prices or services published"
+    ],
+    [
+     "Bergen County Animal Shelter wish list",
+     "https://bergencountynj.gov/wp-content/uploads/2026/05/Shelter-WishList-2026.pdf",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Hoboken",
+     "https://veg.com/locations/new-jersey/hoboken",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Paramus",
+     "https://bluepearlvet.com/paramus-nj/",
+     "already have"
+    ]
+   ]
+  },
+  "Edison": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Edison Township website",
+     "https://www.edisonnj.org/",
+     "no prices or services published"
+    ],
+    [
+     "Middlesex County rabies clinics",
+     "https://www.middlesexcountynj.gov/Home/Components/Calendar/Event/5209/660",
+     "page would not load"
+    ],
+    [
+     "St. Hubert's Animal Welfare Center Pet Food Bank",
+     "https://sthuberts.org/food-bank",
+     "recorded"
+    ],
+    [
+     "Animal Welfare Association spay/neuter programs",
+     "https://www.awanj.org/spay-neuter-programs",
+     "already have"
+    ],
+    [
+     "NJ Department of Health Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Union",
+     "https://veterinaryemergencygroup.com/locations/union-nj/",
+     "page would not load"
     ]
    ]
   }
