@@ -1303,6 +1303,72 @@
     "https://www.underdogpetrescue.org/contact-3"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Purple Cat Vet (Baldwin)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Baldwin",
+   "street": "1570 10th Ave",
+   "zip": "54002",
+   "website": "https://www.purplecatvet.com/",
+   "service_area": "St. Croix County and the Hudson area, western Wisconsin and eastern Minnesota",
+   "run_by": "nonprofit high-volume low-cost cat spay and neuter clinic (Purple Cat People 501(c)3)",
+   "about": "The Baldwin site of Purple Cat Vet is one of three locations of a nonprofit clinic that spays and neuters cats only and gives select vaccines. It sits behind the Feuerhelm Langer CPA building just off Highway 63, and the clinic warns that GPS directs drivers to the fire department across the street. There are no income requirements. Besides surgery by online appointment, it holds walk-in cat vaccine clinics on posted dates, cash only. It closes at all sites from December 24, 2026 until January 4, 2027.",
+   "services": [
+    "cat spay and neuter",
+    "feral and farm cat package with ear tip, rabies and distemper vaccines",
+    "walk-in rabies and FVRCP vaccine clinics for cats"
+   ],
+   "eligibility": "No income requirements. Cats only. Friendly cats must be under 7 years old (farm and TNR cats excluded) and vaccinated for FVRCP distemper before surgery. $25 non-refundable deposit. Walk-in vaccine clinics need cats in a kennel or live trap; cash only.",
+   "prices": [
+    {
+     "item": "pet cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "farm or feral cat surgery with mandatory ear tip and vaccines",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a surgery appointment through the website; vaccine clinics are walk-in on posted dates, 10am-1pm (Baldwin dates listed through January 28, 2027).",
+   "hours": "Surgery drop-off 8:00-9:30 a.m.; walk-in vaccine clinics 10am-1pm on posted dates",
+   "open_24h_confirmed": false,
+   "payment": "Surgery deposit by card; vaccine clinics cash only; limited financial help by email",
+   "species": "cats only",
+   "src": [
+    "https://www.purplecatvet.com/",
+    "https://www.purplecatvet.com/mobile-locations/",
+    "https://www.purplecatvet.com/low-cost-vaccine-clinics/",
+    "https://www.purplecatvet.com/contact-us/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1499,6 +1565,87 @@
    "searches": 12,
    "records_now": 0,
    "outcomes": []
+  },
+  "Sun Prairie": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Dane County Humane Society",
+     "https://www.giveshelter.org/",
+     "already have"
+    ],
+    [
+     "Madison Cat Project",
+     "https://madisoncatproject.org/",
+     "already have"
+    ],
+    [
+     "Precision Veterinary",
+     "https://precisionveterinary.com/",
+     "already have"
+    ],
+    [
+     "Underdog Vet Services",
+     "https://www.underdogpetrescue.org/",
+     "already have"
+    ],
+    [
+     "WisCARES Pet Care Clinic",
+     "https://wiscares.wisc.edu/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Madison",
+     "https://veg.com/locations/wisconsin/madison",
+     "no prices or services published"
+    ],
+    [
+     "Public Health Madison and Dane County",
+     "https://publichealthmdc.com/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Hudson": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Purple Cat Vet (Baldwin)",
+     "https://www.purplecatvet.com/",
+     "recorded"
+    ],
+    [
+     "Purple Cat Vet (Hayward)",
+     "https://www.purplecatvet.com/",
+     "already have"
+    ],
+    [
+     "Arnell Memorial Humane Society",
+     "https://www.arnellhumane.org/",
+     "not low-cost"
+    ],
+    [
+     "Croix Valley Veterinary Hospital",
+     "https://www.croixvalleyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "St. Croix County Public Health",
+     "https://www.sccwi.gov/759/Public-Health-Resources",
+     "not low-cost"
+    ],
+    [
+     "St. Croix Animal Friends",
+     "https://www.stcroixanimalfriends.org/",
+     "page would not load"
+    ]
+   ]
   }
  }
 }
