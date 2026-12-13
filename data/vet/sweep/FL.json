@@ -333,26 +333,26 @@
    "name": "ASPCA Community Veterinary Clinic in Liberty City",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Miami",
    "street": "1320 NW 62nd St",
    "zip": "33147",
    "phone": "(844) 692-7722",
    "website": "https://clinic.aspca.org/clinics/miami/liberty-city",
-   "service_area": "Miami-Dade County residents",
+   "service_area": "Miami-Dade County residents (serves Hialeah, Homestead and the rest of the county)",
    "run_by": "ASPCA (national nonprofit)",
    "about": "The ASPCA operates a community veterinary clinic in Miami's Liberty City neighborhood that offers basic, preventive and spay/neuter care at discounted prices to Miami-Dade County cat and dog owners with limited financial means. Clients qualify by bringing documentation of public assistance. The clinic uses three pricing tiers; the site lists the most requested services and links to a full price list. Eligibility can be checked through an online form. Rescue organizations may contact the clinic about spay/neuter services.",
    "services": [
     "physical exams",
     "vaccinations",
-    "spay/neuter surgery for cats and dogs",
+    "spay and neuter surgery for cats and dogs",
     "microchips",
-    "preventive care"
+    "basic and preventive care"
    ],
-   "eligibility": "Miami-Dade County residents only, 18 or older. Bring documentation of one of: Public Housing, SSI, Disability/SSD, Medicaid, Welfare, TANF, Food Stamps, WIC, Food and Nutrition Services, or Jackson Memorial Hospital Clinic Care.",
+   "eligibility": "Miami-Dade County residents only, 18 or older. Bring documentation of one of: public housing, SSI, disability/SSD, Medicaid, welfare, TANF, food stamps, WIC, Food and Nutrition Services, or Jackson Memorial Hospital Clinic Care.",
    "prices": [
     {
      "item": "physical exam",
@@ -380,13 +380,15 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call (844) 692-7722 or use the online clinic eligibility form.",
+   "booking": "Call (844) 692-7722 or use the eligibility form on the clinic site; appointments only, no walk-ins.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://clinic.aspca.org/clinics/miami/liberty-city"
+    "https://clinic.aspca.org/clinics/miami/liberty-city",
+    "https://www.aspca.org/miami-initiative/community-veterinary-center",
+    "https://www.aspca.org/miami-initiative/faq-resources-miami-dade-county-residents"
    ],
    "checked": "December 2026"
   },
@@ -5588,6 +5590,138 @@
     "https://hsslc.org/pet-food-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Miami Veterinary Foundation Spay/Neuter Partnership with Miami-Dade Animal Services",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Miami",
+   "phone": "(305) 697-3301",
+   "website": "https://www.miamivetfoundation.org/",
+   "service_area": "Miami-Dade County, through participating private veterinarians",
+   "run_by": "nonprofit foundation led by veterinarians",
+   "about": "The Miami Veterinary Foundation partners with Miami-Dade Animal Services so that income-qualified owners can have pets spayed or neutered at participating private veterinary practices for a minimal co-payment. Community cats are fixed free of charge, with an ear notch and a rabies vaccine, and that cat program has no income test. The foundation reimburses the participating veterinarians. A Find a Vet page on the site lists the practices that take part.",
+   "services": [
+    "subsidized spay and neuter for owned pets",
+    "free community cat spay/neuter with ear notch and rabies vaccine",
+    "participating vet directory"
+   ],
+   "eligibility": "Owned pets: owner must prove receipt of food stamps, TANF, Medicaid or Jackson Memorial Hospital Clinic Care, Veteran status, or Social Security Disability or SSI, with a current valid letter (smart cards not accepted). Community cat program: no income requirement.",
+   "prices": [],
+   "booking": "Choose a participating veterinarian from the foundation's Find a Vet page and bring the proof letter; call (305) 697-3301 with questions.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Minimal co-payment for qualified owners (amount not published).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.miamivetfoundation.org/spay-and-neuter",
+    "https://www.miamivetfoundation.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Project Unleashed (Miami Veterinary Foundation)",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Miami",
+   "phone": "(305) 697-3301",
+   "website": "https://www.miamivetfoundation.org/project-unleashed-1",
+   "service_area": "Miami-Dade County; for under-resourced and homeless pet owners",
+   "run_by": "Miami Veterinary Foundation (nonprofit), volunteer veterinarians",
+   "about": "Project Unleashed is a free monthly wellness clinic for pets of under-resourced and homeless people in Miami-Dade County. It is run by the Miami Veterinary Foundation with volunteer veterinarians, technicians and Miami-Dade College veterinary technician students, and is hosted at Camillus House. No appointment is needed. The clinic runs on the third Sunday of each month, except December, and has served more than 2,000 pets.",
+   "services": [
+    "basic wellness checks",
+    "vaccines",
+    "heartworm testing and prevention",
+    "flea and tick prevention",
+    "deworming",
+    "ear cleaning and nail trims"
+   ],
+   "eligibility": "For pets of under-resourced and homeless owners.",
+   "prices": [],
+   "booking": "No appointment needed; call (305) 697-3301 for details.",
+   "hours": "Third Sunday of each month, except December",
+   "open_24h_confirmed": false,
+   "payment": "Free of charge.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.miamivetfoundation.org/project-unleashed-1",
+    "https://www.miamivetfoundation.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Miami Veterinary Foundation Pets for Life (Liberty City)",
+   "kinds": [
+    "free_vet"
+   ],
+   "city": "Miami",
+   "phone": "(305) 697-3301",
+   "website": "https://www.miamivetfoundation.org/pets-for-life",
+   "service_area": "Liberty City neighborhood, Miami",
+   "run_by": "Miami Veterinary Foundation (nonprofit)",
+   "about": "Pets for Life is a Miami Veterinary Foundation outreach program for pet owners who live in the Liberty City neighborhood of Miami. It provides free veterinary care, supplies, services and information so that pets can stay in their homes, and it aims to remove barriers to affordable veterinary and pet wellness services regardless of income or background. The foundation lists a phone number for questions about the program.",
+   "services": [
+    "free veterinary care",
+    "pet supplies",
+    "pet care information"
+   ],
+   "eligibility": "Pet owners living in Liberty City.",
+   "prices": [],
+   "booking": "Call (305) 697-3301 or email the foundation.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Free.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.miamivetfoundation.org/pets-for-life"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Friends of Miami Animals (FoMA) Pet Assistance Programs",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Miami",
+   "street": "2665 South Bayshore Drive, Suite 1200",
+   "zip": "33133",
+   "website": "https://www.fomapets.org/",
+   "service_area": "Miami-Dade County",
+   "run_by": "501(c)(3) donor-funded nonprofit foundation",
+   "about": "Friends of Miami Animals is a donor-funded nonprofit that supports pet owners across Miami-Dade County rather than running a shelter. Its pet retention work covers medical support, free pet food and supplies, and training help. It funds free spay and neuter grants, supports the free Wellness on Wheels mobile clinic run with Miami-Dade Animal Services, and backs low-cost care through the Animal Welfare Society of South Florida Compassion Care fund and free care in Liberty City through the Miami Veterinary Foundation. Owners fill out a contact form to ask for help.",
+   "services": [
+    "spay/neuter grants",
+    "Wellness on Wheels free mobile wellness care",
+    "pet food and supplies for owners in need",
+    "pet retention medical support referrals",
+    "training support"
+   ],
+   "eligibility": "Owners in need in Miami-Dade County; request help through the contact form.",
+   "prices": [],
+   "booking": "Fill out the assistance form on the FoMA site or email info@fomapets.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fomapets.org/",
+    "https://www.fomapets.org/spay-neuter/",
+    "https://www.fomapets.org/pet-retention/",
+    "https://www.fomapets.org/wow/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7141,6 +7275,97 @@
      "Premier Veterinary Center Fort Pierce",
      "https://www.premierveterinarycenter.com/fort-pierce/emergency-vet-fort-pierce-fl/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Hialeah": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "ASPCA Community Veterinary Clinic in Liberty City",
+     "https://clinic.aspca.org/clinics/miami/liberty-city",
+     "updated"
+    ],
+    [
+     "Miami Veterinary Foundation",
+     "https://www.miamivetfoundation.org/",
+     "recorded"
+    ],
+    [
+     "Project Unleashed",
+     "https://www.miamivetfoundation.org/project-unleashed-1",
+     "recorded"
+    ],
+    [
+     "Friends of Miami Animals",
+     "https://www.fomapets.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Greater Miami",
+     "https://www.humanesocietymiami.org/",
+     "already have"
+    ],
+    [
+     "Miami-Dade Animal Services",
+     "https://www.miamidade.gov/global/animals/home.page",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Hialeah",
+     "https://www.banfield.com/locations/veterinarians/fl/hialeah/hlf",
+     "not low-cost"
+    ],
+    [
+     "Pet Care Clinic of Doral",
+     "https://doralpetcare.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Homestead": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "ASPCA Community Veterinary Clinic in Liberty City",
+     "https://clinic.aspca.org/clinics/miami/liberty-city",
+     "updated"
+    ],
+    [
+     "Miami Veterinary Foundation Pets for Life",
+     "https://www.miamivetfoundation.org/pets-for-life",
+     "recorded"
+    ],
+    [
+     "Friends of Miami Animals",
+     "https://www.fomapets.org/",
+     "recorded"
+    ],
+    [
+     "Farm Share",
+     "https://farmshare.org/",
+     "no prices or services published"
+    ],
+    [
+     "Miami-Dade Animal Services",
+     "https://www.miamidade.gov/animals",
+     "page would not load"
+    ],
+    [
+     "Thrive Pet Healthcare Specialists Miami",
+     "https://www.thrivepetcare.com/locations/florida/miami/southeast-veterinary-referral-center",
+     "page would not load"
+    ],
+    [
+     "Paws for Claws Medical Center",
+     "https://pawsnclawsmiami.com/",
+     "page would not load"
     ]
    ]
   }
