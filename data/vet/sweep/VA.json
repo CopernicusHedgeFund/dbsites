@@ -2226,6 +2226,180 @@
     "https://loudouncommunitycats.squarespace.com/request-tnr-assistance"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Norfolk SPCA Vet Clinic and Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Norfolk",
+   "street": "916 Ballentine Boulevard",
+   "zip": "23504",
+   "phone": "(757) 622-3319",
+   "website": "https://norfolkspca.com/vet-services/",
+   "service_area": "Hampton Roads; open to pets of any owner, no residency or income test",
+   "run_by": "nonprofit SPCA (Norfolk SPCA)",
+   "about": "The Norfolk SPCA runs a public veterinary clinic at its Ballentine Boulevard campus and says it keeps prices affordable, with each appointment helping fund care for shelter animals. There are no income limits and owners do not have to live in Norfolk. A walk-in low-cost vaccine clinic runs six mornings a week, while exams and surgeries are by appointment with a deposit. Surgery appointments are very limited right now and are requested by email. Limit of two pets per household per visit, and the clinic is not an emergency facility.",
+   "services": [
+    "walk-in low-cost vaccine clinic",
+    "wellness and medical exams by appointment",
+    "microchipping with registration included",
+    "heartworm, FeLV and FIV testing",
+    "flea, tick and heartworm preventives",
+    "nail trims",
+    "spay and neuter surgery on a very limited schedule"
+   ],
+   "eligibility": "No income restrictions and no Norfolk residency requirement. Maximum 2 pets per household per visit. Dogs on non-retractable leashes; cats in carriers. No services for litters or breeders. Dogs 6 months and older need a heartworm test.",
+   "prices": [
+    {
+     "item": "vaccine exam fee, altered animals and animals under 8 weeks",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine exam fee, unaltered animals and animals over 8 weeks",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper/parvo vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine Bordetella vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine leptospirosis vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper (FVRCP) vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general deworming",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (registration included)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness or medical exam",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic: walk in Monday to Saturday, first come first served until capacity, first patient seen at 9 AM. Exams and surgeries: appointment only, call 757-622-3319 or email clientservices@norfolkspca.org; a $55 deposit is due at booking and is forfeited with less than 24 hours cancellation notice. Spay/neuter requests: email spayandneuter@norfolkspca.org.",
+   "hours": "Vaccine clinic Mon-Sat 8am-12:30pm (first patient 9am); vet clinic Mon-Fri 9am-6pm by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://norfolkspca.com/vet-services/",
+    "https://norfolkspca.com/vaccine-clinic/",
+    "https://norfolkspca.com/exams-surgeries/",
+    "https://norfolkspca.com/spay-neuter/",
+    "https://norfolkspca.com/locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Norfolk SPCA Emergency Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Norfolk",
+   "street": "916 Ballentine Boulevard",
+   "zip": "23504",
+   "phone": "(757) 622-3319",
+   "website": "https://norfolkspca.com/emergency-pet-pantry/",
+   "service_area": "Norfolk and nearby Hampton Roads; the page states no residency rule",
+   "run_by": "nonprofit SPCA (Norfolk SPCA)",
+   "about": "The Norfolk SPCA keeps an Emergency Pet Pantry for pet owners facing financial hardship. Families check in at the front desk during daily open hours and can get pet food and supplies, though stock can run short. The page limits visits to one per family per month and asks for ID plus proof of rabies vaccination and spay/neuter for pets six months and older. Staff can point owners who need vaccines or surgery to the clinic. The page itself calls the pantry a temporary solution, so call to confirm it is still operating.",
+   "services": [
+    "free emergency pet food and treats",
+    "pet supplies when in stock",
+    "referral to the clinic for vaccines and spay/neuter"
+   ],
+   "eligibility": "For community members facing financial hardship. One visit per family per month. Bring ID. Proof of rabies vaccination and spay/neuter required for pets 6 months and older.",
+   "prices": [],
+   "booking": "Walk in and check in at the front desk during open hours; questions to clientservices@norfolkspca.org or 757-622-3319.",
+   "hours": "Open daily 9:00 AM-4:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://norfolkspca.com/emergency-pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Spay Hampton Roads (SpayHR)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Norfolk",
+   "website": "https://artanimals.org/spayhr/",
+   "service_area": "Hampton Roads, Virginia",
+   "run_by": "nonprofit program of Animal Resources of Tidewater",
+   "about": "Spay Hampton Roads is a program of the nonprofit Animal Resources of Tidewater that has worked since 2010 to make spaying and neutering affordable in Hampton Roads. It says it has made surgery possible for over 6,000 dogs and cats through its owned-pet and community cat programs. The site lists area low-cost clinics and says typical low-cost surgery averages about $100 for cats and $150 for dogs. Owners can apply on its financial assistance form for help with dog and indoor cat surgery. The community cat assistance form is temporarily unavailable.",
+   "services": [
+    "directory of Hampton Roads low-cost spay/neuter clinics",
+    "financial assistance form for spay/neuter of dogs and indoor/pet cats",
+    "guidance on trap-neuter-return for community cats"
+   ],
+   "eligibility": "Assistance form is for dogs and indoor or pet cats, not feral or community cats; the community cat form is temporarily unavailable while funding is reviewed.",
+   "prices": [],
+   "booking": "Fill out the SpayHR Financial Assistance form on the website; contact by email at the address on the contact page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://artanimals.org/spayhr/low-cost-spay-neuter",
+    "https://artanimals.org/spayhr/contact",
+    "https://www.spayhr.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2899,6 +3073,102 @@
      "Henrico County Police Animal Protection Unit",
      "https://henrico.gov/police/animal-protection-unit/",
      "already have"
+    ]
+   ]
+  },
+  "Hampton": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Peninsula Pet Pantry",
+     "https://www.peninsulapetpantry.org/",
+     "already have"
+    ],
+    [
+     "PETA Hampton Roads Spay/Neuter",
+     "https://www.peta.org/about-peta/learn-about-peta/helping-animals-in-hampton-roads/resources-hampton-roads/",
+     "already have"
+    ],
+    [
+     "Peninsula SPCA",
+     "https://peninsulaspca.org/llms.txt",
+     "already have"
+    ],
+    [
+     "Chesapeake Humane Society",
+     "https://www.chesapeakehumane.org/",
+     "already have"
+    ],
+    [
+     "Virginia Beach SPCA Neuter Scooter",
+     "https://vbspca.com/neuter-scooter/",
+     "already have"
+    ],
+    [
+     "Norfolk SPCA",
+     "https://norfolkspca.com/vet-services/",
+     "recorded"
+    ],
+    [
+     "Spay Hampton Roads",
+     "https://artanimals.org/spayhr/low-cost-spay-neuter",
+     "recorded"
+    ],
+    [
+     "Hampton and Peninsula Health Districts rabies resources",
+     "https://www.vdh.virginia.gov/hampton-peninsula/rabies-resources/",
+     "no prices or services published"
+    ],
+    [
+     "City of Hampton",
+     "https://www.hampton.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Herndon": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Fairfax County Animal Services vaccine and microchip clinics",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/vaccinations",
+     "already have"
+    ],
+    [
+     "Fairfax County Spay/Neuter Voucher Program",
+     "https://www.fairfaxcounty.gov/animalservices/petresources/spayneuter",
+     "already have"
+    ],
+    [
+     "Fairfax County Animal Services community cat programs",
+     "https://www.fairfaxcounty.gov/animalservices/community-cats",
+     "no prices or services published"
+    ],
+    [
+     "Fairfax County Department of Family Services pet supply drive",
+     "https://www.fairfaxcounty.gov/familyservices/community-corner/support-dfs-pet-supply-drive",
+     "no prices or services published"
+    ],
+    [
+     "Loudoun County Animal Services Low-Cost Clinics",
+     "https://www.loudoun.gov/3906",
+     "already have"
+    ],
+    [
+     "Petco Vetco vaccination clinics Virginia",
+     "https://stores.petco.com/vaccination-clinics/va",
+     "no prices or services published"
+    ],
+    [
+     "Pets of the Homeless Dulles South pantry",
+     "https://petsofthehomeless.org/get-help/find-locations/dulles-south-food-pantry/",
+     "no prices or services published"
     ]
    ]
   }
