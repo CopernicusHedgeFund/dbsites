@@ -1323,6 +1323,61 @@
     "https://allspecieskinship.org/dog-outreach/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Paws, Claws & More Pet Food Program (Heartfelt Family)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Farmington Hills",
+   "website": "https://www.heartfeltfamilynonprofits.org/paws-claws-and-more",
+   "service_area": "Oakland County and surrounding counties",
+   "run_by": "Heartfelt Family, a nonprofit",
+   "about": "A volunteer-run pet food program in Farmington Hills that helps struggling families and people experiencing homelessness with dog, cat and small-animal food. It sets no income rules and takes a person's word that food is needed. Clients make an appointment by phone and leave their pet at home. Pets must be spayed or neutered within three months of joining the program, and the group helps point families to low-cost vaccine, spay/neuter and microchip programs. Supplies like bedding, leashes and collars are sometimes available.",
+   "services": [
+    "dog, cat and small-animal food, about a month's supply when stock allows",
+    "referrals to low-cost vaccine, spay/neuter, licensing and microchip programs",
+    "bedding, leashes and collars when available"
+   ],
+   "eligibility": "No income guidelines. Appointment required; photo ID and details on the household's animals requested at pickup. Pets must be spayed or neutered within 3 months of joining; proof is required for every animal after the third visit. Food can be collected every 4 weeks.",
+   "prices": [],
+   "booking": "Call or text 248-885-3651 for an appointment. Pickup is at the distribution office, 29200 W 10 Mile Rd, Farmington Hills.",
+   "hours": "By appointment; volunteer-run and hours can change without notice",
+   "open_24h_confirmed": false,
+   "payment": "Free; donations welcome",
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://www.heartfeltfamilynonprofits.org/paws-claws-and-more"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "New Beginnings Animal Rescue Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Royal Oak",
+   "website": "https://www.nbarmichigan.org/pet-food-pantry.html",
+   "service_area": "Oakland County and beyond; no residency rule stated",
+   "run_by": "New Beginnings Animal Rescue (NBAR), a 501(c)(3) nonprofit",
+   "about": "A pet food pantry run by New Beginnings Animal Rescue at its adoption center in Royal Oak. Members can pick up dog and cat food once a month for a temporary stretch of up to three months, then reapply if needs have not changed. Households may receive up to 80 pounds of food for no more than five pets at a time. The food is donated, so brands and supply are not guaranteed, and the pantry says it should supplement what owners buy rather than replace it.",
+   "services": [
+    "donated dog and cat food once a month",
+    "up to 80 lbs of food for up to 5 pets per household"
+   ],
+   "eligibility": "Membership application needed (forms available at the pantry on Sundays). Photo ID required at each pickup. Bring your own clean container. Temporary help of up to 3 months, with reapplication allowed. No new animals added and no breeding while in the program. Not for stray or wild community cats.",
+   "prices": [],
+   "booking": "Visit during pantry hours at 2502 Rochester Rd, Royal Oak; phone 248-543-4070.",
+   "hours": "Pantry open 12-2pm every Sunday, except holiday weekends",
+   "open_24h_confirmed": false,
+   "payment": "Free; donations welcome",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nbarmichigan.org/pet-food-pantry.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1851,6 +1906,82 @@
     [
      "Kalamazoo Humane Society Emergency Pet Food Bank",
      "https://www.kazoohumane.org/petfoodbank",
+     "already have"
+    ]
+   ]
+  },
+  "Farmington": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "New Beginnings Animal Rescue Pet Food Pantry",
+     "https://www.nbarmichigan.org/pet-food-pantry.html",
+     "recorded"
+    ],
+    [
+     "Plaza Veterinary Hospital",
+     "https://www.plazavet.net/",
+     "no prices or services published"
+    ],
+    [
+     "Helping Owners with Pet Expenses (HOPE)",
+     "https://www.helpingownerswithpetexpenses.org/",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "Humane Society of Huron Valley Veterinary Clinic",
+     "https://www.hshv.org/clinic/",
+     "already have"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://www.michiganhumane.org/pet-pantry-program",
+     "already have"
+    ]
+   ]
+  },
+  "Farmington Hills": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Paws, Claws & More Pet Food Program",
+     "https://www.heartfeltfamilynonprofits.org/paws-claws-and-more",
+     "recorded"
+    ],
+    [
+     "Michigan Humane Pet Food Access",
+     "https://michiganhumane.org/pet-food-access/",
+     "already have"
+    ],
+    [
+     "Jeffrey Animal Hospital",
+     "https://jeffreyanimalhospital.net/",
+     "not low-cost"
+    ],
+    [
+     "VETCO Clinics Farmington Hills vaccination clinic",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/farmington-hills-michigan-vaccination-c",
+     "page would not load"
+    ],
+    [
+     "CARES of Farmington Hills",
+     "https://caresfh.org/",
+     "not low-cost"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
      "already have"
     ]
    ]
