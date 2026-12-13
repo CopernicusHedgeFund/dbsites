@@ -2678,6 +2678,74 @@
     "https://www.petpromise.org/petfoodpantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Have A Gay Day Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Dayton",
+   "street": "1902 Needmore Road",
+   "zip": "45414",
+   "phone": "(937) 913-4696",
+   "website": "https://haveagayday.org/pet-pantry/",
+   "service_area": "Dayton area",
+   "run_by": "nonprofit community center",
+   "about": "Have A Gay Day, a Dayton community center, hands out dog food, cat food and pet supplies for personally owned pets when donations allow. Pet food is normally available during its regular Sunday pantry, and an outdoor pet food box extends access beyond pantry hours when stocked. Availability and brands vary week to week. It is not meant for rescues, breeding operations or colony-scale distribution. The center also hosts mobile pet clinics with a partner rescue and the Rascal Unit mobile clinic.",
+   "services": [
+    "dog and cat food during the Sunday pantry",
+    "outdoor pet food box",
+    "treats and supplies when available",
+    "host site for mobile pet clinic days"
+   ],
+   "eligibility": "For personally owned pets of community members; not for rescues, breeding operations or colony-scale distribution.",
+   "prices": [],
+   "booking": "Visit during the Sunday pantry or email through the Pet Pantry page; staff may ask what pets you have and what food you need.",
+   "hours": "Pet food during the regular Sunday pantry",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://haveagayday.org/pet-pantry/",
+    "https://www.haveagayday.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Sinclair College Veterinary Technology Mobile Vet Clinic",
+   "kinds": [
+    "mobile_clinic",
+    "vaccines",
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Dayton",
+   "street": "444 West Third Street",
+   "zip": "45402",
+   "phone": "937-512-3000",
+   "website": "https://sinclair.edu/academics/divisions/hs/vet/sinclair-veterinary-technology-mobile-vet-clinic/",
+   "service_area": "Dayton area; clinics held at community locations that vary through the year or at Sinclair's vet lab",
+   "run_by": "Sinclair College veterinary technology program",
+   "about": "Sinclair College's veterinary technology program runs student clinics for pets of owners facing financial hardship. Owners apply with a client form, then a faculty member contacts them to schedule limited appointment slots. Clinics are held in the community or at Sinclair's vet lab whenever students are trained for the service, and are usually one of three kinds: nail trim and ear cleaning, core vaccinations with a wellness exam, or spay and neuter. It is not a full-service clinic and cannot diagnose or treat sick pets.",
+   "services": [
+    "nail trims and ear cleaning",
+    "core vaccinations and wellness exam",
+    "spay and neuter clinics",
+    "list of lower-cost clinics on request"
+   ],
+   "eligibility": "Owners struggling to provide pet care because of financial hardship; they must submit the Vet Clinic Client Form by email.",
+   "prices": [],
+   "booking": "Fill in the Vet Clinic Client Form by hand and email it to the program; a faculty member then contacts you to schedule.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://sinclair.edu/academics/divisions/hs/vet/sinclair-veterinary-technology-mobile-vet-clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3019,6 +3087,97 @@
      "The Open Shelter",
      "https://www.theopenshelter.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Grove City": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Columbus Humane Essential Care Center",
+     "https://www.columbushumane.org/petfood",
+     "already have"
+    ],
+    [
+     "Franklin County Dog Shelter Community Pet Pantry",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Community-Pet-Pantry",
+     "already have"
+    ],
+    [
+     "Capital City Spay and Neuter Clinic",
+     "https://capitalcityspayandneuter.com/",
+     "already have"
+    ],
+    [
+     "Rascal Unit",
+     "https://www.rascalunit.org/",
+     "already have"
+    ],
+    [
+     "Columbus Dog Connection",
+     "https://columbusdogconnection.com/",
+     "already have"
+    ],
+    [
+     "The Animal Health Organization (TAHO)",
+     "https://animalhealth.us/",
+     "already have"
+    ],
+    [
+     "Cat Welfare Association",
+     "https://catwelfareassociation.squarespace.com/spay-neuter",
+     "already have"
+    ],
+    [
+     "SOS of Ohio",
+     "https://www.sosohio.org/",
+     "closed"
+    ]
+   ]
+  },
+  "Huber Heights": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Dayton Spay & Neuter Clinic",
+     "https://hsdayton.org/veterinary-care/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "Dayton Humane Veterinary Hospital",
+     "https://hsdayton.org/veterinary-care/dayton-humane-veterinary-hospital",
+     "already have"
+    ],
+    [
+     "Humane Society of Greater Dayton Pets for Life",
+     "https://hsdayton.org/programs-services/pets-for-life/",
+     "already have"
+    ],
+    [
+     "MedVet Dayton",
+     "https://www.medvet.com/?p=329",
+     "already have"
+    ],
+    [
+     "Have A Gay Day Pet Pantry",
+     "https://haveagayday.org/pet-pantry/",
+     "recorded"
+    ],
+    [
+     "Sinclair College Veterinary Technology Mobile Vet Clinic",
+     "https://sinclair.edu/academics/divisions/hs/vet/sinclair-veterinary-technology-mobile-vet-clinic/",
+     "recorded"
+    ],
+    [
+     "Montgomery County Animal Resource Center",
+     "https://www.mcohio.org/",
+     "page would not load"
     ]
    ]
   }
