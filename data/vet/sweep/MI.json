@@ -1185,6 +1185,33 @@
     "https://cvm.msu.edu/vetschool-tails/more-than-medicine-michigan-community-street-clinic-brings-veterinary-care-and-compassion-to-those-who-need-it-most"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Macomb County Animal Control Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Clinton Township",
+   "website": "https://www.macombgov.org/departments/animal-control/programs/pet-food-pantry",
+   "service_area": "Macomb County residents in the pantry's service areas; Eastpointe, Mount Clemens, Sterling Heights and Warren are listed as not served",
+   "run_by": "Macomb County Animal Control",
+   "about": "A temporary pet food assistance program run by Macomb County Animal Control for individuals and families in need. Clients must show a valid driver's license or ID and live in a Macomb County community the pantry serves. Pets must be companion animals, not breeding animals, and dogs need a current rabies vaccination and a dog license. The food is donated, so the brand cannot be promised, and no new pets can be added once a household is a client. Pickup is curbside by appointment only.",
+   "services": [
+    "donated dog and cat food",
+    "curbside pickup by appointment"
+   ],
+   "eligibility": "Valid driver's license or ID; live in a served Macomb County community (not Eastpointe, Mount Clemens, Sterling Heights or Warren); companion pets only; dogs need current rabies shot and license; no new pets added while a client.",
+   "prices": [],
+   "booking": "Appointment required for curbside pickup; contact Macomb County Animal Control at 586-469-5115, 21417 Dunham Rd, Clinton Township.",
+   "hours": "Mon-Fri 10am-4pm, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Free; assistance is described as temporary",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.macombgov.org/departments/animal-control/programs/pet-food-pantry"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1562,6 +1589,82 @@
      "Humane Society of Huron Valley Veterinary Clinic",
      "https://www.hshv.org/clinic/",
      "already have"
+    ]
+   ]
+  },
+  "Sterling Heights": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Macomb County Animal Control Pet Food Pantry",
+     "https://www.macombgov.org/departments/animal-control/programs/pet-food-pantry",
+     "recorded"
+    ],
+    [
+     "Macomb County Animal Control Snip Happens spay/neuter",
+     "https://www.macombgov.org/departments/animal-control/snip-happens",
+     "page would not load"
+    ],
+    [
+     "Macomb County Low Cost Pet Vaccine Clinic",
+     "https://www.macombgov.org/departments/animal-control/low-cost-pet-vaccine-clinic",
+     "page would not load"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://www.michiganhumane.org/pet-pantry-program",
+     "already have"
+    ],
+    [
+     "Animal Clinic of Sterling Heights",
+     "https://www.acshvet.com/",
+     "no prices or services published"
+    ],
+    [
+     "North Suburban Veterinary Hospital",
+     "https://www.northsuburbanvet.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Royal Oak": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "PetWellClinic Royal Oak",
+     "https://www.petwellclinic.com/wp/location/royal-oak-mi/",
+     "not low-cost"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://www.michiganhumane.org/pet-pantry-program",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "already have"
+    ],
+    [
+     "Blue Cross Animal Hospital",
+     "https://www.bluecrossvet.net/",
+     "not low-cost"
+    ],
+    [
+     "North Main Animal Hospital",
+     "https://www.northmainanimal.com/",
+     "not low-cost"
     ]
    ]
   }
