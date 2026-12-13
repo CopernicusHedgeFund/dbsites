@@ -3112,6 +3112,114 @@
     "https://www.veterinaryemergencygroup.com/lp/cincinnati"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Cincinnati Animal CARE Community Medical Care Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cincinnati",
+   "website": "https://cincinnatianimalcare.org/",
+   "run_by": "county animal shelter (Cincinnati Animal CARE)",
+   "about": "Cincinnati Animal CARE is a county shelter that says it works with limited resources and offers a limited set of low-cost veterinary services meant to keep pets with their families. Owners request care through an online Community Medical Support Request Form listing dog and cat spay and neuter, exams for illness or injury, and add-on vaccines, dewormer, preventives and microchips at set prices. For needs it cannot cover, the shelter says it refers owners to other low-cost providers.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "physical exam for illness or injury",
+    "DHPP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "rabies vaccine",
+    "bordetella vaccine for dogs",
+    "dewormer",
+    "flea and tick or parasite preventive",
+    "microchip"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay (female)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (male)",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam, illness (diagnostics and treatment extra)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam, injury (diagnostics and treatment extra)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (dog)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer (dog and cat)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog and cat)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Nexgard (dog)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Revolution (cat)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog and cat)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online Community Medical Support Request Form with pet details, medical concerns, records and a photo.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://form.jotform.com/260906797181063"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
