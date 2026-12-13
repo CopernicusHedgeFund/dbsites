@@ -4669,6 +4669,242 @@
     "https://hsnt.org/fort-worth-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Gulf Coast Humane Society Community Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Corpus Christi",
+   "street": "3118 Cabaniss Pkwy",
+   "zip": "78415",
+   "phone": "(361) 225-0845",
+   "website": "https://gchscc.org/community-services/assistance-programs/community-clinics/",
+   "service_area": "Corpus Christi and the Coastal Bend; open to everyone, no income requirement",
+   "run_by": "nonprofit humane society (Gulf Coast Humane Society)",
+   "about": "Drive-thru community clinics at the Gulf Coast Humane Society shelter that combine its low-cost and free services. Owners stay in the car; no appointment or income proof is needed, but only the first 50 pets per clinic are seen and there is a limit of 6 pets per vehicle. Distemper vaccines for dogs and cats are free for everyone, thanks to a Petco Love donation, and other select services are free for owners on government assistance. It does not do wellness exams, sick visits or diagnostics. The society also gives spay/neuter voucher help by email and has a Full Bellies pet food program.",
+   "services": [
+    "free canine and feline distemper vaccines",
+    "rabies and bordetella vaccines",
+    "heartworm and FIV/FeLV tests",
+    "heartworm, flea and tick prevention",
+    "microchips",
+    "deworming",
+    "spay and neuter voucher assistance",
+    "Full Bellies pet food program"
+   ],
+   "eligibility": "Open to everyone with no appointment or income requirement; first 50 pets per clinic, maximum 6 pets per vehicle. Free select services for owners on SNAP, Medicaid, TANF, SSI, WIC or Section 8 with proof of enrollment and a matching government photo ID.",
+   "prices": [
+    {
+     "item": "cat distemper vaccine (HCPCh)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper vaccine (DA2PP)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$10 (free with assistance)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine, dog",
+     "price": "$10 (free with assistance)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test, dog or cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FELV snap test, cat",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general deworming",
+     "price": "$5 (free with assistance)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "MilbeGuard 6-month, 25 lbs or less",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "MilbeGuard 6-month, 25-50 lbs",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "MilbeGuard 6-month, 51-100 lbs",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ProHeart 12 injection, 0-22 lbs",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ProHeart 12 injection, 23-44 lbs",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ProHeart 12 injection, 45-88 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ProHeart 12 injection, 89-120 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog flea/tick, 1 month dose",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat flea/tick, 1 month dose",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment. Drive up to a scheduled clinic and stay in your vehicle; arrive early because only the first 50 pets are seen. Spay/neuter voucher help: email intake@gchscc.org. Cash and card only.",
+   "hours": "Community clinics Wednesdays 9am-11am (listed: Dec 16, Dec 23, Dec 30 2026, Jan 6 2027); shelter lobby and services Mon-Sun 9am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash and card only.",
+   "species": "dogs and cats",
+   "src": [
+    "https://gchscc.org/community-services/assistance-programs/community-clinics/",
+    "https://gchscc.org/community-services/assistance-programs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "People Assisting Animal Control (PAAC) Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Corpus Christi",
+   "street": "5804 Ayers St",
+   "zip": "78415",
+   "phone": "(361) 248-2009",
+   "website": "https://www.ccpaac.org/",
+   "service_area": "Corpus Christi and the Coastal Bend",
+   "run_by": "nonprofit (People Assisting Animal Control)",
+   "about": "Corpus Christi nonprofit veterinary clinic offering a low-cost spay and neuter clinic, a low-cost wellness clinic for annual shots, prevention and heartworm tests, and a low-cost clinic for dogs and cats with minor illnesses such as upper respiratory infections. It also runs trap-neuter-return, Pets for Life, flexible payment plans, heartworm treatment and dental programs. The organization reports more than 9,600 spay/neuter surgeries and 11,500 wellness visits in 2024. A $25 deposit is required when booking spay/neuter.",
+   "services": [
+    "low-cost spay and neuter for cats and dogs",
+    "low-cost wellness clinic with vaccines, heartworm test and prevention",
+    "low-cost sick-pet (TLC) clinic for minor illness",
+    "trap-neuter-return",
+    "Pets for Life program",
+    "flexible payment plans",
+    "heartworm treatment",
+    "dentals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book an appointment through the website or call (361) 248-2009. A $25 deposit is required when booking spay/neuter.",
+   "hours": "Low-cost vaccination clinic hours Mon, Tue, Wed and Sat 8:30am-1pm; closed Thu, Fri, Sun",
+   "open_24h_confirmed": false,
+   "payment": "The site lists flexible payment plans.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ccpaac.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "The Cattery Cat Shelter Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "Corpus Christi",
+   "street": "1237 Saratoga Blvd",
+   "zip": "78417",
+   "phone": "(361) 854-6369",
+   "website": "https://www.thecatterycc.org/",
+   "service_area": "Corpus Christi and the Coastal Bend",
+   "run_by": "nonprofit cat shelter (The Cattery)",
+   "about": "A cage-free cat shelter in Corpus Christi that started the city's first high-quality, high-volume, low-cost spay/neuter clinic for cats and dogs. The clinic site lists spay/neuter appointments, a wellness clinic and a mobile clinic schedule, and the shelter is funded in part by a thrift shop and an antique store. Details and prices are on the clinic pages of the website.",
+   "services": [
+    "low-cost spay and neuter for cats and dogs",
+    "wellness clinic",
+    "mobile clinic",
+    "appointment scheduling"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Schedule an appointment through the clinic section of the website or call (361) 854-6369.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.thecatterycc.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Corpus Christi Animal Care Services",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Corpus Christi",
+   "street": "2626 Holly Rd",
+   "zip": "78415",
+   "phone": "",
+   "website": "https://www.corpuschristitx.gov/department-directory/animal-care-services/get-help/free-microchips/",
+   "service_area": "City of Corpus Christi",
+   "run_by": "City of Corpus Christi animal care services department",
+   "about": "The city animal shelter on Holly Road offers free microchipping and pet registration. City ordinance requires dogs and cats over four months old to be microchipped and registered with Animal Care Services within ten days of getting the pet. A valid rabies vaccine is required before a pet can be licensed or registered. The department's resource pages list local partners for low-cost spay/neuter, vaccines and free pet food.",
+   "services": [
+    "free microchipping",
+    "pet registration"
+   ],
+   "eligibility": "Corpus Christi residents registering a dog or cat; a valid rabies vaccine is required for registration.",
+   "prices": [
+    {
+     "item": "microchip and pet registration",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in to the Holly Road shelter or use the online pet microchip registration form.",
+   "hours": "Mon-Sat 12:00pm-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.corpuschristitx.gov/department-directory/animal-care-services/get-help/free-microchips/",
+    "https://www.corpuschristitx.gov/department-directory/animal-care-services/get-help/low-cost-spayneuter-resources/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5556,6 +5792,49 @@
      "Texas Coalition for Animal Protection Hurst",
      "https://texasforthem.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Corpus Christi": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Gulf Coast Humane Society Community Clinics",
+     "https://gchscc.org/",
+     "recorded"
+    ],
+    [
+     "People Assisting Animal Control (PAAC) Clinic",
+     "https://www.ccpaac.org/",
+     "recorded"
+    ],
+    [
+     "The Cattery Cat Shelter Spay/Neuter Clinic",
+     "https://www.thecatterycc.org/",
+     "recorded"
+    ],
+    [
+     "STAR Group Clinic",
+     "https://stargrouprescue.com/",
+     "recorded"
+    ],
+    [
+     "Corpus Christi Animal Care Services",
+     "https://www.corpuschristitx.gov/department-directory/animal-care-services/get-help/free-microchips/",
+     "recorded"
+    ],
+    [
+     "VCA Oso Creek Animal Hospital and Emergency Center",
+     "https://vcahospitals.com/oso-creek",
+     "recorded"
+    ],
+    [
+     "Peewee's Pet Adoption World and Sanctuary Clinic",
+     "https://www.peeweespaws.com/",
+     "no prices or services published"
     ]
    ]
   }
