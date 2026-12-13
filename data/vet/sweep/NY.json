@@ -1380,6 +1380,503 @@
     "https://www.lollypop.org/services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Humane Society of New York Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "New York",
+   "street": "306 East 59th Street",
+   "zip": "10022",
+   "phone": "212-752-4840",
+   "website": "https://humanesocietyny.org/",
+   "service_area": "New York City; dogs and cats by appointment",
+   "run_by": "nonprofit humane society and no-kill shelter (founded 1904)",
+   "about": "The Humane Society of New York runs a full-service veterinary hospital on East 59th Street in Manhattan, between First and Second Avenues. It describes its care as high-quality and low-cost and says its mission is making affordable veterinary care available to people who need it most. The hospital sees dogs and cats by appointment only. Services run from wellness and vaccine visits to surgery, diagnostics and dentistry. Requests are made through a website widget, or through the Otto app for existing clients, and replies can take 5 to 7 business days.",
+   "services": [
+    "annual wellness and vaccine appointments",
+    "general office and follow-up visits",
+    "spay and neuter surgery",
+    "microchipping",
+    "X-rays",
+    "ultrasound",
+    "echocardiogram",
+    "soft tissue and non-urgent orthopedic surgery",
+    "laser surgery",
+    "biopsy",
+    "dental packages with evaluation, anesthesia, dental X-rays, scaling and extractions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "By appointment only. Existing clients can request through the Otto app; everyone can use the website widget. Expect 5-7 business days for a reply. Surgery check-in is 8:30-9:00 AM.",
+   "hours": "Open 7 days, 9:30 AM-4:00 PM, by appointment only. Closed New Year's Day, Easter, Labor Day, 4th of July, Memorial Day, NYC Marathon Sunday, Thanksgiving and Christmas Day.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietyny.org/",
+    "https://humanesocietyny.org/clinic/veterinary-services/",
+    "https://humanesocietyny.org/clinic/appointments/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Animal Care Centers of NYC Low-Cost End-of-Life Services",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "city": "New York",
+   "service_area": "New York City",
+   "run_by": "Animal Care Centers of NYC (nonprofit that runs the city's shelters)",
+   "about": "Animal Care Centers of NYC offers low-cost humane euthanasia for pets whose owners cannot afford a private veterinarian. Licensed veterinarians and certified euthanasia technicians perform it in a shelter setting. Owners cannot be present during the procedure, and the shelter does not offer private burial or cremation. Owners who want to stay with their pet are pointed to their own veterinarian.",
+   "services": [
+    "low-cost humane euthanasia",
+    "pet loss support resources"
+   ],
+   "eligibility": "Clients whose income may prevent them from using a private veterinarian.",
+   "prices": [],
+   "booking": "See the End-of-Life page on the ACC website for how to request the service.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "website": "https://www.nycacc.org/services/end-of-life/",
+   "src": [
+    "https://www.nycacc.org/services/end-of-life/",
+    "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Animal Care Centers of NYC Community Pets Program",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "New York",
+   "service_area": "New York City; free pop-up vaccine clinics in the Bronx and Queens",
+   "run_by": "Animal Care Centers of NYC (nonprofit that runs the city's shelters)",
+   "about": "The Community Pets Program is an outreach program of Animal Care Centers of NYC aimed at keeping pets with their families. It holds free pop-up vaccine clinics in the Bronx and Queens that give dogs and cats rabies, DA2PP, Bordetella and FVRCP vaccines plus free microchips, and it refers owners to free spay/neuter appointments with partner clinics. ACC does not do spay/neuter surgery itself. The program also offers free dog training, free phone help for cat behavior, and help with pet-related housing problems.",
+   "services": [
+    "free vaccines: rabies, DA2PP, Bordetella, FVRCP",
+    "free microchips",
+    "referrals to free spay/neuter appointments with partners",
+    "free dog training",
+    "free cat behavior help by phone",
+    "tenant advocacy for pet-related housing issues"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact ACC through the Community Resources page for clinic dates and spay/neuter referrals.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.nycacc.org/programs/community-resources/",
+   "src": [
+    "https://www.nycacc.org/programs/community-resources/",
+    "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "ASPCA Community Engagement Program NYC",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "New York",
+   "service_area": "New York City, five boroughs",
+   "run_by": "ASPCA",
+   "about": "The ASPCA's Community Engagement team helps New York City pet owners who cannot afford care. After a referral, staff contact the owner within 48 hours and visit to assess the pet at home. Help can include one-time supplies such as food, leashes and litter, scheduling veterinary care, grooming, shelter for outdoor dogs, community cat education and guidance on surrender. With the NYPD and partners, the ASPCA also hosts free pet vaccination events across the five boroughs, reaching over 1,500 animals a year.",
+   "services": [
+    "access to select veterinary services",
+    "home visits",
+    "one-time supplies including food, leashes and cat litter",
+    "free pet vaccination events",
+    "grooming help",
+    "community cat education"
+   ],
+   "eligibility": "Low-income New York City community members, by referral.",
+   "prices": [],
+   "booking": "Referral; a staff member reaches out within 48 hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.aspca.org/nyc/community-engagement",
+   "src": [
+    "https://www.aspca.org/nyc/community-engagement",
+    "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Neighborhood Cats Spay/Neuter Assistance Program (SNAP)",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "New York",
+   "street": "244 Fifth Ave, Ste 2222",
+   "zip": "10001",
+   "phone": "(212) 662-5761",
+   "website": "https://www.neighborhoodcats.org/snap",
+   "service_area": "New York City",
+   "run_by": "nonprofit (Neighborhood Cats)",
+   "about": "Neighborhood Cats funds spay/neuter for community cats in New York City through SNAP. It is meant for caretakers fixing their own colony cats and for trappers running large TNR projects. Most participants use the low-cost clinics on the group's list, but any clinic qualifies. Funding is decided case by case before surgery; typically surgeries at low-cost clinics are subsidized 100% and include a rabies vaccine and eartip. The group's site also lists NYC clinics that discount spay/neuter for TNR-certified people.",
+   "services": [
+    "funding for community cat spay/neuter",
+    "rabies vaccine and eartip typically included",
+    "list of low-cost NYC spay/neuter providers"
+   ],
+   "eligibility": "TNR-certified individuals working in New York City. Other medical treatment must be pre-approved.",
+   "prices": [],
+   "booking": "Read the program guidelines, complete the one-page application and email it. Schedule surgeries within three months of approval and submit invoices within three months of surgery; reimbursement normally comes in one to two weeks.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Reimbursement after invoice submission.",
+   "species": "community (feral and stray) cats",
+   "src": [
+    "https://www.neighborhoodcats.org/snap",
+    "https://www.neighborhoodcats.org/tnr-in-nyc/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Brooklyn Bridge Animal Welfare Coalition Rescue Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Brooklyn",
+   "street": "76 Montague St",
+   "zip": "11201",
+   "phone": "(917) 426-3335",
+   "website": "https://www.bbawc.org/clinic/",
+   "service_area": "Brooklyn and New York City; open to pet owners and rescuers",
+   "run_by": "nonprofit rescue",
+   "about": "This clinic inside the Brooklyn Cat Cafe offers low-cost spay/neuter for owned cats and surgical and medical services for rescuers working with homeless cats. Every surgery includes FVRCP and rabies vaccines, flea treatment and a microchip. Appointments are booked and prepaid online, each cat needs its own appointment, and rescuers and TNR-certified people register first. Reception help is very limited.",
+   "services": [
+    "spay and neuter for owned and homeless cats",
+    "FVRCP and rabies vaccines",
+    "microchips",
+    "FeLV/FIV tests",
+    "fecal tests",
+    "ear cleaning"
+   ],
+   "eligibility": "Pet owners may book spay/neuter. Rescue-clinic exams and services are for homeless cats only, and rescuers register first.",
+   "prices": [
+    {
+     "item": "neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnant spay",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter or spay with Public Assistance discount",
+     "price": "$90 / $110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP or rabies vaccine (cats over 4 months)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book and prepay online; refunds only with 24 hours notice. Complete the intake form the day before.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment at booking; $40 Public Assistance discount.",
+   "species": "cats",
+   "src": [
+    "https://www.bbawc.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Search and Care Pets and Elders Together (PET)",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "New York",
+   "phone": "212-289-5300",
+   "website": "https://www.searchandcare.org/pets-and-elders-together/",
+   "service_area": "Greater New York area, when eligible",
+   "run_by": "nonprofit (Search and Care)",
+   "about": "Pets and Elders Together has run since 2010 to help older adults keep their companion animals at home. Clients make an Advance Pet Plan with a wallet alert card, can attend workshops on dog and cat care, and are referred to partners such as PAWS NY and local veterinarians and groomers. Based on financial need, stipends may help cover pet food, supplies, grooming, transportation and vet care.",
+   "services": [
+    "stipends for pet food, supplies, grooming, transportation and vet care",
+    "Advance Pet Plan",
+    "pet care workshops",
+    "referrals to veterinarians and groomers"
+   ],
+   "eligibility": "Older adults in the Greater New York area who meet Search and Care's age, financial and geographic criteria.",
+   "prices": [],
+   "booking": "Contact Search and Care at 212-289-5300.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.searchandcare.org/pets-and-elders-together/",
+    "https://www.nyc.gov/site/animalwelfare/resources/support-for-people-with-pets.page"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "NYC Health Department Low-Cost Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "New York",
+   "website": "https://www.nyc.gov/site/doh/health/health-topics/low-cost-spay-and-neuter-clinics.page",
+   "service_area": "New York City (clinics and vans in designated zip codes)",
+   "run_by": "NYC Department of Health and Mental Hygiene",
+   "about": "The NYC Department of Health uses Animal Population Control Program funds to contract the ASPCA for free and low-cost spay and neuter surgery for dogs and cats, through mobile vans and clinics in designated zip codes. Its page also links other low-cost providers, including Brooklyn Bridge Animal Welfare Coalition, Flatbush Veterinary Clinic, Humane Society of New York and Friends of Animals certificates.",
+   "services": [
+    "free or low-cost spay/neuter through the ASPCA",
+    "list of other low-cost providers"
+   ],
+   "eligibility": "Designated zip codes for the ASPCA vans and clinics.",
+   "prices": [],
+   "booking": "See the ASPCA spay/neuter page linked from the Health Department site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nyc.gov/site/doh/health/health-topics/low-cost-spay-and-neuter-clinics.page"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "BluePearl Pet Hospital Midtown NYC",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "New York",
+   "street": "410 W 55th St",
+   "zip": "10019",
+   "phone": "212.767.0099",
+   "website": "https://bluepearlvet.com/new-york-midtown-ny/",
+   "service_area": "Manhattan and New York City",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl's Midtown New York hospital sits on West 55th Street in Manhattan and lists its emergency service as open 24/7 on its own hospital page. Specialty care at the same location is by appointment only. Owners can phone the hospital or send an appointment request through the BluePearl website. The hospital is part of a national hospital group and is not a discount or sliding-scale clinic, so it is recorded here for round-the-clock emergency access only.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the hospital or request an appointment on its website.",
+   "hours": "Emergency 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/new-york-midtown-ny/",
+    "https://bluepearlvet.com/hospital/midtown-nyc/specialties-services/emergency-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "CancerCare Pet Assistance and Wellness (PAW) Program",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "New York",
+   "phone": "800-813-4673",
+   "website": "https://www.cancercare.org/paw",
+   "service_area": "people in cancer treatment who keep a cat or dog at home",
+   "run_by": "nonprofit (CancerCare)",
+   "about": "CancerCare is a national nonprofit that offers free support to people affected by cancer, and its Pet Assistance and Wellness program helps patients in active cancer treatment keep a cat or dog at home. The program provides pet care education, a searchable database of low-cost and free pet services, and limited financial help for pet food, pet walking or sitting, boarding, vaccinations and appointment fees, flea, tick and heartworm medicine and lab fees. Applicants call the toll-free Hopeline.",
+   "services": [
+    "limited financial assistance for pet expenses",
+    "searchable low-cost and free pet services database",
+    "pet care guides and videos"
+   ],
+   "eligibility": "Qualified individuals in active cancer treatment who share their home with a cat or dog.",
+   "prices": [],
+   "booking": "Call the Hopeline at 800-813-HOPE (4673), Mon-Thu 10am-6pm ET, Fri 10am-5pm ET.",
+   "hours": "Hopeline Mon-Thu 10 a.m.-6 p.m. ET, Fri 10 a.m.-5 p.m. ET",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.cancercare.org/paw"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "New York City": {
+   "date": "2026-12-13",
+   "examined": 13,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of New York",
+     "https://humanesocietyny.org/",
+     "recorded"
+    ],
+    [
+     "Animal Care Centers of NYC End-of-Life",
+     "https://www.nycacc.org/services/end-of-life/",
+     "recorded"
+    ],
+    [
+     "Animal Care Centers of NYC Community Pets Program",
+     "https://www.nycacc.org/programs/community-resources/",
+     "recorded"
+    ],
+    [
+     "ASPCA Community Engagement",
+     "https://www.aspca.org/nyc/community-engagement",
+     "recorded"
+    ],
+    [
+     "Neighborhood Cats SNAP",
+     "https://www.neighborhoodcats.org/snap",
+     "recorded"
+    ],
+    [
+     "Brooklyn Bridge Animal Welfare Coalition",
+     "https://www.bbawc.org/clinic/",
+     "recorded"
+    ],
+    [
+     "CancerCare PAW",
+     "https://www.cancercare.org/paw",
+     "recorded"
+    ],
+    [
+     "Search and Care PET",
+     "https://www.searchandcare.org/pets-and-elders-together/",
+     "recorded"
+    ],
+    [
+     "NYC Health Department spay/neuter",
+     "https://www.nyc.gov/site/doh/health/health-topics/low-cost-spay-and-neuter-clinics.page",
+     "recorded"
+    ],
+    [
+     "Animal Haven Community Engagement",
+     "https://animalhaven.org/about/what-we-do/community-engagement",
+     "no prices or services published"
+    ],
+    [
+     "Astoria Animal Society",
+     "https://astoriaanimals.com/",
+     "no prices or services published"
+    ],
+    [
+     "Friends of Animals",
+     "https://friendsofanimals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Puppy Kitty NYCity",
+     "https://www.puppykittynyc.org/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Manhattan": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Midtown NYC",
+     "https://bluepearlvet.com/new-york-midtown-ny/",
+     "recorded"
+    ],
+    [
+     "Humane Society of New York",
+     "https://humanesocietyny.org/",
+     "recorded"
+    ],
+    [
+     "ASPCA Animal Hospital",
+     "https://www.aspca.org/nyc/aspca-animal-hospital",
+     "already have"
+    ],
+    [
+     "Bideawee",
+     "https://bideawee.org/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Medical Center",
+     "https://www.amcny.org/financial-assistance/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Chelsea",
+     "https://veg.com/locations/new-york/chelsea",
+     "no prices or services published"
+    ],
+    [
+     "Neighborhood Cats SNAP",
+     "https://www.neighborhoodcats.org/snap",
+     "recorded"
+    ],
+    [
+     "CancerCare PAW",
+     "https://www.cancercare.org/paw",
+     "recorded"
+    ]
+   ]
+  }
+ }
 }
