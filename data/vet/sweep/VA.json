@@ -1443,6 +1443,120 @@
     "https://fredspca.org/petsprogram/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Richmond SPCA Smoky's Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Mechanicsville",
+   "street": "7088 Mechanicsville Turnpike",
+   "zip": "23111",
+   "phone": "804-368-6232",
+   "website": "https://richmondspca.org/pet-help/veterinary-services/spay-neuter/",
+   "service_area": "Greater Richmond and Virginia shelters and rescues; community cat caretakers in the Richmond area",
+   "run_by": "nonprofit humane society (Richmond SPCA)",
+   "about": "Smoky's is the Richmond SPCA's satellite sterilization clinic in Mechanicsville. It is not a full-service hospital: it performs spay and neuter surgeries, plus a short list of add-on services on the day of surgery, for dogs and cats held by local government animal control agencies and registered 501(c)(3) rescue groups, and it sterilizes and rabies-vaccinates unowned community cats through trap-neuter-vaccinate-return at no charge. Individual owners cannot book their own pets here, and the SPCA points them to other low-cost providers listed on its site. Every animal needs an advance appointment.",
+   "services": [
+    "dog and cat spay and neuter surgery",
+    "free sterilization and rabies vaccine for community cats (TNVR)",
+    "vaccines given at the time of surgery",
+    "free microchips for shelter and rescue pets while supplies last",
+    "heartworm and FeLV/FIV tests at surgery",
+    "flea and tick products at surgery"
+   ],
+   "eligibility": "Pets in the care of local government animal control agencies and registered 501(c)(3) private rescue groups based in Virginia (annual custody records filed with VDACS), and free-roaming unowned community cats. Not open to owned pets of the public.",
+   "prices": [
+    {
+     "item": "cat spay (female)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 50 lb",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 50-75 lb",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 50 lb",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 50-75 lb",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "administration fee per animal",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat sterilization and rabies vaccine (TNVR)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Shelters and rescues register and schedule through the clinic by phone at 804-368-6232 or snip@richmondspca.org (self-service online scheduling, first come first served). Community cat caretakers email communitycats@richmondspca.org. Two business days' notice is required to cancel without a fee.",
+   "hours": "Mon-Thu 7:30 a.m. to 3:30 p.m.; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://richmondspca.org/what-we-do/programs-services/snip",
+    "https://richmondspca.org/pet-help/veterinary-services/spay-neuter/smokys-spay-neuter-clinic-faq/",
+    "https://richmondspca.org/pet-help/veterinary-services/trap-neuter-vaccinate-return/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Richmond Animal League Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Richmond",
+   "street": "11401 International Dr",
+   "zip": "23236",
+   "phone": "",
+   "website": "https://www.ral.org/pet-food-resources",
+   "service_area": "Richmond area; anyone in need may pick up food",
+   "run_by": "nonprofit animal shelter (Richmond Animal League)",
+   "about": "The Richmond Animal League keeps a free pet pantry that gives out donated dog and cat food to people who need help feeding their animals. Since June 1 the food has been kept inside the adoption center because of summer heat. Everything is donated and handed out as is, so supplies and brands vary and the league says it cannot guarantee safety, quality or availability. People can text to ask what is in stock or to arrange pickup outside open hours. The league's page also lists other pet pantries in the Richmond area for times when its own shelves are empty.",
+   "services": [
+    "free dog and cat food",
+    "text-ahead stock check and pickup requests",
+    "referral list of other Richmond-area pet pantries"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during open hours, or text 804-372-5226 to see what is available or ask for a pickup outside those hours.",
+   "hours": "Mon closed; Tue-Fri 10am-5pm; Sat-Sun 1pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ral.org/pet-food-resources"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
