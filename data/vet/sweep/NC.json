@@ -3966,6 +3966,79 @@
     "http://www.sheetspetclinic.com/about-us/directions.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Asheville Humane Society Pet Help Center Financial Assistance",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Asheville",
+   "street": "14 Forever Friend Lane",
+   "zip": "28806",
+   "phone": "(828) 761-2001",
+   "website": "https://www.ashevillehumane.org/get-help/",
+   "service_area": "Buncombe County, NC, including Weaverville",
+   "run_by": "nonprofit humane society",
+   "about": "Asheville Humane Society helps local pet owners get free pet food through partner food pantries around Buncombe County. One listed pantry is Victory Fellowship Worship Center at 450 Aiken Rd in Weaverville, Fridays 12pm to 2pm, (828) 243-3088. The society also says it can help with vaccines, spay/neuter vouchers, flea and tick medication and basic pet supplies. Its page says Buncombe County Animal Shelter rabies vaccines are $5. Pantry days and hours are as listed on the site and may change, so call first.",
+   "services": [
+    "free pet food through partner pantries",
+    "help with vaccines",
+    "spay/neuter vouchers",
+    "flea and tick medication",
+    "basic pet supplies"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine at Buncombe County Animal Shelter",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (828) 761-2001 or text the Pet Help Center at (828) 250-6430.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.ashevillehumane.org/?p=967",
+    "https://www.ashevillehumane.org/get-help/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "MedVet Asheville Emergency Vet and Specialty Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Asheville",
+   "street": "677 Brevard Rd",
+   "zip": "28806",
+   "phone": "(828) 665-4399",
+   "website": "https://www.medvet.com/?p=19334",
+   "service_area": "Asheville, Buncombe County (including Weaverville) and nearby",
+   "run_by": "private emergency and specialty veterinary hospital",
+   "about": "MedVet Asheville is an emergency and specialty animal hospital on Brevard Road in Asheville that serves Buncombe County and the surrounding communities. Its own page says the emergency room is open 24/7, every day of the year, and that pets can come straight in with no appointment. It also lists urgent care, internal medicine and ophthalmology, and says it sees more than 16,000 patients a year. The page publishes no prices, so call the hospital to ask about costs and payment options before you go.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "internal medicine",
+    "ophthalmology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Come straight in; no appointment needed. Phone (828) 665-4399.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/?p=19334"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
