@@ -4936,6 +4936,37 @@
     "https://sdhumane.org/services/community-pet-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "MedVet Campbell 24/7 Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Campbell",
+   "street": "905 Dell Ave.",
+   "zip": "95008",
+   "phone": "408.371.6252",
+   "website": "https://www.medvet.com/?p=19430",
+   "service_area": "Campbell, Los Gatos, San Jose and the South Bay",
+   "run_by": "private veterinary emergency and specialty hospital network",
+   "about": "MedVet Campbell is a private emergency and specialty animal hospital whose own page says the ER is open 24/7 and that pet owners can come straight in 24 hours a day, 365 days a year, with no appointment. Its listed services are emergency medicine, urgent care and cardiology. It describes itself as an extension of a family veterinarian, with an emergency team and board-certified specialists. It is not a low-cost clinic, and the page publishes no prices, so it is listed only as a confirmed round-the-clock emergency option near Los Gatos.",
+   "services": [
+    "24/7 emergency medicine",
+    "urgent care",
+    "cardiology specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time; no appointment needed for emergencies.",
+   "hours": "ER open 24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/?p=19430"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6251,6 +6282,92 @@
      "San Diego Humane Society Community Cat Program",
      "https://sdhumane.org/programs/community-cat-program/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Fremont": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "East Bay SPCA Veterinary Care",
+     "https://eastbayspca.org/vet-clinic",
+     "already have"
+    ],
+    [
+     "Animal Fix Clinic",
+     "https://animalfixclinic.org/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Vaccine Clinics",
+     "https://www.hssv.org/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "Tri-City Animal Shelter Low Cost Services",
+     "https://www.fremont.gov/government/departments/animal-services/tri-city/animal-shelter/services/low-cost-services",
+     "page would not load"
+    ],
+    [
+     "Tri-City Animal Shelter Community Cats",
+     "https://www.fremont.gov/government/departments/animal-services/tri-city/animal-shelter/report/community-cats",
+     "page would not load"
+    ],
+    [
+     "Beacon Veterinary Specialists",
+     "https://www.beaconveterinaryspecialists.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Los Gatos": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "MedVet Campbell",
+     "https://www.medvet.com/?p=19430",
+     "recorded"
+    ],
+    [
+     "Humane Society Silicon Valley Spay Neuter and Vaccine Clinics",
+     "https://www.hssv.org/spay-neuter-vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Vaccine and Wellness",
+     "https://www.hssv.org/vaccine-and-wellness/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Pet Pantry",
+     "https://hssv.org/pet-pantry/",
+     "already have"
+    ],
+    [
+     "SAGE Veterinary Centers Campbell",
+     "https://www.sagecenters.com/campbell/",
+     "already have"
+    ],
+    [
+     "Palo Alto Humane Spay and Neuter",
+     "https://www.paloaltohumane.org/pet-health-assistance/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Santa Clara County Animal Services spay and neuter",
+     "https://animals.santaclaracounty.gov/node/556",
+     "page would not load"
+    ],
+    [
+     "El Gato Veterinary Hospital",
+     "https://elgatovet.com/",
+     "not low-cost"
     ]
    ]
   }
