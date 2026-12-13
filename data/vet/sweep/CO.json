@@ -867,17 +867,17 @@
    "state": "CO",
    "name": "Humane Colorado Community Vaccine Clinics",
    "kinds": [
-    "vaccines",
-    "mobile_clinic",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "mobile_clinic",
+    "vaccines"
    ],
    "city": "Denver",
    "street": "",
    "zip": "",
    "phone": "303.751.5772",
    "website": "https://humanecolorado.org/services/vaccine-clinic/",
-   "service_area": "Denver metro area, including Sheridan; rotating locations",
+   "service_area": "Denver metro area, including Aurora (a drive-thru style clinic at Mershops Town Center at Aurora is listed for December 19, 2026, 9:00 am to 4:00 pm) and Sheridan; rotating locations",
    "run_by": "nonprofit humane society",
    "about": "Humane Colorado holds mobile vaccine clinics at rotating locations around the Denver metro area for owned cats and dogs. The program is meant for owners who need financial help with routine pet care, and no income qualification is required. A short wellness exam is included. Adults with proof of earlier vaccination can receive a 3-year vaccine; without records a 1-year vaccine is given. Appointments are made through the patient portal, with limited walk-ins.",
    "services": [
@@ -932,7 +932,8 @@
    "payment": "Cash and credit cards, due at time of service.",
    "species": "dogs and cats",
    "src": [
-    "https://humanecolorado.org/services/vaccine-clinic/"
+    "https://humanecolorado.org/services/vaccine-clinic/",
+    "https://humanecolorado.org/events/category/vaccine-clinic/"
    ],
    "checked": "December 2026"
   },
