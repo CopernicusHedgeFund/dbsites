@@ -1068,11 +1068,11 @@
    "state": "NC",
    "name": "Spay Neuter Veterinary Clinic of the Sandhills",
    "kinds": [
-    "spay_neuter",
     "low_cost_vet",
-    "vaccines",
     "microchip",
-    "mobile_clinic"
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Fayetteville",
    "street": "2709 Bragg Blvd",
@@ -1081,7 +1081,7 @@
    "website": "https://spayneutervet.org/",
    "service_area": "Cumberland, Harnett and Robeson counties and surrounding counties; satellite surgery office in Lumberton (1400 Linkhaw Rd, by appointment only)",
    "run_by": "veterinary clinic working with the nonprofit Spay Neuter Initiative Program (SNIP)",
-   "about": "A high-volume, low-cost spay and neuter clinic in Fayetteville that also runs a mobile surgical clinic, community vaccination clinics in counties around Cumberland, and a satellite office in Lumberton that is open by appointment only. It does spay and neuter for cats and dogs, vaccines, microchips, heartworm tests and basic wellness exams. Surgery is paid in full when booked. Owners on government assistance can apply to the SNIP fund for a lower rate, and the clinic does not handle complex medical cases or injured pets.",
+   "about": "A high-volume, low-cost spay and neuter clinic in Fayetteville that also runs a mobile surgical clinic, community vaccination clinics in counties around Cumberland, and a satellite office in Lumberton that is open by appointment only. It does spay and neuter for cats and dogs, vaccines, microchips, heartworm tests and basic wellness exams. Surgery is paid in full when booked. Owners on government assistance can apply to the SNIP fund for a lower rate, and the clinic does not handle complex medical cases or injured pets. Feral and community cats are taken on a first-come standby list at the Bragg Boulevard clinic (sign-up sheet at 6:30 AM, two cats per car per day, humane trap required) and all get a rabies shot and ear tip. Wellness visits are drop-off appointments for vaccines, heartworm tests and prevention, flea prevention and bloodwork, and are not for sick or injured pets.",
    "services": [
     "spay and neuter for dogs and cats",
     "cryptorchid neutering",
@@ -1112,6 +1112,31 @@
      "item": "additional fee for pets with a previous C-section",
      "price": "$75",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "late check-in fee (after 8:00 am on surgery day)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge per wellness visit for unaltered pets (credited back if surgery is booked)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "amount lost if surgery is cancelled with less than 7 days notice",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bart's Family Fund owner copay, dog (Robeson County residents; covers surgery, pain medication, rabies vaccine, microchip)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bart's Family Fund owner copay, cat (Robeson County residents)",
+     "price": "$25",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Request an appointment online; surgery requires payment in full at booking and wellness visits require the $25 exam fee. Financial assistance needs an application with proof, and processing can take 2-3 weeks.",
@@ -1124,7 +1149,12 @@
     "https://spayneutervet.org/fayetteville-nc-veterinary-services/",
     "https://spayneutervet.org/pet-spay-and-neuter-fayetteville/",
     "https://spayneutervet.org/spay-neuter-initiative-program/",
-    "https://form.jotform.com/230068431807150"
+    "https://form.jotform.com/230068431807150",
+    "https://snipnc.org/",
+    "https://spayneutervet.org/feral-cats/",
+    "https://spayneutervet.org/financial-assistance/",
+    "https://spayneutervet.org/pet-wellness-fayetteville/",
+    "https://spayneutervet.org/promotions/"
    ],
    "checked": "December 2026"
   },
@@ -5858,6 +5888,87 @@
     [
      "Operation Catnip",
      "https://operationcatnip.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Fayetteville": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Spay Neuter Veterinary Clinic of the Sandhills",
+     "https://spayneutervet.org/",
+     "updated"
+    ],
+    [
+     "Points East Veterinary Emergency Hospital of Fayetteville",
+     "https://pointseastveh.com/",
+     "recorded"
+    ],
+    [
+     "Cumberland County Animal Services",
+     "https://www.cumberlandcountync.gov/departments/animal-services-group/animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "Fayetteville Animal Protection Society",
+     "https://www.fapspet.org/",
+     "not low-cost"
+    ],
+    [
+     "Unchained Cumberland County",
+     "https://www.unchaincc.com/",
+     "page would not load"
+    ],
+    [
+     "Tilted Acres Rescue and Adoption",
+     "https://tararescue.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hendersonville": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Blue Ridge Humane Society SNIP and Low-Cost Clinics",
+     "https://www.blueridgehumane.org/",
+     "recorded"
+    ],
+    [
+     "Blue Ridge Humane Society Vet Assistance",
+     "https://www.blueridgehumane.org/community-services/vet-assistance/",
+     "recorded"
+    ],
+    [
+     "Blue Ridge Humane Society Community Support Market and Pet Food Assistance",
+     "https://www.blueridgehumane.org/community-services/community-pet-food/",
+     "recorded"
+    ],
+    [
+     "Henderson County Spay & Neuter Incentive Program (SNIP)",
+     "https://hendersoncountync.gov/animalservices/page/spay-neuter-incentive-program",
+     "already have"
+    ],
+    [
+     "Foothills Humane Society",
+     "https://www.foothillshumanesociety.org/",
+     "no prices or services published"
+    ],
+    [
+     "Tractor Supply PetVet clinics",
+     "https://www.tractorsupply.com/tsc/cms/petvet",
+     "page would not load"
+    ],
+    [
+     "VEG ER for Pets Asheville",
+     "https://www.veg.com/lp/asheville-nc",
      "already have"
     ]
    ]
