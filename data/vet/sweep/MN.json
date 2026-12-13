@@ -1011,6 +1011,72 @@
     "https://www.animalallies.net/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Minnesotans Supporting Companion Animals for Seniors & the Disabled (MnSCASD)",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet"
+   ],
+   "city": "Shoreview",
+   "street": "",
+   "zip": "",
+   "phone": "(651) 261-5808",
+   "website": "https://mnscasd.org/",
+   "service_area": "Minnesota seniors and people with disabilities on fixed incomes; in-home visits where possible",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "A Minnesota nonprofit that helps seniors and people with disabilities who live on fixed incomes keep their pets. It works to provide free or very low cost licensed veterinary care, in the owner's home when possible, and to make pet supplies available at little or no cost. It is also raising funds to cover in-clinic needs such as surgery, dental care and radiographs that an in-home vet cannot do, and it helps place companion animals with seniors and disabled people.",
+   "services": [
+    "free or very low cost in-home veterinary care for pets of seniors and disabled owners",
+    "pet supplies at little or no cost",
+    "funding goal for in-clinic surgery, dental care and radiographs",
+    "temporary housing for pets during hospital stays"
+   ],
+   "eligibility": "Seniors or people with disabilities living on a fixed income.",
+   "prices": [],
+   "booking": "Call (651) 261-5808 or use the contact form on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals",
+   "src": [
+    "https://mnscasd.org/",
+    "https://mnscasd.org/our-mission",
+    "https://mnscasd.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Ani-Meals (Community Emergency Service)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Minneapolis",
+   "street": "1900 11th Avenue",
+   "zip": "55404",
+   "phone": "612-870-1125",
+   "website": "https://cesmn.org/ani-meals/",
+   "service_area": "Meals on Wheels and Home Delivery neighbors of Community Emergency Service",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Ani-Meals, started in 2015 by Community Emergency Service volunteers, delivers free pet food to clients of the organization's Meals on Wheels and Home Delivery programs who have pets. Volunteers deliver once a month on a Saturday, bringing small-bite dry dog food and canned cat food to the door. The program also helps with pet care such as vaccines, basic exams and spay/neuter services, and serves more than 80 households.",
+   "services": [
+    "monthly free pet food delivery (small-bite dry dog food, canned cat food)",
+    "help with vaccines, basic exams and spay/neuter"
+   ],
+   "eligibility": "Clients of the Meals on Wheels or Home Delivery program who have a pet; contact the program to learn more.",
+   "prices": [],
+   "booking": "Call 612-870-1125 ext. 112 or ask through the Meals on Wheels program.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cesmn.org/ani-meals/",
+    "https://cesmn.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1269,6 +1335,97 @@
      "Vetco Clinics Minnesota",
      "https://www.vetcoclinics.com/services-and-clinics/vaccination-clinics-by-state/minnesota-vaccination-clinics/",
      "page would not load"
+    ]
+   ]
+  },
+  "Blaine": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Blaine",
+     "https://bluepearlvet.com/hospital/blaine-mn/specialties-services/emergency-medicine/",
+     "not low-cost"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Free Pop-Up Wellness Clinics",
+     "https://www.animalhumanesociety.org/resource/pop-wellness-clinics",
+     "already have"
+    ],
+    [
+     "Tri-County Humane Society",
+     "https://tricountyhumanesociety.org/low-cost-spay-neuter/",
+     "already have"
+    ],
+    [
+     "Mission Animal Hospital",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "MnSCASD",
+     "https://mnscasd.org/",
+     "recorded"
+    ],
+    [
+     "Ani-Meals (Community Emergency Service)",
+     "https://cesmn.org/ani-meals/",
+     "recorded"
+    ],
+    [
+     "Access Veterinary Care",
+     "https://myaccessvetcare.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Minnetonka Mills": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VeTouch (University of Minnesota)",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ],
+    [
+     "University of Minnesota Veterinary Medical Center",
+     "https://vmc.umn.edu/clients/payment-options",
+     "not low-cost"
+    ],
+    [
+     "Mission Animal Hospital",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/",
+     "already have"
+    ],
+    [
+     "MnSCASD",
+     "https://mnscasd.org/",
+     "recorded"
+    ],
+    [
+     "Ani-Meals (Community Emergency Service)",
+     "https://cesmn.org/ani-meals/",
+     "recorded"
+    ],
+    [
+     "Tri-County Humane Society",
+     "https://tricountyhumanesociety.org/low-cost-spay-neuter/",
+     "already have"
     ]
    ]
   }
