@@ -2746,6 +2746,117 @@
     "https://sinclair.edu/academics/divisions/hs/vet/sinclair-veterinary-technology-mobile-vet-clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Cleveland APL Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Cleveland",
+   "street": "1729 Willey Avenue",
+   "zip": "44113",
+   "phone": "216-255-5022",
+   "website": "https://clevelandapl.org/programs-services-resources/trap-neuter-return-program",
+   "service_area": "Cleveland and Cuyahoga County, including Parma",
+   "run_by": "nonprofit animal protective league",
+   "about": "The Cleveland Animal Protective League runs a trap-neuter-return program for feral and free-roaming cats at its Animal Welfare Clinic. Cats are fixed, ear-tipped and vaccinated for a flat fee, and can be dropped off Monday to Friday between 8 and 9 am by appointment with the clinic coordinator. Friendly strays may come in a secure carrier; unfriendly cats must be trapped, and the APL rents humane traps with a refundable deposit and gives how-to instructions.",
+   "services": [
+    "spay or neuter of feral and free-roaming cats",
+    "ear tipping",
+    "rabies and FVRCP vaccines",
+    "humane trap rental",
+    "optional FeLV/FIV test, flea treatment and tapeworm injection"
+   ],
+   "eligibility": "Cats in Cleveland city limits and Cuyahoga County at the listed fee.",
+   "prices": [
+    {
+     "item": "cat or kitten spay or neuter with ear tip, rabies and FVRCP vaccines",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental deposit ($50 refunded when returned in working condition)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments required: call the clinic coordinator at 216-255-5022; drop-off Monday-Friday 8-9 am; cats in secure carriers or traps.",
+   "hours": "Drop-off Mon-Fri 8-9 am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://clevelandapl.org/programs-services-resources/trap-neuter-return-program"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Cleveland APL Project CARE",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Cleveland",
+   "street": "1729 Willey Avenue",
+   "zip": "44113",
+   "phone": "216-377-1633",
+   "website": "https://clevelandapl.org/programs-services-resources/project-care/",
+   "service_area": "Residents of the City of Cleveland",
+   "run_by": "nonprofit animal protective league",
+   "about": "Project CARE, the Cleveland APL's Community Animal Retention Effort, helps Cleveland pet owners keep their animals through hard times. Its staff build relationships with owners and link them to care. Services listed include low-cost spay and neuter, one-time emergency medical help through the Peticaid program with restrictions, low-cost flea treatment, off-site wellness clinics, behavior and medical counseling, referrals, and a supplementary pet food pantry for Cleveland residents on an as-needed basis.",
+   "services": [
+    "low-cost spay and neuter",
+    "one-time emergency medical assistance (Peticaid)",
+    "low-cost flea treatment and preventative",
+    "off-site wellness clinics",
+    "supplementary pet food pantry",
+    "counseling and referrals"
+   ],
+   "eligibility": "Residents of the City of Cleveland; Peticaid restrictions apply and the page does not list them. People outside the area may be able to use the Community Pet Clinic instead.",
+   "prices": [],
+   "booking": "Email projectCARE@clevelandapl.org or call 216-377-1633.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://clevelandapl.org/programs-services-resources/project-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Stark County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Canton",
+   "street": "",
+   "zip": "44735",
+   "phone": "",
+   "website": "https://www.starkcountypetfoodpantry.org/",
+   "service_area": "Stark County",
+   "run_by": "all-volunteer charity",
+   "about": "The Stark County Pet Food Pantry is a small all-volunteer charity that gives temporary pet food help to Stark County owners. Applicants send an application with proof of financial need, an ID and a photo of the pet, then are told when to pick up food. Pets must be spayed or neutered to keep receiving help, though the pantry may help with the cost of surgery. It does not help anyone breeding or selling animals and reviews every request case by case.",
+   "services": [
+    "temporary dog and cat food assistance",
+    "possible help with spay or neuter costs"
+   ],
+   "eligibility": "Stark County pet owners with proof of financial need and photo ID; pets must be spayed or neutered to continue receiving help; no breeders or sellers.",
+   "prices": [],
+   "booking": "Complete the online application or email starkpetfoodpantry@gmail.com for a mailed one; you are told when to pick up.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small pets",
+   "src": [
+    "https://www.starkcountypetfoodpantry.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3177,6 +3288,82 @@
     [
      "Montgomery County Animal Resource Center",
      "https://www.mcohio.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "North Canton": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Stark County Pet Food Pantry",
+     "https://www.starkcountypetfoodpantry.org/",
+     "recorded"
+    ],
+    [
+     "AlterClinic Animal Care",
+     "https://www.alterclinic.org/",
+     "already have"
+    ],
+    [
+     "Stark County Veterinary Emergency Clinic",
+     "https://www.starkvet.com/",
+     "already have"
+    ],
+    [
+     "Stark County Humane Society",
+     "https://www.starkcountyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Summit County MABEL Mobile Veterinary Clinic",
+     "https://www.humanesocietysummitcounty.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Summit County Pet Food Assistance",
+     "https://www.humanesocietysummitcounty.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Parma": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cleveland APL Trap-Neuter-Return Program",
+     "https://clevelandapl.org/programs-services-resources/trap-neuter-return-program",
+     "recorded"
+    ],
+    [
+     "Cleveland APL Project CARE",
+     "https://clevelandapl.org/programs-services-resources/project-care/",
+     "recorded"
+    ],
+    [
+     "Cleveland APL Community Pet Clinic",
+     "https://clevelandapl.org/community-pet-clinic/about-us-cpc/",
+     "already have"
+    ],
+    [
+     "PetFix Northeast Ohio",
+     "https://www.petfixneo.org/",
+     "already have"
+    ],
+    [
+     "MedVet Cleveland",
+     "https://www.medvet.com/locations/cleveland/",
+     "already have"
+    ],
+    [
+     "City of Parma",
+     "https://www.parmaoh.gov/",
      "page would not load"
     ]
    ]
