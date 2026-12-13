@@ -3294,6 +3294,260 @@
     "https://www.medvet.com/?p=24526"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Spokane Humane Society Low-Income Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Spokane",
+   "street": "6607 N Havana",
+   "zip": "99217",
+   "phone": "(509) 467-5235 x219",
+   "website": "https://spokanehumanesociety.org/vet-clinic/",
+   "service_area": "Spokane area; low-income pet owners",
+   "run_by": "nonprofit humane society",
+   "about": "Spokane Humane Society's veterinary clinic at its Havana Street campus gives low-income pet owners affordable spay and neuter surgery, vaccines and microchips. People must show they receive a means-tested public assistance program. Appointments are required for both surgeries and the separate vaccine clinic, each with a deposit that is credited to the final bill. A Veterinary Medical Assistance Program (VMAP) also offers reduced fees for non-overnight urgent, preventive and surgical care for qualifying households. The vaccine clinic now requires proof of low-income status when booking.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines at a scheduled vaccine clinic",
+    "microchips",
+    "flea and tick preventatives and dewormer",
+    "Veterinary Medical Assistance Program (reduced-fee non-overnight care)"
+   ],
+   "eligibility": "Low-income households that can show a public assistance program, such as food stamps, Medicaid, CHIP, WIC, HMIS, free or reduced school lunch or Section 8. Monthly income guidelines: 1 person $2,608; 2 $3,526; 3 $4,442; 4 $5,358; 5 $6,276; 6 $7,192; 7 $8,108; 8 $9,024. Proof of public assistance must be attached when booking.",
+   "prices": [
+    {
+     "item": "female dog spay, up to 25 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 26-50 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 51-75 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 76-100 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, up to 25 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 26-50 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 51-75 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 76-100 lbs",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit (credited to bill)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo or FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30 plus tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic deposit (credited to bill)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointment request with proof of public assistance attached; call (509) 467-5235 x219 or email the clinic for VMAP availability.",
+   "hours": "Clinic Mon-Thu 8am-5pm; vaccine clinic Mon 2:30-4:00pm and Tue/Wed 2:00-4:00pm, by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spokanehumanesociety.org/vet-clinic/",
+    "https://spokanehumanesociety.org/services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Spokane Humane Society End of Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Spokane",
+   "street": "6607 N Havana",
+   "zip": "99217",
+   "phone": "(509) 467-5235 x219",
+   "website": "https://spokanehumanesociety.org/end-of-life/",
+   "service_area": "Spokane area; qualified low-income pet owners",
+   "run_by": "nonprofit humane society",
+   "about": "Spokane Humane Society offers one scheduled private euthanasia appointment each weekday afternoon, Monday to Thursday, led by a licensed veterinarian, for qualified low-income pet owners at a flat price. Owners may stay with their pet. Emergency euthanasia for qualified owners may be possible at the main campus on set afternoons depending on staff, but owners cannot be present for those. The society no longer cremates in-house; it works with West Coast Pet Memorial, which bills for cremation separately.",
+   "services": [
+    "scheduled private euthanasia for qualified low-income owners",
+    "emergency euthanasia when staff are available",
+    "cremation arranged through West Coast Pet Memorial"
+   ],
+   "eligibility": "Qualified low-income pet owners; see the veterinary clinic page for the income guidelines.",
+   "prices": [
+    {
+     "item": "private euthanasia appointment",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation through West Coast Pet Memorial",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation through West Coast Pet Memorial",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment required in advance via the website or call (509) 467-5235 x219. Emergency requests: call (509) 362-1767 to check availability.",
+   "hours": "Scheduled euthanasia Monday-Thursday at 4:00 PM; emergency euthanasia Mon and Wed-Sat 1:00-4:00 pm if available",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://spokanehumanesociety.org/end-of-life/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Pet Savers Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Spokane Valley",
+   "street": "12824 E Nora Ave",
+   "zip": "99216",
+   "phone": "509.924.7826",
+   "website": "https://www.petsaversspokane.org/pricing/",
+   "service_area": "Spokane, Spokane Valley and the Inland Northwest; open to all income levels",
+   "run_by": "nonprofit clinic",
+   "about": "Pet Savers is a nonprofit in Spokane Valley that has run affordable spay, neuter and vaccine services for cats and dogs since 2005. Anyone can use the clinic regardless of income, and income-qualified households can apply for extra grants and discounts. It is not a full-service clinic and offers no health care beyond vaccines and surgery. Vaccine clinics run every Tuesday and one Saturday a month. It also takes up to five community cats a day for unplanned surgery with no appointment.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines, microchips and parasite control",
+    "community cat (TNR) surgery",
+    "grants and assistance for income-qualified households"
+   ],
+   "eligibility": "Open to all incomes for standard services. Grants and assistance require proof of household income at or under 2026 limits: 1 person $2,840 a month; 2 $3,713; 3 $4,587; 4 $5,461; 5 $6,335; 6 $7,208; 7 $7,372; add $164 per extra person.",
+   "prices": [
+    {
+     "item": "male dog neuter, up to 20 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, up to 20 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "added per 10 lbs over 20 lbs (dogs)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay or neuter (ear tip required)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 or 3 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brief wellness exam with vaccine visit",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reservation fee to book a dog surgery",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reservation fee to book a cat surgery",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic scheduler (reservation fee required for surgery); email appointments@petsaversspokane.org with questions. Community cats: drop off Mon-Fri 8:30 AM, no appointment.",
+   "hours": "Vaccine clinic every Tuesday 9:30am-3:30pm and one Saturday a month 10am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsaversspokane.org/pricing/",
+    "https://www.petsaversspokane.org/services/vaccines/",
+    "https://www.petsaversspokane.org/grants-assistance",
+    "https://www.petsaversspokane.org/services/community-cats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
