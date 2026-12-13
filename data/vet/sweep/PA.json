@@ -3416,6 +3416,124 @@
     "https://stores.petco.com/pa/bethlehem/vaccinations-bethlehem-pa-2853.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Operation Spay Neuter, Inc.",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic"
+   ],
+   "city": "Butler",
+   "phone": "724-287-SPAY (7729)",
+   "website": "https://operationspayneuter.org/",
+   "service_area": "Butler County, PA",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Operation Spay Neuter is a Butler County nonprofit that pays part of the cost of spay and neuter surgery for pets whose owners have a financial need and for people who care for stray and feral animals. Cat surgeries are done at mobile clinics held at changing locations, using the Animal Friends surgical mobile unit, and the clinics welcome feral cats. Dog surgeries are done at partner veterinary offices in the county. Every surgery is booked by phone. Clinic dates for cats are posted on the group's calendar page.",
+   "services": [
+    "subsidized spay and neuter for cats",
+    "subsidized spay and neuter for dogs",
+    "feral cat friendly mobile clinics",
+    "trapping information for community cats"
+   ],
+   "eligibility": "Help is aimed at owners with a financial need and caretakers of stray or feral animals; the cost is based on the client's income. Kittens must be at least 2 lbs and 2 months old; puppies 3 to 4 months.",
+   "prices": [],
+   "booking": "Call 724-287-SPAY (7729) to book every surgery; check the calendar page for upcoming cat clinic dates. You get a pre-surgery call about fasting.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://operationspayneuter.org/faqs/",
+    "https://operationspayneuter.org/about-us/",
+    "https://operationspayneuter.org/calendar/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Butler County Humane Society Clinics and Spay/Neuter Vouchers",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Renfrew",
+   "street": "1015 Evans City Road",
+   "zip": "16053",
+   "phone": "724-789-1150",
+   "website": "https://www.bchspa.info/",
+   "service_area": "Butler County, PA",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Butler County Humane Society is a private nonprofit no-kill shelter in Renfrew. Besides adoptions it runs a low-cost spay and neuter voucher program for cats, a reimbursement program that covers up to half of a dog spay or neuter for Butler County residents, and microchip and nail trim appointments. Cat vouchers are used at partner veterinary clinics in the area. Dog owners choose their own vet, pay the bill, and send in an itemized receipt for reimbursement. Clinic dates are posted on the events calendar.",
+   "services": [
+    "low-cost cat spay and neuter vouchers",
+    "dog spay and neuter reimbursement program",
+    "microchipping with 24PetWatch registration",
+    "nail trims"
+   ],
+   "eligibility": "Dog reimbursement is for legal residents of Butler County, PA; a copy of a driver's license is required; one voucher per household. Vouchers are non-transferable. Microchip and nail trim visits need a current rabies vaccination certificate (a tag alone is not accepted).",
+   "prices": [
+    {
+     "item": "microchip, includes free 24PetWatch registration",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter reimbursement (maximum)",
+     "price": "up to 50% of cost, maximum $200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cats: email or call, complete paperwork, then pick up a voucher for a participating vet. Dogs: get a voucher, have surgery by the expiry date shown on the site, submit receipt. Nail trims need an appointment by phone.",
+   "hours": "Tue-Sun 11:00 AM-5:00 PM; Monday closed (walk-ins based on staff availability)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bchspa.info/clinics",
+    "https://www.bchspa.info/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "VEG Cranberry Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cranberry Township",
+   "street": "7400 Cranberry Springs Dr",
+   "zip": "16066",
+   "phone": "(878) 213-4209",
+   "website": "https://www.veg.com/lp/cranberry-pa",
+   "service_area": "Butler County and north Pittsburgh area",
+   "run_by": "private emergency hospital (VEG)",
+   "about": "VEG Cranberry is an emergency and urgent care animal hospital in Cranberry Township that states it is open 24 hours every day. It sits off Route 288 (Mars-Criders Road) and treats dogs, cats, rabbits, reptiles, rodents and birds. On-site services include X-rays, ultrasound, endoscopy, lab testing and surgery. Owners may stay with their pet during the visit, even when the pet is hospitalized overnight. Staff will come out to the entrance to help bring a pet inside if you call. Prices are not published on the page.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "X-rays and ultrasound",
+    "endoscopy",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead or walk in; open every day around the clock.",
+   "hours": "Open 24 hours every day",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.veg.com/lp/cranberry-pa"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
