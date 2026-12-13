@@ -592,39 +592,84 @@
   },
   {
    "state": "CA",
+   "name": "Berkeley Humane Spay the Bay",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Berkeley",
    "street": "",
    "zip": "",
-   "phone": "",
-   "prices": [],
+   "phone": "(510) 845-7735",
+   "website": "https://berkeleyhumane.org/spay-the-bay/",
+   "service_area": "Bay Area dog and cat owners; surgeries are done at PetSmart, 1380 Fitzgerald Drive, Pinole while the Berkeley site is under construction",
+   "run_by": "nonprofit humane society",
+   "about": "Spay the Bay is Berkeley Humane's low-cost spay, neuter and vaccine program, started in 2016. Since August 2025 all surgeries take place inside the PetSmart in Pinole because the Berkeley building is closed for construction. Surgery is by appointment for owned dogs and cats, limited to three pets per household per year, with a non-refundable deposit. The clinic is Fear Free Certified, microchips every pet at no extra charge, and warns that the wait for a surgery date is currently one to two months. Low-cost core vaccines are offered on specific days with no appointment.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "standard vet exam",
+    "post-op pain medication",
+    "free microchip with surgery",
+    "rabies vaccine add-on",
+    "low-cost core vaccine days"
+   ],
+   "eligibility": "Owned dogs and cats and puppies and kittens only; maximum 3 pets per household per year; older than 4 months and younger than 5 years; cats at least 3 lbs; dogs 4 to 45 lbs; no brachycephalic breeds; pets with certain health or behavior risks may be declined; rescues, colony caretakers and breeders are not served.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine add-on, dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine add-on, cats",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit, cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit, dog",
+     "price": "$90",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the form on the Spay the Bay page; the date is confirmed only after staff contact you and the deposit is taken. Vaccine days need no appointment.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
-   "eligibility": "",
-   "checked": "December 2026",
-   "service_area": "Berkeley and the East Bay",
-   "booking": "Review the service details, then submit the Appointment Request Form on the Berkeley Humane site.",
-   "name": "Berkeley Humane Spay the Bay",
-   "kinds": [
-    "spay_neuter",
-    "low_cost_vet",
-    "vaccines",
-    "microchip",
-    "pet_food"
-   ],
-   "city": "Berkeley",
-   "website": "https://berkeleyhumane.org/low-cost-spay-neuter-surgeries/",
-   "run_by": "nonprofit humane society",
-   "about": "Berkeley Humane founded Spay the Bay, a program that provides low-cost spay and neuter surgeries by appointment only. Because it is a nonprofit with limited staff, it focuses on essential care for people who cannot afford it elsewhere, does not offer full veterinary services, and warns of long waits. Owners submit an appointment request form, and requests are reviewed in the order received, which can take several weeks. Berkeley Humane also lists low-cost vaccines and microchips at PetSmart Pinole and monthly free pet food for families in need.",
-   "services": [
-    "low-cost spay and neuter surgery by appointment",
-    "low-cost vaccines and microchips at PetSmart Pinole",
-    "monthly free pet food for pet families in need"
-   ],
    "species": "dogs and cats",
    "src": [
     "https://berkeleyhumane.org/low-cost-spay-neuter-surgeries/",
-    "https://berkeleyhumane.org/"
-   ]
+    "https://berkeleyhumane.org/",
+    "https://berkeleyhumane.org/spay-the-bay/"
+   ],
+   "checked": "December 2026"
   },
   {
    "state": "CA",
@@ -5156,6 +5201,221 @@
    "species": "dogs and cats",
    "src": [
     "https://longbeach.gov/press-releases/long-beachs-multi-service-center-selected-as-site-for-pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Vets in Vans",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "dental",
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Berkeley",
+   "street": "",
+   "zip": "",
+   "phone": "(415) 439-0169",
+   "website": "https://www.vetsinvans.org/",
+   "service_area": "East Bay and San Francisco; weekly field clinics at Berkeley Humane (936 Carleton Street, Berkeley) on Mondays and Thursdays and at SF Animal Care and Control on Tuesdays and Wednesdays",
+   "run_by": "nonprofit mobile veterinary clinic",
+   "about": "Vets in Vans is a nonprofit field clinic that brings veterinary care to set weekly locations around the Bay Area. In Berkeley it works out of the Berkeley Humane Behavior and Training Center on Mondays and Thursdays. It offers wellness visits, vaccines, microchips, spay and neuter, surgery, dental work, urgent care for non life threatening problems and humane euthanasia. Surgery prices follow three tiers based on annual household income, and vaccines carry one flat price. It is a field clinic, so a pet in critical condition may be sent on to an emergency hospital.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "microchips",
+    "spay and neuter for dogs and cats",
+    "surgery",
+    "dental procedures",
+    "urgent care for non-life-threatening conditions",
+    "compassionate euthanasia",
+    "flea and tick preventatives"
+   ],
+   "eligibility": "Spay/neuter surgery prices depend on annual household income in three tiers: Tier 1 under $75k, Tier 2 $75k-$125k, Tier 3 $125k+. Urgent care is for non-life-threatening conditions only.",
+   "prices": [
+    {
+     "item": "cat neuter (Tier 1)",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (Tier 1)",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 20 lb (Tier 1)",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 20 lb (Tier 1)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery is by appointment only with a $75 deposit; email info@vetsinvans.org or leave a voicemail. Vaccines, microchips and nail trims are walk-in 10am-2pm (lunch break 12-1pm). Urgent care: try to book first, otherwise walk in; arrive near 10am and expect a long wait.",
+   "hours": "Berkeley: Mondays and Thursdays; San Francisco: Tuesdays and Wednesdays; walk-in services 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and credit cards (Mastercard, Visa, Discover, Amex); payment plans through partners; CareCredit and Scratchpay accepted for surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.vetsinvans.org/pricing",
+    "https://www.vetsinvans.org/vaccines",
+    "https://www.vetsinvans.org/urgentcare",
+    "https://www.vetsinvans.org/spayneuter",
+    "https://www.vetsinvans.org/schedule",
+    "https://berkeleyhumane.org/when-your-pet-cant-wait-timely-veterinary-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Berkeley Humane Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Berkeley",
+   "street": "936 Carleton St",
+   "zip": "94710",
+   "phone": "(510) 845-7735",
+   "website": "https://berkeleyhumane.org/free-pet-food-pantry/",
+   "service_area": "Open to the public; Berkeley and nearby East Bay communities",
+   "run_by": "nonprofit humane society",
+   "about": "Berkeley Humane runs a free pet food pantry once a month at its Behavior and Training Center on Carleton Street. Volunteers hand out a two week supply of dog or cat food on a first come, first served basis, with no appointment needed. The pantry cannot choose brands or formulas and does not supply food for feral cat colony caretakers because of high demand and low supplies. The 2027 dates run monthly, starting with January 3, and the organization also points people to pet food at Berkeley Food Network locations.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "two-week food supply per visit"
+   ],
+   "eligibility": "Open to the public; no appointment. Not available for feral cat colony caretakers.",
+   "prices": [],
+   "booking": "Walk in during pantry hours; first come, first served.",
+   "hours": "Once a month 10am-12pm: Jan 3, Feb 7, Mar 7, Apr 4, May 2, Jun 6, Jul 11, Aug 1, Sep 5, Oct 3, Nov 7, Dec 5 (2027)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://berkeleyhumane.org/free-pet-food-pantry/",
+    "https://berkeleyhumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Friends of the Alameda Animal Shelter Pet Food Pantry and Vaccine Clinic",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Alameda",
+   "street": "1590 Fortmann Way",
+   "zip": "94501",
+   "phone": "(510) 337-8565",
+   "website": "https://www.alamedaanimalshelter.org/resources/healthy-pets-healthy-pets-people.html",
+   "service_area": "Alameda community; people facing financial hardship",
+   "run_by": "nonprofit animal shelter (501(c)(3))",
+   "about": "Friends of the Alameda Animal Shelter runs a Healthy Pets Healthy People program for owners who are struggling financially. A pet food pantry gives dog and cat food and supplies to low income individuals on the second Saturday of each month. A free vaccine clinic for dogs and cats is held on the third Sunday of each month. Both are at the main shelter on Fortmann Way, though the May 2026 vaccine clinic moved to Linnet Corner on Lakehurst Circle. The program also lists a pet loss support group.",
+   "services": [
+    "pet food pantry for dogs and cats",
+    "free vaccine clinic for dogs and cats",
+    "pet loss support group"
+   ],
+   "eligibility": "Pantry is for low-income individuals; the vaccine clinic is described as free for dogs and cats.",
+   "prices": [
+    {
+     "item": "vaccine clinic for dogs and cats",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in on clinic or pantry days. Pantry: second Saturday monthly 9:30am-12pm. Vaccine clinic: third Sunday monthly 9am-12pm (next: December 20, 2026).",
+   "hours": "Pantry second Saturday 9:30am-12pm; vaccine clinic third Sunday 9am-12pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.alamedaanimalshelter.org/resources/pet-food-pantry.html",
+    "https://www.alamedaanimalshelter.org/resources/vaccine-clinic.html",
+    "https://www.alamedaanimalshelter.org/resources/healthy-pets-healthy-pets-people.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Veterinary Emergency Group San Ramon",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "San Ramon",
+   "street": "2431 San Ramon Valley Blvd",
+   "zip": "94583",
+   "phone": "(760) 377-9289",
+   "website": "https://www.veterinaryemergencygroup.com/lp/san-ramon",
+   "service_area": "Contra Costa County, Danville, Dublin and Pleasanton",
+   "run_by": "private emergency hospital",
+   "about": "Veterinary Emergency Group's San Ramon hospital is an emergency room and urgent care clinic for pets in a shopping center on San Ramon Valley Boulevard near Crow Canyon Road. Its own page says it is open 24 hours, seven days a week, holidays included, with no appointments taken: owners call or walk in. It treats all kinds of pets, including exotics, and also serves as a canine blood bank. It is a full price emergency hospital, listed so owners know where overnight emergency care is in the area.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies",
+    "canine blood bank"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call any time; no appointments.",
+   "hours": "Open 24/7, holidays included",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veterinaryemergencygroup.com/lp/san-ramon"
    ],
    "checked": "December 2026"
   }
