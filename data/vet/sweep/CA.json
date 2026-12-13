@@ -6196,6 +6196,81 @@
     "https://bluepearlvet.com/hospital/monterey-ca/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pet Project Foundation Low-Cost Spay and Neuter Assistance",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "San Clemente",
+   "street": "",
+   "zip": "92674",
+   "phone": "",
+   "website": "https://petprojectfoundation.org/fureverfamily/",
+   "service_area": "San Clemente, Dana Point and Capistrano Beach residents first; other qualifying low-income households as funding allows. Surgeries take place in Laguna Hills.",
+   "run_by": "nonprofit partner of the San Clemente-Dana Point Animal Shelter",
+   "about": "Pet Project Foundation, the nonprofit partner of the San Clemente-Dana Point Animal Shelter, sponsors low-cost spay and neuter surgery for dogs and cats owned by low-income households. The surgeries are run by a partner organization, Furever Family, at Healing Hearts Emergency Animal Hospital in Laguna Hills, and applications, scheduling and paperwork go through Furever Family. Owners reserve with a $50 deposit, and the foundation covers the remaining eligible cost if the application is approved and funding is available. Funding is limited and first come, first served. The foundation says it plans its own low-cost surgery clinic later.",
+   "services": [
+    "sponsored spay and neuter for dogs and cats",
+    "surgeries at a partner animal hospital in Laguna Hills"
+   ],
+   "eligibility": "Low-income households, with proof of qualification required. Residents of San Clemente, Dana Point and Capistrano Beach are prioritized; others may qualify as funding allows. Pets must meet the age and health requirements on the application page. Funding is limited and first come, first served.",
+   "prices": [
+    {
+     "item": "deposit to reserve a spay or neuter appointment (non-refundable, applied toward the procedure)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online application with Furever Family and say you were referred by Pet Project Foundation; scheduling and documents are handled by Furever Family.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "$50 non-refundable deposit applied to the surgery; foundation sponsors the rest if approved and funded",
+   "species": "dogs and cats",
+   "src": [
+    "https://petprojectfoundation.org/fureverfamily/",
+    "https://petprojectfoundation.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "BluePearl Pet Hospital Irvine 24/7 Emergency and Specialty",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Irvine",
+   "street": "1371 Reynolds Ave.",
+   "zip": "92614",
+   "phone": "949.833.9020",
+   "website": "https://bluepearlvet.com/hospital/irvine-ca/",
+   "service_area": "Irvine and Greater Orange County; the page names Tustin, Costa Mesa, Lake Forest, Santa Ana, Anaheim, Mission Viejo, Huntington Beach and Newport Beach as nearby",
+   "run_by": "BluePearl (private emergency and specialty hospital group)",
+   "about": "BluePearl Pet Hospital in Irvine says it is a 24-hour emergency and specialty animal hospital open 7 days a week, 365 days a year, including holidays. Owners are asked to call ahead for an emergency, and no appointment is needed. Specialty visits are usually by referral from the primary vet and by appointment. The site also advertises specialty and emergency consultations at $199.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care by appointment",
+    "specialty and emergency consultations advertised at $199"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "specialty and emergency consultation",
+     "price": "$199",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Emergencies: call ahead at 949.833.9020, no appointment necessary. Specialty care by appointment, usually by referral.",
+   "hours": "Emergency 24/7, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://bluepearlvet.com/hospital/irvine-ca/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8175,6 +8250,59 @@
     [
      "Joybound veterinary assistance",
      "https://joybound.org/services/veterinary-assistance",
+     "page would not load"
+    ]
+   ]
+  },
+  "San Clemente": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Pet Project Foundation",
+     "https://petprojectfoundation.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Irvine",
+     "https://bluepearlvet.com/hospital/irvine-ca/",
+     "recorded"
+    ],
+    [
+     "Animal Assistance League of Orange County",
+     "https://www.aaloc.com/",
+     "already have"
+    ],
+    [
+     "OC Animal Care Low-Cost Vaccination Clinic Information",
+     "https://www.ocpetinfo.com/node/356",
+     "already have"
+    ],
+    [
+     "OC Animal Care Pet Food Pantry",
+     "https://www.ocpetinfo.com/news/pet-food-pantry-success",
+     "already have"
+    ],
+    [
+     "Coastal Animal Services Authority",
+     "https://www.danapoint.org/Services/Resident-Resources/Coastal-Animal-Services-Authority",
+     "no prices or services published"
+    ],
+    [
+     "San Clemente-Dana Point Animal Shelter",
+     "https://www.scdpanimalshelter.org/",
+     "page would not load"
+    ],
+    [
+     "City of San Clemente Animal Shelter Services",
+     "https://san-clemente.org/i-am-a-/resident/shelter-questions",
+     "page would not load"
+    ],
+    [
+     "Animal Emergency of South Orange County",
+     "https://www.thrivepetcare.com/locations/california/mission-viejo/animal-urgent-care-soc",
      "page would not load"
     ]
    ]
