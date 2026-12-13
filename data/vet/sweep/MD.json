@@ -550,6 +550,272 @@
     "https://eceah.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Reisterstown",
+   "street": "1601 Nicodemus Road",
+   "zip": "21136",
+   "phone": "410-833-8848",
+   "website": "https://bmorehumane.org/",
+   "service_area": "Baltimore County and surrounding area; open to the community",
+   "run_by": "nonprofit humane society",
+   "about": "The Baltimore Humane Society, operating since 1927, runs a shelter plus a low-cost spay and neuter clinic and a preventive wellness clinic from its Reisterstown campus. The wellness clinic is aimed at low and moderate-income families and is funded by private donors rather than public money. Visits are by appointment with a deposit. Sick or injured animals are not seen and are referred to full-service vets. Public euthanasia is offered on limited days.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "annual wellness exams",
+    "vaccinations",
+    "heartworm and tick-borne disease testing",
+    "feline leukemia and FIV testing",
+    "fecal testing",
+    "microchipping",
+    "flea prevention",
+    "public humane euthanasia (Mondays and Fridays only)",
+    "trap-neuter-return for stray cats"
+   ],
+   "eligibility": "Spay/neuter dogs: 4 months to 7 years, females 5-60 lbs, males 5-80 lbs, current rabies and distemper vaccination, not a brachycephalic breed. Cats: 3 months to 7 years, over 3 lbs, current rabies and distemper, not a hairless or Persian breed. Pets with illness, injury or medical conditions are declined for surgery. Wellness clinic does not see sick or injured animals.",
+   "prices": [
+    {
+     "item": "dog spay (5-60 lbs)",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (5-80 lbs)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (wellness visit, dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP (cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat TNR surgery with ear tip, rabies and FVRCP",
+     "price": "$182",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter and wellness visits are by appointment only, booked online; no walk-ins. A $25 non-refundable deposit reserves a spay/neuter slot. As of December 2026 spay/neuter appointments were listed as full with more availability expected mid December. Wellness line 410-833-8848 ext. 209 or 210.",
+   "hours": "Spay/Neuter Clinic Monday-Friday 8am-4pm; wellness visits Tues, Wed and Thurs 10am-2pm, Saturdays 9am-3pm (site also notes Saturday wellness appointments ending)",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Mastercard and Discover; checks not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bmorehumane.org/veterinary-clinic/spay-neuter-guidelines/",
+    "https://bmorehumane.org/veterinary-clinic/",
+    "https://bmorehumane.org/tnr-program/",
+    "https://bmorehumane.org/about/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Anne Arundel County Animal Services Rabies and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter",
+    "euthanasia",
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "Millersville",
+   "street": "411 Maxwell Frye Road",
+   "zip": "21108",
+   "phone": "(410) 222-8900",
+   "website": "https://www.aacounty.org/animal-services",
+   "service_area": "Anne Arundel County residents (includes Glen Burnie, Annapolis, Severna Park)",
+   "run_by": "county government animal services",
+   "about": "Anne Arundel County Animal Services holds a short outdoor clinic at its Millersville shelter campus offering very cheap rabies shots and microchips for county residents. It also runs a low-cost euthanasia and communal cremation service by appointment, provides pet food and supplies to owners in hardship as resources allow, and has some free spay/neuter for qualifying low-income owners. It does not offer general low-cost spay/neuter to the public.",
+   "services": [
+    "rabies vaccination clinic",
+    "microchip implantation",
+    "low-cost euthanasia and communal cremation",
+    "pet food and supply assistance",
+    "some free spay/neuter for qualifying low-income owners"
+   ],
+   "eligibility": "Clinic attendees must be Anne Arundel County residents. Dogs on a leash, cats in a carrier. Euthanasia requires photo ID showing county residency and proof of ownership.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implantation",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic is first-come in line, weather permitting; no clinics in December 2026; January 2027 dates 01/07/2027 and 01/28/2027, 12PM-3PM. Euthanasia by appointment by phone or email. Pet food help: email ACCFrontDesk@aacounty.org or call (410) 222-3919.",
+   "hours": "Rabies/microchip clinics 12PM-3PM on scheduled dates",
+   "open_24h_confirmed": false,
+   "payment": "Cash or check only at the clinic.",
+   "species": "dogs, cats and ferrets (rabies); pets generally for other services",
+   "src": [
+    "https://www.aacounty.org/node/6787",
+    "https://aacounty.org/node/6790",
+    "https://www.aacounty.org/node/6786",
+    "https://www.aacounty.org/animal-services/pet-health-safety/end-of-life-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Anne Arundel Veterinary Emergency Clinic (AAVEC)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Annapolis",
+   "street": "808 Bestgate Rd",
+   "zip": "21401",
+   "phone": "(410) 224-0331",
+   "website": "https://www.aavec.com/",
+   "service_area": "Annapolis, Edgewater, Severna Park and surrounding areas",
+   "run_by": "private emergency hospital",
+   "about": "A 24-hour emergency and critical care veterinary hospital in Annapolis, with doctors on staff every day around the clock, digital x-ray, ultrasound, an in-house lab and an ICU ward. It is part of the Chesapeake Veterinary Referral Center. Emergency care is for cats and dogs; exotic and pocket pets are not currently seen. Not a low-cost clinic; listed for after-hours emergencies.",
+   "services": [
+    "24-hour emergency care",
+    "critical care ICU",
+    "digital radiography and ultrasound",
+    "in-house laboratory"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (410) 224-0331.",
+   "hours": "Open 24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aavec.com/",
+    "https://www.aavec.com/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "SPCA of Anne Arundel County Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Annapolis",
+   "street": "1815 Bay Ridge Avenue",
+   "zip": "21403",
+   "phone": "410-268-4388",
+   "website": "https://aacspca.org/",
+   "service_area": "Open to the public",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA of Anne Arundel County, a nonprofit based in Annapolis, runs a spay and neuter clinic that is open to the general public by appointment. Owners drop their pet off in the early morning and collect it the same afternoon. The published surgery prices include a brief exam, anesthesia, the operation, an antibiotic injection, pain medication and a nail trim. Extra charges apply for animals in heat, cryptorchid males and flat-faced breeds.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine at time of surgery",
+    "pre-operative bloodwork",
+    "hernia repair add-on"
+   ],
+   "eligibility": "Animals must be at least 12 weeks old, at least 3 lbs and in good health. Dogs on a leash, cats in individual carriers. Bloodwork required for animals 8 years or older.",
+   "prices": [
+    {
+     "item": "dog spay up to 75 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 76-100 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 75 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 76-100 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-op bloodwork",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, online scheduling or call 410-268-4388 ext 123; drop-off 7:30-8:30 AM, pickup 3:00-4:00 PM.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://aacspca.org/spay-neuter-clinic/",
+    "https://aacspca.org/services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -646,6 +912,54 @@
      "Howard County Rabies Prevention",
      "https://howardcountymd.gov/health/rabies-prevention",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Glen Burnie": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Anne Arundel County Animal Services",
+     "https://www.aacounty.org/animal-services",
+     "recorded"
+    ],
+    [
+     "SPCA of Anne Arundel County",
+     "https://aacspca.org/",
+     "recorded"
+    ],
+    [
+     "Anne Arundel Veterinary Emergency Clinic",
+     "https://www.aavec.com/",
+     "recorded"
+    ],
+    [
+     "Glen Burnie Animal Hospital",
+     "https://glenburnievet.com/",
+     "not low-cost"
+    ],
+    [
+     "Spay Spa & Neuter Nook",
+     "https://spayspa.org/",
+     "no prices or services published"
+    ],
+    [
+     "Anne Arundel County Food Bank",
+     "https://aafoodbank.org/",
+     "not low-cost"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA",
+     "https://mdspca.org/",
+     "already have"
     ]
    ]
   }
