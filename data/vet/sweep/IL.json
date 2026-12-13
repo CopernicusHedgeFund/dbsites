@@ -1707,6 +1707,46 @@
     "https://www.mcleancountyil.gov/942/Animal-Registration"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Humane Society of Decatur and Macon County Spay/Neuter Clinic, TNR and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Decatur",
+   "street": "3373 N. Woodford St.",
+   "zip": "62526",
+   "phone": "217-876-0000",
+   "website": "https://www.hsdmc.org/",
+   "service_area": "Macon County; spay/neuter also for owned pets from Sangamon, DeWitt, Piatt, Moultrie, Logan, Shelby and Christian counties",
+   "run_by": "no-kill nonprofit humane society (501(c)(3), mostly volunteer run, founded 1923)",
+   "about": "The Humane Society of Decatur and Macon County runs a spay/neuter clinic for owned pets in Macon County and seven nearby counties, with an online application for low-income owners. Each pet gets surgery, a pain injection, rabies and distemper/parvo vaccines if not already current, and a small green tattoo marking it as sterilized; dogs go home with oral pain medication. The clinic is not full-service, so any later veterinary care is the owner's cost. A trap-neuter-return program serves stray and feral cats in Macon County, and a donation-stocked pet food pantry helps county residents. Clinic slots are limited and a waitlist is in place.",
+   "services": [
+    "spay and neuter for owned dogs and cats",
+    "rabies and distemper/parvo vaccines with surgery",
+    "trap-neuter-return for feral cats in Macon County",
+    "community pet food pantry",
+    "low-income spay/neuter application"
+   ],
+   "eligibility": "Spay/neuter is for owned pets in Macon, Sangamon, DeWitt, Piatt, Moultrie, Logan, Shelby and Christian counties; an online low-income application is offered. TNR is for unowned stray and feral cats in Macon County only. The pet food pantry is for Macon County residents, up to twice per month per person.",
+   "prices": [],
+   "booking": "Call the Spay/Neuter Clinic at (217) 809-1877 or email the clinic (address on the spay/neuter page) to schedule; leave a message if no answer. Appointments are limited and a waitlist is running.",
+   "hours": "Shelter open Wed-Sat 12 noon-4 pm; closed Sun, Mon, Tue and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsdmc.org/",
+    "https://www.hsdmc.org/spayneuter.html",
+    "https://www.hsdmc.org/tnr-trap-neuter-return.html",
+    "https://www.hsdmc.org/community-pet-food-pantry.html",
+    "https://www.hsdmc.org/about-us.html"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
