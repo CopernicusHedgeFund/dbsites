@@ -1031,6 +1031,129 @@
     "https://vcahospitals.com/kalamazoo/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of West Michigan Vaccine Clinics, Kibble Connection and Low-Cost Euthanasia",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "euthanasia"
+   ],
+   "city": "Walker",
+   "street": "3077 Wilson Dr NW",
+   "zip": "49534",
+   "phone": "",
+   "website": "https://www.hswestmi.org/",
+   "service_area": "Grand Rapids and West Michigan",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of West Michigan, based in Walker next to Grand Rapids, runs reduced-cost vaccination clinics, a pet food bank called Kibble Connection, and a low-cost euthanasia service. Its Paw-blic Health Days are open to everyone, while its Outreach Clinics are income-based and cost less. All clinics are by appointment and need a $10 non-refundable exam fee. Since July 1, 2026, pets in its outreach programs must be at least six months old and already spayed or neutered.",
+   "services": [
+    "reduced-cost core vaccines (rabies, distemper, Bordetella, leptospirosis, FVRCP)",
+    "microchipping",
+    "heartworm and FeLV/FIV/heartworm testing",
+    "heartworm and flea/tick prevention",
+    "Kibble Connection pet food bank",
+    "low-cost euthanasia with optional cremation",
+    "pet crisis housing"
+   ],
+   "eligibility": "Paw-blic Health Days are open to the public regardless of income (pets 8 weeks or older). Outreach Clinics are for people receiving government assistance or earning under 200% of the Federal Poverty Level, with photo ID plus proof such as a food assistance, Medicaid, disability or retirement letter, an unemployment statement, or two recent pay stubs for every working household member; pets must be 6 months or older and spayed or neutered. Limit of 5 pets per household. Kibble Connection ongoing food needs low-income proof, covers two animals per household, pets owned at least six months and spayed or neutered; emergency food is available during open adoption hours.",
+   "prices": [
+    {
+     "item": "Paw-blic Health Day dog or cat rabies vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day dog Bordetella vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day dog distemper vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day dog leptospirosis vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day cat FVRCP vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Paw-blic Health Day dog heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Outreach Clinic dog bundle (rabies, distemper, Bordetella)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Outreach Clinic cat bundle (rabies and distemper)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Outreach Clinic single vaccine (rabies, distemper or Bordetella)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Outreach Clinic microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, cat, rabbit or small critter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, dog under 25 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, dog 26-70 lbs",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, dog 70-100 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, dog over 100 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinics are by appointment only through online registration, with a $10 non-refundable exam fee. Outreach Clinic dates listed: March 15, May 17, September 13 and November 8, 2027 (12pm-4pm). Euthanasia is scheduled online with a 7 to 10 business day wait and is not an emergency service. Pet food applications are online or on paper.",
+   "hours": "Outreach clinics 12pm-4pm on listed dates; food bank emergency help during open adoption hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (rabbits and small animals for euthanasia)",
+   "src": [
+    "https://www.hswestmi.org/vaccines.html",
+    "https://www.hswestmi.org/kibble-konnection.html",
+    "https://www.hswestmi.org/euthanasia.html",
+    "https://www.hswestmi.org/petmicrochipping.html",
+    "https://www.hswestmi.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1132,6 +1255,54 @@
      "Kalamazoo Humane Society veterinary clinic (spay/neuter, wellness)",
      "https://www.kazoohumane.org/spayneuter",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Grand Rapids": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of West Michigan",
+     "https://www.hswestmi.org/",
+     "recorded"
+    ],
+    [
+     "C-SNIP",
+     "https://csnip.org/",
+     "page would not load"
+    ],
+    [
+     "Kent County Animal Shelter",
+     "https://accesskent.com/Departments/AnimalShelter/community_resources.htm",
+     "page would not load"
+    ],
+    [
+     "Pleasant Hearts Pet Food Pantry",
+     "https://www.pleasanthearts.org/",
+     "page would not load"
+    ],
+    [
+     "Rebound Pet Food Pantry",
+     "https://reboundpetfoodpantry.org/",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Grand Rapids",
+     "https://bluepearlvet.com/bluepearl-pet-hospital-grand-rapids/",
+     "not low-cost"
+    ],
+    [
+     "VEG East Grand Rapids",
+     "https://veg.com/locations/michigan/east-grand-rapids",
+     "not low-cost"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "page would not load"
     ]
    ]
   }
