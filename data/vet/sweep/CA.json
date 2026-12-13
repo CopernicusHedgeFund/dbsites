@@ -1159,38 +1159,133 @@
    ]
   },
   {
-   "state": "CA",
+   "name": "Woods Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "San Luis Obispo",
    "street": "875 Oklahoma Ave.",
    "zip": "93405",
    "phone": "(805) 543-9316",
-   "prices": [],
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "eligibility": "Healthy, owned dogs and cats; free vaccine clinics are for pets six weeks or older with no history of vaccine reactions (community outdoor cats do not qualify).",
-   "checked": "December 2026",
-   "service_area": "San Luis Obispo County, with a second location in Atascadero (2300 Ramona Rd.)",
-   "booking": "Book spay/neuter online (credit card deposit) or by phone at your preferred location; free vaccine clinics are by appointment.",
-   "city": "San Luis Obispo",
-   "name": "Woods Humane Society",
-   "kinds": [
-    "spay_neuter",
-    "vaccines",
-    "low_cost_vet"
-   ],
    "website": "https://woodshumanesociety.org/spay-neuter",
+   "service_area": "San Luis Obispo County, with a second location in Atascadero (2300 Ramona Rd.)",
    "run_by": "privately funded nonprofit animal shelter",
-   "about": "Woods Humane Society runs a high-volume, low-cost spay and neuter clinic for healthy owned dogs and cats at its San Luis Obispo and Atascadero locations, booked through an online system with a surgery deposit, and trap-neuter-return for community cats with no deposit. With Petco Love it also offers free quarterly pet vaccine clinics, starting March 14, 2026, giving DAPPv for dogs and HCP for cats by appointment to healthy owned pets six weeks or older.",
+   "about": "Woods Humane Society runs a high-volume, low-cost spay and neuter clinic for healthy owned dogs and cats at San Luis Obispo and Atascadero, with weight-based dog prices and flat cat prices published online. It also holds vaccine clinics where distemper and parvo shots are free thanks to Petco Love, sells low-cost rabies shots and microchips, and shares pet food once a month from both shelters, depending on supply. Limited help with surgery costs comes through the Feline Network voucher, an Atascadero city discount and a cats-only fund for North County.",
    "services": [
-    "low-cost spay and neuter for healthy owned dogs and cats",
-    "trap-neuter-return for community cats with no deposit",
-    "free quarterly vaccine clinics with Petco Love"
+    "spay and neuter for dogs and cats",
+    "trap-neuter-return for community cats",
+    "vaccine clinic",
+    "microchips",
+    "monthly pet pantry",
+    "financial assistance for cat surgery"
    ],
+   "eligibility": "Healthy, owned dogs and cats, at least 2 months old and 2 lbs; brachycephalic breeds carry extra anesthesia risk and Dobermans need von Willebrand testing first; vaccines are not given to pets with a history of reactions or illness in the past 48 hours.",
+   "prices": [
+    {
+     "item": "dog spay/neuter under 25 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 26-50 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 51-75 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 76-100 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter over 100 lbs",
+     "price": "$300+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat spay/neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community/feral cat spay/neuter with rabies and ear tip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog deposit",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat deposit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine at vaccine clinic, dogs",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine at vaccine clinic, cats",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter online (credit card deposit) or by phone; dogs over 50 lbs and community cats book by phone. Pet pantry: once a month at either shelter, call 805-543-9316 x 26 or use the web form; stock varies.",
    "species": "dogs and cats",
    "src": [
     "https://woodshumanesociety.org/spay-neuter",
-    "https://woodshumanesociety.org/petco-love-and-woods-humane-society-announce-free-quarterly-pet-vaccine-clinics-beginning-march-14-2026/"
-   ]
+    "https://woodshumanesociety.org/petco-love-and-woods-humane-society-announce-free-quarterly-pet-vaccine-clinics-beginning-march-14-2026/",
+    "https://woodshumanesociety.org/spay-neuter/pricing/",
+    "https://woodshumanesociety.org/spay-neuter/vaccines/",
+    "https://woodshumanesociety.org/pet-pantry/",
+    "https://woodshumanesociety.org/spay-neuter/financial-assistance/"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "hours": "",
+   "payment": ""
   },
   {
    "state": "CA",
@@ -5450,6 +5545,196 @@
     "https://berkeleyca.gov/community-recreation/animal-care-services/animal-shelter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "name": "San Luis Obispo County Animal Services Pet Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "San Luis Obispo",
+   "street": "865 Oklahoma Avenue",
+   "zip": "93405",
+   "phone": "(805) 781-4400",
+   "website": "https://www.slocounty.ca.gov/departments/health-agency/animal-services/services-offered/pet-microchipping",
+   "service_area": "All San Luis Obispo County residents",
+   "run_by": "county animal services",
+   "about": "San Luis Obispo County Animal Services microchips pets at its shelter on Oklahoma Avenue for a standard fee of $30, which covers implanting the chip and enrolling the pet in a national registry. The service is open to all county residents, including people in Arroyo Grande and the rest of South County. Owners can pay extra for expanded registry features. The county page says microchipping is done during business hours without an appointment, while a banner on the same site says microchipping is by appointment only, so call ahead.",
+   "services": [
+    "pet microchip implant",
+    "national microchip registry enrollment"
+   ],
+   "eligibility": "All county residents.",
+   "prices": [
+    {
+     "item": "microchip with registry enrollment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (805) 781-4400; the site banner says microchipping is by appointment only.",
+   "hours": "Normal business hours at the Animal Services Shelter",
+   "species": "pets",
+   "src": [
+    "https://www.slocounty.ca.gov/departments/health-agency/animal-services/services-offered/pet-microchipping",
+    "https://slocounty.ca.gov/departments/health-agency/animal-services/services-offered"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "payment": ""
+  },
+  {
+   "name": "Feline Network of the Central Coast",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "San Luis Obispo",
+   "phone": "(805) 549-9228",
+   "website": "https://felinenetwork.org/",
+   "service_area": "City of San Luis Obispo and South San Luis Obispo County, limited work in coastal communities; no help in North County",
+   "run_by": "volunteer nonprofit humane organization",
+   "about": "Feline Network of the Central Coast is an all volunteer nonprofit based in San Luis Obispo that works on spaying and neutering, care, rescue and adoption of cats and kittens. It works with veterinarians who give discounted fees. Owners can call 805-549-9CAT extension 706 for low cost spay and neuter information for a cat or kitten. It also runs a trap-neuter-return program, lends traps and helps with trapping. Woods Humane Society says the group provides vouchers toward neutering owned cats for people who cannot afford it.",
+   "services": [
+    "low-cost cat spay/neuter information and vouchers",
+    "trap-neuter-return program",
+    "trap loans and trapping help",
+    "cat rescue and adoption"
+   ],
+   "eligibility": "Serves the city of San Luis Obispo, South County and limited coastal communities; not North County.",
+   "booking": "Call 805-549-9CAT (9228) extension 706 for low-cost spay/neuter information.",
+   "species": "cats",
+   "src": [
+    "https://felinenetwork.org/",
+    "https://felinenetwork.org/spay-neuter/",
+    "https://woodshumanesociety.org/spay-neuter/financial-assistance/"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "street": "",
+   "zip": "",
+   "hours": "",
+   "payment": "",
+   "prices": []
+  },
+  {
+   "name": "Yolo County Animal Services Free Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Woodland",
+   "street": "2640 E Gibson Road",
+   "zip": "95776",
+   "website": "https://www.friendsofycas.org/pet-owner-resources",
+   "service_area": "Yolo County residents, including Davis",
+   "run_by": "county animal services with Friends of Yolo County Animal Services",
+   "about": "Yolo County Animal Services hands out free pet food at its Woodland shelter every Wednesday afternoon, according to the Friends of Yolo County Animal Services owner resources page. Volunteers wait at the large gate to the left of the entrance, and people can take a bag of dog food, cat food or cat litter while supplies last. The pantry is open to residents of Yolo County. The same page lists the county's low-cost vaccine clinic as paused because of staff shortages.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "free cat litter"
+   ],
+   "eligibility": "Residents of Yolo County.",
+   "booking": "Walk in Wednesdays; supplies are limited.",
+   "hours": "Wednesdays 12pm-4pm",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.friendsofycas.org/pet-owner-resources"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "phone": "",
+   "payment": "",
+   "prices": []
+  },
+  {
+   "name": "Yolo County Spay/Neuter Group",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Woodland",
+   "website": "https://www.ycfspayneuter.com/",
+   "service_area": "Yolo County, including Davis, Woodland and West Sacramento",
+   "run_by": "volunteer 501(c)(3) rescue and low-cost spay/neuter group",
+   "about": "The Yolo County Spay/Neuter Group is a volunteer nonprofit founded in 2016 that offers trap-neuter-return, low cost spay and neuter, adoptions and rescue for cats and dogs in Yolo County. It runs on donations and is raising money for a low-cost mobile spay and neuter clinic and later a permanent clinic. Its site asks people not to phone about adoptions or appointments and to use email only.",
+   "services": [
+    "low-cost spay and neuter",
+    "trap-neuter-return",
+    "rescue and adoption"
+   ],
+   "booking": "Email only; calls about appointments are not returned.",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.ycfspayneuter.com/"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "hours": "",
+   "payment": "",
+   "eligibility": "",
+   "prices": []
+  },
+  {
+   "name": "Yolano Veterinary Service Low-Cost Mobile Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Woodland",
+   "street": "154 West Main",
+   "zip": "95695",
+   "website": "https://www.dogandcatshots.com/",
+   "service_area": "Mobile clinics across Sacramento, Yolo, Solano and Contra Costa areas and the Central Valley; Saturday stop in Woodland",
+   "run_by": "private mobile vaccination service (Yolano Vet)",
+   "about": "Yolano Vet runs low cost mobile pet vaccination clinics at parking lots around Northern California, by scheduled appointment with payment online. The Saturday stop in the Davis area is Woodland, at San Bruno Bowl on West Main, with Sacramento area stops on Saturdays and Sundays. Cat prices are listed at $20 for the RCP shot, $20 for rabies and $40 for both, and puppies and kittens get a free wormer with the purchase of shots.",
+   "services": [
+    "dog vaccinations",
+    "cat vaccinations",
+    "free wormer for puppies and kittens with shots",
+    "heartworm, flea and tick products"
+   ],
+   "prices": [
+    {
+     "item": "cat RCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine alone",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat RCP and rabies together",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, booked and paid online through the clinic's account system.",
+   "hours": "Saturday and Sunday clinics; see the locations page",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dogandcatshots.com/",
+    "https://www.dogandcatshots.com/locations/",
+    "https://www.dogandcatshots.com/kitten-and-cat-vaccinations-in-sacramento/"
+   ],
+   "state": "CA",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "phone": "",
+   "payment": "",
+   "eligibility": ""
   }
  ],
  "cities2": {
@@ -7022,6 +7307,92 @@
     [
      "Oakland Animal Services",
      "https://oaklandanimalservices.org/resources/low-cost-vet-services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Arroyo Grande": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Woods Humane Society",
+     "https://woodshumanesociety.org/spay-neuter",
+     "updated"
+    ],
+    [
+     "San Luis Obispo County Animal Services",
+     "https://www.slocounty.ca.gov/departments/health-agency/animal-services",
+     "recorded"
+    ],
+    [
+     "Feline Network of the Central Coast",
+     "https://felinenetwork.org/",
+     "recorded"
+    ],
+    [
+     "C.A.R.E.4Paws",
+     "https://www.care4paws.org/",
+     "already have"
+    ],
+    [
+     "VCA Arroyo Grande Animal Hospital",
+     "https://vcahospitals.com/arroyo-grande/hospital",
+     "not low-cost"
+    ],
+    [
+     "Sacramento SPCA",
+     "https://www.sspca.org/clinics",
+     "already have"
+    ]
+   ]
+  },
+  "Davis": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Yolo County Animal Services Free Pet Food Pantry (Friends of YCAS)",
+     "https://www.friendsofycas.org/",
+     "recorded"
+    ],
+    [
+     "Yolo County Spay/Neuter Group",
+     "https://www.ycfspayneuter.com/",
+     "recorded"
+    ],
+    [
+     "Yolano Veterinary Service",
+     "https://www.dogandcatshots.com/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Davis",
+     "https://www.banfield.com/veterinarians/ca/davis/dvs",
+     "not low-cost"
+    ],
+    [
+     "UC Davis School of Veterinary Medicine community clinics",
+     "https://www.vetmed.ucdavis.edu/",
+     "page would not load"
+    ],
+    [
+     "Yolo County Animal Services",
+     "https://yolocounty.gov/government/general-government-departments/community-services/animal-services",
+     "page would not load"
+    ],
+    [
+     "Sacramento SPCA",
+     "https://www.sspca.org/clinics",
+     "already have"
+    ],
+    [
+     "VetCo Clinics",
+     "https://www.vetcoclinics.com/",
      "page would not load"
     ]
    ]
