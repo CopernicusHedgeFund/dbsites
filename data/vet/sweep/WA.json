@@ -3579,6 +3579,157 @@
     "https://spokanehumanesociety.org/vet-clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "SpokAnimal Dorothy Clark Animal Center Low-Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Spokane",
+   "street": "715 N Crestline St",
+   "zip": "99202",
+   "phone": "(509) 534-4253",
+   "website": "https://spokanimal.org/services-clinic/",
+   "service_area": "Spokane area",
+   "run_by": "nonprofit animal shelter",
+   "about": "SpokAnimal runs a low-cost clinic at its Spokane campus that offers spay and neuter surgery for dogs and cats by appointment Monday through Thursday. A deposit is required when booking and is not refundable. Owners can add vaccines, a microchip, bloodwork or a nail trim at the time of surgery. Feral cats can be dropped off in live traps on set weekday mornings. The walk-in vaccine clinic is currently listed as temporarily closed.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines added at surgery",
+    "microchips",
+    "FIV/FeLV testing",
+    "bloodwork for pets age 7 and older",
+    "feral cat trap-neuter-return drop-off"
+   ],
+   "eligibility": "No income requirement is stated on the pages read.",
+   "prices": [
+    {
+     "item": "female dog spay, up to 25 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 26-50 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 51-60 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 61-70 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 71-80 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 81-90 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 91-100 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, up to 25 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 26-50 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 51-60 lbs",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 61-70 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 71-80 lbs",
+     "price": "$235",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 81-90 lbs",
+     "price": "$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 91-100 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine, each",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee with vaccines",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bloodwork, age 7+",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "src": [
+    "https://spokanimal.org/services-spay-and-neuter/",
+    "https://spokanimal.org/services-vaccines/",
+    "https://spokanimal.org/services-clinic/"
+   ],
+   "checked": "December 2026",
+   "booking": "Appointment required; spay/neuter deposit of $50 for dogs or $25 for cats, non-refundable",
+   "hours": "Clinic 7:30am-4:30pm Monday-Thursday",
+   "species": [
+    "dogs",
+    "cats"
+   ]
   }
  ],
  "cities2": {
