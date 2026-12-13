@@ -2400,6 +2400,199 @@
     "https://www.spayhr.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Pet Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Stephens City",
+   "street": "201 Centre Dr.",
+   "zip": "22655",
+   "phone": "540-868-0000",
+   "website": "https://petneuter.org/",
+   "service_area": "Stephens City and the Shenandoah Valley; Loudoun County lists it as a low-cost spay/neuter option for Loudoun residents including Sterling",
+   "run_by": "private low-cost spay/neuter clinic",
+   "about": "Clinic in Stephens City that has operated at its location for more than ten years and offers spay and neuter surgery for cats and small dogs at published low prices. Open to all pets regardless of owner income. Feral and domestic cats are accepted. Vaccines, flea treatment, a microchip and nail trims can be added on surgery day. Appointments only; payment is taken when you book.",
+   "services": [
+    "cat spay and neuter",
+    "small dog spay and neuter (under 25 lbs, under 5 years)",
+    "feral cat surgery",
+    "rabies and FVRCP vaccines",
+    "feline leukemia vaccine",
+    "FeLV/FIV test",
+    "AKC Reunite microchip",
+    "umbilical hernia repair",
+    "nail trim"
+   ],
+   "eligibility": "All pets welcome regardless of income. Cats must be over 3 pounds and 3 months old. Dogs: small breeds only, under 25 lbs and under 5 years old; no cryptorchid dogs.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay if pregnant",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid cat neuter",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay if pregnant",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$20/dose",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$28/dose",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "AKC Reunite microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only. The site says to call Spay Today at 304-728-8330 to schedule surgery at this clinic, or call the clinic at 540-868-0000 (3:00-5:00 pm Monday-Thursday) or email. Drop-off 8-9am, pick-up 4-5pm. 24 hours notice needed to cancel; $25 fee otherwise.",
+   "hours": "Mon-Thu 3:00-5:00pm (phone and office)",
+   "open_24h_confirmed": false,
+   "payment": "Visa, Mastercard, Discover and cash; payment due when you book.",
+   "species": "cats and small dogs",
+   "src": [
+    "https://petneuter.org/",
+    "https://petneuter.org/services/",
+    "https://petneuter.org/contact-us/",
+    "https://www.loudoun.gov/3906/Low-Cost-Resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Veterinary Community Outreach",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Berryville",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://veterinarycommunityoutreach.com/",
+   "service_area": "Clarke County VA and surrounding communities; Loudoun County lists it as a low-cost vaccine option",
+   "run_by": "volunteer-run nonprofit (501(c)(3))",
+   "about": "Volunteer-run nonprofit in Berryville providing low-cost and no-cost preventive pet care since 2019 to families who cannot easily afford veterinary care, and to local rescue groups. Offers vaccines, microchips and deworming by online appointment and at walk-up clinic events, plus cat spay and neuter by appointment. Prices are the same for everyone at every clinic. It does not treat sick pets or offer grooming.",
+   "services": [
+    "rabies vaccine",
+    "cat and dog distemper vaccines",
+    "bordetella, leptospirosis and Lyme vaccines for dogs",
+    "microchips",
+    "deworming",
+    "cat spay and neuter"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (cats and dogs)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper (FVRCP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper (DAPP/DHPP)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming for puppies and kittens",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for vaccines, microchips and deworming or for cat spay/neuter; walk-ups welcome at clinic events, with dates posted on its Facebook page. Cats in carriers, dogs on leashes. Rabies vaccine from 12 weeks of age; kittens at least 3 lbs.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash only at clinics.",
+   "species": "dogs and cats (spay/neuter cats only)",
+   "src": [
+    "https://veterinarycommunityoutreach.com/",
+    "https://www.loudoun.gov/3906/Low-Cost-Resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3259,6 +3452,97 @@
     [
      "Portsmouth Humane Society Facebook-free website old address",
      "https://www.portsmouthhumane.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Smithfield": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Isle of Wight County Animal Services",
+     "https://www.isleofwightus.net/269/Animal-Services",
+     "page would not load"
+    ],
+    [
+     "Isle of Wight County Humane Society",
+     "https://iowhumane.org/",
+     "page would not load"
+    ],
+    [
+     "VBSPCA Clinic",
+     "https://vbspca.com/vbspca-clinic/",
+     "already have"
+    ],
+    [
+     "PETA Hampton Roads",
+     "https://www.peta.org/spayneuter",
+     "already have"
+    ],
+    [
+     "Anicira",
+     "https://anicira.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Sterling": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Loudoun County Animal Services",
+     "https://www.loudoun.gov/3906/Low-Cost-Resources",
+     "already have"
+    ],
+    [
+     "Humane Society of Loudoun County",
+     "https://humaneloudoun.org/",
+     "already have"
+    ],
+    [
+     "Loudoun Pet Pantry",
+     "https://www.loudoun.gov/petpantry",
+     "already have"
+    ],
+    [
+     "Loudoun Hunger Relief",
+     "https://loudounhunger.org/",
+     "already have"
+    ],
+    [
+     "Anicira",
+     "https://anicira.org/",
+     "already have"
+    ],
+    [
+     "Pet Neuter Clinic",
+     "https://petneuter.org/",
+     "recorded"
+    ],
+    [
+     "Veterinary Community Outreach",
+     "https://veterinarycommunityoutreach.com/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Sterling",
+     "https://www.banfield.com/veterinarians/va/sterling/abd",
+     "not low-cost"
+    ],
+    [
+     "ShotVet",
+     "https://shop.shotvet.com/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Medical Center of Cascades",
+     "https://www.acmcascades.com/",
      "page would not load"
     ]
    ]
