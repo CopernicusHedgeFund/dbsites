@@ -3167,6 +3167,133 @@
     "https://www.bfhs.com/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Southwest Washington CHOW Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Vancouver",
+   "street": "1100 NE 192nd Ave",
+   "zip": "98684",
+   "phone": "360.693.4746",
+   "website": "https://southwesthumane.org/services/pet-food-assistance",
+   "service_area": "Clark and Cowlitz counties; pick up in Vancouver, Longview or at the ReTails thrift store",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society for Southwest Washington runs a pet food assistance program called CHOW that is open to any family or individual who needs help feeding a pet. Food can be picked up at the Vancouver shelter through the Animal Admissions door on the south side, at the Longview shelter adoption lobby, or at the checkout counter of its ReTails Thrift Store in Vancouver. The society also supplies pet food to local food banks, but says supply there is not guaranteed.",
+   "services": [
+    "free pet food pick-up at shelter and thrift store",
+    "pet food supplied to partner food pantries"
+   ],
+   "eligibility": "Open to any family or individual in need; no income test stated.",
+   "prices": [],
+   "booking": "No appointment stated; pick up during regular business hours. Call 360.693.4746 option 7 with questions.",
+   "hours": "Regular business hours; Vancouver lost and found services open daily noon-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://southwesthumane.org/services/pet-food-assistance",
+    "https://southwesthumane.org/about-us/hours-and-location"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Southwest Washington HELP Initiative",
+   "kinds": [
+    "bill_help",
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Vancouver",
+   "street": "1100 NE 192nd Ave",
+   "zip": "98684",
+   "phone": "360.693.4746",
+   "website": "https://southwesthumane.org/services/financial-support",
+   "service_area": "Clark, Cowlitz and Skamania counties",
+   "run_by": "nonprofit humane society",
+   "about": "The HELP Initiative from the Humane Society for Southwest Washington gives income-qualified households in Clark, Cowlitz and Skamania counties help paying for non-emergency veterinary care, including spay and neuter and preventive care such as vaccines, flea and tick treatment, deworming and microchips. It does not pay for emergency or urgent care, wounds and fractures, cancer treatment, ongoing therapy for chronic conditions, regular dental care or existing bills. Funding is limited. Owners request help by email with details about the pet and the care needed.",
+   "services": [
+    "help paying for spay and neuter",
+    "help paying for vaccines, flea and tick treatment, deworming and microchips"
+   ],
+   "eligibility": "Residents of Clark, Cowlitz or Skamania counties under household income limits. Clark County: 1 person $71,900 or less; 2 $82,150; 3 $92,400; 4 $102,650; 5 $110,900; 6 $119,100. Cowlitz County: 1 $58,350 or less; 2 $66,700; 3 $75,050; 4 $83,350; 5 $90,050; 6 $96,700. No emergency care and no existing bills.",
+   "prices": [],
+   "booking": "Email the Community Medicine team with details about your pet and the care needed (address on the Financial Support page).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://southwesthumane.org/services/financial-support"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Humane Society for Southwest Washington End of Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Vancouver",
+   "street": "1100 NE 192nd Ave",
+   "zip": "98684",
+   "phone": "360.213.2621",
+   "website": "https://southwesthumane.org/services/end-of-life-services",
+   "service_area": "Clark and Cowlitz counties",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society for Southwest Washington offers humane euthanasia and cremation options by appointment to income-qualified families in Clark and Cowlitz counties. Fees vary by animal type and size and are confirmed with the family before service. Because of space limits, owners cannot be present at this service; people who want to be present can book at the society's Community Veterinary Clinic instead. It cannot take emergency cases.",
+   "services": [
+    "humane euthanasia by appointment",
+    "cremation options"
+   ],
+   "eligibility": "Income-qualified families. Household income limits: Clark County 1 person $71,900 or less, 2 $82,150, 3 $92,400, 4 $102,650, 5 $110,900, 6 $119,100; Cowlitz County 1 $58,350 or less, 2 $66,700, 3 $75,050, 4 $83,350, 5 $90,050, 6 $96,700.",
+   "prices": [],
+   "booking": "Email to make an appointment; availability is limited. Vancouver campus phone 360.213.2621.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://southwesthumane.org/services/end-of-life-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "MedVet Vancouver",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Vancouver",
+   "street": "2913 NE 72nd Dr",
+   "zip": "98661",
+   "phone": "360.839.2704",
+   "website": "https://www.medvet.com/?p=24526",
+   "service_area": "Vancouver, Clark County and the Portland, Oregon area",
+   "run_by": "private specialty and emergency hospital group",
+   "about": "MedVet Vancouver is an emergency and specialty animal hospital that says its ER is open 24 hours a day, seven days a week, every day of the year, with no appointment needed for emergencies. It treats dogs and cats and offers emergency medicine, critical care, surgery, internal medicine, oncology, neurology and radiology. It is a full-price hospital, listed here only as a round-the-clock emergency option.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "internal medicine",
+    "oncology",
+    "neurology and radiology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies, no appointment needed; calling ahead is possible at 360.839.2704.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.medvet.com/?p=24526"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4085,6 +4212,49 @@
      "The NOAH Center Spay & Neuter Clinic",
      "https://www.thenoahcenter.org/spayneuterclinic/",
      "already have"
+    ]
+   ]
+  },
+  "Salmon Creek": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society for Southwest Washington CHOW Pet Food Assistance",
+     "https://southwesthumane.org/services/pet-food-assistance",
+     "recorded"
+    ],
+    [
+     "Humane Society for Southwest Washington HELP Initiative",
+     "https://southwesthumane.org/services/financial-support",
+     "recorded"
+    ],
+    [
+     "Humane Society for Southwest Washington End of Life Services",
+     "https://southwesthumane.org/services/end-of-life-services",
+     "recorded"
+    ],
+    [
+     "Humane Society for Southwest Washington Community Veterinary Clinic",
+     "https://southwesthumane.org/cvc",
+     "already have"
+    ],
+    [
+     "Humane Society for Southwest Washington Mobile Veterinary Clinic",
+     "https://southwesthumane.org/mvc",
+     "already have"
+    ],
+    [
+     "MedVet Vancouver",
+     "https://www.medvet.com/?p=24526",
+     "recorded"
+    ],
+    [
+     "Pacific NW Pet ER and Specialty Center",
+     "https://www.pnwpet.com/",
+     "page would not load"
     ]
    ]
   }
