@@ -1205,6 +1205,72 @@
     "https://www.apcsm.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "MetroWest Humane Society Pet Food Outreach",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Ashland",
+   "street": "30 Pond St",
+   "zip": "01721",
+   "phone": "508-875-3776",
+   "website": "https://metrowesthumanesociety.org/",
+   "service_area": "MetroWest towns with partner pantries: Ashland, Holliston, Hopkinton, Upton, Grafton, Franklin",
+   "run_by": "volunteer-led nonprofit no-kill cat shelter",
+   "about": "MetroWest Humane Society is a volunteer-led, no-kill cat shelter in Ashland. Its food outreach program collects donated dog and cat food, repackages large bags into 1.0 and 2.5 pound bags at the shelter, and delivers it to partner food pantries so households can pick up pet food while choosing groceries for themselves. Each partner pantry sets its own eligibility rules. Quantity and brands vary month to month because the program runs only on donations. Food for pets other than dogs and cats is not provided, and kitty litter is the one non-food item always offered.",
+   "services": [
+    "dog and cat food packets through partner food pantries",
+    "kitty litter when available",
+    "trapping and TNR information",
+    "spay and neuter assistance referral to the Massachusetts Animal Coalition map"
+   ],
+   "eligibility": "Each partner food pantry has its own eligibility requirements; contact the pantry directly.",
+   "prices": [],
+   "booking": "Pick up pet food at a partner pantry: Ashland Food Pantry, Holliston Pantry Shelf, Project Just Because (Hopkinton), the Food Pantry at United Parish of Upton, Grafton Food Bank or Franklin Food Pantry. Questions to the shelter by phone 508-875-3776.",
+   "hours": "Shelter by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://metrowesthumanesociety.org/community-outreach/",
+    "https://metrowesthumanesociety.org/hours-and-location/",
+    "https://metrowesthumanesociety.org/spay-neuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Gifford Cat Shelter Cat Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Brighton",
+   "street": "30 Undine Rd",
+   "zip": "02135",
+   "phone": "617-787-8872",
+   "website": "https://www.giffordcatshelter.org/",
+   "service_area": "Boston area",
+   "run_by": "licensed no-kill cat shelter nonprofit",
+   "about": "Gifford Cat Shelter in Brighton has run a cat food pantry since 2020 for people who need help feeding their cats. Each household receives two weeks of food at a time, for up to three months. The pantry does not supply beds, litter, toys, medication or prescription diets. Food is picked up at the shelter seven days a week during posted pantry hours. The shelter also accepts donated cat food through a bin outside its main office, delivery to its address or online wish lists.",
+   "services": [
+    "free cat food, two weeks at a time",
+    "pickup seven days a week",
+    "donation drop-off bin for cat food"
+   ],
+   "eligibility": "For those in need of cat food; up to 3 months per household.",
+   "prices": [],
+   "booking": "Pick up at the shelter; call 617-787-8872 with questions.",
+   "hours": "Pantry pickup 10 am-4 pm, seven days a week",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.giffordcatshelter.org/food-pantry",
+    "https://www.giffordcatshelter.org/visit"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1387,6 +1453,64 @@
      "MSPCA-Angell Clinic Boston (Larson Kelly Community Clinic)",
      "https://www.mspca.org/clinics",
      "already have"
+    ]
+   ]
+  },
+  "Medford": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "MetroWest Humane Society",
+     "https://metrowesthumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Gifford Cat Shelter",
+     "https://www.giffordcatshelter.org/",
+     "recorded"
+    ],
+    [
+     "Somerville Animal Food Pantry (Rescue Allies)",
+     "https://www.rescueallies.com/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell West Emergency and Critical Care",
+     "https://www.mspca.org/waltham_services/emergency-and-critical-care/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Lowell Partners for Pets",
+     "https://www.mspca.org/pet_resources/lowell-partners-for-pets/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "Lowell Humane Society",
+     "https://www.lowellhumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Thrive Pet Healthcare Medford",
+     "https://www.thrivepetcare.com/locations/massachusetts/medford/thrive-pet-healthcare-at-medford",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Cambridge",
+     "https://veterinaryemergencygroup.com/locations/cambridge-ma",
+     "no prices or services published"
+    ],
+    [
+     "Massachusetts Animal Fund voucher program",
+     "https://www.mass.gov/info-details/spayneuter-voucher-program",
+     "page would not load"
     ]
    ]
   }
