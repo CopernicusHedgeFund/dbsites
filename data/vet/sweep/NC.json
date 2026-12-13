@@ -2505,6 +2505,97 @@
     "https://lakenormanhumane.org/food-bank/",
     "https://lakenormanhumane.squarespace.com/food-bank"
    ]
+  },
+  {
+   "state": "NC",
+   "name": "Small Wonders Animal Society",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Wake Forest",
+   "street": "",
+   "zip": "",
+   "phone": "(828)215-2735",
+   "website": "https://www.smallwondersanimalsociety.org/",
+   "service_area": "Underserved communities across North Carolina; based in Wake Forest",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Small Wonders Animal Society is a nonprofit that aims to cut shelter intake by helping owners who struggle with the cost of pet care. It pays for or supports essential medical care, pet medicines and spay/neuter surgery, supplies food, outdoor shelter and other basics, and runs trap-neuter-vaccinate-return for outdoor cats. The group says no animal should lose its home because of financial hardship. Eligibility rules, application steps and prices are not published on its home page; contact the group by phone or email.",
+   "services": [
+    "help paying for essential pet medical care",
+    "pet medicines",
+    "spay and neuter support",
+    "pet food and supplies",
+    "trap-neuter-vaccinate-return for outdoor cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact by phone (828)215-2735 or email info@smallwondersanimalsociety.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.smallwondersanimalsociety.org/",
+    "https://abc11.com/post/small-wonders-animal-society-cold-temps-threaten-pets-wake-forest-nonprofit-steps-help/18286279/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Wake County Animal Center Community Pet Days",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Raleigh",
+   "street": "",
+   "zip": "",
+   "phone": "919-212-7387",
+   "website": "https://wake.gov/departments-government/animal-services/community-pet-days",
+   "service_area": "Wake County residents only; events rotate among Fuquay-Varina, Cary, Wake Forest (Northern Regional Center) and Zebulon",
+   "run_by": "county animal services department",
+   "about": "Wake County Animal Center holds a yearly series of Sunday Community Pet Days at county sites, offering inexpensive or free pet vaccines and free microchips so families can keep their pets. The fall 2024 series ran October 13 to November 24 at four locations, including the Northern Regional Center in Wake Forest on November 10. Supplies are limited and events are cash only. Dates for later series are posted on the county Animal Services site.",
+   "services": [
+    "rabies vaccine, 1-year or 3-year",
+    "DHPP combination vaccine for dogs",
+    "FVRCP combination vaccine for cats",
+    "microchipping"
+   ],
+   "eligibility": "Wake County residents only. Owned dogs and cats only; no community or feral cats and no pets owned by rescue organizations. Services are available while supplies last.",
+   "prices": [
+    {
+     "item": "rabies vaccine (1-year or 3-year)",
+     "price": "$5",
+     "as_shown": "fall 2024 series"
+    },
+    {
+     "item": "DHPP vaccine (dogs)",
+     "price": "free",
+     "as_shown": "fall 2024 series"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "free",
+     "as_shown": "fall 2024 series"
+    },
+    {
+     "item": "microchip",
+     "price": "free",
+     "as_shown": "fall 2024 series"
+    }
+   ],
+   "booking": "Walk-in at the event; cash only, exact change appreciated.",
+   "hours": "Events 10am-1pm on listed Sundays",
+   "open_24h_confirmed": false,
+   "payment": "Cash only",
+   "species": "dogs and cats",
+   "src": [
+    "https://wake.gov/news/wake-county-launches-fall-community-pet-days-support-pet-wellness",
+    "https://wake.gov/news/wake-county-community-pet-days-continue-provide-low-cost-care-struggling-families"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2822,6 +2913,82 @@
      "Senior Resources of Guilford Pets Eat Too! pet food program",
      "https://www.senior-resources-guilford.org/pets-eat-too",
      "already have"
+    ]
+   ]
+  },
+  "Sanford": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lee County Animal Services",
+     "https://leecountync.gov/departments/public_health/animal_services/",
+     "page would not load"
+    ],
+    [
+     "Lending Paws A Hand",
+     "https://www.lendingpawsahand.org/",
+     "page would not load"
+    ],
+    [
+     "Spay Neuter Veterinary Clinic of the Sandhills",
+     "https://spayneutervet.org/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Initiative Program (SNIP)",
+     "https://spayneutervet.org/spay-neuter-initiative-program/",
+     "no prices or services published"
+    ],
+    [
+     "Harnett County Animal Services",
+     "https://www.harnett.org/animalservices",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Sanford",
+     "https://www.banfield.com/locations/veterinarians/nc/sanford/snd",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Wake Forest": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Small Wonders Animal Society",
+     "https://www.smallwondersanimalsociety.org/",
+     "recorded"
+    ],
+    [
+     "Wake County Animal Center Community Pet Days",
+     "https://wake.gov/departments-government/animal-services/community-pet-days",
+     "recorded"
+    ],
+    [
+     "SPCA of Wake County",
+     "https://spcawake.org/",
+     "already have"
+    ],
+    [
+     "Petfolk Veterinary and Urgent Care Wake Forest",
+     "https://petfolk.com/wake-forest-vet-clinic",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Wake Forest",
+     "https://www.banfield.com/veterinarians/nc/wake-forest/wak",
+     "not low-cost"
+    ],
+    [
+     "Franklin County Humane Society",
+     "https://www.franklincountyhumanesociety.org/",
+     "closed"
     ]
    ]
   }
