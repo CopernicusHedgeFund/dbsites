@@ -1427,6 +1427,42 @@
     "https://bluepearlvet.com/hospital/skokie-il/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Cook County Animal and Rabies Control Spay and Neuter Discount (February)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.cookcountyil.gov/service/spay-and-neuter-program",
+   "service_area": "Cook County residents; participating veterinarians throughout Cook County (including Skokie and Evanston)",
+   "run_by": "county government (Department of Animal and Rabies Control)",
+   "about": "Each February, during Spay and Neuter Awareness Month, the Cook County Department of Animal and Rabies Control pays up to $40 toward spay or neuter surgery for dogs and cats at participating veterinarians across the county. No coupon is needed, and there is no limit on the number of pets per household. The owner must live in Cook County and should confirm in advance that the chosen veterinarian offers the discount. Pets must be current on rabies vaccination and carry a Cook County rabies tag.",
+   "services": [
+    "February spay and neuter discount for dogs and cats",
+    "no limit on pets per household, no coupon required"
+   ],
+   "eligibility": "Pet owner must live in Cook County; pets must be up to date on rabies vaccine with a current Cook County rabies tag (vaccination the day of surgery is permitted).",
+   "prices": [
+    {
+     "item": "discount per spay or neuter",
+     "price": "$40 off ($20 off if the veterinarian charges less than $40; no discount if under $20)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Confirm your veterinarian offers the discount before booking; no coupon required.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cookcountyil.gov/service/spay-and-neuter-program"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
