@@ -6729,6 +6729,264 @@
     "https://www.pedropetpals.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pets In Need Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Redwood City",
+   "street": "871 5th Avenue",
+   "zip": "94063",
+   "phone": "(650) 367-1405",
+   "website": "https://www.petsinneed.org/communityclinic/",
+   "service_area": "San Francisco Peninsula and Silicon Valley; the nonprofit says it serves Bay Area pet owners facing financial hurdles",
+   "run_by": "nonprofit animal shelter (Pets In Need, 501(c)(3))",
+   "about": "Pets In Need runs a wellness-only community veterinary clinic at its Redwood City shelter, open by appointment on Thursdays. It offers 30-minute wellness consultations, vaccines, flea and tick prevention, microchips, deworming and basic diagnostic tests, with a published menu of prices for dogs and cats. It does not do x-rays, dental work, ultrasounds or sedated or surgical procedures, and it is not an emergency clinic. The nonprofit describes the clinic as part of its effort to keep routine care affordable on the Peninsula, and Spanish is spoken.",
+   "services": [
+    "wellness consultations",
+    "vaccinations",
+    "flea and tick prevention",
+    "microchipping",
+    "deworming",
+    "basic diagnostic testing",
+    "heartworm prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "30-minute wellness consultation (dogs and cats)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal parasite test",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic deworming (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online through the clinic page.",
+   "hours": "By appointment only, Thursdays 8:00 AM-3:30 PM; closed for lunch 12:00-1:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsinneed.org/communityclinic/",
+    "https://www.petsinneed.org/outreach/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pets In Need Low Cost Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Palo Alto",
+   "street": "3281 E. Bayshore Road",
+   "zip": "94303",
+   "phone": "(650) 496-5971",
+   "website": "https://www.petsinneed.org/vaccineclinic/",
+   "service_area": "Palo Alto shelter; open to pet owners from the surrounding Peninsula and Silicon Valley",
+   "run_by": "nonprofit animal shelter (Pets In Need, 501(c)(3))",
+   "about": "Pets In Need holds a weekly low-cost vaccine clinic at its Palo Alto shelter every Wednesday morning. It is first come, first served, with possible waits, and offers vaccines, microchips, flea prevention and deworming, plus package prices for puppies, kittens and booster visits. Dogs must be leashed and cats in carriers. Returning clients are asked to bring their client numbers to speed check-in.",
+   "services": [
+    "dog and cat vaccines",
+    "microchips",
+    "flea prevention",
+    "deworming",
+    "puppy, kitten and booster packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package (2-3 months)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog booster package (over 3 months)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package (2-3 months)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat booster package (over 3 months)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "First come, first served; arrive on time, no appointment mentioned.",
+   "hours": "Wednesdays 9:30 AM-11:30 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsinneed.org/vaccineclinic/",
+    "https://www.petsinneed.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pets In Need Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Palo Alto",
+   "street": "3281 E. Bayshore Road",
+   "zip": "94303",
+   "phone": "(650) 496-5971",
+   "website": "https://www.petsinneed.org/spayneuter/",
+   "service_area": "Open to residents of any city",
+   "run_by": "nonprofit animal shelter (Pets In Need, 501(c)(3))",
+   "about": "Pets In Need offers low-cost spay and neuter surgery for cats and dogs at its Palo Alto shelter, and says appointments are available regardless of where the owner lives. Dogs up to 90 lbs are accepted, with larger and flat-faced dogs limited online. A $100 deposit per animal is required at booking and the balance is due on surgery day. Pets must be at least 4 months old, older dogs and cats need recent bloodwork, and drop-off is between 7:45 and 8:15 AM with pickup between 3 and 4 PM. A complimentary nail trim is included.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "complimentary nail trim"
+   ],
+   "eligibility": "Minimum age 4 months. Dogs over 8 and cats over 10 need pre-surgical bloodwork done within 3 months. Pets with symptoms of illness or untreated health problems may not qualify. Dogs up to 90 lbs; large (over 50 lbs) and flat-nosed dogs have limited online booking.",
+   "prices": [
+    {
+     "item": "deposit to book surgery (per animal, due at booking; balance due on surgery day)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; cancel at least 48 hours ahead or the deposit is not refunded.",
+   "hours": "Drop-off 7:45-8:15 AM; pickup 3:00-4:00 PM on surgery day",
+   "open_24h_confirmed": false,
+   "payment": "$100 deposit at booking; balance on surgery day",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsinneed.org/spayneuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pets In Need Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "East Palo Alto",
+   "street": "",
+   "zip": "",
+   "phone": "(650) 496-5971",
+   "website": "https://www.petsinneed.org/petpantry/",
+   "service_area": "Peninsula pet owners facing financial hardship; events held with the Ecumenical Hunger Program in East Palo Alto",
+   "run_by": "nonprofit animal shelter (Pets In Need, 501(c)(3))",
+   "about": "Pets In Need's Outreach Program gives free pet food and supplies to pet owners in financial hardship. Pet food is no longer handed out at its shelters. Instead the nonprofit partners with the Ecumenical Hunger Program in East Palo Alto for monthly Pet Pantry events from 2 PM to 4 PM, or until supplies run out. The next listed date is Wednesday, December 16, 2026. Supplies come from donations dropped off at its Palo Alto and Redwood City shelters.",
+   "services": [
+    "free pet food",
+    "pet supplies"
+   ],
+   "eligibility": "Aimed at pet owners experiencing financial hardship; no other requirements are stated.",
+   "prices": [],
+   "booking": "Attend a monthly event; see the distribution dates on the pantry page.",
+   "hours": "Monthly, Wednesdays 2:00 PM-4:00 PM or until supplies run out; December 16, 2026 is the next listed date",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsinneed.org/petpantry/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8824,6 +9082,59 @@
     [
      "Los Angeles Animal Services",
      "https://www.laanimalservices.com/spay-and-neuter",
+     "page would not load"
+    ]
+   ]
+  },
+  "Santa Clara": {
+   "date": "2026-12-13",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pets In Need Community Veterinary Clinic",
+     "https://www.petsinneed.org/communityclinic/",
+     "recorded"
+    ],
+    [
+     "Pets In Need Low Cost Vaccine Clinic",
+     "https://www.petsinneed.org/vaccineclinic/",
+     "recorded"
+    ],
+    [
+     "Pets In Need Spay and Neuter Clinic",
+     "https://www.petsinneed.org/spayneuter/",
+     "recorded"
+    ],
+    [
+     "Pets In Need Pet Pantry",
+     "https://www.petsinneed.org/petpantry/",
+     "recorded"
+    ],
+    [
+     "Humane Society Silicon Valley Essential Care Clinic",
+     "https://www.hssv.org/services/essential-care-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Mobile Wellness and Vaccine Clinics",
+     "https://www.hssv.org/mobileclinics/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Pet Pantry",
+     "https://www.hssv.org/blog/at-marthas-kitchen-compassion-comes-with-a-side-of-pet-food/",
+     "already have"
+    ],
+    [
+     "Palo Alto Humane Emergency Veterinary Help",
+     "https://www.paloaltohumane.org/pet-health-assistance/pet-help/",
+     "already have"
+    ],
+    [
+     "Santa Clara County Animal Services",
+     "https://animals.santaclaracounty.gov/node/556",
      "page would not load"
     ]
    ]
