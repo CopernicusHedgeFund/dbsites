@@ -408,6 +408,7 @@
    "name": "Humane Ohio Spay/Neuter Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
@@ -428,23 +429,23 @@
    "eligibility": "Open to owned pets from Ohio and Michigan; current rabies vaccine proof required (a tag alone is not accepted); Oriental, Savannah, Egyptian Mau and Sphynx cats must use a full-service clinic.",
    "prices": [
     {
-     "item": "rabies vaccine given at surgery if no proof",
-     "price": "$18",
+     "item": "rabies vaccine given at surgery if no current proof (required for all owned pets from January 2027)",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
      "item": "FVRCP cat vaccine at surgery",
-     "price": "$18",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
      "item": "DA2PP dog vaccine at surgery",
-     "price": "$18",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
      "item": "Bordetella vaccine at surgery",
-     "price": "$18",
+     "price": "$20",
      "as_shown": "December 2026"
     }
    ],
@@ -3281,6 +3282,50 @@
     "https://www.athenshumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Toledo Humane Society Family Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Maumee",
+   "street": "3240 Briarfield Blvd",
+   "zip": "43537",
+   "phone": "(419) 725-2688",
+   "website": "https://toledohumane.org/family-pet-clinic",
+   "service_area": "Toledo and Maumee area, northwest Ohio",
+   "run_by": "nonprofit humane society",
+   "about": "The Toledo Humane Society runs a full-service veterinary clinic at a Maumee location that describes its care as affordable. It does wellness exams, vaccines, spay and neuter surgery, microchipping, dental care, nail trims, heartworm and flea and tick prevention, X-rays, lab work, general surgery and pain and skin management. Humane euthanasia with cremation options is also available. Visits are by appointment only, with no walk-ins, and the clinic accepts CareCredit. Surgery prices include a cone collar, pre-anesthetic exam, monitored recovery and take-home medications.",
+   "services": [
+    "wellness exams",
+    "vaccines (DHPP, DHLPP, Bordetella, Lyme, influenza, rabies, FVRCP, FeLV)",
+    "spay and neuter for dogs and cats",
+    "microchipping",
+    "dental care",
+    "humane euthanasia and cremation options",
+    "heartworm, flea and tick prevention",
+    "X-rays and in-house and outside laboratory diagnostics",
+    "general surgery",
+    "nail trims"
+   ],
+   "eligibility": "All dogs and cats must be current on rabies vaccine for spay/neuter surgery and nail trims. Heartworm and prescription flea and tick products only for active clients whose pet has had the necessary testing. Not an emergency clinic.",
+   "prices": [],
+   "booking": "Appointments only, no walk-ins: call (419) 725-2688 or text (419) 740-2965; new-client form can be printed and filled out beforehand.",
+   "hours": "Mon-Thu 8am-6pm; Fri 8am-5pm; closed for lunch 1pm-2pm",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://toledohumane.org/family-pet-clinic",
+    "https://www.toledohumane.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4432,6 +4477,92 @@
     ],
     [
      "Howland Community Animal Hospital",
+     "",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Toledo": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Ohio Spay/Neuter Clinic",
+     "https://humaneohio.org/",
+     "updated"
+    ],
+    [
+     "Toledo Humane Society Family Pet Clinic",
+     "https://toledohumane.org/family-pet-clinic",
+     "recorded"
+    ],
+    [
+     "MedVet Toledo",
+     "https://www.medvet.com/location/toledo/",
+     "not low-cost"
+    ],
+    [
+     "Lucas County Canine Care and Control",
+     "https://lucascountyoh.gov/Directory.aspx?did=47",
+     "no prices or services published"
+    ],
+    [
+     "Community Pet Care Clinic",
+     "",
+     "page would not load"
+    ],
+    [
+     "Toledo Animal Rescue",
+     "",
+     "page would not load"
+    ],
+    [
+     "Alexis Road Animal Hospital",
+     "",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Youngstown": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Angels for Animals Veterinary Service and Shelter",
+     "https://www.mahoninghealth.org/",
+     "already have"
+    ],
+    [
+     "Steel Valley Spay Neuter Clinic",
+     "",
+     "already have"
+    ],
+    [
+     "Animal Charity of Ohio",
+     "https://animalcharityohio.org/",
+     "page would not load"
+    ],
+    [
+     "YSU Pre-Veterinary Society pet clinic",
+     "https://ysu.edu/news/marjorie-hartman-family-foundation-pet-clinic-returns-ysu",
+     "no prices or services published"
+    ],
+    [
+     "Mahoning County Public Health",
+     "https://www.mahoninghealth.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Youngstown Health Department low cost rabies clinic",
+     "https://youngstownohio.gov/node/4850",
+     "no prices or services published"
+    ],
+    [
+     "Crago Veterinary Clinic",
      "",
      "not low-cost"
     ]
