@@ -1158,6 +1158,52 @@
     "https://www.veg.com/lp/overland-park-ks"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Cowley County Humane Society",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Winfield",
+   "street": "7648 222nd Road",
+   "zip": "67156",
+   "phone": "620.221.1698",
+   "website": "https://www.cowleycountyhumanesociety.org/",
+   "service_area": "Cowley County, including Arkansas City and Winfield",
+   "run_by": "nonprofit humane society",
+   "about": "Open-admission animal shelter near Strother Field in Winfield, supported by the cities of Arkansas City and Winfield and the Cowley County commission. It also hosts a spay and neuter clinic staffed by a veterinarian that the shelter says is open to everyone regardless of income, and sells a few extra services to the public, including microchips and nail trims. Spay and neuter appointments are booked by email. The site does not publish spay and neuter prices.",
+   "services": [
+    "spay and neuter clinic open to everyone regardless of income",
+    "microchips",
+    "nail trimming",
+    "owner surrenders",
+    "adoptions"
+   ],
+   "eligibility": "Spay and neuter clinic is open to everyone regardless of income. Stray animals from outside Cowley County are not accepted.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter appointments by email to the address on the clinic page; other services by phone or in person.",
+   "hours": "Tue-Thu 10am-4pm; Fri 12pm-6pm; Sat 10am-2pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cowleycountyhumanesociety.org/spay-nueter-clinic",
+    "https://www.cowleycountyhumanesociety.org/other-services",
+    "https://www.cowleycountyhumanesociety.org/contact-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
