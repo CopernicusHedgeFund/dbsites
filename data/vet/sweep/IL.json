@@ -1532,6 +1532,93 @@
     "https://www.aecrockford.com/about-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Pet Central Helps PetFix Low-Cost Spay/Neuter and Pet Food Distribution",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Normal",
+   "street": "360 Wylie Dr Suite 720",
+   "zip": "61761",
+   "phone": "(309) 846-9534",
+   "website": "https://www.petcentralhelps.org/",
+   "service_area": "Bloomington-Normal and McLean County, Central Illinois",
+   "run_by": "nonprofit animal rescue",
+   "about": "Pet Central Helps is a Central Illinois animal rescue based in Normal that also runs community programs meant to keep pets with their families. Its PetFix program offers low-cost spay and neuter bundled with vaccines, and it takes trapped community cats. A separate pet food distribution for low-income households runs once a month as a drive-through line at the shelter. Dog spay/neuter applications are paused because of a long waiting list.",
+   "services": [
+    "low-cost cat spay/neuter with FVRCP and rabies vaccines",
+    "dog spay/neuter with rabies and DAPPv vaccines (applications currently closed)",
+    "community cat spay/neuter",
+    "microchip and registration",
+    "flea and parasite treatments",
+    "engraved ID tags",
+    "monthly pet food distribution"
+   ],
+   "eligibility": "PetFix: apply online; the $65.00 cat price is the low-income rate. Food distribution: bring a current Social Security, Link, SNAP or Medicaid eligibility letter or current check stubs for all family members; up to 4 pets per household; pets over 6 months must be spayed or neutered.",
+   "prices": [
+    {
+     "item": "cat spay/neuter with FVRCP and rabies vaccines",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter with FVRCP and rabies vaccines, low income",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 80 lbs with rabies and DAPPv",
+     "price": "$185.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter over 80 lbs with rabies and DAPPv",
+     "price": "$235.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip and registration",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "intranasal Bordetella vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid surgery",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "simple hernia repair",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat ear tip",
+     "price": "$0.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online cat application; a secure payment link is texted and services must be paid to reserve a slot, then the appointment is emailed. Questions: petfix@petcentralhelps.org. Food distribution: drive-through, second Saturday of each month, 11:00 AM-1:00 PM, while supplies last.",
+   "hours": "Tues-Fri 1:00 PM-5:00 PM; Saturday adoptions by appointment; closed Sunday and Monday",
+   "open_24h_confirmed": false,
+   "payment": "PetFix services must be paid in advance by secure link.",
+   "species": "cats (dog applications currently closed)",
+   "src": [
+    "https://www.petcentralhelps.org/petfix",
+    "https://www.petcentralhelps.org/help",
+    "https://petcentralhelps.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
