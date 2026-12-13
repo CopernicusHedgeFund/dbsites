@@ -3026,6 +3026,44 @@
     "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Community-Health-Services/Vector-Borne/Rabies-Control"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Chemung County Health Department Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Elmira",
+   "street": "",
+   "zip": "",
+   "phone": "737-2019",
+   "website": "https://chemungcountyny.gov/914/Rabies",
+   "service_area": "Chemung County; clinics held in different towns, and county residents are generally accepted at free clinics in neighboring New York counties",
+   "run_by": "county health department",
+   "about": "The Chemung County Health Department sponsors free rabies vaccination clinics for pets at least every four months, moving between town halls and other local sites. A spring 2026 clinic at the Erin Town Hall, for example, ran on a Monday evening and required pre-registration through the county website, with owners told to arrive at their booked time. Cats, dogs and ferrets must be on a leash or in a carrier with an adult in control, and owners should bring proof of an earlier rabies shot to get a three-year certificate. The county reminds residents that leaving pets unvaccinated can bring a fine of up to $200.",
+   "services": [
+    "free rabies vaccination for cats, dogs and ferrets",
+    "three-year certificate with proof of prior vaccination"
+   ],
+   "eligibility": "New York State residents; cats, dogs and ferrets at least three to four months old per county notices. Pre-registration required through the county website; bring proof of prior rabies vaccination for a three-year certificate.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pre-register online through the county rabies page for the clinic you plan to attend; questions to the Health Department at 737-2019 or EHS@chemungcountyny.gov.",
+   "hours": "Clinic dates vary; free clinics are offered at least every four months",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs and ferrets",
+   "src": [
+    "https://chemungcountyny.gov/914/Rabies",
+    "https://chemungcountyny.gov/CivicAlerts.asp?AID=286"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4460,6 +4498,92 @@
      "Syracuse food pantry pet food program (news article only)",
      "https://www.wrvo.org/regional-news/2024-03-01/some-syracuse-food-pantries-to-start-offering-food-for-pets",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Ballston Spa": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Saratoga County Free Rabies Vaccination Clinics",
+     "https://saratogacountyanimalshelter.com/rabies-clinics/",
+     "already have"
+    ],
+    [
+     "Saratoga County Animal Shelter",
+     "https://saratogacountyny.gov/departments/animal-shelter/",
+     "no prices or services published"
+    ],
+    [
+     "Mohawk Hudson Humane Society Veterinary Services",
+     "https://mohawkhumane.org/node/61",
+     "already have"
+    ],
+    [
+     "Saratoga County Health Department Rabies Clinic 2024 event",
+     "https://saratogacountyny.gov/?p=71607",
+     "closed"
+    ],
+    [
+     "VCA Ballston Spa Animal Hospital",
+     "https://vcahospitals.com/ballston-spa/hospital",
+     "not low-cost"
+    ],
+    [
+     "NYSVMS Foundation Southern Tier Veterinary Care Fund",
+     "https://nysvms.org/foundation/?p=1256",
+     "no prices or services published"
+    ],
+    [
+     "NYSVMS Pet Owner Resources",
+     "https://nysvms.org/pet-owner-resources/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Elmira": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Chemung County Health Department Free Rabies Clinics",
+     "https://chemungcountyny.gov/914/Rabies",
+     "recorded"
+    ],
+    [
+     "Chemung County Health Department rabies clinic notice",
+     "https://chemungcountyny.gov/CivicAlerts.asp?AID=286",
+     "recorded"
+    ],
+    [
+     "Chemung County rabies flyer document",
+     "https://chemungcountyny.gov/DocumentCenter/View/19780",
+     "page would not load"
+    ],
+    [
+     "VCA Chemung Valley Animal Hospital",
+     "https://vcahospitals.com/chemung-valley/hospital",
+     "not low-cost"
+    ],
+    [
+     "VCA Broadway Animal Hospital",
+     "https://vcahospitals.com/broadway-ny/hospital",
+     "not low-cost"
+    ],
+    [
+     "Chemung County Humane Society and SPCA (Petfinder)",
+     "https://www.petfinder.com/member/us/ny/elmira/chemung-county-humane-society-and-spca-ny372/",
+     "page would not load"
+    ],
+    [
+     "Chemung County Humane Society and SPCA (Adopt-a-Pet)",
+     "https://www.adoptapet.com/shelter/86159-chemung-county-humane-society-and-spca-elmira",
+     "page would not load"
     ]
    ]
   }
