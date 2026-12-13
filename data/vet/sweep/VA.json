@@ -1834,6 +1834,179 @@
     "https://themosbyfoundation.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Peninsula Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Yorktown",
+   "street": "214B Pine Grove Road",
+   "phone": "(757) 243-1170",
+   "website": "https://www.peninsulapetpantry.org/",
+   "service_area": "Yorktown, Hampton, Newport News, Poquoson, Williamsburg/James City County and Gloucester (Virginia Peninsula; not the Southside)",
+   "run_by": "all-volunteer 501(c)(3) nonprofit",
+   "about": "The Peninsula Pet Pantry is a volunteer-run nonprofit started in 2010 by animal lovers in Yorktown. It gives temporary pet food and supplies to owners facing financial hardship so pets stay in their homes instead of going to shelters. Food is handed out at scheduled distributions, and approved clients can receive help up to six times a year. When funds allow, it also hands out flea and tick medication. Staff refer clients to low-cost spay/neuter and vaccination programs, but the pantry does not pay for vet care.",
+   "services": [
+    "dry and canned pet food",
+    "treats, toys, collars and other pet supplies",
+    "flea and tick prevention when funds allow",
+    "referrals to low-cost spay/neuter and vaccination programs"
+   ],
+   "eligibility": "Must live in Yorktown, Newport News, Hampton, Williamsburg, James City County or Gloucester (no help on the Southside); complete an application kept on file each year; show photo ID with a current address; show proof that all pets in the household are spayed or neutered; show proof of income; and certify the help is not resold or used for breeding.",
+   "prices": [],
+   "booking": "Call (757) 243-1170 to schedule a distribution appointment (distribution is by appointment, twice a month); applications and schedule are on the website. Food pickup by an authorized person named on the application is allowed; no deliveries.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (dogs, cats and other household pets)",
+   "src": [
+    "https://www.peninsulapetpantry.org/",
+    "https://www.peninsulapetpantry.org/assistance",
+    "https://www.peninsulapetpantry.org/faq",
+    "https://www.peninsulapetpantry.org/about_us",
+    "https://www.peninsulapetpantry.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Humane Society of Loudoun County Financial Assistance Program",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Leesburg",
+   "website": "https://humaneloudoun.org/",
+   "service_area": "Loudoun County, Virginia (Ashburn, Sterling, Leesburg and all county residents)",
+   "run_by": "nonprofit humane society (Humane Society of Loudoun County)",
+   "about": "The Humane Society of Loudoun County runs a Financial Assistance Program that helps cover part of the veterinary bill when a family cannot pay the whole cost, with a focus on emergency needs and on keeping companion animals with their caregivers. Funds are limited and go to approved applicants first come, first served. The applicant pays the share of the invoice they can afford, and in most cases the care has to be done at one of the society's partner veterinary practices. Requests are made in writing through an online application.",
+   "services": [
+    "partial help paying veterinary bills for companion animals",
+    "emergency vet care assistance",
+    "referral resources for help with pets"
+   ],
+   "eligibility": "Only for companion animals of Loudoun County residents. All pets in the household must be spayed or neutered, or scheduled for surgery within 30 days of acceptance. Applicant pays the portion they can afford. No household resident may have been convicted of animal-care violations. Approved applicants generally must use a partner vet.",
+   "prices": [],
+   "booking": "Submit a written request through the Apply Now link on the program page; approvals are first come, first served while funds last. Email helpanimals@humaneloudoun.org with questions.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals (dogs and cats)",
+   "src": [
+    "https://humaneloudoun.org/?p=1472",
+    "https://humaneloudoun.org/resources/help-with-your-pet/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "VEG Leesburg Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Leesburg",
+   "street": "516 Fort Evans Rd NE",
+   "zip": "20176",
+   "phone": "(571) 556-4169",
+   "website": "https://www.veg.com/locations/virginia/leesburg/",
+   "service_area": "Leesburg, Ashburn and the rest of Loudoun County, Virginia",
+   "run_by": "Veterinary Emergency Group (VEG), private emergency hospital network",
+   "about": "VEG Leesburg is an emergency and urgent care hospital for pets in Leesburg, Virginia. Its own site says it is open 24 hours a day, 7 days a week, and treats emergencies from accident wounds and vomiting to complex surgeries, for any kind of pet including exotics. Walk-ins are welcome and no appointment is needed, and pet owners can call to speak with a veterinarian before coming in. The Humane Society of Loudoun County also lists it among its urgent care options.",
+   "services": [
+    "24/7 emergency room care",
+    "urgent care for pets",
+    "emergency surgery",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call (571) 556-4169 to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/leesburg-va",
+    "https://www.veg.com/locations/virginia/leesburg/",
+    "https://humaneloudoun.org/resources/urgent-care-vets/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Virginia Beach SPCA Neuter Scooter",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Virginia Beach",
+   "street": "3040 Holland Rd",
+   "zip": "23453",
+   "phone": "(757) 427-0071",
+   "website": "https://vbspca.com/neuter-scooter/",
+   "service_area": "Hampton Roads (Virginia Beach, Suffolk and other community stops on the posted schedule)",
+   "run_by": "nonprofit SPCA (Virginia Beach SPCA)",
+   "about": "The Neuter Scooter is the Virginia Beach SPCA's mobile veterinary clinic. It drives to neighborhood and partner locations around Hampton Roads to offer affordable spay and neuter surgery for dogs and cats plus walk-up vaccine clinics with no appointment needed. Surgery prices depend on household income, split at $65,000. Surgeries are booked ahead with a deposit, with no walk-in or same-day surgery, and the schedule of stops is updated regularly on the website.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-up vaccine clinics at select stops",
+    "mobile clinic stops across Hampton Roads"
+   ],
+   "eligibility": "Pets over 60 pounds or 8 years or older must be seen at the main VBSPCA clinic instead. Surgery prices are set by household income (under $65,000 or over $65,000).",
+   "prices": [
+    {
+     "item": "canine spay, income under $65,000",
+     "price": "$180-$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, income under $65,000",
+     "price": "$150-$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay, income under $65,000",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter, income under $65,000",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, income over $65,000",
+     "price": "$280-$355",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, income over $65,000",
+     "price": "$250-$330",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay, income over $65,000",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter, income over $65,000",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment only; schedule in advance and pay a deposit to reserve the surgery date. Vaccines are walk-up, no appointment, usually 11:00 a.m. to 12:00 p.m. at listed stops (none when parked at the shelter on Holland Road). Call (757) 427-0071.",
+   "hours": "Vaccine walk-up usually 11am-12pm at scheduled stops; clinic Mon-Fri 9am-5pm, Sat 9am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vbspca.com/neuter-scooter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2006,6 +2179,87 @@
      "Animal Welfare League of Alexandria Community Pet Pantry",
      "https://alexandriaanimals.org/communitypetpantry/",
      "page would not load"
+    ]
+   ]
+  },
+  "York County": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Peninsula Pet Pantry",
+     "https://www.peninsulapetpantry.org/",
+     "recorded"
+    ],
+    [
+     "Virginia Beach SPCA Neuter Scooter",
+     "https://vbspca.com/neuter-scooter/",
+     "recorded"
+    ],
+    [
+     "Peninsula SPCA",
+     "https://peninsulaspca.org/peninsula-veterinarians",
+     "already have"
+    ],
+    [
+     "York County Animal Services (Sheriff's Office)",
+     "https://yorkcounty.gov/920/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "PETA Hampton Roads Spay/Neuter",
+     "https://www.peta.org/spayneuter",
+     "already have"
+    ],
+    [
+     "Heritage Humane Society Kibble Kitchen",
+     "https://heritagehumane.org/kibble-kitchen/",
+     "already have"
+    ],
+    [
+     "Anicira Veterinary Center financial help",
+     "https://anicira.org/financial-help-virginia/",
+     "already have"
+    ]
+   ]
+  },
+  "Ashburn": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Loudoun County Animal Services Low-Cost Clinics",
+     "https://www.loudoun.gov/3906",
+     "already have"
+    ],
+    [
+     "Loudoun Pet Pantry",
+     "https://www.loudoun.gov/petpantry",
+     "already have"
+    ],
+    [
+     "Humane Society of Loudoun County Financial Assistance Program",
+     "https://humaneloudoun.org/?p=1472",
+     "recorded"
+    ],
+    [
+     "VEG Leesburg Emergency Vet",
+     "https://www.veg.com/lp/leesburg-va",
+     "recorded"
+    ],
+    [
+     "Towne Animal Clinic",
+     "https://humaneloudoun.org/?p=2696",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Loudoun County Loudoun Pet Pantry page",
+     "https://humaneloudoun.org/programs/loudoun-pet-pantry/",
+     "already have"
     ]
    ]
   }
