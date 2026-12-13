@@ -969,43 +969,63 @@
    "state": "NC",
    "name": "SPCA of Wake County Vaccine Clinics and Pet Food Assistance",
    "kinds": [
-    "vaccines",
     "microchip",
-    "pet_food"
+    "pet_food",
+    "vaccines"
    ],
    "city": "Raleigh",
    "street": "300 Petfinder Lane",
    "zip": "27603",
    "phone": "919-772-0211",
    "website": "https://spcawake.org/services/",
-   "service_area": "Wake County (Raleigh, Cary, Apex, Morrisville, Wake Forest and surrounding towns)",
+   "service_area": "Wake County",
    "run_by": "nonprofit SPCA",
-   "about": "The SPCA of Wake County runs community programs beyond its spay/neuter clinic. Its low-cost vaccine and microchip clinics offer vaccines, microchips, collars and ID tags for $10 and under. The society also gives free pet food and supplies to owners facing hardship, and its AniMeals program delivers food to low-income homebound seniors. A free Pet Helpline links people to local resources for vet care, food, behavior and rehoming, and a trap-rental and community cat program supports outdoor cat caretakers.",
-   "services": [
-    "low-cost vaccine and microchip clinics",
-    "free pet food and supplies for owners in hardship",
-    "AniMeals food delivery for low-income homebound seniors",
-    "free Pet Helpline",
-    "community cat support with trap rentals"
-   ],
-   "eligibility": "",
    "prices": [
     {
-     "item": "vaccines, microchips, collars and ID tags at community clinics",
-     "price": "$10 and under",
+     "item": "microchip (Home Again)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year vaccine",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP 1-year vaccine (cats)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP 1-year vaccine (dogs)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "collar and engraved ID tag",
+     "price": "$5.00",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the Pet Helpline or see the SPCA Wake website for clinic dates and food assistance requests.",
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
+   "eligibility": "Owned pets only (no community or colony cat vaccines). Limit 4 pets per household and 2 pets per adult handler. Rabies from 4 months old; microchip, DAPP and FVRCP from 8 weeks old. Only 1-year rabies vaccines offered.",
+   "booking": "Register online for a set date and time (one form per pet); arrive no more than 10 minutes early. Cats in carriers, dogs on leash with collar or harness.",
+   "payment": "Fees are donations to the SPCA and are non-refundable.",
    "species": "dogs and cats",
    "src": [
     "https://spcawake.org/services/",
-    "https://spcawake.org/?p=8305"
+    "https://spcawake.org/?p=8305",
+    "https://spcawake.org/wellness"
    ],
-   "checked": "December 2026"
+   "checked": "December 2026",
+   "about": "The SPCA of Wake County holds appointment-based vaccine and microchip clinics for owned pets at its Raleigh campus. Rabies shots, microchips and ID tags cost a few dollars each, and the one-year distemper combination vaccines for dogs and cats are free under a Petco Love grant. Veterinary staffing is funded by a Dave and Cheryl Duffield Foundation grant. Each pet needs its own booking, and fees are treated as donations to the society. The clinic limits how many pets one household and one handler may bring.",
+   "services": [
+    "rabies vaccine",
+    "dog distemper combination vaccine",
+    "cat FVRCP vaccine",
+    "microchip",
+    "collar and engraved ID tag"
+   ],
+   "hours": ""
   },
   {
    "state": "NC",
@@ -1785,6 +1805,36 @@
    "species": "dogs and cats",
    "src": [
     "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/spay-and-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "NC State Veterinary Hospital Emergency and Critical Care Service",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Raleigh",
+   "street": "1052 William Moore Dr",
+   "zip": "27607",
+   "phone": "919-513-6911",
+   "website": "https://hospital.cvm.ncsu.edu/",
+   "service_area": "Raleigh and the Triangle, including Garner and the rest of Wake County",
+   "run_by": "university veterinary teaching hospital (NC State College of Veterinary Medicine)",
+   "about": "The teaching hospital of the NC State College of Veterinary Medicine runs an emergency and critical care service staffed around the clock by board-certified emergency specialists, specialists in training and dedicated ER and ICU nurses. The hospital says it is open 24 hours a day, 365 days a year, and that no appointment is needed for emergencies, though calling ahead is encouraged.",
+   "services": [
+    "24-hour emergency care",
+    "critical care and ICU"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call ahead on 919-513-6911; no appointment needed for emergencies.",
+   "hours": "24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://hospital.cvm.ncsu.edu/?p=160"
    ],
    "checked": "December 2026"
   }
