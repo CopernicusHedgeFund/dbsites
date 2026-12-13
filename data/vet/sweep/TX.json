@@ -4576,6 +4576,99 @@
     "https://austinhumanesociety.org/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Humane Society of North Texas Low-Cost Vaccination Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Fort Worth",
+   "street": "",
+   "zip": "",
+   "phone": "(817) 332-4768",
+   "website": "https://www.hsnt.org/vaccination-clinic",
+   "service_area": "Fort Worth and the Tarrant County area; microchips also at the Keller Regional Adoption Center",
+   "run_by": "nonprofit humane society (Humane Society of North Texas)",
+   "about": "The Humane Society of North Texas runs a weekly low-cost vaccination clinic at its Fort Worth clinic for qualifying low-income households. It is by appointment only on Thursdays, with rabies and core dog and cat vaccines, heartworm and feline leukemia/FIV tests, microchips and low-cost flea, tick and heartworm preventatives. The society also offers low-cost spay and neuter, humane euthanasia by appointment, and a Rae of Hope program that gives free preventive vet care to senior citizens so they can keep their pets.",
+   "services": [
+    "weekly low-cost vaccination clinic",
+    "rabies vaccine",
+    "bordetella, DAPPv and leptospirosis vaccines for dogs",
+    "FVRCP and FeLV vaccines for cats",
+    "heartworm test and FeLV/FIV test",
+    "microchips",
+    "low-cost flea, tick and heartworm preventatives",
+    "low-cost spay and neuter surgery",
+    "humane euthanasia by appointment",
+    "Rae of Hope free preventive vet care for senior citizens"
+   ],
+   "eligibility": "Vaccination clinic is for low-income households. HSNT does not vaccinate owned animals at any other time unless the animal is being spayed or neutered. Pets must be on a leash or in a carrier.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPv vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost flea and tick preventative",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccination",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only. Email clinic@hsnt.org or call (817) 332-4768 ext. 112.",
+   "hours": "Vaccination clinic Thursdays 9am-4pm by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsnt.org/vaccination-clinic",
+    "https://hsnt.org/fort-worth-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
