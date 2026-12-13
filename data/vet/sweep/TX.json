@@ -4323,6 +4323,48 @@
     "https://epcf.org/borderlandrescuefund"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Harris County Pets Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "612 Canino Rd",
+   "zip": "77076",
+   "phone": "(281) 999-3191",
+   "website": "https://www.countypets.com/Clinic",
+   "service_area": "Harris County; the clinic says you do not have to live in Harris County to use it",
+   "run_by": "Harris County Veterinary Public Health (county animal shelter, Harris County Pets)",
+   "about": "Low-cost pet wellness clinic inside the Harris County animal shelter on Canino Road, staffed by a licensed veterinarian. It gives vaccines, heartworm and feline leukemia/FIV tests, microchips, nail trims, spay and neuter surgery, pet licensing and heartworm and flea preventatives. The clinic is limited to two pets per household per day and appointments are booked through an online system or by phone. The county also takes a limited number of low-cost or free vaccines and microchips to select outreach events.",
+   "services": [
+    "vaccines: DA2PP, bordetella/parainfluenza, rabies, leptospirosis, FVRCP, FeLV",
+    "spay and neuter surgery",
+    "heartworm testing and treatment",
+    "feline leukemia and FIV test",
+    "microchipping",
+    "nail trims",
+    "pet licensing",
+    "heartworm and flea preventatives",
+    "low-cost or free vaccines and microchips at select outreach events"
+   ],
+   "eligibility": "Open to anyone, including people who live outside Harris County. Limit of two pets per household per day.",
+   "prices": [],
+   "booking": "Online appointment system on the clinic page, or call (281) 999-3191 and press 1. Payment by cash or credit card only; no bills larger than $20. Pets must be on a secure leash or in a carrier.",
+   "hours": "Mon-Fri 8am-5pm, closed 12pm-1pm for lunch",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card only; no bills larger than $20.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.countypets.com/Clinic",
+    "https://www.countypets.com/outreach",
+    "https://www.countypets.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5081,6 +5123,49 @@
      "Citizens for Animal Protection",
      "https://www.cap4pets.org/",
      "already have"
+    ]
+   ]
+  },
+  "Cypress": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Harris County Pets Wellness Clinic",
+     "https://www.countypets.com/Clinic",
+     "recorded"
+    ],
+    [
+     "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+     "https://www.pct3.com/petservices",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "PetVet365 Cypress",
+     "https://www.petvet365.com/cypress",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Cypress",
+     "https://urgentvet.com/?p=5764",
+     "not low-cost"
+    ],
+    [
+     "Harris County Public Health Mobile Health Events",
+     "https://publichealth.harriscountytx.gov/mobileclinics",
+     "no prices or services published"
+    ],
+    [
+     "Animal ER of Northwest Houston",
+     "https://animalernwhouston.com/",
+     "page would not load"
     ]
    ]
   }
