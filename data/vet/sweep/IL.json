@@ -2148,6 +2148,176 @@
     "http://www.kibblekorner.com/contact-us.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "SNIP Society",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Joliet",
+   "street": "1715 Glenwood Avenue",
+   "zip": "",
+   "phone": "815-630-4411",
+   "website": "https://www.snipsociety.org/",
+   "service_area": "Will County; vaccine clinics also held at Joliet and at local businesses near communities",
+   "run_by": "veterinary clinic (SNIP Society, founded 2019)",
+   "about": "SNIP Society is a Joliet clinic that was started in 2019 to give Will County pet owners spay, neuter, vaccine, dental and surgery care at lower prices. The site posts a full price list. Spay and neuter surgery is priced by weight for dogs and flat for cats, with a surcharge for flat-faced breeds and a non-refundable deposit to book. Vaccine appointments are available at the Joliet site and at pop-up clinics at local businesses. Spay and neuter appointments are booked by phone only. Specialty and dental requests go through an online request form.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccines including rabies",
+    "dental cleaning and extractions",
+    "microchips",
+    "heartworm test and preventives",
+    "wellness and sick exams",
+    "specialty and orthopedic surgery"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay, 2-20 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 20-40 lb",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 40-60 lb",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 60-80 lb",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 80-100 lb",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, over 100 lb",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-20 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 20-40 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 40-60 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 60-80 lb",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 80-100 lb",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, over 100 lb",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, all weights",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, all weights",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 years",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP, DAPP, lepto or bordetella vaccine",
+     "price": "$25 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lyme vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "influenza vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "health and wellness exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "starting at $285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter appointment deposit (non-refundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic pet surgery surcharge",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: call 815-630-4411 (not email). Vaccines: book online or call. Specialty or dental: online request form.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snipsociety.org/",
+    "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2224,6 +2394,72 @@
      "Humane Society of Central Illinois",
      "https://hsci.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Plainfield": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SNIP Society",
+     "https://www.snipsociety.org/",
+     "recorded"
+    ],
+    [
+     "NAWS Humane Society veterinary clinic",
+     "https://nawsus.org/",
+     "recorded"
+    ],
+    [
+     "Will County Animal Protection Services",
+     "https://willcounty.gov/AnimalServices",
+     "already have"
+    ],
+    [
+     "VCA Animal Hospital of Plainfield",
+     "https://vcahospitals.com/animal-hospital-plainfield/hospital",
+     "not low-cost"
+    ],
+    [
+     "Loaves and Fishes Community Services",
+     "https://www.loaves-fishes.org/",
+     "no prices or services published"
+    ],
+    [
+     "Help Save Pets and Vets",
+     "https://www.helpsavepets.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Loves Park": {
+   "date": "2026-12-13",
+   "examined": 4,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kibble Korner Pet Food Pantry",
+     "http://www.kibblekorner.com/home.html",
+     "recorded"
+    ],
+    [
+     "Just Animals Shelter",
+     "https://justanimalsshelter.org/",
+     "page would not load"
+    ],
+    [
+     "Winnebago County Animal Services",
+     "https://www.winnebagocounty.org/",
+     "page would not load"
+    ],
+    [
+     "Paws Humane Society",
+     "https://www.pawshumane.org/",
+     "no prices or services published"
     ]
    ]
   }
