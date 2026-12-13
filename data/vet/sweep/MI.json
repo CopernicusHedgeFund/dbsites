@@ -1378,6 +1378,162 @@
     "https://www.nbarmichigan.org/pet-food-pantry.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Midland County Surgery, Vaccine Clinic and Pet Pantry",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Midland",
+   "website": "https://www.hsomc.org/surgery-vaccine-services",
+   "service_area": "Surgery open to all; the assistance funds and pet pantry are for Midland County residents only",
+   "run_by": "Humane Society of Midland County, a nonprofit shelter",
+   "about": "The only animal shelter in Midland County runs low-priced spay and neuter surgery by appointment, a vaccine and microchip clinic on the first Friday of each month, and a pet pantry for residents struggling to feed their animals. Two funds, Rhoda's Fund for cats and Papa's Pups for dogs, help low-income households, seniors on fixed incomes and others in hardship with surgery costs, first come first served with female pets favored. A trap-neuter-release program serves feral cats on private property.",
+   "services": [
+    "dog and cat spay/neuter with exam, anesthesia, pain medication and nail trim",
+    "monthly vaccine and microchip clinic, first Friday",
+    "Rhoda's Fund and Papa's Pups surgery assistance for low-income households",
+    "Pet Pantry Network monthly supplemental pet food",
+    "trap-neuter-release program for feral cats on private property"
+   ],
+   "eligibility": "Appointment required with a deposit. Healthy cats and dogs at least 8 weeks old and 2 lbs. Assistance funds and the pet pantry are for Midland County residents only; the pantry needs proof of spay/neuter and helps no more than six times per calendar year.",
+   "prices": [
+    {
+     "item": "Dog spay/neuter",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat spay/neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cryptorchid surgery add-on (dog or cat)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Rabies vaccine, 1 year (cat or dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog distemper/parvo (DA2PP) vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Appointment deposit for surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Appointment deposit for vaccine clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery and vaccine appointments through the online scheduling page; call the shelter at 989-835-1877 if you have no internet. Shelter at 4371 E. Ashman St, Midland.",
+   "hours": "Vaccine clinic first Friday of the month; Pet Pantry Thursdays 12pm-7pm or by appointment; surgery drop-off 8-8:30am",
+   "open_24h_confirmed": false,
+   "payment": "Card or cash; no CareCredit or checks; deposits become a donation if the appointment is missed",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsomc.org/surgery-vaccine-services",
+    "https://www.hsomc.org/resources",
+    "https://www.hsomc.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Animal Treatment Society Health Clinic",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Mount Pleasant",
+   "website": "https://www.hatsweb.org/healthclinic",
+   "service_area": "All Mid-Michigan pet owners, regardless of income or place of residence",
+   "run_by": "Humane Animal Treatment Society (HATS), a nonprofit shelter",
+   "about": "The shelter's health clinic in Mount Pleasant offers low-cost spay and neuter surgery for pets across Mid-Michigan and says it serves every owner regardless of income or residence. It runs surgery appointments year-round three days a week, and rabies vaccine is included for eligible patients. Add-ons such as other vaccines, tests and a microchip can be done on surgery day. Appointments are made by phone, with scheduling currently open for early 2027.",
+   "services": [
+    "dog and cat spay/neuter",
+    "surgery-day vaccines, tests and microchip",
+    "feral and community cat options in Isabella County by phone"
+   ],
+   "eligibility": "Open to all pet owners; appointment required. Cats must weigh at least 3 lbs.",
+   "prices": [
+    {
+     "item": "Cat spay or neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay or neuter (males any size, females under 70 lbs)",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Female dog spay, 70 lbs and over",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cryptorchid surgery add-on",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Distemper combo vaccine at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Heartworm test at surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 989-775-0830 ext. 3; scheduling is open for January through March 2027. Clinic at 1105 S. Isabella Rd, Mt. Pleasant.",
+   "hours": "Surgery appointments three days per week, year-round",
+   "open_24h_confirmed": false,
+   "payment": "Not stated on the page",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hatsweb.org/healthclinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1983,6 +2139,82 @@
      "All About Animals Rescue",
      "https://allaboutanimalsrescue.org/",
      "already have"
+    ]
+   ]
+  },
+  "Holt": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Ingham County Animal Control & Shelter vaccine clinics",
+     "https://ac.ingham.org/community_outreach/vaccine_clinics.php",
+     "already have"
+    ],
+    [
+     "Ingham County Animal Control & Shelter spay and neuter assistance",
+     "https://ac.ingham.org/community_outreach/spay___neuter.php",
+     "already have"
+    ],
+    [
+     "Ingham County Animal Control & Shelter Community Outreach",
+     "https://ac.ingham.org/community_outreach/index.php",
+     "already have"
+    ],
+    [
+     "Caring Animal Hospital",
+     "https://www.caringanimalhospital.net/",
+     "page would not load"
+    ],
+    [
+     "Holt Veterinary Clinic",
+     "https://www.holtveterinaryclinic.com/",
+     "page would not load"
+    ],
+    [
+     "Holt Road Pet Hospital",
+     "https://www.holtroadpethospital.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Midland": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Midland County Surgery, Vaccine Clinic and Pet Pantry",
+     "https://www.hsomc.org/surgery-vaccine-services",
+     "recorded"
+    ],
+    [
+     "Humane Animal Treatment Society Health Clinic",
+     "https://www.hatsweb.org/healthclinic",
+     "recorded"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Huron Valley Veterinary Clinic",
+     "https://www.hshv.org/clinic/",
+     "already have"
+    ],
+    [
+     "Midland community vaccine clinic calendar listing",
+     "https://calendar.maxlovesmidland.com/maxlovesmidland/detail/1411/1743786000000",
+     "no prices or services published"
     ]
    ]
   }
