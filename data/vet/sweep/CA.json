@@ -2827,6 +2827,160 @@
     "https://www.sagecenters.com/locations/campbell/services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "VCA West Los Angeles Animal Hospital Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Los Angeles",
+   "street": "1900 S. Sepulveda Blvd",
+   "zip": "90025",
+   "phone": "310-473-2951",
+   "website": "https://vcahospitals.com/west-los-angeles",
+   "service_area": "West Los Angeles, including Westwood, Santa Monica, Culver City, Brentwood and Beverly Hills",
+   "run_by": "private specialty and emergency hospital (VCA)",
+   "about": "A large West Los Angeles veterinary hospital on Sepulveda Boulevard that lists itself as open 24 hours on every day of the week. It handles emergency and critical care for pets, along with board-certified specialty services such as cardiology, internal medicine, oncology, neurology, dentistry and surgery, plus wellness care. It is a full-price hospital, recorded here because the site says it takes emergencies around the clock. Its own pages do not publish prices.",
+   "services": [
+    "24-hour emergency and critical care",
+    "emergency surgery",
+    "specialty care including cardiology, oncology and neurology",
+    "diagnostic imaging",
+    "wellness and preventive care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 310-473-2951 or use the hospital's online contact form; the emergency room takes urgent cases.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/west-los-angeles/specialty/departments/emergency-critical-care",
+    "https://vcahospitals.com/west-los-angeles/specialty/hospital"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Mar Vista Animal Medical Center Sunday Discounted Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Los Angeles",
+   "street": "3850 Grand View Blvd.",
+   "zip": "90066",
+   "phone": "(310) 391-6741",
+   "website": "https://www.marvistavet.com/",
+   "service_area": "West Los Angeles (Mar Vista)",
+   "run_by": "private veterinary hospital",
+   "about": "A Mar Vista animal hospital that runs a discounted vaccination clinic every Sunday from 9 AM to 11 AM, when a technician is assigned just to the clinic. Besides the usual vaccines it offers heartworm, fecal and feline leukemia and FIV testing and dewormings at lower cost, and sells vaccine packages. Pets that need an exam need an appointment with the veterinarian, though they still get the clinic price on Sunday. The hospital asks that pets with past vaccine reactions or fearful or aggressive temperaments come at another time.",
+   "services": [
+    "discounted vaccines on Sundays",
+    "vaccine packages for cats and puppies",
+    "heartworm and fecal testing",
+    "feline leukemia and FIV testing",
+    "dewormings"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "canine rabies vaccine (clinic price)",
+     "price": "$30.00",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "canine distemper (DHPP) vaccine (clinic price)",
+     "price": "$43.50",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "feline rabies vaccine (clinic price)",
+     "price": "$59.50",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "feline distemper (FVRCP) vaccine (clinic price)",
+     "price": "$47.00",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "Bordetella (kennel cough) vaccine (clinic price)",
+     "price": "$48.00",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "feline group I package (FVRCP, FeLV, rabies)",
+     "price": "$149.00",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "puppy group package (DHLPP, corona, Bordetella, roundworm deworm)",
+     "price": "$159.00",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "heartworm test (clinic price)",
+     "price": "$96.00",
+     "as_shown": "April 2026"
+    }
+   ],
+   "booking": "Vaccine clinic every Sunday 9 AM to 11 AM; exams need an appointment, call (310) 391-6741.",
+   "hours": "Vaccine clinic Sunday 9 AM-11 AM; hospital Mon-Fri 8 AM-6 PM, Sat-Sun 8 AM-3 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.marvistavet.com/low-cost-vaccination-clinic.pml"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Los Angeles County Pets Are Family Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help",
+    "euthanasia"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://voucher.animalcare.lacounty.gov/",
+   "service_area": "Unincorporated Los Angeles County and cities that contract with LA County Animal Care and Control",
+   "run_by": "county animal care and control department",
+   "about": "Los Angeles County Animal Care and Control runs the Pets Are Family outreach program, where residents check their address online and request vouchers for spay or neuter surgery, medical care, food and supplies, and grooming and boarding. The Animal Care Foundation voucher is worth up to $300 per pet, limited to 2 pets per household per calendar year, and must be approved before services; it is not a reimbursement and is not meant for emergencies. Spay and neuter vouchers go toward surgery at participating providers for dogs and cats.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "medical care vouchers",
+    "euthanasia vouchers",
+    "food and supplies vouchers"
+   ],
+   "eligibility": "Residents of unincorporated Los Angeles County or a participating contract city; a copy of a current driver's license and a recent utility bill must be uploaded to verify the address. Spay/neuter limited to 4 pets per household; not issued for community cats; no rabbits.",
+   "prices": [
+    {
+     "item": "Animal Care Foundation voucher maximum per pet",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia voucher maximum",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check eligibility by address and apply on the program website; vouchers must be issued before services and are valid for 30 days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://voucher.animalcare.lacounty.gov/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2923,53 +3077,43 @@
   },
   "Westwood": {
    "date": "2026-12-13",
-   "examined": 9,
+   "examined": 7,
    "searches": 7,
    "records_now": 0,
    "outcomes": [
     [
      "Lange Foundation",
-     "https://langefoundation.org/low-cost-veterinary-services",
+     "https://langefoundation.org/",
      "no prices or services published"
     ],
     [
-     "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
-     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "VCA West Los Angeles Animal Hospital Emergency",
+     "https://vcahospitals.com/west-los-angeles",
+     "recorded"
+    ],
+    [
+     "Mar Vista Animal Medical Center",
+     "https://www.marvistavet.com/",
+     "recorded"
+    ],
+    [
+     "LA Animal Services",
+     "https://www.laanimalservices.com/",
+     "page would not load"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic South Los Angeles",
+     "https://clinic.aspca.org/",
      "already have"
     ],
     [
-     "ASPCA Los Angeles Spay/Neuter Clinics",
-     "https://www.aspca.org/los-angeles-initiative/aspca-en-el-monte",
-     "already have"
+     "Los Angeles County Pets Are Family Voucher Program",
+     "https://voucher.animalcare.lacounty.gov/",
+     "recorded"
     ],
     [
-     "betterTogether Forever",
-     "https://www.peopleandpetsbtf.org/",
-     "no prices or services published"
-    ],
-    [
-     "Fix'n Fidos",
-     "https://www.fixnfidos.com/",
-     "closed"
-    ],
-    [
-     "CAMP LA",
-     "https://www.campla.org/",
-     "already have"
-    ],
-    [
-     "Westside Pet Clinic",
-     "https://www.westsidepetclinic.com/",
-     "not low-cost"
-    ],
-    [
-     "Modern Animal West LA",
-     "https://www.modernanimal.com/clinics/west-la",
-     "not low-cost"
-    ],
-    [
-     "Pets of the Homeless PAWS Los Angeles",
-     "https://petsofthehomeless.org/get-help/find-locations/paws-los-angeles-2/",
+     "TrueCare for Pets Los Angeles (BluePearl)",
+     "https://bluepearlvet.com/",
      "no prices or services published"
     ]
    ]
