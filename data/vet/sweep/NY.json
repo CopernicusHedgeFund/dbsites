@@ -2016,6 +2016,72 @@
     "https://petsalive.org/contact-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "BluePearl Pet Hospital Brooklyn",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Brooklyn",
+   "street": "190 Third Ave",
+   "zip": "11217",
+   "phone": "718.596.0099",
+   "website": "https://bluepearlvet.com/hospital/brooklyn-ny/specialties-services/emergency-care/",
+   "service_area": "Brooklyn and New York City",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl's Brooklyn hospital on Third Avenue lists its emergency service as available 24/7 on its own hospital page, with specialty care by appointment. Owners can call the hospital or request an appointment on the BluePearl website, and the site mentions CareCredit as a payment option. It is a full-price hospital in a national group, recorded here only for round-the-clock emergency access.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 718.596.0099 or request an appointment on the BluePearl website.",
+   "hours": "Emergency 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit is listed on the BluePearl site.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/brooklyn-ny/specialties-services/emergency-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "VERG Brooklyn 24/7 Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Brooklyn",
+   "street": "196 4th Ave",
+   "zip": "11217",
+   "phone": "(718) 522-9400",
+   "website": "https://verg-brooklyn.com/24-7-emergency/",
+   "service_area": "Brooklyn and New York City",
+   "run_by": "VERG Brooklyn veterinary emergency hospital",
+   "about": "VERG Brooklyn is an emergency and critical care veterinary hospital on 4th Avenue. Its own site says its doors are open 24 hours a day, 7 days a week, including nights, weekends and holidays, for cats and dogs. It also offers surgery, internal medicine, cardiology, oncology, neurology and diagnostic imaging, and lists payment policy and veterinary social work pages for owners. It is a full-price hospital, recorded here for round-the-clock emergency access.",
+   "services": [
+    "24/7 emergency and critical care",
+    "surgery",
+    "diagnostic imaging",
+    "internal medicine",
+    "cardiology",
+    "oncology",
+    "neurology",
+    "veterinary social work services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (718) 522-9400 for emergencies.",
+   "hours": "24 hours a day, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "See the hospital's Payment Policy page.",
+   "species": "cats and dogs",
+   "src": [
+    "https://verg-brooklyn.com/24-7-emergency/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2375,6 +2441,87 @@
      "Capital District Veterinary Care Fund",
      "https://nysvms.org/foundation/?p=4260",
      "already have"
+    ]
+   ]
+  },
+  "Bensonhurst": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Brooklyn",
+     "https://bluepearlvet.com/hospital/brooklyn-ny/specialties-services/emergency-care/",
+     "recorded"
+    ],
+    [
+     "VERG Brooklyn",
+     "https://verg-brooklyn.com/24-7-emergency/",
+     "recorded"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic Brooklyn",
+     "https://www.aspca.org/news/aspca-community-veterinary-clinic-gives-brooklyn-pet-owners-boost",
+     "already have"
+    ],
+    [
+     "Flatbush Vet",
+     "https://www.flatbushcats.org/flatbush-vet",
+     "already have"
+    ],
+    [
+     "Brooklyn Bridge Animal Welfare Coalition Rescue Clinic",
+     "https://www.bbawc.org/clinic/",
+     "already have"
+    ],
+    [
+     "Kiso's Pet Food Pantry",
+     "https://www.brooklynpaper.com/kisos-pet-food-pantry-bay-ridge",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Ralph Ave",
+     "https://veterinaryemergencygroup.com/locations/ralph-ave-brooklyn-ny",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Bloomfield": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Finger Lakes Veterinary Care Fund",
+     "https://nysvms.org/foundation/?p=4258",
+     "no prices or services published"
+    ],
+    [
+     "Ontario County Free Rabies Vaccination Clinics",
+     "https://www.fingerlakes1.com/2025/10/28/free-rabies-clinic-for-pets-set-for-nov-1-in-canandaigua/",
+     "already have"
+    ],
+    [
+     "Lollypop Farm Humane Society of Greater Rochester",
+     "https://www.lollypop.org/resources/vaccination-clinics/",
+     "already have"
+    ],
+    [
+     "Cornell University Hospital for Animals emergency",
+     "https://www.vet.cornell.edu/index%2Ephp/emergencies",
+     "not low-cost"
+    ],
+    [
+     "Canandaigua Veterinary Hospital",
+     "https://thrivepetcare.com/locations/new-york/canandaigua/canandaigua-animal-hospital",
+     "page would not load"
+    ],
+    [
+     "Town of Phelps rabies clinic page",
+     "https://phelpsny.com/town-of-phelps/news/ontario-county-rabies-prevention-clinic",
+     "page would not load"
     ]
    ]
   }
