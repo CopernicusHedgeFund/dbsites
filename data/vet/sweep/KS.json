@@ -427,31 +427,30 @@
    "state": "KS",
    "name": "Humane Society of Greater Kansas City Affordable Care Clinic",
    "kinds": [
+    "dental",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "dental"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Kansas City",
    "street": "5445 Parallel Pkwy",
    "zip": "66104",
    "phone": "(913) 596-1000",
    "website": "https://hsgkc.org/",
-   "service_area": "Kansas City metro; the site does not state a residency limit",
-   "run_by": "nonprofit humane society (no-kill shelter)",
-   "about": "The Humane Society of Greater Kansas City, a nonprofit shelter founded in 1912, runs an affordable care clinic at its Parallel Parkway campus in Kansas City, Kansas. The clinic sells set bundles for dog and cat spay and neuter surgery and for wellness vaccines, plus microchips, dental cleanings and heartworm treatment. Many prices depend on the pet's weight and age. A $50 deposit holds a surgery spot and is deducted from the final bill. Appointments are made by phone or by email, and walk-ins and urgent care are taken depending on availability.",
+   "service_area": "Greater Kansas City community, including Johnson County and Wyandotte County residents",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Humane Society of Greater Kansas City runs a full-service clinic inside its Kansas City, Kansas shelter building. The clinic employs its own veterinarians and says its prices are subsidized by private donations so people on limited budgets can keep their pets. It offers wellness and sick exams, vaccine packages, spay and neuter surgery, microchips, dental work and heartworm treatment. Appointments are required for most services, with walk-ins and urgent care taken only as availability allows. The clinic does not screen clients by income, and it asks people who need help paying to ask about accommodations.",
    "services": [
-    "dog and cat spay and neuter bundles",
-    "canine and feline vaccine wellness packages",
-    "microchip",
-    "pre-surgical bloodwork",
-    "dental cleanings (Fridays)",
-    "heartworm testing and treatment",
-    "online pharmacy",
-    "urgent care when capacity allows"
+    "spay and neuter for dogs and cats",
+    "vaccine and wellness packages for dogs and cats",
+    "microchipping",
+    "dental cleanings (Fridays only)",
+    "heartworm testing and treatment consults",
+    "wellness and sick exams",
+    "urgent care when space allows"
    ],
-   "eligibility": "Surgery pets must be over 12 weeks old and over 3 pounds. Bloodwork before surgery is required for pets over 7 years old. No income test stated.",
+   "eligibility": "The clinic does not screen clients based on their financial abilities. Spay/neuter patients must be over 12 weeks old and over 3 pounds.",
    "prices": [
     {
      "item": "dog spay/neuter standard bundle, under 50 lbs",
@@ -474,6 +473,16 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "dog spay/neuter elite bundle, 51-80 lbs",
+     "price": "$365",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter elite bundle, 81+ lbs",
+     "price": "$415",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "cat spay/neuter standard bundle",
      "price": "$145",
      "as_shown": "December 2026"
@@ -484,48 +493,58 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "pre-surgery bloodwork (pets over 7)",
-     "price": "$150",
+     "item": "pre-operative bloodwork (required for pets over 7 years)",
+     "price": "$150.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "surgery deposit (deducted from bill)",
+     "item": "surgery reservation deposit (deducted from final bill)",
      "price": "$50",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog essential paws wellness package, all sizes",
+     "item": "dog Essential Paws Wellness Package, all sizes",
      "price": "$140",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog ultimate paws wellness package, up to 50 lbs",
+     "item": "dog Ultimate Paws Wellness Package, up to 50 lbs",
      "price": "$200",
      "as_shown": "December 2026"
     },
     {
-     "item": "growing puppy wellness package",
+     "item": "dog Ultimate Paws Wellness Package, 50-80 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Ultimate Paws Wellness Package, 81+ lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Growing Puppy Wellness Package",
      "price": "$60",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat essential whiskers wellness package",
+     "item": "Teenage Tails Wellness Package (dog)",
      "price": "$90",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat ultimate whiskers wellness package",
+     "item": "cat Essential Whiskers Wellness Package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Ultimate Whiskers Wellness Package",
      "price": "$160",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
-     "price": "$32",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "heartworm test",
-     "price": "$32",
+     "item": "Growing Kitten Wellness Package",
+     "price": "$90",
      "as_shown": "December 2026"
     },
     {
@@ -539,20 +558,46 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "heartworm test",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "dental cleaning grade 1",
      "price": "$315-459",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning grade 2",
+     "price": "$460-569",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning grade 3+",
+     "price": "$570-659",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm treatment consult (exam, test, 30 days initial treatment)",
+     "price": "$135-200 depending on weight",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Call (913) 596-1000 or email the clinic scheduling address listed on the site to book. Surgery drop-off is 8-9am and pick-up is 2-4pm. Walk-ins and urgent care depend on availability; call first.",
-   "hours": "Clinic Mon-Fri 8:00am-5:00pm; closed daily 12-1pm for lunch",
+   "booking": "Call (913) 596-1000 or email schedule@hsgkc.org. Most services are by appointment; walk-ins and urgent care depend on availability. Spay/neuter drop-off 8:00-9:00 a.m., pick-up 2:00-4:00 p.m.",
+   "hours": "Clinic Mon-Fri 8:00 a.m.-5:00 p.m., closed 12-1 p.m. for lunch; closed Sat-Sun",
    "open_24h_confirmed": false,
-   "payment": "Payment plans available; the site links to Scratchpay. Financial assistance can be asked about when reserving a surgery.",
+   "payment": "Payment plans available (site says payment plans are available; ask the clinic for details).",
    "species": "dogs and cats",
    "src": [
     "https://hsgkc.org/",
     "https://hsgkc.org/spay-neuter-services/",
-    "https://hsgkc.org/pet-vaccinations/"
+    "https://hsgkc.org/pet-vaccinations/",
+    "https://hsgkc.org/affordable-care-clinic/"
    ],
    "checked": "December 2026"
   },
@@ -1000,6 +1045,36 @@
     "https://heartofamericahs.org/outreach"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Humane Society of Greater Kansas City Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Kansas City",
+   "street": "5445 Parallel Pkwy",
+   "zip": "66104",
+   "phone": "(913) 596-1000",
+   "website": "https://hsgkc.org/pet-food-pantry/",
+   "service_area": "Greater Kansas City area",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Humane Society of Greater Kansas City operates a community pet food pantry at its Kansas City, Kansas facility. The shelter says the pantry is open to anyone and everyone who needs help feeding their pets. People pick up food by arranging a time with the staff by phone or email, and the staff can also help people who face a transportation barrier to getting the food. No income test or application is mentioned on the pantry page.",
+   "services": [
+    "pet food pickup by appointment",
+    "help arranging pickup for people with transportation barriers"
+   ],
+   "eligibility": "Open to anyone and everyone that needs help feeding their pets.",
+   "prices": [],
+   "booking": "Call 913-596-1000 or email foodpantry@hsgkc.org to schedule a pickup time.",
+   "hours": "By appointment; shelter adoption hours Sun-Wed 10 am-5 pm, Thu 12-5 pm, Fri-Sat 10 am-6 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsgkc.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1177,6 +1252,122 @@
      "Prairie Paws Emporia Low-Cost Spay/Neuter and Mobile Clinic",
      "https://www.prairiepaws.org/emporia-spay-neuter",
      "already have"
+    ]
+   ]
+  },
+  "Shawnee": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 18,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Kansas City",
+     "https://hsgkc.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of Greater Kansas City Community Pet Food Pantry",
+     "https://hsgkc.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Great Plains SPCA",
+     "https://greatplainsspca.org/programs/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Overland Park",
+     "https://bluepearlvet.com/hospital/overland-park-ks/specialties-services/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Chain of Hope KC",
+     "https://www.chainofhopekc.org/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Overland Park",
+     "https://www.veterinaryemergencygroup.com/locations/kansas/overland-park",
+     "no prices or services published"
+    ],
+    [
+     "KC Pet Project",
+     "https://kcpetproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "Kansas Department of Agriculture Spay Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ]
+   ]
+  },
+  "Leawood": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 18,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Greater Kansas City",
+     "https://hsgkc.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of Greater Kansas City Community Pet Food Pantry",
+     "https://hsgkc.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Great Plains SPCA",
+     "https://greatplainsspca.org/programs/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Overland Park",
+     "https://bluepearlvet.com/hospital/overland-park-ks/specialties-services/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Chain of Hope KC",
+     "https://www.chainofhopekc.org/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Overland Park",
+     "https://www.veterinaryemergencygroup.com/locations/kansas/overland-park",
+     "no prices or services published"
+    ],
+    [
+     "KC Pet Project",
+     "https://kcpetproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "Kansas Department of Agriculture Spay Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
     ]
    ]
   }
