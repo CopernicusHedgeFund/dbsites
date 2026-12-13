@@ -3826,6 +3826,292 @@
     "https://ctvsh.com/services/emergency-vet"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Hill Country Animal League Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Boerne",
+   "street": "924 N. Main St",
+   "zip": "78006",
+   "phone": "(830) 249-2341",
+   "website": "https://hcaltx.org/",
+   "service_area": "Boerne and the Greater Texas Hill Country, including Fair Oaks Ranch, Comfort, Kerrville, Bandera, Bulverde and Spring Branch; also serves the San Antonio area",
+   "run_by": "nonprofit (Hill Country Animal League SPCA Inc.), funded largely by its thrift store",
+   "about": "Nonprofit spay and neuter and preventive-care clinic in Boerne that has operated since 2006 and is supported by a thrift store, grants and donations. It does spay and neuter surgery for dogs and cats, plus vaccines, heartworm tests, microchips and basic wellness visits. It is not a full-service hospital: pets that need diagnosis or treatment are referred elsewhere. Appointments are required and walk-ins are not taken. Pet owners with a household income under $49,000 get a lower price list. It also holds occasional free vaccine clinics.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral and barn/porch cat spay and neuter",
+    "rabies, DHPP/DHLPP, bordetella, FVRCP and FVRCP/FeLV vaccines",
+    "heartworm and 4DX tests, FeLV/FIV 3-way combo test for cats",
+    "microchips",
+    "wellness office visits",
+    "nail trims and anal gland expression",
+    "occasional free vaccine clinics",
+    "appointments for rescue organizations"
+   ],
+   "eligibility": "Open to all pet owners; reduced pricing for households with annual family income under $49,000. Proof is shown the morning of surgery: last year's tax statement (1040), a food stamp or Medicaid card, or a Social Security benefits letter. Dogs and cats only. Surgery minimums: dogs 4 lbs, cats 2 lbs, and 8 weeks old. Dogs over 80 lbs may need more testing before surgery.",
+   "prices": [
+    {
+     "item": "female dog spay, 5-20 lbs (standard)",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 20.1-40 lbs (standard)",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 40.1-60 lbs (standard)",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 60.1-80 lbs (standard)",
+     "price": "$310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 80.1-100 lbs (standard)",
+     "price": "$370",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 5-20 lbs (standard)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 20.1-40 lbs (standard)",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 40.1-60 lbs (standard)",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 60.1-80 lbs (standard)",
+     "price": "$305",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 80.1-100 lbs (standard)",
+     "price": "$360",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female house cat spay (standard)",
+     "price": "$235",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male house cat neuter (standard)",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female barn/porch cat spay (standard)",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male barn/porch cat neuter (standard)",
+     "price": "$102",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female feral cat spay (standard)",
+     "price": "$67",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male feral cat neuter (standard)",
+     "price": "$64",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, income under $49,000",
+     "price": "$130 to $240 by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, income under $49,000",
+     "price": "$120 to $230 by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay, income under $49,000",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter, income under $49,000",
+     "price": "$102",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit, dog or cat (standard)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (standard)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine, dog (standard)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHLPP vaccine, dog (standard)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine, dog (standard)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cat (standard)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP/FeLV vaccine, cat (standard)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test, dog (standard)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX heartworm test, dog (standard)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-way combo test, cat (standard)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (standard)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, dog (standard)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression, dog (standard)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit, income under $49,000",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, income under $49,000",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, income under $49,000",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only, no walk-ins. Call or text (830) 249-2341 or use the online appointment request form at hcaltx.org/appointments. A $25 deposit is applied to the final bill. Surgery drop-off is 7:30am to 8:30am and pick-up is 3:00pm to 5:00pm. Cancel at least 24 hours ahead for a refund or clinic credit.",
+   "hours": "Mon-Thu 7:30am-5pm; closed the third Thursday of each month for maintenance",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hcaltx.org/",
+    "https://hcaltx.org/spay-neuter/",
+    "https://hcaltx.org/pet-wellness/",
+    "https://hcaltx.org/pet-wellness/financial-assistance/",
+    "https://hcaltx.org/appointments/",
+    "https://hcaltx.org/event/free-vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Boerne Animal Care Services",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Boerne",
+   "street": "330 S. Esser Rd",
+   "zip": "78006",
+   "phone": "(830) 249-2456",
+   "website": "https://www.ci.boerne.tx.us/79/Animal-Care-Services",
+   "service_area": "City of Boerne; the rabies clinics it hosts have been open to non-residents too",
+   "run_by": "city animal care services department (City of Boerne)",
+   "about": "The City of Boerne's animal shelter and animal control department. Its technicians microchip pets for a flat fee and scan found pets for chips, and it licenses and registers dogs and cats, which the city requires from four months of age. It has also hosted one-day rabies vaccination and licensing clinics where a Hill Country Animal League veterinarian gave the shots. The city lists nearby vaccination locations and neighboring animal agencies for people who live outside city limits.",
+   "services": [
+    "microchipping",
+    "microchip scanning",
+    "pet licensing and registration",
+    "adoptions",
+    "periodic rabies vaccination and licensing clinics"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year pet license, spayed or neutered",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year pet license, not spayed or neutered",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "three-year pet license, spayed or neutered",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "three-year pet license, not spayed or neutered",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (830) 249-2456 or email the department; appointments are encouraged.",
+   "hours": "Mon, Tue, Thu, Fri 9am-5pm; Sat 10am-3pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ci.boerne.tx.us/79/Animal-Care-Services",
+    "https://www.ci.boerne.tx.us/93/ACS-Services-and-Fees"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4508,6 +4794,39 @@
      "East Texas Food Bank",
      "https://etfb.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Boerne": {
+   "date": "2026-12-13",
+   "examined": 5,
+   "searches": 16,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Hill Country Animal League Clinic",
+     "https://hcaltx.org/",
+     "recorded"
+    ],
+    [
+     "Boerne Animal Care Services",
+     "https://www.ci.boerne.tx.us/79/Animal-Care-Services",
+     "recorded"
+    ],
+    [
+     "Hill Country Animal Emergency Hospital",
+     "",
+     "not low-cost"
+    ],
+    [
+     "San Antonio Feral Cat Coalition",
+     "https://sanantonioferalcats.org/",
+     "not low-cost"
+    ],
+    [
+     "Texas Spay and Neuter Program (state)",
+     "https://www.dshs.texas.gov/news-alerts/dshs-launches-low-cost-spay-and-neuter-program-dogs-and-cats",
+     "already have"
     ]
    ]
   }
