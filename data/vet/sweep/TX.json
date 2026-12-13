@@ -3356,6 +3356,183 @@
     "https://www.cityofmesquite.com/1164/Resources-for-Pet-Owners"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Denton County Animal ER",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Denton",
+   "street": "4145 S. I-35E, Suite 101",
+   "zip": "76210",
+   "phone": "940-271-1200",
+   "website": "https://www.dcaer.com/",
+   "service_area": "Denton County and surrounding areas, including Flower Mound and Lewisville",
+   "run_by": "private veterinary emergency hospital",
+   "about": "Denton County Animal ER is an emergency and urgent care hospital for dogs and cats that says it is open 24/7. It handles trauma, toxic exposures, metabolic and respiratory crises, eye injuries and neurological problems, and has two trauma rooms, digital radiography, ultrasound and ICU units. Owners are asked to call ahead so staff can prepare, and to say so if the pet cannot walk. The hospital also runs a Helping Paws Medical Relief Fund, a charity partnered with the Veterinary Care Foundation that offers grants to qualifying Good Samaritans and rescue groups for pets needing life-saving care.",
+   "services": [
+    "24/7 emergency and urgent care for dogs and cats",
+    "in-house laboratory diagnostics",
+    "digital radiography and ultrasound",
+    "emergency surgery",
+    "intensive care and transfusion medicine",
+    "toxic exposure treatment",
+    "end of life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 940-271-1200; walk-in emergencies are seen on a triage basis.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dcaer.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas Foundation for Animal Care",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fort Worth",
+   "street": "1200 Overlook Terrace, STE C",
+   "zip": "76112",
+   "phone": "817-586-5490",
+   "website": "https://texasfoundationac.org/",
+   "service_area": "Open to the public and rescues; serves North Texas including Dallas-Fort Worth area dog owners",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Texas Foundation for Animal Care is a nonprofit that provides affordable veterinary services to owners and groups who cannot afford a full-service clinic. It is mainly a low-cost heartworm treatment clinic for dogs, following the American Heartworm Society protocol, with a traditional injection plan and an alternative no-injection plan priced by weight. It also offers low-cost heartworm tests, wellness exams, vaccines, FIV/FeLV tests and microchips. It does not see sick pets or medical conditions. It is open to the public and rescues with no breed restrictions. A split payment option exists for traditional treatment only.",
+   "services": [
+    "low-cost heartworm treatment for dogs",
+    "heartworm testing",
+    "wellness exams",
+    "rabies, DHLPP, Bordetella and FVRCP/FeLV vaccines",
+    "FIV/FeLV testing",
+    "microchip with registration"
+   ],
+   "eligibility": "Open to the public, rescues and all breeds. Positive heartworm test records requested for consultation. Does not see sick pets or medical conditions.",
+   "prices": [
+    {
+     "item": "traditional heartworm treatment, 0-19 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traditional heartworm treatment, 20-39 lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traditional heartworm treatment, 40-59 lbs",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traditional heartworm treatment, 60-79 lbs",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traditional heartworm treatment, 80-99 lbs",
+     "price": "$600",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "traditional heartworm treatment, 100-130 lbs",
+     "price": "$650",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 0-19 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 20-39 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 40-59 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 60-79 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 80-100 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "alternative heartworm treatment (no injections), 100-130 lbs",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam / exam",
+     "price": "$25 / $40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHLPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP/FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip including registration",
+     "price": "$30 (additional $5 fee may apply)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "no call/no show fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only; call or text 817-586-5490 or use the contact form. Weekend heartworm clinics once a month, see the clinic calendar.",
+   "hours": "Wednesdays and Thursdays by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Split payment option for traditional heartworm treatment only (not including prevention).",
+   "species": "dogs (heartworm); cats for vaccines",
+   "src": [
+    "https://texasfoundationac.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
