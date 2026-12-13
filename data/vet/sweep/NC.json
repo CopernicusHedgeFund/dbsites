@@ -1664,6 +1664,129 @@
     "https://www.wilmingtonanimalcentrix.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Guilford County Animal Services Free Rabies Clinics and Mobile Pet Assistance Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet",
+    "pet_food",
+    "mobile_clinic"
+   ],
+   "city": "Greensboro",
+   "street": "",
+   "zip": "",
+   "phone": "(336) 641-3400",
+   "website": "https://www.guilfordcountync.gov/our-county/animal-services/animal-control/rabies-clinic-schedule",
+   "service_area": "Guilford County, including High Point (a Mobile Pet Assistance Clinic was held at 901 N Main Street, High Point, in September 2026)",
+   "run_by": "county animal services department",
+   "about": "Guilford County Animal Services holds rabies vaccine clinics that give one-year rabies shots free of charge, plus Mobile Pet Assistance Clinics that add free pet food and supplies. Pets must be four months or older and be crated or leashed. A September 12, 2026 event in High Point ran from 9am to 12pm with free one-year rabies vaccines and free pet food. When the page was read no clinics were listed as upcoming, so owners should check the schedule page. An at-home rabies vaccine program ($10 per animal for qualifying residents) was temporarily suspended.",
+   "services": [
+    "free one-year rabies vaccines at clinics",
+    "free pet food at Mobile Pet Assistance Clinics",
+    "pet supplies at mobile clinics"
+   ],
+   "eligibility": "Pets four months or older, crated or leashed. Residency rules are not stated on the schedule page.",
+   "prices": [
+    {
+     "item": "one-year rabies vaccine at county clinics",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "at-home rabies vaccine (program temporarily suspended)",
+     "price": "$10 per animal",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk up at a scheduled clinic; dates and locations are posted on the county rabies clinic schedule page. Call (336) 641-3400 with questions.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.guilfordcountync.gov/our-county/animal-services/animal-control/rabies-clinic-schedule",
+    "https://www.guilfordcountync.gov/news/events/mobile-pet-assistance-clinic",
+    "https://www.guilfordcountync.gov/news/press-releases/2025/07/23/guilford-county-animal-services-offers-free-rabies-vaccines"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Wake County Animal Center Rabies and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet",
+    "microchip"
+   ],
+   "city": "Raleigh",
+   "street": "",
+   "zip": "",
+   "phone": "919-212-7387",
+   "website": "https://www.wake.gov/departments-government/animal-services/pet-owners",
+   "service_area": "Wake County (Garner, Raleigh, Cary and other towns); events held at regional centers in Fuquay-Varina, Wake Forest, Zebulon and at Dorcas Ministries in Cary",
+   "run_by": "county animal center with partner nonprofits",
+   "about": "Wake County Animal Center runs Sunday rabies and microchip clinics from 10am to 1pm at county regional centers and a Cary charity site. The March 2025 series offered free one-year and three-year rabies vaccines and free microchips; earlier Community Pet Days in 2022 to 2024 charged $5 for rabies shots and gave DHPP and FVRCP combination vaccines free. Pets must be 12 weeks or older for rabies. A three-year rabies shot needs written proof of prior rabies vaccination. The most recent schedule found was from March 2025, so current dates should be confirmed with the county.",
+   "services": [
+    "free rabies vaccines (1-year and 3-year)",
+    "free microchips",
+    "wellness resource information"
+   ],
+   "eligibility": "Wake County residents; owned dogs and cats only (no community or feral cats or rescue-owned pets); the 3-year rabies shot needs a vaccine certificate or vet paperwork, not a tag.",
+   "prices": [
+    {
+     "item": "rabies vaccine at March 2025 clinics",
+     "price": "free",
+     "as_shown": "March 2025 announcement"
+    },
+    {
+     "item": "microchip at March 2025 clinics",
+     "price": "free",
+     "as_shown": "March 2025 announcement"
+    }
+   ],
+   "booking": "Walk-up events on scheduled Sundays; see the Wake County Animal Services pages for current dates.",
+   "hours": "Sunday 10am-1pm on event days",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wake.gov/news/wake-county-animal-center-launches-rabies-and-microchip-clinics",
+    "https://wake.gov/news/wake-county-launches-fall-community-pet-days-support-pet-wellness",
+    "https://www.wake.gov/departments-government/animal-services/pet-owners"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NC",
+   "name": "Guilford County Animal Services Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Greensboro",
+   "street": "",
+   "zip": "",
+   "phone": "(336) 641-3400",
+   "website": "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/spay-and-neuter",
+   "service_area": "Guilford County (Greensboro, High Point and the rest of the county); Guilford County residents only",
+   "run_by": "county animal services department",
+   "about": "Guilford County Animal Services offers a voucher that pays part of one pet's spay or neuter surgery at clinics the county has approved. Owners apply online, and the approved clinic list is sent once an application is accepted. The voucher covers only a portion of the visit, so owners pay the remainder and any extra care themselves. The county's page said the fiscal year 2026 vouchers had closed and that the program would reopen in July 2026 for fiscal year 2027.",
+   "services": [
+    "partial payment toward a spay or neuter surgery at county-approved clinics",
+    "voucher for dogs and cats, one animal per household per fiscal year"
+   ],
+   "eligibility": "Guilford County residents only, with the Guilford County address on the application. A photo ID with proof of address is required, or an ID plus a municipal bill showing the Guilford County address. Limit of one animal per household per fiscal year (July 1 to June 30).",
+   "prices": [],
+   "booking": "Apply online through the Spay/Neuter Voucher Program page; bring the voucher and ID or proof of residency to the approved clinic and get an estimate before leaving the pet for surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "The owner pays any charges above the voucher value; arrange payment with the clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/spay-and-neuter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
