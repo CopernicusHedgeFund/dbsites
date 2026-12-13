@@ -2847,6 +2847,129 @@
     "https://www.seattlehumane.org/services/end-of-life/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Auburn Valley Humane Society End of Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Auburn",
+   "street": "4910 A St SE",
+   "zip": "98092",
+   "phone": "(253) 249-7849",
+   "website": "https://auburnvalleyhs.org/end-of-life-services/",
+   "service_area": "Auburn and surrounding south King County",
+   "run_by": "nonprofit humane society",
+   "about": "Auburn Valley Humane Society offers humane euthanasia combined with private or group cremation, with prices listed by pet weight. Private cremation includes an urn and one memorial item such as a clay paw print or lock of hair. The service requires the owner to surrender the pet to the shelter, and owners cannot be present during the procedure. It is by appointment only on set weekdays and Saturdays, and emergencies are handled through the main front desk line.",
+   "services": [
+    "euthanasia with private cremation and urn",
+    "euthanasia with group cremation"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "private cremation plus euthanasia, 0-2 lbs",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation plus euthanasia, 2.1-40 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation plus euthanasia, 40.1-70 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation plus euthanasia, 70.1+ lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia plus group cremation, cats",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia plus group cremation, dogs",
+     "price": "$115",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only: call the front desk at (253) 249-7849 and choose option 1.",
+   "hours": "Monday-Thursday and Saturday, 11 a.m.-5 p.m., by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://auburnvalleyhs.org/end-of-life-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Auburn Valley Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Auburn",
+   "street": "1123 E Main St",
+   "zip": "98002",
+   "phone": "253-409-1505",
+   "website": "https://auburnvalleyhs.org/pet-food-pantry/",
+   "service_area": "Auburn area clients; run with Seattle Humane",
+   "run_by": "nonprofit humane society",
+   "about": "Auburn Valley Humane Society runs a once-a-month pet food pantry pick-up with Seattle Humane. Clients in the Auburn area collect food at the humane society's thrift store on East Main Street, generally on the third Thursday and Friday of each month in the afternoon. People sign up for the monthly service by phone or email. The page also points to Seattle Humane's walk-up pet food bank in Bellevue on Thursdays and Saturdays.",
+   "services": [
+    "monthly pet food pick-up",
+    "partner pet food bank in Bellevue"
+   ],
+   "eligibility": "Sign-up needed for the once-a-month service; the site states no income rules.",
+   "prices": [],
+   "booking": "Call 253-409-1505 or email programs@auburnvalleyhs.org to sign up; pick up at the AVHS Thrift Store & More.",
+   "hours": "Generally 3rd Thursday and Friday of each month, 12-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://auburnvalleyhs.org/pet-food-pantry/",
+    "https://auburnvalleyhs.org/support-for-pet-owners/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Clayton's Fund for Large Dogs at Northwest Spay & Neuter Center",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Tacoma",
+   "street": "6401 Pacific Ave",
+   "zip": "98408",
+   "phone": "(253) 627-7729",
+   "website": "https://auburnvalleyhs.org/nwsnc/claytons-fund/",
+   "service_area": "Pierce County and south King County; run through Auburn Valley Humane Society",
+   "run_by": "nonprofit humane society",
+   "about": "Clayton's Fund is a donor-funded program of Auburn Valley Humane Society that can cover the remaining balance of a spay or neuter surgery at Northwest Spay & Neuter Center in Tacoma for qualifying families with a pit bull, pit bull mix or other large-breed dog over 30 pounds. Extras such as microchip, nail trim, e-collar, rabies and other vaccines or flea treatment may be available at the surgery visit. Applying by form does not guarantee funding because money and surgery space are limited.",
+   "services": [
+    "free or reduced spay/neuter for qualifying large dogs",
+    "microchip, vaccines and flea treatment at time of surgery"
+   ],
+   "eligibility": "Pit bulls, pit bull mixes and other large-breed dogs over 30 pounds belonging to qualifying families; the site gives no income figures.",
+   "prices": [],
+   "booking": "Complete the online form on the Clayton's Fund page; staff contact you if your dog qualifies.",
+   "hours": "Clinic Monday-Friday 10 a.m.-12 p.m. and 1-5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://auburnvalleyhs.org/nwsnc/claytons-fund/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3335,6 +3458,92 @@
      "Center Valley Animal Rescue",
      "https://www.centervalleyanimalrescue.org/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Auburn": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Auburn Valley Humane Society End of Life Services",
+     "https://auburnvalleyhs.org/end-of-life-services/",
+     "recorded"
+    ],
+    [
+     "Auburn Valley Humane Society Pet Food Pantry",
+     "https://auburnvalleyhs.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Clayton's Fund (Northwest Spay & Neuter Center)",
+     "https://auburnvalleyhs.org/nwsnc/claytons-fund/",
+     "recorded"
+    ],
+    [
+     "Northwest Spay & Neuter Center wellness and surgery services",
+     "https://auburnvalleyhs.org/surgery-services/",
+     "already have"
+    ],
+    [
+     "AVHS Public Veterinary Assistance Fund",
+     "https://www.auburnvalleyhs.org/pet-veterinary-assistance-fund",
+     "page would not load"
+    ],
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/depts/regional-animal-services/special-programs/spay-neuter.aspx",
+     "already have"
+    ],
+    [
+     "Seattle Humane Community Clinic",
+     "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+     "already have"
+    ]
+   ]
+  },
+  "Edmonds": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "PAWS Spay/Neuter Clinic Lynnwood",
+     "https://paws.org/services-resources/low-income-spay-neuter-services",
+     "closed"
+    ],
+    [
+     "VEG Lynnwood",
+     "https://www.veg.com/locations/washington/lynnwood",
+     "page would not load"
+    ],
+    [
+     "Homeward Pet Public Spay & Neuter Clinic",
+     "https://homewardpet.org/public-spay-neuter-clinic",
+     "already have"
+    ],
+    [
+     "Homeward Pet Food Bank",
+     "https://www.homewardpet.org/homeward-pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Pasado's Safe Haven voucher partnerships",
+     "https://www.pasadosafehaven.org/what-we-do/pet-services/spay-neuter/voucher-client-partnerships/",
+     "already have"
+    ],
+    [
+     "Mill Creek city pet food pantry notice",
+     "https://millcreekwa.gov/city_government/communications___marketing/news/pet_food_pantry_to_open_in_mill_creek",
+     "no prices or services published"
+    ],
+    [
+     "Seattle Humane End of Life Services",
+     "https://www.seattlehumane.org/services/end-of-life/",
+     "already have"
     ]
    ]
   }
