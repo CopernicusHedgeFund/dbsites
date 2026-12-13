@@ -3894,6 +3894,62 @@
     "https://bvspca.org/hospital/community-cats/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Starting Over Animal Rescue (SOAR) Spay/Neuter Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Schnecksville",
+   "zip": "18078",
+   "phone": "570-386-9241",
+   "website": "https://www.startingoveranimalrescue.org/spay-neuter/",
+   "service_area": "Lehigh and Carbon County area, eastern PA; clinics run several times a month by appointment, with surgery at Rush Veterinary Center in Tamaqua",
+   "run_by": "nonprofit animal rescue",
+   "about": "Starting Over Animal Rescue says its mission is to help provide high-quality affordable spay and neuter for feral, stray and house pets. Clinics run several times each month by appointment, with surgery by a licensed veterinarian at Rush Veterinary Center in Tamaqua, PA. The fee covers a brief exam, sedation and pain medicine, general anesthesia, the surgery, an abdominal tattoo, vaccinations and ear tipping for feral and stray cats. Fees are cash only and due on the day of surgery.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "vaccinations included with surgery",
+    "abdominal tattoo",
+    "ear tipping for feral and stray cats",
+    "trap-neuter-release support"
+   ],
+   "eligibility": "Healthy cats and dogs over 3 months old and at least 3 pounds; surgery is at the veterinarian's discretion. Cats must come in a hard-sided carrier; dogs come in a hard-sided carrier or on a leash.",
+   "prices": [
+    {
+     "item": "stray or feral cat spay/neuter",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "house cat spay/neuter",
+     "price": "$115.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar, cats",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar, dogs",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments are required: call 570-386-9241 or email the rescue. Dog surgery pricing varies by body weight, so call for a quote.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash only, due at the time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.startingoveranimalrescue.org/spay-neuter/",
+    "https://www.startingoveranimalrescue.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4656,6 +4712,87 @@
      "Henry's Helping Paws of Chester County Fund",
      "https://chescocf.org/fund/henrys-helping-paw-fund/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Lehighton": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Starting Over Animal Rescue (SOAR)",
+     "https://www.startingoveranimalrescue.org/",
+     "recorded"
+    ],
+    [
+     "Carbon County Friends of Animals",
+     "https://ccfoa.info/",
+     "no prices or services published"
+    ],
+    [
+     "Eastern PA Animal Alliance",
+     "https://www.epaaonline.org/",
+     "closed"
+    ],
+    [
+     "The Pet Care Clinic",
+     "https://www.thepetcareclinic.com/",
+     "page would not load"
+    ],
+    [
+     "Mountain Valley Spay/Neuter and Vaccine Clinic",
+     "https://mountainvalleyspayneuter.com/",
+     "page would not load"
+    ],
+    [
+     "Carbon County Animal Shelter (county government)",
+     "https://www.carboncountypa.gov/services/animal_shelter_k9.php",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Levittown": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "The Bridge Clinic (Bensalem)",
+     "https://www.thebridgeclinic.org/",
+     "already have"
+    ],
+    [
+     "Humane Pennsylvania Pay-What-You-Can Clinics",
+     "https://humanepa.org/healthy-pets/pay-what-you-can-clinics/",
+     "already have"
+    ],
+    [
+     "Faith Centre Pet Food Pantry",
+     "https://www.faithcentre.org/",
+     "page would not load"
+    ],
+    [
+     "Lower Southampton Pet Food Pantry",
+     "https://lowersouthamptontownship.org/?p=16419",
+     "closed"
+    ],
+    [
+     "BluePearl Pet Hospital Langhorne",
+     "https://bluepearlvet.com/hospital/langhorne-pa/",
+     "already have"
+    ],
+    [
+     "Pennsylvania SPCA Philadelphia Vaccine Clinic",
+     "https://www.pspca.org/vaccine-clinics",
+     "already have"
+    ],
+    [
+     "VCA Delaware Valley Animal Hospital",
+     "https://vcahospitals.com/delaware-valley/hospital",
+     "not low-cost"
     ]
    ]
   }
