@@ -47,6 +47,116 @@ INTRO = {
     "microchip": "A microchip is the surest way for a lost pet to get home. Low-cost clinics and animal services departments often chip for a small flat fee, sometimes free at community events. Check whether the price includes registering the chip, because an unregistered chip cannot be traced to you.",
 }
 
+# ---------- moving pictures (original art drawn from basic shapes; CSS animation only, no scripts, no image files) ----------
+# Motion stops for visitors whose device asks for reduced motion.
+MOTION_CSS = """
+.mv{display:block;width:100%;height:auto}.mv *{transform-box:fill-box}
+@keyframes mv-wag{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(22deg)}}
+@keyframes mv-sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(11deg)}}
+@keyframes mv-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes mv-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes mv-rise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-70px) scale(1.1);opacity:0}}
+@keyframes mv-spin{to{transform:rotate(360deg)}}
+@keyframes mv-step{0%,100%{opacity:0}12%,55%{opacity:1}}
+@keyframes mv-beat{0%,100%{transform:scale(1)}18%{transform:scale(1.22)}36%{transform:scale(1)}54%{transform:scale(1.14)}}
+@keyframes mv-drive{0%{transform:translateX(-170px)}100%{transform:translateX(760px)}}
+@keyframes mv-flash{0%,49%{opacity:1}50%,100%{opacity:.15}}
+@keyframes mv-drop{0%{transform:translateY(-34px);opacity:0}25%{opacity:1}70%,100%{transform:translateY(0);opacity:1}}
+@keyframes mv-tongue{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.35)}}
+@keyframes mv-float{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-8px)}}
+.mv-wag{transform-origin:10% 90%;animation:mv-wag .55s ease-in-out infinite}
+.mv-sway{transform-origin:10% 95%;animation:mv-sway 2.4s ease-in-out infinite}
+.mv-bob{animation:mv-bob 2.2s ease-in-out infinite}.mv-bob2{animation:mv-bob 2.6s ease-in-out .4s infinite}
+.mv-blink{transform-origin:center;animation:mv-blink 4.5s infinite}
+.mv-rise{animation:mv-rise 3.6s ease-in infinite}.mv-rise2{animation:mv-rise 3.6s ease-in 1.2s infinite}.mv-rise3{animation:mv-rise 3.6s ease-in 2.4s infinite}
+.mv-spin{transform-origin:center;animation:mv-spin 28s linear infinite}
+.mv-beat{transform-origin:center;animation:mv-beat 1.5s ease-in-out infinite}
+.mv-drive{animation:mv-drive 9s linear infinite}.mv-flash{animation:mv-flash .6s steps(1) infinite}.mv-flash2{animation:mv-flash .6s steps(1) .3s infinite}
+.mv-drop{animation:mv-drop 2.4s ease-in infinite}.mv-drop2{animation:mv-drop 2.4s ease-in .5s infinite}.mv-drop3{animation:mv-drop 2.4s ease-in 1s infinite}
+.mv-tongue{transform-origin:top;animation:mv-tongue .5s ease-in-out infinite}.mv-float{animation:mv-float 5s ease-in-out infinite}
+.mvstrip{background:linear-gradient(135deg,#e3f6f3 0%,#fff4dc 100%);border-radius:16px;margin:18px 0 6px;overflow:hidden}
+.mv-st{opacity:0;animation:mv-step 3.9s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.mv *{animation:none!important}.mv-st{opacity:1}}
+"""
+MOTION = ""   # the styles live in the site stylesheet (build.py adds MOTION_CSS), so they never count as page words
+_T, _O, _D, _C = "#0b7a75", "#ff8a3d", "#3a2e2a", "#fff"
+
+
+def _paw(x, y, s=1, fill=_T, cls="", delay=None):
+    st = f' style="animation-delay:{delay}s"' if delay is not None else ""
+    return (f'<g transform="translate({x} {y}) scale({s})"><g class="{cls}"{st} fill="{fill}"><ellipse cx="0" cy="6" rx="7" ry="5.5"/><ellipse cx="-8" cy="-2" rx="2.8" ry="3.6"/>'
+            f'<ellipse cx="-3" cy="-7" rx="2.8" ry="3.8"/><ellipse cx="3" cy="-7" rx="2.8" ry="3.8"/><ellipse cx="8" cy="-2" rx="2.8" ry="3.6"/></g></g>')
+
+
+def _heart(x, y, s=1, cls="mv-rise", fill="#e8506a"):
+    return f'<g transform="translate({x} {y}) scale({s})"><path class="{cls}" fill="{fill}" d="M0 6C-9-1-6-9 0-4C6-9 9-1 0 6z"/></g>'
+
+
+def _dog(x, y, s=1):
+    return f"""<g transform="translate({x} {y}) scale({s})"><g class="mv-bob">
+<path class="mv-wag" d="M52 70q22-6 26-26" fill="none" stroke="#c98a4b" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="30" cy="78" rx="30" ry="24" fill="#e0a465"/><ellipse cx="30" cy="84" rx="16" ry="14" fill="#f7e3c8"/>
+<rect x="10" y="92" width="12" height="16" rx="6" fill="#e0a465"/><rect x="38" y="92" width="12" height="16" rx="6" fill="#e0a465"/>
+<circle cx="30" cy="36" r="26" fill="#e0a465"/><ellipse cx="7" cy="30" rx="9" ry="17" fill="#a86a33" transform="rotate(14 7 30)"/><ellipse cx="53" cy="30" rx="9" ry="17" fill="#a86a33" transform="rotate(-14 53 30)"/>
+<ellipse cx="30" cy="46" rx="13" ry="10" fill="#f7e3c8"/><ellipse cx="30" cy="41" rx="4.5" ry="3.4" fill="{_D}"/>
+<g class="mv-blink"><circle cx="20" cy="31" r="3.4" fill="{_D}"/><circle cx="40" cy="31" r="3.4" fill="{_D}"/></g>
+<path d="M24 48q6 5 12 0" fill="none" stroke="{_D}" stroke-width="2" stroke-linecap="round"/><rect class="mv-tongue" x="27" y="50" width="6" height="8" rx="3" fill="#f2798b"/>
+<rect x="14" y="58" width="32" height="6" rx="3" fill="{_T}"/><circle cx="30" cy="66" r="4" fill="#ffd24a"/></g></g>"""
+
+
+def _cat(x, y, s=1):
+    return f"""<g transform="translate({x} {y}) scale({s})"><g class="mv-bob2">
+<path class="mv-sway" d="M50 96q30 0 26-34" fill="none" stroke="#7b8794" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="28" cy="80" rx="25" ry="24" fill="#9aa5b1"/><ellipse cx="28" cy="88" rx="13" ry="13" fill="#eef1f4"/>
+<path d="M6 22l4-22 16 14zM50 22l-4-22-16 14z" fill="#9aa5b1"/><path d="M10 16l2-10 8 7zM46 16l-2-10-8 7z" fill="#f2a7b3"/>
+<circle cx="28" cy="36" r="23" fill="#9aa5b1"/>
+<g class="mv-blink"><ellipse cx="19" cy="34" rx="3.2" ry="4" fill="#2f6b3c"/><ellipse cx="37" cy="34" rx="3.2" ry="4" fill="#2f6b3c"/></g>
+<path d="M25.500 42h5l-2.500 3z" fill="#f2798b"/><path d="M28 45q-4 4-8 1M28 45q4 4 8 1" fill="none" stroke="{_D}" stroke-width="1.600" stroke-linecap="round"/>
+<path d="M12 42h-14M12 46l-13 4M44 42h14M44 46l13 4" stroke="{_D}" stroke-width="1.200" stroke-linecap="round"/></g></g>"""
+
+
+def _clinic(x, y, s=1):
+    return f"""<g transform="translate({x} {y}) scale({s})"><rect x="0" y="34" width="120" height="78" rx="6" fill="{_C}" stroke="#cfe6e3" stroke-width="3"/><path d="M-8 38l68-38 68 38z" fill="{_T}"/>
+<rect x="48" y="66" width="24" height="46" rx="3" fill="#bfe3df"/><rect x="12" y="52" width="24" height="22" rx="3" fill="#dff3f1"/><rect x="84" y="52" width="24" height="22" rx="3" fill="#dff3f1"/>
+<g class="mv-beat"><circle cx="60" cy="24" r="13" fill="{_C}"/><rect x="56" y="15" width="8" height="18" rx="2" fill="#e8506a"/><rect x="51" y="20" width="18" height="8" rx="2" fill="#e8506a"/></g></g>"""
+
+
+def hero():
+    """Home page scene: a dog and a cat outside a clinic. Tail wags, eyes blink, hearts rise, the sun turns."""
+    rays = "".join(f'<rect x="-3" y="-44" width="6" height="14" rx="3" fill="#ffd24a" transform="rotate({a})"/>' for a in range(0, 360, 45))
+    return f"""<svg class="mv" viewBox="0 0 520 300" role="img" aria-label="A happy dog and a cat sitting outside a vet clinic, with small hearts floating up">
+<g transform="translate(446 58)"><g class="mv-spin">{rays}</g><circle r="24" fill="#ffd24a"/></g>
+<g class="mv-float"><ellipse cx="120" cy="46" rx="44" ry="15" fill="#fff" opacity=".9"/><ellipse cx="150" cy="36" rx="26" ry="13" fill="#fff" opacity=".9"/></g>
+<ellipse cx="260" cy="286" rx="250" ry="22" fill="#cfead9"/>
+{_clinic(300, 150, 1.15)}{_dog(70, 150, 1.25)}{_cat(196, 168, 1.1)}
+{_heart(150, 150, 1.6, "mv-rise")}{_heart(246, 160, 1.3, "mv-rise2")}{_heart(196, 132, 1.1, "mv-rise3", _O)}
+{_paw(360, 284, .8, "#9fd1c2", "mv-st", 0)}</svg>"""
+
+
+def strip(kind="paws"):
+    """A short banner for the top of a page. kind picks the scene."""
+    paws = "".join(_paw(40 + i * 62, 62 if i % 2 else 40, .9, _T if i % 3 else _O, "mv-st", round(i * .35, 2)) for i in range(11))
+    if kind == "emergency_24h":
+        inner = f"""<line x1="0" y1="86" x2="760" y2="86" stroke="#c9d6d4" stroke-width="3" stroke-dasharray="14 12"/>
+<g class="mv-drive"><g transform="translate(0 30)"><rect x="0" y="8" width="96" height="44" rx="8" fill="{_C}" stroke="#cfe6e3" stroke-width="3"/><path d="M96 22h26l16 16v14H96z" fill="{_T}"/><rect x="104" y="27" width="16" height="12" rx="2" fill="#dff3f1"/>
+<rect x="34" y="16" width="10" height="28" rx="2" fill="#e8506a"/><rect x="25" y="25" width="28" height="10" rx="2" fill="#e8506a"/>
+<rect class="mv-flash" x="60" y="0" width="12" height="8" rx="3" fill="#e8506a"/><rect class="mv-flash2" x="74" y="0" width="12" height="8" rx="3" fill="#3b82f6"/>
+<circle cx="26" cy="54" r="10" fill="{_D}"/><circle cx="26" cy="54" r="4" fill="#fff"/><circle cx="112" cy="54" r="10" fill="{_D}"/><circle cx="112" cy="54" r="4" fill="#fff"/></g></g>"""
+        label = "An animal ambulance with flashing lights driving across the page"
+    elif kind == "pet_food":
+        inner = (f'{_dog(250, 2, .62)}<g transform="translate(360 44)"><circle class="mv-drop" cx="14" cy="10" r="5" fill="#a86a33"/><circle class="mv-drop2" cx="30" cy="8" r="5" fill="#c98a4b"/><circle class="mv-drop3" cx="46" cy="10" r="5" fill="#a86a33"/>'
+                 f'<path d="M-6 16h72l-10 30H4z" fill="{_O}"/><rect x="-10" y="12" width="80" height="8" rx="4" fill="#e0701f"/></g>{_cat(460, 12, .6)}{_heart(340, 40, 1.2, "mv-rise")}')
+        label = "A dog and a cat waiting at a bowl as pet food drops in"
+    elif kind in ("spay_neuter", "vaccines", "microchip", "low_cost_vet", "free_vet", "mobile_clinic", "dental"):
+        inner = f'{_clinic(310, 6, .72)}{_dog(190, 4, .62)}{_cat(440, 14, .6)}{_heart(262, 40, 1.2, "mv-rise")}{_heart(430, 44, 1, "mv-rise2", _O)}' + "".join(_paw(30 + i * 50, 70 if i % 2 else 52, .7, "#9fd1c2", "mv-st", round(i * .35, 2)) for i in range(3)) + "".join(_paw(560 + i * 50, 70 if i % 2 else 52, .7, "#9fd1c2", "mv-st", round(1.05 + i * .35, 2)) for i in range(4))
+        label = "A dog and a cat beside a vet clinic with a beating heart sign"
+    elif kind in ("bill_help", "euthanasia"):
+        inner = f'{_dog(280, 4, .62)}{_cat(380, 14, .6)}<g transform="translate(350 34)"><path class="mv-beat" fill="#e8506a" d="M0 16C-24-2-16-24 0-10C16-24 24-2 0 16z"/></g>{_heart(250, 44, 1, "mv-rise2", _O)}{_heart(470, 44, 1, "mv-rise3")}'
+        label = "A dog and a cat sitting together under a beating heart"
+    else:
+        inner = paws; label = "Paw prints walking across the page"
+    return (f'<div class="mvstrip"><svg class="mv" viewBox="0 0 760 100" role="img" aria-label="{label}">{inner}</svg></div>')
+
 
 def slug(s):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower().replace("&", " and ").replace("'", "").replace("’", ""))).strip("-")
@@ -222,7 +332,7 @@ def build(site):
         crumbs = [("/help-with-vet-bills/", "Help with vet bills")] if st == "US" else [(f"/{sslug[st]}/", STATES[st])]
         k0 = (st, (r.get("city") or "").strip().lower())
         if k0 in cities: crumbs.append((city_url(*k0), cities[k0]["name"]))
-        body = f"""<h1>{esc(r['name'])}</h1>
+        body = f"""{MOTION}{strip(r['kinds'][0] if r['kinds'][0] in ('emergency_24h', 'pet_food', 'bill_help') else 'paws')}<h1>{esc(r['name'])}</h1>
 <p class="lede">{esc(CAT[r['kinds'][0]]['label'])} in {esc(loc)}. {kind_badges(r)}</p>
 <p>{esc(r['about'])}</p>
 <h2>The facts at a glance</h2>
@@ -276,7 +386,7 @@ def build(site):
                (f"Is there a 24-hour emergency vet in {name}?", ("Yes: " + ", ".join(f'<a href="/clinic/{r["slug"]}/">{esc(r["name"])}</a>' for r in em) + ". Its own website says it is open 24 hours, every day. Call ahead if you can so the team is ready.") if em else f'We have not confirmed a hospital in {name} whose own website says it is open 24 hours every day. See <a href="/emergency-vets/{sslug[st]}/">24-hour emergency vets in {sn}</a> if that page is listed, or call your regular vet\'s number: most play a message naming the nearest emergency hospital.' if ("emergency_24h", st) in built_cat_state else f'We have not confirmed a hospital in {name} whose own website says it is open 24 hours every day. Call your regular vet\'s number: most play a message naming the nearest emergency hospital.'),
                ("What if I can't afford the vet at all?", 'Start with the free and income-based programs on this page, then look at <a href="/help-with-vet-bills/">national programs that help pay vet bills</a>. Ask the clinic about a payment plan before treatment starts. Many will work something out if you ask first.')]
         fq, fld = faq(qas)
-        body = f"""<h1>Low-cost vet care in {esc(name)}, {esc(sn)}</h1>
+        body = f"""{MOTION}{strip(max(kinds, key=kinds.get))}<h1>Low-cost vet care in {esc(name)}, {esc(sn)}</h1>
 <p class="lede">{n_of(len(rs), 'low-cost or free program')} in {esc(name)}, checked on each organization's own website: {esc(', '.join(have))}.</p>
 {art.tiles([("paw", len(rs), "low-cost programs in " + name)] + [("heart", kinds[k], CAT[k]["label"].lower()) for k in ORDER if kinds[k]][:3])}
 <p>Vet bills are hard to plan for, and the cheapest good option is rarely the first search result. This page lists the clinics and programs in {esc(name)} that say on their own websites that they are low-cost, free or income-based, with who qualifies and what they charge where they publish it. {f"Below them {'is' if len(sw) == 1 else 'are'} {n_of(len(sw), 'program')} that {'serves' if len(sw) == 1 else 'serve'} all of {esc(sn)}, and " if sw else "Below them is "}a plain list of {n_of(len(cl), 'veterinary clinic')} in {esc(name)} for regular care.</p>
@@ -316,7 +426,7 @@ def build(site):
                (f"Does {sn} have a state spay and neuter program?", ("These programs reach all of " + sn + ": " + "; ".join(f'<a href="/clinic/{r["slug"]}/">{esc(r["name"])}</a>' for r in sw[:5]) + ".") if sw else f"We have not found a program that covers all of {sn}. County animal services departments and local humane societies are the usual source of vouchers, and the ones we have confirmed are listed on this page."),
                ("Do I have to prove my income?", "Often, yes. Programs with income limits usually ask for a benefits card, a tax return or a pay stub, and some ask for proof of address. Each listing here repeats what the organization says about who qualifies, so you can check before you go.")]
         fq, fld = faq(qas)
-        body = f"""<h1>Low-cost vet care in {esc(sn)}</h1>
+        body = f"""{MOTION}{strip("low_cost_vet")}<h1>Low-cost vet care in {esc(sn)}</h1>
 <p class="lede">{n_of(len(rs), 'low-cost, free and emergency program')} in {esc(sn)}, each one checked on the organization's own website{f', across {n_of(len(cs), "city", "cities")}' if cs else ''}.</p>
 {art.tiles([("paw", len(rs), "programs listed")] + [("heart", kinds[k], CAT[k]["label"].lower()) for k in ORDER if kinds[k]][:3])}
 <p>This is the {esc(sn)} page of a free directory of low-cost veterinary care. It covers reduced-fee clinics, spay and neuter programs, vaccine clinics, pet food banks, help paying a vet bill and hospitals open around the clock. Nothing here is an ad and no organization pays to be listed. We also hold a general list of {cl_n:,} veterinary clinics in {esc(sn)}, shown on the city pages.</p>
@@ -351,7 +461,7 @@ def build(site):
                ("Who qualifies?", "It depends on the program. Some serve anyone. Others set an income limit, serve only residents of one city or county, or are meant for seniors, veterans or people on public assistance. Every listing on this site repeats what the organization itself says about who qualifies."),
                ("Are the prices on this site exact?", "Yes, where a price is shown it is the figure the organization published, copied exactly, with the month we read it. We never estimate. Prices change, so confirm when you book.")]
         fq, fld = faq(qas)
-        body = f"""<h1>{esc(C['title'])} near you</h1>
+        body = f"""{MOTION}{strip(k)}<h1>{esc(C['title'])} near you</h1>
 <p class="lede">{len(ks)} {esc(C['plural'])} in {n_of(len([s for s in per if s != 'US']), 'state')}, each checked on the organization's own website. Looking for {esc(C['want'])}? Start with your state.</p>
 <p>{INTRO[k]}</p>
 <h2>{esc(C['label'])} by state</h2><ul class="cards">{st_links}</ul>
@@ -368,7 +478,7 @@ def build(site):
             if len(ss) < 3: continue
             pbs, _ = price_block(ss, f"in {sn}")
             others = "".join(f'<li><a href="/{CAT[o]["slug"]}/{sslug[st]}/">{esc(CAT[o]["label"])} in {esc(sn)}</a></li>' for o in ORDER if o != k and (o, st) in built_cat_state)
-            body = f"""<h1>{esc(C['title'])} in {esc(sn)}</h1>
+            body = f"""{MOTION}{strip(k)}<h1>{esc(C['title'])} in {esc(sn)}</h1>
 <p class="lede">{n_of(len(ss), 'program')} in {esc(sn)} for people looking for {esc(C['want'])}, each checked on the organization's own website.</p>
 <p>{INTRO[k]}</p>
 {pbs}
@@ -389,8 +499,8 @@ def build(site):
            ("Where does the information come from?", "From each organization's own website and from government pages, read one at a time and written up in our own words. Each listing shows the pages it came from and the month we read them."),
            ("My pet needs help right now and I have no money. What do I do?", 'Go to an emergency hospital and say so at the front desk. Ask for an estimate and a payment plan before treatment starts, and look at <a href="/help-with-vet-bills/">programs that help with vet bills</a>. Many hospitals will stabilize a pet and work out payment afterward if you ask.')]
     fq, fld = faq(qas)
-    body = f"""<div class="hero"><div><h1>Find low-cost vet care near you</h1>
-<p class="lede">{len(live):,} low-cost clinics, spay and neuter programs, vaccine clinics, pet food banks and 24-hour emergency hospitals in {n_states} states, each one checked on its own website.</p></div>{art.HERO_PET}</div>
+    body = f"""{MOTION}<div class="hero"><div><h1>Find low-cost vet care near you</h1>
+<p class="lede">{len(live):,} low-cost clinics, spay and neuter programs, vaccine clinics, pet food banks and 24-hour emergency hospitals in {n_states} states, each one checked on its own website.</p></div>{hero()}</div>
 {art.tiles([("paw", f"{len(live):,}", "low-cost programs listed"), ("heart", counts["spay_neuter"], "spay and neuter programs"), ("shield", counts["vaccines"], "vaccine clinics"), ("map", f"{len(clinics):,}", "veterinary clinics in the directory")])}
 <h2>What do you need?</h2><ul class="cards">{cat_cards}</ul>
 <h2 id="states">Low-cost vet care by state</h2><ul class="cards">{st_cards}</ul>
@@ -473,7 +583,7 @@ def build(site):
 <p>Ask for copies of the records and a written plan for follow-up care. A low-cost clinic can often handle rechecks, stitches out and repeat medicine for less than the emergency hospital.</p>""")]
     gl = ""
     for s, title, desc, html in G:
-        body = f"<h1>{esc(title)}</h1>{html}"
+        body = f"{MOTION}{strip('emergency_24h' if 'emergency' in s else 'bill_help' if 'bills' in s else 'low_cost_vet')}<h1>{esc(title)}</h1>{html}"
         if site.gate(f"/guides/{s}/", body, [1] * 5):
             site.page(f"/guides/{s}/", title, desc, body, [("/guides/", "Guides")], [{"@context": "https://schema.org", "@type": "Article", "headline": title, "url": U + f"/guides/{s}/", "publisher": {"@type": "Organization", "name": site.c["brand"]}}])
             gl += f'<li><a href="/guides/{s}/">{esc(title)}</a><br><span class="src">{esc(desc)}</span></li>'

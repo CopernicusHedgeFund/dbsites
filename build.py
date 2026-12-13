@@ -565,6 +565,7 @@ class Site:
             import vet
             info = vet.build(self)
             self.legal(); self.sources_page(); self.finish()
+            (self.dist / "assets/site.css").write_text(CSS + vet.MOTION_CSS)      # this site's moving pictures
             print(f"{self.c['domain']}: {len(self.lastmod)} pages built, {len(self.skipped)} held back as too thin  {info}")
             for path, w, n in self.skipped[:15]:
                 print(f"   held back {path}: {w} words, {n} facts")
