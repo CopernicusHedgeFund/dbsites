@@ -1319,6 +1319,130 @@
     "https://heritagehumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fred SPCA Locke Community Medical Center",
+   "kinds": [
+    "vaccines",
+    "spay_neuter",
+    "dental"
+   ],
+   "city": "Fredericksburg",
+   "street": "10819 Courthouse Rd",
+   "zip": "22408",
+   "phone": "540-898-1500 x122",
+   "website": "https://fredspca.org/clinic/",
+   "service_area": "Fredericksburg area; clinic page does not state a residency limit",
+   "run_by": "Fredericksburg SPCA (nonprofit)",
+   "about": "The Fredericksburg SPCA, a nonprofit shelter, runs this community medical center on its Courthouse Road campus. It has reopened for limited wellness services and limited surgery days, and it posts a full price list covering exams, vaccines, infectious disease tests, bloodwork, spay and neuter for dogs and cats, and dental cleaning. Surgery patients need an exam within 90 days, current rabies and core vaccines, and pre-anesthetic bloodwork. Dogs must be on a leash and cats in carriers, and the clinic door is on the right side of the building.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "heartworm and other tests",
+    "pre-surgical bloodwork",
+    "spay and neuter surgery for dogs and cats",
+    "dental cleaning and oral surgery",
+    "heartworm prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "physical exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP (canine) vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP (feline) vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella intranasal (canine)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Leptospirosis vaccine (canine)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm antigen test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter under 50 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay under 50 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments currently on Wednesdays 10:00 am to 4:00 pm; call 540-898-1500 ext. 122 and leave a message or email the clinic; allow up to 72 hours for a reply.",
+   "hours": "Appointments Wednesday 10:00 am-4:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fredspca.org/clinic/",
+    "https://fredspca.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "VA",
+   "name": "Fredericksburg SPCA PETS Pantry (People Empowered Through Support)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fredericksburg",
+   "street": "10819 Courthouse Rd",
+   "zip": "22408",
+   "phone": "540-898-1500 x130",
+   "website": "https://fredspca.org/petsprogram/",
+   "service_area": "King George, Caroline, Stafford, Fredericksburg and Spotsylvania",
+   "run_by": "Fredericksburg SPCA (nonprofit)",
+   "about": "The Fredericksburg SPCA, a nonprofit shelter, runs a program called People Empowered Through Support for pet owners in King George, Caroline, Stafford, Fredericksburg and Spotsylvania. After applying online and enrolling, owners can pick up pet food once a month at the shelter during set pantry hours. The pantry can also provide collars, leashes, bowls and similar supplies in limited amounts. No income verification is required. The program states it cannot provide medical assistance at this time because it has no veterinarian-in-charge.",
+   "services": [
+    "monthly pet food pickup",
+    "collars, leashes, bowls and other supplies"
+   ],
+   "eligibility": "Must live in King George, Caroline, Stafford, Fredericksburg or Spotsylvania. Pets must be vaccinated and spayed/neutered within three months of enrollment. No help for people breeding or selling animals or feeding feral colonies. No income verification required.",
+   "prices": [],
+   "booking": "Complete the online application on the program page, then pick up food monthly at the shelter.",
+   "hours": "Pantry: Saturday 10:00 am-2:00 pm; Thursday 12:00 pm-6:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fredspca.org/petsprogram/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
