@@ -2989,6 +2989,43 @@
     "https://pawsny.org/pet-pantry-events/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NY",
+   "name": "Tompkins County Whole Health Free Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "free_vet"
+   ],
+   "city": "Ithaca",
+   "street": "",
+   "zip": "",
+   "phone": "607-274-6688",
+   "website": "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Community-Health-Services/Vector-Borne/Rabies-Control",
+   "service_area": "Tompkins County; clinics rotate among towns",
+   "run_by": "county health department (Whole Health), with help from the SPCA of Tompkins County",
+   "about": "Tompkins County Whole Health holds free rabies vaccination clinics for pets at sites around the county throughout the year. Its page lists a Wednesday 6 to 8 p.m. clinic on January 13, 2027 at the SPCA on Hanshaw Road in Ithaca and a drive-thru clinic on March 24, 2027 at the Caroline highway garage in Brooktondale. Online pre-registration is recommended and walk-ins are taken first come, first served. Dogs must be leashed or crated, and cats and ferrets must be in carriers. Owners should bring proof of the last vaccination to receive a three-year shot; ferrets are vaccinated every year.",
+   "services": [
+    "free rabies vaccination for dogs, cats and ferrets",
+    "three-year rabies certificate with proof of prior vaccination"
+   ],
+   "eligibility": "Dogs, cats and ferrets. Proof of prior vaccination needed for a three-year vaccine; ferrets annually.",
+   "prices": [
+    {
+     "item": "rabies vaccination",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pre-register online (recommended) through the link on the county page, or walk in; questions to 607-274-6688.",
+   "hours": "Clinic dates 6-8 p.m. (Jan 13, 2027 Ithaca; Mar 24, 2027 Brooktondale drive-thru)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Community-Health-Services/Vector-Borne/Rabies-Control"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4342,6 +4379,87 @@
      "ASPCA Mobile Spay/Neuter NYC",
      "https://aspca.org/spaynyc",
      "already have"
+    ]
+   ]
+  },
+  "Ithaca": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "SPCA of Tompkins County Spay and Neuter Clinic",
+     "https://www.spcaonline.com/spay-neuter",
+     "already have"
+    ],
+    [
+     "Tompkins County Whole Health Free Rabies Clinics",
+     "https://www.tompkinscountyny.gov/All-Departments/Whole-Health/Community-Health-Services/Vector-Borne/Rabies-Control",
+     "recorded"
+    ],
+    [
+     "SPCA of Tompkins County Free Rabies Clinics",
+     "https://www.spcaonline.com/rabies-clinics",
+     "already have"
+    ],
+    [
+     "Cornell Maddie's Shelter Medicine Access to Care",
+     "https://www.vet.cornell.edu/hospitals/maddiesr-shelter-medicine-program/services/access-care",
+     "no prices or services published"
+    ],
+    [
+     "Cornell Companion Animal Hospital Emergencies",
+     "https://www.vet.cornell.edu/hospitals/small-animal-community-practice/emergencies",
+     "no prices or services published"
+    ],
+    [
+     "Southside Pet Clinic",
+     "https://sites.google.com/view/southsidepetclinic/pet-owners",
+     "page would not load"
+    ],
+    [
+     "Town of Ithaca Free Rabies Clinic",
+     "https://townithacany.gov/free-rabies-clinic",
+     "page would not load"
+    ]
+   ]
+  },
+  "Liverpool": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Spay and Neuter Syracuse (SANS)",
+     "https://www.spcaonline.com/spay-neuter",
+     "already have"
+    ],
+    [
+     "Cornell Free Veterans Pet Clinic Syracuse area",
+     "https://www.vet.cornell.edu/about-us/news/20260311/cornell-announces-free-veterinary-clinic-active-military-and-veterans",
+     "closed"
+    ],
+    [
+     "Onondaga County Health Rabies Clinic",
+     "https://onondaga.gov/health/event/rabies-clinic/",
+     "closed"
+    ],
+    [
+     "City of Syracuse Dog Resources",
+     "https://www.syr.gov/Living/Knowing-the-Rules/What-to-Know-About-Dogs/Dog-Resources",
+     "no prices or services published"
+    ],
+    [
+     "CNYSPCA Pet Food Pantry",
+     "https://www.wrvo.org/regional-news/2024-03-01/some-syracuse-food-pantries-to-start-offering-food-for-pets",
+     "already have"
+    ],
+    [
+     "Syracuse food pantry pet food program (news article only)",
+     "https://www.wrvo.org/regional-news/2024-03-01/some-syracuse-food-pantries-to-start-offering-food-for-pets",
+     "no prices or services published"
     ]
    ]
   }
