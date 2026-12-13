@@ -1212,6 +1212,117 @@
     "https://www.macombgov.org/departments/animal-control/programs/pet-food-pantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "The PAWS Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Taylor",
+   "website": "https://www.thepawsclinic.com/",
+   "service_area": "Metro Detroit and Downriver area; no residency rule stated",
+   "run_by": "The PAWS Clinic, a nonprofit 501(c)(3) spay/neuter clinic",
+   "about": "A nonprofit clinic in Taylor whose stated mission is to cut animal homelessness by offering affordable spay and neuter surgery. Licensed veterinarians do the surgeries, and each patient gets a brief physical exam and pain medication at no extra charge. Community cats living outdoors can get a surgery package for $35, and a separate low-cost vaccine and microchip clinic runs on Thursdays. Appointments are required, and the vaccine clinic is limited for new clients.",
+   "services": [
+    "dog and cat spay and neuter surgery",
+    "community (free-roaming) cat surgery package with rabies shot and ear tip",
+    "low-cost vaccine clinic for dogs and cats (no exam)",
+    "microchipping and preventive care at the vaccine clinic",
+    "surgery packages bundling vaccines"
+   ],
+   "eligibility": "Appointments required; spay/neuter appointments are requested one week ahead starting 9am Monday of the prior week. Community-cat price needs cats that live outdoors full time and arrive in a humane live trap. Rabies vaccine required for surgery if due. French and Old English Bulldogs not accepted for surgery. New-client vaccine slots are limited.",
+   "prices": [
+    {
+     "item": "Dog spay/neuter up to 75 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay/neuter 76-99 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog spay/neuter 151 lbs and up",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat spay/neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Free-roaming community cat spay/neuter package (rabies, ear tip)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cat basic care package (surgery, rabies, pain medication, e-collar)",
+     "price": "$117",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog rabies vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Dog distemper (DA2PP) vaccine at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Administration fee on all appointments (may be waived if paying cash)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: request through the online scheduling page. Vaccine clinic: call 313-451-8200 and leave a message.",
+   "hours": "Mon-Thu 8am-5pm; vaccine clinic Thursdays 9am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit or debit; no checks, American Express or CareCredit; payment due at drop-off",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thepawsclinic.com/",
+    "https://www.thepawsclinic.com/spayneuterfees.html",
+    "https://www.thepawsclinic.com/feralcatsurgery.html",
+    "https://www.thepawsclinic.com/dog-vaccine-clinic-services.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "All Species Kinship Dog Outreach",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Battle Creek",
+   "website": "https://allspecieskinship.org/dog-outreach/",
+   "service_area": "Calhoun County, with outreach focused on Battle Creek and Albion",
+   "run_by": "All Species Kinship, a nonprofit animal group",
+   "about": "A Battle Creek nonprofit that drives city streets looking for dogs kept outside around the clock and gives their families free supplies. The group says it runs the only free, straight-to-the-doorstep pet food bank in Calhoun County. It also makes on-the-street offers of free spay and neuter for high-risk outside dogs, paid for by public donations, along with dog houses, straw, collars and parasite treatment. Help is offered case by case, and there is no listed fee for clients.",
+   "services": [
+    "free pet food delivered to doorsteps",
+    "free spay/neuter offered to high-risk outside dogs",
+    "free dog houses, straw bedding and tie-outs",
+    "parasite preventive medication"
+   ],
+   "eligibility": "Outreach is aimed at families with dogs living outside and households facing hardship in Calhoun County; offers are made case by case, mostly found by the group's street team. Contact the group to ask for help.",
+   "prices": [],
+   "booking": "Email allspeciesk@gmail.com or call 877-596-7776; mail goes to PO Box 4055, Battle Creek.",
+   "hours": "Not published",
+   "open_24h_confirmed": false,
+   "payment": "Free to clients; funded by donations",
+   "species": "dogs (food bank covers companion animals)",
+   "src": [
+    "https://allspecieskinship.org/dog-outreach/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1665,6 +1776,82 @@
      "North Main Animal Hospital",
      "https://www.northmainanimal.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Westland": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "The PAWS Clinic",
+     "https://www.thepawsclinic.com/",
+     "recorded"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://www.michiganhumane.org/pet-pantry-program",
+     "already have"
+    ],
+    [
+     "Westland Veterinary Hospital",
+     "https://www.yelp.com/biz/westland-veterinary-hospital-westland",
+     "no prices or services published"
+    ],
+    [
+     "Griffith Veterinary Hospital",
+     "https://griffithvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Premier Pet Supply Westland",
+     "https://premierpetsupply.com/westland/pet-food-supply/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Battle Creek": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "All Species Kinship Dog Outreach",
+     "https://allspecieskinship.org/dog-outreach/",
+     "recorded"
+    ],
+    [
+     "EVCC Emergency Vet (Kalamazoo)",
+     "https://evcc.com/emergency-vet-battle-creek/",
+     "not low-cost"
+    ],
+    [
+     "VETCO Clinics Battle Creek vaccination clinic",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/battle-creek-michigan-vaccination-clini",
+     "page would not load"
+    ],
+    [
+     "Humane Society of South Central Michigan food bank",
+     "https://hsscm.org/?page_id=56",
+     "no prices or services published"
+    ],
+    [
+     "Battle Creek Animal Control",
+     "https://www.battlecreekmi.gov/621/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Kalamazoo Humane Society Emergency Pet Food Bank",
+     "https://www.kazoohumane.org/petfoodbank",
+     "already have"
     ]
    ]
   }
