@@ -4462,6 +4462,110 @@
     "https://www.snipcollier.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Palm Beach County Animal Care and Control Community Cat Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "West Palm Beach",
+   "street": "7100 Belvedere Road",
+   "zip": "33411",
+   "phone": "(561) 233-1200",
+   "website": "https://discover.pbc.gov/publicsafety/animalcare/",
+   "service_area": "Palm Beach County (including Wellington and Royal Palm Beach)",
+   "run_by": "county government animal care and control",
+   "about": "The county animal shelter west of the Florida Turnpike offers free surgery for unowned, free-roaming and feral cats under its trap-neuter-vaccinate-return approach. Each cat is sterilized, given a rabies shot, microchipped, given annual vaccines and flea and tick protection, and ear-notched on the left side. Surgery days are limited, bookings are by appointment only, and there is a wait list. The shelter also loans humane traps for a refundable deposit. Cats must arrive in traps.",
+   "services": [
+    "free spay and neuter for community cats",
+    "rabies vaccine and annual vaccines",
+    "microchip",
+    "flea and tick protection",
+    "free trap loan with refundable deposit"
+   ],
+   "eligibility": "Community (unowned, free-roaming or feral) cats only; cats must be in traps and 4 months old or older; maximum of 2 slots per trapper or caretaker; appointment required, no walk-ups.",
+   "prices": [
+    {
+     "item": "community cat package (spay/neuter, rabies, microchip, annual vaccines, flea/tick protection, ear notch)",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap loan deposit (refundable)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only; join the wait list through the link on the program page; maximum 20 surgeries per day.",
+   "hours": "Shelter hours Mon-Fri 11am-6pm, Sat 10am-5pm, Sun 11am-4pm; surgery days limited",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://discover.pbc.gov/publicsafety/animalcare/Pages/CommunityCatsTNVR.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Peggy Adams Animal Rescue League Trap-Neuter-Vaccinate-Return (TNVR) Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "West Palm Beach",
+   "street": "",
+   "zip": "33409",
+   "phone": "(561) 686-3663",
+   "website": "https://peggyadams.org/tnvr",
+   "service_area": "Palm Beach County; surgeries for other counties are priced separately",
+   "run_by": "nonprofit animal rescue league",
+   "about": "Peggy Adams Animal Rescue League provides trap-neuter-vaccinate-return surgery for outdoor community cats on weekdays. Cats are spayed or neutered, vaccinated, microchipped and ear-tipped before going back to their outdoor homes. Surgeries are free for every zip code in Palm Beach County. Residents can borrow traps for 14 days with a refundable card deposit. Appointments open five days ahead and are limited to ten cats per person per week; standby spots may be offered at 8:15 am.",
+   "services": [
+    "free community cat spay/neuter, vaccines, microchip and ear tip",
+    "free trap loans with refundable deposit",
+    "weekday appointments",
+    "periodic Spay Day events"
+   ],
+   "eligibility": "Community cats trapped in a covered humane trap; surgeries free for all Palm Beach County zip codes; trap loans for Palm Beach County residents; limit of 10 cats per week and 5 per day.",
+   "prices": [
+    {
+     "item": "TNVR surgery for Palm Beach County cats",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNVR surgery for cats from other counties",
+     "price": "$90 per cat",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap deposit (Tru-Catch, refundable)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap deposit (Harbor Freight trap, refundable)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; appointments open at 1 pm five days before the desired date; sign up for cancellation notices; limited standby at 8:15 am.",
+   "hours": "TNVR surgery Mon-Fri except major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://peggyadams.org/tnvr",
+    "https://discover.pbcgov.org:443/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5241,6 +5345,112 @@
      "City of Tamarac Pet Pantry",
      "https://tamarac.gov/DocumentCenter/View/14495/Tamarac-Pet-Pantry-Flyer",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Wellington": {
+   "date": "2026-12-13",
+   "examined": 10,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Palm Beach County Animal Care and Control",
+     "https://discover.pbc.gov/publicsafety/animalcare/",
+     "recorded"
+    ],
+    [
+     "Peggy Adams Animal Rescue League",
+     "https://peggyadams.org/tnvr",
+     "recorded"
+    ],
+    [
+     "Peggy's Pantry (Peggy Adams Animal Rescue League)",
+     "https://peggyadams.org/peggyspantry",
+     "already have"
+    ],
+    [
+     "Paws2Help",
+     "https://paws2help.org/",
+     "already have"
+    ],
+    [
+     "Barky Pines Animal Rescue",
+     "https://barkypinesanimalrescue.com/",
+     "already have"
+    ],
+    [
+     "Furry Friends Adoption Clinic and Ranch",
+     "https://furryfriendsadoption.org/",
+     "no prices or services published"
+    ],
+    [
+     "Tri-County Animal Rescue",
+     "https://tricountyanimalrescue.com/",
+     "no prices or services published"
+    ],
+    [
+     "Mid County Veterinary Hospital",
+     "https://www.midcountyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Petfolk Veterinary and Urgent Care Wellington",
+     "https://petfolk.com/wellington-vet-clinic",
+     "not low-cost"
+    ],
+    [
+     "Community Cat Medical Fund",
+     "https://www.zeffy.com/organization/community-cat-medical-fund-florida",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Coral Springs": {
+   "date": "2026-12-13",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Broward County",
+     "https://humanebroward.com/",
+     "already have"
+    ],
+    [
+     "Broward County Animal Care and Adoption",
+     "https://www.broward.org/Animal",
+     "page would not load"
+    ],
+    [
+     "Coral Springs Humane Unit",
+     "https://www.coralsprings.gov/government/police/humane-unit",
+     "page would not load"
+    ],
+    [
+     "City of Coral Springs",
+     "https://www.coralsprings.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Abandoned Animal Foundation",
+     "https://www.abandonedanimalfoundation.org/",
+     "page would not load"
+    ],
+    [
+     "Misfit Spay Neuter Clinic",
+     "https://www.misfitspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Fort Lauderdale",
+     "https://www.veg.com/locations/florida/fort-lauderdale",
+     "no prices or services published"
+    ],
+    [
+     "Animal Aid",
+     "https://www.animal-aid.com/",
+     "already have"
     ]
    ]
   }
