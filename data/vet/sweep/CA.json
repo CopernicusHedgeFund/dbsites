@@ -6130,6 +6130,72 @@
     "https://www.medvet.com/?p=16111"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "BirchBark Foundation PetAid",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Santa Cruz",
+   "street": "9029 Soquel Ave., Suite F",
+   "zip": "95062",
+   "phone": "(831) 471-7255",
+   "website": "https://www.birchbarkfoundation.org/",
+   "service_area": "Monterey, Santa Cruz and San Benito counties (Central Coast), including Pacific Grove",
+   "run_by": "nonprofit foundation",
+   "about": "BirchBark Foundation runs PetAid, a program that gives financial help to low-income pet owners who cannot cover emergency or serious veterinary care. It offers an Initial Care grant for first diagnostics, a Complex Care grant for pets with a diagnosed life-threatening condition, a Senior PetAid grant for routine care of senior pets or pets of senior owners, and a limited-time dental promotion. Help is paid through its partner veterinarians as either a flat amount for diagnostics or up to 50 percent of the bill for treatment. The group also offers free pet-loss grief support and a resource list of other funding options.",
+   "services": [
+    "PetAid Initial Care grants for diagnostics",
+    "PetAid Complex Care grants for diagnosed conditions",
+    "Senior PetAid grants for routine care",
+    "dental promotion for eligible families",
+    "free pet loss grief support",
+    "list of other funding resources"
+   ],
+   "eligibility": "Residents of Monterey, Santa Cruz or San Benito County with household income up to 300% of the Federal Poverty Level. Care must be at one of its partner veterinarians. It does not cover routine care (vaccines, routine exams, preventive dental cleanings, spay/neuter), cancer treatment, long-term care or certain orthopedic surgeries such as TPLO, and it does not reimburse money already paid to the vet.",
+   "prices": [],
+   "booking": "Apply online through the Apply for Assistance page; office line (831) 471-7255, help line (831) 471-7912.",
+   "hours": "Mon-Fri 9am-5pm; office hours by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (dogs, cats and other companion animals)",
+   "src": [
+    "https://www.birchbarkfoundation.org/",
+    "https://www.birchbarkfoundation.org/petaid-program",
+    "https://www.birchbarkfoundation.org/apply-for-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "BluePearl Pet Hospital Monterey 24/7 Emergency and Specialty",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Monterey",
+   "street": "2200 Garden Road #101",
+   "zip": "93940",
+   "phone": "831.899.4838",
+   "website": "https://bluepearlvet.com/hospital/monterey-ca/",
+   "service_area": "Monterey Peninsula; the hospital says it serves patients from San Luis Obispo to Santa Cruz and Monterey counties",
+   "run_by": "BluePearl (private emergency and specialty hospital group)",
+   "about": "BluePearl Pet Hospital in Monterey, formerly known as Pet Specialists of Monterey, has moved into a new hospital at 2200 Garden Road. Its own page lists emergency care as available 24/7, and says no appointment is needed for an emergency visit, though the staff ask owners to call ahead so they can prepare. Specialty care is by appointment. The hospital says it serves patients from San Luis Obispo to Santa Cruz and Monterey counties, and its site lists CareCredit as a payment option.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: call ahead at 831.899.4838, no appointment needed. Specialty care by appointment.",
+   "hours": "Emergency 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit is listed as a payment option",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://bluepearlvet.com/hospital/monterey-ca/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8013,6 +8079,49 @@
     [
      "Petco Veterinary Hospital Morgan Hill",
      "https://stores.petco.com/ca/morganhill/vet-hospital-morganhill-ca-1329.html",
+     "page would not load"
+    ]
+   ]
+  },
+  "Pacific Grove": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SPCA Monterey County Low-Cost Veterinary Clinic",
+     "https://www.spcamc.org/for-pet-owners/",
+     "already have"
+    ],
+    [
+     "SPCA Monterey County Low-Cost Vaccination Clinics",
+     "https://www.spcamc.org/vax",
+     "already have"
+    ],
+    [
+     "SPCA Monterey County Pet Food Bank",
+     "https://www.spcamc.org/for-pet-owners/help-caring-for-your-pet/pet-food-bank.html",
+     "already have"
+    ],
+    [
+     "BirchBark Foundation PetAid",
+     "https://www.birchbarkfoundation.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Monterey",
+     "https://bluepearlvet.com/hospital/monterey-ca/",
+     "recorded"
+    ],
+    [
+     "Max's Helping Paws Foundation",
+     "https://www.maxshelpingpaws.org/",
+     "page would not load"
+    ],
+    [
+     "County of Monterey Animal Services",
+     "https://www.countyofmonterey.gov/government/departments-a-h/health/animal-services/general-information",
      "page would not load"
     ]
    ]
