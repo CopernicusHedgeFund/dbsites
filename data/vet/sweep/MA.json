@@ -1809,6 +1809,62 @@
     "https://www.standishhumane.org/elvis-feral-fund"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MA",
+   "name": "Lowell Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Lowell",
+   "street": "951 Broadway St",
+   "zip": "01854",
+   "phone": "(978) 452-7781",
+   "website": "https://www.lowellhumanesociety.org/",
+   "service_area": "Greater Lowell area",
+   "run_by": "nonprofit humane society",
+   "about": "Nonprofit shelter in Lowell that runs low-cost veterinary services for the community. It offers low-cost cat spay and neuter by application (it does not currently spay or neuter dogs), holds cat and dog vaccine clinics six times a year at a flat price per vaccine, and keeps a pet food pantry that owners can call to arrange pickup. Its on-site clinic serves rescue, shelter and trap-neuter-return groups. The shelter also offers humane euthanasia by owner request and group cremation for owners who cannot afford private cremation.",
+   "services": [
+    "low-cost cat spay and neuter",
+    "vaccine clinics for cats and dogs six times a year",
+    "microchips",
+    "pet food pantry",
+    "humane euthanasia by owner request",
+    "group cremation with optional donation",
+    "rescue and trap-neuter-return clinic"
+   ],
+   "eligibility": "Cat spay and neuter is by application through an online form; dog spay and neuter is not offered and owners are pointed to other clinics. Pet food pantry pickup is scheduled by phone.",
+   "prices": [
+    {
+     "item": "rabies vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic appointments on the shelter's online scheduling site; cat spay/neuter request form on the Resources page; pet food pantry pickup by calling (978) 452-7781.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lowellhumanesociety.org/resources/",
+    "https://www.lowellhumanesociety.org/clinic-at-lowell-humane-society/",
+    "https://www.lowellhumanesociety.org/lhs-receives-grant-to-help-local-cats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2822,6 +2878,92 @@
     [
      "Cambridge Animal Commission Veterinary Care and Pet Resources",
      "https://www.cambridgema.gov/departments/animalcommission/veterinarycarepetresources",
+     "already have"
+    ]
+   ]
+  },
+  "Lowell": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lowell Humane Society",
+     "https://www.lowellhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Lowell Animal Control",
+     "https://lowellma.gov/299/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "MSPCA-Angell Lowell Partners for Pets",
+     "https://www.mspca.org/programs-resources/lowell-community-outreach/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Community Outreach",
+     "https://www.mspca.org/outreach",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell West Emergency and Critical Care",
+     "https://www.mspca.org/waltham_services/emergency-and-critical-care/",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell pet food pantry list",
+     "https://www.mspca.org/food-pantries/",
+     "already have"
+    ]
+   ]
+  },
+  "Lynn": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "MSPCA-Angell Lynn Community Outreach Program",
+     "https://www.mspca.org/programs-resources/lynn-community-outreach/",
+     "already have"
+    ],
+    [
+     "Lynn Animal Control",
+     "https://www.lynnma.gov/how_do_i/request/animal_control",
+     "no prices or services published"
+    ],
+    [
+     "VEG ER for Pets Peabody",
+     "https://veterinaryemergencygroup.com/locations/massachusetts/peabody",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Community Outreach",
+     "https://www.mspca.org/outreach",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell Low Cost Clinics",
+     "https://mspca.org/clinics",
+     "already have"
+    ],
+    [
+     "MSPCA-Angell pet food pantry list",
+     "https://www.mspca.org/food-pantries/",
+     "already have"
+    ],
+    [
+     "Angell at Essex financial assistance",
+     "https://www.mspca.org/angell-at-essex-discounted-services-for-low-income-clients/",
      "already have"
     ]
    ]
