@@ -1146,6 +1146,48 @@
     "https://www.comoparkanimalhospital.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MN",
+   "name": "Winona Area Humane Society",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Winona",
+   "street": "1112 East Broadway Street",
+   "zip": "55987",
+   "phone": "(507) 452-3135",
+   "website": "https://www.winonahumane.org/",
+   "service_area": "Winona and surrounding area",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Winona Area Humane Society is a no-kill, appointment-based shelter that also runs several help programs for local pet owners. Its pet food pantry gives temporary dog and cat food to owners going through hard times after a short sign-up form, with a yearly pickup limit. A fund set up for community cats repays people part of the cost of spaying or neutering stray, feral and outdoor cats. The shelter also microchips dogs and cats for a flat fee and offers free online registration of the chip. It has no on-site veterinarian, so surgeries happen at outside clinics.",
+   "services": [
+    "pet food pantry (short-term help)",
+    "reimbursement for spay/neuter of stray, feral and outdoor cats (LaLiSa Fund)",
+    "microchipping with free online registration"
+   ],
+   "eligibility": "Pet food pantry: owners who have fallen on hard times fill out a brief form that asks about the person and pets and includes a form of ID; pickups are limited per year. LaLiSa Fund: for people who get stray, feral or outdoor cats fixed; full reimbursement needs a low-cost service, partial reimbursement is possible at standard-price clinics.",
+   "prices": [
+    {
+     "item": "microchip per dog or cat",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: call, email or stop by during hours, ideally after contacting the shelter first. LaLiSa Fund: get a receipt showing date, spay or neuter and cost, then drop off, mail or hand in a copy with name and mailing address; a check arrives within about six weeks. Microchips: contact the shelter.",
+   "hours": "By appointment Tue-Fri 12pm-5pm, Sat 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.winonahumane.org/",
+    "https://winonahumane.org/petfoodpantry",
+    "https://winonahumane.org/lalisafund",
+    "https://winonahumane.org/microchipping"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1929,6 +1971,87 @@
     [
      "Animal Humane Society Free Pop-Up Wellness Clinics",
      "https://www.animalhumanesociety.org/health/vaccine-clinics",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ]
+   ]
+  },
+  "Winona": {
+   "date": "2026-12-13",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Winona Area Humane Society",
+     "https://www.winonahumane.org/",
+     "recorded"
+    ],
+    [
+     "Winona Veterinary Hospital",
+     "https://www.winonavet.com/",
+     "page would not load"
+    ],
+    [
+     "Companion Animal Care Center",
+     "https://www.companionanimalcarecenter.com/",
+     "page would not load"
+    ],
+    [
+     "Minnesota Spay Neuter Assistance Program (MN SNAP)",
+     "https://www.mnsnap.org/",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
+     "already have"
+    ],
+    [
+     "VeTouch",
+     "https://vetouch.umn.edu/other-services",
+     "already have"
+    ]
+   ]
+  },
+  "Rochester": {
+   "date": "2026-12-13",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Heritage Pet Hospital",
+     "https://www.heritagepethospital.com/",
+     "page would not load"
+    ],
+    [
+     "Rochester Emergency Veterinary Services",
+     "https://www.rochesteremergencyvet.com/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Rochester",
+     "https://www.banfield.com/locations/veterinarians/mn/rochester/rch",
+     "not low-cost"
+    ],
+    [
+     "Olmsted County Annual Rabies Vaccination Clinic and $20 Voucher",
+     "https://www.olmstedcounty.gov/government/county-news-events/county-news/2026-rabies-vaccine-clinic",
+     "already have"
+    ],
+    [
+     "Minnesota Spay Neuter Assistance Program (MN SNAP)",
+     "https://www.mnsnap.org/",
+     "already have"
+    ],
+    [
+     "Animal Humane Society Pet Clinics",
+     "https://www.animalhumanesociety.org/veterinary-assistance",
      "already have"
     ],
     [
