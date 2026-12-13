@@ -1277,6 +1277,179 @@
     "https://www.catcaresociety.org/resources/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Foothills Animal Shelter Better Together Program",
+   "kinds": [
+    "free_vet",
+    "pet_food",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Golden",
+   "street": "580 McIntyre St",
+   "zip": "80401",
+   "phone": "(720) 407-5244",
+   "website": "https://foothillsanimalshelter.org/better-together/",
+   "service_area": "Jefferson County, including Lakewood",
+   "run_by": "nonprofit animal shelter",
+   "about": "A program of Foothills Animal Shelter in Golden that works with human service agencies and animal control partners to help Jefferson County residents keep their pets during a hard time. Clients are given pet food, animal supplies, vaccinations and spay/neuter services, and short-term housing for the pet can be arranged on request. Thanks to a Petco Love grant, DHPP vaccines for dogs sheltered through the program are free to owners. People ask for help by filling in a form on the shelter's site, and a shelter representative then makes contact.",
+   "services": [
+    "pet food and supplies",
+    "vaccinations",
+    "spay and neuter",
+    "short-term pet housing on request"
+   ],
+   "eligibility": "People in need in Jefferson County, usually referred through partner human service agencies; apply with the online Better Together form.",
+   "prices": [],
+   "booking": "Fill in the Better Together form on the shelter's website; a representative follows up. Questions: call (720) 407-5244.",
+   "hours": "Shelter open daily 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://foothillsanimalshelter.org/better-together/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Foothills Animal Shelter Trap-Neuter-Return Surgery for Community Cats",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Golden",
+   "street": "580 McIntyre St",
+   "zip": "80401",
+   "phone": "(303) 278-7575",
+   "website": "https://foothillsanimalshelter.org/trap-neuter-return/",
+   "service_area": "Jefferson County, including Lakewood (cats must be trapped in Jefferson County)",
+   "run_by": "nonprofit animal shelter",
+   "about": "Foothills Animal Shelter in Golden offers spay or neuter surgery for feral and unowned free-roaming cats every Wednesday by appointment. The $80 fee covers surgery, an ear tip, rabies vaccine and feline distemper (FVRCP) vaccine, and other tests cost extra. Trap rentals are free at the shelter. Each cat needs its own appointment, with drop-off in the early morning and pick-up at 4pm the same day. The service is not available for owned cats; the shelter points owners to SpayToday.",
+   "services": [
+    "spay and neuter for feral and unowned cats",
+    "ear tipping",
+    "rabies and FVRCP vaccines",
+    "FIV/FeLV testing",
+    "free humane trap rental"
+   ],
+   "eligibility": "Unowned, free-roaming cats trapped within Jefferson County only; not for owned cats. One cat per appointment.",
+   "prices": [
+    {
+     "item": "feral cat spay/neuter with ear tip, rabies and FVRCP vaccines",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "panleukopenia test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap rental",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule a Wednesday surgery appointment online in advance; drop-off 7:30-8am, pick-up 4pm. Traps can be borrowed 10am-5pm daily.",
+   "hours": "Surgery Wednesdays by appointment; trap rental daily 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://foothillsanimalshelter.org/trap-neuter-return/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Foothills Animal Shelter End-of-Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Golden",
+   "street": "580 McIntyre St",
+   "zip": "80401",
+   "phone": "(303) 278-7575",
+   "website": "https://foothillsanimalshelter.org/end-of-life/",
+   "service_area": "Jefferson County and nearby, including Lakewood",
+   "run_by": "nonprofit animal shelter",
+   "about": "Foothills Animal Shelter in Golden offers appointment-only euthanasia and cremation for pets every day of the week from 10am to 5pm. Weekend euthanasia counts as urgent and carries an extra $100 fee. Owners can choose communal cremation, private cremation with ashes returned, or euthanasia with no cremation. Cremation alone for a pet who has already died needs no appointment. Owners cannot be present during the procedure, according to the shelter's page. Clay paw prints are an optional add-on.",
+   "services": [
+    "euthanasia for dogs, cats and small animals",
+    "communal cremation",
+    "private cremation with cremains returned",
+    "cremation only for pets who have already passed"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog euthanasia with communal cremation",
+     "price": "$135-$175 by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat euthanasia with communal cremation",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small animal euthanasia with communal cremation",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia without cremation",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat euthanasia without cremation",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small animal euthanasia without cremation",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation: dog",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation: cat",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation: small animal",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "weekend euthanasia surcharge",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule an appointment through the shelter's website; cremation-only needs no appointment.",
+   "hours": "Euthanasia by appointment daily 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://foothillsanimalshelter.org/end-of-life/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
