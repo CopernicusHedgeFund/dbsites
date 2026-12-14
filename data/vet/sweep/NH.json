@@ -433,6 +433,191 @@
     "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Humane Society for Greater Nashua Community Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Nashua",
+   "street": "24 Ferry Road",
+   "zip": "03064",
+   "phone": "603-889-2275",
+   "website": "https://hsfn.org/",
+   "service_area": "Greater Nashua area",
+   "run_by": "nonprofit humane society",
+   "about": "The shelter runs appointment-only community clinics aimed at pets whose caretakers could not otherwise afford the care. Services include vaccines, spay and neuter surgery, microchips, exams, dental cleanings, parasite prevention and euthanasia. The clinics run on an honor system, asking people who can afford a private practice to use one, and slots are limited by donations and grants. Appointments are booked online up to two months ahead, with a deposit for non-surgical visits.",
+   "services": [
+    "rabies and distemper vaccines for dogs and cats",
+    "Lyme, Bordetella and Lepto vaccines for dogs",
+    "FeLV vaccine for cats",
+    "spay and neuter for dogs and cats age 4 months and older",
+    "microchips",
+    "physical exams",
+    "dental cleaning (pre-dental exam required)",
+    "flea, tick and heartworm prevention",
+    "euthanasia"
+   ],
+   "eligibility": "Serves pets whose caretakers would otherwise be unable to afford care; the site asks people who can afford a local private practice to use one. Dogs over 100 lbs need a phone call to schedule spay/neuter. Pets must be healthy for surgery; ill-looking animals are not vaccinated.",
+   "prices": [
+    {
+     "item": "dog rabies vaccine",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper only vaccine",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper with Lepto vaccine",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-dental exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning with extractions",
+     "price": "$1,500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "starting at $80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay",
+     "price": "$530",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$430",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic scheduling page; a non-refundable $25 deposit applies to non-surgery appointments and counts toward the total. Dental and euthanasia appointments are booked by phone at 603-889-2275 ext. 24. Spay/neuter drop-off is 7:15am to 8:15am.",
+   "hours": "Shelter hours Mon 12pm-5pm, Tue 12pm-5pm, Wed 12pm-4pm, Thu 12pm-5pm, Fri 12pm-5pm, Sat 10am-4pm, Sun 10am-4pm. Spay/neuter surgeries: cats Mon-Thu; dog neuters Mon and Thu; dog spays Tue and Wed.",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards accepted; spay/neuter payment is due in full when scheduling and is non-refundable on cancellation.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsfn.org/animal-services/community-vet-services/",
+    "https://www.hsfn.org/animal-services/spay-neuter/",
+    "https://www.hsfn.org/about-us/shelter-hours/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Rockingham Emergency Veterinary Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Windham",
+   "street": "3 Cobbetts Pond Rd.",
+   "zip": "03087",
+   "phone": "(603) 870-9770",
+   "website": "https://www.revh-nh.com/",
+   "service_area": "Windham, Salem, Pelham, Derry, Londonderry, Hudson, Manchester, Nashua, Merrimack and nearby NH towns, plus Methuen, Lawrence, Haverhill and Dracut MA",
+   "run_by": "privately owned emergency hospital",
+   "about": "Emergency hospital founded in 2009, about five minutes from exit 3 off Route 93. It is open and fully staffed 24 hours a day, 365 days a year and is not tied to any general practice. It treats dogs, cats and exotic pets, with digital radiography, an in-house lab and pharmacy, anesthesia and emergency surgery, and coordinates with local vets and refers to specialty hospitals when needed.",
+   "services": [
+    "emergency medical care",
+    "emergency surgery",
+    "digital radiography",
+    "in-house laboratory and pharmacy",
+    "referral to specialty hospitals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (603) 870-9770 or walk in for an emergency; registration form available on the site.",
+   "hours": "Open 24 hours a day, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.revh-nh.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "Veterinary Emergency Center of Manchester",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Manchester",
+   "street": "2743 Brown Avenue",
+   "zip": "03103",
+   "phone": "603-666-6677",
+   "website": "http://vecmnh.com/",
+   "service_area": "Manchester area",
+   "run_by": "privately owned emergency hospital",
+   "about": "Emergency hospital founded in 1991 by local veterinarians as the Animal Emergency Clinic and privately owned since 2005. The site says it is staffed every hour of the day by doctors, nurses and support staff and is open 24/7, 365 days a year including holidays. It offers emergency and critical care, emergency surgery, in-house diagnostics and urgent care for less serious problems when a regular vet is unavailable.",
+   "services": [
+    "emergency and critical care",
+    "emergency surgery",
+    "in-house lab and digital radiology",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 603-666-6677 or come in.",
+   "hours": "Open 24/7, 365 days a year, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "http://vecmnh.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -585,6 +770,112 @@
      "UNH PAWS Veterinary Clinic",
      "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic",
      "recorded"
+    ]
+   ]
+  },
+  "Hudson": {
+   "date": "2026-12-14",
+   "examined": 11,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society for Greater Nashua Community Clinics",
+     "https://hsfn.org/",
+     "recorded"
+    ],
+    [
+     "Rockingham Emergency Veterinary Hospital",
+     "https://www.revh-nh.com/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Center of Manchester",
+     "http://vecmnh.com/",
+     "recorded"
+    ],
+    [
+     "Animal Medical Center of New England",
+     "https://www.amcne.com/",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Urgent Care Nashua",
+     "https://www.vucnashua.com/",
+     "not low-cost"
+    ],
+    [
+     "Hudson Animal Hospital",
+     "https://thrivepetcare.com/locations/new-hampshire/hudson/hudson-animal-hospital",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue Veterinary Services",
+     "http://www.arvsonline.org/",
+     "page would not load"
+    ],
+    [
+     "Catmobile",
+     "http://mrfrs.org/catmobile",
+     "page would not load"
+    ],
+    [
+     "Hudson Food Pantry",
+     "https://www.hudsonfoodpantry.org/home",
+     "page would not load"
+    ],
+    [
+     "Kitty Angels Spay and Neuter Assistance",
+     "https://www.kittyangels.org/",
+     "already have"
+    ],
+    [
+     "NH Pet Aid",
+     "https://www.nhpetaid.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Dover": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "NH Pet Aid",
+     "https://www.nhpetaid.org/",
+     "already have"
+    ],
+    [
+     "New Hampshire SPCA Vet Center",
+     "https://nhspca.org/",
+     "already have"
+    ],
+    [
+     "UNH PAWS Veterinary Clinic",
+     "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic",
+     "already have"
+    ],
+    [
+     "Port City Veterinary Referral Hospital",
+     "https://portcityvet.com/",
+     "already have"
+    ],
+    [
+     "Cocheco Valley Humane Society",
+     "https://cvhsonline.org/",
+     "page would not load"
+    ],
+    [
+     "Pope Memorial Humane Society",
+     "https://popememorial.org/",
+     "page would not load"
+    ],
+    [
+     "New Hampshire Humane Society My Best Friend Clinic",
+     "https://www.nhhumane.org/",
+     "already have"
     ]
    ]
   }
