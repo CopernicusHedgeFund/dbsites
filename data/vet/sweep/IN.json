@@ -1627,6 +1627,187 @@
     "https://www.inapl.org/resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "SNIP Spay & Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Portage",
+   "street": "6625 Daniel Burnham Dr., Suite C",
+   "zip": "46368",
+   "phone": "(219) 706-9194",
+   "website": "https://www.sniplowcost.com/",
+   "service_area": "Northwest Indiana and surrounding communities, including Crown Point; open to the public",
+   "run_by": "spay/neuter clinic (low-cost, high-volume)",
+   "about": "SNIP is a clinic in Portage that does only spay and neuter surgery for dogs and cats, with prices posted online. Surgery is outpatient, booked and paid for online ahead of time, and is limited to pets at least 3 months old and 3 pounds. A separate vaccine clinic runs by appointment on the first Friday of each month and sells set vaccine packages for puppies, kittens, adult dogs and adult cats. Community cats arriving in a live trap have their own flat price that includes a rabies vaccine and ear tip.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat (trapped) spay/neuter package",
+    "vaccine-only packages on the first Friday of each month",
+    "microchipping",
+    "heartworm and parasite testing",
+    "flea, tick and heartworm preventatives"
+   ],
+   "eligibility": "Open to the public. Dogs up to 65 lbs; cats and dogs at least 3 months old and 3 lbs. No brachycephalic breeds, Doberman Pinschers or Boxers for surgery. Proof of rabies vaccine required (can be added for $25). Vaccine clinic is appointment only, no walk-ins, no single-vaccine visits.",
+   "prices": [
+    {
+     "item": "female dog spay, up to 39 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, up to 39 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat in live trap (spay/neuter, rabies vaccine, ear tip)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard adult dog vaccine package",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard adult cat vaccine package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book and pay online; surgery appointments open up to 4 weeks ahead and new openings go live weekday mornings at 7 am. Dogs check in 8-8:30 am, cats 8:30-9 am. $25 cancellation or no-show fee.",
+   "hours": "Surgery check-in 8am-9am on appointment days; vaccine clinic first Friday of each month",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full due when booking online.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sniplowcost.com/",
+    "https://www.sniplowcost.com/surgery",
+    "https://www.sniplowcost.com/vaccine",
+    "https://www.sniplowcost.com/dogsvaccine",
+    "https://www.sniplowcost.com/catvaccine",
+    "https://www.sniplowcost.com/pre-op"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Cause 4Paws Gary",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "bill_help",
+    "mobile_clinic"
+   ],
+   "city": "Gary",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.cause4pawsgary.org/",
+   "service_area": "Lake County, Indiana (residents); Gary pet food pantry",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Cause 4Paws Gary is a nonprofit that helps Lake County pet owners with money trouble keep their pets. It runs a low-cost spay/neuter assistance program, trap-neuter-manage help for community cat colonies, mobile vaccination and microchip clinics, a temporary pet food pantry and a limited emergency medical fund. It is also an official facilitator for the statewide Pet Friendly Services of Indiana spay/neuter voucher. It does not take in lost or sick animals.",
+   "services": [
+    "low-cost spay/neuter for domestic cats and small dogs (45 lbs or less)",
+    "trap, neuter and return help for feral cat colonies",
+    "mobile low-cost vaccination, wellness and microchip clinics",
+    "temporary pet food pantry (3 to 6 months of support)",
+    "limited emergency medical funding for owned pets",
+    "facilitates the statewide $25 spay/neuter voucher"
+   ],
+   "eligibility": "Aimed at seniors, veterans, disabled residents and disadvantaged families in Lake County, Indiana, including people on major VA disability, SSI/SSDI, unemployment or EBT. Pet food pantry: Lake County residents, 18 or older, proof of assistance, and proof of vaccinations and spay/neuter in the applicant's name; apply online each month. Emergency medical funding is limited, pre-approved vets only, paid directly to the vet.",
+   "prices": [
+    {
+     "item": "spay/neuter assistance for cats and small dogs, per pet",
+     "price": "$50.00-$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "statewide spay/neuter voucher",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "street cat (outside) spay/neuter with ear tip, rabies vaccine, pain medication",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply for assistance through the request form on the Spay/Neuter Assistance page; pet food pantry registration opens online each month with a new link.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Vaccines and e-collars cost extra when the $25 voucher is used and are paid directly to the participating vet.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cause4pawsgary.org/",
+    "https://www.cause4pawsgary.org/spayneuter-assistance",
+    "https://www.cause4pawsgary.org/programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Silverstray Social (Silver Lining Gary)",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "La Porte",
+   "street": "1320 2nd Street",
+   "zip": "46350",
+   "phone": "574.806.2810",
+   "website": "https://www.silverstray.org/",
+   "service_area": "Gary, Indiana pet families",
+   "run_by": "nonprofit",
+   "about": "Silverstray's Silver Lining Gary program serves pet families in the parts of Gary where households struggle most financially. It offers free spay/neuter (per availability), free vaccines and microchipping and free trap-neuter-return for community cats, with the goal of keeping pets with the families who love them instead of in the street or an overcrowded shelter. The group says it is working to open a free access-to-care clinic in a Gary building, supported by a Legacy Foundation grant. Its contact address is in La Porte.",
+   "services": [
+    "free spay/neuter (per availability)",
+    "free vaccines and microchipping",
+    "free trap, neuter, return (TNR) for community cats"
+   ],
+   "eligibility": "Gary pet families in underserved areas; the site does not give a specific income test.",
+   "prices": [],
+   "booking": "Contact the organization by email (info@silverstray.org) or phone.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.silverstray.org/",
+    "https://www.silverstray.org/partners"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1817,6 +1998,49 @@
      "FACE Low Cost Animal Clinic",
      "https://faceanimalclinic.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Crown Point": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SNIP Spay & Neuter",
+     "https://www.sniplowcost.com/",
+     "recorded"
+    ],
+    [
+     "Cause 4Paws Gary",
+     "https://www.cause4pawsgary.org/",
+     "recorded"
+    ],
+    [
+     "Silverstray Social",
+     "https://www.silverstray.org/",
+     "recorded"
+    ],
+    [
+     "Humane Indiana Estelle Marcus Animal Clinic",
+     "https://www.humaneindiana.org/vaccine-clinic",
+     "already have"
+    ],
+    [
+     "Humane Indiana Pet Food Pantry",
+     "https://www.humaneindiana.org/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "Lake County Sheriff's Animal Control & Adoption Center",
+     "https://lakecountysheriff.com/animal-control.php",
+     "not low-cost"
+    ],
+    [
+     "Animal Urgent Care",
+     "https://animalurgentcarenwi.com/",
+     "not low-cost"
     ]
    ]
   }
