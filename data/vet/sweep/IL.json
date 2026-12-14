@@ -2796,6 +2796,121 @@
     "https://gatewaypets.org/resources/community-cats/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "St. Clair County Animal Services Vaccine Clinics and Microchips",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Belleville",
+   "street": "1250 S. 11th Street",
+   "zip": "62226",
+   "phone": "(618) 235-0585",
+   "website": "https://www.stclaircountyil.gov/departments/animal-services",
+   "service_area": "St. Clair County, Illinois (includes East St. Louis)",
+   "run_by": "county government animal services department",
+   "about": "The St. Clair County Animal Services department runs animal control and the county pet adoption center from its Belleville office. Its fee chart lists a $20 rabies inoculation and a $15 microchip, and the department posts dates for county vaccine clinics on its main page. The page lists registration at $15 for spayed or neutered pets and $35 for unaltered pets. Dogs and cats four months and older must be vaccinated against rabies by law.",
+   "services": [
+    "rabies vaccine",
+    "microchips",
+    "pet registration",
+    "vaccine clinics posted on department page"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies inoculation",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "registration, spayed or neutered pet",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "registration, unaltered pet",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the office or watch the department page for the next vaccine clinic date; the page showed a clinic on July 1, 2026 from 9:30am to 12pm as the latest listed.",
+   "hours": "Mon-Fri 8:30am-12:00pm and 1:00pm-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Fees accepted by cash, check or money order.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.stclaircountyil.gov/departments/animal-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Rural King Collinsville Shot Clinic (Bellemore Animal Hospital)",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Collinsville",
+   "street": "9525 Collinsville Rd",
+   "zip": "62234",
+   "phone": "(618) 344-0105",
+   "website": "https://www.stclaircountyil.gov/departments/animal-services/resources",
+   "service_area": "Collinsville and the Metro East area",
+   "run_by": "private veterinary hospital clinic at a retail store",
+   "about": "Bellemore Animal Hospital sponsors vaccine clinics at the Rural King store on Collinsville Road in Collinsville, Illinois, held at various times during the year. The St. Clair County Animal Services resources page lists fixed prices: $20 for rabies shots for dogs and cats, $25 for the basic dog vaccine, Bordetella and the cat leukemia and upper respiratory shots. The county page says to check Facebook for dates and times, so owners should confirm the next clinic before going. No eligibility rules are listed for these clinics.",
+   "services": [
+    "dog rabies, basic and Bordetella vaccines",
+    "cat rabies, leukemia and upper respiratory vaccines"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog basic vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat leukemia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat upper respiratory vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Dates and times vary; the county page says to check Facebook.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.stclaircountyil.gov/departments/animal-services/resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3165,6 +3280,92 @@
     [
      "For Keeps Project",
      "https://www.forkeepsproject.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Des Plaines": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Des Plaines Animal Control",
+     "https://www.desplainesil.gov/Departments/Police-Department/Public-Safety-and-Outreach/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "VIP Petcare",
+     "https://www.vippetcare.com",
+     "page would not load"
+    ],
+    [
+     "Cook County Animal and Rabies Control Partners in Prevention Clinics",
+     "https://www.cookcountyil.gov/node/2259",
+     "already have"
+    ],
+    [
+     "Anti-Cruelty Society Care Clinic",
+     "https://anticruelty.org/careclinic",
+     "already have"
+    ],
+    [
+     "Paws for a Cause Vet Care",
+     "https://www.spayillinois.org/",
+     "already have"
+    ],
+    [
+     "Orphans of the Storm",
+     "https://orphansofthestorm.org/",
+     "not low-cost"
+    ],
+    [
+     "Hinsdale Humane Society pet food support",
+     "https://www.hinsdalehumanesociety.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "East Saint Louis": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Gateway Pet Guardians",
+     "https://www.gatewaypets.org",
+     "already have"
+    ],
+    [
+     "St. Clair County Animal Services",
+     "https://www.stclaircountyil.gov/departments/animal-services",
+     "recorded"
+    ],
+    [
+     "Four Hearts Foundation",
+     "https://www.stclaircountyil.gov/departments/animal-services/resources",
+     "recorded"
+    ],
+    [
+     "Rural King Collinsville Shot Clinic",
+     "https://www.stclaircountyil.gov/departments/animal-services/resources",
+     "recorded"
+    ],
+    [
+     "Belleville Area Humane Society",
+     "https://bahspets.org",
+     "already have"
+    ],
+    [
+     "Metro East Humane Society",
+     "https://www.metroeasthumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Hartz Second Chance",
+     "https://www.hartzsecondchance.org/",
      "page would not load"
     ]
    ]
