@@ -2053,6 +2053,200 @@
     "https://bluepearlvet.com/hospital/nashville-tn/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Sumner Spay Neuter Alliance",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Gallatin",
+   "street": "720 Blythe Avenue",
+   "zip": "37066",
+   "phone": "615-452-2233",
+   "website": "https://www.sumnerspayneuteralliance.org/",
+   "service_area": "Sumner County, TN residents only",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "Nonprofit clinic in Gallatin whose stated mission is to cut shelter intake and euthanasia by offering low-cost spay and neuter to Sumner County residents. Pets are dropped off the morning of surgery, stay overnight and go home the next morning. Vaccines, tests and microchips are sold only on the day of surgery. Toy-breed dogs under 20 pounds are referred to full-service vets.",
+   "services": [
+    "dog and cat spay and neuter",
+    "community and feral cat package",
+    "rabies vaccine included with surgery",
+    "annual dog and cat vaccines at time of surgery",
+    "FIV/FeLV test",
+    "heartworm test",
+    "microchips"
+   ],
+   "eligibility": "Sumner County residents only. Not providing services for toy-breed dogs under 20 pounds. A maximum of 2 patients are scheduled per day.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community/feral cat package",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV annual dog vaccination (at time of surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP annual cat vaccination (at time of surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX heartworm test",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 615-452-2233 between 10:00AM and 4:00PM, Monday to Thursday, or use the online appointment form. Drop-off 8-8:30 am, pickup 7:30-7:45 am next morning; $20 late fee after 7:45 am.",
+   "hours": "Phone scheduling Mon-Thu 10:00AM-4:00PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sumnerspayneuteralliance.org/services/",
+    "https://sumnerspayneuteralliance.org/surgery-information/",
+    "https://www.sumnerspayneuteralliance.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "New Leash on Life JOY Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Lebanon",
+   "street": "507 Jim Draper Blvd.",
+   "zip": "37087",
+   "phone": "(615) 281-0664",
+   "website": "https://www.newleashonline.org/the-joy-clinic",
+   "service_area": "Wilson County and surrounding counties in Middle Tennessee",
+   "run_by": "nonprofit animal shelter (New Leash on Life)",
+   "about": "Low-cost spay and neuter clinic run by the New Leash on Life shelter in Lebanon. It follows the veterinary standards of the ASPCA Humane Alliance network. Appointments are required and all communication is by text. Every animal must have a rabies vaccine or get one at the surgery appointment. Extra core vaccines and wellness items are available for an added cost, and safe traps are available for free-roaming cats.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine at surgery",
+    "additional core vaccines at surgery for extra cost",
+    "safe traps for free-roaming cats"
+   ],
+   "eligibility": "Open to Wilson County pet owners and surrounding counties. Boston Terriers, French Bulldogs, English and Old English Bulldogs, Pugs, Puggles and Pekingese are not spayed or neutered at this clinic.",
+   "prices": [],
+   "booking": "Book online through the clinic's appointment link, or text or call 615-281-0664; appointments required for all services.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.newleashonline.org/the-joy-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Williamson County Animal Center Spay/Neuter Services",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Franklin",
+   "street": "1006 Grigsby Hayes Court",
+   "zip": "37064",
+   "phone": "615-790-5590",
+   "website": "https://www.adoptwcac.org/251/SpayNeuter-Services",
+   "service_area": "Williamson County, TN",
+   "run_by": "county animal center",
+   "about": "The county animal center's licensed clinic spays and neuters indoor pets of Williamson County residents for a minimal fee that depends on income and the pet's breed, age and weight. Outdoor cats, including pets that go outside and feral colony cats, are fixed free under a State of Tennessee grant if the cat is ear-tipped. Appointments are required for surgery; trapped cats can be dropped off weekday mornings without an appointment.",
+   "services": [
+    "low-cost spay and neuter for indoor cats and dogs",
+    "free spay and neuter for outdoor cats",
+    "trap-neuter-return drop-off"
+   ],
+   "eligibility": "Low-cost surgery is for Williamson County residents; exact cost depends on income and the pet's breed, age and weight. Healthy cats and dogs only. Free outdoor cat surgery requires an ear tip.",
+   "prices": [],
+   "booking": "Submit the online application; staff then contact you to schedule. No walk-ins, except trapped cats dropped off Monday to Friday 8:30 to 11:30 am.",
+   "hours": "Center hours Mon-Fri 10 am-6 pm, Sat 11 am-3 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check and card; card convenience fee of $4.50 for payments of $50 or less and $6.00 over $50.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.adoptwcac.org/251/SpayNeuter-Services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "New Leash on Life Paw Pantry",
+   "kinds": [
+    "pet_food",
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Lebanon",
+   "street": "507 Jim Draper Blvd.",
+   "zip": "37087",
+   "phone": "(615) 444-1144",
+   "website": "https://www.newleashonline.org/paw-pantry",
+   "service_area": "Wilson County first; surrounding areas when resources permit",
+   "run_by": "nonprofit animal shelter (New Leash on Life)",
+   "about": "Crisis pet pantry run from the New Leash on Life Adoption Center in Lebanon for households facing money trouble, health problems or housing instability. Beyond monthly pet food, it hands out basic supplies such as leashes, crates, litter boxes and bedding, plus flea, tick, deworming and heartworm prevention, vaccines, emergency medical help and one-time pet deposits. A certified trainer partnership covers behavior support. First-time help is offered with no questions asked while supplies last.",
+   "services": [
+    "monthly pet food",
+    "leashes, crates, litter boxes and bedding",
+    "flea, tick, deworming and heartworm prevention",
+    "vaccines",
+    "emergency medical assistance",
+    "one-time pet deposits",
+    "behavior support"
+   ],
+   "eligibility": "Wilson County residents are the first priority; others in surrounding areas helped when resources permit. First-time assistance offered without questions asked, while supplies last.",
+   "prices": [],
+   "booking": "Walk in Tuesday to Saturday; no appointment or call ahead needed.",
+   "hours": "Tue-Sat 2:00-4:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats, community cats and other companion animals",
+   "src": [
+    "https://www.newleashonline.org/paw-pantry",
+    "https://www.newleashonline.org/the-angel-fund"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
