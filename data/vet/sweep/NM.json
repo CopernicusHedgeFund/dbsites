@@ -614,6 +614,62 @@
     "https://animalhumanenm.org/vaccines-microchip-clinics/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Spay Neuter Coalition of New Mexico (Spay Neuter NM)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Los Lunas",
+   "phone": "(505) 922-5490",
+   "website": "https://spayneuternm.org/",
+   "service_area": "Valencia County, NM, including Belen, Los Lunas and Bosque Farms",
+   "run_by": "volunteer 501(c)(3) nonprofit",
+   "about": "Spay Neuter NM is an all-volunteer nonprofit working since 2015 to cut the number of unwanted pets in Valencia County. It does not operate a clinic. Instead it sells low-cost spay and neuter vouchers that residents redeem at a local Valencia County veterinary clinic, and it pays for trap-neuter-return surgery for feral community cats at a partner clinic in Albuquerque. A voucher covers the procedure, microchip, rabies and combination vaccines unless the pet already has proof of them, a cone and pain medication. At the time of the check, the site said applications for both programs were closed.",
+   "services": [
+    "low-cost dog and cat spay/neuter vouchers redeemed at Valencia County vets",
+    "voucher includes microchip, rabies and combo vaccine, cone and pain medication",
+    "free trap-neuter-return for feral community cats (partner clinic in Albuquerque)",
+    "traps loaned for a refundable deposit"
+   ],
+   "eligibility": "Vouchers are for low-income Valencia County NM residents; applicants need proof of Valencia residency, a current clear pet photo and vaccine records if current. The TNR program is only for unowned feral cats, not pet, tame, rescue or foster cats; cats must be ear-tipped and returned to their original colony.",
+   "prices": [
+    {
+     "item": "voucher use-your-own-vet option: amount covered for a cat",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher use-your-own-vet option: amount covered for a dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR trap deposit (refundable, per trap)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR spay/neuter and vaccines for community cats",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Applications are made online on the voucher and TNR pages; payment of the owner share is due within 48 hours of scheduling. TNR requires an appointment with the partner clinic first. The site stated applications were currently closed in December 2026.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Owner copay due within 48 hours of scheduling, via a payment link sent after the application is received.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spayneuternm.org/",
+    "https://spayneuternm.org/vouchers",
+    "https://spayneuternm.org/tnr"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
