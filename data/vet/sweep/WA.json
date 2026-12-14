@@ -1368,30 +1368,115 @@
    "state": "WA",
    "name": "Prevent Homeless Pets",
    "kinds": [
+    "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "low_cost_vet"
+    "vaccines"
    ],
    "city": "Benton City",
-   "street": "",
+   "street": "1000 Irma Lane",
    "zip": "99320",
-   "phone": "",
+   "phone": "(509) 497-1133",
    "website": "https://preventhomelesspets.org/",
-   "service_area": "Tri-Cities area including Richland (clinic in Benton City)",
+   "service_area": "Tri-Cities area including Kennewick, Richland and Pasco (clinic in Benton City); also serves rescues and shelters from Washington and Oregon",
    "run_by": "nonprofit spay and neuter clinic",
-   "about": "Prevent Homeless Pets is a nonprofit spay and neuter clinic in Benton City that provides low-cost surgery for dogs and cats. Under Washington State law it serves two groups: unowned animals such as feral, stray or abandoned pets and adoptable animals from other nonprofit rescues and shelters, and privately owned pets of income-qualified people based on federal income guidelines. It is not a shelter or rescue, and owners must complete a low-income application before scheduling.",
+   "about": "Prevent Homeless Pets is a nonprofit spay and neuter clinic in Benton City that does low-cost surgery for dogs and cats. Under Washington law it serves two groups: unowned animals, including feral, stray and abandoned pets and animals from rescues and shelters, and privately owned pets of income-qualified households. Pets are seen by appointment only, with drop-off in the morning and same-day pickup. Prices were posted as effective July 1, 2025, and vaccines and microchips are sold alongside surgery.",
    "services": [
-    "low-cost spay and neuter for dogs and cats",
-    "spay and neuter for unowned, stray and feral animals and for rescue or shelter animals"
+    "spay and neuter for dogs and cats",
+    "feral cat spay/neuter with ear tip",
+    "rabies, DA2PP and FVRCP vaccines",
+    "FeLV/FIV testing",
+    "microchips",
+    "free post-surgery incision checks",
+    "trap loans for community cats"
    ],
-   "eligibility": "Owned pets: household must qualify under federal income guidelines by completing the low-income application. Unowned animals and rescue or shelter animals are also served.",
-   "prices": [],
-   "booking": "Complete the Low-Income Application on the website, then schedule; contact by email.",
-   "hours": "",
+   "eligibility": "Owned pets: household must qualify as low-income under federal income guidelines by completing the Low-Income Application and providing current proof. Unowned animals and rescue or shelter animals are also served. Kittens and puppies must weigh at least 2 lbs and be healthy.",
+   "prices": [
+    {
+     "item": "cat neuter (male pet)",
+     "price": "$50",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "cat spay (female pet)",
+     "price": "$60",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feral cat (ear tip), shelters/501(c)(3)/businesses",
+     "price": "$40",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "feral cat (ear tip), private",
+     "price": "$30",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "kitten under 5 lbs and 4 months",
+     "price": "$45",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay/neuter, puppy up to 5 months and under 30 lbs",
+     "price": "$65",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay/neuter, 2-25 lbs",
+     "price": "$80",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay/neuter, 26-50 lbs",
+     "price": "$100",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay/neuter, 51-75 lbs",
+     "price": "$110",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "dog spay/neuter, 75-100 lbs",
+     "price": "$125",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$10",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$10",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "FeLV/FIV testing",
+     "price": "$25",
+     "as_shown": "prices effective July 1, 2025"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "prices effective July 1, 2025"
+    }
+   ],
+   "booking": "Appointment required, no walk-ins. Complete the Low-Income Application on the website and contact the clinic by phone or email to schedule; confirm 2 business days before. Drop off 7:30-8:30 a.m., pick up about 2:00-3:00 p.m. the same day.",
+   "hours": "Clinic hours Monday-Thursday 7:30am-3pm; closed December 22-27, 2026",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://preventhomelesspets.org/"
+    "https://preventhomelesspets.org/",
+    "https://www.preventhomelesspets.org/our-services",
+    "https://www.preventhomelesspets.org/faqs"
    ],
    "checked": "December 2026"
   },
@@ -6551,6 +6636,82 @@
      "Pierce County food banks directory",
      "https://www.piercecountywa.gov/454/Food-Banks",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Kennewick": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Prevent Homeless Pets",
+     "https://preventhomelesspets.org/",
+     "updated"
+    ],
+    [
+     "POPP TriCities Spay & Neuter Clinic",
+     "https://www.popptricities.org/",
+     "already have"
+    ],
+    [
+     "Benton Franklin Humane Society",
+     "https://www.bfhs.com/",
+     "already have"
+    ],
+    [
+     "Mid-Columbia Pet Emergency Service",
+     "https://www.petemergencyservices.com/",
+     "already have"
+    ],
+    [
+     "POPP TriCities low income resources list",
+     "https://www.popptricities.org/low-income-resources/",
+     "no prices or services published"
+    ],
+    [
+     "POPP TriCities other veterinarians list",
+     "https://www.popptricities.org/other-veterinarians-in-our-area/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Spokane Valley": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Pet Savers Spay/Neuter and Vaccine Clinic",
+     "https://www.petsaversspokane.org/",
+     "already have"
+    ],
+    [
+     "Spokane Humane Society Low-Income Veterinary Clinic",
+     "https://spokanehumanesociety.org/vet-clinic/",
+     "already have"
+    ],
+    [
+     "Spokane Humane Society services",
+     "https://spokanehumanesociety.org/services/",
+     "already have"
+    ],
+    [
+     "SpokAnimal Dorothy Clark Animal Center",
+     "https://spokanimal.org/services-clinic/",
+     "already have"
+    ],
+    [
+     "WSU Healthy People + Healthy Pets Clinic",
+     "https://vetmed.wsu.edu/departments/veterinary-clinical-sciences/healthy-people-healthy-pets/",
+     "already have"
+    ],
+    [
+     "Spokane SNiP",
+     "https://sites.google.com/spokanesnip.com/spokanesnip/aboutfaqs",
+     "page would not load"
     ]
    ]
   }
