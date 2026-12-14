@@ -12447,6 +12447,96 @@
     "https://rcanimalcarefoundation.org/puffspantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Nine Lives Foundation Low-Cost Cat Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Redwood City",
+   "street": "749 Brewster Ave",
+   "zip": "94063",
+   "phone": "(650) 368-1365",
+   "website": "https://www.ninelives.org/low-cost-services/",
+   "service_area": "Redwood City and the surrounding Peninsula; San Mateo County vouchers accepted",
+   "run_by": "nonprofit cat rescue",
+   "about": "Nine Lives Foundation runs a cats-only clinic beside its adoption center in Redwood City, offering spay and neuter surgery and low-cost vaccines by appointment. Privately owned cats book online, while community cats brought in traps and rescue partners are booked by phone. San Mateo County residents can apply for county vouchers that take $80 off a male and $110 off a female cat surgery, and the clinic accepts them at drop-off. Vaccines, microchips, deworming, FeLV and FIV testing and nail trims are also available. Cats must arrive in a carrier or trap.",
+   "services": [
+    "cat spay and neuter surgery",
+    "community cat trap-neuter-return surgery",
+    "cat vaccines",
+    "FeLV/FIV testing",
+    "microchipping",
+    "deworming and flea protection",
+    "nail trims"
+   ],
+   "eligibility": "Cats only; kittens must weigh at least 2 pounds for surgery; county vouchers are for San Mateo County residents.",
+   "prices": [
+    {
+     "item": "owned cat spay (female)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat neuter (male)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNR spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (911 Pet Chip, private)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flat-faced cat surgery surcharge",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Privately owned cats book online; community cats and rescue partners call to schedule. Appointments required.",
+   "hours": "Clinic Monday-Friday 7:30am-6:00pm; surgery drop-off 7:30-8:30am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.ninelives.org/low-cost-services/",
+    "https://www.ninelives.org/vaccinations-more/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -17462,6 +17552,44 @@
      "Inland Valley Humane Society & SPCA Low-Cost Veterinary Care",
      "https://www.ivhsspca.org/",
      "already have"
+    ]
+   ]
+  },
+  "Oceanside": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "San Diego Humane Society Community Spay & Neuter",
+     "https://sdhumane.org/services/low-cost-veterinary-services/spay-neuter/",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Community Cat Program",
+     "https://sdhumane.org/programs/community-cat-program/",
+     "already have"
+    ],
+    [
+     "San Diego Affordable Spay & Neuter Clinic",
+     "https://www.sdaspay.com/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Oceanside",
+     "https://www.veg.com/locations/california/oceanside",
+     "no prices or services published"
+    ],
+    [
+     "Cats of Oceanside",
+     "https://www.catsofoceanside.org/",
+     "no prices or services published"
+    ],
+    [
+     "Dorado Hospital",
+     "https://www.doradohospital.com/",
+     "page would not load"
     ]
    ]
   }
