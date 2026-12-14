@@ -467,6 +467,151 @@
     "https://cthumane.org/about-chs/wellness-clinic-wrapup/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "STARelief and Pet Assistance",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "free_vet"
+   ],
+   "city": "Stamford",
+   "street": "",
+   "zip": "06905",
+   "phone": "",
+   "website": "https://starelief.org/our-programs/",
+   "service_area": "Stamford, Connecticut; describes itself as a national organization",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "STARelief and Pet Assistance is a Stamford-based nonprofit that helps people keep their pets through hardship. Its Home For Life grants help pay for routine and emergency veterinary care, and for end-of-life care, for caretakers who meet its requirements. A pet food pantry gives free food and supplies to people with financial difficulty, for up to five pets per household. It also runs a Safe Place for Pets program offering free temporary foster care for pets of people who are homeless, fleeing domestic violence or ill, and a Pets For Military Vets adoption-cost program.",
+   "services": [
+    "Home For Life grants toward routine and emergency veterinary care",
+    "grants toward end-of-life care",
+    "pet food pantry",
+    "free temporary foster care through Safe Place for Pets",
+    "Pets For Military Vets: covers adoption from a municipal shelter plus six months of heartworm and flea/tick medication"
+   ],
+   "eligibility": "Help is aimed at low-income individuals and families, people with physical or mental impairments, military members and families, homeless pet owners, seniors on fixed income, domestic violence victims, and pets displaced by natural disasters. Pet food pantry: proof of unemployment, income status or disability with ID, age 18 or older, pets not used for breeding, all pets spayed or neutered, pets kept indoors as family, no additional animals taken in while receiving help, and a photo of the pet emailed; each request reviewed case by case. Grant application asks whether CareCredit was applied for and what the owner can contribute.",
+   "prices": [],
+   "booking": "Apply online: Home For Life grant application and pet food pantry application on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://starelief.org/our-programs/",
+    "https://starelief.org/pet-food-pantry-application/",
+    "https://starelief.org/aid-a-pet-grant-application/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Dog Star Rescue Full Bowls Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bloomfield",
+   "street": "20 Northwood Drive",
+   "zip": "06002",
+   "phone": "",
+   "website": "https://dogstarrescue.org/programs/fullbowls-petpantry/",
+   "service_area": "Connecticut low-income families",
+   "run_by": "all-volunteer nonprofit dog rescue",
+   "about": "Dog Star Rescue runs a free dog food pantry called Full Bowls for low-income Connecticut families. It is open on Sunday mornings at the rescue's Bloomfield headquarters. Each family receives about a one-week supply of kibble per dog, roughly 14 cups, sorted by protein type, with donated extras such as wet food, treats or toys when available. The program starts with dogs and hopes to add cats and other pets later. Upcoming dates are listed on the page.",
+   "services": [
+    "free dog kibble, about one week per dog",
+    "donated wet food, treats and toys when available"
+   ],
+   "eligibility": "Low-income Connecticut families in need; dogs only for now.",
+   "prices": [],
+   "booking": "Come on a pantry date; questions to the program email on the page.",
+   "hours": "Sundays 10am-11:30am (dates posted: Dec 13 and 27; Jan 10 and 24; Feb 7 and 21)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://dogstarrescue.org/programs/fullbowls-petpantry/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Stamford": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "STARelief and Pet Assistance",
+     "https://starelief.org/our-programs/",
+     "recorded"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Nutmeg Spay/Neuter Clinic",
+     "https://www.alleycat.org/listing/nutmeg-spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "OPIN SNIP Low Cost Spay/Neuter Program",
+     "https://ali-girardi.squarespace.com/snip",
+     "already have"
+    ],
+    [
+     "Cornell University Veterinary Specialists",
+     "https://www.vet.cornell.edu/hospitals",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Greenwich",
+     "https://veterinaryemergencygroup.com/locations/greenwich-cos-cob-ct",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Bridgeport": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Dog Star Rescue Full Bowls Pet Pantry",
+     "https://dogstarrescue.org/programs/fullbowls-petpantry/",
+     "recorded"
+    ],
+    [
+     "Bridgeport Animal Control",
+     "https://bridgeportct.gov/animalcontrol",
+     "no prices or services published"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+     "already have"
+    ],
+    [
+     "Pet Assistance Connecticut",
+     "https://www.zeffy.com/organization/pet-assistance-connecticut",
+     "no prices or services published"
+    ],
+    [
+     "Stratford Animal Control",
+     "https://stratfordct.gov/page/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "Nutmeg Spay/Neuter Clinic",
+     "https://www.alleycat.org/listing/nutmeg-spay-neuter-clinic/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
