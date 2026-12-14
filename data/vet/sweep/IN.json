@@ -673,6 +673,81 @@
     "https://www.munciearf.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Terre Haute Humane Society Public Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Terre Haute",
+   "street": "1811 S. Fruitridge Ave",
+   "zip": "47803",
+   "phone": "(812) 232-0293",
+   "website": "https://www.thhs.org/",
+   "service_area": "Terre Haute and Vigo County",
+   "run_by": "nonprofit humane society",
+   "about": "The Terre Haute Humane Society is a non-profit shelter on South Fruitridge Avenue in Terre Haute. Besides adoptions, it microchips pets belonging to the public by appointment, and offers a reduced microchip price to people who adopt from the shelter and want to chip another family pet. The society also performs a limited number of public spay and neuter surgeries and has publicly planned a low-cost clinic next to the shelter.",
+   "services": [
+    "microchips for the public by appointment",
+    "discounted microchip for other family pets when adopting"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip for the public",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for another family pet when adopting a new pet",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (812) 232-0293 for a microchip appointment.",
+   "hours": "Monday closed; Tuesday-Sunday 1 to 4 PM (shelter public hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thhs.org/info/adoption",
+    "https://www.thhs.org/info/contact",
+    "https://thhs.networkforgood.com/projects/185436-low-cost-vet-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "New Albany Animal Shelter Low Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "New Albany",
+   "street": "215 W Market St",
+   "zip": "47150",
+   "phone": "(812) 948-5355",
+   "website": "https://nafcanimalshelter.org/",
+   "service_area": "New Albany and Floyd County (includes Georgetown)",
+   "run_by": "city animal control and shelter",
+   "about": "The New Albany Animal Shelter, run through the City of New Albany animal services department, lists low-cost spay and neuter among its shelter services. It is open weekdays and Saturdays and also handles adoptions, lost and found pets, licensing and pet owner support. Pricing and booking details were not readable on the shelter's pages during this check, so call the shelter for current fees.",
+   "services": [
+    "low cost spay/neuter (listed shelter service)",
+    "pet owner support and training handouts"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (812) 948-5355 or email the shelter for spay/neuter details.",
+   "hours": "Monday-Friday 9am-4:30pm; Saturday 11am-2:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nafcanimalshelter.org/shelter-services/",
+    "https://nafcanimalshelter.org/shelter-services/why-spay-or-neuter/",
+    "https://cityofnewalbany.com/animal-shelter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
