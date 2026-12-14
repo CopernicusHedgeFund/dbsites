@@ -1864,6 +1864,51 @@
    "src": [
     "https://waalrescue.org/services/senior-dog-care-assistance/"
    ]
+  },
+  {
+   "state": "KS",
+   "name": "Pawprints on the Heartland",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Pittsburg",
+   "street": "610 N. Joplin St.",
+   "zip": "66762",
+   "phone": "(620) 232-0907",
+   "website": "https://www.pawprintsontheheartland.org/",
+   "service_area": "Southeast Kansas; clinic is in Pittsburg",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Nonprofit spay and neuter clinic in Pittsburg, founded in 1998 to cut pet overpopulation in southeast Kansas. It runs from a fixed clinic with two licensed veterinarians and says it has done more than 93,000 surgeries. It is funded by service fees and donations, not government money. Cats can be booked through an online form; small dogs must be booked by phone.",
+   "services": [
+    "spay and neuter for cats",
+    "spay and neuter for small dogs",
+    "trap-neuter-release sponsorship for strays"
+   ],
+   "eligibility": "Dogs must be 35 lbs or under, not in heat, not pregnant, not showing aggression, and not a flat-faced breed. Female dogs are booked Tuesdays only and male dogs Thursdays only.",
+   "prices": [
+    {
+     "item": "spay or neuter (starting fee)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Capstar flea treatment if the animal has fleas",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cats: online appointment form on the website. Small dogs: call (620) 232-0907. Fee is due in full on surgery day.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or check only on the day of surgery; no debit or credit cards accepted on site.",
+   "species": "cats and small dogs",
+   "src": [
+    "https://www.pawprintsontheheartland.org/",
+    "https://www.pawprintsontheheartland.org/faq",
+    "https://www.pawprintsontheheartland.org/who-we-are"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2981,6 +3026,87 @@
      "Pawsh Veterinary Clinic Maize",
      "https://www.pawshvet.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Mission Hills": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Mission Hills Pet Registration",
+     "https://missionhillsks.gov/393/Pet-Registration",
+     "no prices or services published"
+    ],
+    [
+     "City of Mission Animal Control",
+     "https://missionks.org/city-services/animal-control-and-pets",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Greater Kansas City",
+     "https://hsgkc.org/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "already have"
+    ],
+    [
+     "Great Plains SPCA Low Cost Public Spay/Neuter",
+     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+     "already have"
+    ],
+    [
+     "Spay/Neuter Collaborative of Kansas City",
+     "https://snckc.org/",
+     "already have"
+    ],
+    [
+     "VEG Overland Park (Veterinary Emergency Group)",
+     "https://www.veg.com/locations/kansas/overland-park",
+     "already have"
+    ]
+   ]
+  },
+  "Pittsburg": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Pawprints on the Heartland",
+     "https://www.pawprintsontheheartland.org/",
+     "recorded"
+    ],
+    [
+     "City of Pittsburg Animal Control",
+     "https://www.pittks.org/residents/public-safety-police/animal-control/",
+     "no prices or services published"
+    ],
+    [
+     "Southeast Kansas Humane Society",
+     "https://www.southeastkansashumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Kansas Department of Agriculture Spay/Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ],
+    [
+     "Crawford County Council on Aging Pet Assistance Program",
+     "https://www.crawfordcoa.org/wp-content/uploads/Pet-Assistance-Program.pdf",
+     "page would not load"
+    ],
+    [
+     "Countryside Animal Hospital",
+     "https://www.countrysideanimalhospital.com/",
+     "page would not load"
     ]
    ]
   }
