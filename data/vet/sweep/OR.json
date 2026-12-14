@@ -1050,6 +1050,198 @@
    ],
    "checked": "December 2026",
    "street": ""
+  },
+  {
+   "state": "OR",
+   "name": "Main Street Spay Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Springfield",
+   "street": "1440 S A St",
+   "zip": "97477",
+   "phone": "541-214-6805",
+   "website": "https://www.mainstreetsn.net/",
+   "service_area": "Lane County; takes SPOT dog spay/neuter vouchers",
+   "run_by": "low-cost veterinary clinic",
+   "about": "Main Street Spay Neuter is a self-described low-cost veterinary clinic in Springfield offering spay and neuter, routine wellness exams, sick visits, soft tissue surgery, dentals and vaccine packages. Rabies vaccination is required for every patient. Owners may not stay with pets during exams, which the clinic says keeps prices down. It accepts SPOT vouchers for dogs, offers a feral cat standby package and gives discounts to seniors, veterans and low-income clients. A price increase is announced for January 1, 2027.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat TNR standby",
+    "wellness exams",
+    "sick visits",
+    "dental cleaning and extractions",
+    "vaccine packages",
+    "microchips",
+    "x-rays and basic lab work",
+    "sedated grooming"
+   ],
+   "eligibility": "Open to the public; low-income and 501(c)(3) pricing available on request. Proof of low income accepted: Social Security Income, Section 8 housing assistance, WIC; OHP and food stamps are not accepted. Rabies vaccination required for all patients.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 50 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 50-89 lbs",
+     "price": "$365",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 90-99 lbs",
+     "price": "$475",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (spay/neuter, ear tip, rabies, FVRCP, Imoxi)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dogs)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog vaccine package, 6 months or older",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$250-$450",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's PetCare app link or call 541-214-6805. Deposit of $100 for spay/neuter and $25 for wellness exams, non-refundable. Feral cats: standby Monday-Wednesday at 7:45 AM in a zip-tied trap.",
+   "hours": "Mon-Wed 7:30am-4:30pm; Thu 8am-5pm; Fri-Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Cash and card accepted, no checks; CareCredit application link offered.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mainstreetsn.net/",
+    "https://www.mainstreetsn.net/services",
+    "https://www.mainstreetsn.net/faqs",
+    "https://www.mainstreetsn.net/ferals",
+    "https://www.mainstreetsn.net/contact",
+    "https://www.mainstreetsn.net/assistance-vouchers"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Pro-Bone-O",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Eugene",
+   "street": "1509 West 1st Avenue",
+   "zip": "97402",
+   "phone": "541-799-0441",
+   "website": "https://www.proboneo.org/",
+   "service_area": "Lane County",
+   "run_by": "volunteer nonprofit",
+   "about": "Pro-Bone-O is a volunteer-run nonprofit giving free veterinary services, food and supplies to the pets of people who are homeless in Lane County. It holds two free clinics a month at the Eugene Mission, with exams, vaccinations, flea treatment, food and spay/neuter referrals. Patients must be spayed or neutered within three months of their first visit, and the group issues vouchers to local clinics for the surgery. It cannot help urgent cases between clinics. The phone is a message service only.",
+   "services": [
+    "free veterinary exams",
+    "free vaccinations",
+    "flea treatment",
+    "pet food and supplies",
+    "spay/neuter vouchers to local clinics"
+   ],
+   "eligibility": "Only for pets of people currently unhoused; housing status is confirmed at every clinic. Low-income but housed owners do not qualify. Pets must be spayed or neutered within three months of the first visit.",
+   "prices": [],
+   "booking": "See clinic details on the website; call 541-799-0441 (message service only). Do not call the Eugene Mission.",
+   "hours": "Two clinics per month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.proboneo.org/",
+    "https://www.proboneo.org/faqs",
+    "https://www.proboneo.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Stop Pet Overpopulation Today (SPOT) Spay Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Eugene",
+   "phone": "",
+   "website": "https://spotspayneuter.org/",
+   "service_area": "Lane County, including Eugene and Springfield",
+   "run_by": "all-volunteer nonprofit",
+   "about": "SPOT is a nonprofit that raises money to pay for dog spay and neuter surgeries for low-income owners in Lane County. It gives a $150 virtual voucher, used by telling a partner clinic you want a SPOT voucher. Partner clinics are Main Street Spay Neuter in Springfield, the Eugene Spay and Neuter Clinic, Echo Hollow Veterinary Hospital in Eugene and Forest Valley Veterinary Clinic in Cottage Grove, plus Pro-Bone-O for unhoused owners. Funding is for owned pets only.",
+   "services": [
+    "$150 spay/neuter vouchers for dogs",
+    "voucher redemption at partner clinics",
+    "spay/neuter funding for unhoused owners' dogs through Pro-Bone-O"
+   ],
+   "eligibility": "Low or no-income Lane County dog owners; proof of low income required by the clinic before the appointment. Owned pets only (no rescues, breeders or people selling dogs); dogs of any breed or age up to 100 lbs.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher value",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call a partner clinic (Main Street Spay Neuter 541-214-6805, Eugene Spay and Neuter Clinic 541-682-3643, Echo Hollow 541-603-0642, Forest Valley 541-603-0282) and ask to use a SPOT voucher.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://spotspayneuter.org/",
+    "https://www.spotspayneuter.org/apply/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1232,6 +1424,54 @@
      "FIDO Pet Food Bank",
      "https://www.clackamas.us/food-resources",
      "already have"
+    ]
+   ]
+  },
+  "Springfield": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Main Street Spay Neuter",
+     "https://www.mainstreetsn.net/",
+     "recorded"
+    ],
+    [
+     "Greenhill Humane Society",
+     "https://www.green-hill.org/",
+     "recorded"
+    ],
+    [
+     "Pro-Bone-O",
+     "https://www.proboneo.org/",
+     "recorded"
+    ],
+    [
+     "SPOT Stop Pet Overpopulation Today",
+     "https://spotspayneuter.org/",
+     "recorded"
+    ],
+    [
+     "Willamette Animal Guild",
+     "https://wagwag.org/",
+     "closed"
+    ],
+    [
+     "Echo Hollow Veterinary Hospital",
+     "https://echohollowvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Lane County Animal Services",
+     "https://www.lanecountyor.gov/",
+     "no prices or services published"
+    ],
+    [
+     "City of Veneta voucher program",
+     "https://venetaoregon.gov/175/Spay-Neuter-Voucher-Program",
+     "no prices or services published"
     ]
    ]
   }
