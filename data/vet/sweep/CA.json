@@ -9201,6 +9201,37 @@
     "https://vcahospitals.com/tlc-pasadena/specialty/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "VCA PetCare East Veterinary Hospital 24-Hour Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Santa Rosa",
+   "street": "2425 Mendocino Avenue",
+   "zip": "95403",
+   "phone": "707-579-3900",
+   "website": "https://vcahospitals.com/petcare-east/specialty/hospital",
+   "service_area": "Santa Rosa and the North Bay, including Sonoma and Mendocino counties",
+   "run_by": "VCA veterinary hospital",
+   "about": "VCA PetCare East Veterinary Hospital on Mendocino Avenue in Santa Rosa lists its hours as open 24 hours every day of the week on its own page. The hospital offers emergency and critical care alongside specialty services. It is a full-price hospital, recorded here only as a confirmed round-the-clock emergency option for pet owners in Santa Rosa and farther north, including the Ukiah area where emergency options are limited.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 707-579-3900.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/petcare-east/specialty/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12871,6 +12902,49 @@
     [
      "Pasadena Humane Low-Cost Spay and Neuter Clinic",
      "https://pasadenahumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Ukiah": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VCA PetCare East Veterinary Hospital",
+     "https://vcahospitals.com/petcare-east/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "Mendocino County Animal Care Services low-cost spay neuter clinic",
+     "https://mendocinocounty.gov/government/animal-care-services/clinic-low-cost-spay-neuter",
+     "page would not load"
+    ],
+    [
+     "Mendocino County Care-A-Van and spay neuter services",
+     "https://www.mendocinocounty.gov/government/animal-care-services/care-a-van-and-spay-neuter-services",
+     "page would not load"
+    ],
+    [
+     "Mendocino County Animal Care Services fees",
+     "https://mendocinocounty.gov/government/animal-care-services/animal-care-services-fees",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Sonoma County Pet Food Pantry (Petaluma)",
+     "https://humanesocietysoco.org/owner-support/petfoodpantry/",
+     "already have"
+    ],
+    [
+     "Humane Society of Sonoma County Spay/Neuter Clinic",
+     "https://humanesocietysoco.org/",
+     "already have"
+    ],
+    [
+     "Sonoma County Animal Services Love Me Fix Me Spay and Neuter Programs",
+     "https://sonomacounty.ca.gov/",
      "already have"
     ]
    ]
