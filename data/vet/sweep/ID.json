@@ -828,5 +828,93 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Caldwell": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "West Valley Humane Society",
+     "https://westvalleyhumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "City of Caldwell Animal Control",
+     "https://cityofcaldwell.org/departments/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "Canyon Small Animal Hospital",
+     "https://canyonanimal.com/pet-services/",
+     "not low-cost"
+    ],
+    [
+     "VIP Petcare Caldwell",
+     "https://locations.vippetcare.com/id/caldwell/620-smeed-pkwy/6440/",
+     "page would not load"
+    ],
+    [
+     "Cleveland Pet Hospital",
+     "https://clevelandpethospital.com/",
+     "page would not load"
+    ],
+    [
+     "Copper Quill Haven",
+     "https://www.kivitv.com/nampa/copper-quill-haven-partnering-with-local-nonprofit-to-open-new-low-cost-spay-and-neuter-cli",
+     "already have"
+    ],
+    [
+     "Idaho Humane Society",
+     "https://idahohumanesociety.org/veterinary/spay-neuter/",
+     "already have"
+    ]
+   ]
+  },
+  "Dalton Gardens": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Companions Animal Center",
+     "https://www.companionsanimalcenter.org/",
+     "already have"
+    ],
+    [
+     "Kootenai Humane Society (old site, now Companions Animal Center)",
+     "https://www.kootenaihumanesociety.com/",
+     "already have"
+    ],
+    [
+     "Hunt PRN Veterinary Services",
+     "https://huntprnveterinaryservices.com/",
+     "recorded"
+    ],
+    [
+     "VCA Kootenai Animal Hospital",
+     "https://vcahospitals.com/kootenai/hospital",
+     "not low-cost"
+    ],
+    [
+     "Idaho's Gem Pet Hospital (Lake City Pet Hospital)",
+     "https://lakecitypethospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Better Together Animal Alliance",
+     "https://bettertogetheranimalalliance.org/",
+     "already have"
+    ],
+    [
+     "Idaho Humane Society",
+     "https://idahohumanesociety.org/programs/pet-food-pantry/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
