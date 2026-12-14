@@ -3831,6 +3831,93 @@
     "https://stores.petco.com/il/springfield/vaccinations-springfield-il-679.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "C.A.R.E. Pet Food Pantry (Community Animal Rescue Effort)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Skokie",
+   "street": "4927 Main St",
+   "zip": "60077",
+   "phone": "847-705-2653",
+   "website": "https://www.carenorthshore.org/pantry",
+   "service_area": "North of Montrose Ave, east of I-294, south of Lake Cook Road, and Des Plaines",
+   "run_by": "nonprofit animal rescue",
+   "about": "Community Animal Rescue Effort (C.A.R.E.) runs a pet food pantry from its adoption center in Skokie, meant to help families keep pets at home instead of surrendering them for financial reasons. Approved clients get roughly one week of food per registered pet, once a month, at scheduled pantry events. Households must apply online, show proof of address and upload proof that each pet is spayed or neutered. The pantry is funded by grants and donated food, and it can point clients to low-cost spay and neuter clinics.",
+   "services": [
+    "monthly pet food distribution for dogs and cats",
+    "list of low-cost spay and neuter clinics on request",
+    "cat litter and canned food as donated"
+   ],
+   "eligibility": "Must live north of Montrose Ave, east of 294 and south of Lake Cook Road, or in Des Plaines; proof of residence required. Proof of spay/neuter (vet record or adoption paperwork, or a vet letter for a medical exemption) required for each pet. One applicant per household, up to 6 pets per household, pickup once a month; application must be approved first.",
+   "prices": [],
+   "booking": "Complete the online pantry application, upload proof of address and spay/neuter, wait for the approval email, then attend one pantry event per month (dates listed on the pantry dates page).",
+   "hours": "Pantry events on listed dates; adoption center open 2nd, 3rd and 4th Saturdays 12-3 PM or by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Free to approved clients",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.carenorthshore.org/pantry",
+    "https://www.carenorthshore.org/pet-food-pantry-dates",
+    "https://www.carenorthshore.org/contact-care"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "P.A.W.S. Tinley Park Spay/Neuter Certificates",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Tinley Park",
+   "street": "8301 W 191st St",
+   "zip": "60487",
+   "phone": "(815) 464-7298",
+   "website": "https://pawstinleypark.org/spay-neuter/",
+   "service_area": "Tinley Park and south suburbs; certificates redeemed at a participating Orland Park veterinarian",
+   "run_by": "nonprofit no-kill animal shelter (People Animal Welfare Society)",
+   "about": "P.A.W.S., the People Animal Welfare Society of Tinley Park, sells spay and neuter certificates at fixed prices during normal shelter hours. The certificate is redeemed at a participating veterinary hospital in Orland Park, which should be contacted directly for availability and any additional charges. Animals must be current on vaccinations. Payment at the shelter is by cash or Visa/MasterCard. The shelter also runs adoptions and other programs at the same Tinley Park address.",
+   "services": [
+    "spay and neuter certificates for cats",
+    "spay and neuter certificates for dogs",
+    "redeemed at participating Orland Park veterinary hospital"
+   ],
+   "eligibility": "Animals must be current on vaccinations; no income requirement stated.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$130",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy a certificate at the shelter during open hours, then contact the participating clinic directly to schedule.",
+   "hours": "Mon 7-9pm; Tue closed; Wed-Fri noon-4pm and 7-9pm; Sat-Sun noon-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa or MasterCard at the shelter",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawstinleypark.org/spay-neuter/",
+    "https://pawstinleypark.org/faq/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4595,6 +4682,54 @@
     [
      "Peoria County Animal Protection Services Low Cost Spay/Neuter Program",
      "",
+     "already have"
+    ]
+   ]
+  },
+  "Skokie": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "C.A.R.E. Pet Food Pantry",
+     "https://www.carenorthshore.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Skokie",
+     "https://bluepearlvet.com/hospital/skokie-il/",
+     "already have"
+    ],
+    [
+     "Cook County Animal and Rabies Control",
+     "https://www.cookcountyil.gov/node/2259",
+     "already have"
+    ],
+    [
+     "Anti-Cruelty Society",
+     "https://anticruelty.org/pantries",
+     "already have"
+    ],
+    [
+     "Chicago Cat Clinic",
+     "https://www.chicagocatclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Skokie",
+     "https://www.banfield.com/locations/veterinarians/il/skokie/sko",
+     "not low-cost"
+    ],
+    [
+     "Orphans of the Storm",
+     "https://orphansofthestorm.org/",
+     "no prices or services published"
+    ],
+    [
+     "PAWS Chicago Lurie Clinic",
+     "https://www.pawschicago.org/our-work/spayneuter/lurie-clinic",
      "already have"
     ]
    ]
