@@ -2165,82 +2165,25 @@
    "city": "Joliet",
    "street": "1715 Glenwood Ave",
    "zip": "60435",
-   "phone": "(815) 630-4411",
+   "phone": "815-630-4411",
    "website": "https://www.snipsociety.org/",
-   "service_area": "Will County and nearby; also runs offsite vaccine clinics at local businesses and a monthly clinic at Will County Animal Protection Services",
-   "run_by": "nonprofit veterinary clinic",
+   "service_area": "Will County and surrounding area",
+   "run_by": "nonprofit low-cost veterinary clinic",
    "about": "SNIP Society is a Joliet clinic that was started in 2019 to give Will County pet owners spay, neuter, vaccine, dental and surgery care at lower prices. The site posts a full price list. Spay and neuter surgery is priced by weight for dogs and flat for cats, with a surcharge for flat-faced breeds and a non-refundable deposit to book. Vaccine appointments are available at the Joliet site and at pop-up clinics at local businesses. Spay and neuter appointments are booked by phone only. Specialty and dental requests go through an online request form.",
    "services": [
     "dog and cat spay and neuter",
     "vaccines",
-    "microchips",
     "dental cleaning and extractions",
-    "heartworm and flea and tick preventatives",
+    "microchips",
     "wellness and sick exams",
-    "specialty and orthopedic surgery",
-    "offsite vaccine clinics",
-    "rescue group surgery pricing"
+    "heartworm and flea and tick preventatives",
+    "specialty and orthopedic surgery"
    ],
    "eligibility": "",
    "prices": [
     {
-     "item": "cat spay, all weights",
-     "price": "$145",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter, all weights",
-     "price": "$115",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "dog spay 2-20 lb",
      "price": "$190",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 2-20 lb",
-     "price": "$150",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 20-40 lb",
-     "price": "$210",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 20-40 lb",
-     "price": "$170",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 40-60 lb",
-     "price": "$230",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 40-60 lb",
-     "price": "$190",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 60-80 lb",
-     "price": "$260",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 60-80 lb",
-     "price": "$220",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 80-100 lb",
-     "price": "$300",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 80-100 lb",
-     "price": "$280",
      "as_shown": "December 2026"
     },
     {
@@ -2249,8 +2192,23 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "dog neuter 2-20 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "dog neuter over 100 lb",
      "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, all weights",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, all weights",
+     "price": "$115",
      "as_shown": "December 2026"
     },
     {
@@ -2264,17 +2222,12 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "FVRCP vaccine",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "DAPP vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "lepto vaccine",
+     "item": "FVRCP vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
@@ -2284,28 +2237,8 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "lyme vaccine",
-     "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "influenza vaccine",
-     "price": "$45",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "microchip",
      "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "heartworm test",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "deworming",
-     "price": "$20",
      "as_shown": "December 2026"
     },
     {
@@ -2319,77 +2252,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "basic pre-op blood panel",
-     "price": "$120",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "dental cleaning",
-     "price": "Starting at $285",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "pre-dental bloodwork",
-     "price": "$99",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "canine or carnassial tooth extraction",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dental care deposit (non-refundable)",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "CCL repair",
-     "price": "Starting at $1,550",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "brachycephalic pet surgery surcharge",
-     "price": "$200",
+     "price": "starting at $285",
      "as_shown": "December 2026"
     },
     {
      "item": "spay/neuter appointment deposit (non-refundable)",
      "price": "$50",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "soft tissue surgery deposit (non-refundable)",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "orthopedic surgery deposit (non-refundable)",
-     "price": "$250",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, altered pet, 1 year",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, altered pet, 3 years",
-     "price": "$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, intact pet, 1 year",
-     "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, intact pet, 3 years",
-     "price": "$90",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay and neuter: call 815-630-4411 (the site says not to email). Vaccines: book online or call. Specialty surgery or dental: request through the site form or by email. Rescue groups: email for multi-surgery pricing.",
+   "booking": "Book vaccines or surgery online through the site's booking pages, or call 815-630-4411.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
@@ -2398,7 +2271,8 @@
     "https://www.snipsociety.org/",
     "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services",
     "https://www.snipsociety.org/pricing",
-    "https://www.snipsociety.org/about"
+    "https://www.snipsociety.org/about",
+    "https://www.snipsociety.org/services-pricing"
    ],
    "checked": "December 2026"
   },
@@ -2406,28 +2280,29 @@
    "state": "IL",
    "name": "Peoria County Animal Protection Services Low Cost Spay/Neuter Program",
    "kinds": [
-    "spay_neuter",
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Peoria",
    "street": "2600 Northeast Perry Avenue",
    "zip": "61603",
    "phone": "309-672-2440",
    "website": "https://www.peoriacounty.gov/168/Spaying-Neutering-Pets",
-   "service_area": "Peoria County residents",
-   "run_by": "Peoria County government animal protection services (PCAPS)",
+   "service_area": "Peoria County residents only",
+   "run_by": "county animal control and shelter",
    "about": "Peoria County Animal Protection Services offers a limited low-cost spay and neuter program to county residents. Cat surgery costs $70 and includes the microchip, rabies vaccine and rabies tag. Pit bulls and pit bull mixes are done for $120, while low-cost surgery for other dog breeds is listed as not currently available. Owners enroll in person on the first Wednesday of each month, when doors open at 7:30 AM, without bringing the pet. Space is limited to one pet per household per month. Cats must be under 7 years old and healthy; dogs must be under 7 years old, under 70 pounds and healthy. The site also lists free microchipping at PCAPS.",
    "services": [
-    "low-cost cat spay and neuter with microchip, rabies vaccine and tag",
+    "low-cost cat spay and neuter",
     "low-cost pit bull and pit bull mix spay and neuter",
-    "free microchipping (per county site)"
+    "microchip included with cat surgery",
+    "rabies vaccination and tag included with cat surgery"
    ],
-   "eligibility": "Peoria County residents with photo ID showing a county address; a signed surgical consent form obtained in person on enrollment day; owner must transport the pet. Cats under 7 years and in good health. Dogs under 7 years, under 70 pounds and in good health, pit bulls and pit bull mixes only. One pet per household per month.",
+   "eligibility": "Peoria County residents with photo ID showing a Peoria County address. Cats must be under 7 years old and in good health. Dogs must be pit bulls or pit bull mixes, under 7 years, under 70 pounds and in good health. A signed surgical consent form is picked up in person on enrollment day. Owner must be able to transport the pet to and from PCAPS. All other dog breeds: not available at this time.",
    "prices": [
     {
-     "item": "cat spay or neuter (includes microchip, rabies vaccine, rabies tag)",
+     "item": "cat spay or neuter (includes surgery, microchip, rabies vaccine, rabies tag)",
      "price": "$70",
      "as_shown": "December 2026"
     },
@@ -2435,28 +2310,19 @@
      "item": "pit bull or pit bull mix spay or neuter",
      "price": "$120",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, spayed or neutered pet, 1 year",
-     "price": "$20",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies tag, spayed or neutered pet, 3 years",
-     "price": "$55",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Enroll in person on the first Wednesday of each month (second Wednesday if the first is a national holiday); doors open 7:30 AM; bring photo ID with a Peoria County address and the fee; do not bring the pet.",
-   "hours": "Enrollment first Wednesday of the month from 7:30 AM; shelter adoptions Mon-Sat 12 p.m.-5 p.m.",
+   "booking": "Enroll in person on the first Wednesday of each month (second Wednesday if the first is a national holiday). Doors open at 7:30 AM and people often line up earlier. Do not bring the pet on enrollment day. Call 309-672-2440 with questions.",
+   "hours": "Enrollment first Wednesday of the month from 7:30 AM",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "cats, and pit bull type dogs",
+   "species": "cats, pit bulls and pit bull mixes",
    "src": [
     "https://www.peoriacounty.gov/168/Spaying-Neutering-Pets",
     "https://www.peoriacounty.gov/176/License-Your-Pet",
     "https://www.peoriacounty.gov/1348/Animal-Protection-Services-PCAPS",
-    "https://www.peoriacounty.gov/1218/Pet-Owners"
+    "https://www.peoriacounty.gov/1218/Pet-Owners",
+    "https://www.peoriacounty.gov/1210/Animal-Protection-Services-PCAPS"
    ],
    "checked": "December 2026"
   },
@@ -4565,6 +4431,39 @@
     "https://noahsarkanimals.squarespace.com/contact-hours"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Peoria Humane Society Community Support Programs",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Peoria",
+   "street": "2600 N.E. Perry",
+   "zip": "61603",
+   "phone": "(309) 682-9015",
+   "website": "https://peoriahs.org/programs/community-support",
+   "service_area": "Peoria area",
+   "run_by": "nonprofit humane society",
+   "about": "Peoria Humane Society is a nonprofit that supports animal welfare in Peoria alongside Peoria County Animal Protection Services. Its community support programs include low-cost spay and neuter services for dogs and cats for eligible pet owners, and pet food assistance for owners struggling financially. Pet food is available at no cost from PCAPS during normal business hours while supplies last, and the society also supplies dog and cat food to local food pantries. The site lists no prices for spay and neuter, so contact the society for details.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "free pet food at PCAPS while supplies last",
+    "dog and cat food donated to local food pantries"
+   ],
+   "eligibility": "Spay/neuter: for eligible pet owners (criteria not published on the page). Pet food: pet owners struggling financially.",
+   "prices": [],
+   "booking": "Call (309) 682-9015 or email the society; pet food is picked up at PCAPS during normal business hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://peoriahs.org/programs/community-support",
+    "https://peoriahs.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5958,6 +5857,49 @@
      "University of Illinois Community Medicine Spay/Neuter Program",
      "https://vetmed.illinois.edu/hospital/shelter-medicine/",
      "already have"
+    ]
+   ]
+  },
+  "Peoria": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Peoria County Animal Protection Services Low Cost Spay/Neuter Program",
+     "https://www.peoriacounty.gov/168/Spaying-Neutering-Pets",
+     "updated"
+    ],
+    [
+     "Peoria County Animal Protection Services Free Microchipping",
+     "https://www.peoriacounty.gov/1210/Animal-Protection-Services-PCAPS",
+     "already have"
+    ],
+    [
+     "Peoria Humane Society",
+     "https://peoriahs.org/",
+     "recorded"
+    ],
+    [
+     "Tri-County Animal Emergency Clinic",
+     "https://tricountyanimalemergencyclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Tender Care Animal Hospital",
+     "https://tendercareanimalhospital.net/",
+     "not low-cost"
+    ],
+    [
+     "TAPS No-Kill Animal Shelter",
+     "https://tapsshelter.org/",
+     "no prices or services published"
+    ],
+    [
+     "Tazewell County Animal Control",
+     "https://tazewell-il.gov/animalcontrol/",
+     "not low-cost"
     ]
    ]
   }
