@@ -9038,6 +9038,42 @@
     "https://cityofirvine.gov/node/89106"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Downtown Dog Rescue Community Veterinary Clinic (Maywood)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Maywood",
+   "street": "5270 Atlantic Boulevard",
+   "zip": "90270",
+   "phone": "323-880-8259",
+   "website": "https://downtowndogrescue.org/clinic",
+   "service_area": "South Los Angeles and Southeast Los Angeles",
+   "run_by": "nonprofit rescue (Downtown Dog Rescue)",
+   "about": "Downtown Dog Rescue runs a community veterinary hospital in Maywood that is open three days each week. Its own site lists high-volume spay and neuter surgery, vaccinations, wellness exams, microchips, medications and basic surgery. The clinic uses a pay-what-you-can, donation-based model and says it never turns anyone away because they cannot pay. Appointments are requested through a form on the site. The group says it serves families across South and Southeast Los Angeles.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccinations",
+    "wellness exams",
+    "microchips",
+    "medications",
+    "basic surgery"
+   ],
+   "eligibility": "Families in South and Southeast Los Angeles; care is not denied for inability to pay",
+   "prices": [],
+   "booking": "Submit the appointment request form on the clinic page, or call 323-880-8259.",
+   "hours": "Open three days each week; days not listed on the page",
+   "payment": "Donation-based, pay what you can",
+   "species": "dogs and cats",
+   "src": [
+    "https://downtowndogrescue.org/clinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12428,6 +12464,92 @@
      "HEART (Healthcare & Emergency Animal Rescue Team)",
      "https://heart4pets.org/",
      "already have"
+    ]
+   ]
+  },
+  "Northridge": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Downtown Dog Rescue Community Veterinary Clinic",
+     "https://downtowndogrescue.org/clinic",
+     "recorded"
+    ],
+    [
+     "Fix'n Fidos",
+     "https://www.fixnfidos.com/",
+     "closed"
+    ],
+    [
+     "Holiday Humane Society",
+     "http://www.holidayhumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "Heaven on Earth Animal Clinic West Valley Shelter",
+     "https://heavenlypets.org/clinic/",
+     "page would not load"
+    ],
+    [
+     "Lange Foundation low cost veterinary services list",
+     "https://langefoundation.org/low-cost-veterinary-services",
+     "not low-cost"
+    ],
+    [
+     "CAMP LA (Community Animal Medicine Project)",
+     "https://www.campla.org/",
+     "already have"
+    ],
+    [
+     "Sam Simon Foundation Mobile Veterinary Clinic",
+     "https://www.ssfmobileclinic.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Oxnard": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Ventura County HSVC Cares",
+     "https://www.hsvc.org/food",
+     "already have"
+    ],
+    [
+     "Humane Society of Ventura County Pantry 4 Paws Pet Food Pantry",
+     "https://www.hsvc.org/food",
+     "already have"
+    ],
+    [
+     "Humane Society of Ventura County Saturday Vaccine and Microchip Clinic",
+     "https://www.hsvc.org/food",
+     "already have"
+    ],
+    [
+     "Humane Society of Ventura County Spay and Neuter Clinic",
+     "https://www.hsvc.org/food",
+     "already have"
+    ],
+    [
+     "Ventura County Animal Services pet assistance",
+     "https://animalservices.venturacounty.gov/petassistance/",
+     "page would not load"
+    ],
+    [
+     "City of Oxnard Animal Safety spaying and neutering",
+     "https://www.oxnard.org/city-department/animal-safety/spaying-and-neutering/",
+     "page would not load"
+    ],
+    [
+     "HSVC Cares Oxnard clinic page",
+     "https://www.hsvc.org/cares-oxnard",
+     "page would not load"
     ]
    ]
   }
