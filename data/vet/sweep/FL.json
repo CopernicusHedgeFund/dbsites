@@ -6886,6 +6886,40 @@
     "https://veterinaryemergencyclinic.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Hillsborough County Pet Resource Center Community Cat Program (TNVR)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Tampa",
+   "street": "440 N Falkenburg Rd",
+   "zip": "33619",
+   "phone": "(813) 301-7387",
+   "website": "https://hcfl.gov/residents/animals-and-pets/pet-advocacy/community-cat-program",
+   "service_area": "Hillsborough County residents, including Riverview, Plant City and Brandon",
+   "run_by": "county animal shelter (Hillsborough County Pet Resource Center)",
+   "about": "The Hillsborough County Pet Resource Center offers a limited trap-neuter-vaccinate-return service for unowned community cats. On Mondays through Thursdays it accepts up to 10 cats a day, with a limit of three per person, from county residents whose neighborhood cats are not yet sterilized or ear-notched. Each cat judged to be a community cat gets a basic veterinary exam, basic vaccines including rabies and FVRCP, spay or neuter surgery, and an ear notch under sedation.",
+   "services": [
+    "exam by a veterinarian",
+    "rabies and FVRCP vaccines",
+    "spay or neuter surgery for community cats",
+    "ear-notching under sedation"
+   ],
+   "eligibility": "Hillsborough County residents bringing unowned community cats that are not already sterilized and ear-notched; maximum three cats per person per day.",
+   "prices": [],
+   "booking": "Call the Pet Resource Center at (813) 301-PETS (7387) with questions; the page lists drop-off Monday through Thursday.",
+   "hours": "Community cat intake Mon-Thu (up to 10 cats per day)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://hcfl.gov/residents/animals-and-pets/pet-advocacy/community-cat-program",
+    "https://hcfl.gov/departments/pet-resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9068,6 +9102,59 @@
      "PetVet Community Clinic",
      "https://www.petvetcommunityclinic.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Riverview": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hillsborough County Pet Resource Center",
+     "https://hcfl.gov/departments/pet-resources",
+     "already have"
+    ],
+    [
+     "Hillsborough County Spay and Neuter Voucher Program",
+     "https://www.hillsboroughcounty.org/residents/animals-and-pets/pet-ownership/apply-for-a-spay-and-neuter-voucher",
+     "already have"
+    ],
+    [
+     "Hillsborough County Pet Resource Center Community Cat Program",
+     "https://hcfl.gov/residents/animals-and-pets/pet-advocacy/community-cat-program",
+     "recorded"
+    ],
+    [
+     "Humane Society of Tampa Bay",
+     "https://humanesocietytampa.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Brandon",
+     "https://bluepearlvet.com/hospital/brandon-fl/",
+     "already have"
+    ],
+    [
+     "UrgentVet Brandon",
+     "https://urgentvet.com/?p=4158",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Brandon-Riverview",
+     "https://banfield.com/locations/veterinarians/fl/brandon/brv",
+     "not low-cost"
+    ],
+    [
+     "Beacon Emergency Veterinary Hospital",
+     "https://www.beaconemergencyvet.com/",
+     "page would not load"
+    ],
+    [
+     "Hillsborough County Pet Resource Center donation and pet food page",
+     "https://hcfl.gov/en/residents/animals-and-pets/pet-advocacy/make-a-donation",
+     "no prices or services published"
     ]
    ]
   }
