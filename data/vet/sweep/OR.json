@@ -830,6 +830,174 @@
     "https://www.linnsheriff.org/animal-control/low-cost-vet-clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Feral Cat Coalition of Oregon",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Portland",
+   "street": "4522 S Water Ave",
+   "zip": "97239",
+   "phone": "(503) 797-2606",
+   "website": "https://www.feralcats.com/",
+   "service_area": "Oregon and Southwest Washington, including Washington County cities such as Beaverton and Hillsboro; Washington County Animal Services refers residents here for feral, stray and barn cats",
+   "run_by": "nonprofit spay/neuter organization (501c3)",
+   "about": "A Portland nonprofit that has run a trap-neuter-return clinic for feral and outdoor stray cats since 1995. It is a spay/neuter clinic only, not a full-service hospital, and it does not trap, remove or rehome cats. Caregivers request an appointment through an online form, borrow humane traps, bring the cats in early and collect them the same afternoon. Services are donation-based, with a suggested minimum donation per cat. Pet cats are sent to other programs.",
+   "services": [
+    "spay or neuter surgery with general anesthesia and pain relief injections for feral and outdoor stray cats",
+    "ear tip",
+    "FVRCP vaccine",
+    "rabies vaccine",
+    "selemectin flea and parasite treatment",
+    "tapeworm treatment as needed",
+    "free loan of humane traps (refundable deposit per trap)"
+   ],
+   "eligibility": "Cats must be unowned, living outdoors, feral or outdoor strays, without prior routine veterinary care, and arrive in a humane live trap. Pet cats and cats obtained from a third party do not qualify. An appointment is required before trapping.",
+   "prices": [
+    {
+     "item": "feral or outdoor stray cat spay/neuter package (suggested minimum donation per cat)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the spay/neuter appointment form on the website (a call back can take up to a week) or phone; pick up traps at the clinic office or a trap depot; bring covered traps the next morning; pick up the same afternoon.",
+   "hours": "Office Tuesday-Friday 8am-4pm; clinics usually Tuesday-Friday by appointment; closed Dec. 25 and Jan. 1",
+   "open_24h_confirmed": false,
+   "payment": "Donation-based; suggested minimum donation per cat.",
+   "species": "feral and outdoor stray cats",
+   "src": [
+    "https://www.feralcats.com/form",
+    "https://www.feralcats.com/feral-stray",
+    "https://www.feralcats.com/contact",
+    "https://www.feralcats.com/about",
+    "https://washingtoncountyor.gov/animal-services/spay-neuter-and-veterinary-resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Portland",
+   "street": "",
+   "zip": "",
+   "phone": "1-800-345-SPAY",
+   "website": "https://www.asapmetro.org/spay-save/",
+   "service_area": "Portland, Salem and Vancouver metro area, including Washington County (Beaverton, Hillsboro); surgeries done at partner clinics",
+   "run_by": "Animal Shelter Alliance of Portland (shelter coalition) with partner clinics",
+   "about": "Spay & Save is a metro-wide program organized by the Animal Shelter Alliance of Portland to give low-income families affordable cat spay and neuter surgery. The site does not set prices itself: families see qualification rules, pricing and appointment availability on the partner clinics' pages, which include Oregon Humane (Portland and Salem), Cat Adoption Team, and the Humane Society for Southwest Washington. Cats must be at least 2 months old and weigh at least 2 pounds, and may be spayed while in heat at no extra charge. Surgery drop-off is early morning and pick-up late afternoon, with no overnight stays.",
+   "services": [
+    "low-cost cat spay and neuter at partner clinics",
+    "pain medication after surgery",
+    "vaccines, microchips, nail trims, flea treatment and deworming at most locations (vary by clinic)"
+   ],
+   "eligibility": "Aimed at cat owners who cannot afford surgery at a private veterinarian; qualification rules, prices and availability vary by partner clinic. Cats must be at least 2 months old and at least 2 pounds. Feral cat caregivers do not need to qualify and are referred to the Feral Cat Coalition of Oregon.",
+   "prices": [],
+   "booking": "Choose a partner clinic from the website's list and apply or book through that clinic's own page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.asapmetro.org/spay-save",
+    "https://www.asapmetro.org/contact",
+    "https://washingtoncountyor.gov/hhs/news/local-organizations-work-together-spay-and-neuter-cats-and-kittens"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Beaverton": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Feral Cat Coalition of Oregon",
+     "https://www.feralcats.com/",
+     "recorded"
+    ],
+    [
+     "Spay & Save for Cats (ASAP)",
+     "https://www.asapmetro.org/spay-save/",
+     "recorded"
+    ],
+    [
+     "Cat Adoption Team Spay & Neuter Clinic",
+     "https://www.catadoptionteam.org/",
+     "already have"
+    ],
+    [
+     "VEG Beaverton",
+     "https://veterinaryemergencygroup.com/locations/beaverton-or",
+     "page would not load"
+    ],
+    [
+     "DoveLewis Emergency Animal Hospital",
+     "https://www.dovelewis.org/",
+     "already have"
+    ],
+    [
+     "Oregon Humane Society",
+     "https://www.oregonhumane.org/",
+     "page would not load"
+    ],
+    [
+     "City of Beaverton",
+     "https://www.beavertonoregon.gov/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Hillsboro": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Washington County Animal Services",
+     "https://washingtoncountyor.gov/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "Salvation Army Washington County HOPE Center",
+     "https://hillsboro.salvationarmy.org/hillsboro/cure-hunger/",
+     "no prices or services published"
+    ],
+    [
+     "The Pixie Project",
+     "https://www.pixieproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "Multnomah County Animal Services pet food assistance list",
+     "https://www.multcopets.org/pet-food-assistance-resources",
+     "no prices or services published"
+    ],
+    [
+     "FIDO Pet Food Bank",
+     "https://www.fidopetfoodbank.com/",
+     "page would not load"
+    ],
+    [
+     "Pongo Fund",
+     "https://pongofund.org/",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
