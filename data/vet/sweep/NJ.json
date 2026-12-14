@@ -1365,6 +1365,143 @@
     "https://gsvs.org/woodbridge-nj"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Homeward Bound Pet Adoption Center Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Blackwood",
+   "street": "125 County House Road",
+   "zip": "08012",
+   "phone": "(856) 401-1300",
+   "website": "https://homewardboundnj.org/",
+   "service_area": "Camden County; open to any pet owner, with lower cat surgery fees for Camden City residents",
+   "run_by": "nonprofit shelter (formerly the Camden County Animal Shelter)",
+   "about": "Homeward Bound is the open-admission animal shelter for Camden County, and it also runs a nonprofit clinic that describes its care as affordable. The clinic offers a walk-in vaccine clinic with posted prices and spay and neuter surgery by appointment. It sets lower cat surgery fees for Camden City residents and supports free community cat TNR for county residents while grant money lasts. The shelter also joins the Camden County Pet Food Pantry, which hands out pet food on posted dates.",
+   "services": [
+    "walk-in vaccine clinic",
+    "spay and neuter surgery by appointment for dogs and cats",
+    "community cat TNR with rabies and distemper vaccines and ear tip",
+    "reduced surgery rates for rescues and feral cat trappers",
+    "Camden County Pet Food Pantry distributions"
+   ],
+   "eligibility": "Spay and neuter surgery needs an appointment. Camden City residents get the lower cat surgery fees. Camden County residents are not charged for community cat TNR at this time. The food pantry's only requirement is a need for help feeding a pet.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper vaccine (FVRCP)",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper vaccine (DA2PP)",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine Bordetella vaccine",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme disease vaccine",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine vaccine with Lepto (DHLPP)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical waste fee per animal per visit",
+     "price": "$4",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 6-30 lbs",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 31-50 lbs",
+     "price": "$305",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 51-65 lbs",
+     "price": "$340",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 6-30 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 31-50 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 51-65 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, general fee",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, general fee",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, Camden City resident",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, Camden City resident",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines are walk-in with no appointment. Spay and neuter surgery needs an appointment, with a non-refundable deposit of $100 for a dog or $50 for a cat when scheduling. Clinic questions: clinic@homewardboundnj.org or (856) 401-1300 x109.",
+   "hours": "Walk-in vaccine clinic Tuesday-Friday 9AM-11AM",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa or Mastercard; personal checks not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://homewardboundnj.org/",
+    "https://homewardboundnj.org/clinic/",
+    "https://homewardboundnj.org/spay-neuter/",
+    "https://www.homewardboundnj.org/vaccines",
+    "https://www.homewardboundnj.org/pet-food-pantry",
+    "https://camdencounty.com/service/animal-alliance-camden-county"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2078,6 +2215,54 @@
      "Hodes Veterinary Group",
      "https://www.hodesvet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Camden": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Homeward Bound Pet Adoption Center Clinic",
+     "https://homewardboundnj.org/",
+     "recorded"
+    ],
+    [
+     "Animal Orphanage",
+     "https://www.aonj.org/",
+     "recorded"
+    ],
+    [
+     "Animal Welfare Association Pet Clinic",
+     "https://www.awanj.org/pet-clinic/",
+     "already have"
+    ],
+    [
+     "Animal Welfare Association Vets on Wheels",
+     "https://www.awanj.org/vets-on-wheels/",
+     "already have"
+    ],
+    [
+     "Animal Welfare Association Malibu and Gus Discount Spay/Neuter Program",
+     "https://www.awanj.org/pet-clinic/malibu-gus-family-foundation-program/",
+     "already have"
+    ],
+    [
+     "Animal Adoption Center",
+     "https://www.aacnj.org/",
+     "page would not load"
+    ],
+    [
+     "Camden County Animal Shelter site",
+     "https://www.ccasnj.org/",
+     "page would not load"
+    ],
+    [
+     "Rowan Shreiber School of Veterinary Medicine Urgent Care",
+     "https://svm.rowan.edu/small-animal-teaching-hospital/services/urgent-care.html",
+     "not low-cost"
     ]
    ]
   }
