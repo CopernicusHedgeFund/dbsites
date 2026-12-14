@@ -2307,6 +2307,204 @@
     "https://www.vhslifesaver.org/helpforheroes"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "IndyHumane Michigan Road Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Indianapolis",
+   "street": "7929 N Michigan Rd",
+   "zip": "46268",
+   "phone": "(317) 872-5650",
+   "website": "https://indyhumane.org/clinics/vaccine-clinic/",
+   "service_area": "Indianapolis and central Indiana; open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "IndyHumane's Michigan Road clinic provides quick, low-cost preventive care for dogs and cats: vaccines, basic testing, microchips and flea, tick and heartworm preventatives. It is by appointment with limited walk-ins on weekdays. The clinic does not give general wellness exams, treat sick or injured animals, or issue travel certificates, so owners are told to use a full-service vet for those. Unaltered pets older than 6 months pay an office fee that is waived for fixed pets and credited toward a spay or neuter at IndyHumane within one year.",
+   "services": [
+    "dog and cat vaccines",
+    "heartworm and fecal testing",
+    "microchipping with registration",
+    "flea, tick and heartworm preventatives and dewormers",
+    "nail trims and anal gland expression"
+   ],
+   "eligibility": "Open to the public; dogs on leash or in carriers and cats in carriers; sick or injured pets are referred elsewhere.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPV 4-in-1 dog vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic fecal plus giardia",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for unaltered pets over 6 months",
+     "price": "$22",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or walk in as space allows; email clinic@indyhumane.org with questions.",
+   "hours": "Mon-Fri 11:00am-1:00pm and 2:00pm-4:30pm; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://indyhumane.org/clinics/vaccine-clinic/",
+    "https://indyhumane.org/clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "IndyHumane Operation Pit Stop (Fee-Waived Surgery for Large Dogs)",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Indianapolis",
+   "street": "456 N Holmes Ave",
+   "zip": "46222",
+   "phone": "(317) 872-5650",
+   "website": "https://indyhumane.org/operation-pit-stop/",
+   "service_area": "Marion County, Indiana",
+   "run_by": "nonprofit humane society working with FIDO Indy and Hoosier Fix",
+   "about": "Operation Pit Stop is an IndyHumane program that waives the fee for spay or neuter surgery for large-breed dogs of 40 pounds and over, to cut the number of big dogs entering shelters. The program also covers rabies and distemper/parvo vaccines when needed and a free microchip. A co-pay or donation of up to $50 per dog is welcomed but not required. Clients must live in Marion County and qualify by income, and appointments are scheduled through the partners FIDO Indy and Hoosier Fix.",
+   "services": [
+    "fee-waived spay and neuter for large-breed dogs",
+    "rabies and distemper/parvo vaccines if needed",
+    "complimentary microchip"
+   ],
+   "eligibility": "Dogs 40 lbs and over; Marion County residents who income-qualify through FIDO Indy's program. Co-pay or donation up to $50 per dog appreciated, not required.",
+   "prices": [],
+   "booking": "Schedule through FIDO Indy or Hoosier Fix from the program page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs 40 lbs and over",
+   "src": [
+    "https://indyhumane.org/operation-pit-stop/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "FIDO Indy Spay/Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Indianapolis",
+   "street": "1505 N Sherman Drive",
+   "zip": "46201",
+   "phone": "(317) 221-1314",
+   "website": "https://fidoindy.org/spay-neuter-assistance-program/",
+   "service_area": "Marion County, Indiana",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "FIDO Indy helps income-qualified Marion County dog owners get pets fixed by scheduling the surgery, paying for it and driving the animals to and from partner clinics in a cargo van. Pets that are behind on annual vaccines get them at the time of surgery. The program asks for a $50 co-pay per animal but will work with clients so every animal in a household can be served. It reports sterilizing and vaccinating more than 1,300 animals a year. New clients first register at the FIDO warehouse and the helpline is a voicemail line.",
+   "services": [
+    "funded spay and neuter for dogs and cats",
+    "van transport to and from surgery",
+    "annual vaccines at surgery"
+   ],
+   "eligibility": "Marion County residents who qualify by income: receiving SNAP, Medicaid, Section 8, VA disability, WIC or free school lunch, or household income at or below roughly twice the federal poverty level (for example $31,920 a year for a household of 1 and $66,000 for 4) with a pay stub as proof. Register as a new client first.",
+   "prices": [
+    {
+     "item": "co-pay per animal",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Leave a message on the helpline at (317) 221-1314; new client registration is Thursdays 1pm-6pm and the first Sunday of each month 12pm-3pm at the FIDO warehouse.",
+   "hours": "Registration Thursdays 1pm-6pm; 1st Sunday monthly 12pm-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fidoindy.org/spay-neuter-assistance-program/",
+    "https://fidoindy.org/who-we-serve/",
+    "https://fidoindy.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "FIDO Indy and Indy Neighborhood Cats Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Indianapolis",
+   "street": "1505 N Sherman Drive",
+   "zip": "46201",
+   "phone": "(317) 221-1314",
+   "website": "https://fidoindy.org/pet-food-pantry/",
+   "service_area": "Marion County, Indiana",
+   "run_by": "nonprofit animal welfare organizations (FIDO Indy and Indy Neighborhood Cats)",
+   "about": "The FIDO Indy and Indy Neighborhood Cats pet food pantry gives registered clients low-cost pet food and supplies at the FIDO warehouse. It is open only to returning clients, who may visit once a month; new clients register first on a separate day. Supplies depend on availability and include kibble, canned food, treats, flea and tick treatment, crates, collars, leashes, toys, dewormer and cat litter. Clients should bring a phone, a photo ID and cash or a card for the supplies.",
+   "services": [
+    "dry and canned pet food",
+    "flea and tick treatment and dewormer",
+    "crates, collars, leashes, toys and cat litter"
+   ],
+   "eligibility": "Registered Marion County clients who qualify by income (see FIDO Indy's eligibility rules); returning clients only; once a month; community cat caretakers need no income proof.",
+   "prices": [],
+   "booking": "Register as a new client first (Thursdays 1pm-6pm or the 1st Sunday monthly), then attend a pantry day with a photo ID and a phone.",
+   "hours": "Every Sunday 12pm-3pm; 1st Wednesday monthly 4pm-7pm; 1st Saturday monthly 10am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or debit/credit card for supplies.",
+   "species": "dogs and cats",
+   "src": [
+    "https://fidoindy.org/pet-food-pantry/",
+    "https://fidoindy.org/who-we-serve/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2687,6 +2885,92 @@
      "Humane Society of Jackson County",
      "https://www.hsjcindiana.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Southport": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "IndyHumane Michigan Road Vaccine Clinic",
+     "https://indyhumane.org/clinics/vaccine-clinic/",
+     "recorded"
+    ],
+    [
+     "IndyHumane Downtown Spay and Neuter Clinic and Vaccine Clinic",
+     "https://indyhumane.org/clinics/",
+     "already have"
+    ],
+    [
+     "FIDO Indy Spay/Neuter Assistance Program",
+     "https://fidoindy.org/",
+     "recorded"
+    ],
+    [
+     "Friends of Indy Animals",
+     "https://www.friendsofindyanimals.org/programs",
+     "not low-cost"
+    ],
+    [
+     "Speedway Animal Rescue",
+     "https://www.speedwayanimalrescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Nora",
+     "https://www.veterinaryemergencygroup.com/locations/indiana/nora-indianapolis",
+     "no prices or services published"
+    ],
+    [
+     "Noah's Animal Hospital & 24 Hour Emergency Center",
+     "https://www.noahsanimalhospital.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Warren Park": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "IndyHumane Operation Pit Stop",
+     "https://indyhumane.org/operation-pit-stop/",
+     "recorded"
+    ],
+    [
+     "FIDO Indy and Indy Neighborhood Cats Pet Food Pantry",
+     "https://fidoindy.org/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "IndyHumane Michigan Road Vaccine Clinic",
+     "https://indyhumane.org/clinics/vaccine-clinic/",
+     "recorded"
+    ],
+    [
+     "Eastside Pawject",
+     "https://www.eastsidepawject.org/",
+     "page would not load"
+    ],
+    [
+     "Hoosier Fix",
+     "https://hoosierfix.org/",
+     "page would not load"
+    ],
+    [
+     "IndyHumane Downtown Spay and Neuter Clinic and Vaccine Clinic",
+     "https://indyhumane.org/clinics/",
+     "already have"
+    ],
+    [
+     "All Pet Low Cost Surgery Center",
+     "https://allpetlowcost.com/",
+     "already have"
     ]
    ]
   }
