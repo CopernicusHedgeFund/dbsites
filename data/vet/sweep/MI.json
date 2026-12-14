@@ -2260,6 +2260,147 @@
     "https://1836-place.com/category/animal-care/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Cascades Humane Society Spay & Neuter Assistance Program, Pet Food Pantry and Forgotten Felines",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Jackson",
+   "street": "1515 Carmen Drive",
+   "zip": "49202",
+   "phone": "(517) 787-7387",
+   "website": "https://www.chspets.org/",
+   "service_area": "Jackson County, Michigan",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Cascades Humane Society is a no-kill shelter in Jackson that says it takes no government funding. Besides adoptions it runs a Spay & Neuter Assistance Program (SNAP) with surgeries done in-house, a monthly free pet food pantry for Jackson County households in financial hardship, and Forgotten Felines, a trap-neuter-return program for feral cats. SNAP also offers vaccines, tests and dental cleanings, with vaccines and tests available at the time of a scheduled surgery.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccines at time of surgery",
+    "microchips at time of surgery",
+    "dental cleanings without or with surgery",
+    "free monthly pet food pantry",
+    "trap-neuter-return for feral cats"
+   ],
+   "eligibility": "Spay & neuter assistance is described as for income-qualifying Jackson County pet owners. Pet food pantry: Jackson County residents in financial hardship; bring ID and proof of need such as a WIC, Bridge, SSD or Medicaid card; pets must be spayed or neutered before first pick-up; one application per household, maximum 2 dogs and 2 cats; pick up once every 30 days for 6 months. Surgery not offered for Great Danes, extreme flat-faced breeds (e.g. bulldogs, boxers, pugs, Persian and Himalayan cats) or animals with significant health conditions; pets must be at least 2 months old.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 1-50 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 50-100 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 1-50 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 50-100 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat), at time of surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, at time of surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat dental without surgery",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental without surgery",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter with rabies vaccine (Forgotten Felines)",
+     "price": "$25 per cat",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "SNAP: download the cat or dog application from the SNAP page, email it in, pay in advance, and the scheduler calls to confirm date and payment; bring photo ID on surgery day. Pet food pantry: apply online; pick-up first Saturday of each month 12:00-2:00 PM. Forgotten Felines: cats arrive in a covered live trap at 8:00 AM, pick-up 2:00 PM; traps rent for a $75 deposit.",
+   "hours": "Shelter open Tuesday-Saturday 12:00-6:00 PM; pet food pantry first Saturday of the month 12:00-2:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Payment required before a SNAP appointment is scheduled; $10 fee to reschedule within 24 hours.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.chspets.org/",
+    "https://www.chspets.org/spay-neuter-assistance-program",
+    "https://www.chspets.org/pet-food-pantry",
+    "https://www.chspets.org/forgotten-felines",
+    "https://www.chspets.org/community-programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Jackson County Animal Shelter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "pet_food",
+    "euthanasia"
+   ],
+   "city": "Jackson",
+   "street": "3370 Spring Arbor Road",
+   "zip": "49203",
+   "phone": "517-788-4464",
+   "website": "https://www.jacksoncountyanimalshelter.org/",
+   "service_area": "Jackson County, Michigan",
+   "run_by": "county municipal animal shelter",
+   "about": "The Jackson County Animal Shelter is the municipal shelter for Jackson County, funded by a tax millage plus donations. Alongside adoptions and animal control it offers low-cost spay and neuter by appointment only, with payment due at the appointment and very limited slots, a pet food pantry open during regular business hours for people in need, and private pet euthanasia by appointment. Its Mama's Last Litter program takes an unplanned litter under 12 weeks old at no charge and spays the mother for $50.",
+   "services": [
+    "low-cost spay and neuter by appointment",
+    "pet food pantry for those in need",
+    "private pet euthanasia by appointment",
+    "Mama's Last Litter program: free intake of litters under 12 weeks, mother spayed"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "spay of mother cat or dog through Mama's Last Litter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email the shelter to ask about spay/neuter availability; appointments are very limited and payment is due at the appointment. Email or visit in person to schedule euthanasia. The pantry needs no appointment during business hours.",
+   "hours": "Mon, Tue, Wed, Fri 10:00 AM-4:30 PM; Thu 10:00 AM-7:00 PM; Sat 10:00 AM-4:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter payment due at time of appointment.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.jacksoncountyanimalshelter.org/",
+    "https://www.jacksoncountyanimalshelter.org/mamas-last-litter.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
