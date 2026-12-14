@@ -2247,6 +2247,292 @@
     "https://www.newleashonline.org/the-angel-fund"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "McKamey Animal Center Low-Cost Spay/Neuter, Vaccine and Microchip Clinics",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Chattanooga",
+   "street": "4500 N. Access Rd.",
+   "zip": "37415",
+   "phone": "(423) 305-6500",
+   "website": "https://mckameyanimalcenter.org/spay-neuter/",
+   "service_area": "Hamilton County for spay/neuter and vaccines; euthanasia for residents of Chattanooga, Red Bank and Lakesite",
+   "run_by": "nonprofit animal shelter (501(c)(3))",
+   "about": "McKamey Animal Center, the shelter serving Chattanooga, Red Bank and Lakesite, runs low-cost spay and neuter surgery by appointment on Tuesdays and Fridays, plus a no-appointment vaccine and microchip clinic every Monday from 12 PM to 4 PM. It also offers trap-only surgeries for community cats on Wednesdays. The center does not do wellness exams, parasite treatment or prevention. Hamilton County residents can also get free DHPP and FVRCP vaccines while a donated supply lasts, and humane euthanasia is offered for a fee.",
+   "services": [
+    "dog and cat spay and neuter",
+    "trap-neuter-return surgery for community cats",
+    "rabies, DHPP, FVRCP and bordetella vaccines",
+    "microchips",
+    "FIV/FeLV and heartworm testing",
+    "nail trims",
+    "city pet licenses at the vaccine clinic",
+    "humane euthanasia and communal cremation"
+   ],
+   "eligibility": "Spay/neuter and vaccine clinic are open to Hamilton County, Tennessee residents. Owned dogs over 75 lbs are not accepted for surgery. Proof of rabies vaccine is required for surgery (MAC will give one for $20 if needed). Residents of Chattanooga, Red Bank or Lakesite must also buy a city license. Free vaccines are for Hamilton County residents only, first come first served while supplies last. Euthanasia is for residents of Chattanooga, Red Bank or Lakesite.",
+   "prices": [
+    {
+     "item": "dog neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one community cat (TNR)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "two community cats (TNR)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies, DHPP, FVRCP or bordetella vaccine (each)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test (per cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (per dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "altered pet city license",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for hernia, cryptorchid, pregnancy or heat",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia with communal cremation",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat euthanasia",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat euthanasia with communal cremation",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Owned pets need a spay/neuter appointment booked online, up to one month ahead; drop off 8-9 am, pick up 3-4 pm. Community cats in traps are taken on Wednesdays without an appointment, first come first served. Vaccine clinic is walk-in. Euthanasia: call (423) 305-6500 x3.",
+   "hours": "Vaccine and microchip clinic Mondays 12 PM-4 PM; spay/neuter surgeries Tuesday and Friday; community cat surgeries Wednesday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats; small animals for euthanasia",
+   "src": [
+    "https://mckameyanimalcenter.org/spay-neuter/",
+    "https://mckameyanimalcenter.org/vaccine-microchip-clinics/",
+    "https://mckameyanimalcenter.org/end-of-life-care/",
+    "https://mckameyanimalcenter.org/pet-care-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "McKamey Animal Center Pet Food Pantry and MAC C.A.R.E.S. Center",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Chattanooga",
+   "street": "4001 Rossville Blvd.",
+   "zip": "37407",
+   "phone": "(423) 305-6505",
+   "website": "https://mckameyanimalcenter.org/pet-food-pantry/",
+   "service_area": "Residents of the cities of Chattanooga, Red Bank and Lakesite",
+   "run_by": "nonprofit animal shelter (501(c)(3))",
+   "about": "McKamey Animal Center keeps a community pet food pantry open to residents of Chattanooga, Red Bank and Lakesite, with pickup at the main center and at its MAC C.A.R.E.S. Center in the MetMin Impact Hub on Rossville Blvd. The C.A.R.E.S. Center also hands out donated supplies, hosts a weekly low-cost vaccine and microchip clinic on Mondays from 12 PM to 4 PM, and can help renters with pet deposits up to $250 when funding allows. MAC says it cannot fund veterinary care beyond preventive vaccines and spay/neuter.",
+   "services": [
+    "free pet food",
+    "donated pet supplies such as crates, carriers and leashes",
+    "low-cost vaccine and microchip clinic",
+    "pet deposit assistance for renters (up to $250 when funding allows)",
+    "behavior and training support",
+    "Pets for Life outreach in the Alton Park (37410) area"
+   ],
+   "eligibility": "Must live within the city limits of Chattanooga, Red Bank or Lakesite. Food pickup is allowed once per month, per pet, per household. Bring a government-issued ID if you have one. Hamilton County residents outside those cities are pointed to the Humane Educational Society. Food is available while supplies last; brands, prescription and specialty diets are not guaranteed.",
+   "prices": [],
+   "booking": "No appointment needed for food; calling (423) 305-6505 first is asked to check stock. Other help can be requested through the application form on the Pet Care Resources page.",
+   "hours": "Vaccine and microchip clinic at the C.A.R.E.S. Center every Monday 12 PM-4 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mckameyanimalcenter.org/pet-food-pantry/",
+    "https://mckameyanimalcenter.org/the-mac-c-a-r-e-s-center/",
+    "https://mckameyanimalcenter.org/pet-care-resources/",
+    "https://mckameyanimalcenter.org/pets-for-life/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "ChattaNEUTER Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Chattanooga",
+   "street": "5950 Brainerd Road",
+   "zip": "37421",
+   "phone": "423-531-7729",
+   "website": "https://www.chattaneuter.org/",
+   "service_area": "Chattanooga and surrounding area",
+   "run_by": "nonprofit spay/neuter clinic",
+   "about": "ChattaNEUTER is a nonprofit clinic that opened in February 2017 offering subsidized spay and neuter surgery for dogs and cats, by appointment Monday to Friday. It adds a walk-in vaccine clinic from 10am to 2pm on set Thursdays, with no appointment needed. It is part of the ASPCA Spay/Neuter Alliance. Surgery prices include anesthesia and pain medication and a rabies vaccine if needed, with extra fees for some cases and for dogs over 60, 80 and 100 lbs.",
+   "services": [
+    "dog and cat spay and neuter",
+    "walk-in vaccine clinic",
+    "microchips",
+    "FeLV/FIV and heartworm tests",
+    "pre-surgical bloodwork",
+    "nail trims and ear cleaning"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in clinic rabies (1 year), DHPP/HCP, bordetella or microchip",
+     "price": "$20 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical bloodwork",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call 423-531-SPAY. Dogs arrive at 7:30 am and cats at 8:00 am on surgery day. Vaccine clinic is walk-in, no appointment, on the dates posted on the site.",
+   "hours": "Spay/neuter Mon-Fri by appointment; walk-in vaccine clinic Thursdays 10am-2pm on listed dates",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.chattaneuter.org/",
+    "https://www.chattaneuter.org/instructions",
+    "https://www.chattaneuter.org/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "VCA Regional Institute for Vet Emergencies and Referrals",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Chattanooga",
+   "street": "2132 Amnicola Highway",
+   "zip": "37406",
+   "phone": "423-698-4612",
+   "website": "https://vcahospitals.com/regional-institute",
+   "service_area": "Chattanooga and the surrounding region",
+   "run_by": "private emergency and referral hospital (VCA)",
+   "about": "A 24-hour animal emergency and referral hospital on Amnicola Highway in Chattanooga. Its own contact page lists it as open 24 hours on every day of the week. Emergency care includes monitoring, oxygen therapy, transfusion therapy and emergency surgery, and the hospital also has specialty departments such as internal medicine, surgery, rehabilitation and diagnostic imaging. Pet owners can phone ahead, and the site posts an emergency room questionnaire for clients to fill in before a visit.",
+   "services": [
+    "24-hour emergency care",
+    "emergency surgery",
+    "critical care and transfusion therapy",
+    "internal medicine, surgery and diagnostic imaging referrals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 423-698-4612; an emergency room questionnaire is posted on the site.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/regional-institute/contact-us",
+    "https://vcahospitals.com/regional-institute/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2490,6 +2776,77 @@
      "Appalachian Highlands Humane Society",
      "https://www.appalachianhighlandshumanesociety.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Oak Hill": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Nashville Humane Association Low-Cost Spay/Neuter and Vaccine Clinics",
+     "https://nashvillehumane.org/",
+     "already have"
+    ],
+    [
+     "Nashville Humane Association Pet Food Bank",
+     "https://nashvillehumane.org/resources/foodbank/",
+     "already have"
+    ],
+    [
+     "Pet Community Center",
+     "https://www.petcommunitycenter.org/",
+     "already have"
+    ],
+    [
+     "New Leash on Life JOY Clinic",
+     "https://www.newleashonline.org/the-joy-clinic",
+     "already have"
+    ],
+    [
+     "Wags & Walks Nashville Low-Cost Veterinary Clinic",
+     "https://wagsandwalks.org/vet-clinic",
+     "already have"
+    ],
+    [
+     "BluePearl Nashville Emergency",
+     "https://bluepearlvet.com/hospital/nashville-tn/specialties-services/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group West Nashville",
+     "https://www.veterinaryemergencygroup.com/locations/tennessee/west-nashville",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Chattanooga": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "Humane Educational Society",
+     "https://www.heschatt.org/",
+     "updated"
+    ],
+    [
+     "McKamey Animal Center",
+     "https://mckameyanimalcenter.org/",
+     "recorded"
+    ],
+    [
+     "ChattaNEUTER",
+     "https://www.chattaneuter.org/",
+     "recorded"
+    ],
+    [
+     "VCA Regional Institute for Vet Emergencies and Referrals",
+     "https://vcahospitals.com/regional-institute",
+     "recorded"
     ]
    ]
   }
