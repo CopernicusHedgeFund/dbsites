@@ -4262,6 +4262,111 @@
     "https://www.veg.com/lp/naperville"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Animal Protective League (APL) Spay/Neuter Clinic and Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Springfield",
+   "street": "1001 Taintor Road",
+   "zip": "62702",
+   "phone": "217-544-7387",
+   "website": "https://www.apl-shelter.org/",
+   "service_area": "Springfield and Sangamon County; surgery appointments limited to Sangamon County residents for now",
+   "run_by": "nonprofit animal shelter (501c3)",
+   "about": "Springfield shelter that runs a high-volume affordable spay/neuter clinic and a recurring low-cost vaccine clinic, and also keeps a pet food bank. Tiered pricing gives reduced rates to owners who receive SNAP/LINK, SSD/SSI or VA disability benefits. Its shelter and clinic were damaged in a June tornado, so cat surgeries are currently done in a loaned mobile surgery unit and the spay/neuter clinic has been operating at Williamsville Veterinary Clinic in Williamsville. Vaccine clinics are monthly, appointment-only, and held at a partner site.",
+   "services": [
+    "spay and neuter for cats",
+    "low-cost rabies and distemper vaccines",
+    "bordetella vaccine",
+    "heartworm test",
+    "microchips",
+    "feral and community cat spay/neuter",
+    "TNR program",
+    "pet food bank",
+    "flea, tick and heartworm products"
+   ],
+   "eligibility": "Reduced-rate surgery pricing requires proof of food stamps (SNAP/LINK), SSD/SSI or VA disability benefits plus a matching photo ID. Surgery: pets at least 8 weeks old and at least 2 lbs; English Bulldogs, French Bulldogs and Pugs not accepted. Surgery appointments currently limited to Sangamon County residents. Vaccine clinic: healthy, non-pregnant animals, limit 3 pets per household per clinic.",
+   "prices": [
+    {
+     "item": "cat spay/neuter, regular fee",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, reduced rate",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter (with vaccines and ear tip)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter (with vaccines and ear tip)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year vaccine, fixed pets",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 3-year vaccine, fixed pets",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year vaccine, unfixed pets",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP distemper vaccine, fixed pets",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine, fixed pets",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with spay/neuter",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic: book online; the schedule usually opens at noon on the Monday before each clinic and fills within minutes. Spay/neuter: appointments by online booking or text 217-789-7729; call or message if you cannot afford surgery for outdoor cats you care for.",
+   "hours": "Spay/neuter drop-off Monday-Friday 8am (arrive by 8:30am)",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit and debit; CareCredit not accepted. Payment due at check-in or time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.apl-shelter.org/vaccine-clinic",
+    "https://www.apl-shelter.org/spay-neuter",
+    "https://www.apl-shelter.org/how-we-help",
+    "https://www.apl-shelter.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
