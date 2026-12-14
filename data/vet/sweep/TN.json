@@ -1434,6 +1434,78 @@
     "https://www.thepetcompassioncenters.org/about-us/contact-us.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "A Time 4 Paws Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Crossville",
+   "street": "594 Cook Rd.",
+   "zip": "38555",
+   "phone": "",
+   "website": "https://atime4paws.org/",
+   "service_area": "Cumberland County and surrounding area; open to anyone regardless of income",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "A Time 4 Paws is a Crossville nonprofit, in operation since 2005, that runs a same-day spay and neuter clinic for dogs and cats alongside an adoption center and thrift store. The clinic is funded by grants and donations and aims to reduce shelter intakes and unwanted litters. Prices include a rabies vaccine, and grant money is available to lower or remove the cost for low-income households. A county grant announced on the site is meant to help Cumberland County residents with reduced-price surgeries and microchips.",
+   "services": [
+    "spay and neuter surgery for dogs and cats",
+    "rabies vaccine included with surgery",
+    "vaccines available through online booking",
+    "reduced-price microchips (county grant program)",
+    "trap rental for community cats"
+   ],
+   "eligibility": "Anyone can book surgery regardless of income. Grants are available for households making less than $25,000 a year; contact the clinic to see if you qualify. Pets must weigh at least 3 lbs or be 3 months old; no purebred Dobermans, Pekingese, flat-nosed dogs or cats, or exotic cats; no female dogs over 99 lbs.",
+   "prices": [
+    {
+     "item": "dog spay or neuter (up to 50 lbs, includes rabies vaccine)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 50 lbs surcharge",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog over 75 lbs surcharge",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet in heat surcharge",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental for feral cats (applied toward surgery)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online appointment only through the clinic's scheduling page; a $50 minimum non-refundable down payment by credit card is due at booking. Drop-off 7:00 to 7:30 am at the drive-through gate; pick-up time is given by phone.",
+   "hours": "Drop-off 7:00-7:30 am on surgery days",
+   "open_24h_confirmed": false,
+   "payment": "Balance due before pickup; paying the balance in cash avoids a $4 administrative processing fee.",
+   "species": "dogs and cats",
+   "src": [
+    "https://atime4paws.org/spayneuter/",
+    "https://atime4paws.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
