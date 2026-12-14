@@ -602,6 +602,113 @@
     "https://centralpetvet.com/about-central"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "POA SPAY! (Protectors of Animals)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "East Hartford",
+   "street": "144 Main Street, Unit E",
+   "zip": "",
+   "phone": "(860) 206-7922",
+   "website": "https://poaspay.org/",
+   "service_area": "Serves Connecticut pet owners from across the state, including Berlin and Kensington; open to anyone, appointment required",
+   "run_by": "nonprofit no-kill animal organization (Protectors of Animals, Inc.)",
+   "about": "POA SPAY! is the high-volume, low-cost spay and neuter clinic run by Protectors of Animals, a nonprofit, mostly volunteer, no-kill organization. Surgery is by appointment only, four days a week, with set morning drop-off and afternoon pick-up times. Cat and dog packages include vaccines and basic extras, and a reduced Pit Bull dog price is offered. Clients holding a state Animal Population Control Program voucher bring it on surgery day. Pets must be at least 12 weeks old and 3 pounds, and the clinic does not see pets over 8 years old.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay and neuter package",
+    "rabies and distemper vaccines included with surgery",
+    "microchips at time of surgery",
+    "feline leukemia and FIV testing",
+    "heartworm testing",
+    "accepts state low-income spay/neuter vouchers"
+   ],
+   "eligibility": "Open to any pet owner; pets must be at least 12 weeks and 3 lbs; no patients over 8 years of age; pets 6-8 years are recommended to have pre-surgical bloodwork and 8+ require it per FAQ; feral cats must arrive in a covered humane trap; the veterinarian may decline surgery.",
+   "prices": [
+    {
+     "item": "tame cat spay/neuter package (3 months to 8 years)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter package",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 1 year, 2-25 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 1 year, 26-50 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter under 1 year, 51-80 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter age 1-8, 2-25 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter age 1-8, 26-50 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter age 1-8, 51-80 lbs",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Bull spay/neuter up to 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pit Bull spay/neuter 51-80 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (at time of surgery)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia/FIV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's online booking link or call (860) 206-7922. A $100 deposit is required for dogs and for friendly cats; cats drop off at 7:45am and pick up at 4:45pm, dogs drop off at 8:30am and pick up at 3:30pm.",
+   "hours": "Surgery by appointment only, 4 days a week",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards and debit cards accepted; balance paid by emailed payment link on surgery day.",
+   "species": "dogs and cats",
+   "src": [
+    "https://poaspay.org/",
+    "https://poaspay.org/cat-services/",
+    "https://poaspay.org/dog-services/",
+    "https://poaspay.org/faqs/",
+    "https://poainc.org"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -906,6 +1013,44 @@
      "Connecticut Veterinary Medical Foundation Companion Assistance Program",
      "https://cthumane.org/financial-aid-resources/",
      "already have"
+    ]
+   ]
+  },
+  "Kensington": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "POA SPAY! (Protectors of Animals)",
+     "https://poaspay.org/",
+     "recorded"
+    ],
+    [
+     "Town of Berlin Animal Control",
+     "https://www.berlinct.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag/apcp",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/pet-food-pantry-program/",
+     "already have"
+    ],
+    [
+     "The Greater New Haven Cat Project",
+     "https://gnhcp.squarespace.com",
+     "no prices or services published"
     ]
    ]
   }
