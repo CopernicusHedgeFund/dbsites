@@ -11709,6 +11709,47 @@
     "https://fieldhaven.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Esperanza Truck Mobile Wellness Clinic (Compassion Without Borders)",
+   "kinds": [
+    "mobile_clinic",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Santa Rosa",
+   "street": "3950 Doubles Dr",
+   "zip": "95407",
+   "phone": "707-474-3345",
+   "website": "https://www.esperanzatruck.org/",
+   "service_area": "Sonoma County; monthly walk-up clinics at the Santa Rosa site; Petaluma residents are served by the same truck",
+   "run_by": "nonprofit (Compassion Without Borders)",
+   "about": "The Esperanza Truck is an orange mobile wellness clinic run by the nonprofit Compassion Without Borders. It brings bilingual, low-cost basic care for dogs and cats to low-income families at monthly walk-up clinics in Santa Rosa. Services cover core vaccines, a veterinarian physical exam, deworming, flea and tick control, microchips and skin, eye and ear treatments. Pets that are not yet spayed or neutered are signed up for a later surgery appointment, and the clinic turns away owners who refuse that.",
+   "services": [
+    "DAPP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "rabies vaccine",
+    "veterinarian physical exam",
+    "deworming",
+    "flea and tick control",
+    "microchip",
+    "skin, eye and ear treatments",
+    "spay/neuter appointment sign-up"
+   ],
+   "eligibility": "Exclusively for low-income families who could not otherwise afford basic care. Dogs and cats. Owners must agree to sign unaltered pets up for spay/neuter.",
+   "prices": [],
+   "booking": "Walk up, first come first served; no appointments. Clinics begin at 7:30 a.m. and the site advises arriving on time or early to secure a spot. Check the site for the monthly dates; clinics can be changed or cancelled without notice.",
+   "hours": "Monthly clinics starting 7:30 a.m. (date listed on site: Saturday, November 14)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.esperanzatruck.org/",
+    "https://cwob.org/programs/access-to-care"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -16200,6 +16241,92 @@
     [
      "Placer County Animal Services",
      "https://www.placer.ca.gov/1909/Animal-Services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Petaluma": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Sonoma County Spay/Neuter Clinic",
+     "https://humanesocietysoco.org/medical-programs/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Sonoma County Pet Food Pantry (Petaluma)",
+     "https://humanesocietysoco.org/owner-support/pet-food-pantry-partners",
+     "already have"
+    ],
+    [
+     "Sonoma County Animal Services Love Me Fix Me",
+     "https://sonomacounty.gov/health-and-human-services/health-services/divisions/public-health/animal-services/spay-and-neut",
+     "already have"
+    ],
+    [
+     "Humane Society of Sonoma County Community Veterinary Clinic",
+     "https://humanesocietysoco.org/medical-programs/community-veterinary-clinic/",
+     "closed"
+    ],
+    [
+     "Esperanza Truck Mobile Wellness Clinic",
+     "https://www.esperanzatruck.org/",
+     "recorded"
+    ],
+    [
+     "Dogwood Animal Rescue Project",
+     "https://dogwoodanimalrescue.org/about-us/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "Petaluma Pet Pals",
+     "https://www.petalumapetpals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Joybound Community Solutions",
+     "https://joybound.org/services/get-help/financial-assistance-for-veterinary-care/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Torrance": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "City of Torrance Low Cost Pet Vaccine Clinic",
+     "https://www.torranceca.gov/Our-Community/Events/Low-Cost-Pet-Vaccine-Clinic",
+     "already have"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic South Bay",
+     "https://clinic.aspca.org/clinics/los-angeles/south-bay",
+     "already have"
+    ],
+    [
+     "City of Torrance Animal Control",
+     "https://www.torranceca.gov/City-Services/Health-Public-Safety/Services/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Torrance",
+     "https://www.veg.com/locations/california/torrance",
+     "no prices or services published"
+    ],
+    [
+     "ACCESS Specialty Animal Hospitals South Bay Emergency Care",
+     "https://www.thrivepetcare.com/locations/california/torrance/access-specialty-animal-hospitals-south-bay/access-south-bay",
+     "page would not load"
+    ],
+    [
+     "Affordable Animal Clinic Torrance",
+     "https://www.affordableanimalclinic.com/",
      "page would not load"
     ]
    ]
