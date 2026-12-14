@@ -1148,6 +1148,76 @@
     "https://major-mikes.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Memphis Veterinary Specialists & Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cordova",
+   "street": "555 Trinity Creek Cove",
+   "zip": "38018",
+   "phone": "(901) 624-9002",
+   "website": "https://www.memphisveterinaryspecialists.com/",
+   "service_area": "Greater Memphis area, including Germantown and Cordova",
+   "run_by": "private veterinary specialty and emergency hospital (part of the PetVet Care Centers network)",
+   "about": "Cordova hospital that runs an emergency service around the clock, every day of the year, for dogs and cats in the Greater Memphis area. Board-certified specialty services (surgery, dermatology, ophthalmology, internal medicine, radiology, radioiodine therapy) run during extended weekday hours. The site lists Scratchpay payment plans for owners who need to spread out a bill. This is a full-price hospital, recorded for its confirmed 24-hour emergency care.",
+   "services": [
+    "24/7 emergency care for dogs and cats",
+    "specialty referral services",
+    "Scratchpay payment plans"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (901) 624-9002 for an emergency; new patients welcome.",
+   "hours": "Emergency care 24 hours a day, 7 days a week; specialty appointments extended weekday hours",
+   "open_24h_confirmed": true,
+   "payment": "Scratchpay payment plans through the hospital: 12 and 24 month plans need a $15.00 down payment; bi-weekly plans for $35 to $1,000 at 0% APR with a 20% down payment; approval required.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.memphisveterinaryspecialists.com/",
+    "https://www.memphisveterinaryspecialists.com/site/emergency-care-cordova",
+    "https://www.memphisveterinaryspecialists.com/site/financing-options"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Memphis Animal Services Pet Resource Center and $5 Microchips",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Memphis",
+   "street": "2350 Appling City Cove",
+   "zip": "38133",
+   "phone": "(901) 636-1416",
+   "website": "https://memphisanimalservices.com/",
+   "service_area": "Memphis; Shelby County's only open-intake shelter",
+   "run_by": "City of Memphis animal services department",
+   "about": "Memphis Animal Services is the city's animal shelter and the only open-intake shelter in Shelby County. Besides taking in strays and handling animal control within the City of Memphis, it runs a pet resource center that offers support to owners who are in a tough spot or need help caring for their pet. Owners can get a microchip with registration for $5 during the shelter's public hours. No appointment is needed and the visit takes only a few minutes, giving a pet permanent identification in case it gets lost.",
+   "services": [
+    "microchip with registration",
+    "pet resource center support for owners"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip with registration",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during public hours; no appointment needed for microchips.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://memphisanimalservices.com/how-to-help/",
+    "https://memphisanimalservices.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
