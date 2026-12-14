@@ -6230,6 +6230,212 @@
     "https://hcfl.gov/departments/pet-resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pasco County Animal Services Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Land O' Lakes",
+   "street": "19640 Dogpatch Lane",
+   "zip": "34638",
+   "phone": "813-929-1212",
+   "website": "https://www.pascocountyfl.gov/services/animal_services/index.php",
+   "service_area": "Pasco County; residents of any county may use the clinic (Lutz is about 10 miles south)",
+   "run_by": "county animal services department",
+   "about": "The county shelter runs a walk-in and appointment vaccine and microchip clinic inside its Adoption Center (Building A) on Wednesdays and Thursdays. Owners from any county are welcome. Each appointment covers up to three pets and takes about ten minutes. Pasco residents who buy a rabies shot must also buy a county pet license. The shelter says it has no full-service wellness clinic and points owners to nonprofit clinics for exams. Its published fee schedule also lists owner-requested euthanasia and cremation.",
+   "services": [
+    "rabies vaccine",
+    "DAPPV and DHLPP vaccines for dogs",
+    "FVRCP and feline leukemia vaccines for cats",
+    "bordetella and leptospirosis vaccines",
+    "microchip implant with free registration",
+    "heartworm test",
+    "FIV/FeLV combo test",
+    "pyrantel dewormer",
+    "owner-requested euthanasia"
+   ],
+   "eligibility": "Open to residents of all counties. Pasco residents must buy a county animal license when getting a rabies vaccine. A 3-year rabies vaccine requires proof of previous vaccination. Limit of 3 pets per appointment.",
+   "prices": [
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DAPPV vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DHLPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine leptospirosis vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implant",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV combo test",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in fee",
+     "price": "$5 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "out-of-county fee",
+     "price": "$6 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia with cremation",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, body returned to owner",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the WaitWhile link on the county page; walk-ins are taken first come, first served as space allows.",
+   "hours": "Clinic Wednesday and Thursday 8am-noon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pascocountyfl.gov/services/animal_services/programs/affordable_veterinary_care.php",
+    "https://www.pascocountyfl.gov/services/animal_services/fee_schedule.php",
+    "https://www.pascocountyfl.gov/services/animal_services/index.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pasco County Animal Services SNIP Low-Income Spay/Neuter and TNVR",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Land O' Lakes",
+   "street": "19640 Dogpatch Lane",
+   "zip": "34638",
+   "phone": "813-929-1212",
+   "website": "https://www.pascocountyfl.gov/services/animal_services/programs/spay_neuter.php",
+   "service_area": "Pasco County, including Land O' Lakes, Lutz area and Wesley Chapel; surgeries are done at participating Pasco veterinary offices",
+   "run_by": "county animal services department",
+   "about": "The Spay and Neuter in Pasco (SNIP) program pays for most of the cost of sterilizing owned pets for low-income households, with surgeries done at participating private veterinary offices. A separate trap-neuter-vaccinate-return option for community cats has no income test. Vouchers expire after six months with no refunds. The program is paid for by pet license sales. A limited-time income-based canine vaccine voucher also exists for free rabies, DAPPv and microchips.",
+   "services": [
+    "income-based spay and neuter for dogs and cats",
+    "trap-neuter-vaccinate-return for feral and community cats with rabies and FVRCP vaccines",
+    "ear tipping of community cats",
+    "canine vaccine clinic voucher (free rabies, DAPPv, microchip, up to 3 pets)"
+   ],
+   "eligibility": "Pasco County residents, up to 3 pets per household per year, who receive Medicaid, SNAP or SSI or meet the published household income guidelines. Social Security, disability, unemployment or workers' compensation alone do not qualify. TNVR has no income requirement but cats must be from Pasco, healthy, at least 3 pounds and arrive in a feral cat trap, one per trap. A county license is also required for owned pets.",
+   "prices": [
+    {
+     "item": "SNIP surgery, cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP surgery, dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP surgery, additional cat",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIP surgery, additional dog",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNVR per cat, includes rabies and FVRCP vaccines and surgery",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online through the county Pet Licensing portal; once approved, schedule surgery at a participating Pasco veterinary office.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pascocountyfl.gov/services/animal_services/programs/spay_neuter.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pasco County Animal Services Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Land O' Lakes",
+   "street": "19640 Dogpatch Lane",
+   "zip": "34638",
+   "phone": "813-929-1212",
+   "website": "https://www.pascocountyfl.gov/services/animal_services/programs/pet_food_assistance.php",
+   "service_area": "Pasco County",
+   "run_by": "county animal services department",
+   "about": "The county animal shelter in Land O' Lakes runs a pet food bank meant for owners who have fallen on hard times and need temporary help keeping their animals. Food is handed out during regular business hours at the Adoption Center, and the shelter also holds monthly giveaways for families in need. The pantry is stocked by donations coming through Friends of Animal Services and the Cuddly donation platform. Each household can receive food up to six times a year, and the county reserves the right to decline an applicant.",
+   "services": [
+    "pet food bank",
+    "monthly pet food giveaways"
+   ],
+   "eligibility": "Owners facing financial hardship; food can be received up to six times per year.",
+   "prices": [],
+   "booking": "Visit the Adoption Center at the shelter during business hours or call the shelter.",
+   "hours": "Regular business hours at the Adoption Center",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pascocountyfl.gov/services/animal_services/programs/pet_food_assistance.php",
+    "https://www.pascocountyfl.gov/services/animal_services/resources.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
