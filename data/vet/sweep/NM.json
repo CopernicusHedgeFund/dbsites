@@ -208,79 +208,14 @@
    "website": "https://sanjuananimalleague.org/",
    "service_area": "San Juan County, NM and the Four Corners region",
    "run_by": "nonprofit animal welfare organization",
-   "about": "San Juan Animal League is a Farmington-area nonprofit working for companion animals in San Juan County. It runs appointment-only vaccine clinics with a posted price list, arranges affordable spay and neuter surgery through a partner veterinary clinic in Bloomfield, offers free trap-neuter-return for community cats in the county (donations fund it), and keeps an emergency fund that helps with part of the bill for traumatic or life-threatening injuries treated at partner veterinarians. Its page on the state-funded free spay/neuter program says that funding is discontinued indefinitely.",
+   "about": "San Juan Animal League is a nonprofit based in the Farmington area that serves San Juan County and the Four Corners region. Besides its appointment-only vaccine clinics and partner spay/neuter surgeries, it administers the James P. O'Hearn Memorial Fund. The fund gives small grants, paid mostly to the veterinary provider, to private individuals who take in stray, abandoned or feral animals and need help with medical care, spay or neuter costs, shelter items or kitten and puppy feeding supplies. A separate emergency fund covers part of the bill for traumatic injuries.",
    "services": [
-    "low-cost vaccine clinics by appointment",
-    "1-year and 3-year rabies vaccines",
-    "microchips",
-    "affordable spay and neuter through Angels Among Us veterinary clinic in Bloomfield",
-    "free trap-neuter-return for community cats in San Juan County",
-    "emergency financial assistance for traumatic injuries"
+    "O'Hearn Fund grants for care of stray or abandoned animals (vet costs, spay/neuter above rebate amounts, shelter items, bottle-feeding supplies)",
+    "grants toward spay or neuter costs above the league's rebate amounts for rescued animals"
    ],
-   "eligibility": "Emergency fund covers traumatic injury or life-threatening acute conditions (for example being shot or hit by a car) treated by a partner veterinarian; chronic issues, vaccinations, spay/neuter, ear conditions, parvovirus, dental care, rashes, cherry eye, heartworm treatment and torn ACL are not covered, and owners pay part of the bill. Angels Among Us surgery: dogs over 70 pounds are not accepted and forfeit the deposit; pets with fleas or ticks are turned away; proof of current vaccinations required. Wolves and wolf-hybrids and coyote-hybrids are not accepted.",
-   "prices": [
-    {
-     "item": "dog combo vaccine (distemper-adenovirus type 2-parainfluenza-parvovirus)",
-     "price": "$15.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Bordetella vaccine",
-     "price": "$15.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat combo vaccine (rhinotracheitis-calici-panleukopenia)",
-     "price": "$15.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "1 year rabies vaccine",
-     "price": "$11.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "3 year rabies vaccine (pets 2 years and older)",
-     "price": "$15.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip at vaccine clinic",
-     "price": "$20.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay up to 70 pounds (Angels Among Us, Bloomfield)",
-     "price": "$230.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter up to 70 pounds (Angels Among Us, Bloomfield)",
-     "price": "$200.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay (Angels Among Us, Bloomfield)",
-     "price": "$160.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter (Angels Among Us, Bloomfield)",
-     "price": "$105.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "vaccines at surgery (FVRCP, DA2PPv, 1 year rabies)",
-     "price": "$25.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip at surgery",
-     "price": "$25.00",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Vaccine clinics are by appointment only: sign up and pay online for each pet; no refund without 48 hours notice. Spay/neuter: book through the Angels Among Us page; slots are limited and scheduling runs about 1 to 2 months out; surgery drop-off 11am-1pm at 664 E. Broadway, Bloomfield. Emergency fund: submit the emergency assistance application and email sanjuananimalleague@gmail.com. TNR: email the same address.",
+   "eligibility": "O'Hearn Fund: private individuals who adopt or foster stray, abandoned or feral animals; rescue groups, shelter-adopted pets and pets from stores, breeders or private individuals are generally not eligible. Grant is limited to documented cost or $300, whichever is lower, paid to the provider or to the rescuer against receipts; usually awarded once per person; keepers must have the animal spayed or neutered. Food (unless vet-prescribed), basic supplies, vaccinations above clinic cost, non-essential vet care and grooming are not covered.",
+   "prices": [],
+   "booking": "Complete the O'Hearn Fund application on the SJAL site with receipts, bills or estimates.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
@@ -292,7 +227,8 @@
     "https://sanjuananimalleague.org/spay-and-neuter/angels-among-us-clinic/",
     "https://sanjuananimalleague.org/emergency-financial-assistance/",
     "https://sanjuananimalleague.org/tnr/",
-    "https://sanjuananimalleague.org/spay-and-neuter/low-income-spay-neuter-application/"
+    "https://sanjuananimalleague.org/spay-and-neuter/low-income-spay-neuter-application/",
+    "https://sanjuananimalleague.org/ohearn-fund/"
    ],
    "checked": "December 2026"
   },
@@ -520,6 +456,36 @@
    "species": "",
    "src": [
     "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Valencia County Animal Services Low-Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Los Lunas",
+   "street": "1209 Highway 314",
+   "zip": "87031",
+   "phone": "505-866-2479",
+   "website": "https://www.valencianm.gov/departments/animal-services/",
+   "service_area": "Valencia County, NM (includes Belen, Los Lunas, Bosque Farms)",
+   "run_by": "county animal services department",
+   "about": "The Valencia County Animal Control Division runs the county animal shelter in Los Lunas, which serves the whole county including Belen and Bosque Farms. The county's Animal Services web page lists a low-cost spay/neuter service among its programs. The page publishes no prices, income rules or clinic schedule, and simply tells residents to contact the shelter by phone for details. The shelter is open Tuesday through Saturday during business hours and also handles pet licensing and adoptions.",
+   "services": [
+    "low-cost spay and neuter (details by phone)",
+    "county animal shelter with pet adoptions and pet licensing"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the shelter at 505-866-2479 for information.",
+   "hours": "Tuesday through Saturday, 9 am to 5 pm (shelter closed Tuesdays 1 pm to 2 pm for a staff meeting)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.valencianm.gov/?p=105"
    ],
    "checked": "December 2026"
   }
