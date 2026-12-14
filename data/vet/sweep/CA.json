@@ -8417,6 +8417,386 @@
     "https://heart4pets.org/microchip-information-prices/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pasadena Humane Low-Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Pasadena",
+   "street": "361 S. Raymond Ave.",
+   "zip": "91105",
+   "phone": "626-792-7151",
+   "website": "https://pasadenahumane.org/services/health-wellness/spay-neuter-my-pet/",
+   "service_area": "Pasadena Humane service cities: Altadena, Arcadia, Bradbury, Duarte, Glendale, La Cañada-Flintridge, La Crescenta-Montrose, Monrovia, Pasadena, San Marino, Sierra Madre and South Pasadena",
+   "run_by": "nonprofit humane society",
+   "about": "Pasadena Humane runs a low-cost public spay and neuter clinic for dogs and cats owned by residents of the twelve communities it serves, which include Glendale. Surgery is booked online by appointment, with new dates opening the third week of each month for the following month, and payment is taken at booking. The posted price already includes a microchip, age-appropriate vaccines, flea treatment for cats and nail trims, and the clinic says it adds no extra fee for obesity, pregnancy, heat, pyometra, reducible hernia or cryptorchid pets.",
+   "services": [
+    "dog and cat spay and neuter",
+    "microchip included with surgery",
+    "vaccines (FVRCP, DA2PP, rabies, bordetella) included with surgery",
+    "flea treatment for cats and nail trim included"
+   ],
+   "eligibility": "Dogs and cats living in a Pasadena Humane animal care and control service area; proof of residence required to book. Dogs over four months need a current rabies vaccine and a pet license (license fee extra, varies by city).",
+   "prices": [
+    {
+     "item": "cat spay or neuter (2 lbs and over)",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small dog spay or neuter (2-30 lbs)",
+     "price": "$305",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medium dog spay or neuter (31-50 lbs)",
+     "price": "$365",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog spay or neuter (51 lbs and over)",
+     "price": "$425",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic scheduler; appointments open the third week of the month for the following month, there is no wait list, and no-shows are non-refundable. Drop-off 7:15-8:00 a.m., pickup 3-3:30 p.m.",
+   "hours": "Surgery drop-off 7:15-8:00 a.m., pickup 3-3:30 p.m. by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Payment due in full at online booking.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pasadenahumane.org/services/health-wellness/spay-neuter-my-pet/",
+    "https://pasadenahumane.org/?p=1536334"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pasadena Humane Pet Food Pantry (Helping Paws)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pasadena",
+   "street": "361 S. Raymond Ave.",
+   "zip": "91105",
+   "phone": "626-792-7151",
+   "website": "https://pasadenahumane.org/services/owner-assistance/pet-food-pantry/",
+   "service_area": "Pasadena Humane service cities: Altadena, Arcadia, Bradbury, Duarte, Glendale, La Cañada-Flintridge, La Crescenta-Montrose, Monrovia, Pasadena, San Marino, Sierra Madre and South Pasadena",
+   "run_by": "nonprofit humane society",
+   "about": "Pasadena Humane gives free pet food and supplies to dog and cat owners who live in the cities it serves, Glendale among them. Owners first complete the General Helping Paws application, and the same application is how people ask about low-cost vaccines, spay and neuter help and other owner assistance. Current Helping Paws clients may visit the pantry during opening hours, with or without an appointment. Questions go to the Helping Paws line at extension 979.",
+   "services": [
+    "free dog and cat food and supplies",
+    "Helping Paws owner assistance application",
+    "referral to low-cost vaccines and spay/neuter"
+   ],
+   "eligibility": "Dog and cat owners living in a Pasadena Humane service city; must complete the General Helping Paws application.",
+   "prices": [],
+   "booking": "Complete the General Helping Paws application online; call 626-792-7151 ext. 979 or email the Helping Paws team with questions.",
+   "hours": "Pantry open to current Helping Paws clients 7 days a week, 10 a.m.-3 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pasadenahumane.org/services/owner-assistance/pet-food-pantry/",
+    "https://pasadenahumane.org/services/owner-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pasadena Humane Community Cat TNRM Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Pasadena",
+   "street": "361 S. Raymond Ave.",
+   "zip": "91105",
+   "phone": "626-792-7151",
+   "website": "https://pasadenahumane.org/services/health-wellness/community-cats-tnr/",
+   "service_area": "Pasadena Humane service cities: Altadena, Arcadia, Bradbury, Duarte, Glendale, La Cañada-Flintridge, La Crescenta-Montrose, Monrovia, Pasadena, San Marino, Sierra Madre and South Pasadena",
+   "run_by": "nonprofit humane society",
+   "about": "Pasadena Humane sets aside a limited number of monthly trap-neuter-return-monitor appointments for free-roaming community cats living in the cities it serves, including Glendale. Each visit covers the spay or neuter surgery, an ear tip, FVRCP and rabies vaccines and a topical flea treatment. The caretaker traps the cat, brings it in a humane trap and returns it outdoors afterward. A small supply of traps can be borrowed against a refundable deposit, picked up at the Shelter Shop.",
+   "services": [
+    "spay or neuter for community cats with ear tip",
+    "FVRCP and rabies vaccines",
+    "topical flea treatment",
+    "humane trap loans with refundable deposit"
+   ],
+   "eligibility": "Free-roaming, unowned community cats living in a Pasadena Humane service city; proof of residence required; cats must arrive in a humane trap; appointments are limited each month.",
+   "prices": [],
+   "booking": "Request an appointment with the TNRM request form on the Pasadena Humane site; traps picked up at the Shelter Shop, no appointment needed.",
+   "hours": "Trap pickup at the Shelter Shop Mon-Sat 10am-5:30pm, Sun 11am-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://pasadenahumane.org/services/health-wellness/community-cats-tnr/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Santa Barbara Humane Mobile Veterinary Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Santa Barbara",
+   "street": "5399 Overpass Rd",
+   "zip": "93111",
+   "phone": "805-964-4777",
+   "website": "https://sbhumane.org/mobile/",
+   "service_area": "Underserved communities across Santa Barbara County, including weekly walk-in vaccine clinics at posted locations",
+   "run_by": "501(c)(3) nonprofit humane society",
+   "about": "Santa Barbara Humane operates a mobile veterinary unit that carries spay and neuter surgery, vaccines and wellness care to underserved communities around Santa Barbara County. It holds weekly walk-in vaccine clinics with no appointment needed, and surgeries are booked ahead with fixed drop-off and pick-up times. Surgery is limited to dogs up to 60 lbs because of space in the unit. The nonprofit says financial assistance is available to people who need it, and its two brick-and-mortar clinics also hold walk-in vaccine hours.",
+   "services": [
+    "dog and cat spay and neuter on the mobile unit",
+    "walk-in vaccines",
+    "wellness exams",
+    "microchips",
+    "deworming and flea/tick treatment",
+    "nail trims"
+   ],
+   "eligibility": "Aimed at underserved communities in Santa Barbara County; financial assistance available on request. Dogs over 60 lbs must use the Santa Barbara or Santa Maria clinic for surgery.",
+   "prices": [
+    {
+     "item": "dog spay or neuter, 2-30 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 31-60 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper-parvo vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat PureVax rabies vaccine, 1 year",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat PureVax rabies vaccine, 3 year",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and vaccine appointments online on the mobile clinic page; walk-in vaccine clinics need no appointment. Surgical drop-off 8:00 a.m., dogs picked up 1:30 p.m., cats 2:00 p.m.",
+   "hours": "Walk-in vaccine clinics at the Santa Barbara and Santa Maria clinics Thursdays 9:00-11:45 a.m. and Sundays 1:00-3:00 p.m.; mobile locations vary",
+   "open_24h_confirmed": false,
+   "payment": "Financial assistance available; ask the clinic.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sbhumane.org/mobile/",
+    "https://sbhumane.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Santa Barbara Humane Community Cat Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Santa Barbara",
+   "street": "5399 Overpass Rd",
+   "zip": "93111",
+   "phone": "805-879-9705",
+   "website": "https://sbhumane.org/community-cats/",
+   "service_area": "Santa Barbara County; trapped community cats accepted at the Santa Barbara or Santa Maria clinic",
+   "run_by": "501(c)(3) nonprofit humane society",
+   "about": "Santa Barbara Humane offers a free trap-neuter-return program for stray and unowned community cats. A caretaker borrows a humane trap from either campus against a refundable $85 deposit, with no daily rental charge, calls to arrange an appointment, and sets the trap the night before or the morning of surgery. The cat is dropped off at the Santa Barbara or Santa Maria clinic in the morning, picked up that afternoon, and released at its home the same day.",
+   "services": [
+    "free spay or neuter for unowned community cats",
+    "humane trap loan",
+    "same-day return release"
+   ],
+   "eligibility": "Unowned community cats only, one cat per trap, arriving in a covered humane trap with a bottom liner.",
+   "prices": [
+    {
+     "item": "humane trap deposit (refundable)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pick up a trap at either campus, then call 805-879-9705 to discuss appointment options.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://sbhumane.org/community-cats/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "C.A.R.E.4Paws Pet Wellness Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Santa Barbara",
+   "street": "",
+   "zip": "93160",
+   "phone": "805-968-2273",
+   "website": "https://care4paws.org/wellness/",
+   "service_area": "Santa Barbara and San Luis Obispo counties; walk-in clinics at rotating locations such as Lompoc, Santa Maria and San Luis Obispo",
+   "run_by": "nonprofit",
+   "about": "C.A.R.E.4Paws holds regular walk-in pet wellness clinics from 10 a.m. to 1 p.m. in Santa Barbara and San Luis Obispo counties. The prices are set low and the group says it gives no further discounts. A 1-year vaccine is given unless the owner brings proof of earlier vaccination, which is needed for 3-year rabies, DAPP or FVRCP shots. Flea and deworming treatment can be bought without bringing the pet if the exact weight is given. Credit cards carry a service fee, and CareCredit and pet insurance are not taken.",
+   "services": [
+    "low-cost dog and cat vaccines",
+    "microchips",
+    "flea treatment and dewormer",
+    "nail trims"
+   ],
+   "eligibility": "Walk-in clinics; no income test stated. Free microchips for Lompoc and San Luis Obispo County residents and at special events.",
+   "prices": [
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP/DHPP vaccine, dog",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine, dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine, per dose",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine, per dose",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming, by weight",
+     "price": "$10 to $30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$20 to $25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during the clinic hours listed on the C.A.R.E.4Paws clinic calendar.",
+   "hours": "10am-1pm on clinic days; see calendar",
+   "open_24h_confirmed": false,
+   "payment": "Credit cards carry a service fee; CareCredit and pet insurance not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://care4paws.org/wellness/",
+    "https://care4paws.org/clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "C.A.R.E.4Paws Pet Food and Supplies Resource Centers",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Santa Barbara",
+   "street": "",
+   "zip": "93160",
+   "phone": "805-968-2273",
+   "website": "https://care4paws.org/pet-food-supplies/",
+   "service_area": "Santa Barbara County (including Santa Barbara, Goleta and Isla Vista) and San Luis Obispo County",
+   "run_by": "nonprofit",
+   "about": "C.A.R.E.4Paws hands out emergency pet food and supplies for families in need so they do not have to give pets up to a shelter. Food is available at several Pet Resource Centers run with partners such as the Santa Barbara Rescue Mission and Santa Barbara County Animal Services, plus weekly outdoor distributions. For Santa Barbara, Goleta and Isla Vista the page lists the Rescue Mission, cat food at the Animal Shelter Assistance Program, and Showers of Blessing mobile services on weekdays.",
+   "services": [
+    "emergency dog and cat food",
+    "pet supplies",
+    "resource-center pickup and inquiries about wellness services",
+    "mobile pet meal delivery as resources allow"
+   ],
+   "eligibility": "Families in need; no formal income test stated.",
+   "prices": [],
+   "booking": "Visit an access point listed on the site; Santa Barbara Rescue Mission, 535 E. Yanonali Street, Monday-Sunday 8am-8pm, 805-966-1316; cat food at the Animal Shelter Assistance Program, 5473 Overpass Road, Monday-Sunday 10am-5pm, 805-683-3368; Thursday distribution at Alameda Park in Santa Barbara.",
+   "hours": "Varies by access point",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://care4paws.org/pet-food-supplies/",
+    "https://care4paws.org/petassistance/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11266,6 +11646,112 @@
      "Joybound Animal Foundation",
      "https://joybound.org/services/get-help/",
      "page would not load"
+    ]
+   ]
+  },
+  "Glendale": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pasadena Humane Low-Cost Clinic",
+     "https://pasadenahumane.org/services/affordable-vaccine-clinic",
+     "updated"
+    ],
+    [
+     "Pasadena Humane Low-Cost Spay and Neuter Clinic",
+     "https://pasadenahumane.org/services/health-wellness/spay-neuter-my-pet/",
+     "recorded"
+    ],
+    [
+     "Pasadena Humane Pet Food Pantry (Helping Paws)",
+     "https://pasadenahumane.org/services/owner-assistance/pet-food-pantry/",
+     "recorded"
+    ],
+    [
+     "Pasadena Humane Community Cat TNRM Program",
+     "https://pasadenahumane.org/services/health-wellness/community-cats-tnr/",
+     "recorded"
+    ],
+    [
+     "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "Los Angeles County Pets Are Family Voucher Program",
+     "https://voucher.animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "Burbank Animal Shelter Spay and Neuter Rebate Program",
+     "https://burbankca.gov/web/parks-recreation/resources-for-pet-owners",
+     "already have"
+    ],
+    [
+     "VCA Arden Animal Hospital",
+     "https://www.VCAHospitals.com/gateway-glendale/hospital",
+     "not low-cost"
+    ],
+    [
+     "City of Glendale Animal Services",
+     "https://www.glendaleca.gov/home/showpublisheddocument/80598/638980425733441443",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless Shepherd's Pantry",
+     "https://petsofthehomeless.org/get-help/find-locations/shepherds-pantry-2/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Goleta": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Santa Barbara Humane",
+     "https://sbhumane.org/",
+     "already have"
+    ],
+    [
+     "Santa Barbara Humane Mobile Veterinary Clinic",
+     "https://sbhumane.org/mobile/",
+     "recorded"
+    ],
+    [
+     "Santa Barbara Humane Community Cat Spay/Neuter Program",
+     "https://sbhumane.org/community-cats/",
+     "recorded"
+    ],
+    [
+     "C.A.R.E.4Paws",
+     "https://care4paws.org/",
+     "already have"
+    ],
+    [
+     "C.A.R.E.4Paws Pet Wellness Clinics",
+     "https://care4paws.org/wellness/",
+     "recorded"
+    ],
+    [
+     "C.A.R.E.4Paws Pet Food and Supplies Resource Centers",
+     "https://care4paws.org/pet-food-supplies/",
+     "recorded"
+    ],
+    [
+     "C.A.R.E.4Paws Spay and Neuter Services",
+     "https://care4paws.org/spayneuter/",
+     "already have"
+    ],
+    [
+     "Santa Barbara County Animal Services",
+     "https://www.countyofsb.org/2217/Animal-Services",
+     "no prices or services published"
     ]
    ]
   }
