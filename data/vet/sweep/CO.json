@@ -1991,6 +1991,40 @@
     "https://boulderhumane.org/?p=1121"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Veterinary Specialists of the Rockies",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Castle Rock",
+   "street": "774 Maleta Lane",
+   "zip": "80108",
+   "phone": "303.660.1027",
+   "website": "https://vetsoftherockies.com/",
+   "service_area": "Castle Rock and Douglas County, near I-25",
+   "run_by": "privately owned animal hospital",
+   "about": "Veterinary Specialists of the Rockies is a privately owned small-animal emergency and specialty hospital in Castle Rock, a few blocks off I-25. Its own site says the emergency service is open 24 hours a day, 7 days a week, 365 days a year, for dogs and cats whose regular veterinarian is closed. Emergency care includes digital radiography, ultrasound, laboratory testing, anesthesia, oxygen and blood product administration, pain control, hospitalization and an intensive care unit, with specialists in surgery, critical care, internal medicine, dentistry, cardiology and diagnostic imaging available to consult. After the crisis the hospital works with the family veterinarian on follow-up care. No fee schedule or payment plan is published on the pages read.",
+   "services": [
+    "24-hour emergency care for dogs and cats",
+    "critical care and intensive care unit",
+    "digital radiography and ultrasound",
+    "surgery and internal medicine specialists",
+    "overnight hospitalization and supportive care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: call 303.660.1027 or come in; specialty appointments can be booked through the hospital's website.",
+   "hours": "Open 24 hours a day, 7 days a week, 365 days a year (emergency service)",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetsoftherockies.com/emergency-vet-services/",
+    "https://vetsoftherockies.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2259,6 +2293,87 @@
      "Humane Colorado Spay/Neuter Clinic",
      "https://humanecolorado.org/services/spay-neuter-clinic/",
      "already have"
+    ]
+   ]
+  },
+  "Castle Rock": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Veterinary Specialists of the Rockies",
+     "https://vetsoftherockies.com/",
+     "recorded"
+    ],
+    [
+     "Humane Colorado Buddy Center vaccine clinic",
+     "https://humanecolorado.org/location/buddy-center/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Community Vaccine Clinics",
+     "https://humanecolorado.org/services/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "VCA Douglas County Animal Hospital",
+     "https://vcahospitals.com/douglas-county/hospital",
+     "not low-cost"
+    ],
+    [
+     "Douglas County Sheriff's Office animal licensing and vaccination",
+     "https://dcsheriff.net/",
+     "no prices or services published"
+    ],
+    [
+     "Douglas County Canine Rescue",
+     "https://www.coloradogives.org/DouglasCountyCanineRescue",
+     "not low-cost"
+    ],
+    [
+     "Douglas County Health Department",
+     "https://www.douglas.co.us/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Greeley": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "NOCO Humane Weld Campus Low-Cost Vaccine Clinic",
+     "https://www.nocohumane.org/low-cost-vaccine-clinics/",
+     "already have"
+    ],
+    [
+     "NOCO Humane Greeley Adoption Campus",
+     "https://www.nocohumane.org/greeley-adoption-campus/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Weld County",
+     "https://www.nocohumane.org/?p=47159",
+     "closed"
+    ],
+    [
+     "PETS Emergency Hospital Evans",
+     "https://www.thrivepetcare.com/locations/colorado/evans/pets-emergency-hospital",
+     "page would not load"
+    ],
+    [
+     "Weld Food Bank",
+     "https://www.weldfoodbank.org/",
+     "page would not load"
+    ],
+    [
+     "Weld County Human Services community resources",
+     "https://www.weld.gov/Government/Departments/Human-Services/Community-Resources",
+     "no prices or services published"
     ]
    ]
   }
