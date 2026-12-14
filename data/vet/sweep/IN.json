@@ -2562,6 +2562,88 @@
     "https://www.thhs.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Emergency Veterinary Care Centers (EVCC) Mishawaka",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Mishawaka",
+   "street": "5714 N. Main St.",
+   "zip": "46545",
+   "phone": "(574) 544-6200",
+   "website": "https://evcc.com/mishawaka/",
+   "service_area": "Mishawaka, South Bend, Elkhart, Goshen, Granger, Bristol and nearby southwest Michigan including Niles and Edwardsburg",
+   "run_by": "private emergency hospital group",
+   "about": "EVCC Mishawaka is an emergency animal hospital on North Main Street that has treated pets from the Greater South Bend area since opening in 2021. It is AAHA accredited and staffed around the clock with a veterinarian on duty at all hours, nights, weekends and holidays included. It handles trauma, poisoning, seizures, breathing trouble, urinary problems and similar urgent cases. The website offers an online current wait time and a reserve-your-spot feature, and asks owners to call before coming in unless the emergency is life-threatening. A financing information page is linked from the site.",
+   "services": [
+    "24/7 emergency care",
+    "emergency surgery",
+    "diagnostics, testing and X-rays",
+    "overnight hospitalization with round-the-clock monitoring",
+    "laser therapy",
+    "humane euthanasia"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for life-threatening emergencies; otherwise call (574) 544-6200 first or reserve a place in line online.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "A financing information page is linked from the hospital website.",
+   "species": "dogs and cats",
+   "src": [
+    "https://evcc.com/mishawaka/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Pet Refuge ABC Clinic (Animal Birth Control Clinic)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "South Bend",
+   "street": "4525 South Burnett Drive",
+   "zip": "46614",
+   "phone": "574-291-7729",
+   "website": "http://petrefugeabcclinic.com/",
+   "service_area": "South Bend, Mishawaka and the Michiana area; open to the general public with no income restrictions",
+   "about": "The Pet Refuge ABC Clinic is a nonprofit, high-volume low-cost spay and neuter clinic run by the Pet Refuge shelter, serving pet owners, people caring for free-roaming cats, shelters and rescues with no income limits. Every surgery is done by a licensed veterinarian under general anesthesia, pain medication is included, pets go home the same day, and a post-surgery recheck is free. It also runs wellness appointments for dogs and cats covering vaccines, tests, deworming and microchipping. Surgeries are Monday through Thursday by appointment, and stray or feral cats in live traps can come in without an appointment on Mondays and Wednesdays.",
+   "services": [
+    "low-cost dog and cat spay and neuter",
+    "feral, barn and stray cat spay/neuter with ear tip and rabies vaccine",
+    "wellness appointments with rabies, distemper, bordetella and leukemia vaccines",
+    "heartworm, FIV and feline leukemia testing, deworming",
+    "microchipping"
+   ],
+   "eligibility": "Pets must be at least 12 weeks old for surgery; up to 2 stray, feral or barn cats per household can come without an appointment Mondays and Wednesdays in a live trap.",
+   "prices": [
+    {
+     "item": "spay or neuter of a feral, barn or stray cat (includes ear tip and rabies vaccine)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge for a dog in heat",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online (spay/neuter schedule for each month opens on a set day in the month before) or email prabcclinic@gmail.com or call 574-291-7729.",
+   "hours": "Monday-Thursday 7:00am-5:00pm by appointment; closed Friday, Saturday, Sunday and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://petrefugeabcclinic.com/",
+    "http://petrefugeabcclinic.com/frequently-asked-questions/",
+    "http://petrefugeabcclinic.com/hours-of-operation-and-directions/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3231,6 +3313,92 @@
      "Pet Friendly Services of Indiana SNAP",
      "",
      "already have"
+    ]
+   ]
+  },
+  "Mishawaka": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Pet Refuge ABC Clinic",
+     "http://petrefugeabcclinic.com/",
+     "recorded"
+    ],
+    [
+     "EVCC Mishawaka",
+     "https://evcc.com/mishawaka/",
+     "recorded"
+    ],
+    [
+     "Preventative Pet Health of Michiana",
+     "https://www.preventativepethealth.com/",
+     "no prices or services published"
+    ],
+    [
+     "PetVet at Tractor Supply Mishawaka",
+     "https://locations.petvet.vippetcare.com/in/mishawaka/330-ireland-rd./549/",
+     "page would not load"
+    ],
+    [
+     "Pet Friendly Services of Indiana SNAP",
+     "",
+     "already have"
+    ],
+    [
+     "Public Vet Mobile Spay/Neuter Clinic",
+     "",
+     "already have"
+    ],
+    [
+     "The Meow Mission",
+     "",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Muncie": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "ARF Muncie Cat Spay/Neuter Packages",
+     "https://www.munciearf.com/about-2",
+     "already have"
+    ],
+    [
+     "Muncie Animal Care and Services",
+     "https://www.muncie.in.gov/topic/index.php?topicid=20&structureid=15",
+     "not low-cost"
+    ],
+    [
+     "Action for Animals Muncie",
+     "https://afamuncie.org/spay-neuter",
+     "page would not load"
+    ],
+    [
+     "Pet Friendly Services of Indiana SNAP",
+     "",
+     "already have"
+    ],
+    [
+     "Mitzy's Morsels Pet Food Pantry (Ambassadors for God's Creatures)",
+     "",
+     "already have"
+    ],
+    [
+     "Pat's Pet Clinic New Castle",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "VIP Petcare Muncie",
+     "https://locations.petvet.vippetcare.com/in/muncie/3601-east-mcgalliard/6200/",
+     "page would not load"
     ]
    ]
   }
