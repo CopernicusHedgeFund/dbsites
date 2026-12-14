@@ -876,6 +876,74 @@
     "https://www.easthaven-ct.gov/256"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Veterinary Care Everywhere",
+   "kinds": [
+    "low_cost_vet",
+    "free_vet",
+    "mobile_clinic",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "",
+   "service_area": "Connecticut; scheduled Friday wellness clinics at senior centers and animal control offices, including New Britain and New Fairfield",
+   "phone": "(800) 533-1898",
+   "website": "https://www.vetcareeverywhere.org/",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Veterinary Care Everywhere is a Connecticut charity that brings veterinary care to people who struggle to reach a clinic. It describes its work as free or low cost at-home care for disabled people, veterans and seniors. A converted van, equipped for minor surgery including spay and neuter, parks outside the home or at a host site. Wellness clinics run several times a month at community venues. Registration is required for every visit, and there is a separate signup for seniors, veterans and disabled owners and for the general public.",
+   "services": [
+    "wellness clinics held at senior centers and animal control sites",
+    "at-home veterinary care",
+    "minor surgeries including spay and neuter on the mobile unit",
+    "free feline and canine distemper combo vaccines without attending a clinic, through a Petco Love partnership"
+   ],
+   "eligibility": "Discounted care is aimed at seniors, veterans and people with disabilities; the general public may also register under a separate category. Registration is required.",
+   "prices": [],
+   "booking": "Register online for a specific clinic date and location, choosing the Senior/Veteran/Disabled or General Public category. Call (800) 533-1898 or email to ask about the free vaccine-only option.",
+   "hours": "Wellness clinics listed 10:00 AM to 1:00 PM on Fridays, e.g. New Britain Senior Center Jan 8, 2027 and New Fairfield Senior Center Feb 5, 2027",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.vetcareeverywhere.org/",
+    "https://www.vetcareeverywhere.org/who-we-are",
+    "https://www.vetcareeverywhere.org/upcoming-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "UrgentVet New Britain",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "New Britain",
+   "street": "462 Hartford Road",
+   "zip": "06053",
+   "phone": "860-256-8800",
+   "website": "https://urgentvet.com/",
+   "service_area": "New Britain and surrounding Hartford County towns",
+   "run_by": "private urgent care veterinary clinic",
+   "about": "UrgentVet New Britain is a walk-in veterinary urgent care clinic that opens evenings, weekends and holidays, 365 days a year. It treats dogs and cats for non-life-threatening illness and injury and positions itself as a cheaper alternative to an emergency hospital; its site says care costs up to 40 percent less than the emergency vet. It is not a 24-hour emergency hospital. Owners can save a spot online or walk in, and are taken to a private exam room.",
+   "services": [
+    "same-day urgent care for illness and injury in dogs and cats",
+    "after-hours and holiday walk-in visits",
+    "online check-in"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Save a spot online or walk in; phone 860-256-8800.",
+   "hours": "3PM-11PM Mon-Fri; 10AM-8PM Sat-Sun; 12PM-8PM holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://urgentvet.com/?p=8839",
+    "https://urgentvet.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1304,6 +1372,107 @@
      "Madison town animal control",
      "https://www.madisonct.gov",
      "page would not load"
+    ]
+   ]
+  },
+  "Plainville": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VCA Old Canal Animal Hospital",
+     "https://vcahospitals.com/old-canal",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Plainville",
+     "https://www.banfield.com/veterinarians/ct/plainville/pne",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet New Britain",
+     "https://urgentvet.com/",
+     "recorded"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "recorded"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Town of Berlin low cost spay/neuter referral page",
+     "https://www.berlinct.gov/topic/index.php?topicid=12",
+     "already have"
+    ],
+    [
+     "Town of Plainville",
+     "https://www.plainville-ct.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Bristol rabies clinic notice",
+     "https://bristolct.myrec.com/documents/rabies_clinic_2025.pdf",
+     "page would not load"
+    ]
+   ]
+  },
+  "Ridgefield": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Ridgefield Cat Project",
+     "https://www.ridgefieldcatproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "Ridgefield Operation for Animal Rescue (ROAR)",
+     "https://www.roarct.org/",
+     "page would not load"
+    ],
+    [
+     "Danbury Animal Welfare Society",
+     "https://www.dawspets.org/",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare Vaccination Clinic",
+     "https://www.vippetcare.com/",
+     "page would not load"
+    ],
+    [
+     "Ridgefield Animal Control",
+     "https://ridgefieldct.gov/departments/police_department/animal_control.php",
+     "no prices or services published"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "recorded"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag",
+     "already have"
     ]
    ]
   }
