@@ -3894,6 +3894,190 @@
     "https://www.nationalspayalliancesavannah.com/payment-options.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Paws Humane Society Veterinary Clinic (Spay/Neuter and Wellness)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Columbus",
+   "street": "4900 Milgen Rd",
+   "zip": "31907",
+   "phone": "706-987-8380",
+   "website": "https://pawshumane.org/",
+   "service_area": "Chattahoochee Valley; spay/neuter open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "The veterinary clinic at Paws Humane Society in Columbus has done spay and neuter surgery since 2009 and says it has passed 93,000 procedures. It is open to the public and describes its prices as reduced. A separate wellness clinic gives exams, vaccines, parasite prevention and heartworm, FeLV and FIV testing. Appointments are required for wellness services, and spay/neuter owners need proof of a current rabies vaccine.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat snip and tip",
+    "rabies and core vaccines",
+    "microchip with registration",
+    "wellness exams",
+    "heartworm and FeLV/FIV testing",
+    "deworming",
+    "flea, tick and heartworm preventives"
+   ],
+   "eligibility": "Spay/neuter is open to the public. Proof of current rabies vaccination is required to schedule surgery. Wellness medication purchases need the pet to have been seen in the last year; heartworm preventive needs a negative test.",
+   "prices": [
+    {
+     "item": "male dog neuter under 50 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter over 50 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay under 50 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay over 50 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat snip and tip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "physical exam, wellness",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with exam",
+     "price": "$53",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine during surgery",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP, leptospirosis, bordetella or FVRCP vaccine",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$24",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 706-987-8380 or email the clinic to schedule; allow 48 hours for a reply. Surgery drop-off is 7:30 to 8:30 AM. Walk-ins only on a very limited basis.",
+   "hours": "Mon-Thu 7:30am-6:00pm, Fri 7:30am-4:00pm, closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pawshumane.org/spay-neuter",
+    "https://pawshumane.org/wellness-clinic/",
+    "https://pawshumane.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Paws Humane Society Spay It Forward",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Columbus",
+   "street": "4900 Milgen Rd",
+   "zip": "31907",
+   "phone": "706-987-8380",
+   "website": "https://pawshumane.org/spay-it-forward/",
+   "service_area": "Muscogee, Harris, Russell and Chattahoochee counties",
+   "run_by": "nonprofit humane society",
+   "about": "Spay It Forward is an income-based assistance program run by Paws Humane Society in Columbus for owners who cannot afford veterinary care. Approved owners receive discounted spay and neuter surgery, an annual wellness exam, core vaccines, microchip identification, discounted heartworm and flea and tick medication, and limited illness exams. Owners apply online, the team reviews the application and contacts them about eligibility, and approved owners then book care at the Paws clinic. A small copay may be requested, set case by case. Residents of four Chattahoochee Valley counties may apply.",
+   "services": [
+    "discounted spay and neuter",
+    "annual wellness exam",
+    "core vaccines",
+    "microchip",
+    "discounted heartworm and flea/tick preventive",
+    "limited illness exams and treatment"
+   ],
+   "eligibility": "Must live in Muscogee, Harris, Russell or Chattahoochee County, have financial constraints that block access to veterinary care, and commit to ongoing care. Pets must be spayed or neutered to receive wellness services.",
+   "prices": [],
+   "booking": "Apply online, wait for approval, then schedule at the Paws clinic. A small copay may be requested, set individually.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pawshumane.org/spay-it-forward/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Paws Humane Society Community Cat Program",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Columbus",
+   "street": "4900 Milgen Rd",
+   "zip": "31907",
+   "phone": "678-689-4323",
+   "website": "https://pawshumane.org/community-cat-program/",
+   "service_area": "Muscogee County",
+   "run_by": "nonprofit humane society",
+   "about": "The Community Cat Program at Paws Humane Society in Columbus offers free trap-neuter-vaccinate-return for outdoor, stray and feral cats that live in Muscogee County. Each voucher covers the surgery, the required left ear tip, rabies and FVRCP vaccines and one month of flea and tick treatment. Cats must arrive in a humane live trap, and the voucher must be picked up before drop-off. The Adoptions Desk also lends humane traps to county residents for two weeks at no charge, with a payment method held on file in case a trap is lost or damaged. Surgery drop-off is walk-in on weekday mornings.",
+   "services": [
+    "free spay/neuter for community cats",
+    "rabies and FVRCP vaccines",
+    "ear tipping",
+    "free humane trap loans"
+   ],
+   "eligibility": "Cats must live in Muscogee County and arrive in a humane live trap, one cat per trap. A voucher is required before drop-off; limit 2 cats per caregiver daily. Trap loans: two traps per residence, valid payment method required.",
+   "prices": [
+    {
+     "item": "community cat voucher (surgery, vaccines, ear tip)",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Get a voucher and trap at the Adoptions Desk, then drop off Mon-Thu 7:30-10:00 AM walk-in; pickup 5pm same day.",
+   "hours": "Voucher pickup Mon-Thu 10am-7pm, Fri-Sat 10am-5pm, Sun 1pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://pawshumane.org/community-cat-program/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
