@@ -232,22 +232,24 @@
    "zip": "",
    "phone": "973-773-0459",
    "website": "https://pc-spca.org/pet-pantry",
-   "service_area": "Passaic County residents, including Clifton and Wayne",
-   "run_by": "volunteer nonprofit SPCA",
+   "service_area": "Passaic County residents",
+   "run_by": "nonprofit all-volunteer SPCA",
    "about": "The Passaic County SPCA runs a pet pantry from its headquarters in Hawthorne, open one afternoon a month for county residents in financial need. Clients fill out a form and bring photo ID and proof of residency and income. Food and treats, mostly for dogs and cats, go out first come, first served. Pickup is contactless: clients wait in their cars, phone the volunteer, and collect bagged food from the front porch. Clients must resubmit their information every six months.",
    "services": [
-    "monthly pet food and treat distribution",
-    "contactless car-side pickup"
+    "monthly pet food pantry",
+    "treats for dogs and cats",
+    "mobile pet food pantry"
    ],
-   "eligibility": "Passaic County residents in need. Bring a valid photo ID, proof of county residency (a utility bill), proof of income (pay stub, tax return or current Families First Card), and proof of pet spay/neuter or willingness to have it done. Information is resubmitted every six months.",
+   "eligibility": "Passaic County residents in need: photo ID, proof of Passaic County residency (utility bill), proof of income (pay stub, tax return or current Families First card), and spay/neuter of pets or willingness to do so. Clients resubmit information every six months.",
    "prices": [],
-   "booking": "Come on pantry day, complete the application form (downloadable in advance), park, stay in the vehicle and call 973-773-0459 with your full name; volunteers call back when the bags are ready.",
-   "hours": "First Saturday of each month, 1pm-4pm",
+   "booking": "Fill out the pantry application (downloadable from the site) in advance or on the day; on pantry day call 973-773-0459 from the parking lot and stay in your vehicle.",
+   "hours": "First Saturday of the month, 1-4 p.m.",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs and cats mainly",
+   "species": "dogs and cats",
    "src": [
-    "https://pc-spca.org/pet-pantry"
+    "https://pc-spca.org/pet-pantry",
+    "https://pc-spca.org/about-us"
    ],
    "checked": "December 2026"
   },
