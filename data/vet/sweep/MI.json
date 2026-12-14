@@ -2155,6 +2155,37 @@
     "https://michiganpetsurgery.com/services-pricing/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "AC PAW Spay & Neuter Project",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Acme",
+   "phone": "231-587-0738",
+   "website": "https://acpaw.org/",
+   "service_area": "Five counties in northwest Lower Michigan: Grand Traverse, Leelanau, Kalkaska, Antrim and Benzie (includes Williamsburg and Traverse City)",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "A nonprofit that since 1995 has worked in northwest Lower Michigan and now focuses only on spay and neuter help for dogs and cats. Volunteers raise funds and arrange reduced-cost spay/neuter clinics with local veterinarians, and issue vouchers, which work like a gift certificate toward surgery at participating clinics, as funding allows. Owners apply on the website, are added to an email list, and are told about upcoming clinics and the price at each. The program does not cover general or emergency vet care, vaccines, flea or tick medicine, or ear mites.",
+   "services": [
+    "spay/neuter vouchers for dogs and cats",
+    "reduced-cost spay/neuter clinics with partner veterinarians",
+    "funding set aside for senior citizens, senior pets and veterans"
+   ],
+   "eligibility": "Applicants state their Michigan county and whether they receive public assistance; the five counties above are served. Limited funding is set aside for owners aged 62 or older, pets aged 8 or older, and veterans of any age. Vouchers depend on available funding; spay/neuter only.",
+   "prices": [],
+   "booking": "Complete the assistance application on the website; once on the list, respond quickly to clinic announcements (first come, first served) and wait for confirmation, then receive directions and any voucher. Most contact is by email; phone 231-587-0738.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://acpaw.org/",
+    "https://acpaw.org/services/",
+    "https://acpaw.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2960,6 +2991,67 @@
      "City of Plymouth Animal Control",
      "https://plymouthmi.gov/government/departments/police/animal_control/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Williamsburg": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "AC PAW Spay & Neuter Project",
+     "https://acpaw.org/",
+     "recorded"
+    ],
+    [
+     "1 CAT Spay & Neuter Clinic",
+     "https://www.1cat.org/",
+     "already have"
+    ],
+    [
+     "Cherryland Humane Society",
+     "https://www.cherrylandhumane.org/",
+     "not low-cost"
+    ],
+    [
+     "Grand Traverse County Animal Control",
+     "https://gtcountymi.gov/771",
+     "not low-cost"
+    ],
+    [
+     "Hoop's Pet Food Pantry",
+     "https://www.hoopspfp.org/",
+     "already have"
+    ],
+    [
+     "Northern Michigan Community Pet Center",
+     "https://www.nmcpetcenter.com/",
+     "already have"
+    ],
+    [
+     "Salvation Army Traverse City food pantry",
+     "https://www.salvationarmyusa.org/mi/traverse-city/barlow-st-corps/feeding-food-pantry/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Alpena": {
+   "date": "2026-12-14",
+   "examined": 2,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Huron Humane Society",
+     "https://www.huronhumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Alpena County",
+     "https://www.alpenacounty.org/",
+     "no prices or services published"
     ]
    ]
   }
