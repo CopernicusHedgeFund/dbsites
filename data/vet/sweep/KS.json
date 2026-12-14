@@ -1605,6 +1605,114 @@
     "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/pet-2-vet.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Leavenworth Animal Welfare Society Spay/Neuter Support Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Leavenworth",
+   "street": "",
+   "zip": "66048",
+   "phone": "(913) 651-7335",
+   "website": "https://www.leavenworthanimalwelfaresociety.com/",
+   "service_area": "Leavenworth County, Kansas (including Lansing, Basehor and Leavenworth); proof of county residency required",
+   "run_by": "nonprofit, volunteer-run animal welfare society",
+   "about": "The Leavenworth Animal Welfare Society, a volunteer nonprofit working in Leavenworth County since 1991, hands out coupons that pay for spaying or neutering owned dogs and cats. A resident fills in an online form, receives the coupon by email, then calls the HOPE clinic in Leavenworth to book surgery for each pet. From January 1, 2027, owners will pay a co-pay at the clinic plus a $10 rabies vaccine fee. The society also says it offers limited financial help with emergency and necessary medical care for pets whose owners have little money.",
+   "services": [
+    "spay and neuter coupon for dogs and cats",
+    "limited help paying for emergency or necessary pet medical care",
+    "rabies vaccine at the clinic for $10"
+   ],
+   "eligibility": "Pet owners in Leavenworth County with proof of residency. Medical assistance is for owners with limited resources.",
+   "prices": [
+    {
+     "item": "rabies vaccine paid at the clinic when using a coupon (from January 1, 2027, along with a co-pay whose amount the site does not state)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a coupon on the society's website, then phone the HOPE clinic at (913) 651-7335 to schedule each pet.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.leavenworthanimalwelfaresociety.com/",
+    "https://www.leavenworthanimalwelfaresociety.com/about-laws"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Leavenworth Animal Welfare Society Free Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Leavenworth",
+   "street": "770 Shawnee Street",
+   "zip": "66048",
+   "phone": "",
+   "website": "https://www.leavenworthanimalwelfaresociety.com/adoptable-pets",
+   "service_area": "Leavenworth, Kansas residents (the About page describes the pantry as for Leavenworth residents)",
+   "run_by": "nonprofit, volunteer-run animal welfare society",
+   "about": "A free monthly pet food pantry run by the Leavenworth Animal Welfare Society, held on the third Saturday of each month from 1 to 3 pm outside the HOPE pet shelter. Food is meant to top up an owner's supply, so amounts are limited and given first come, first served until it runs out. New visitors should bring a photo ID and proof of address. Pets are expected to be spayed or neutered; owners with unfixed pets are given a coupon for the society's spay and neuter support program and must show proof of surgery within three to six months.",
+   "services": [
+    "free dog and cat food distribution",
+    "spay and neuter coupon for unfixed pets of pantry clients"
+   ],
+   "eligibility": "New clients bring photo ID and proof of address. Pets must be spayed or neutered, or the owner must use a society coupon and show proof within three to six months. Up to two families may arrive in one car, and a representative of each family must be present.",
+   "prices": [],
+   "booking": "No sign-up shown; drive up or walk up during the distribution window. Schedule changes are posted on the pantry page and on the society's Facebook page.",
+   "hours": "Third Saturday of each month, 1:00PM-3:00PM",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "pets (the site does not name species)",
+   "src": [
+    "https://www.leavenworthanimalwelfaresociety.com/adoptable-pets",
+    "https://www.leavenworthanimalwelfaresociety.com/about-laws"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "HOPE Inc Low-Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Leavenworth",
+   "street": "728 Cherokee Street",
+   "zip": "66048",
+   "phone": "(913) 651-7335",
+   "website": "https://hopeleav.org/hope-spay-neuter-clinic/",
+   "service_area": "Leavenworth and surrounding areas, including Lansing",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "HOPE, Help Overpopulation of Pets Economically, runs a low-cost spay and neuter clinic in Leavenworth for any pet owner who needs help sterilizing a dog or cat. The clinic is located inside a local store, which the organization says removes rent from its costs, and relies on donations. Besides surgery it lists heartworm testing, vaccinations, microchips, deworming and parasite treatment. Prices are not posted on the site, so owners should call to ask. It is also the clinic that honors the Leavenworth Animal Welfare Society's spay and neuter coupons.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "heartworm testing",
+    "vaccinations",
+    "microchipping",
+    "deworming",
+    "parasite treatment"
+   ],
+   "eligibility": "Open to any pet owner who needs assistance sterilizing a pet; no income limit stated.",
+   "prices": [],
+   "booking": "Call (913) 651-7335 to schedule surgery.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hopeleav.org/hope-spay-neuter-clinic/",
+    "https://hopeleav.org/",
+    "https://hopeleav.org/faqs/",
+    "https://www.leavenworthanimalwelfaresociety.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2613,6 +2721,77 @@
      "Vetco Clinics Hutchinson vaccination clinic",
      "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/hutchinson-kansas-vaccination-clinics/",
      "page would not load"
+    ]
+   ]
+  },
+  "Independence": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animals With Our Love (A.W.O.L.) Humane Society",
+     "https://independenceks.gov/474/Animals-With-Our-Love-AWOL-Humane-Societ",
+     "no prices or services published"
+    ],
+    [
+     "City of Independence Animal Control",
+     "http://independenceks.gov/230/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Independence Animal Hospital emergency services",
+     "https://independenceanimalhospital.com/emergency-services/",
+     "not low-cost"
+    ],
+    [
+     "AWOL no-cost spay/neuter program (KGGF report, ended Oct 2025)",
+     "https://kggfradio.com/local-news/807112",
+     "closed"
+    ],
+    [
+     "Humane Society SNIC and TNR page",
+     "https://www.hsicshelter.org/snictnr",
+     "page would not load"
+    ]
+   ]
+  },
+  "Lansing": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Leavenworth County Humane Society Inc",
+     "https://www.lchsinc.org/faq",
+     "no prices or services published"
+    ],
+    [
+     "CareVet of Lansing",
+     "https://lansingvet.com/services/",
+     "not low-cost"
+    ],
+    [
+     "Leavenworth Animal Welfare Society",
+     "https://www.leavenworthanimalwelfaresociety.com/",
+     "recorded"
+    ],
+    [
+     "HOPE Inc Spay and Neuter Clinic",
+     "https://hopeleav.org/hope-spay-neuter-clinic/",
+     "recorded"
+    ],
+    [
+     "Leavenworth Animal Welfare Society Pet Food Pantry",
+     "https://www.leavenworthanimalwelfaresociety.com/adoptable-pets",
+     "recorded"
+    ],
+    [
+     "City of Lansing / Leavenworth County animal resources",
+     "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/",
+     "already have"
     ]
    ]
   }
