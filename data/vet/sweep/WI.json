@@ -2357,6 +2357,118 @@
     "https://stores.petco.com/wi/onalaska/vaccinations-onalaska-wi-622.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Vetco Vaccination Clinic at Petco Janesville",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Janesville",
+   "street": "2900 Deerfield Dr",
+   "zip": "53546",
+   "phone": "(608) 741-1534",
+   "website": "https://stores.petco.com/wi/janesville/vaccinations-janesville-wi-881.html",
+   "service_area": "Janesville and Rock County; open to any pet owner",
+   "run_by": "Petco (Vetco Vaccination Clinic inside a Petco store)",
+   "about": "A vaccination clinic inside the Petco store on Deerfield Drive in Janesville. It offers priced vaccine packages for puppies and adult dogs, single vaccines, heartworm and tick-borne disease tests, dewormers and microchips, with a separate cat list. The page says clinic availability varies, so owners should book an appointment to be sure a clinic is on site. The clinic gives only routine vaccines and preventive tests and sends emergencies to an emergency hospital. Rabies prices exclude license fees and tax, and the 3-year rabies vaccine needs proof of earlier vaccination.",
+   "services": [
+    "puppy vaccine series",
+    "adult dog vaccine packages",
+    "single dog vaccines",
+    "heartworm and tick-borne disease test",
+    "dewormers",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 vaccine (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 vaccine (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1 package",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package (due for distemper and rabies)",
+     "price": "$149",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online, in the Petco app or by phone; clinic availability varies by day.",
+   "hours": "Store hours Mon-Sat 9:00 AM-9:00 PM, Sun 9:00 AM-7:00 PM; clinic availability varies, book to confirm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/wi/janesville/vaccinations-janesville-wi-881.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Better Together Program (Humane Society of Southern Wisconsin)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Janesville",
+   "street": "4700 S County Road G",
+   "zip": "53546",
+   "phone": "608-752-5622",
+   "website": "https://www.petsgohome.org/",
+   "service_area": "Rock County, Wisconsin residents only",
+   "run_by": "nonprofit humane society",
+   "about": "Better Together is a hardship program of the Humane Society of Southern Wisconsin in Janesville. It can help with up to $200 of pet-related costs, such as veterinary care or a pet deposit for a rental home, and it also offers temporary foster placement for owners in a crisis. Owners send a request form and hear back by email or phone, usually within 1-2 business days. If approved, the shelter pays the clinic or other facility directly. It does not pay for euthanasia, cremation, wellness visits, vaccines or spay and neuter outside the shelter.",
+   "services": [
+    "help with up to $200 of pet costs such as vet bills or a pet deposit",
+    "temporary foster placement for pets, typically up to 3 months",
+    "referrals to other assistance programs"
+   ],
+   "eligibility": "Restricted to Rock County residents; preference goes to residents facing financial hardship.",
+   "prices": [],
+   "booking": "Fill out the Monetary Request Form (vet bills, deposits) or the Foster Request Form on the shelter website; a reply usually comes within 1-2 business days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment goes directly from the program to the vet clinic or other facility.",
+   "species": "",
+   "src": [
+    "https://www.petsgohome.org/better-together-faq/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3345,6 +3457,44 @@
      "Sawyer County Extension assistance guide",
      "https://sawyer.extension.wisc.edu/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Janesville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Humane Society of Southern Wisconsin",
+     "https://www.petsgohome.org/",
+     "already have"
+    ],
+    [
+     "Sophie's Gift (Humane Society of Southern Wisconsin)",
+     "https://www.petsgohome.org/",
+     "already have"
+    ],
+    [
+     "Better Together Program (Humane Society of Southern Wisconsin)",
+     "https://www.petsgohome.org/better-together-faq/",
+     "recorded"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Janesville",
+     "https://stores.petco.com/wi/janesville/vaccinations-janesville-wi-881.html",
+     "recorded"
+    ],
+    [
+     "VCA Veterinary Emergency Service Janesville",
+     "https://vcahospitals.com/veterinary-emergency-service-janesville",
+     "not low-cost"
+    ],
+    [
+     "HSSW Community Pet Pantry",
+     "https://www.petsgohome.org/wt8i",
+     "already have"
     ]
    ]
   }
