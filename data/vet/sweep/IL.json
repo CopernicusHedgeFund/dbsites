@@ -2156,90 +2156,32 @@
    "state": "IL",
    "name": "SNIP Society",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
     "dental",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Joliet",
-   "street": "1715 Glenwood Avenue",
-   "zip": "",
-   "phone": "815-630-4411",
+   "street": "1715 Glenwood Ave",
+   "zip": "60435",
+   "phone": "(815) 630-4411",
    "website": "https://www.snipsociety.org/",
-   "service_area": "Will County; vaccine clinics also held at Joliet and at local businesses near communities",
-   "run_by": "veterinary clinic (SNIP Society, founded 2019)",
+   "service_area": "Will County and nearby; also runs offsite vaccine clinics at local businesses",
+   "run_by": "nonprofit veterinary clinic",
    "about": "SNIP Society is a Joliet clinic that was started in 2019 to give Will County pet owners spay, neuter, vaccine, dental and surgery care at lower prices. The site posts a full price list. Spay and neuter surgery is priced by weight for dogs and flat for cats, with a surcharge for flat-faced breeds and a non-refundable deposit to book. Vaccine appointments are available at the Joliet site and at pop-up clinics at local businesses. Spay and neuter appointments are booked by phone only. Specialty and dental requests go through an online request form.",
    "services": [
     "dog and cat spay and neuter",
-    "vaccines including rabies",
-    "dental cleaning and extractions",
+    "vaccines",
     "microchips",
-    "heartworm test and preventives",
-    "wellness and sick exams",
-    "specialty and orthopedic surgery"
+    "dental cleaning and tooth extraction",
+    "heartworm and flea and tick preventatives",
+    "health and sick exams",
+    "specialty and orthopedic surgery",
+    "offsite vaccine clinics"
    ],
    "eligibility": "",
    "prices": [
-    {
-     "item": "dog spay, 2-20 lb",
-     "price": "$190",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 20-40 lb",
-     "price": "$210",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 40-60 lb",
-     "price": "$230",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 60-80 lb",
-     "price": "$260",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 80-100 lb",
-     "price": "$300",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, over 100 lb",
-     "price": "$375",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 2-20 lb",
-     "price": "$150",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 20-40 lb",
-     "price": "$170",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 40-60 lb",
-     "price": "$190",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 60-80 lb",
-     "price": "$220",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 80-100 lb",
-     "price": "$280",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, over 100 lb",
-     "price": "$325",
-     "as_shown": "December 2026"
-    },
     {
      "item": "cat spay, all weights",
      "price": "$145",
@@ -2251,38 +2193,48 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 1 year",
+     "item": "dog spay 2-20 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 20-40 lb",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 2-20 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 20-40 lb",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 3 years",
+     "item": "rabies vaccine 3 years",
      "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "FVRCP, DAPP, lepto or bordetella vaccine",
-     "price": "$25 each",
+     "item": "FVRCP vaccine",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "lyme vaccine",
-     "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "influenza vaccine",
-     "price": "$45",
+     "item": "DAPP vaccine",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
      "item": "microchip",
      "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "heartworm test",
-     "price": "$25",
      "as_shown": "December 2026"
     },
     {
@@ -2297,21 +2249,16 @@
     },
     {
      "item": "dental cleaning",
-     "price": "starting at $285",
+     "price": "Starting at $285",
      "as_shown": "December 2026"
     },
     {
      "item": "spay/neuter appointment deposit (non-refundable)",
      "price": "$50",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "brachycephalic pet surgery surcharge",
-     "price": "$200",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter: call 815-630-4411 (not email). Vaccines: book online or call. Specialty or dental: online request form.",
+   "booking": "Spay and neuter: call 815-630-4411 (the site says not to email). Vaccines: book online or call. Specialty surgery or dental: request by email.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
