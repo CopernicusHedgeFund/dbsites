@@ -6920,6 +6920,59 @@
     "https://hcfl.gov/departments/pet-resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Osceola County Animal Services Pet Food Help, Community Cat Program and Owner Euthanasia",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "euthanasia"
+   ],
+   "city": "Saint Cloud",
+   "street": "3910 Old Canoe Creek Rd",
+   "zip": "34769",
+   "phone": "(407) 742-8000",
+   "website": "https://www.osceolacountypets.com/",
+   "service_area": "Osceola County residents (Saint Cloud, Kissimmee and the rest of the county)",
+   "run_by": "county animal services department",
+   "about": "Osceola County Animal Services runs the county shelter in Saint Cloud and offers three help programs for residents. Owners can ask online for a limited, temporary supply of donated pet food for household pets. The community cat program helps with trapping, spay/neuter, vaccination and ear-tipping of outdoor cats, which are then returned to their territory. Residents can also book humane euthanasia for an ill or aggressive pet by completing a short form and bringing the pet at the scheduled time. The shelter itself does not offer veterinary services to the public.",
+   "services": [
+    "limited temporary pet food for household pets (online request)",
+    "community cat trap-neuter-vaccinate-return help",
+    "humane euthanasia for ill or aggressive pets, by form and scheduled appointment"
+   ],
+   "eligibility": "Open only to residents of Osceola County; the pet food request form checks the home zip code. Pet food is for personal household pets, not community cats or wild animals.",
+   "prices": [
+    {
+     "item": "euthanasia, dog",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, cat or other small pet",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "disposal fee, all pets",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet food: submit the online pet food request form and staff call or email if the food is in stock. Euthanasia: complete the online form, then bring the pet at the scheduled date and time. Community cats: call 407-742-8000 or use the community cat contact form.",
+   "hours": "Mon 12:00-4:45, Tue 10:00-4:45, Wed 10:00-5:45, Thu-Fri 10:00-4:45, Sat 10:00-3:15 (facility); closed Sunday and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other household pets",
+   "src": [
+    "https://www.osceolacountypets.com/pet-food-request/",
+    "https://www.osceolacountypets.com/leash-300/",
+    "https://www.osceolacountypets.com/communitycats/",
+    "https://www.osceolacountypets.com/contact/",
+    "https://www.osceolacountypets.com/learning-center/faq/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
