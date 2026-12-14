@@ -3255,6 +3255,68 @@
     "https://www.cookcountyil.gov/vetsandpets"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "DuPage Senior Citizens Council Pet Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lombard",
+   "street": "1990 Springer Drive",
+   "zip": "60148",
+   "phone": "(630) 620-0804",
+   "website": "https://www.dupageseniorcouncil.org",
+   "service_area": "DuPage County, IL",
+   "run_by": "nonprofit senior services agency",
+   "about": "The DuPage Senior Citizens Council is a nonprofit based in Lombard that runs home-delivered meals, well-being checks, minor home repairs and other help for older adults in DuPage County. Its pet food program gives pet food and supplies to seniors who need them, delivered to the home on request and only when stock is available. People who qualify are homebound or unable to shop for pet food. There is no fee, though donations are requested. Callers speak with a staff member who helps with signing up, and proof of age and address is needed.",
+   "services": [
+    "pet food for seniors",
+    "pet supplies when available",
+    "home delivery of pet food and supplies"
+   ],
+   "eligibility": "Resident of DuPage County; age 60 or older; homebound or unable to shop for pet food. Proof of age and proof of address required.",
+   "prices": [],
+   "booking": "Call (630) 620-0804 to connect with a staff member who helps with signing up.",
+   "hours": "Monday-Friday 8:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "No fee; donations requested.",
+   "species": "pets of seniors (pet food)",
+   "src": [
+    "https://search.211dupage.gov/search/85fdea21-90ec-5855-9dd9-4442c4afb2f7"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Wet Nose Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Downers Grove",
+   "street": "",
+   "zip": "",
+   "phone": "708-480-2548",
+   "website": "https://wetnosepetfoodpantry.webstarts.com/index.html",
+   "service_area": "DuPage County, IL",
+   "run_by": "volunteer pet food pantry",
+   "about": "Wet Nose Pet Food Pantry is a small volunteer-run program that gives pet food once a month to homeless or at-risk pet owners living in DuPage County. Applicants complete an application, email it with their documents, and are scheduled for a pickup appointment once accepted. Food is handed out by appointment only, on a first-come basis, and cannot be delivered or collected by another person. The pantry's own site lists a drop-off location in Downers Grove, while the county 211 listing describes pickup in downtown Lemont, so confirm the location when booking.",
+   "services": [
+    "monthly pet food pickup by appointment",
+    "pet food assistance for homeless and at-risk owners"
+   ],
+   "eligibility": "Owner over 18 with photo ID showing a current address (bring it every visit); at least one current proof of need or temporary hardship (such as a Social Security letter, unemployment, referral letter or Medicaid card; a LINK card is not accepted); pets must be spayed or neutered; no breeding or profiting from animals; no new animals added while receiving help. Food cannot be picked up for someone else or delivered.",
+   "prices": [],
+   "booking": "Complete the online application, email it with the required documents, then call or email to set a pickup appointment once accepted.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "No fee.",
+   "species": "dogs and cats",
+   "src": [
+    "https://wetnosepetfoodpantry.webstarts.com/index.html",
+    "https://search.211dupage.gov/search/e7fe7b9c-a1f2-54d9-a893-2e5174e99efa"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3832,7 +3894,7 @@
    "date": "2026-12-14",
    "examined": 6,
    "searches": 12,
-   "records_now": 0,
+   "records_now": 1,
    "outcomes": [
     [
      "DuPage County Animal Services",
