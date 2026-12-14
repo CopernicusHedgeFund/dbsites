@@ -85,11 +85,11 @@
    "state": "NM",
    "name": "Santa Fe Animal Shelter Spay/Neuter & Wellness Clinic and CASA Program",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
     "low_cost_vet",
+    "microchip",
     "pet_food",
-    "microchip"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Santa Fe",
    "street": "2570-B Camino Entrada",
@@ -104,7 +104,10 @@
     "vaccines by appointment on Fridays",
     "microchips at time of surgery",
     "CASA free pet food bank",
-    "help with vet costs and other pet needs for city and county guardians"
+    "help with vet costs and other pet needs for city and county guardians",
+    "free trap-neuter-return for community cats (up to 4 cats per person per day, Tuesday-Thursday drop-off before 10am)",
+    "heartworm testing",
+    "feline leukemia/FIV testing"
    ],
    "eligibility": "CASA help and the food bank are for qualifying guardians living in the City or County of Santa Fe. The clinic also serves people outside Santa Fe County.",
    "prices": [
@@ -126,6 +129,56 @@
     {
      "item": "deposit for spay/neuter booking (non-refundable, may be required)",
      "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$15 (1 year) / $20 (3 year)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PPV (distemper, parvo) vaccine",
+     "price": "$15 (1 year) / $20 (3 year)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog oral bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test and consultation",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$15 (1 year) / $20 (3 year)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration (stand-alone)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat trap-neuter-return (Santa Fe city and county residents)",
+     "price": "Free",
      "as_shown": "December 2026"
     }
    ],
@@ -414,6 +467,59 @@
    "species": "pets",
    "src": [
     "https://www.dachslc.org/animal-relief-fund/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Thaw Animal Hospital (Santa Fe Animal Shelter)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Santa Fe",
+   "street": "100 Caja del Rio Road",
+   "zip": "87507",
+   "phone": "505.983.2755",
+   "website": "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/",
+   "service_area": "Santa Fe area; open to the public",
+   "run_by": "nonprofit animal shelter (Santa Fe Animal Shelter)",
+   "about": "Thaw Animal Hospital is the full-service veterinary hospital run by the Santa Fe Animal Shelter, and all of its proceeds go to support the shelter's homeless animals. It treats the public's pets by appointment on weekdays and offers a sliding scale for clients who qualify by income. It does not stay open around the clock and refers after-hours emergencies to Turquoise Trail Urgent Care.",
+   "services": [
+    "routine wellness care",
+    "vaccines",
+    "microchips",
+    "heartworm prevention and treatment",
+    "flea and tick prevention",
+    "dental care",
+    "in-house diagnostics",
+    "pharmacy",
+    "soft tissue surgery",
+    "spaying and neutering",
+    "acupuncture",
+    "chiropractic",
+    "humane euthanasia and cremation",
+    "nutritional counseling"
+   ],
+   "eligibility": "Sliding scale is for income-qualified clients; proof of need is required.",
+   "prices": [
+    {
+     "item": "scheduled office visit (starting price)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only: call 505.983.2755. A deposit is required to secure the appointment; cancellations under 24 hours forfeit it.",
+   "hours": "Mon-Fri 8am-6pm, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of service; cash and major credit and debit cards (photo ID required for cards), no checks; CareCredit accepted; sliding scale for income-qualified clients; pet insurance reimbursement invoices available.",
+   "species": "",
+   "src": [
+    "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/"
    ],
    "checked": "December 2026"
   }
