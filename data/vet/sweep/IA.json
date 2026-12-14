@@ -268,6 +268,77 @@
     "https://www.heartofankeny.com/other-faqs.pml"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Cedar Bend Humane Society Wellness Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Waterloo",
+   "street": "1166 West Airline Highway",
+   "zip": "50703",
+   "phone": "(319) 232-6887",
+   "website": "https://www.cedarbendhumane.org/",
+   "service_area": "Black Hawk County, Iowa, including Waterloo and Cedar Falls",
+   "run_by": "nonprofit humane society",
+   "about": "Cedar Bend Humane Society is an open-admission shelter in Waterloo that also runs a wellness program meant to keep pets healthy and in their homes at lower cost. By appointment it offers vaccinations, indoor cat and rabbit spay and neuter, dentals, heartworm and FeLV/FIV tests, blood panels, nail trims, deworming and microchips. Its Fix A Feline program alters barn and free-roaming cats for a flat fee, and a trap-neuter-return program covers free-roaming cats in Waterloo, Cedar Falls and Hudson. The shelter also offers euthanasia as a public service for families.",
+   "services": [
+    "pet vaccinations including dog and cat packages",
+    "indoor cat and rabbit spay and neuter",
+    "Fix A Feline program for barn and free-roaming cats",
+    "trap-neuter-return for free-roaming cats in Waterloo, Cedar Falls and Hudson",
+    "microchipping",
+    "dentals, deworming and heartworm tests",
+    "euthanasia as a public service",
+    "private and mass cremation and pet cemetery burial"
+   ],
+   "eligibility": "Wellness services cover indoor cats, dogs and rabbits; Fix A Feline is for outdoor barn and free-roaming cats only and needs ear tipping; TNR is limited to free-roaming cats in Waterloo, Cedar Falls and Hudson.",
+   "prices": [
+    {
+     "item": "Fix A Feline spay or neuter for barn or free-roaming cat",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia (sleep request) per animal",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation, ashes not returned",
+     "price": "$65-85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, ashes returned",
+     "price": "$130-185",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "All wellness services need an appointment. Call the surgical department at 319-486-1806 for pricing and scheduling; call 319-232-6887 for microchips and euthanasia.",
+   "hours": "Intake center Monday-Friday 8am-5pm, Saturday and Sunday 1pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://www.cedarbendhumane.org/services/wellness-program",
+    "https://www.cedarbendhumane.org/services/wellness-program/fix-a-feline-program",
+    "https://www.cedarbendhumane.org/services/wellness-program/micro-chipping",
+    "https://www.cedarbendhumane.org/services/animal-control/tnr",
+    "https://www.cedarbendhumane.org/services/memorial-garden/sleep-request",
+    "https://www.cedarbendhumane.org/services/memorial-garden"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -410,6 +481,82 @@
      "Banfield Pet Hospital Clive",
      "https://www.banfield.com/locations/veterinarians/ia/clive/clv",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Cedar Falls": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cedar Bend Humane Society",
+     "https://www.cedarbendhumane.org/",
+     "recorded"
+    ],
+    [
+     "PetWorks in-home euthanasia Cedar Falls",
+     "https://www.petworks.com/hire/pet-euthanasia/ia/cedar-falls",
+     "no prices or services published"
+    ],
+    [
+     "Animal Rescue League of Iowa",
+     "https://www.arl-iowa.org/",
+     "page would not load"
+    ],
+    [
+     "Iowa Humane Alliance Regional Spay/Neuter Clinic",
+     "https://www.iowahumanealliance.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Cedar Rapids",
+     "https://bluepearlvet.com/hospital/cedar-rapids-ia/",
+     "not low-cost"
+    ],
+    [
+     "City of Cedar Falls",
+     "https://www.cedarfalls.com/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Davenport": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Quad City Animal Welfare Center",
+     "https://qcawc.org/",
+     "Illinois clinic in Milan IL, no Iowa 2027 dates listed; not "
+    ],
+    [
+     "King's Harvest Pet Rescue",
+     "https://kingsharvest.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Scott County",
+     "",
+     "page would not load"
+    ],
+    [
+     "PetWorks in-home euthanasia Davenport",
+     "https://www.petworks.com/hire/pet-euthanasia/ia/davenport",
+     "no prices or services published"
+    ],
+    [
+     "Siouxland Humane Society",
+     "https://www.siouxlandhumane.org/",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Iowa",
+     "https://www.arl-iowa.org/",
+     "page would not load"
     ]
    ]
   }
