@@ -1702,6 +1702,183 @@
     "https://www.northwoodshumanesociety.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "PAW Health Network 24-Hour Animal Care Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Kronenwetter",
+   "street": "1440 Kronenwetter Drive",
+   "zip": "54455",
+   "phone": "715-693-6934",
+   "website": "https://pawhealthnetwork.com/",
+   "service_area": "Wausau area, Marathon County and central Wisconsin",
+   "run_by": "private veterinary hospital",
+   "about": "PAW Health Network runs a 24-hour animal care center in Kronenwetter, just outside Wausau. Its own site lists hours as open 24/7 including holidays and weekends, and says patients can walk in or call to check wait times. Arriving patients go through a triage area, and the order of care depends on how stable each patient is, so no consultation time is guaranteed. It accepts cash, major cards except American Express, checks under $500, CareCredit and ScratchPay, and charges a 2.8% fee on credit card payments.",
+   "services": [
+    "24-hour animal care with triage",
+    "surgical services",
+    "spay and neuter",
+    "vaccines and wellness",
+    "dental care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call 715-693-6934 to check wait times.",
+   "hours": "Open 24/7, holidays and weekends",
+   "open_24h_confirmed": true,
+   "payment": "Cash, major credit cards except American Express (2.8% card processing fee), checks under $500, CareCredit and ScratchPay.",
+   "species": "pets",
+   "src": [
+    "https://pawhealthnetwork.com/services/24-hour-animal-care",
+    "https://pawhealthnetwork.com/contact-us",
+    "https://pawhealthnetwork.com/resources/payment-options",
+    "https://pawhealthnetwork.com/services/spay-and-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Humane Society of Marathon County",
+   "kinds": [
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Wausau",
+   "street": "7001 Packer Drive",
+   "zip": "54401",
+   "phone": "(715) 845-2810",
+   "website": "https://catsndogs.org/",
+   "service_area": "Marathon County and the Wausau area",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Marathon County is a nonprofit shelter in Wausau that also hosts low-cost, appointment-only vaccination clinics for dogs and cats, given by a visiting veterinarian outside the shelter staff. Payment at the clinics is cash only and appointments are made by phone. For owners who cannot afford regular spay or neuter prices, the shelter keeps a map of reduced-cost clinics around Wisconsin and invites people to call for help preventing accidental litters.",
+   "services": [
+    "low-cost dog and cat vaccination clinics by appointment",
+    "spay/neuter help finding reduced-cost options",
+    "pet surrender and lost pet reclaim",
+    "barn cat placement program"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine, cats and dogs",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPPv dog distemper",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat distemper",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine for dogs",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine for dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kennel cough vaccine for dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic dates are on the events calendar; appointment required by phone, cash only. For spay/neuter help call (715) 845-2810.",
+   "hours": "Shelter Mon, Tue, Fri, Sat noon-5pm; Thu noon-7pm; closed Sun, Wed and holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cash only at vaccine clinics.",
+   "species": "dogs and cats",
+   "src": [
+    "https://catsndogs.org/Content/Vaccination_Clinics.cfm",
+    "https://catsndogs.org/Content/Spay-Wisconsin.cfm",
+    "https://catsndogs.org/Content/Services.cfm"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Friends of MADACC",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "bill_help",
+    "microchip"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.friendsofmadacc.org/",
+   "service_area": "Milwaukee County, including West Allis",
+   "run_by": "volunteer nonprofit supporting MADACC",
+   "about": "Friends of MADACC is a volunteer group that works with the Milwaukee Area Domestic Animal Control Commission to help owners keep pets. It offers free spay/neuter vouchers for dogs and cats to low-income Milwaukee County families, an emergency medical expense request process with limited funds, and community pet clinics offering free vaccine administration and $12 pet licensing in underserved areas. It also points owners to a free pet food bank and a donation-based pet supply thrift store.",
+   "services": [
+    "free spay/neuter vouchers for low-income Milwaukee County families",
+    "emergency medical expense help when funds allow",
+    "community pet clinics with core vaccines and microchipping",
+    "pet supply thrift store referral"
+   ],
+   "eligibility": "Spay/neuter vouchers: live in Milwaukee County, provide proof of low income on request, and be a responsible pet owner; one voucher per pet. Unlicensed pets pay a $12 license fee.",
+   "prices": [
+    {
+     "item": "pet license at community clinic",
+     "price": "$12",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply for a voucher or emergency help through the forms on the Friends of MADACC resources page; emergency requests are reviewed within a week.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Asks emergency applicants to apply for CareCredit and Scratchpay first.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.friendsofmadacc.org/resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Roxz's Resources and Awareness",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.roxzsresourcesawareness.com/",
+   "service_area": "Southern Wisconsin",
+   "run_by": "volunteer nonprofit",
+   "about": "Roxz's Resources and Awareness is a small volunteer nonprofit that runs a free pet food pantry for owners in southern Wisconsin who need occasional help affording food and supplies. People apply online using the pet food and supply application, and the pantry is open Tuesday and Thursday evenings, with weekend pickups by appointment only. The group also holds community free pet food events and shares news of low-cost clinics run by local shelters. It asks applicants outside southern Wisconsin to contact a local shelter instead.",
+   "services": [
+    "free pet food and supplies on a temporary basis",
+    "community free pet food events",
+    "education on spay/neuter",
+    "sharing of local low-cost clinic news"
+   ],
+   "eligibility": "Owners in southern Wisconsin who are struggling to afford pet food and supplies; apply with the online application.",
+   "prices": [],
+   "booking": "Complete the online pet food and supply application on the website.",
+   "hours": "Pantry Tue and Thu 5-7pm; Sat and Sun by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.roxzsresourcesawareness.com/",
+    "https://www.roxzsresourcesawareness.com/hours",
+    "https://www.roxzsresourcesawareness.com/services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2063,6 +2240,82 @@
      "Oneida County Health Department",
      "https://publichealth.oneidacountywi.gov/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Wausau": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Marathon County",
+     "https://catsndogs.org/",
+     "recorded"
+    ],
+    [
+     "PAW Health Network",
+     "https://pawhealthnetwork.com/",
+     "recorded"
+    ],
+    [
+     "Petco Vetco Vaccination Clinic Wausau",
+     "https://stores.petco.com/wi/wausau/vaccinations-wausau-wi-615.html",
+     "no prices or services published"
+    ],
+    [
+     "Community Cat Action Team of Marathon County",
+     "http://ccatmarathoncounty.org/",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare Vaccination Clinic Wausau",
+     "https://locations.vippetcare.com/wi/wausau/1811-badger-avenue/5253/",
+     "page would not load"
+    ]
+   ]
+  },
+  "West Allis": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "MADACC",
+     "https://madacc.org/",
+     "already have"
+    ],
+    [
+     "Friends of MADACC",
+     "https://www.friendsofmadacc.org/",
+     "recorded"
+    ],
+    [
+     "Roxz's Resources and Awareness",
+     "https://www.roxzsresourcesawareness.com/",
+     "recorded"
+    ],
+    [
+     "VCA Milwaukee Emergency Center for Animals",
+     "https://vcahospitals.com/milwaukee-emergency",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Glendale",
+     "https://bluepearlvet.com/hospital/glendale-wi/",
+     "not low-cost"
+    ],
+    [
+     "BluePearl Pet Hospital Oak Creek",
+     "https://bluepearlvet.com/hospital/oak-creek-wi/",
+     "not low-cost"
+    ],
+    [
+     "Wisconsin Humane Society",
+     "https://www.wihumane.org/",
+     "page would not load"
     ]
    ]
   }
