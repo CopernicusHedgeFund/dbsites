@@ -3134,6 +3134,72 @@
     "https://helpspayneuter.org/transport-pickup-times-and-locations/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Royal Animal Refuge Community Assistance",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Tyrone",
+   "street": "414 Jenkins Rd",
+   "zip": "30290",
+   "phone": "678-978-5890",
+   "website": "https://royalanimalrefuge.org/community-assistance/",
+   "service_area": "",
+   "run_by": "nonprofit animal rescue funded by donations",
+   "about": "Royal Animal Refuge is a nonprofit rescue in Tyrone, next to Peachtree City, that also runs a community assistance request program. Owners who need basic pet supplies or help with spay/neuter fill out an online request form for dog or cat food, flea/tick and heartworm prevention, or spay/neuter, and a volunteer follows up. Supplies are donated and limited, so a request does not guarantee help. Spay/neuter applicants are asked to pay a copay if possible. Recipients agree not to take in other animals while receiving help and other pets in the home must be neutered.",
+   "services": [
+    "dog and cat food assistance",
+    "flea/tick and heartworm prevention supplies",
+    "spay/neuter assistance with a requested copay",
+    "microchipping"
+   ],
+   "eligibility": "Pet owners who submit the assistance request form; help is not guaranteed and supplies are limited. Applicants agree not to take in additional animals while receiving assistance, and all other pets in the household must be neutered.",
+   "prices": [],
+   "booking": "Submit the online assistance request form; pickup and drop-off of supplies must be scheduled through the form. Phone 678-978-5890 is for rescue and vet inquiries only.",
+   "hours": "Mon-Fri 12pm-6pm, Sat 1pm-6pm, Sun closed (updated February 2026)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://royalanimalrefuge.org/community-assistance/",
+    "https://royalanimalrefuge.org/contacts/",
+    "https://royalanimalrefuge.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Lowndes County Low-Cost Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Valdosta",
+   "street": "337 Gil Harbin Industrial Blvd",
+   "zip": "",
+   "phone": "229-242-7729",
+   "website": "https://www.lowndescounty.com/484/Animal-Services",
+   "service_area": "Lowndes County, Georgia (Valdosta and Remerton area)",
+   "run_by": "program sponsored by the Humane Society of Valdosta-Lowndes County and Valdosta Veterinary, listed by Lowndes County Animal Services",
+   "about": "Lowndes County Animal Services lists a low-cost spay and neuter program on its county website as a joint effort of the Humane Society of Valdosta-Lowndes County and Valdosta Veterinary. Pets can be spayed or neutered from as young as 3 months old. Owners who want details on prices and scheduling are told to call 229-242-SPAY (7729). The county animal services office, at the shelter address shown, also has pages for spay/neuter, microchipping and a cat trap loan.",
+   "services": [
+    "low-cost spay and neuter surgery from 3 months of age",
+    "county pages for microchipping and cat trap information"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 229-242-7729 (229-242-SPAY) for information.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lowndescounty.com/m/faq",
+    "https://www.lowndescounty.com/484/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3549,6 +3615,77 @@
      "South Atlanta Veterinary Emergency and Specialists",
      "https://www.thrivepetcare.com/locations/georgia/fayetteville/south-atlanta-veterinary-emergency-and-specialists",
      "page would not load"
+    ]
+   ]
+  },
+  "Peachtree City": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Fayette County Animal Services",
+     "https://www.fayettecountyga.gov/departments/animal_control/index.php",
+     "no prices or services published"
+    ],
+    [
+     "Royal Animal Refuge",
+     "https://royalanimalrefuge.org/",
+     "recorded"
+    ],
+    [
+     "UrgentVet Peachtree City",
+     "https://urgentvet.com/location/peachtree-city-ga/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Peachtree City",
+     "https://www.banfield.com/veterinarians/ga/peachtree-city/pch",
+     "not low-cost"
+    ],
+    [
+     "West Mobile Vet",
+     "https://westmobilevet.com/",
+     "page would not load"
+    ],
+    [
+     "Pet Paradise Peachtree City",
+     "https://www.petparadise.com/peachtree-city-clinic.htm",
+     "not low-cost"
+    ],
+    [
+     "HELP Spay/Neuter Clinic",
+     "https://helpspayneuter.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Remerton": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lowndes County Animal Services",
+     "https://www.lowndescounty.com/484/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Humane Society of Valdosta-Lowndes County",
+     "https://www.hsvl.org/",
+     "page would not load"
+    ],
+    [
+     "Matthews Veterinary Hospital",
+     "https://www.matthewsvethospital.com/emergencies.pml",
+     "page would not load"
+    ],
+    [
+     "Lowndes County government",
+     "https://www.lowndescounty.com/",
+     "no prices or services published"
     ]
    ]
   }
