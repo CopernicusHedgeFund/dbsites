@@ -1944,6 +1944,49 @@
     "https://www.ksvhc.org/about/shelter-medicine/sm-program.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Topeka Community Cat Fix",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Topeka",
+   "street": "",
+   "zip": "",
+   "phone": "785-217-7151",
+   "website": "https://tccf-tnr.org/",
+   "service_area": "City of Topeka and surrounding Shawnee County, Kansas",
+   "run_by": "all-volunteer nonprofit",
+   "about": "Topeka Community Cat Fix is a volunteer group that sterilizes free-roaming community cats in Topeka and Shawnee County through trap-neuter-vaccinate-return. A caretaker who feeds a colony calls the hotline and goes on a waitlist; volunteers then help trap up to 35 cats about every two weeks. Senior veterinary students from Kansas State University operate on the cats in the university's mobile surgery unit, which comes to Topeka. Between those events, volunteers take cats to the Helping Hands Humane Society community clinic and to some local veterinarians. Each cat is neutered, vaccinated for rabies, treated for parasites, given pain medication and ear-tipped, then returned. The group reports more than 10,800 cats sterilized since 2014.",
+   "services": [
+    "trap-neuter-vaccinate-return for community cats",
+    "spay and neuter",
+    "rabies vaccination",
+    "parasite treatment",
+    "ear-tipping",
+    "help with trapping"
+   ],
+   "eligibility": "Community (feral, stray or abandoned outdoor) cats cared for by a caretaker; the group does not go looking for random strays. Pet cats are not served.",
+   "prices": [
+    {
+     "item": "community cat TNVR",
+     "price": "Free of charge (donations accepted)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the hotline at 785-217-7151 to join the waitlist. The site warns that waits of several months are not uncommon because the group is all volunteer. Mailing address only; no public clinic address.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://tccf-tnr.org/",
+    "https://tccf-tnr.org/what_we_do",
+    "https://tccf-tnr.org/resources",
+    "https://tccf-tnr.org/faq"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3314,6 +3357,77 @@
      "Humane Society of the Flint Hills",
      "https://www.humanesocietyflinthills.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Topeka": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Helping Hands Humane Society Community Clinic",
+     "https://www.hhhstopeka.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Topeka Community Cat Fix",
+     "https://tccf-tnr.org/",
+     "recorded"
+    ],
+    [
+     "K-State Shelter Medicine and Community Outreach Program",
+     "https://www.ksvhc.org/about/shelter-medicine/",
+     "already have"
+    ],
+    [
+     "All Paws Reunited",
+     "https://www.allpawsreunited.com/",
+     "no prices or services published"
+    ],
+    [
+     "City of Topeka Police Animal Control",
+     "https://www.topeka.org/tpd/?p=289",
+     "no prices or services published"
+    ],
+    [
+     "Shawnee County",
+     "https://www.shawneecountyks.org/",
+     "page would not load"
+    ],
+    [
+     "Vetco Animal Hospital at Petco Topeka",
+     "https://stores.petco.com/ks/topeka/vet-hospital-topeka-ks-1692.html",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Westwood": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Great Plains SPCA Low Cost Public Spay/Neuter",
+     "https://www.greatplainsspca.org/low-cost-public-spay-neuter-services/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://www.prckc.org/",
+     "already have"
+    ],
+    [
+     "VEG Overland Park (Veterinary Emergency Group)",
+     "https://veg.com/locations/kansas/overland-park",
+     "already have"
+    ],
+    [
+     "City of Mission Animal Control",
+     "https://missionks.org/city-services/animal-control-and-pets",
+     "no prices or services published"
     ]
    ]
   }
