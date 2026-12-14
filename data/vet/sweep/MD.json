@@ -1568,6 +1568,135 @@
     "https://www.hswcmd.org/contact-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "SPCA/Humane Society of Prince George's County Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Forestville",
+   "street": "8210 D'Arcy Road",
+   "zip": "20747",
+   "phone": "301.262.5625",
+   "service_area": "Prince George's County and nearby; mailing address is a P.O. box in Bowie",
+   "run_by": "all-volunteer nonprofit humane society; clinic fees fund its programs",
+   "about": "The SPCA/Humane Society of Prince George's County runs a low-cost clinic in Forestville that has altered nearly 35,000 animals. It holds outdoor shot clinics, usually on the first Sunday of the month, with appointments required, offering rabies, distemper and microchips at flat prices. It also does low-cost spay and neuter surgery for dogs and cats by application, and a $50 feral cat package. The society receives no state or county funds. Its page for the next clinic said the January 3 shot clinic might move to a new Upper Marlboro clinic, so check its status page the day before.",
+   "services": [
+    "low-cost vaccination clinics",
+    "rabies and distemper vaccines",
+    "microchips",
+    "spay/neuter for dogs and cats",
+    "feral cat spay/neuter package"
+   ],
+   "eligibility": "Shot clinics need an appointment; pay by card or cash, no checks; dogs on leash and cats in secure carriers. Spay/neuter requires submitting an application and waiting for confirmation: an email that the application was received is not an appointment. Feral cats must arrive in a trap; stray cats do not automatically qualify.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies or distemper (DHPP/FVRCP) vaccine, each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (spay/neuter, ear tip, rabies and distemper vaccines)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "refundable trap loan deposit",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines: register for an appointment through the society's shots page (registration opens in advance of each clinic). Spay/neuter: submit the online application and wait for a confirming reply. Feral cats: email the society's feral program.",
+   "hours": "Shot clinics usually first Sunday of the month, 10:00am-1:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Card or cash; no checks.",
+   "species": "dogs and cats",
+   "website": "https://www.pgspca.org/clinic/",
+   "src": [
+    "https://www.pgspca.org/clinic/",
+    "https://www.pgspca.org/clinic/shots/",
+    "https://www.pgspca.org/clinic/spay_neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Spay Spa & Neuter Nook",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Crofton",
+   "street": "1656 Village Green",
+   "zip": "21114",
+   "phone": "443-607-6496",
+   "service_area": "Maryland, including Anne Arundel and Prince George's counties; also works with rescue and shelter partners",
+   "run_by": "nonprofit clinic, medical arm of Rude Ranch Animal Rescue (501(c)(3))",
+   "about": "Spay Spa & Neuter Nook is a nonprofit spay and neuter clinic that has served people and animals since 2001 and moved to Crofton on January 1, 2026. It says its dog and cat prices include surgery, a veterinary exam, anesthesia, pre-operative pain treatment, laser therapy afterward and pain medication to go home. It also offers rabbit surgery and, by appointment only, vaccines and specialty surgeries. It says it saves clients an estimated $300 per surgery compared with a full-service clinic. Appointments are booked online.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "vaccines by appointment",
+    "specialty surgeries by appointment",
+    "pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male dog neuter, 1-40 lbs",
+     "price": "$99.99 and $200 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 41-70 lbs",
+     "price": "$99.99 and $240 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 1-40 lbs",
+     "price": "$99.99 and $220 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$99.99 and $90 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$99.99 and $100 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male rabbit",
+     "price": "$99.99 and $150 both shown",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female rabbit",
+     "price": "$99.99 and $175 both shown",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online or call 443-607-6496.",
+   "hours": "Mon-Thu 7:00am-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "website": "https://www.spayspa.org/",
+   "src": [
+    "https://www.spayspa.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2106,6 +2235,102 @@
      "Hunt Valley Animal Hospital",
      "https://www.hunt-valley-animal-hospital.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Hyattsville": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SPCA/Humane Society of Prince George's County Clinic",
+     "https://www.pgspca.org/clinic/",
+     "recorded"
+    ],
+    [
+     "Spay Spa & Neuter Nook",
+     "https://www.spayspa.org/",
+     "recorded"
+    ],
+    [
+     "Prince George's County Animal Services Division spay/neuter and vaccine clinics",
+     "https://www.princegeorgescountymd.gov/departments-offices/environment/animal-services/pet-care-education/spaying-neuteri",
+     "page would not load"
+    ],
+    [
+     "Prince George's County Nibbles Nook pet pantry",
+     "https://www.princegeorgescountymd.gov/departments-offices/events/2026/12/nibbles-nook-pet-pantry",
+     "page would not load"
+    ],
+    [
+     "Humane Rescue Alliance spay and neuter (Washington, DC)",
+     "https://www.humanerescuealliance.org/spay-neuter",
+     "no prices or services published"
+    ],
+    [
+     "Spay Now",
+     "https://www.spaynow.com/",
+     "page would not load"
+    ],
+    [
+     "VCA College Park urgent care",
+     "https://www.vcahospitals.com/college-park/services/urgent-care",
+     "page would not load"
+    ],
+    [
+     "Bowie Spay & Neuter",
+     "https://bowiespay.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Laurel": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SPCA/Humane Society of Prince George's County Clinic",
+     "https://www.pgspca.org/clinic/",
+     "recorded"
+    ],
+    [
+     "Spay Spa & Neuter Nook",
+     "https://www.spayspa.org/",
+     "recorded"
+    ],
+    [
+     "Prince George's County Animal Services Division TNVR",
+     "https://princegeorgescountymd.gov/4090/Get-Help-with-TNVR",
+     "page would not load"
+    ],
+    [
+     "Prince George's County Nibbles Nook pet pantry",
+     "https://www.princegeorgescountymd.gov/departments-offices/events/2026/11/nibbles-nook-pet-pantry",
+     "page would not load"
+    ],
+    [
+     "Spay Now",
+     "https://www.spaynow.com/",
+     "page would not load"
+    ],
+    [
+     "Humane Rescue Alliance spay and neuter (Washington, DC)",
+     "https://www.humanerescuealliance.org/spay-neuter",
+     "no prices or services published"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://www.mdspca.org/",
+     "already have"
+    ],
+    [
+     "Bowie Spay & Neuter",
+     "https://bowiespay.com/",
+     "already have"
     ]
    ]
   }
