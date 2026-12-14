@@ -9879,6 +9879,116 @@
     "https://www.aspca.org/los-angeles-initiative/aspca-spay-neuter-services-la/los-angeles-county-mobile-spayneuter-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "SEAACA Public Vaccination and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Downey",
+   "street": "9777 Seaaca Street",
+   "zip": "90241",
+   "phone": "(562) 803-3301",
+   "website": "https://www.seaaca.org/",
+   "service_area": "Clinic is open to all owners and pets; SEAACA's animal control contract cities are Bell Gardens, Bellflower, Buena Park, Downey, Lakewood, La Palma, Montebello, Norwalk, Paramount, Pico Rivera, Santa Fe Springs, South El Monte, South Gate and Vernon",
+   "run_by": "Southeast Area Animal Control Authority (SEAACA), public animal control agency",
+   "about": "SEAACA, the animal control authority for a group of southeast Los Angeles County cities, runs a walk-in clinic at its Downey shelter for low-cost vaccines, microchips, deworming and flea control for dogs and cats. A veterinary exam is required before vaccines. It is a high-volume vaccine clinic rather than a full animal hospital, so pets with illness, medications, prior medical conditions or a history of vaccine reactions are turned away and sent to a regular veterinarian.",
+   "services": [
+    "dog vaccines (DAPPv, Lepto, Bordetella, K-9 influenza)",
+    "cat vaccines (FVRCPCh)",
+    "rabies vaccine with veterinarian rabies exam",
+    "roundworm treatment",
+    "flea control (Advantage)",
+    "microchips"
+   ],
+   "eligibility": "Open to the public, dogs and cats only. Healthy pets only: pets on medication or injected in the past 30 days (other than vaccines), with diagnosed conditions such as heart murmur, diabetes, kidney disease, seizures, autoimmune disease or allergies, a history of vaccine reactions, recent coughing, sneezing, vomiting or diarrhea, changes in appetite, severe dental disease, extreme weight, or aggression are not accepted. SEAACA may refuse service. Dogs on leash or harness, cats in carriers; bring previous vaccination records.",
+   "prices": [
+    {
+     "item": "veterinary exam (required for clinic vaccine services)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPv",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lepto",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella intranasal or injectable",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog roundworm",
+     "price": "$15.00 - $25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog K-9 influenza (limited supply)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog combination (DAPPv, Bordetella and roundworm)",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine (plus veterinarian rabies exam)",
+     "price": "$12.00 + $35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCPCh",
+     "price": "$28.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat roundworm",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat combination (FVRCPCh and roundworm)",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Advantage flea treatment, single dose (dog or cat)",
+     "price": "$20.00 + tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Advantage flea treatment, 4 month supply (dog or cat)",
+     "price": "$60.00 + tax",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in only, no appointment. The line may close earlier than posted when busy; hours can change, call to confirm.",
+   "hours": "Vaccination clinic Tue-Fri 10:00am-5:00pm, Sat 9:00am-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.seaaca.org/veterinarian-clinic/vaccinations",
+    "https://www.seaaca.org/veterinarian-clinic/clinic-hours",
+    "https://www.seaaca.org/veterinarian-clinic",
+    "https://www.seaaca.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -13784,6 +13894,59 @@
     [
      "Vetco Vaccination Clinic",
      "https://www.vetcoclinics.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Whittier": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SEAACA Public Vaccination and Microchip Clinic",
+     "https://www.seaaca.org/",
+     "recorded"
+    ],
+    [
+     "Los Angeles County Animal Care and Control",
+     "https://animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "CAMP LA (Community Animal Medicine Project, formerly SNPLA)",
+     "https://www.snpla.org/",
+     "already have"
+    ],
+    [
+     "ASPCA Los Angeles County Mobile Spay/Neuter Clinics",
+     "https://www.aspca.org/los-angeles-initiative/aspca-spay-neuter-services-la/los-angeles-county-mobile-spayneuter-services",
+     "already have"
+    ],
+    [
+     "Fix'n Fidos",
+     "https://www.fixnfidos.com/",
+     "closed"
+    ],
+    [
+     "betterTogether Forever",
+     "https://www.peopleandpetsbtf.org/",
+     "no prices or services published"
+    ],
+    [
+     "Firestone Animal Hospital",
+     "https://firestoneanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Leave No Paws Behind",
+     "https://leavenopawsbehind.org/",
+     "page would not load"
+    ],
+    [
+     "AM/PM Ideal Pet Care",
+     "https://www.ampmidealpetcare.com/",
      "page would not load"
     ]
    ]
