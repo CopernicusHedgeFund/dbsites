@@ -2353,6 +2353,54 @@
     "https://montgomerycountymd.gov/animalservices/Ownerresources/financialresources.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Animal Advocates of Howard County Free Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Ellicott City",
+   "phone": "410-880-2488",
+   "website": "https://www.animal-advocates.org/",
+   "service_area": "Howard County, with partner vets in surrounding counties; no residency requirement",
+   "run_by": "all-volunteer nonprofit",
+   "about": "Animal Advocates of Howard County is a volunteer-run nonprofit with no paid staff. Its spay and neuter page describes free surgery for owned pets of households under set income limits, a free program for pit bulls with no income test, and a free program for outdoor community cats. Owners outside Howard County can apply too, though they may be asked to book with a Howard County vet. People who do not qualify can write or call for a list of reduced-cost options, which may be farther away or have longer waits.",
+   "services": [
+    "free spay and neuter for income-qualified pet owners",
+    "free spay and neuter for pit bulls with no income requirement",
+    "free community cat spay and neuter",
+    "referrals to reduced-cost spay and neuter"
+   ],
+   "eligibility": "No residency requirement; open to people in surrounding counties. Free program: single person with no dependents who is not claimed as a dependent and earns under $30,000 a year; single head of household with dependents earning under $50,000; married couple with combined income under $50,000; proof of income required. Pit bulls: no income requirement. The group reserves the right to restrict or deny services.",
+   "prices": [
+    {
+     "item": "spay/neuter for income-qualified households",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter for pit bulls",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the online application or print, complete and mail it with proof of income; for pit bulls or community cats call 410-880-2488 option 3 or email the group; for reduced-cost help call option 2 or email with subject REDUCED COST S/N INFORMATION.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animal-advocates.org/info/display?PageID=623",
+    "https://www.animal-advocates.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3498,6 +3546,44 @@
      "Metropolitan Animal Emergency and Specialty Center",
      "https://www.thrivepetcare.com/locations/maryland/rockville/metropolitan-animal-emergency-and-specialty-center",
      "page would not load"
+    ]
+   ]
+  },
+  "Gaithersburg": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Animal Welfare League of Montgomery County Chompers Pet Food Bank",
+     "https://awlmc.org/chompers-pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Special Spay/Neuter Program",
+     "https://awlmc.org/spay-neuter-program/",
+     "already have"
+    ],
+    [
+     "Montgomery County Partners for Animal Well-Being (MCPAW)",
+     "https://mcpawmd.org/",
+     "already have"
+    ],
+    [
+     "Montgomery County Office of Animal Services Pet Food Assistance",
+     "https://montgomerycountymd.gov/animalservices/Ownerresources/financialresources.html",
+     "already have"
+    ],
+    [
+     "Spay Now",
+     "https://spaynow.com/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Gaithersburg",
+     "https://www.banfield.com/locations/veterinarians/md/gaithersburg/gsb",
+     "not low-cost"
     ]
    ]
   }
