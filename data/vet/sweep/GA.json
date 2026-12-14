@@ -3200,6 +3200,44 @@
     "https://www.lowndescounty.com/484/Animal-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "LifeLine Healthy Pets Free Events (DeKalb and Fulton)",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Atlanta",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://lifelineanimal.org/healthy-pets/",
+   "service_area": "DeKalb County and Fulton County, Georgia (separate events in each county)",
+   "run_by": "nonprofit (LifeLine Animal Project)",
+   "about": "LifeLine Animal Project holds Healthy Pets community events for DeKalb and Fulton County families to keep pets healthy and out of shelters. Each event gives dogs and cats free rabies and distemper-type vaccines, free microchips, vouchers for free spay or neuter surgery at LifeLine's two spay/neuter clinics, and free pet supplies such as food, leashes and collars. Lines can be long, dogs must be on leashes and cats in carriers. LifeLine reports the fall 2026 events helped 3,495 animals. Spring 2027 dates for both counties are still to be announced.",
+   "services": [
+    "free rabies vaccine for dogs and cats",
+    "free canine distemper/parvo or feline distemper vaccine",
+    "free microchips",
+    "vouchers for free spay or neuter surgery at LifeLine Spay & Neuter Clinics",
+    "free pet supplies including food, leashes and collars"
+   ],
+   "eligibility": "The page lists the services as free at the events and states no income or residency test; separate events are held for DeKalb and Fulton.",
+   "prices": [],
+   "booking": "Walk-up events; bring dogs on a leash and cats in a carrier. Spring 2027 dates for Healthy Pets DeKalb and Healthy Pets Fulton were still to be announced (December 2026).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lifelineanimal.org/healthy-pets/",
+    "https://dekalbanimalservices.com/pet-care/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3686,6 +3724,87 @@
      "Lowndes County government",
      "https://www.lowndescounty.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Stone Mountain": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "LifeLine Healthy Pets events",
+     "https://lifelineanimal.org/healthy-pets/",
+     "recorded"
+    ],
+    [
+     "DeKalb County Animal Services Free Pet Services",
+     "https://dekalbanimalservices.com/pet-care/",
+     "already have"
+    ],
+    [
+     "PALS Atlanta",
+     "https://www.palsatlanta.org/",
+     "already have"
+    ],
+    [
+     "Pet Buddies Food Pantry",
+     "https://www.petbuddiesfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Georgia Pet Food Pantry",
+     "https://www.georgiapetfoodpantry.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Snellville",
+     "https://www.veg.com/locations/georgia/snellville",
+     "no prices or services published"
+    ],
+    [
+     "Georgia SPOT Society",
+     "https://www.spotsociety.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Suwanee": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Georgia SPCA Suwanee",
+     "https://www.georgiaspca.org/",
+     "closed"
+    ],
+    [
+     "Planned PEThood of Georgia",
+     "https://www.plannedpethood.org/",
+     "already have"
+    ],
+    [
+     "Gwinnett County Pet Vaccine Clinics",
+     "https://www.gwinnettcounty.com/government/departments/community-services/animal-welfare/pet-vaccine-clinics",
+     "already have"
+    ],
+    [
+     "VCA Falcon Village Animal Hospital",
+     "https://vcahospitals.com/falcon-village/hospital",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Suwanee",
+     "https://www.banfield.com/veterinarians/ga/suwanee/joc",
+     "not low-cost"
+    ],
+    [
+     "Atlanta Humane Society",
+     "https://atlantahumane.org/",
+     "already have"
     ]
    ]
   }
