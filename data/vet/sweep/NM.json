@@ -543,6 +543,77 @@
     "https://www.valencianm.gov/?p=105"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Animal Humane New Mexico Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Albuquerque",
+   "street": "615 Virginia St. SE",
+   "zip": "87108",
+   "phone": "505-255-5523",
+   "website": "https://animalhumanenm.org/",
+   "service_area": "Albuquerque area; emergency pet food for families facing hardship",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Animal Humane New Mexico runs a volunteer-staffed pet food pantry on its main Albuquerque campus. It gives food to families going through hardship as emergency help, with the aim of keeping pets out of shelters. The organization says it distributes more than 420,000 free pet meals a year. The pantry sits in the Quonset Hut at the north end of the campus and is open two days a week, Thursday and Sunday mornings. Visitors are asked to follow a pantry agreement and code of conduct that the organization publishes on the same page.",
+   "services": [
+    "free emergency dog and cat food for families in hardship",
+    "volunteer-run pantry on the main Albuquerque campus"
+   ],
+   "eligibility": "Intended for families experiencing hardship; a pantry agreement and code of conduct applies.",
+   "prices": [],
+   "booking": "Walk in during pantry hours; call 505-255-5523 with questions.",
+   "hours": "Thursday and Sunday 10 a.m. to 12 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalhumanenm.org/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Animal Humane New Mexico Companion Care Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Albuquerque",
+   "street": "615 Virginia St. SE",
+   "zip": "87108",
+   "phone": "505-255-5523",
+   "website": "https://animalhumanenm.org/",
+   "service_area": "Albuquerque; held at the Pet Resource Center",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Animal Humane New Mexico holds Companion Care Clinics at its Pet Resource Center in Albuquerque on the first Thursday of every month. Vaccinations and microchips are completely free at these clinics, funded through the Petco Love Foundation. The vaccines offered are rabies, canine distemper/parvo and the feline upper respiratory combination. Owners sign up online for each monthly clinic. The organization also runs separate Pet Health Fairs in the greater Albuquerque area and other New Mexico communities, and lists both as low-cost or no-cost vaccine and microchip options.",
+   "services": [
+    "free rabies vaccine",
+    "free canine distemper/parvo (DAPPV) vaccine",
+    "free feline upper respiratory combo (FVRCP) vaccine",
+    "free microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "vaccinations and microchips at Companion Care Clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Sign up online for each monthly clinic through the link on the organization's Companion Care Clinics page.",
+   "hours": "First Thursday of every month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalhumanenm.org/vaccines-microchip-clinics/companion-care-clinics/",
+    "https://animalhumanenm.org/vaccines-microchip-clinics/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
