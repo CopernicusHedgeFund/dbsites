@@ -8972,6 +8972,39 @@
     "https://communityeffortanimalrescue.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "VCA California Veterinary Specialists - Murrieta Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Murrieta",
+   "street": "39809 Avenida Acacias, Suite E",
+   "zip": "92563",
+   "phone": "951-600-9803",
+   "website": "https://vcahospitals.com/california-veterinary-specialists-murrieta",
+   "service_area": "Murrieta, Temecula and southwest Riverside County",
+   "run_by": "VCA specialty and emergency veterinary hospital",
+   "about": "VCA California Veterinary Specialists in Murrieta is a specialty and emergency animal hospital on Avenida Acacias. Its own page lists hours as open 24 hours every day of the week and says emergency care is available day and night all year. Departments include emergency and critical care, surgery, internal medicine, cardiology and diagnostic imaging. Specialty visits need an appointment and a referral, while emergencies are seen directly. It is a full-price hospital, recorded here only as a confirmed round-the-clock emergency option for the Murrieta area.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "emergency surgery",
+    "internal medicine and cardiology",
+    "diagnostic imaging"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 951-600-9803 for emergencies; specialty visits need an appointment and referral.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/california-veterinary-specialists-murrieta/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12210,6 +12243,82 @@
      "San Francisco SPCA San Joaquin County Cat Vaccine Clinic",
      "https://www.sfspca.org/event/san-joaquin-county-cat-vaccine-clinic/",
      "closed"
+    ]
+   ]
+  },
+  "Menifee": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Riverside County Department of Animal Services",
+     "https://rcdas.org/",
+     "page would not load"
+    ],
+    [
+     "Supervisor Perez spay and neuter clinics",
+     "https://rivco4.org/node/2311",
+     "page would not load"
+    ],
+    [
+     "Animal Friends of the Valleys Low-Cost Spay/Neuter and Vaccine Clinic",
+     "https://www.afotv.org/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Murrieta",
+     "https://www.banfield.com/veterinarians/ca/murrieta/mur",
+     "not low-cost"
+    ],
+    [
+     "Nuevo Chip Chicks free microchip and vaccine clinics",
+     "https://abc7.com/post/free-pet-services-offered-thanks-nuevo-chip-chicks-inland-empire/14976417/",
+     "no prices or services published"
+    ],
+    [
+     "Riverside County Animal Services clinic page",
+     "https://rcdas.org/node/2886",
+     "page would not load"
+    ]
+   ]
+  },
+  "Murrieta": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA California Veterinary Specialists - Murrieta",
+     "https://vcahospitals.com/california-veterinary-specialists-murrieta/hospital",
+     "recorded"
+    ],
+    [
+     "SoCal Pet Hospital Murrieta",
+     "https://www.socalpethospital.com/services/urgent-care/",
+     "not low-cost"
+    ],
+    [
+     "Riverside County Animal Services vaccine clinics",
+     "https://rcdas.org/node/4236",
+     "page would not load"
+    ],
+    [
+     "Riverside County Animal Services spay neuter",
+     "https://rcdas.org/node/4211",
+     "page would not load"
+    ],
+    [
+     "Riverside County Animal Services microchip clinic",
+     "https://rcdas.org/node/3101",
+     "page would not load"
+    ],
+    [
+     "Animal Friends of the Valleys Low-Cost Spay/Neuter and Vaccine Clinic",
+     "https://www.afotv.org/",
+     "already have"
     ]
    ]
   }
