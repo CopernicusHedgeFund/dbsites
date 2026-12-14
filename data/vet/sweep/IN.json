@@ -1293,6 +1293,247 @@
     "https://www.wildcatvet.com/wellness-clinics/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "4 Precious Paws Low Cost Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Lafayette",
+   "street": "1474 Industrial Drive",
+   "zip": "47905",
+   "phone": "(765) 450-6750",
+   "website": "https://4preciouspaws.org/",
+   "service_area": "Greater Lafayette and Tippecanoe County; no residency limit stated",
+   "run_by": "nonprofit (501(c)(3), established 2016)",
+   "about": "4 Precious Paws is a Lafayette nonprofit that promotes spaying and neutering and sells spay/neuter surgery and vaccines at reduced prices. It runs surgery days on four weekdays and a no-appointment walk-in vaccine and wellness clinic on Wednesdays and Saturdays, with posted flat prices for exams, vaccines, wellness packages, tests, dewormers and microchips. Heartworm, flea and tick preventives can be bought during business hours. Feral and community cats have their own lower surgery price.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "feral and community cat spay/neuter",
+    "walk-in vaccine and wellness clinic",
+    "rabies, DAPPv, Bordetella and Lepto vaccines for dogs",
+    "rabies, FVRCP and FeLV vaccines for cats",
+    "heartworm test",
+    "FeLV/FIV test",
+    "microchips",
+    "heartworm, flea and tick preventives",
+    "dewormers"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam, first or single animal",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam, each additional animal (same visit)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam, intact animal",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine (3 years, proof of prior rabies vaccination required)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPv vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lepto vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog basic package (rabies and DAPPv, exam not included)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog mega package (rabies, DAPPv, Bordetella, Lepto, exam not included)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat indoor package (rabies 1 year and FVRCP, exam not included)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter, indoor cat or kitten (package with rabies, FVRCP, pain medication, flea prevention)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter, feral, barn or community cat (in live trap, ear-tipped)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 0-25 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 26-50 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 51-75 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 0-25 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 26-50 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 51-75 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by scheduled appointment (call 765-450-6750 or use the online scheduling link) with a $50 non-refundable deposit applied to the total; dogs dropped off 6:30-7:00am and cats 7:00-7:30am. Vaccine and wellness clinic is walk-in, no appointment needed.",
+   "hours": "Office Mon-Fri 9:00am-5:00pm; surgery days Mon, Tue, Thu, Fri 6:30am-5:00pm; walk-in vaccine/wellness clinic Wed 10:00am-4:00pm and Sat 8:00am-2:00pm",
+   "open_24h_confirmed": false,
+   "payment": "A 3.5% admin fee is added to card payments; cash avoids the fee.",
+   "species": "dogs and cats",
+   "src": [
+    "https://4preciouspaws.org/",
+    "https://4preciouspaws.org/about/",
+    "https://4preciouspaws.org/dog-clinic-pricing/",
+    "https://4preciouspaws.org/cat-clinic-pricing/",
+    "https://4preciouspaws.org/dog-spay-neuter-pricing/",
+    "https://4preciouspaws.org/cat-spay-neuter-pricing/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Almost Home Humane Society Pet Food Pantry and Microchipping",
+   "kinds": [
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Lafayette",
+   "street": "1705 S 2nd Street",
+   "zip": "47905",
+   "phone": "(765) 474-5222",
+   "website": "https://almosthomehumane.org/",
+   "service_area": "Tippecanoe County residents (food pantry)",
+   "run_by": "nonprofit humane society (formed 1939 as the Tippecanoe County Humane Association)",
+   "about": "Almost Home Humane Society runs a pet food pantry for low-income households on the first and third Wednesday of each month. Applicants fill out a form and, if approved, can receive pet food once a month; brands vary with donations. The shelter also microchips and registers pets with 24PetWatch during open hours without an appointment, and runs a trap-neuter-return program for community cats. It says it does not currently hold vaccine clinics.",
+   "services": [
+    "pet food pantry",
+    "microchip and 24PetWatch registration",
+    "trap-neuter-return program for community cats",
+    "rental cat traps"
+   ],
+   "eligibility": "Pantry: must be a Tippecanoe County resident, have a valid ID and two forms of proof of current address, and reapply after every four uses. Application and approval required; the shelter does not guarantee eligibility or availability.",
+   "prices": [
+    {
+     "item": "microchip and registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rental cat trap deposit (refunded when returned)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet food: complete the Pet Food Assistance Form and wait for approval; pickup on the 1st and 3rd Wednesday. Microchips: walk in during open hours, no appointment.",
+   "hours": "Tue-Fri 12pm-6pm, Sat 12pm-4pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://almosthomehumane.org/",
+    "https://almosthomehumane.org/pet-food-assistance",
+    "https://almosthomehumane.org/microchipping",
+    "https://almosthomehumane.org/tnr",
+    "https://almosthomehumane.org/low-cost-vaccinations"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Purdue University Veterinary Hospital Small Animal Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "West Lafayette",
+   "street": "625 Harrison Street",
+   "zip": "47907",
+   "phone": "765-494-1107",
+   "website": "https://vet.purdue.edu/hospital/small-animal/services/emergency.php",
+   "service_area": "Greater Lafayette and Indiana",
+   "run_by": "Purdue University College of Veterinary Medicine teaching hospital",
+   "about": "The Small Animal ER at Purdue's veterinary hospital says it is open 24/7/365 for testing and emergency outpatient care. ICU space is limited; if the ICU is full the ER team helps arrange transfer to another 24/7 facility the owner chooses. Call or text the emergency line. It does not accept referral cases from other 24/7 hospitals after 9:00 p.m. EST. Prices are not published on the page; appointment requests and estimates go through the clinic.",
+   "services": [
+    "24-hour emergency and critical care for dogs, cats and other small animals",
+    "ICU (limited space)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or text 765-494-1107; walk-in emergencies.",
+   "hours": "24 hours a day, 7 days a week, 365 days",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "small animals",
+   "src": [
+    "https://vet.purdue.edu/hospital/small-animal/services/emergency.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1364,6 +1605,49 @@
      "UrgentVet Greenwood",
      "https://urgentvet.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "West Lafayette": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "4 Precious Paws",
+     "https://4preciouspaws.org/",
+     "recorded"
+    ],
+    [
+     "Almost Home Humane Society",
+     "https://almosthomehumane.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society for Greater Lafayette",
+     "https://hs4gl.org/",
+     "recorded"
+    ],
+    [
+     "Purdue University Veterinary Hospital Small Animal ER",
+     "https://vet.purdue.edu/hospital/small-animal/services/emergency.php",
+     "recorded"
+    ],
+    [
+     "Purdue Small Animal Primary Care",
+     "https://www.vet.purdue.edu/hospital/small-animal/primary-care/about-us.php",
+     "not low-cost"
+    ],
+    [
+     "Pet Friendly Services of Indiana",
+     "https://www.petfriendlyservices.org/",
+     "already have"
+    ],
+    [
+     "Wildcat Valley Animal Clinic",
+     "https://www.alleycat.org/listing/wildcat-valley-animal-clinic/",
+     "already have"
     ]
    ]
   }
