@@ -2166,6 +2166,39 @@
     "https://vrcc.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "VCA Alameda East Veterinary Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Denver",
+   "street": "9770 East Alameda Avenue",
+   "zip": "80247",
+   "phone": "303-366-2639",
+   "website": "https://vcahospitals.com/alameda-east",
+   "service_area": "Denver metro, including Thornton and Lone Tree owners willing to travel; open to anyone",
+   "run_by": "private hospital group (VCA)",
+   "about": "VCA Alameda East is an animal hospital in southeast Denver whose own hours page lists every day of the week as open 24 hours. It runs an emergency and critical care department with services such as blood bank, transfusion therapy, continuous ECG monitoring, mechanical ventilation and oxygen therapy. It is a full-price hospital rather than a low-cost clinic, listed here as a round-the-clock option for owners in the Denver area who need an emergency room outside normal clinic hours. The site offers an online emergency pre-visit questionnaire to speed check-in.",
+   "services": [
+    "emergency and critical care open 24 hours every day",
+    "transfusion therapy and blood bank",
+    "continuous ECG monitoring and telemetry",
+    "mechanical ventilation and oxygen therapy",
+    "emergency pre-visit questionnaire online"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 303-366-2639 or use the emergency pre-visit questionnaire on the hospital's website.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/highlands-ranch/for-clients/your-visit/client-forms/emergency-room-questionnaire"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2601,6 +2634,112 @@
      "Foothills Animal Shelter Vaccine Clinic",
      "https://foothillsanimalshelter.org/vaccinations",
      "already have"
+    ]
+   ]
+  },
+  "Thornton": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VCA Thornton Animal Hospital",
+     "https://www.vcahospitals.com/thornton/hospital",
+     "not low-cost"
+    ],
+    [
+     "CityVet Thornton",
+     "https://www.cityvet.com/thornton/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Thornton",
+     "https://www.banfield.com/locations/veterinarians/co/thornton/bmf",
+     "not low-cost"
+    ],
+    [
+     "Sploot Vets Thornton",
+     "https://www.splootvets.com/locations/denver/thornton",
+     "not low-cost"
+    ],
+    [
+     "Adams County Animal Management",
+     "https://adamscountyco.gov/our-county/community-safety-wellbeing/neighborhood-services/animal-management/",
+     "no prices or services published"
+    ],
+    [
+     "Riverdale Animal Shelter (Adams County)",
+     "https://animalshelter.adcogov.org/",
+     "page would not load"
+    ],
+    [
+     "PetAid Colorado",
+     "https://www.petaidcolorado.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Colorado Veterinary Hospital at CSU Spur",
+     "https://humanecolorado.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ],
+    [
+     "Guardian Angel Veterinary Care",
+     "https://www.alleycat.org/listing/guardian-angel-veterinary-care/",
+     "already have"
+    ]
+   ]
+  },
+  "Lone Tree": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lone Tree Veterinary Medical Center",
+     "https://lonetreevet.com/",
+     "not low-cost"
+    ],
+    [
+     "CityVet Lone Tree",
+     "https://www.cityvet.com/lone-tree/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Denver SE Lone Tree",
+     "https://banfield.com/veterinarians/co/lone-tree/ltn",
+     "not low-cost"
+    ],
+    [
+     "VCA Douglas County Animal Hospital",
+     "https://vcahospitals.com/douglas-county/hospital",
+     "not low-cost"
+    ],
+    [
+     "Douglas County Sheriff's Office animal licensing",
+     "https://dcsheriff.net/?p=3756",
+     "no prices or services published"
+    ],
+    [
+     "Humane Colorado Buddy Center Castle Rock",
+     "https://humanecolorado.org/locations/buddy-center/",
+     "already have"
+    ],
+    [
+     "VCA Alameda East Veterinary Hospital",
+     "https://vcahospitals.com/alameda-east",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Littleton",
+     "https://veterinaryemergencygroup.com/locations/littleton-co",
+     "not low-cost"
     ]
    ]
   }
