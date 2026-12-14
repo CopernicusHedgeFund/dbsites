@@ -527,20 +527,20 @@
     "spay_neuter"
    ],
    "city": "Iowa City",
-   "phone": "",
    "website": "https://www.johnsoncountyhumaneiowa.org/",
    "service_area": "Johnson County, Iowa",
    "run_by": "nonprofit humane society",
-   "about": "Johnson County Humane Society is an Iowa City nonprofit focused on humane treatment of companion animals and community cats in Johnson County. Its Florence Unash Program subsidizes the cost of neutering dogs and cats for county residents who cannot reasonably afford the procedure. The society also runs trap-neuter-return work for community cat colonies and points owners to the Iowa Humane Alliance for low-cost community cat packages.",
+   "about": "Johnson County Humane Society is an Iowa City nonprofit focused on humane treatment of companion animals and community cats in Johnson County. Its Florence Unash Program subsidizes the cost of neutering dogs and cats for county residents who cannot reasonably afford the procedure. Its low-cost spay/neuter page lists walk-in hours Monday to Thursday mornings, with a temporary limit for community cats using the ear-tip package: one female per day and up to two males. The society also does trap-neuter-return for community cats.",
    "services": [
     "subsidized neutering for dogs and cats owned by Johnson County residents",
+    "walk-in spay/neuter with ear-tip package for community cats",
     "trap-neuter-return for community cats",
     "community cat colony management"
    ],
    "eligibility": "Owners must live in Johnson County and be unable to reasonably afford the neuter procedure; apply with the fillable Florence Unash Neuter Program form.",
    "prices": [],
-   "booking": "Download and complete the Florence Unash Neuter Program application form from the society's website.",
-   "hours": "",
+   "booking": "Download and complete the Florence Unash Neuter Program application form from the society's website. Walk-ins Monday-Thursday 7:15 am-10:00 am; community cats need the ear-tip package.",
+   "hours": "Walk-in Mon-Thu 7:15 am-10:00 am",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -864,6 +864,69 @@
     "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php",
     "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/animal_control_fees.php",
     "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/animal_surrenders.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "VEG Des Moines",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "West Des Moines",
+   "street": "6840 EP True Pkwy",
+   "zip": "50266",
+   "phone": "(515) 361-7951",
+   "website": "https://www.veg.com/lp/des-moines",
+   "service_area": "Des Moines metro",
+   "run_by": "Veterinary Emergency Group (VEG), private emergency hospital chain",
+   "about": "VEG Des Moines is a private emergency and urgent care animal clinic in West Des Moines that describes itself as a 24/7 emergency room for pets. Its page says it treats everything from accident wounds and vomiting to complex surgeries, and sees exotic pets as well as dogs and cats. Owners are invited to call and speak with a veterinarian before coming in. The site publishes no prices or payment-plan details on this page, so owners should ask about costs by phone.",
+   "services": [
+    "24/7 emergency care for pets",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (515) 361-7951 to speak with a veterinarian; the page presents it as an emergency room for any pet.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.veg.com/lp/des-moines",
+    "https://www.veg.com/locations/iowa/des-moines"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa State University Iron Dog Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Ames",
+   "street": "1809 S Riverside Dr",
+   "zip": "50011",
+   "phone": "515-294-4900",
+   "website": "https://vetmed.iastate.edu/vmc/",
+   "service_area": "Clients of the Lloyd Veterinary Medical Center in Ames; open to Iowa pet owners treated there",
+   "run_by": "Iowa State University College of Veterinary Medicine (student surgery club chapter)",
+   "about": "The Iron Dog Fund is a financial assistance fund tied to the Iowa State University veterinary teaching hospital in Ames. It was set up in 2012 and is kept up by the college's surgery club. Money from donations and an annual fall 5K supports care for hospitalized animals when a good outcome is possible but the owner cannot cover the cost. It helps cases where curative treatment exists and money is the only obstacle. The page does not list award amounts or an application process.",
+   "services": [
+    "financial help for hospitalized pets with a good prognosis",
+    "veterinary teaching hospital care in Ames"
+   ],
+   "eligibility": "Aimed at owners of animals hospitalized at the Lloyd Veterinary Medical Center where treatment options exist but are unaffordable; the page gives no income limits or application steps.",
+   "prices": [],
+   "booking": "The site publishes no application steps; call the hospital at 515-294-4900. Donations by phone: 515-294-2531.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals",
+   "src": [
+    "https://vetmed.iastate.edu/vmc/clients/giving-to-the-hospital/iron-dog-fund/"
    ],
    "checked": "December 2026"
   }
