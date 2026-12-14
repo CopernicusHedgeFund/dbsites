@@ -941,29 +941,32 @@
    "state": "FL",
    "name": "Brevard Humane Society Spay/Neuter & Wellness Clinic",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Cocoa",
    "street": "1020 Cox Rd",
    "zip": "32926",
    "phone": "(321) 636-3343 x206",
-   "website": "https://brevardhumanesociety.org/health-wellness",
-   "service_area": "Brevard County, including Palm Bay; the clinic says it is open to all area residents",
+   "website": "https://brevardhumanesociety.org/",
+   "service_area": "Brevard County; open to all area residents",
    "run_by": "nonprofit humane society",
    "about": "Brevard Humane Society has run a low-cost spay/neuter and wellness clinic since 2009, in a building behind its Cocoa adoption center. Licensed veterinary staff provide surgery, exams, vaccines, microchips, preventive medicine and nail trims, and the clinic says it is open to all area residents. Surgery runs Tuesday to Thursday, while Friday and Saturday are for wellness visits only. A grant program may help qualifying Brevard County residents with spay or neuter costs, using a 2026 application sent by email.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "dog and cat vaccines",
-    "heartworm and FeLV/FIV testing",
+    "cat and dog spay and neuter",
+    "canine and feline vaccines",
     "microchipping",
     "wellness exams",
+    "heartworm and FeLV/FIV testing",
     "deworming and fecal exams",
-    "nail trims"
+    "nail trims and ear cleaning",
+    "pet pharmacy",
+    "euthanasia and cremation through Heavenly Paws Chapel"
    ],
-   "eligibility": "Open to all area residents; the Spay/Neuter Grant Program is for qualifying Brevard County residents who submit the 2026 application.",
+   "eligibility": "Open to all area residents. Spay/neuter grant assistance is for qualifying Brevard County residents who submit the 2026 application.",
    "prices": [
     {
      "item": "cat spay",
@@ -1006,13 +1009,28 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine 1 year",
+     "item": "rabies vaccine (1 year)",
      "price": "$21.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine 3 year",
+     "item": "rabies vaccine (3 year)",
      "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP or FVRCP (1 year)",
+     "price": "$21.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$32.00",
      "as_shown": "December 2026"
     },
     {
@@ -1026,23 +1044,19 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "heartworm test",
-     "price": "$26.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "biohazard disposal fee",
-     "price": "$3.25",
+     "item": "nail trim",
+     "price": "$20.00",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call (321) 636-3343 x206 to schedule; last appointment is one hour before closing. Grant application goes to clinic.office@brevardhumanesociety.org.",
-   "hours": "Tue 8am-5pm, Wed 8am-6pm, Thu 8am-5pm (wellness and spay/neuter); Fri 9am-5pm and Sat 9am-4pm (wellness only); closed Sun and Mon",
+   "booking": "Call (321) 636-3343 x206 to schedule; last appointment is one hour before closing. Grant application is emailed to the clinic office.",
+   "hours": "Tue 8am-5pm, Wed 8am-6pm, Thu 8am-5pm (wellness and spay/neuter); Fri 9am-5pm and Sat 9am-4pm (wellness visits only); closed Sun and Mon",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://brevardhumanesociety.org/health-wellness"
+    "https://brevardhumanesociety.org/health-wellness",
+    "https://brevardhumanesociety.org/heavenly-paws-chapel/"
    ],
    "checked": "December 2026"
   },
