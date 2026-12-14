@@ -2057,6 +2057,81 @@
     "https://bluepearlvet.com/?p=125318"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Vetco Vaccination Clinic at Petco Arvada",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Arvada",
+   "street": "8031 Wadsworth Blvd E",
+   "zip": "80003",
+   "phone": "(303) 422-2159",
+   "website": "https://stores.petco.com/co/arvada/vaccinations-arvada-co-2428.html",
+   "service_area": "Arvada and nearby Denver-area communities",
+   "run_by": "Petco (in-store vaccination clinic)",
+   "about": "This in-store vaccination clinic inside the Petco on Wadsworth Boulevard in Arvada is advertised by Petco as a low-cost pet vaccination option. It sells routine vaccines and preventive tests for dogs and cats, either as bundled visit packages or one item at a time, and also offers microchipping and deworming. It does not handle emergencies or illness visits, and clinic availability varies, so visitors are told to book an appointment to be sure a vaccination team is on site that day.",
+   "services": [
+    "dog and puppy vaccine packages",
+    "a la carte dog and cat vaccines",
+    "heartworm and tick-borne disease testing",
+    "microchipping",
+    "deworming"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine, dog (plus license fees and tax)",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1, dog",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella, dog",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis, dog",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$54",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package (dogs due for distemper and rabies)",
+     "price": "$159",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1",
+     "price": "$105",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online through the Petco clinic page; the page says clinic availability varies.",
+   "hours": "Sun 9am-8pm; Mon-Sat 9am-9pm (store hours listed on the page)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/co/arvada/vaccinations-arvada-co-2428.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
