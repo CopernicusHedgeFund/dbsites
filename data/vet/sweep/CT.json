@@ -1132,6 +1132,129 @@
     "https://vcahospitals.com/veterinary-specialists-ct/primary/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "ValuePetVet Norwalk",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Norwalk",
+   "street": "17 Park Street",
+   "zip": "06851",
+   "phone": "203-939-9590",
+   "website": "https://valuepetvet.com/locations/norwalk/",
+   "service_area": "Norwalk and surrounding Fairfield County towns",
+   "run_by": "private veterinary hospital group that markets affordable care",
+   "about": "ValuePetVet Norwalk is a full-service animal hospital for dogs and cats that describes its mission as affordable veterinary care. It publishes a price table for wellness exams and vaccines and runs a separate lower-cost spay and neuter program with weight-based fees. Spay and neuter surgeries are done on set weekdays, with dropoff in the morning and same-day pickup. Deposits are required for exams and for every anesthetic procedure, and forfeited deposits go to its charity, The Nancy Animal Welfare Fund.",
+   "services": [
+    "wellness exams and vaccines",
+    "lower-cost spay and neuter for dogs and cats",
+    "sick pet and urgent care exams",
+    "dental care",
+    "microchipping",
+    "diagnostics including radiology and ultrasound"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "annual wellness exam",
+     "price": "$69.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "first visit annual wellness exam, new client",
+     "price": "$79.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year, dog or cat",
+     "price": "$31.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year, dog or cat",
+     "price": "$62.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella vaccine",
+     "price": "$37.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$31.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip done during wellness appointment",
+     "price": "$68.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, base price",
+     "price": "$199",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay, base price",
+     "price": "$269",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-25 lbs, base price",
+     "price": "$385",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-25 lbs, base price",
+     "price": "$475",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a medical or wellness visit, or a spay or neuter, online or call 203-939-9590. Deposits are required: $25 for exams, $100 for cat surgery and $150 for dog surgery, non-refundable and applied to the bill. Bloodwork is required for pets age 1 or older having surgery; antibiotics and medical waste fee are extra.",
+   "hours": "Tue, Thu, Fri 8:15am-4:00pm; every other Saturday 9:30am-2:30pm (alternates with the Monroe location)",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and major credit cards; CareCredit only for invoices of $800 or more; full payment due at the time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://valuepetvet.com/locations/norwalk/",
+    "https://valuepetvet.com/veterinary-services/low-cost-spay-neuter/spay-neuter-pricing-and-policies/",
+    "https://www.valuepetvet.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Reggie's Pet Project",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Norwalk",
+   "phone": "203-984-4574",
+   "website": "http://reggiespetproject.org/financial-assistance/",
+   "service_area": "Connecticut; based in Norwalk",
+   "run_by": "501(c)(3) charity",
+   "about": "Reggie's Pet Project is a Norwalk, Connecticut charity whose main focus is helping pet owners pay for urgent or critical veterinary care. Funding is only given when certain criteria are met. The site says grants are not available for routine care such as vaccinations or dental care, or for breeding programs, so it is meant for sudden serious illness and injury rather than wellness visits.",
+   "services": [
+    "financial assistance grants for urgent veterinary care",
+    "financial assistance grants for critical veterinary care"
+   ],
+   "eligibility": "Certain criteria must be met for funding; details are not listed on the page read. No grants for routine care such as vaccinations or dental care, or for breeding programs.",
+   "prices": [],
+   "booking": "Contact the organization by phone or through its website to ask about the application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "http://reggiespetproject.org/financial-assistance/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1823,6 +1946,92 @@
      "Connecticut Humane Society Pet Food Pantry Program",
      "https://cthumane.org/pet-food-pantry-program/",
      "already have"
+    ]
+   ]
+  },
+  "Norwalk": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "ValuePetVet Norwalk",
+     "https://valuepetvet.com/locations/norwalk/",
+     "recorded"
+    ],
+    [
+     "Reggie's Pet Project",
+     "http://reggiespetproject.org/financial-assistance/",
+     "recorded"
+    ],
+    [
+     "PAWS Pet Animal Welfare Society",
+     "https://www.pawsct.org/financial-aid",
+     "no prices or services published"
+    ],
+    [
+     "MedVet Norwalk",
+     "https://www.medvet.com/",
+     "already have"
+    ],
+    [
+     "VCA Veterinary Referral and Emergency Center",
+     "https://vcahospitals.com/veterinary-referral-and-emergency-center/hospital",
+     "already have"
+    ],
+    [
+     "PetSmart Veterinary Services Norwalk",
+     "https://www.petsmart.com/",
+     "not low-cost"
+    ],
+    [
+     "STARelief and Pet Assistance",
+     "https://starelief.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Stratford": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Nutmeg Spay/Neuter Clinic",
+     "https://www.alleycat.org/listing/nutmeg-spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic Stratford",
+     "https://stores.petco.com/ct/stratford/vaccinations-stratford-ct-1860.html",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare Community Clinic",
+     "https://www.vippetcare.com/",
+     "page would not load"
+    ],
+    [
+     "Town of Stratford domestic and feral cat resources",
+     "https://stratfordct.gov/page/domestic-and-feral-cat-resources",
+     "no prices or services published"
+    ],
+    [
+     "Stratford Animal Control",
+     "https://www.stratfordct.gov/page/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "STARelief and Pet Assistance",
+     "https://starelief.org/",
+     "already have"
+    ],
+    [
+     "Reggie's Pet Project",
+     "http://reggiespetproject.org/financial-assistance/",
+     "recorded"
     ]
    ]
   }
