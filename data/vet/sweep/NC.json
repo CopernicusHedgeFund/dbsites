@@ -559,36 +559,34 @@
   },
   {
    "state": "NC",
-   "prices": [],
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "checked": "December 2026",
-   "species": "dogs and cats",
    "name": "Animal Protection Society of Durham Community Spay and Neuter Assistance Program",
    "kinds": [
     "low_cost_vet",
     "spay_neuter"
    ],
    "city": "Durham",
-   "street": "",
-   "zip": "",
+   "street": "2117 E. Club Blvd.",
+   "zip": "27704",
    "phone": "919-560-0640",
    "website": "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
    "service_area": "Durham County",
    "run_by": "nonprofit animal protection society",
+   "hours": "Shelter hours: Mon-Tue 11am-5pm, Wed 11am-6pm, Thu-Fri 11am-5pm, Sat 10am-4pm, Sun closed",
    "about": "The Animal Protection Society of Durham runs a community spay and neuter assistance program that gives Durham County residents access to reduced-cost surgery they might not otherwise afford. A limited number of appointments are open each month, and owners apply online to be considered and are contacted with a date if one can be scheduled. Reduced-cost vouchers are funded partly by a grant from the Margaret T. Petrie Spaying and Neutering Foundation. The society also points owners to financing and aid lists on its Safety Net page.",
-   "services": [
-    "monthly community spay/neuter clinics by application",
-    "reduced-cost spay/neuter vouchers"
-   ],
-   "eligibility": "Durham County residents; apply for the limited monthly appointments. The shelter's home page notes other restrictions apply.",
-   "booking": "Fill out the online application on the spay/neuter page; staff reach out with a date if one can be scheduled. Questions: 919-560-0640.",
+   "species": "dogs and cats",
    "src": [
     "https://www.apsofdurham.org/pet-owner-resources/spay-neuter/",
     "https://www.apsofdurham.org/",
-    "https://www.apsofdurham.org/pet-owner-resources/safety-net/"
-   ]
+    "https://www.apsofdurham.org/pet-owner-resources/safety-net/",
+    "https://apsofdurham.org/"
+   ],
+   "checked": "December 2026",
+   "services": [
+    "discounted community spay and neuter surgery for dogs and cats by application",
+    "reduced-cost spay/neuter vouchers"
+   ],
+   "eligibility": "Durham residents; other restrictions apply per the shelter's home page.",
+   "booking": "Apply online through the shelter's spay and neuter program; call 919.560.0640 with questions."
   },
   {
    "state": "NC",
