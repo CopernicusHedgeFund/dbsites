@@ -10802,6 +10802,357 @@
     "https://valleyhumane.org/programs/about-animeals/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "city": "Anderson",
+   "street": "7449 Eastside Road",
+   "zip": "96007",
+   "phone": "(530) 241-1658",
+   "service_area": "Shasta County (Redding, Anderson and surrounding areas)",
+   "run_by": "nonprofit humane society (Haven Humane Society)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Haven Humane Society Low-Cost Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "website": "https://havenhumane.org/spay-neuter-clinic-1",
+   "about": "Haven Humane Society runs a low-cost spay and neuter clinic from its veterinary hospital near Redding, open to every household with no income test. Demand is high, so people join an online waitlist and staff call when a slot opens, with a wait of 12 to 18 months. Appointments cannot be made by phone, email or in person. Feral cats are handled in a separate program, and French bulldogs and rabbits are not accepted.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "pre-surgery rabies vaccine"
+   ],
+   "eligibility": "All households qualify; join the waitlist online. No feral cats (see TNR program), no French bulldogs, no rabbits. Puppies and kittens must be at least 2 months old.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 25-50 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-80 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 81-100 lbs",
+     "price": "$315",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 101 lbs",
+     "price": "$335",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 25-50 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-80 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 81-100 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 101 lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Sign up on the online waitlist; staff contact you when a slot opens (currently 12-18 months).",
+   "hours": "Veterinary hospital Mon-Thu 7:15am-5pm, closed 11:30am-12:30pm",
+   "src": [
+    "https://havenhumane.org/spay-neuter-clinic-1"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Anderson",
+   "street": "7449 Eastside Road",
+   "zip": "96007",
+   "phone": "(530) 241-2550",
+   "service_area": "Shasta County (Redding, Anderson and surrounding areas)",
+   "run_by": "nonprofit humane society (Haven Humane Society)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Haven Humane Society Shasta County Spay and Neuter Vouchers",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "website": "https://havenhumane.org/vouchers",
+   "about": "Haven Humane Society sells spay and neuter vouchers to Shasta County residents that take money off surgery at any veterinarian. Amounts depend on where you live, with separate vouchers for Redding, Anderson and unincorporated county addresses, plus a low-income voucher for Redding residents on MediCal, MediCare or CalFresh that works only at Haven's own hospital. Feral cat trappers have their own voucher.",
+   "services": [
+    "spay/neuter vouchers for any veterinarian",
+    "low-income voucher for Redding residents",
+    "feral cat trapper voucher"
+   ],
+   "eligibility": "Shasta County residents only. Dogs must be licensed. Low-income voucher needs a MediCal, MediCare or CalFresh card and is for Redding city limits; limit one per household per year.",
+   "prices": [
+    {
+     "item": "Redding voucher, any vet: cat discount (voucher costs $2)",
+     "price": "$25 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Redding voucher, any vet: dog discount",
+     "price": "$30 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Anderson voucher: cat discount (costs $2)",
+     "price": "$20 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Anderson voucher: dog discount",
+     "price": "$20 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Unincorporated Shasta County voucher: cat discount (costs $2)",
+     "price": "$20 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Unincorporated Shasta County voucher: dog discount",
+     "price": "$40 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Redding low-income voucher, Haven only: cat",
+     "price": "$50 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Redding low-income voucher, Haven only: dog",
+     "price": "$75 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Feral cat trapper voucher, Haven only",
+     "price": "$50 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy vouchers at Haven's Animal Regulation Department, (530) 241-2550.",
+   "hours": "Animal Receiving Mon-Sat 8am-5pm",
+   "src": [
+    "https://havenhumane.org/vouchers"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Anderson",
+   "street": "7449 Eastside Road",
+   "zip": "96007",
+   "phone": "(530) 241-1658",
+   "service_area": "Shasta County (Redding, Anderson and surrounding areas)",
+   "run_by": "nonprofit humane society (Haven Humane Society)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Haven Humane Society Walk-In Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "website": "https://havenhumane.org/vaccine-clinics",
+   "about": "Haven Humane Society holds a walk-in vaccine clinic on most Wednesdays that skips the office visit fee to keep prices low. It is first come, first served, with cats in carriers and no feral cats. Microchips are also available without an appointment Monday to Saturday at Receiving Building B. Clinic hours shift with the season, mornings from April to October and afternoons from November to March.",
+   "services": [
+    "dog and cat vaccines",
+    "rabies vaccine",
+    "microchips",
+    "heartworm and flea preventatives"
+   ],
+   "eligibility": "Walk-ins only; cats in carriers; no feral cats.",
+   "prices": [
+    {
+     "item": "dog DA2PP",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2LPP with lepto",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in, first come first served. Clinics on most Wednesdays (April-October 8-10am; November-March 2-4pm). Microchips Mon-Sat 8am-5pm at Receiving Building B.",
+   "hours": "Most Wednesdays; see site",
+   "src": [
+    "https://havenhumane.org/vaccine-clinics"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Anderson",
+   "street": "7449 Eastside Road",
+   "zip": "96007",
+   "phone": "(530) 241-1658",
+   "service_area": "Shasta County (Redding, Anderson and surrounding areas)",
+   "run_by": "nonprofit humane society (Haven Humane Society)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Haven Humane Society End of Life Services",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "website": "https://havenhumane.org/end-of-life-services",
+   "about": "Haven Humane Society's veterinary hospital offers pet euthanasia for animals with an irreparable injury, chronic illness or old age, in a private setting where families may stay with their pet. Appointments are required and availability is limited. It does not offer euthanasia for behavior problems such as aggression, and it does not run cremation, but staff can hold remains while you arrange it elsewhere.",
+   "services": [
+    "euthanasia",
+    "care of remains",
+    "family may be present"
+   ],
+   "eligibility": "Appointment required; for suffering from injury, illness or age, not behavior issues.",
+   "prices": [
+    {
+     "item": "euthanasia only",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with care of remains",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "care of remains only",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (530) 241-1658 to make an appointment.",
+   "hours": "Veterinary hospital Mon-Thu 7:15am-5pm, closed 11:30am-12:30pm",
+   "src": [
+    "https://havenhumane.org/end-of-life-services"
+   ]
+  },
+  {
+   "state": "CA",
+   "city": "Anderson",
+   "street": "7449 Eastside Road",
+   "zip": "96007",
+   "phone": "(530) 241-1658",
+   "service_area": "Shasta County (Redding, Anderson and surrounding areas)",
+   "run_by": "nonprofit humane society (Haven Humane Society)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Haven Humane Society Feral Cat TNR Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "website": "https://havenhumane.org/trap-neuter-release-program",
+   "about": "Haven Humane Society offers low-cost spay and neuter for feral and community cats on a first-come basis Monday to Thursday, taking seven cats a day, and a larger Feral Fiesta Day on the last Thursday of each month with up to 50 cats. Each cat gets surgery, a rabies vaccine, pain medication, a tattoo and an ear tip. Traps can be rented, and Anderson requires a caregiver permit.",
+   "services": [
+    "feral cat spay/neuter",
+    "rabies vaccine for each cat",
+    "cat trap rental"
+   ],
+   "eligibility": "Cats must arrive in a humane trap; limit two cats per person on regular days and five per household on Feral Fiesta Day. Shasta County vouchers may lower the fee.",
+   "prices": [
+    {
+     "item": "feral cat spay/neuter (without voucher)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental per week",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap deposit",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment. Check-in 7:15am Mon-Thu, arrive by 7:00am; Feral Fiesta Day last Thursday of each month.",
+   "hours": "Check-in 7:15am Mon-Thu",
+   "src": [
+    "https://havenhumane.org/trap-neuter-release-program"
+   ]
   }
  ],
  "cities2": {
@@ -15059,6 +15410,107 @@
      "BrightCare Animal ER",
      "https://www.brightcarevet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Redding": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Haven Humane Society Spay and Neuter Clinic",
+     "https://havenhumane.org/spay-neuter-clinic-1",
+     "recorded"
+    ],
+    [
+     "Haven Humane Society Spay and Neuter Vouchers",
+     "https://havenhumane.org/vouchers",
+     "recorded"
+    ],
+    [
+     "Haven Humane Society Vaccine Clinic",
+     "https://havenhumane.org/vaccine-clinics",
+     "recorded"
+    ],
+    [
+     "Haven Humane Society TNR Program",
+     "https://havenhumane.org/trap-neuter-release-program",
+     "recorded"
+    ],
+    [
+     "Haven Humane Society End of Life Services",
+     "https://havenhumane.org/end-of-life-services",
+     "recorded"
+    ],
+    [
+     "Haven Humane Society",
+     "https://havenhumane.org/",
+     "already have"
+    ],
+    [
+     "VCA Asher Animal Hospital Redding",
+     "https://vcahospitals.com/asher/hospital",
+     "not low-cost"
+    ],
+    [
+     "VCA Care Redding",
+     "https://vcahospitals.com/care-redding/hospital",
+     "not low-cost"
+    ],
+    [
+     "Shasta County Animal Regulation",
+     "https://www.shastacounty.gov/animal-regulation",
+     "page would not load"
+    ],
+    [
+     "Tehama County Animal Services Pet Food Pantry (Red Bluff)",
+     "https://www.tehama.gov/government/departments/animal-services/animal-care-laws-permits/pet-food-pantry",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Escondido": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "San Diego Humane Society Escondido Campus",
+     "https://www.sdhumane.org/services/low-cost-veterinary-services",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Community Veterinary Program",
+     "https://www.sdhumane.org/services/low-cost-veterinary-services",
+     "already have"
+    ],
+    [
+     "San Diego Humane Society Community Pet Pantry",
+     "https://sdhumane.org/services/community-pet-pantry/",
+     "already have"
+    ],
+    [
+     "Rancho Coastal Humane Society Brock's Community Pet Food Bank",
+     "https://rchumanesociety.org/pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Rancho Coastal Humane Society Veterinary Care Program",
+     "https://rchumanesociety.org/pet-food-bank/",
+     "already have"
+    ],
+    [
+     "San Diego Affordable Spay and Neuter Clinic (Escondido)",
+     "https://sdaffordablespayneuter.com/",
+     "page would not load"
+    ],
+    [
+     "City of Escondido",
+     "https://www.escondido.gov/",
+     "no prices or services published"
     ]
    ]
   }
