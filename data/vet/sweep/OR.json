@@ -910,6 +910,40 @@
     "https://washingtoncountyor.gov/hhs/news/local-organizations-work-together-spay-and-neuter-cats-and-kittens"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "VCA Northwest Veterinary Specialists Emergency & Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Clackamas",
+   "street": "16756 SE 82nd Drive",
+   "zip": "97015",
+   "phone": "503-656-3999",
+   "website": "https://vcahospitals.com/northwest-veterinary-specialists",
+   "service_area": "Clackamas County and the Portland metro area",
+   "run_by": "VCA Animal Hospitals specialty and emergency hospital",
+   "about": "A specialty and emergency animal hospital in Clackamas whose own site lists it as open 24 hours on every day of the week. Its emergency and critical care department provides round-the-clock supervision of critically ill pets, with ICU-style monitoring, oxygen therapy, mechanical ventilation, transfusion therapy and an in-house blood bank. It also runs specialty departments such as neurology, oncology, ophthalmology and internal medicine. The site publishes no prices.",
+   "services": [
+    "24-hour emergency and critical care",
+    "continuous ECG and blood pressure monitoring",
+    "oxygen therapy and mechanical ventilation",
+    "transfusion therapy and blood bank",
+    "specialty referral services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 503-656-3999 or visit; the site notes an emergency questionnaire form is available for clients.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/northwest-veterinary-specialists/departments/emergency-critical-care",
+    "https://vcahospitals.com/northwest-veterinary-specialists"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -996,6 +1030,102 @@
      "Pets of the Homeless",
      "https://petsofthehomeless.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Clackamas": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA Northwest Veterinary Specialists",
+     "https://vcahospitals.com/northwest-veterinary-specialists",
+     "recorded"
+    ],
+    [
+     "FIDO Pet Food Bank",
+     "https://www.clackamas.us/food-resources",
+     "recorded"
+    ],
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "no prices or services published"
+    ],
+    [
+     "Feral Cat Coalition of Oregon",
+     "https://www.feralcats.com/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (ASAP)",
+     "https://www.asapmetro.org/spay-save/",
+     "already have"
+    ],
+    [
+     "Cat Adoption Team Spay & Neuter Clinic",
+     "https://www.catadoptionteam.org/",
+     "already have"
+    ],
+    [
+     "Multnomah County Animal Services low-cost resource list",
+     "https://www.multcopets.org/spayneuter",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society for Southwest Washington Financial Support",
+     "https://southwesthumane.org/services/financial-support",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Lake Oswego": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "no prices or services published"
+    ],
+    [
+     "VCA Northwest Veterinary Specialists",
+     "https://vcahospitals.com/northwest-veterinary-specialists",
+     "already have"
+    ],
+    [
+     "Feral Cat Coalition of Oregon",
+     "https://www.feralcats.com/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (ASAP)",
+     "https://www.asapmetro.org/spay-save/",
+     "already have"
+    ],
+    [
+     "Cat Adoption Team Spay & Neuter Clinic",
+     "https://www.catadoptionteam.org/",
+     "already have"
+    ],
+    [
+     "DoveLewis Emergency Animal Hospital",
+     "https://www.dovelewis.org/",
+     "already have"
+    ],
+    [
+     "Oregon Humane Society",
+     "https://www.oregonhumane.org/",
+     "page would not load"
+    ],
+    [
+     "FIDO Pet Food Bank",
+     "https://www.clackamas.us/food-resources",
+     "already have"
     ]
    ]
   }
