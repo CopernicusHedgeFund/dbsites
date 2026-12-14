@@ -2513,6 +2513,136 @@
     "https://www.harleyshopefoundation.org/pet-assistance-colorado"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Hamlett Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "city": "Colorado Springs",
+   "street": "3660 Citadel Dr N",
+   "zip": "80909",
+   "phone": "(719) 475-1800",
+   "website": "https://hamlettsn.wixsite.com/clinic",
+   "service_area": "Greater Colorado Springs area, including Monument and the Tri-Lakes area; the SNIPCS voucher is for Colorado Springs residents",
+   "run_by": "nonprofit (501(c)(3)) spay and neuter clinic",
+   "about": "Nonprofit clinic serving the Colorado Springs area since 1977. It offers a limited set of services: low-cost spay and neuter surgery for dogs, cats and rabbits, walk-in vaccines, microchips and end-of-life care. Grant programs cover free surgery for seniors and for feral cats, and reduced-cost surgery for low-income households. It is not a full-service veterinary clinic and does not see sick pets.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "walk-in vaccine clinics",
+    "microchips",
+    "FeLV, FIV and heartworm testing",
+    "deworming",
+    "nail trims",
+    "euthanasia and cremation",
+    "free spay/neuter for seniors 65 and older (SNFFS)",
+    "free feral cat spay/neuter fund",
+    "SNIPCS subsidized spay/neuter vouchers for low-income Colorado Springs households"
+   ],
+   "eligibility": "SNFFS (free surgery): owners 65 or older, photo ID and proof of income, application approved before scheduling. SNIPCS: low-income Colorado Springs residents, photo ID and proof of household income (tax return, two recent pay stubs, SSI/SSDI letter or unemployment documentation). Both limited to two animals per household per year. Feral fund: only cats that cannot be picked up or touched. Standard services are open to everyone.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-25 lbs",
+     "price": "$155.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 2-25 lbs",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 26-50 lbs",
+     "price": "$225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit neuter",
+     "price": "$175.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 3 year",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1 year (cat)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP",
+     "price": "$32.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip including enrollment",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia up to 40 lbs",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIPCS co-pay cat neuter",
+     "price": "$22.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIPCS co-pay cat spay",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIPCS co-pay dog neuter",
+     "price": "$27.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNIPCS co-pay dog spay",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgeries need an appointment, booked online or by phone. Vaccine clinics are walk-in, first come first served. Grant and voucher programs need an approved application first (reviewed in 2 to 3 business days).",
+   "hours": "Vaccine clinics Tue-Fri 9:30-11:30am and 1:00-3:00pm; select Saturdays 8:00-11:30am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://hamlettsn.wixsite.com/clinic",
+    "https://hamlettsn.wixsite.com/clinic/surgery-rates",
+    "https://hamlettsn.wixsite.com/clinic/vaccines-rates",
+    "https://hamlettsn.wixsite.com/clinic/vaccines-and-wellness",
+    "https://hamlettsn.wixsite.com/clinic/programs",
+    "https://hamlettsn.wixsite.com/clinic/snipcs",
+    "https://hamlettsn.wixsite.com/clinic/end-of-life-services",
+    "https://hamlettsn.wixsite.com/clinic/contact-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3140,6 +3270,54 @@
      "Colorado Pet Pantry",
      "https://coloradogives.org/pet",
      "already have"
+    ]
+   ]
+  },
+  "Monument": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Tri-Lakes Cares",
+     "https://tri-lakescares.org/",
+     "not low-cost"
+    ],
+    [
+     "CareVet of Palmer Lake",
+     "https://www.carevet.com/palmer-lake/",
+     "not low-cost"
+    ],
+    [
+     "VCA Front Range Animal Hospital",
+     "https://vcahospitals.com/front-range/hospital",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of the Pikes Peak Region",
+     "https://www.hsppr.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://www.coloradogives.org/pet/overview",
+     "already have"
+    ],
+    [
+     "El Paso County Public Health",
+     "https://www.elpasocountyhealth.org/",
+     "no prices or services published"
+    ],
+    [
+     "Springs Rescue Mission",
+     "https://springsrescuemission.org/",
+     "no prices or services published"
+    ],
+    [
+     "Hamlett Spay & Neuter Clinic",
+     "https://hamlettsn.wixsite.com/clinic",
+     "recorded"
     ]
    ]
   }
