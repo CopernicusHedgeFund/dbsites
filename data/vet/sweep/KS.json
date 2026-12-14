@@ -940,18 +940,18 @@
    "name": "Prairie Paws Salina Low-Cost Spay/Neuter",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Salina",
-   "street": "",
-   "zip": "",
-   "phone": "",
+   "street": "329 N 2nd St",
+   "zip": "67401",
+   "phone": "785-826-6535",
    "website": "https://www.prairiepaws.org/salina-low-cost-spay-neuter",
    "service_area": "Salina, Kansas clinics; the page does not limit them by county",
    "run_by": "nonprofit animal shelter",
-   "about": "Prairie Paws Animal Shelter runs low-cost spay and neuter clinics in Salina one to two times a week. The set price includes surgery, a rabies vaccine, a microchip and a distemper-parvo vaccine for dogs or FVRCP vaccine for cats, plus three days of pain medication and records at pickup. Owners apply online, choose a clinic date inside the application, can add up to five animals, and prepay by card one week ahead once approved. Cats and dogs have separate morning drop-off and afternoon pickup windows.",
+   "about": "Prairie Paws Animal Shelter runs low-cost spay and neuter clinics in Salina one to two times a week. The set price includes surgery, a rabies vaccine, a microchip and a distemper-parvo vaccine for dogs or FVRCP vaccine for cats, plus three days of pain medication and records at pickup. Owners apply online, choose a clinic date inside the application, can add up to five animals, and prepay by card one week ahead once approved. Cats and dogs have separate morning drop-off and afternoon pickup windows. Prairie Paws took over operation of the Salina animal shelter from the city on December 13, 2026; the clinic price shown took effect that day.",
    "services": [
     "spay and neuter for dogs and cats",
     "rabies vaccine included",
@@ -973,12 +973,14 @@
     }
    ],
    "booking": "Complete the online application and surgical consent, selecting a clinic date; if approved, prepay by the emailed link one week before. Cats drop off 8:15-8:30am, pick up 4:30-5:30pm; dogs drop off 8:30-8:45am, pick up 3:00-4:00pm.",
-   "hours": "",
+   "hours": "Shelter Mon-Sat 9am-6pm, Sun 1-5pm; spay/neuter clinics run 1-2 times a week",
    "open_24h_confirmed": false,
    "payment": "Credit or debit card prepayment due one week before the clinic.",
    "species": "dogs and cats",
    "src": [
-    "https://www.prairiepaws.org/salina-low-cost-spay-neuter"
+    "https://www.prairiepaws.org/salina-low-cost-spay-neuter",
+    "https://www.prairiepaws.org/contact-us",
+    "https://www.salina-ks.gov/salina-animal-shelter-transition"
    ],
    "checked": "December 2026"
   },
