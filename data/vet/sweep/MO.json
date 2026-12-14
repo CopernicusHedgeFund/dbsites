@@ -1410,6 +1410,35 @@
     "https://fchsmo.org/services/microchipping/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "HEAL KC Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Independence",
+   "website": "https://healkc.org/get-help",
+   "service_area": "No geographic restriction; serves people, rescues and shelters across the Kansas City and Independence area",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "HEAL KC is a small nonprofit in Independence that gives dog and cat food to families who are struggling to feed their pets, with the goal of keeping pets out of shelters. The food is meant to supplement what an owner already has to get through the month. The group has no specific income test and no residency rule. Monthly support requires proof of spay or neuter and a current rabies vaccine, and people with an urgent food need are asked to get in touch. It also helps people find free and low-cost spay and neuter programs.",
+   "services": [
+    "dog and cat food pantry",
+    "urgent pet food requests",
+    "help finding free and low-cost spay/neuter programs",
+    "trap-neuter-vaccinate-return outreach for community cats"
+   ],
+   "eligibility": "No specific financial criteria; for people struggling to feed their pets. Monthly support requires proof of spay/neuter and an up-to-date rabies vaccine. No geographic restriction.",
+   "prices": [],
+   "booking": "Submit an outreach request through the Get Help page at healkc.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://healkc.org/get-help"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2229,6 +2258,82 @@
     [
      "Operation Spot (OpSPOT)",
      "https://opspot.org/",
+     "already have"
+    ]
+   ]
+  },
+  "St. Peters": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 1,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "St. Charles County Pet Adoption Center Low-Cost Spay/Neuter, Microchip and Pet F",
+     "https://www.sccmo.org/1783/Pet-Food-Pantry",
+     "already have"
+    ],
+    [
+     "Pound Pals Spay Neuter Info page",
+     "https://poundpals.org/resources/spay-neuter-info/",
+     "already have"
+    ],
+    [
+     "Carol House Quick Fix Pet Clinic",
+     "https://stlspayneuter.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Missouri Operation SNIP",
+     "https://hsmo.org/operation-snip/",
+     "already have"
+    ],
+    [
+     "Operation Spot (OpSPOT)",
+     "https://opspot.org/",
+     "already have"
+    ],
+    [
+     "Animal Emergency Clinic O'Fallon",
+     "https://www.animalemergencyclinicofallon.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Independence": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "HEAL KC Pet Food Pantry",
+     "https://healkc.org/get-help",
+     "recorded"
+    ],
+    [
+     "Independence Animal Services",
+     "https://www.independencemo.gov/government/city-departments/animal-services/frequently-asked-questions-animal-services",
+     "already have"
+    ],
+    [
+     "Fix'em KC",
+     "https://fixemkc.org/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prc.kc.gov/",
+     "already have"
+    ],
+    [
+     "Spay & Neuter Collaborative of Kansas City (SNCKC)",
+     "https://snckc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
      "already have"
     ]
    ]
