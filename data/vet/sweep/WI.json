@@ -2055,6 +2055,57 @@
     "https://wchspets.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Fox Valley Humane Association",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Appleton",
+   "street": "N115 Two Mile Road",
+   "zip": "54914",
+   "phone": "(920) 733-1717",
+   "website": "https://www.foxvalleypets.org/",
+   "service_area": "Outagamie, Calumet and Winnebago counties",
+   "run_by": "nonprofit humane society",
+   "about": "Fox Valley Humane Association is a nonprofit shelter and resource center in Appleton that helps local families with several low-cost and free services. Its Spay-Neuter Assistance Program offers low-cost surgery for dogs and cats owned by residents of Outagamie, Calumet and Winnebago counties, booked online with a $50 non-refundable deposit. A trap-neuter-return program fixes and vaccinates feral and outdoor cats for a flat fee, and a pet food pantry gives food and supplies to low-income households. Its low-cost vaccine clinics are paused for now.",
+   "services": [
+    "spay-neuter assistance program for dogs and cats",
+    "trap-neuter-return for feral and outdoor cats",
+    "pet food pantry for low-income households"
+   ],
+   "eligibility": "Spay/neuter and TNR are for residents of Outagamie, Calumet and Winnebago counties; the pet food pantry is for low-income families and individuals in the Fox Valley area experiencing hardship.",
+   "prices": [
+    {
+     "item": "TNR spay/neuter with rabies, FVRCP, parasite treatment and ear tip, per cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at SNAP appointment if not current",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable booking deposit for SNAP surgery, applied to total",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "SNAP: book online; if no appointments show, it is fully booked (offered Mon, Tue, Wed and Fri). TNR: submit the form on the TNR page and wait for email before trapping, expect 1-2 months. Pet food pantry: call (920) 733-1717 ext. 100.",
+   "hours": "Pet food pantry pickup Tue-Sat 1-4:30pm; animal intake Mon-Fri 10-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "SNAP accepts cash, debit and credit card; checks and CareCredit not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.foxvalleypets.org/services/snap/",
+    "https://www.foxvalleypets.org/services/tnr/",
+    "https://www.foxvalleypets.org/services/pet-food-pantry/",
+    "https://www.foxvalleypets.org/services/low-cost-vaccine-clinics/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2700,6 +2751,44 @@
      "Point Area Veterinary Clinic",
      "https://www.pointareavet.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Appleton": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Fox Valley Humane Association",
+     "https://www.foxvalleypets.org/",
+     "recorded"
+    ],
+    [
+     "Neenah Animal Shelter",
+     "https://www.neenahanimalshelter.org/",
+     "no prices or services published"
+    ],
+    [
+     "Crossroads Veterinary Clinic",
+     "https://crossroadsvet.org/",
+     "not low-cost"
+    ],
+    [
+     "Apple Valley Veterinary Clinic",
+     "https://www.applevalleyvetclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Helping Paws Pantry",
+     "https://helpingpawspantry.site/",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Fox Valley",
+     "https://bluepearlvet.com/hospital/fox-valley-wi/",
+     "already have"
     ]
    ]
   }
