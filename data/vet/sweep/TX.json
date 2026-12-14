@@ -5087,6 +5087,170 @@
     "https://www.spayneutersociety.com/other-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Concho Valley PAWS SNIP Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "San Angelo",
+   "street": "3134 N US Hwy 67",
+   "zip": "76905",
+   "phone": "325-656-7387",
+   "website": "https://www.cvpaws.org/",
+   "service_area": "San Angelo and Tom Green County; vouchers are used at four participating clinics in San Angelo and Christoval",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Concho Valley PAWS sells discounted spay and neuter vouchers to low-income and fixed-income households through its SNIP program. A voucher pays for the surgery, annual vaccines, a rabies shot and a microchip, and a 24-hour pain injection is given at surgery. Buyers choose the clinic when they buy the voucher: the PAWS SNIP clinic next to the city animal shelter, Western Veterinary Clinic, River Oaks Veterinary Clinic or San Angelo Veterinary Hospital. Supply is limited each month and set by the clinics, and vouchers are good for 30 days.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "annual vaccines (DHPPV for dogs, FVRCP for cats)",
+    "rabies vaccination",
+    "microchip with registration",
+    "24-hour pain injection at surgery"
+   ],
+   "eligibility": "Intended for low-income or fixed-income households. Limited vouchers per month by gender and weight, as set by the clinics.",
+   "prices": [
+    {
+     "item": "cat neuter voucher",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay voucher",
+     "price": "$90.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "senior cat voucher (male or female)",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 25 lbs",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lbs",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 25-50 lbs",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 25-50 lbs",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-75 lbs",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-75 lbs",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 75+ lbs",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 75+ lbs",
+     "price": "$140.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "senior dog voucher (male or female)",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra pain medication after surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy a voucher in person at the PAWS adoption center (cash or card), or email to check availability. Seniors or people with limited mobility can email to arrange a voucher by mail. Then book surgery at the chosen clinic.",
+   "hours": "Voucher sales Tue-Fri 12pm-6pm and Sat 11am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or cards accepted for vouchers.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cvpaws.org/spay-neuter-vouchers",
+    "https://www.cvpaws.org/snip"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Concho Valley PAWS Compassion Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "San Angelo",
+   "street": "3134 N US Hwy 67",
+   "zip": "76905",
+   "phone": "325-656-7387",
+   "website": "https://www.cvpaws.org/compassion-fund",
+   "service_area": "San Angelo area",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "A fund run by Concho Valley PAWS that pays for emergency veterinary treatment for pets whose owners cannot afford it. Owners repay the fund over time in monthly installments, with smaller shares for seniors, one-parent and lower-income households. The fund does not cover parvo, panleukopenia, heat stroke in dogs kept outdoors, or non-emergency problems. The site notes that San Angelo has no after-hours emergency vet clinic and that PAWS does not respond to after-hours requests.",
+   "services": [
+    "emergency veterinary care assistance",
+    "approved-before-treatment payment to the veterinary clinic"
+   ],
+   "eligibility": "Owner must have applied for CareCredit through the vet clinic and been denied or approved for only part of the bill. Approval is needed before treatment starts. Owner agrees to spay or neuter the pet once healthy and to provide photos usable in fundraising. Repayment: balance after donations divided by 24 monthly payments. Seniors on fixed incomes repay 25% of the balance (at least $10 a month); one-parent households or households under $25,000 annual income repay 40% (at least $20 a month). Unsheltered pet owners in the Unsheltered Pets Program are not required to make regular payments.",
+   "prices": [],
+   "booking": "Complete the online application on the Compassion Fund page; completion does not guarantee approval.",
+   "hours": "Tue-Fri 12pm-6pm, Sat 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Repayment plan to the fund as described under eligibility.",
+   "species": "pets",
+   "src": [
+    "https://www.cvpaws.org/compassion-fund"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Kerrville Pets Alive! Emergency Medical Assistance",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Kerrville",
+   "street": "2926 Memorial Blvd",
+   "zip": "78028",
+   "phone": "844-572-7387",
+   "website": "https://kerrvillepetsalive.org/pet-resources/",
+   "service_area": "Kerr County residents",
+   "run_by": "volunteer-run nonprofit",
+   "about": "Kerrville Pets Alive! offers single-incident financial help for pet medical emergencies when the owner's own veterinarian is not available and money is the barrier. Requests are judged case by case and the group can deny help at any time. Pets must be spayed or neutered before or after receiving help, unless the pet is too young, old, vulnerable or sick.",
+   "services": [
+    "single-incident emergency medical assistance for pets",
+    "case-by-case financial help when the owner's own vet is unavailable"
+   ],
+   "eligibility": "Owner must live in Kerr County and the situation must be a medical emergency. Spay or neuter required unless the pet is too young, old, vulnerable or too sick.",
+   "prices": [],
+   "booking": "Email or message the group through Facebook or Instagram to request help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://kerrvillepetsalive.org/pet-resources/",
+    "https://kerrvillepetsalive.org/about-us/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
