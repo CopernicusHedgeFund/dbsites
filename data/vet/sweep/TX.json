@@ -6845,6 +6845,93 @@
     "https://www.killeentexas.gov/783/Pet-Food-and-Supply-Assistance"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Vaccination Station",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Dallas",
+   "phone": "(877) 494-1001",
+   "website": "https://vaccinationstation.com/",
+   "service_area": "Dallas-Fort Worth area monthly stops including Cleburne, Weatherford, Benbrook, Saginaw, Keller, Mineral Wells and Farmers Branch",
+   "run_by": "veterinarian-owned mobile vaccination clinic",
+   "about": "Low-cost mobile vaccination clinic for dogs and cats that visits set locations around the Dallas-Fort Worth area once a month on Saturdays or Sundays, 9am-4pm, mostly in feed store parking lots. In Cleburne it stops at Russell Feed and Supply, 1731 N Main St, on the fourth Sunday of each month. Visits are first come, first served with no appointment, and the clinic says it adds no exam, office-visit or sales-tax charges. It also offers microchips, fecal and heartworm tests, and flea, tick and heartworm products.",
+   "services": [
+    "rabies and core dog and cat vaccines",
+    "microchip with registration",
+    "heartworm and fecal testing",
+    "heartworm, flea and tick preventives",
+    "vaccine packages for dogs and cats"
+   ],
+   "eligibility": "Free rabies vaccine for pets of active and retired military, firefighters, teachers and police officers with photo ID; the pet must be on the account under that person's name.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPPv",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Super Dog package",
+     "price": "$108",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Combo package (rabies, DAPPv, bordetella)",
+     "price": "$64",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Basic package (rabies, FVRCP)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Combo package",
+     "price": "$58",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$28",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment needed; first come, first served. New clients can pre-register online. Dogs on secure leashes, cats in carriers.",
+   "hours": "Monthly stops, Saturdays and Sundays 9am-4pm; Cleburne stop fourth Sunday of the month",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards, debit cards and checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://vaccinationstation.com/",
+    "https://vaccinationstation.com/products-services",
+    "https://vaccinationstation.com/about-vaccination-station",
+    "https://vaccinationstation.com/faqs"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
