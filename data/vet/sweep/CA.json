@@ -8797,6 +8797,50 @@
     "https://care4paws.org/petassistance/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Kitty Bungalow Free Community Cat TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Los Angeles",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.kittybungalow.org/tnr",
+   "service_area": "South Los Angeles ZIP codes 90001, 90002, 90003, 90005, 90006, 90007, 90008, 90010, 90011, 90016, 90018, 90019, 90036, 90037, 90043, 90044, 90047, 90056, 90059, 90062 and 90089",
+   "run_by": "nonprofit (Kitty Bungalow Charm School for Wayward Cats)",
+   "about": "Kitty Bungalow runs a trap-neuter-return program for community cats in a list of South Los Angeles ZIP codes and says the service is at no cost to the public. A visit includes spay or neuter surgery, FVRCP and rabies vaccines, a required ear tip, a trap and cover if needed, and transport to and from its partner clinic, with overnight recovery for approved partners. It lends traps for a refundable deposit and sends its own team mainly to large colonies of ten or more cats, hoarding cases, and owners who are disabled, elderly or unable to handle traps.",
+   "services": [
+    "free spay or neuter for community cats",
+    "FVRCP and rabies vaccines with ear tip",
+    "trap loan program",
+    "trapping help for large colonies and people unable to trap"
+   ],
+   "eligibility": "Community (unowned, free-roaming) cats in the listed South LA ZIP codes. Staff trapping help is prioritised for people with 10+ cats, hoarding or large-scale cases, and owners who are disabled, elderly or unable to use traps.",
+   "prices": [
+    {
+     "item": "TNR services for community cats",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap loan deposit",
+     "price": "$125 (refundable; $100 refunded on return per the site)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the TNR Services Application on the Kitty Bungalow site; apply separately for a trap loan.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.kittybungalow.org/tnr"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11752,6 +11796,112 @@
      "Santa Barbara County Animal Services",
      "https://www.countyofsb.org/2217/Animal-Services",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Huntington Beach": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "OC Animal Care",
+     "https://animalcare.oc.gov/",
+     "already have"
+    ],
+    [
+     "HEART (Healthcare & Emergency Animal Rescue Team)",
+     "https://heart4pets.org/",
+     "already have"
+    ],
+    [
+     "Vet Care Pet Clinic",
+     "https://vetcarepetclinic.com/",
+     "already have"
+    ],
+    [
+     "OC Animal Allies Spay and Neuter Voucher Program",
+     "https://animalcare.oc.gov/education-resources/spayneuter-vaccination-clinics",
+     "already have"
+    ],
+    [
+     "Orange County Humane Society",
+     "http://www.ochumanesociety.com/",
+     "not low-cost"
+    ],
+    [
+     "Livewell Animal Hospital of Huntington Beach",
+     "https://www.livewellanimal.com/our-locations/huntington-beach-ca/huntington-beach/contact/",
+     "not low-cost"
+    ],
+    [
+     "Huntington Beach Animal Care Center",
+     "https://www.huntingtonbeachca.gov/residents/animal-care-center/",
+     "page would not load"
+    ],
+    [
+     "Crossroads Animal Emergency",
+     "https://www.crossroadsanimalemergency.com/",
+     "page would not load"
+    ],
+    [
+     "City of Costa Mesa Trap-Neuter-Return",
+     "https://www.costamesaca.gov/government/departments-and-divisions/police/animal-services-unit/trap-neuter-return",
+     "page would not load"
+    ]
+   ]
+  },
+  "Inglewood": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "ASPCA Spay/Neuter Clinic South Los Angeles",
+     "https://clinic.aspca.org/clinics/los-angeles/south-la",
+     "already have"
+    ],
+    [
+     "Inland Valley Humane Society & SPCA Low-Cost Veterinary Care",
+     "https://www.ivhsspca.org/low-cost-vet",
+     "already have"
+    ],
+    [
+     "Kitty Bungalow Free Community Cat TNR Program",
+     "https://www.kittybungalow.org/tnr",
+     "recorded"
+    ],
+    [
+     "FixNation",
+     "https://fixnation.org/",
+     "closed"
+    ],
+    [
+     "Stray Cat Alliance",
+     "https://straycatalliance.org/resources/trap-neuter-return/",
+     "no prices or services published"
+    ],
+    [
+     "TippedEars",
+     "https://www.tippedears.org/",
+     "no prices or services published"
+    ],
+    [
+     "SEAACA",
+     "https://www.seaaca.org/our-facility/resources",
+     "no prices or services published"
+    ],
+    [
+     "Michelson Found Animals Foundation",
+     "https://www.foundanimals.org/spay-neuter-tnr",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency and Specialty listings in Inglewood",
+     "https://vcahospitals.com/animal-specialty-group-los-angeles/departments/emergency-critical-care",
+     "page would not load"
     ]
    ]
   }
