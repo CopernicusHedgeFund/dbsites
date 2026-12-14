@@ -3918,6 +3918,61 @@
     "https://pawstinleypark.org/faq/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Champaign County Humane Society Pet Food Pantry, Microchips and Requested Euthanasia",
+   "kinds": [
+    "pet_food",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Champaign",
+   "street": "4003 Kearns Dr",
+   "zip": "61822",
+   "phone": "217-344-7297",
+   "website": "https://www.cuhumane.org/",
+   "service_area": "Champaign County, Illinois (pantry is for Champaign County residents)",
+   "run_by": "nonprofit humane society",
+   "about": "Champaign County Humane Society is an open-admission animal shelter that also offers a few services for pet owners in the community. Its pet food pantry gives out donated food, and supplies on a limited basis, to Champaign County residents in short-term urgent need. The shelter implants microchips for a flat fee by appointment and, when a private veterinarian is not an option, its licensed technicians perform owner-requested euthanasia for a set fee, also by appointment. The shelter's own spay and neuter appointments and feral-cat surgeries are currently paused, and it points owners to Champaign County Animal Control for low-cost surgery.",
+   "services": [
+    "emergency pet food pantry with limited supplies",
+    "dog and cat microchip implants",
+    "owner-requested euthanasia for dogs, cats and small animals",
+    "feral cat trap rental program"
+   ],
+   "eligibility": "Pantry: Champaign County residents in temporary, urgent need who agree not to acquire additional animals while using the program; food is available once per month and not beyond 3 consecutive months. Euthanasia: owner must surrender ownership of the animal first and cannot be present, and the shelter decides whether euthanasia is warranted.",
+   "prices": [
+    {
+     "item": "microchip implant, dog or cat",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "requested euthanasia, dog",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "requested euthanasia, cat",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "requested euthanasia, small animal",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: speak with the free-food program coordinator by phone, then pick up within seven days of being notified. Microchips and euthanasia: appointment required, call 217-344-7297.",
+   "hours": "Shelter hours Mon, Wed, Thu, Fri 2pm-7pm; Sat-Sun noon-5pm; closed Tuesdays and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats; small animals for euthanasia",
+   "src": [
+    "https://www.cuhumane.org/programs-and-services/pet-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4832,6 +4887,82 @@
      "Cook County Paw-Some Pets Project",
      "https://www.cookcountyil.gov/pawsomepets",
      "closed"
+    ]
+   ]
+  },
+  "Champaign": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Champaign County Humane Society",
+     "https://www.cuhumane.org/",
+     "recorded"
+    ],
+    [
+     "Champaign County Animal Control Low Cost Vaccine and Spay/Neuter Program",
+     "https://champaigncountyil.gov/AnimalControl/ACservices.php",
+     "already have"
+    ],
+    [
+     "CATsNAP Spay/Neuter Referral Service and Feral Cat Program",
+     "https://catsnap.org/spay-neuter-information/",
+     "already have"
+    ],
+    [
+     "University of Illinois Community Medicine Spay/Neuter Program",
+     "https://vetmed.illinois.edu/hospital/shelter-medicine/",
+     "already have"
+    ],
+    [
+     "University of Illinois Veterinary Teaching Hospital Small Animal Emergency and C",
+     "https://vetmed.illinois.edu/hospital/veterinary-teaching-hospital/emergency-24-7/",
+     "already have"
+    ],
+    [
+     "University of Illinois Primary Care South Clinic",
+     "https://vetmed.illinois.edu/hospital/veterinary-teaching-hospital/primary-care-dogs-cats/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Champaign",
+     "https://www.banfield.com/veterinarians/il/champaign/chm",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Decatur": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Decatur and Macon County Spay/Neuter Clinic, TNR and Pet Food ",
+     "https://www.hsdmc.org/",
+     "already have"
+    ],
+    [
+     "City of Decatur",
+     "https://www.decaturil.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Macon County government",
+     "https://www.maconcountyil.gov/",
+     "page would not load"
+    ],
+    [
+     "Sterile Feral Foundation",
+     "https://www.sterileferalfoundation.org/",
+     "page would not load"
+    ],
+    [
+     "University of Illinois Community Medicine Spay/Neuter Program",
+     "https://vetmed.illinois.edu/hospital/shelter-medicine/",
+     "not low-cost"
     ]
    ]
   }
