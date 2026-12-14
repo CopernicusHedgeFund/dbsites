@@ -1697,6 +1697,337 @@
     "https://www.spayspa.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "city": "Salisbury",
+   "street": "5130 Citation Dr",
+   "zip": "21804",
+   "phone": "410-749-7603",
+   "website": "https://wicomicohumane.org/",
+   "service_area": "Wicomico County, MD and nearby Eastern Shore",
+   "run_by": "nonprofit humane society",
+   "checked": "2026-12-14",
+   "name": "Humane Society of Wicomico County Spay/Neuter and Immunization Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "about": "The Humane Society of Wicomico County runs a low-cost surgery and shots clinic at its Salisbury shelter. Spay and neuter surgery for cats and dogs is priced by sex and weight, and it is booked through a waitlist. The site says dogs are not being taken at this time, so call before counting on a dog slot. The clinic also sells single vaccines, feline leukemia and FIV testing and microchips at flat prices. It says it is not a full-service animal hospital and may decline surgery for medical reasons found at the pre-operation check. Pets are dropped off in the morning and picked up in the afternoon.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter (waitlist; dogs not being taken at this time)",
+    "rabies vaccine",
+    "distemper vaccine",
+    "K9 bordetella vaccine",
+    "feline leukemia and FIV test",
+    "microchip"
+   ],
+   "eligibility": "No residency rule stated on the page. Waitlist only; dogs not being accepted at the time of checking.",
+   "prices": [
+    {
+     "item": "cat spay, female",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter, male",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 5-20 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 21-40 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 41-70 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 71-90 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, 91+ lbs",
+     "price": "$275-$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 5-20 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 21-40 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 41-50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 51-65 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, 66+ lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies shot with spay/neuter",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies shot only",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia and FIV test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline and K9 distemper vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "K9 bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 410-749-7603 to join the waitlist.",
+   "hours": "Office: Tue-Fri 9:30am-5pm, Sat 11am-4pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit or debit card only, due at pickup. No checks.",
+   "species": [
+    "cats",
+    "dogs"
+   ],
+   "src": "https://wicomicohumane.org/services/spay-and-neuter/"
+  },
+  {
+   "state": "MD",
+   "city": "Salisbury",
+   "street": "5130 Citation Dr",
+   "zip": "21804",
+   "phone": "410-749-7603",
+   "website": "https://wicomicohumane.org/",
+   "service_area": "Wicomico County, MD and nearby Eastern Shore",
+   "run_by": "nonprofit humane society",
+   "checked": "2026-12-14",
+   "name": "Humane Society of Wicomico County Euthanasia and Cremation",
+   "kinds": [
+    "low_cost_vet",
+    "euthanasia"
+   ],
+   "about": "The Humane Society of Wicomico County offers humane euthanasia at an owner's request, done by technicians certified in humane euthanasia, by appointment only. Prices rise with the pet's weight and depend on whether the owner picks euthanasia alone, euthanasia with shared (mass) cremation, or euthanasia with private cremation and return of the ashes. For pets that have already died, it also offers cremation, either mass or private. Both services are listed with flat prices by weight band on the shelter's own site.",
+   "services": [
+    "euthanasia",
+    "mass cremation",
+    "private cremation with ashes returned"
+   ],
+   "eligibility": "By appointment only.",
+   "prices": [
+    {
+     "item": "euthanasia only, up to 25 lbs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, 26-50 lbs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, 51-75 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, 75-100 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, 100+ lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with mass cremation, up to 25 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with mass cremation, 26-50 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with mass cremation, 51-75 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with mass cremation, 75-100 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with mass cremation, 100+ lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation, up to 25 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation, 26-50 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation, 51-75 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation, 75-100 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation, 100+ lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation only, up to 25 lbs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation only, 26-50 lbs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation only, 51-75 lbs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation only, 75-100 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass cremation only, 100+ lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation only, up to 25 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation only, 26-50 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation only, 51-75 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation only, 75-100 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation only, 100+ lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment; call 410-749-7603.",
+   "hours": "Office: Tue-Fri 9:30am-5pm, Sat 11am-4pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": [
+    "dogs",
+    "cats",
+    "other pets"
+   ],
+   "src": "https://wicomicohumane.org/services/euthanasia-cremation/"
+  },
+  {
+   "state": "MD",
+   "city": "Salisbury",
+   "street": "5130 Citation Dr",
+   "zip": "21804",
+   "phone": "410-749-7603",
+   "website": "https://wicomicohumane.org/",
+   "service_area": "Wicomico County, MD and nearby Eastern Shore",
+   "run_by": "nonprofit humane society",
+   "checked": "2026-12-14",
+   "name": "Humane Society of Wicomico County Pet Food Bank, Trap Rental and Vaccine Clinic",
+   "kinds": [
+    "pet_food",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "about": "The Humane Society of Wicomico County keeps a pet food bank for county residents who need help feeding their animals. Stock includes dry dog and cat food, litter and sometimes small-animal food. Sign-up takes a short form plus proof of residence shown in person, and the shelter copies an ID. It also rents cat traps for strays and feral cats against a refundable cash deposit, and it usually holds a vaccine clinic on the third Thursday of each month, though some months have no set date. Call ahead for what is in stock.",
+   "services": [
+    "pet food bank (dry dog and cat food, litter)",
+    "cat trap rental",
+    "monthly vaccine clinic (usually 3rd Thursday)"
+   ],
+   "eligibility": "Food bank: Wicomico County pet owners; proof of residence in person and a short sign-up form.",
+   "prices": [
+    {
+     "item": "cat trap rental deposit, refunded on return",
+     "price": "$50 cash",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 410-749-7603 before pickup so items are ready.",
+   "hours": "Animal visiting: Tue-Fri 11am-5pm, Sat 11am-4pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": [
+    "dogs",
+    "cats",
+    "small animals"
+   ],
+   "src": "https://wicomicohumane.org/services/food-bank-vaccines-and-trap-rental/"
   }
  ],
  "cities2": {
@@ -2523,6 +2854,97 @@
      "Montgomery County SafeKeep Program",
      "https://www.montgomerycountymd.gov/animalservices/Ownerresources/SNFProgram.html",
      "page would not load"
+    ]
+   ]
+  },
+  "Salisbury": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Humane Society of Wicomico County Spay/Neuter and Immunization Clinic",
+     "https://wicomicohumane.org/services/spay-and-neuter/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Wicomico County Euthanasia and Cremation",
+     "https://wicomicohumane.org/services/euthanasia-cremation/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Wicomico County Pet Food Bank, Trap Rental and Vaccine Clinic",
+     "https://wicomicohumane.org/services/food-bank-vaccines-and-trap-rental/",
+     "recorded"
+    ],
+    [
+     "Pets ER Salisbury",
+     "https://petservet.com/",
+     "not low-cost"
+    ],
+    [
+     "VCA Delmarva Veterinary Referral and Emergency",
+     "https://vcahospitals.com/delmarva",
+     "not low-cost"
+    ],
+    [
+     "Maryland Department of Agriculture fact sheet for Humane Society of Wicomico Cou",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+     "already have"
+    ],
+    [
+     "Worcester County Humane Society",
+     "https://worcesterhumane.org/",
+     "page would not load"
+    ],
+    [
+     "WBOC Wicomico pet food assistance news",
+     "https://www.wboc.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Severna Park": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 1,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SPCA of Anne Arundel County Spay/Neuter Clinic",
+     "https://aacspca.org/",
+     "already have"
+    ],
+    [
+     "SPCA of Anne Arundel County Pet Food Bank and Low Cost Vaccine Clinic",
+     "https://aacspca.org/pet-food-bank/",
+     "page would not load"
+    ],
+    [
+     "Anne Arundel County Animal Services Rabies and Microchip Clinic",
+     "https://www.aacounty.org/node/6787",
+     "already have"
+    ],
+    [
+     "Anne Arundel County Animal Services Pet Food/Supply Assistance",
+     "https://www.aacounty.org/node/6786",
+     "already have"
+    ],
+    [
+     "Anne Arundel County Animal Services Spay and Neuter Services",
+     "https://aacounty.org/node/6790",
+     "already have"
+    ],
+    [
+     "Spay Spa & Neuter Nook",
+     "https://www.spayspa.org/",
+     "already have"
+    ],
+    [
+     "Anne Arundel Veterinary Emergency Clinic (AAVEC)",
+     "https://www.aavec.com/",
+     "already have"
     ]
    ]
   }
