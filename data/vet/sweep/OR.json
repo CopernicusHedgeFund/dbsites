@@ -1514,6 +1514,37 @@
     "https://www.animalshelterpartners.com/application"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "The Pixie Project Pixie Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Portland",
+   "street": "510 NE MLK Blvd",
+   "zip": "97232",
+   "phone": "503-542-3432",
+   "website": "https://www.pixieproject.org/",
+   "service_area": "Portland metro",
+   "run_by": "nonprofit animal adoption center and rescue",
+   "about": "The Pixie Project is a Portland nonprofit adoption center and rescue that runs an on-site clinic aimed at low-income and homeless pet owners. The clinic provides essential veterinary care and low-cost spay/neuter surgeries so pets can stay with their families. Pixie says it takes no government funding and currently works by appointment only, with staff reachable by phone or email.",
+   "services": [
+    "veterinary care for low-income and homeless pet owners",
+    "low-cost spay and neuter surgeries"
+   ],
+   "eligibility": "Clinic is described as serving low-income and homeless pet owners.",
+   "prices": [],
+   "booking": "By appointment only; call 503-542-3432 or email the shelter's published info address.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pixieproject.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1982,6 +2013,54 @@
      "Marion-Polk Food Share",
      "https://www.marionpolkfoodshare.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "West Linn": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital West Linn",
+     "https://www.banfield.com/locations/veterinarians/or/west-linn/wlo",
+     "not low-cost"
+    ],
+    [
+     "VCA West Linn Animal Hospital",
+     "https://vcahospitals.com/west-linn/services/primary-care",
+     "not low-cost"
+    ],
+    [
+     "Cat Adoption Team Spay & Neuter Clinic",
+     "https://catadoptionteam.org/services/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Oregon Humane Spay & Neuter",
+     "https://www.oregonhumane.org/services/spay-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+     "https://www.asapmetro.org/spay-save/",
+     "already have"
+    ],
+    [
+     "Multnomah County Animal Services",
+     "https://www.multcopets.org/pet-food-assistance-resources",
+     "recorded"
+    ],
+    [
+     "The Pixie Project",
+     "https://www.pixieproject.org/",
+     "recorded"
     ]
    ]
   }
