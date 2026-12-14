@@ -11153,6 +11153,159 @@
    "src": [
     "https://havenhumane.org/trap-neuter-release-program"
    ]
+  },
+  {
+   "state": "CA",
+   "name": "Valley Veterinary Hospital Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Modesto",
+   "street": "1635 Tully Rd",
+   "zip": "95351",
+   "phone": "(209) 575-0100",
+   "website": "https://valleyvetmodesto.com/vaccination-clinic",
+   "service_area": "Modesto, Ceres, Ripon, Riverbank and the rest of Stanislaus County",
+   "run_by": "private veterinary hospital (Valley Veterinary Hospital)",
+   "about": "Valley Veterinary Hospital in Modesto runs a separate vaccination clinic on Mondays, Wednesdays and Saturdays that offers routine dog and cat shots at set, posted prices. Owners phone the hospital to schedule a slot. The clinic covers rabies, distemper-parvo, oral Bordetella, canine influenza and leptospirosis for dogs and rabies and feline distemper shots, with or without feline leukemia, for cats.",
+   "services": [
+    "dog vaccines (rabies, DA2PP, Bordetella, canine influenza, leptospirosis)",
+    "cat vaccines (rabies, FVRCP, FeLV)"
+   ],
+   "eligibility": "Call to schedule.",
+   "prices": [
+    {
+     "item": "dog rabies",
+     "price": "$34.45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP",
+     "price": "$33.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella (oral)",
+     "price": "$34.45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog canine influenza",
+     "price": "$66.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$33.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies",
+     "price": "$34.45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$37.35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP + FeLV",
+     "price": "$89.40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 209-575-0100 to schedule.",
+   "hours": "Vaccination clinic Mon and Wed 9am-12pm and 2-6pm; Sat 8am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://valleyvetmodesto.com/vaccination-clinic",
+    "https://valleyvetmodesto.com/hours"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Butte Humane Society Fix It Program",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Chico",
+   "street": "13391 Garner Ln",
+   "zip": "95973",
+   "phone": "(530) 206-3090",
+   "website": "https://buttehumane.org/fix-it-program/",
+   "service_area": "Butte County residents",
+   "run_by": "nonprofit humane society (Butte Humane Society)",
+   "about": "Butte Humane Society's Fix It Program covers the full cost of spay or neuter surgery for ten pets each month, chosen at random from applications. It is open only to Butte County residents. Applications open on the first business day of each month and close on the 14th, and the application on the site lists the guidelines and qualifications. Funding comes from local donors and a Duffield Foundation grant.",
+   "services": [
+    "free spay/neuter for selected applicants",
+    "monthly random drawing"
+   ],
+   "eligibility": "Butte County residents only; apply between the 1st business day and the 14th of each month.",
+   "prices": [],
+   "booking": "Fill out the application on the website during the monthly window.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Surgery cost covered for the ten pets selected each month.",
+   "species": "dogs and cats",
+   "src": [
+    "https://buttehumane.org/fix-it-program/",
+    "https://buttehumane.org/spay-neuter-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Valley Veterinary Hospital Feline Low-Cost Spay and Neuter",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Modesto",
+   "street": "1635 Tully Rd",
+   "zip": "95351",
+   "phone": "(209) 575-0100",
+   "website": "https://valleyvetmodesto.com/feline-low-cost-spay-neuter",
+   "service_area": "Modesto, Ceres, Ripon, Riverbank and the rest of Stanislaus County",
+   "run_by": "private veterinary hospital (Valley Veterinary Hospital)",
+   "about": "Valley Veterinary Hospital in Modesto offers a low-cost spay and neuter program for cats only, with a flat posted price for each surgery, so owners know the cost before they book. Every surgical patient must have a rabies vaccine, which the hospital gives at a discounted rate. Owners call the hospital to schedule their cat. Dogs are not part of this program, and the hospital serves Stanislaus County communities.",
+   "services": [
+    "cat spay",
+    "cat neuter",
+    "discounted rabies vaccine for surgery patients"
+   ],
+   "eligibility": "Cats only; rabies vaccine required before surgery.",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$132.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with surgery",
+     "price": "$22",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 209-575-0100.",
+   "hours": "Mon-Fri 8am-6pm, Sat 8am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://valleyvetmodesto.com/feline-low-cost-spay-neuter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -15511,6 +15664,49 @@
      "City of Escondido",
      "https://www.escondido.gov/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Chico": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Butte Humane Society Veterinary Center",
+     "https://buttehumane.org/vet/",
+     "already have"
+    ],
+    [
+     "Butte Humane Society Fix It Program",
+     "https://buttehumane.org/fix-it-program/",
+     "recorded"
+    ],
+    [
+     "Butte Humane Society Pet Food and Supply Pantry",
+     "https://buttehumane.org/pet-food-and-supply-pantry/",
+     "page would not load"
+    ],
+    [
+     "PawPrints Spay/Neuter Assistance Program (P-SNAP)",
+     "https://www.pawprintsvouchers.org/",
+     "no prices or services published"
+    ],
+    [
+     "Paws of Chico Spay and Neuter Program",
+     "https://chicospayneuter.blogspot.com/",
+     "no prices or services published"
+    ],
+    [
+     "Chico Animal Shelter",
+     "https://www.chicoanimalshelter.org/re-homing-pets.html",
+     "no prices or services published"
+    ],
+    [
+     "Butte County Animal Control",
+     "https://www.buttecounty.net/625/Animal-Control",
+     "page would not load"
     ]
    ]
   }
