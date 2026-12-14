@@ -1879,6 +1879,121 @@
     "https://www.roxzsresourcesawareness.com/services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Watertown Humane Society Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Watertown",
+   "street": "418 Water Tower Court",
+   "zip": "53094",
+   "phone": "(920) 261-1270",
+   "website": "https://www.whsadopt.org/",
+   "service_area": "Jefferson County and surrounding south-central Wisconsin; open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "Watertown Humane Society runs a spay/neuter clinic at its shelter that it describes as affordable and open to the public. Surgeries are by appointment only on Tuesdays, Wednesdays and Thursdays, with drop-off between 8:00 and 8:30am and same-day pickup before the 5pm close. A non-refundable $25 deposit is required with the request form and is applied to the final charge. Owners can add vaccines, a microchip and flea treatment at the visit, and barn or feral cats have a separate lower price.",
+   "services": [
+    "dog and cat spay/neuter by appointment",
+    "barn and feral cat spay/neuter with ear tip, rabies vaccine and Revolution",
+    "vaccines at surgery visit",
+    "microchipping"
+   ],
+   "eligibility": "Open to the public; separate consent forms for each barn or feral cat and for nonprofit rescue animals.",
+   "prices": [
+    {
+     "item": "dog spay/neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter over 75 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "barn or feral cat spay/neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine for dogs",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine for cats",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the dog, cat or outdoor cat consent form on the clinic page with the $25 non-refundable deposit; staff then contact you to schedule. Walk-ins are not accepted.",
+   "hours": "Clinic Tue-Thu by appointment, drop-off 8:00-8:30am; shelter Tue-Fri 10am-5pm, Sat 10am-3pm, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "$25 deposit at booking; a $15 late fee applies for every 15 minutes after 5pm pickup.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.whsadopt.org/clinic/",
+    "https://www.whsadopt.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Community Paws of Wisconsin",
+   "kinds": [
+    "pet_food",
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Green Bay",
+   "street": "1410 South Webster Avenue",
+   "zip": "54301",
+   "phone": "920-212-1565",
+   "website": "https://communitypaws.ngo/",
+   "service_area": "Open to anyone who qualifies, regardless of where they live; domestic abuse pet fostering with shelters in Brown, Outagamie and Shawano counties",
+   "run_by": "nonprofit",
+   "about": "Community Paws of Wisconsin runs a free pet pantry and a free wellness clinic in Green Bay for owners who receive public assistance. The pantry gives pet food and supplies at no cost and is walk-in on set weekday afternoons, with limits of once per calendar month and three registered pets. The wellness clinic offers a free exam and routine vaccinations by registration, but it does not treat illness or do surgery, spay/neuter or emergencies. A domestic abuse pet fostering program partners with shelters.",
+   "services": [
+    "free pet food and supplies pantry",
+    "free wellness exam and routine vaccinations",
+    "domestic violence pet fostering program"
+   ],
+   "eligibility": "Bring ID and proof of current status with FoodShare, Medicaid, Social Security Disability or ForwardHealth. Pantry use is limited to once per calendar month and 3 registered pets per owner; the owner must pick up in person. Where you live does not affect eligibility.",
+   "prices": [],
+   "booking": "Pantry is walk-in; the wellness clinic is first come, first served by registration, call 920-212-1565.",
+   "hours": "Pet pantry Mon 4-6pm and Thu 1-3pm; closed all holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://communitypaws.ngo/community-programs",
+    "https://communitypaws.ngo/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2315,6 +2430,82 @@
     [
      "Wisconsin Humane Society",
      "https://www.wihumane.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Beaver Dam": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Dodge County Humane Society",
+     "https://www.dchs-wi.org/",
+     "no prices or services published"
+    ],
+    [
+     "Watertown Humane Society",
+     "https://www.whsadopt.org/",
+     "recorded"
+    ],
+    [
+     "Community Paws of Wisconsin",
+     "https://communitypaws.ngo/",
+     "recorded"
+    ],
+    [
+     "Dodge County Health Department",
+     "https://co.dodge.wi.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Oak Creek": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Oak Creek",
+     "https://bluepearlvet.com/hospital/oak-creek-wi/",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Oak Creek",
+     "https://urgentvet.com/location/oak-creek-wi/",
+     "not low-cost"
+    ],
+    [
+     "MADACC",
+     "https://madacc.org/",
+     "already have"
+    ],
+    [
+     "Friends of MADACC",
+     "https://www.friendsofmadacc.org/",
+     "already have"
+    ],
+    [
+     "VCA Milwaukee Emergency Center for Animals",
+     "https://vcahospitals.com/milwaukee-emergency",
+     "already have"
+    ],
+    [
+     "Roxz's Resources and Awareness",
+     "https://www.roxzsresourcesawareness.com/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic Oak Creek",
+     "https://www.vetcoclinics.com/",
+     "page would not load"
+    ],
+    [
+     "Countryside Humane Society",
+     "https://www.countrysidehumanesociety.org/",
      "page would not load"
     ]
    ]
