@@ -893,53 +893,60 @@
    "state": "TN",
    "name": "Major Mike's Spay & Neuter Clinic",
    "kinds": [
-    "spay_neuter",
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Cookeville",
    "street": "180 Miller Rd",
    "zip": "38501",
    "phone": "931-854-5055",
    "website": "https://major-mikes.com/",
-   "service_area": "Upper Cumberland region of Tennessee, including Putnam County; some nearby counties route financial assistance through local groups",
+   "service_area": "Upper Cumberland region of Tennessee; subsidies run through county partners for Overton, White, Jackson and Cumberland counties",
    "run_by": "program of Wags and Whiskers Pet Rescue, Inc, a 501(c)(3) public charity",
-   "about": "Nonprofit clinic in Cookeville whose stated mission is low-cost spay and neuter for families in the Upper Cumberland region. Surgeries are booked online or by phone with a refundable deposit, and rabies vaccination is included with surgery for animals old enough to receive it. Add-on vaccines, microchips and tests are offered at the time of surgery. Dogs are dropped off in the morning and picked up the same afternoon; cats are picked up the next day.",
+   "about": "Major Mike's is a nonprofit spay and neuter clinic in Cookeville whose stated mission is low cost surgery for families across the Upper Cumberland region. It takes dogs and cats by online appointment, with a deposit that is credited to the final bill. Rabies vaccination is included with surgery for animals old enough to receive it. Add-ons such as vaccines, microchips, fecal exams and blood work can be requested at the time of surgery. Residents of several neighboring counties are pointed to local partner groups for financial help with the surgery cost.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "rabies vaccine included with surgery",
-    "add-on vaccines at time of surgery",
+    "spay and neuter surgery for dogs and cats",
+    "rabies vaccination included with surgery",
+    "FVRCP, DA2PP, FeLV and Bordetella vaccines at surgery",
     "microchips",
-    "heartworm, 4DX and FeLV/FIV tests",
-    "fecal exams",
-    "presurgical blood panel and CBC",
+    "fecal exam",
+    "heartworm test",
+    "FeLV/FIV test",
+    "4DX test",
+    "pre-surgical blood panel and CBC",
     "nail trim for surgical patients"
    ],
-   "eligibility": "Surgery prices listed for cats and dogs under 6 years old; dogs up to 75 lbs listed. Residents of Overton, White, Jackson and Cumberland counties are told to contact local groups about financial assistance. A $50 breeder fee applies.",
+   "eligibility": "Open to Upper Cumberland pet owners. A $50 breeder fee applies. Dogs over 1 year old need a heartworm test (an extra $5 charge) unless a negative result within the last year and current heartworm prevention can be shown with vet records. Owners in Overton, White and Jackson counties are told to contact the partner group in their county for financial help; Cumberland County and other counties email the clinic.",
    "prices": [
     {
-     "item": "male cat neuter",
+     "item": "male cat neuter (under 6 years)",
      "price": "$95",
      "as_shown": "December 2026"
     },
     {
-     "item": "female cat spay",
+     "item": "female cat spay (under 6 years)",
      "price": "$115",
      "as_shown": "December 2026"
     },
     {
-     "item": "male dog neuter, up to 75 lbs",
+     "item": "male dog neuter, up to 75 lbs (under 6 years)",
      "price": "$125",
      "as_shown": "December 2026"
     },
     {
-     "item": "female dog spay, up to 75 lbs",
+     "item": "female dog spay, up to 75 lbs (under 6 years)",
      "price": "$135",
      "as_shown": "December 2026"
     },
     {
-     "item": "added vaccines (FVRCP, DA2PP, FeLV, Bordetella)",
+     "item": "breeder fee",
+     "price": "+$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccination (FVRCP, DA2PP, FeLV, Bordetella)",
      "price": "$15",
      "as_shown": "December 2026"
     },
@@ -949,23 +956,8 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "required deposit per appointment (applied to cost, refundable if cancelled before date)",
-     "price": "$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "mandatory heartworm test for dogs over 1 year (from September 1)",
-     "price": "$5 added charge",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "breeder fee",
-     "price": "$50",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "presurgical panel and CBC",
-     "price": "$70",
+     "item": "nail trim (surgical patients only)",
+     "price": "$5",
      "as_shown": "December 2026"
     },
     {
@@ -974,12 +966,27 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "heartworm test",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "feline leukemia/FIV test",
      "price": "$25",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical panel and CBC",
+     "price": "$70",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule online through the clinic's booking page or call 931-854-5055. A $35 deposit is required per appointment. Drop-off is 9:15am on surgery day; no food or water after midnight.",
+   "booking": "Book online through the clinic website. A $35 deposit is required for each appointment, applied to the cost and refundable if cancelled before the appointment date. Drop-off is at 9:15am on surgery day with no food or water after midnight; dogs are picked up the same day at 3:00pm and cats the next day at 8:30am.",
    "hours": "Tue-Fri 10am-4pm; closed Sat, Sun, Mon",
    "open_24h_confirmed": false,
    "payment": "",
@@ -1439,80 +1446,121 @@
    "state": "TN",
    "name": "A Time 4 Paws Spay & Neuter Clinic",
    "kinds": [
+    "low_cost_vet",
     "microchip",
     "spay_neuter",
     "vaccines"
    ],
    "city": "Crossville",
-   "street": "594 Cook Rd.",
+   "street": "594 Cook Rd",
    "zip": "38555",
-   "website": "https://atime4paws.org/",
-   "service_area": "Cumberland County and surrounding area; open to anyone regardless of income",
-   "run_by": "nonprofit animal welfare organization",
+   "phone": "",
+   "website": "https://atime4paws.org/spayneuter/",
+   "service_area": "Crossville and Cumberland County area",
+   "run_by": "nonprofit supported by grants and donors",
    "about": "A Time 4 Paws is a Crossville nonprofit, in operation since 2005, that runs a same-day spay and neuter clinic for dogs and cats alongside an adoption center and thrift store. The clinic is funded by grants and donations and aims to reduce shelter intakes and unwanted litters. Prices include a rabies vaccine, and grant money is available to lower or remove the cost for low-income households. A county grant announced on the site is meant to help Cumberland County residents with reduced-price surgeries and microchips.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "1-year rabies vaccine",
-    "FVRCP cat vaccine",
-    "DAPP dog vaccine",
-    "Bordetella vaccine",
-    "FeLV/FIV and heartworm testing",
-    "microchips"
+    "spay and neuter surgery for dogs and cats",
+    "rabies vaccine included with surgery",
+    "FVRCP, DAPP and Bordetella vaccines",
+    "heartworm, FeLV/FIV and 4DX tests",
+    "microchips",
+    "feral cat surgery with trap rental",
+    "nail trims and ear cleaning",
+    "hernia repair"
    ],
-   "eligibility": "Grants available for households making less than $25,000 a year; contact the clinic to see if you qualify.",
+   "eligibility": "Grants are available for households making less than $25,000 a year; the clinic asks people to contact it to see if they qualify. Pets must weigh at least 3 lbs or be 3 months old. Male dogs over 99 lbs need a phone call to book and female dogs over 99 lbs are not accepted. Purebred Dobermans, Pekingese, flat-nosed dogs and cats, and exotic cats such as Bengals are not accepted.",
    "prices": [
+    {
+     "item": "female cat spay",
+     "price": "$80",
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$70",
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$100",
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "dog surcharge over 50 lbs",
+     "price": "+$30",
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "dog surcharge over 75 lbs",
+     "price": "+$50",
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "surcharge for animal in heat",
+     "price": "+$25",
+     "as_shown": "February 2026 price list"
+    },
     {
      "item": "rabies vaccine, 1 year",
      "price": "$15",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
-     "item": "rabies vaccine, 3 years (proof of current rabies vaccination required)",
+     "item": "rabies vaccine, 3 year (with proof of current rabies)",
      "price": "$30",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
-     "item": "cat yearly vaccine (FVRCP)",
+     "item": "cat FVRCP yearly vaccine",
      "price": "$15",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
-     "item": "dog yearly vaccine (DAPP)",
+     "item": "dog DAPP yearly vaccine",
      "price": "$15",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "Bordetella vaccine",
      "price": "$15",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "FeLV/FIV combo test",
      "price": "$35",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "heartworm test",
      "price": "$25",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "4DX test",
      "price": "$40",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "microchip with surgery",
      "price": "$20",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
     },
     {
      "item": "microchip, walk-in with appointment",
      "price": "$25",
-     "as_shown": "December 2026"
+     "as_shown": "February 2026 price list"
+    },
+    {
+     "item": "feral cat trap rental (applied toward surgery)",
+     "price": "$50",
+     "as_shown": "February 2026 price list"
     }
    ],
-   "booking": "Online appointment only; $50 minimum non-refundable down payment by credit card.",
+   "booking": "Online appointment only. A $50 minimum down payment is paid online by credit card and is non-refundable; the balance is due before pickup, and paying it in cash avoids a $4 processing fee. Drop-off is 7:00 to 7:30am at the drive-through gate; vouchers from other groups are verified by staff.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Card deposit online; balance in cash at pickup avoids a $4 administrative fee",
    "species": "dogs and cats",
    "src": [
     "https://atime4paws.org/spayneuter/",
@@ -2643,6 +2691,76 @@
     "https://montgomerytn.gov/animal-control/microchipping"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Friends of Cookeville/Putnam County Animals H.E.A.R.T.S. Low-Cost Pet Services",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Cookeville",
+   "street": "",
+   "zip": "38502",
+   "phone": "",
+   "website": "https://friendsofcpcanimals.org/h-e-a-r-t-s",
+   "service_area": "Cookeville and Putnam County",
+   "run_by": "Friends of Cookeville/Putnam County Animals, a 501(c)(3) nonprofit founded in 2004",
+   "about": "H.E.A.R.T.S. (Helping Every Animal Receive Treatment and Services) is a program of Friends of Cookeville/Putnam County Animals, a nonprofit that supports the Cookeville-Putnam County Animal Shelter. The group says it created the program because low-cost services keep pets healthy and in their homes. Offered services are vaccines, nail trims and microchipping, run as community events. The page lists past event dates but publishes no prices or schedule, so owners should check the group's site for the next date.",
+   "services": [
+    "low-cost pet vaccines",
+    "nail trims",
+    "microchipping"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Offered at periodic community events; the site shows past event dates and no current schedule or price list.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendsofcpcanimals.org/h-e-a-r-t-s",
+    "https://friendsofcpcanimals.org/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Wild About Cats of Cumberland County",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Crossville",
+   "street": "",
+   "zip": "38555",
+   "phone": "",
+   "website": "https://www.wildaboutcatscc.org/",
+   "service_area": "Cumberland County, including Crossville and Fairfield Glade",
+   "run_by": "all-volunteer 501(c)(3) nonprofit",
+   "about": "Wild About Cats of Cumberland County is an all-volunteer nonprofit in Crossville working to reduce the outdoor cat population through trap-neuter-return. Feral cats are trapped, neutered, given a rabies vaccine and returned to feeding stations with shelter, while friendly strays and kittens are neutered, vet checked and adopted out. The group says it also helps pet owners get their cats neutered and vaccinated, and received a United Spay Alliance grant for spay and neuter of community cats in the county. Its rescue was full at the time of the visit.",
+   "services": [
+    "trap-neuter-return for feral and community cats",
+    "rabies vaccination of trapped feral cats",
+    "help for pet owners getting cats neutered and vaccinated",
+    "neutering and vet checks before adoption",
+    "barn cat adoption program"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the group through the contact page on its website; adoptable cats can be visited on weekends or by appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.wildaboutcatscc.org/",
+    "https://www.wildaboutcatscc.org/about-1",
+    "https://www.wildaboutcatscc.org/contact-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2957,6 +3075,82 @@
      "VCA Regional Institute for Vet Emergencies and Referrals",
      "https://vcahospitals.com/regional-institute",
      "recorded"
+    ]
+   ]
+  },
+  "Cookeville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Major Mike's Spay & Neuter Clinic",
+     "https://major-mikes.com/",
+     "updated"
+    ],
+    [
+     "Friends of Cookeville/Putnam County Animals H.E.A.R.T.S.",
+     "https://friendsofcpcanimals.org/",
+     "recorded"
+    ],
+    [
+     "Cookeville-Putnam County Animal Shelter",
+     "https://www.cookeville-tn.gov/161/Animal-Shelter",
+     "no prices or services published"
+    ],
+    [
+     "Copeland Veterinary Hospital",
+     "https://copelandvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Flatt Veterinary Hospital",
+     "https://flattvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Upper Cumberland Development District Ani-Meals",
+     "https://ucdd.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Crossville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "A Time 4 Paws Spay & Neuter Clinic",
+     "https://atime4paws.org/",
+     "updated"
+    ],
+    [
+     "Wild About Cats of Cumberland County",
+     "https://www.wildaboutcatscc.org/",
+     "recorded"
+    ],
+    [
+     "Focus On Cumberland County Animal Safety",
+     "https://foccas-tn.org/",
+     "not low-cost"
+    ],
+    [
+     "Cumberland County Animal Shelter",
+     "https://cumberlandcountytn.gov/directory/animal-shelter/",
+     "no prices or services published"
+    ],
+    [
+     "Honey Creek Animal Clinic",
+     "https://honeycreekanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Plateau Animal Hospital",
+     "https://plateauanimalhospital.com/",
+     "page would not load"
     ]
    ]
   }
