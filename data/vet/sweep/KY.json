@@ -393,6 +393,297 @@
     "https://www.hardincountycommunitycats.org/contact-8"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Lexington Humane Society Spay'sTheWay Free and Low-Cost Spay/Neuter",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet",
+    "free_vet"
+   ],
+   "city": "Lexington",
+   "street": "1600 Old Frankfort Pike",
+   "zip": "40504",
+   "phone": "(859) 233-0044",
+   "website": "https://lexingtonhumanesociety.org/services/spaystheway/",
+   "service_area": "Fayette County, Kentucky",
+   "run_by": "Lexington Humane Society, a nonprofit",
+   "about": "Spay'sTheWay is the Lexington Humane Society's program offering free and low-cost spay and neuter surgery for pets owned by Fayette County residents, with income-based assistance that the society says over a thousand owners qualify for each year. Surgery is by appointment with same-day drop-off and pick-up, and qualifying appointments include a rabies shot, a core vaccine and a county pet license. A Last Litter program fixes parent pets for free when a litter is surrendered, and most community cat trap-neuter-return appointments in the county are free.",
+   "services": [
+    "free and low-cost spay and neuter for owned dogs and cats",
+    "rabies and DA2PP/FVRCP vaccines included with surgery",
+    "county pet license included with qualifying surgery",
+    "optional microchip",
+    "Last Litter free surgery for parent pets",
+    "free trap-neuter-return for community cats with rabies vaccine, FVRCP vaccine and parasite control"
+   ],
+   "eligibility": "Fayette County residents only; owners must be over 18. Proof of income and/or address may be required for assistance. Kitten and puppy surgeries start at 3 months of age. Last Litter has no income requirement. Most Fayette County community cat appointments are free.",
+   "prices": [
+    {
+     "item": "HomeAgain microchip on day of surgery (includes national registration)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (859) 233-0044 x228 and leave a daytime phone number, or fill out the online appointment request; a return call may take up to a week. Community cat program: (859) 233-0044 x261 or the online form. Large dogs may wait up to 6 weeks.",
+   "hours": "Program calls answered Mon-Fri during normal business hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lexingtonhumanesociety.org/services/spaystheway/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Lexington Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lexington",
+   "street": "1600 Old Frankfort Pike",
+   "zip": "40504",
+   "phone": "(859) 233-0044",
+   "website": "https://lexingtonhumanesociety.org/services/pet-food-pantry/",
+   "service_area": "Lexington pet owners",
+   "run_by": "Lexington Humane Society, a nonprofit",
+   "about": "The Lexington Humane Society runs a pet food bank year-round for Lexington owners who need help feeding their pets. Food is handed out on weekdays from the society's administration building on Old Frankfort Pike. Supplies depend on donated food, so the society cannot reserve a particular type or brand and does not deliver, meaning recipients need their own ride or can use the bus stop on Old Frankfort Pike. The pantry is supported in part by an endowment. Owners are asked to call the pantry line before coming.",
+   "services": [
+    "free pet food assistance for owners in need",
+    "walk-up food distribution at the administration building"
+   ],
+   "eligibility": "For Lexington pet owners who need help feeding their pets. No income documents are listed. Food depends on donations and cannot be reserved or delivered.",
+   "prices": [],
+   "booking": "Call 859-233-0044 x238 before visiting; pick up at Building B of the Humane Campus.",
+   "hours": "Tue-Fri 10am-5pm for food assistance",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lexingtonhumanesociety.org/services/pet-food-pantry/",
+    "https://lexingtonhumanesociety.org/who-we-are/hours-location/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Lexington-Fayette Animal Care & Control Low-Cost Vaccinations and Microchips",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Lexington",
+   "street": "1600 Old Frankfort Pike",
+   "zip": "40504",
+   "phone": "(859) 255-9033",
+   "website": "https://lfacc.org/general-information/",
+   "service_area": "Fayette County, Kentucky",
+   "run_by": "Lexington-Fayette Animal Care & Control (city animal services), partner of the Lexington Humane Society",
+   "about": "Lexington-Fayette Animal Care & Control, the city's animal services agency, sells vaccinations to the public at set low prices as part of its licensing program, for dogs, cats and ferrets. It also offers HomeAgain microchips during regular business hours without an appointment. Fayette County dogs and cats must hold a city license and rabies vaccination, and the agency licenses pets on site. The office points owners to the Lexington Humane Society's Spay'sTheWay program for free and low-cost spay and neuter.",
+   "services": [
+    "low-cost rabies vaccination",
+    "DA2PP, Bordetella and FVRCP vaccines",
+    "HomeAgain microchips",
+    "pet licensing",
+    "referral to Spay'sTheWay spay/neuter program"
+   ],
+   "eligibility": "Fayette County residents. A current license (or purchase of a new one) and photo ID are needed; microchips require a current rabies vaccination and city license. Vaccines are offered for dogs, cats and ferrets.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$10 (plus tax)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DA2PP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HomeAgain microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license for spayed or neutered pet",
+     "price": "$8",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license for unaltered pet",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call Animal Services at (859) 255-9033 x233 for the days and times vaccinations are offered; microchips are walk-in during regular business hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets (vaccines)",
+   "src": [
+    "https://lfacc.org/general-information/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "MedVet Lexington 24/7 Emergency Vet and Animal Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Lexington",
+   "street": "150 Dennis Dr",
+   "zip": "40503",
+   "phone": "859.276.2505",
+   "website": "https://www.medvet.com/location/lexington/",
+   "service_area": "Lexington and central Kentucky",
+   "run_by": "MedVet veterinary specialty and emergency hospital group",
+   "about": "MedVet Lexington is a veterinary emergency and specialty hospital on Dennis Drive whose own page lists its emergency room as open 24 hours a day, 7 days a week, with no appointment needed. The hospital says pets can be brought directly at any hour, every day of the year, including holidays. Clients can call the main line or email the client services team. This listing is a full-price emergency hospital, not a low-cost clinic, and is recorded for owners who need after-hours emergency care.",
+   "services": [
+    "24-hour emergency room care",
+    "emergency and specialty veterinary services",
+    "walk-in emergencies without appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time; calling ahead at 859.276.2505 is available.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.medvet.com/location/lexington/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Bluegrass Veterinary Specialists + Animal Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Lexington",
+   "street": "",
+   "zip": "",
+   "phone": "(859) 268-7604",
+   "website": "https://www.bgvets.com/site/emergency-veterinary-care-lexington",
+   "service_area": "Lexington and central Kentucky",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "Bluegrass Veterinary Specialists + Animal Emergency is a Lexington emergency and specialty animal hospital. Its own emergency page says the clinic is open 24 hours a day, seven days a week, 365 days a year, including weekends, and that its emergency veterinarians are trained in emergency medicine and triage. The page lists signs that call for emergency care, such as severe vomiting or diarrhea and refusal to drink for 24 hours. This is a full-price emergency hospital, not a low-cost clinic.",
+   "services": [
+    "24-hour emergency veterinary care",
+    "emergency triage",
+    "specialty veterinary services"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (859) 268-7604 or come in at any hour.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bgvets.com/site/emergency-veterinary-care-lexington",
+    "https://www.bgvets.com/site/home"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Blue Paw Primary Pet Care",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Lexington",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.bluepawvet.com/",
+   "service_area": "Lexington, Kentucky",
+   "run_by": "locally owned primary care veterinary practice",
+   "about": "Blue Paw Primary Pet Care is a Lexington veterinary practice that describes its focus on primary and preventive care as a way to offer quality medicine at a fraction of the cost of traditional clinics. It posts transparent prices for wellness exams, illness exams, vaccines and common services, and asks payment at the time of service with a surcharge on credit cards. The practice treats minor to moderate illness and says it builds individualized, affordable treatment plans. It is not an emergency or specialty hospital.",
+   "services": [
+    "annual wellness exams",
+    "illness exams",
+    "vaccinations",
+    "heartworm and parasite testing",
+    "walk-in exams",
+    "nail trims and ear cleaning"
+   ],
+   "eligibility": "Nail trims and similar common services require a current rabies vaccine.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "illness exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccinations, per vaccine",
+     "price": "$17 to $46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "emergency exam",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "intestinal parasite exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "from $21",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call to schedule an appointment; walk-in exams are listed.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at time of service; credit card surcharge applies",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bluepawvet.com/",
+    "https://www.bluepawvet.com/pricing-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -479,6 +770,54 @@
      "Jefferson Animal Hospitals Louisville 24/7 ER",
      "https://jeffersonanimalhospitals.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Lexington": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 6,
+   "outcomes": [
+    [
+     "Lexington Humane Society",
+     "https://lexingtonhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Lexington-Fayette Animal Care & Control",
+     "https://lfacc.org/",
+     "recorded"
+    ],
+    [
+     "MedVet Lexington",
+     "https://www.medvet.com/location/lexington/",
+     "recorded"
+    ],
+    [
+     "Bluegrass Veterinary Specialists + Animal Emergency",
+     "https://www.bgvets.com/",
+     "recorded"
+    ],
+    [
+     "Blue Paw Primary Pet Care",
+     "https://www.bluepawvet.com/",
+     "recorded"
+    ],
+    [
+     "Boston Road Animal Clinic",
+     "https://www.bostonroadvet.com/",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Lexington",
+     "https://urgentvet.com/location/lexington-ky/",
+     "not low-cost"
+    ],
+    [
+     "Lexington Pet Pantry",
+     "https://www.lexingtonpetpantry.org/",
+     "page would not load"
     ]
    ]
   }
