@@ -7869,6 +7869,144 @@
     "https://coronaca.gov/departments/animal-services/microchipping"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Paw Fund",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Berkeley",
+   "phone": "(510) 390-3488",
+   "website": "http://pawfund.org/",
+   "service_area": "Alameda and Contra Costa counties; people from other counties are seen if space allows",
+   "run_by": "nonprofit",
+   "about": "Paw Fund is a nonprofit with no building of its own. It runs a free outdoor vaccine clinic for dogs and cats in Berkeley every four weeks on a Sunday, aimed at low-income and no-income owners, housed or unhoused. It also helps people find funding for spay and neuter surgery, which it pays for through partner vets rather than doing surgeries itself. The group asks owners who can afford a low-cost clinic to use that instead, and says space is limited and a wait is certain.",
+   "services": [
+    "free core vaccines for dogs and cats (DHPP, FVRCP, rabies)",
+    "leptospirosis vaccine available for dogs",
+    "free dewormer",
+    "flea preventive for a $5 contribution",
+    "help with minor health concerns at the clinic",
+    "spay and neuter funding through partner vets",
+    "free microchip with program spay or neuter"
+   ],
+   "eligibility": "Clinics are meant for low-income and no-income pet owners, housed or unhoused. Open to residents of Alameda and Contra Costa counties; Oakland residents may be turned away because Oakland has other resources. No proof of need is asked. People breeding dogs for sale are asked to use a low-cost clinic instead. Spay and neuter help for unhoused Contra Costa owners needs verification of homelessness.",
+   "prices": [
+    {
+     "item": "core vaccines at clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea preventive",
+     "price": "$5 contribution requested",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic is first come, first served; line up early because only a limited number of pets are seen. Clinic starts at 10am, set up from 8:30am, on Second Street in Berkeley between Hearst and Virginia (enter on Virginia Street). For spay or neuter help, email the address given on the site with pet breed, age, sex, health issues and city.",
+   "hours": "Vaccine clinic once every 4 weeks on Sunday, starting 10am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://pawfund.org/",
+    "http://pawfund.org/what-we-do/",
+    "http://pawfund.org/what-we-do/what-we-provide-and-what-it-costs/",
+    "http://pawfund.org/spay-neuter/",
+    "http://pawfund.org/contact/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "PALS East Bay Free Pet Vaccine Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "Oakland",
+   "street": "9175 Edes Ave",
+   "phone": "",
+   "website": "https://palseastbay.org/",
+   "service_area": "Oakland and southern Alameda County",
+   "run_by": "volunteer nonprofit",
+   "about": "PALS East Bay holds free preventive pet clinics every four weeks outside the Ira Jinkins Community Center in East Oakland. The group began in 2015 to cut down parvovirus in puppies and also does homeless outreach. Volunteers give core vaccines, deworming and flea treatment to healthy pets and refer people to vets or spay and neuter help. It does not do exams. Service is first come, first served and the group says it can reach capacity as early as 9am, so owners should arrive early.",
+   "services": [
+    "free DAPP vaccine for dogs and puppies",
+    "free FVRCP vaccine for cats and kittens",
+    "rabies vaccine for pets that have all prior vaccines",
+    "deworming",
+    "flea treatment",
+    "referrals for vet visits and spay or neuter assistance"
+   ],
+   "eligibility": "Meant for low-income and no-income owners. Owners must bring prior vaccine records for rabies. Dogs need collars and leashes; cats need enclosed carriers. A $10 donation per animal is asked for litters being sold or given away.",
+   "prices": [
+    {
+     "item": "vaccines, dewormer and flea treatment for owned pets",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "each animal in a litter",
+     "price": "$10 donation requested",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No sign-up or appointments; first come, first served. Service begins about 9:15am at the community center park. The site said the next clinic date was to be determined, so check the site before going.",
+   "hours": "Every 4 weeks, service begins about 9:15am (next date TBD per site)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://palseastbay.org/",
+    "https://palseastbay.org/index.php/clincs/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Ohlone Humane Society Spay Neuter Assistance and Pet Meals on Wheels",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Fremont",
+   "phone": "",
+   "website": "https://ohlonehumanesociety.org/",
+   "service_area": "Fremont, Newark and Union City",
+   "run_by": "nonprofit humane society",
+   "about": "Ohlone Humane Society is a nonprofit serving Fremont, Newark and Union City. Its spay and neuter assistance program gives co-pay vouchers that help with surgery for pets and feral cats, and a trap-neuter-return team helps trap community cats when volunteers are available, with a waitlist. Its Pet Meals on Wheels program donates and passes along roughly 200 to 400 pounds of pet food and supplies each week through four community distribution partners, including food banks and shelters, to low-income, homebound and unhoused pet owners.",
+   "services": [
+    "co-pay spay and neuter vouchers for pets",
+    "feral and community cat spay/neuter vouchers",
+    "trap-neuter-return help for community cats (waitlist)",
+    "pet food assistance through community partners"
+   ],
+   "eligibility": "Spay/neuter assistance is for residents of Fremont, Newark and Union City. Feral cat vouchers require a confirmed appointment at a partner clinic before applying and before trapping.",
+   "prices": [],
+   "booking": "Spay and neuter vouchers and TNR requests are applied for through forms on the website; for pet food, check the website for the community distribution partners and call ahead.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets; community cats",
+   "src": [
+    "https://ohlonehumanesociety.org/",
+    "https://ohlonehumanesociety.org/spay-neuter-assistance/",
+    "https://ohlonehumanesociety.org/pet-meals-on-wheels/",
+    "https://ohlonehumanesociety.org/tnr/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10381,6 +10519,102 @@
     [
      "City of San Ramon Animal Services",
      "https://www.sanramon.ca.gov/our_city/departments_and_divisions/police/services/animal_services",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Castro Valley": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Paw Fund",
+     "http://pawfund.org/",
+     "recorded"
+    ],
+    [
+     "PALS East Bay",
+     "https://palseastbay.org/",
+     "recorded"
+    ],
+    [
+     "Ohlone Humane Society",
+     "https://ohlonehumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Noble Veterinary Clinic",
+     "https://www.noblevet.com",
+     "not low-cost"
+    ],
+    [
+     "East Bay SPCA Pet Food Pantry",
+     "https://eastbayspca.org/resources/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "East Bay SPCA Theodore B. Travers Family Veterinary Clinic",
+     "https://eastbayspca.org/vet-clinic/veterinary-services",
+     "already have"
+    ],
+    [
+     "Joybound",
+     "https://joybound.org",
+     "page would not load"
+    ],
+    [
+     "Oakland Animal Services",
+     "https://oaklandanimalservices.org/",
+     "page would not load"
+    ],
+    [
+     "Pet Vet Pet Food",
+     "https://www.petvetpetfood.com",
+     "page would not load"
+    ],
+    [
+     "Hayward Animal Services",
+     "https://www.hayward-ca.gov/animal-services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Cupertino": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society Silicon Valley",
+     "https://www.hssv.org/",
+     "already have"
+    ],
+    [
+     "Palo Alto Humane",
+     "https://www.paloaltohumane.org/",
+     "already have"
+    ],
+    [
+     "San Francisco SPCA",
+     "https://www.sfspca.org/",
+     "already have"
+    ],
+    [
+     "Santa Clara County Animal Services",
+     "https://animals.santaclaracounty.gov",
+     "page would not load"
+    ],
+    [
+     "City of San Jose Animal Care Services",
+     "https://sanjoseca.gov/your-government/departments-offices/animal-care-services",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group San Jose",
+     "https://www.veg.com/locations/san-jose-ca/",
      "no prices or services published"
     ]
    ]
