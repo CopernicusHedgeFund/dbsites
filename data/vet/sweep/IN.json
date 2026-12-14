@@ -1102,6 +1102,79 @@
     "https://www.hsjc.org/services/pet-food-pantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Society of St. Joseph County Food Bank Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Mishawaka",
+   "street": "2506 Grape Rd",
+   "zip": "46545",
+   "phone": "(574) 255-4726",
+   "website": "https://humanesocietystjc.org/",
+   "service_area": "St. Joseph County, Indiana; the shelter says it does not handle calls for South Bend city residents, who are directed to the South Bend Animal Resource Center",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of St. Joseph County keeps a small emergency supply of free pet food for owners who need help. The shelter says it has no large stock to give out routinely, so the program is meant only for emergencies. Owners call ahead, bring photo ID and answer a short survey about the pets in the home. The same organization also offers a free emergency boarding program for pets when owners are displaced by fires or domestic violence.",
+   "services": [
+    "free emergency pet food",
+    "free emergency shelter for up to two weeks for pets of owners displaced by domestic violence, fire or similar emergencies, with basic exam, vaccines and flea prevention"
+   ],
+   "eligibility": "Pet owners in need of assistance; emergency use only; photo ID and a short survey about the pets in the home are required.",
+   "prices": [],
+   "booking": "Call ahead at (574) 255-4726.",
+   "hours": "Office: Mon-Fri 9:00am-5:00pm (closed 12-1pm); Sat 1:00pm-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietystjc.org/about-us/community-programs/",
+    "https://humanesocietystjc.org/owner-request-euthanasia/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "South Bend Animal Resource Center At-Cost Euthanasia",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "South Bend",
+   "street": "521 Eclipse Place",
+   "zip": "",
+   "phone": "",
+   "website": "https://southbendin.gov/sbarc",
+   "service_area": "City of South Bend; the page offers euthanasia to anyone who needs it",
+   "run_by": "City of South Bend animal resource center",
+   "about": "The city's animal resource center offers at-cost euthanasia for any owner who needs it, for a posted fee payable by phone or in person. Owners fill out a transfer and authorization form, then staff call to set an appointment. Owners may not be in the room during the procedure, and remains can be taken home if buried at least six feet deep. The center also gives information on local cremation and memorial options.",
+   "services": [
+    "at-cost euthanasia",
+    "information on cremation and memorial items",
+    "owner surrender for residents"
+   ],
+   "eligibility": "Offered to anyone who needs it, per the page.",
+   "prices": [
+    {
+     "item": "euthanasia",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner surrender of an animal (South Bend residents)",
+     "price": "$20 per animal",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the transfer and authorization to euthanize form online; staff then call to schedule.",
+   "hours": "Lost and found: Mon-Fri 9:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Payable by phone or in person at the center.",
+   "species": "",
+   "src": [
+    "https://southbendin.gov/sbarc"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
