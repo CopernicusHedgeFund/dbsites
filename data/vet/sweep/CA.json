@@ -9074,6 +9074,101 @@
     "https://downtowndogrescue.org/clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "city": "Novato",
+   "street": "171 Bel Marin Keys Blvd",
+   "zip": "94949",
+   "phone": "415-883-4621",
+   "service_area": "Marin County",
+   "run_by": "nonprofit humane society (Marin Humane)",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Marin Humane Pet Safety Net",
+   "kinds": [
+    "bill_help",
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "website": "https://marinhumane.org/get-help/safetynet/",
+   "about": "Marin Humane's Pet Safety Net helps low-income Marin County pet owners keep their animals. Its own pages say help may cover spay and neuter, vaccinations and microchips, vet treatment with a good outlook, pet food and supplies, dog license fees, rental pet deposits, training and humane euthanasia, all on a funds-available basis. Owners must call 415-506-6255 for pre-approval before any vet visit, show household income at or below the very-low-income limit, and pay a co-payment to the clinic. The program also runs free quarterly community clinics with exams, vaccines, microchips and pet food.",
+   "services": [
+    "vet bill assistance through pre-approved local vets",
+    "spay/neuter assistance",
+    "free quarterly community clinics (exams, vaccines, microchips, pet food)",
+    "pet food and supplies",
+    "vaccinations and microchips"
+   ],
+   "eligibility": "Marin County residents age 18 or older with household income at or below the HUD very-low-income limit; proof of income, residency and guardianship required; pets must be spayed/neutered and dogs licensed; help once every two calendar years",
+   "prices": [],
+   "booking": "Call 415-506-6255 for pre-approval before making any vet appointment, or submit the application on the Pet Safety Net page.",
+   "hours": "Program office; call to apply. Marin Humane staff on duty 24 hours for emergencies at 415-883-4621",
+   "payment": "Owner pays a co-payment to the vet at time of service; funds are not guaranteed",
+   "src": [
+    "https://marinhumane.org/get-help/safetynet/available-services-2/",
+    "https://marinhumane.org/get-help/safetynet/how-to-qualify/",
+    "https://marinhumane.org/get-help/safetynet/free-community-clinics/"
+   ],
+   "open_24h_confirmed": false
+  },
+  {
+   "state": "CA",
+   "city": "Novato",
+   "street": "171 Bel Marin Keys Blvd",
+   "zip": "94949",
+   "phone": "415-883-4621",
+   "service_area": "Marin County",
+   "run_by": "nonprofit humane society (Marin Humane)",
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Marin Humane Low-Cost Microchips and Feral Cat Spay/Neuter Package",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "website": "https://marinhumane.org/get-help/veterinary-services/low-cost-services/",
+   "about": "Marin Humane offers low-cost pet services to anyone in Marin County alongside its income-based Pet Safety Net. Its own page lists microchipping by appointment during shelter hours, Tuesday to Sunday, 10 am to 5:30 pm, and a feral cat spay/neuter package that bundles surgery, FIV and FeLV tests, rabies and FVRCP shots, parasite treatment, a microchip and ear tipping. A sliding scale is mentioned for low-income residents. Vaccines are pointed to weekly VIP Petcare mobile clinics at local Pet Food Express stores.",
+   "services": [
+    "microchipping by appointment",
+    "feral cat spay/neuter package",
+    "sliding scale spay/neuter for low-income residents",
+    "referral to weekly mobile vaccine clinics"
+   ],
+   "eligibility": "Open to the public; free cat microchips for Marin residents while supplies last",
+   "prices": [
+    {
+     "item": "dog microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat microchip (free for Marin residents while donated supply lasts)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Microchips by appointment; call 415-883-4621.",
+   "hours": "Tuesday-Sunday, 10 am to 5:30 pm",
+   "payment": "",
+   "src": [
+    "https://marinhumane.org/get-help/veterinary-services/low-cost-services/"
+   ],
+   "open_24h_confirmed": false
   }
  ],
  "cities2": {
@@ -12630,6 +12725,82 @@
     [
      "Moreno Valley Animal Services Free Microchips and Low Cost Spay and Neuter",
      "https://moval.gov/",
+     "already have"
+    ]
+   ]
+  },
+  "San Rafael": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Marin Humane Pet Safety Net",
+     "https://marinhumane.org/get-help/safetynet/",
+     "recorded"
+    ],
+    [
+     "Marin Humane Low-Cost Microchips and Feral Cat Spay/Neuter Package",
+     "https://marinhumane.org/get-help/veterinary-services/low-cost-services/",
+     "recorded"
+    ],
+    [
+     "Marin Humane Spay/Neuter Clinic",
+     "https://marinhumane.org/get-help/veterinary-services/spay-neuter-clinic/",
+     "no prices or services published"
+    ],
+    [
+     "Marin Humane emergency veterinary assistance",
+     "https://marinhumane.org/get-help/veterinary-services/emergency-veterinary-assistance/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Larkspur",
+     "https://veg.com/locations/california/larkspur",
+     "not low-cost"
+    ],
+    [
+     "Berkeley Humane Spay the Bay",
+     "https://berkeleyhumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Santa Clarita": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Santa Clarita Animal Care",
+     "https://santaclarita.gov/animalcare",
+     "already have"
+    ],
+    [
+     "Santa Clarita Newhall Mobile Spay and Neuter Clinic with Simi Valley Non-Profit ",
+     "https://santaclarita.gov/animalcare",
+     "already have"
+    ],
+    [
+     "LA County Animal Care Santa Clarita Valley Animal Care Center",
+     "https://animalcare.lacounty.gov/animal-care-centers/acc-santa-clarita-valley/",
+     "already have"
+    ],
+    [
+     "City of Santa Clarita Changing Lives One Paw at a Time",
+     "https://santaclarita.gov/blog/2025/03/06/changing-lives-one-paw-at-a-time/",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Emergency Group Santa Clarita",
+     "https://veterinaryemergencygroup.com/locations/santa-clarita-ca",
+     "not low-cost"
+    ],
+    [
+     "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
+     "https://www.hssv.org/mobile-sn/",
      "already have"
     ]
    ]
