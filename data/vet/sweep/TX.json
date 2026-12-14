@@ -458,38 +458,97 @@
   {
    "state": "TX",
    "name": "Houston Humane Society Veterinary Clinic",
-   "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
-    "dental"
-   ],
    "city": "Houston",
    "street": "3100 W Fuqua St",
    "zip": "77045",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
    "phone": "713-433-6421",
+   "website": "https://www.houstonhumane.org/clinic",
    "service_area": "Greater Houston and Sugar Land",
    "run_by": "nonprofit humane society",
-   "website": "https://www.houstonhumane.org/clinic",
    "about": "The Houston Humane Society runs a veterinary clinic that offers affordable care for dogs and cats, with proceeds supporting shelter animals. Services include wellness exams, vaccinations, microchipping, dental care, preventive care and spay and neuter surgery. Exams and surgeries are by appointment only; routine vaccinations and some services are walk-in. A non-refundable exam fee applies when scheduling. Clients should arrive before 3:30 PM for walk-in care. The clinic moved to the Fuqua Street location from the main campus.",
    "services": [
-    "spay and neuter",
+    "spay and neuter for dogs and cats",
+    "feral cat spay and neuter special",
     "vaccinations (walk-in)",
     "microchips",
-    "wellness exams",
-    "dental care"
+    "dental cleanings and extractions",
+    "wellness exams"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Call or text 713-433-6421 or book online; spay/neuter by appointment request form.",
-   "hours": "Mon-Sat 9am-4pm (exams and surgery by appointment; vaccinations walk-in)",
+   "eligibility": "Cats must be at least 3 months old for spay or neuter. Feral cats must arrive in a humane trap, limit 2 per household per day and 6 per day in total. Animals that are not already fixed must be spayed or neutered during their visit for special services.",
+   "prices": [
+    {
+     "item": "dog spay (female)",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (male)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flat-faced breed surgery",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat special, each cat",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "blood work for dogs 5 and older (Total Health Profile)",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning, starting at",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consultation (required first)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair during surgery",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "baby tooth extraction during surgery, per tooth",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or text 713-433-6421. Spay/neuter can be requested online. A non-refundable $50 prepayment by card over the phone confirms a surgery; 48 hours notice is needed to move it. Exams are by appointment and a non-refundable exam fee applies.",
+   "hours": "Mon-Sat 9am-4pm; exams and surgery by appointment, vaccinations walk-in",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.houstonhumane.org/clinic",
-    "https://www.houstonhumane.org/clinic/about-our-clinic"
+    "https://www.houstonhumane.org/clinic/about-our-clinic",
+    "https://www.houstonhumane.org/clinic/spay-neuter",
+    "https://www.houstonhumane.org/clinic/dental-care"
    ],
    "checked": "December 2026"
   },
