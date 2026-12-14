@@ -1017,6 +1017,81 @@
     "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Bowie Spay & Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Bowie",
+   "street": "4891 Tesla Drive, Unit C",
+   "zip": "20715",
+   "phone": "301-825-9842",
+   "website": "https://bowiespay.com/",
+   "service_area": "Bowie and Prince George's County area",
+   "run_by": "private spay/neuter clinic that describes its services as affordable; Montgomery County's resource list also names it as low cost",
+   "about": "Bowie Spay & Neuter is a surgery-only clinic that advertises affordable spay and neuter for dogs, cats and rabbits. It does no wellness, vaccine or sick visits; extras are offered only on the day of surgery. Surgery includes a three-day supply of pain medication, and every pet gets a small tattoo showing it has been altered. Rescue groups that are 501(c)(3) organizations can ask about a discount. A $50 non-refundable scheduling fee applies to appointments from September 1, 2026.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "rabbit spay and neuter",
+    "pain medication for 3 days included",
+    "rescue organization discount"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 40 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40.1-70 lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 40 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 40.1-70 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment scheduling fee (non-refundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 301-825-9842 or request an appointment on the website; $50 non-refundable scheduling fee. Closed for holidays 12/18/26 to 1/3/27.",
+   "hours": "Mon-Thu 7am-4pm; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://bowiespay.com/services%2Fpricing",
+    "https://bowiespay.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
