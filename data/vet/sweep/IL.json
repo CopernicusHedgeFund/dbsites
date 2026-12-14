@@ -2720,6 +2720,82 @@
     "https://www.dundeeanimalhospital.com/locations/dundee/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Gateway Pet Guardians Pet Resource Center (Low-Cost Clinic, Pet Food Pantry and Free Spay/Neuter)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "pet_food",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "East St. Louis",
+   "street": "725 N 15th St",
+   "zip": "62205",
+   "phone": "(618) 687-8007",
+   "website": "https://gatewaypets.org/",
+   "service_area": "East Side Pet District: ZIP codes 62201, 62203, 62204, 62205, 62206 and 62207 for most programs; drive-thru vaccine clinics and food-on-the-move events open to everyone",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Gateway Pet Guardians operates a large pet resource center in East St. Louis that combines an adoption center, a walk-in preventive clinic, a retail store and a grooming service. Its clinic gives vaccines, basic testing and preventives at low cost, with wellness and minor-medical visits limited to East Side Pet District residents. Residents of the same ZIP codes can get a free spay/neuter package, trap-neuter-return help for community cats, monthly free pet food for up to four pets, and end-of-life help through a crisis fund. A monthly drive-thru vaccine clinic from March to November is open to all. The clinic says it is not an emergency vet and offers only limited treatment.",
+   "services": [
+    "walk-in wellness and minor medical clinic for dogs and cats",
+    "monthly drive-thru vaccine clinic open to everyone (March-November)",
+    "free spay/neuter package for residents of the service ZIP codes, with rabies and core vaccines, microchip, nail trim and dewormer",
+    "trap-neuter-return for community cats in the service area",
+    "pet food pantry (monthly, up to 4 pets) plus pet food at four Food on the Move events",
+    "end-of-life support through the East Side Pet Crisis Fund",
+    "low-cost microchips"
+   ],
+   "eligibility": "Wellness and minor-medical clinic, free spay/neuter, TNR, pet food pantry and end-of-life fund: residents of ZIP codes 62201, 62203, 62204, 62205, 62206 and 62207 (bring proof of residency). Pet food pantry also needs proof of need (such as link card, medical card, W2 or pay stub) and proof of spay/neuter for every pet in the home (or shelter adoption contract); applications are made in person. Drive-thru vaccine clinic and the pet food handed out at Food on the Move events: open to everyone with no residency, income or spay/neuter requirement.",
+   "prices": [
+    {
+     "item": "drive-thru clinic: distemper/parvo vaccine (dog)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru clinic: distemper vaccine (cat)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru clinic: rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru clinic: microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "drive-thru clinic: flea meds, per dose",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "free spay/neuter package (eligible ZIP codes)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic is first-come, first-served walk-in with iPad sign-in starting 30 minutes before opening; spaces are limited. Spay/neuter is scheduled on Tuesdays for district residents: call (618) 687-8007 ext. 1. Drive-thru vaccine clinic: no appointment, 100 pets per clinic, arrive in a vehicle, cash, credit or check. Pet food pantry: apply in person at the Pet Support Entrance (blue door off St. Clair Ave) with the three documents.",
+   "hours": "Walk-in vet clinic Tue-Thu 8am-12pm (sign-in from 7:30am; the clinic page also lists Fridays 8am-12pm, with Fridays as vaccine-only days until April). Welcome center, store and pet pantry applications Tue-Fri 2-6pm, Sat 9am-3pm. Drive-thru vaccine clinic first Saturday of the month, March-November except July and September.",
+   "open_24h_confirmed": false,
+   "payment": "Drive-thru vaccine clinic accepts cash, credit or check.",
+   "species": "dogs and cats",
+   "src": [
+    "https://gatewaypets.org/resources/clinic/",
+    "https://gatewaypets.org/resources/spay-and-neuter/",
+    "https://gatewaypets.org/resources/pet-food-pantry/",
+    "https://gatewaypets.org/facility/hours-of-operation/",
+    "https://gatewaypets.org/resources/end-of-life-support/",
+    "https://gatewaypets.org/resources/community-cats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
