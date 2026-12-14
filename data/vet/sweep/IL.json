@@ -4367,6 +4367,124 @@
     "https://www.apl-shelter.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Noah's Ark Animal Clinic Low-Income and Reduced-Fee Programs",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Rockford",
+   "street": "321 N. 4th St.",
+   "zip": "61104",
+   "phone": "815-489-9800",
+   "website": "https://noahsarkanimals.squarespace.com/animalclinic",
+   "service_area": "Winnebago County; the feral cat program also serves Boone County",
+   "run_by": "nonprofit animal sanctuary (Noah's Ark Animal Sanctuary)",
+   "about": "The clinic opened in 2008 as the veterinary arm of Noah's Ark Animal Sanctuary and has been in its current building since 2020. Besides caring for sanctuary animals and local rescues, it runs reduced-fee programs for pet owners: a program for owners receiving Social Security, Medicaid or veteran benefits, a low-income vaccine clinic, a feral and barn cat trap-neuter-return program, a Winnebago County pit bull spay/neuter program, and family pet spay/neuter. All visits are by appointment with a deposit.",
+   "services": [
+    "family pet spay and neuter",
+    "pit bull spay/neuter program for Winnebago County",
+    "trap-neuter-return for feral and barn cats",
+    "low-income vaccine clinic",
+    "reduced-fee exams for Social Security, Medicaid and veteran households",
+    "microchips",
+    "FeLV/FIV and heartworm tests",
+    "reduced-fee flea, tick and heartworm prevention"
+   ],
+   "eligibility": "Benefit program: proof of Social Security income, proof of Medicaid, or DD214. Low-income vaccine clinic: proof of Winnebago County residence and proof of low-income status (Social Security Disability or Link award letter). Pit bull program: proof of Winnebago County residence and rabies vaccination before surgery. Feral cat program: open to Winnebago and Boone counties; cats must arrive in a live trap.",
+   "prices": [
+    {
+     "item": "benefit program exam (Social Security, Medicaid, veterans)",
+     "price": "$33.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-income vaccine clinic package (rabies, distemper, microchip, exam)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pit bull spay or neuter in Winnebago County (includes exam, nail trim, post-op medications)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral or barn cat trap-neuter-return co-pay",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "family cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "family cat neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "family dog spay, puppy 8 weeks to 6 months",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "family dog neuter, puppy 8 weeks to 6 months",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip add-on",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 815-489-9800 to schedule. A non-refundable deposit of $25 to $30 is taken at booking and deducted from the bill.",
+   "hours": "Mon 8am-3pm; Wed 8am-2pm; Tue, Thu, Fri 8am-12pm (phone calls only); Sat and Sun closed; all by appointment (as of August 12, 2025)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://noahsarkanimals.squarespace.com/community-programs",
+    "https://noahsarkanimals.squarespace.com/spay-neuter-family-pets",
+    "https://noahsarkanimals.squarespace.com/animalclinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Noah's Ark Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Rockford",
+   "street": "111 N. 1st St.",
+   "zip": "61107",
+   "phone": "(815) 962-2767",
+   "website": "https://noahsarkanimals.squarespace.com/community-pet-food-pantry",
+   "service_area": "Winnebago County",
+   "run_by": "nonprofit animal sanctuary (Noah's Ark Animal Sanctuary)",
+   "about": "Noah's Ark Animal Sanctuary in Rockford runs a community pantry that gives low-income pet owners in Winnebago County cat or dog food once a month. Volunteers staff it on Tuesday and Thursday from noon to 2pm, and it closes on any day when no volunteers are available. Supplies come entirely from community donations, which can be dropped at the sanctuary. Applicants show a state-issued ID with a Winnebago County address and veterinary records for their animals.",
+   "services": [
+    "monthly cat food",
+    "monthly dog food"
+   ],
+   "eligibility": "Low-income Winnebago County pet owners. Bring a valid state-issued ID showing Winnebago County residency and vet records for the animals.",
+   "prices": [],
+   "booking": "Walk in during pantry hours.",
+   "hours": "Tue 12pm-2pm; Thu 12pm-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://noahsarkanimals.squarespace.com/community-pet-food-pantry",
+    "https://noahsarkanimals.squarespace.com/contact-hours"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
