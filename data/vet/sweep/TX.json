@@ -6037,6 +6037,274 @@
     "https://www.sa.gov/Directory/Departments/ACS/About/News/Events"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Northwest Freeway Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "13830 NW Fwy",
+   "zip": "77040",
+   "phone": "713-321-2713",
+   "website": "https://emancipet.org/clinics/northwest-freeway/",
+   "service_area": "Houston area",
+   "run_by": "nonprofit low-cost veterinary clinic network (Emancipet)",
+   "about": "Low-cost nonprofit clinic in northwest Houston, located inside a PetSmart store off Tidwell Drive and the Northwest Freeway through a partnership with PetSmart Charities. It focuses on spay and neuter surgery, vaccines, microchips and routine preventive care for healthy dogs and cats at published flat prices. It is not a sick-pet clinic. Surgeries are booked ahead; most routine visits can be walk-ins or weekday-afternoon appointments, and Saturdays are walk-in only.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines",
+    "microchips",
+    "healthy pet services (preventives, dewormer, medications)",
+    "heartworm test",
+    "urgent pyometra and dystocia surgery (call first)"
+   ],
+   "eligibility": "Open to the public. Not a full-service clinic: the clinic says it does not treat sick or injured pets, including chronic disease, infections, coughing, sneezing, vomiting, diarrhea, wounds, or pets not eating or drinking normally. Surgeries need an appointment.",
+   "prices": [
+    {
+     "item": "dog neuter or spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter or spay",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAP, bordetella or leptospirosis vaccine (dog)",
+     "price": "$17 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP or feline leukemia vaccine (cat)",
+     "price": "$17 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ID tag",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for healthy pet services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "toenail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent pyometra or dystocia surgery, call first",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter by appointment (book online or call). Healthy pet services: weekday afternoon appointments online, walk-ins welcome in open hours as availability allows; Saturdays are walk-in only.",
+   "hours": "Wed-Sat 10:00am-6:00pm; closed Sun, Mon, Tue",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/northwest-freeway/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emancipet Monroe Plaza Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Houston",
+   "street": "8533 Gulf Fwy",
+   "zip": "77017",
+   "phone": "713-321-2713",
+   "website": "https://emancipet.org/clinics/monroe-plaza/",
+   "service_area": "Houston area",
+   "run_by": "nonprofit low-cost veterinary clinic network (Emancipet)",
+   "about": "Low-cost nonprofit clinic in southeast Houston off I-45 near Monroe Blvd. It offers vaccines, spay and neuter surgery, microchips, preventive care and a heartworm treatment program for dogs, all at published flat prices. It is not a clinic for sick or injured pets. Surgeries are booked ahead; routine visits can be walk-ins or weekday-afternoon appointments, and Saturdays are walk-in only.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines",
+    "microchips",
+    "healthy pet services (preventives, dewormer, medications)",
+    "heartworm test",
+    "urgent pyometra and dystocia surgery (call first)",
+    "heartworm treatment for dogs"
+   ],
+   "eligibility": "Open to the public. Not a full-service clinic: the clinic says it does not treat sick or injured pets, including chronic disease, infections, coughing, sneezing, vomiting, diarrhea, wounds, or pets not eating or drinking normally. Surgeries need an appointment.",
+   "prices": [
+    {
+     "item": "dog neuter or spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter or spay",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAP, bordetella or leptospirosis vaccine (dog)",
+     "price": "$17 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP or feline leukemia vaccine (cat)",
+     "price": "$17 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ID tag",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for healthy pet services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "toenail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent pyometra or dystocia surgery, call first",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm treatment",
+     "price": "starting at $225",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter by appointment (book online or call). Healthy pet services: weekday afternoon appointments online, walk-ins welcome in open hours as availability allows; Saturdays are walk-in only.",
+   "hours": "Mon, Thu, Fri, Sat 10:00am-6:00pm; closed Sun, Tue, Wed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/monroe-plaza/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Fix Ur Pet Wellness and Spay/Neuter Clinic (SAVE Rescue)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental"
+   ],
+   "city": "Santa Fe",
+   "street": "4247 FM 1764",
+   "phone": "409-270-2127",
+   "website": "https://save-rescue.squarespace.com/fixurpet-clinic",
+   "service_area": "Galveston County and Brazoria County, including League City",
+   "run_by": "nonprofit rescue (SAVE Rescue Coalition)",
+   "about": "Full-time low-cost clinic run by a Galveston County rescue group. It opened as a small volunteer-staffed spay and neuter clinic in 2020, which fixed thousands of local pets for free during the pandemic, and now operates five days a week with a surgery suite. It offers low-cost spay and neuter, dental care, soft tissue surgeries, wellness and minor illness exams, and heartworm testing and prevention. The rescue says volunteers help keep costs down. Its outreach team also funds community cat sterilization in Galveston County.",
+   "services": [
+    "low-cost spay and neuter",
+    "dental care",
+    "soft tissue surgeries",
+    "wellness and minor illness exams",
+    "heartworm testing and prevention",
+    "community cat spay and neuter outreach"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the clinic by phone; the site lists the clinic as open Monday to Friday.",
+   "hours": "Mon-Fri",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://save-rescue.squarespace.com/fixurpet-clinic",
+    "https://save-rescue.squarespace.com/resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "City of Kyle Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Kyle",
+   "street": "1700 Kohler's Crossing",
+   "zip": "78640",
+   "phone": "",
+   "website": "https://www.cityofkyle.gov/police/page/animal-control",
+   "service_area": "City of Kyle residents (surgery at PALS Prevent a Litter in San Marcos)",
+   "run_by": "city police department animal control",
+   "about": "The City of Kyle keeps a limited supply of spay and neuter vouchers for people who live inside city limits. A voucher covers the cost of the surgery at Prevent a Litter (PALS) in San Marcos. Residents can apply online, by email or mail, or in person at the police department on weekdays. An application needs proof of residency and a rabies vaccination certificate. The city also requires microchips for dogs and cats four months and older.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "voucher pays for surgery at Prevent a Litter (PALS) in San Marcos"
+   ],
+   "eligibility": "City of Kyle residents. Proof of residency (government ID or City of Kyle utility bill with an address inside city limits) and rabies vaccination certificate required. Number of vouchers is limited.",
+   "prices": [],
+   "booking": "Apply online, email the application with proof of residency and rabies certificate to the animal control office, mail it to the Kyle Police Department, or bring it in person Monday-Friday 8:00am-5:00pm.",
+   "hours": "Applications in person Mon-Fri 8:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityofkyle.gov/police/page/animal-control"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7250,6 +7518,97 @@
      "Houston Food Bank pet food information",
      "https://info.houstonfoodbank.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Kyle": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Kyle animal control spay/neuter vouchers",
+     "https://www.cityofkyle.gov/police/page/animal-control",
+     "recorded"
+    ],
+    [
+     "Hays County Pet Resource Center",
+     "https://www.hayscountytx.gov/pet-resource",
+     "page would not load"
+    ],
+    [
+     "City of Kyle resources for pet owners",
+     "https://cityofkyle.com/node/20944",
+     "page would not load"
+    ],
+    [
+     "Emancipet Mobile Clinics Central Texas",
+     "https://emancipet.org/",
+     "already have"
+    ],
+    [
+     "Low Cost Pet Vax",
+     "https://www.lowcostpetvaccinations.net/",
+     "already have"
+    ],
+    [
+     "Texas DSHS low-cost spay and neuter program",
+     "https://www.dshs.texas.gov/",
+     "already have"
+    ],
+    [
+     "Hays County Regional Animal Protection and Services",
+     "https://www.hayscountytx.gov/regionalanimalprotection",
+     "page would not load"
+    ]
+   ]
+  },
+  "League City": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Fix Ur Pet Wellness and Spay/Neuter Clinic",
+     "https://save-rescue.squarespace.com/fixurpet-clinic",
+     "recorded"
+    ],
+    [
+     "VCA Animal Emergency Hospital Southeast Calder Road",
+     "https://vcahospitals.com/animal-emergency-southeast-calder-road/hospital",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Clear Lake",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Baybrook",
+     "https://www.veg.com/locations/texas/baybrook",
+     "page would not load"
+    ],
+    [
+     "City of League City Animal Care",
+     "https://www.leaguecitytx.gov/4420",
+     "no prices or services published"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Emancipet Northwest Freeway Clinic",
+     "https://emancipet.org/clinics/northwest-freeway/",
+     "recorded"
+    ],
+    [
+     "Emancipet Monroe Plaza Clinic",
+     "https://emancipet.org/clinics/monroe-plaza/",
+     "recorded"
     ]
    ]
   }
