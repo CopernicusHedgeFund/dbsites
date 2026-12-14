@@ -5500,6 +5500,269 @@
     "https://www.garlandtx.gov/184/Animal-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "San Antonio Humane Society Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "San Antonio",
+   "street": "4804 Fredericksburg Rd",
+   "zip": "78229",
+   "phone": "210-226-7461",
+   "website": "https://sahumane.org/",
+   "service_area": "San Antonio and Bexar County, including Helotes; the free zip code grant covers only qualifying zip codes inside San Antonio city limits",
+   "run_by": "nonprofit humane society",
+   "about": "The San Antonio Humane Society runs a spay and neuter clinic in the Leeu Naylor Medical Building next to its shelter. Appointments are open to the public and are released one month at a time. Dogs and cats must be at least 8 weeks old and 2 pounds. Residents of qualifying zip codes inside city limits can get a free sterilization funded by the City of San Antonio Animal Care Services. Owners in independent municipalities such as Helotes are not eligible for that grant but can book regular low-cost surgery. Add-on vaccines, microchips and tests cost extra.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral cat spay and neuter with free ear tip",
+    "microchip with registration",
+    "rabies, DAPP and FVRCP vaccines",
+    "heartworm and FIV/FeLV tests",
+    "post-surgery e-collar and pain medication"
+   ],
+   "eligibility": "Regular low-cost surgery is open to the public by appointment. The free zip code grant requires proof of residence in a listed qualifying zip code inside San Antonio city limits (driver's license or utility bill); residents of independent municipalities such as Helotes, Leon Valley and Castle Hills do not qualify. Limit 5 per household per calendar year for the grant. Pets must be at least 8 weeks old and 2 pounds.",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$71.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$79.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter",
+     "price": "$71.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 2-20 pounds",
+     "price": "$104.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 21-40 pounds",
+     "price": "$134.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 41-60 pounds",
+     "price": "$164.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 61-80 pounds",
+     "price": "$194.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 81-100 pounds",
+     "price": "$225.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 2-20 pounds",
+     "price": "$98.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 21-40 pounds",
+     "price": "$127.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 41-60 pounds",
+     "price": "$153.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 61-80 pounds",
+     "price": "$182.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 81-100 pounds",
+     "price": "$208.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge for brachycephalic dogs",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge for brachycephalic cats",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "zip code grant surgical deposit (applied to services)",
+     "price": "$16.50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the links on the clinic page; payment is required to schedule. Appointments for each month are released around 9am on a published Monday (for example December 28 for January). Phone 210-226-7461 ext. 183 for scheduling help. Feral cats may be brought as walk-ins on weekdays (limit 5 per day) on non-blackout dates.",
+   "hours": "Shelter open daily 12:30pm-7:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Payment is taken online when booking, or at check-in if not paid online.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sahumane.org/spay-neuter/",
+    "https://sahumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Animal Defense League of Texas Owned Cat Spay/Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "San Antonio",
+   "street": "11215 Iota Dr",
+   "zip": "78217",
+   "phone": "210-655-1481",
+   "website": "https://adltexas.org/",
+   "service_area": "San Antonio and Bexar County residents with owned cats",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Animal Defense League of Texas offers low-cost spay and neuter surgery for owned cats at its hospital on Iota Drive. Surgeries are scheduled on set Tuesdays and some Saturdays with 20 slots per day, and cats must be 3 months to 8 years old and at least 3 pounds. Rabies and FVRCP vaccines are given during the visit if needed. Owners book one pet at a time online and pay a deposit that counts toward the surgery.",
+   "services": [
+    "cat spay and neuter",
+    "rabies and FVRCP vaccine at visit if needed",
+    "microchip",
+    "FeLV and combo tests",
+    "flea and tick prevention"
+   ],
+   "eligibility": "Owned cats aged 3 months to 8 years weighing at least 3 pounds; must be up to date on rabies or receive the vaccine at the visit (cost included in package). Surgeon may decline medically unfit pets.",
+   "prices": [
+    {
+     "item": "routine cat or kitten spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "routine neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-routine spay (pregnant, in heat)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-routine inguinal cryptorchid neuter",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-routine abdominal cryptorchid neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip add-on",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "combo test add-on",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV test add-on",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable deposit per pet, applied to surgery",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online one pet at a time and pay the $50 deposit. Drop off by 8:00 AM; pick up between 3:00 PM and 4:00 PM same day. Cats must be in their own hard-sided carrier. Listed dates include Tuesdays 12/8, 12/15, 12/22, 12/29 and Saturdays 12/5, 12/26.",
+   "hours": "Surgery drop-off by 8:00 AM, pick-up 3:00-4:00 PM; hospital closes 5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://adltexas.org/spayneuter/owned-cats-spay-neuter-services/spayneuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Gulf Coast Veterinary Specialists Houston Emergency Room",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Houston",
+   "street": "8042 Katy Fwy",
+   "zip": "77024",
+   "phone": "(713) 693-1111",
+   "website": "https://www.gcvs.com/",
+   "service_area": "Houston, Memorial, Spring Branch, Bellaire, West University and Katy; serves Hunters Creek Village",
+   "run_by": "specialty and emergency veterinary hospital",
+   "about": "Gulf Coast Veterinary Specialists in Houston is an emergency and specialty animal hospital at 8042 Katy Freeway, serving Houston, Katy, Memorial, Spring Branch, Bellaire, West University and nearby areas. The hospital lists its emergency room as open 24 hours a day, every day of the week. Specialty services, including surgery, oncology, neurology and internal medicine, are available by appointment only. Owners can call (713) 693-1111, and the site has pages for online payment and financing. It is a full-price hospital, recorded for its confirmed round-the-clock emergency hours near Hunters Creek Village.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "specialty services by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (713) 693-1111; emergency room open all hours.",
+   "hours": "Open 24 hours, Monday-Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.gcvs.com/locations/houston"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SNAP Spay-Neuter Assistance Program Houston",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Houston",
+   "street": "1801 Durham Dr Suite 1A",
+   "zip": "77007",
+   "phone": "(713) 862-3863",
+   "website": "https://www.snapus.org/",
+   "service_area": "Houston area; also clinics in Pasadena TX and San Antonio",
+   "run_by": "nonprofit",
+   "about": "The Spay-Neuter Assistance Program, known as SNAP, says it provides affordable spay and neuter surgery for healthy dogs and cats, along with vaccine and prevention care visits. Its Houston clinic is at 1801 Durham Drive Suite 1A. Other clinics are at 913 Shaw Ave in Pasadena, Texas, and at Ingram Road and City Base Landing in San Antonio. Appointments are booked online, and the organization also publishes check-in and post-operative instructions and an online pharmacy for its clients. Prices were not shown on the home page read for this record.",
+   "services": [
+    "spay and neuter for healthy dogs and cats",
+    "vaccine and prevention care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Schedule an appointment online or call (713) 862-3863.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snapus.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
