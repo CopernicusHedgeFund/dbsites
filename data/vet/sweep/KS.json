@@ -1987,6 +1987,88 @@
     "https://tccf-tnr.org/faq"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Street Cats Club",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Emporia",
+   "street": "",
+   "zip": "66801",
+   "phone": "620-366-1215",
+   "website": "https://www.streetcatsclub.org/",
+   "service_area": "Emporia city limits for the free TNR clinics; Lyon County and nearby areas for colony support",
+   "run_by": "all-volunteer nonprofit cat rescue and TNR group",
+   "about": "Street Cats Club is a volunteer-run nonprofit in Emporia that sterilizes and vaccinates stray and community cats and supports the people who feed them. With Prairie Paws Animal Shelter it runs free weekly trap-neuter-return clinics for outdoor cats in Emporia. Its Lola Love Fund pays for spay/neuter of owned cats for owners in financial hardship, and caretakers of cat colonies can request winter shelters and dry food when available. It also places fixed, vaccinated barn cats on rural properties.",
+   "services": [
+    "free weekly TNR clinics for outdoor cats living in Emporia (spay/neuter, rabies vaccine, FVRCP vaccine, ear-tip, microchip with free registration)",
+    "Lola Love Fund: free spay/neuter for owned cats of owners in financial hardship",
+    "humane trap rental",
+    "dry cat food for colony caretakers when available",
+    "winter shelters for outdoor cats",
+    "barn cat placement program"
+   ],
+   "eligibility": "TNR clinics: outdoor friendly stray or community cats living within Emporia city limits, kittens 8 weeks or older, pregnant cats accepted; indoor pet cats and cats outside Emporia are not eligible; ear-tipping required. Lola Love Fund: cat owners experiencing financial hardship (apply through the site).",
+   "prices": [
+    {
+     "item": "TNR clinic surgery, vaccines, microchip and ear-tip",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental deposit",
+     "price": "$50 refundable deposit may apply",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register for a weekly TNR clinic with the online form; confirmation email gives the date. Drop off the trapped cat at Prairie Paws between 8:00 and 8:30 AM and pick up the same day between 3:00 and 4:00 PM. Lola Love Fund applications and food requests are made through forms on the site.",
+   "hours": "Volunteer-run with no set hours; tries to answer requests within 48 hours",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.streetcatsclub.org/",
+    "https://www.streetcatsclub.org/tnrclinics",
+    "https://www.streetcatsclub.org/lolalovefund",
+    "https://www.streetcatsclub.org/colonysupport",
+    "https://www.streetcatsclub.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Saline County Senior Services Meals on Wheels and Healthcare for Pets",
+   "kinds": [
+    "pet_food",
+    "free_vet"
+   ],
+   "city": "Salina",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://salinecountyks.gov/meals-on-wheels-healthcare-and-food-for-pets",
+   "service_area": "Saline County",
+   "run_by": "county government senior services department",
+   "about": "Saline County Department of Senior Services added a pet program to its Meals on Wheels delivery route so homebound seniors do not have to share their own meals with their animals. The county describes providing pet food and treats and basic pet healthcare at no cost to participating seniors. Volunteers deliver food monthly; a local veterinary clinic supplies food at cost and does well-pet checks, and a shelter support group helps with shots and nail trims. The program began in August 2020 and deliveries started in April 2021.",
+   "services": [
+    "monthly pet food and treat delivery with Meals on Wheels",
+    "well-pet checks",
+    "shots and nail trims on request"
+   ],
+   "eligibility": "Homebound seniors who receive Meals on Wheels in Saline County and have pets.",
+   "prices": [],
+   "booking": "Seniors sign up through Saline County Senior Services; the county publishes an Information on Pets form for participants.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Provided at no cost to participating seniors",
+   "species": "pets of Meals on Wheels recipients",
+   "src": [
+    "https://saline.govbuilt.com/meals-on-wheels-healthcare-and-food-for-pets"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
