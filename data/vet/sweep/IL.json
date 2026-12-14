@@ -2684,6 +2684,42 @@
     "https://www.casehospital.com/site/financing-options"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Dundee Animal Hospital Emergency Care (East Dundee)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "East Dundee",
+   "street": "199 Penny Ave",
+   "zip": "60118",
+   "phone": "847-428-6114",
+   "website": "https://www.dundeeanimalhospital.com/",
+   "service_area": "East Dundee, Elgin, Algonquin and the Kane, McHenry and Cook County area",
+   "run_by": "private animal hospital (AAHA accredited), with sister clinics in Elgin and Algonquin",
+   "about": "The East Dundee location of Dundee Animal Hospital runs an emergency center alongside its general practice, and its own pages say the hospital takes emergencies around the clock, every day of the year including holidays. Non-patients are accepted, and the team sends written reports to a pet's regular veterinarian. Exotics, birds, reptiles and pocket pets are not seen for emergencies. Regular appointments are held Monday to Saturday. Spay and neuter, dental care, microchips and vaccines are also offered during regular hours.",
+   "services": [
+    "24-hour emergency care",
+    "wellness exams",
+    "dog and cat vaccinations",
+    "spay and neuter",
+    "dental cleaning",
+    "microchipping",
+    "diagnostics and imaging"
+   ],
+   "eligibility": "Emergencies for dogs and cats; exotics, avians, reptiles and pocket pets are not seen for emergencies.",
+   "prices": [],
+   "booking": "Call for emergencies; non-patients welcome. Regular visits can be booked online or by phone.",
+   "hours": "Emergencies: open 24 hours a day, 7 days a week, 365 days a year. Regular hours: Mon 8am-6pm, Tue 8am-7pm, Wed 8am-6pm, Thu 8am-7pm, Fri 8am-6pm, Sat 8am-4:30pm, Sun closed.",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dundeeanimalhospital.com/services/emergencies/",
+    "https://www.dundeeanimalhospital.com/locations/dundee/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2978,6 +3014,82 @@
      "Palatine Township Food Pantry",
      "https://palatinetownship-il.gov/services/food-pantry-department/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Algonquin": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "McHenry County Animal Control (Health Department)",
+     "https://www.mchenrycountyil.gov/departments/health-department/veterinary-division-animal-control/",
+     "page would not load"
+    ],
+    [
+     "Dundee Animal Hospital",
+     "https://www.dundeeanimalhospital.com/",
+     "recorded"
+    ],
+    [
+     "Companion Animal Specialty and Emergency Hospital (CASE Hospital)",
+     "https://www.casehospital.com/",
+     "already have"
+    ],
+    [
+     "Paws for a Cause Vet Care",
+     "https://www.spayillinois.org/",
+     "already have"
+    ],
+    [
+     "Animal Outreach Humane Society",
+     "https://www.animaloutreach.org/",
+     "no prices or services published"
+    ],
+    [
+     "Helping Paws Animal Shelter",
+     "https://www.helpingpawsanimalwelfare.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Carbondale": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Southern Illinois Pennies for Pets",
+     "https://hssip4p.org/",
+     "already have"
+    ],
+    [
+     "Jackson County Animal Control",
+     "https://jacksoncounty-il.gov/166/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "CareVet of Southern Illinois",
+     "https://www.carevet.com/southern-illinois/",
+     "not low-cost"
+    ],
+    [
+     "Central Hospital for Animals",
+     "https://www.centralhospitalforanimals.com/",
+     "not low-cost"
+    ],
+    [
+     "Striegel Animal Hospital",
+     "https://www.striegelanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "For Keeps Project",
+     "https://www.forkeepsproject.org/",
+     "page would not load"
     ]
    ]
   }
