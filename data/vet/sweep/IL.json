@@ -2946,6 +2946,170 @@
     "https://www.stclaircountyil.gov/departments/animal-services/resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Metro East Humane Society Low-Cost Spay/Neuter, Vaccine and Microchip Clinics and Pet Food Pantry",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Edwardsville",
+   "street": "8495 State Route 143",
+   "zip": "62025",
+   "phone": "(618) 656-4405",
+   "website": "https://www.mehs.org/",
+   "service_area": "Metro East Illinois; spay/neuter open to all pet owners, pricing set by zip code zone; pet pantry open to all Metro East pet owners",
+   "run_by": "nonprofit humane society",
+   "about": "Metro East Humane Society is a nonprofit shelter founded in 1986 with sites in Edwardsville and Highland. Its Edwardsville clinic does dog and cat spay/neuter surgery Monday to Friday by appointment, with pricing based on the owner's zip code. A monthly drive-thru vaccine and microchip clinic runs March through October at the Highland shelter with no appointment and no income test. A free pet food pantry gives monthly food by pet size to Metro East owners, and a trap-neuter-return program serves community cats.",
+   "services": [
+    "dog and cat spay/neuter with rabies vaccine and take-home pain medication",
+    "drive-thru vaccine and microchip clinic (Highland)",
+    "trap-neuter-return for community cats",
+    "free pet food pantry with litter and supplies when available",
+    "add-ons at extra charge: Bordetella, DHPPC, FVRCP, nail trims, microchip, FeLV/FIV and heartworm tests"
+   ],
+   "eligibility": "Spay/neuter clinic is open to all pet owners; price depends on zip code zone (zip codes not listed pay Zone 3). Vaccine clinics are open to everyone regardless of income or zip code. Pantry needs a valid ID, and proof of spay/neuter is needed after the first month.",
+   "prices": [
+    {
+     "item": "spay/neuter Zone 1 (62002, 62040, 62048, 62074, 62084, 62090) dog under 65 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter Zone 1 cat",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter Zone 2 (62012, 62024, 62087, 62088, 62095, 62275) dog under 65 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter Zone 2 cat",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter Zone 3 (all other zip codes) dog under 65 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter Zone 3 cat",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter (blog post)",
+     "price": "$25",
+     "as_shown": "April 2025"
+    },
+    {
+     "item": "TNR per cat: spay/neuter, ear tip, microchip, rabies and FVRCP",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at monthly clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine at monthly clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DAPPV and feline HCP vaccine at monthly clinic",
+     "price": "FREE while supplies last",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at monthly clinic",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: appointment required, book online or call (618) 656-4405; payment at booking. Vaccine clinics: no appointment, drive-thru, cash or check only. Pantry: sign-up form, walk-in pickup.",
+   "hours": "Spay/neuter Mon-Fri by appointment. Vaccine clinic 8 AM-12 PM monthly March-October (2026: Mar 14, Apr 25, May 30, Jun 20, Jul 18, Aug 22, Sep 19, Oct 10) at 510 W Monroe St, Highland. Pantry Nov-Mar Wed-Sun 11:30 AM-5 PM; Apr-Oct daily 11:30 AM-5 PM.",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter payment due at booking; vaccine clinic accepts cash or check only.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mehs.org/",
+    "https://www.mehs.org/spay-and-neuter-program",
+    "https://www.mehs.org/post/low-cost-spay-neuter-services-what-you-need-to-know",
+    "https://www.mehs.org/vaccine-and-microchip-clinic",
+    "https://www.mehs.org/pantry",
+    "https://www.mehs.org/tnr"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "4 PAWS Pet Food Pantry (Episcopal Parish of Alton)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Alton",
+   "street": "10 E. 3rd Street",
+   "zip": "62002",
+   "phone": "618-465-9149",
+   "website": "https://episcopalalton.org/ministries/4-paws-pet-food-pantry/",
+   "service_area": "Alton area, Madison County, Illinois",
+   "run_by": "church outreach ministry",
+   "about": "An outreach program of the Episcopal Parish of Alton that hands out free dog and cat food on the first Sunday of each month at St. Paul's Episcopal Church. Visitors sign in with their name and the number of dogs and cats in their care; no other information is asked. Each person receives up to ten pounds of dry food per type of animal, plus canned food and treats when available.",
+   "services": [
+    "free dry dog and cat food",
+    "canned food and treats when available"
+   ],
+   "eligibility": "The site asks only for the person's name and the number of cats and dogs in their care.",
+   "prices": [],
+   "booking": "Walk-in on the first Sunday of the month at the Market Street entrance.",
+   "hours": "First Sunday of the month, 12:30-1:30 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://episcopalalton.org/ministries/4-paws-pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Friendship Center Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Chicago",
+   "street": "2711 W. Lawrence Ave.",
+   "zip": "60625",
+   "phone": "773-907-6388",
+   "website": "https://friendshipcenterchicago.org/pet-food/",
+   "service_area": "Cook County residents",
+   "run_by": "nonprofit food pantry",
+   "about": "The Friendship Center is a Chicago nonprofit food pantry on West Lawrence Avenue. Since June 1, 2026 it has offered pet food during its normal grocery pantry hours instead of a once-a-month pet pantry. Dog and cat food is given out while supplies last, and sometimes litter, treats, leashes, bowls and toys. Pet food comes with a trip through the grocery line, which households can do twice a month, and any Cook County resident may use it.",
+   "services": [
+    "wet and dry dog and cat food",
+    "kitty litter, treats, leashes, bowls and toys on a limited basis"
+   ],
+   "eligibility": "Anyone who lives in Cook County; no zip code or income requirements.",
+   "prices": [],
+   "booking": "Walk in during pantry hours; households may shop twice a month.",
+   "hours": "Mon 12-4 p.m.; Tue 3-7 p.m.; Thu 12-4 p.m.; Fri 12-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendshipcenterchicago.org/pet-food/",
+    "https://www.friendshipcenterchicago.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
