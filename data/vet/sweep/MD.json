@@ -351,27 +351,32 @@
     "emergency_24h"
    ],
    "city": "Bel Air",
+   "street": "722 Baltimore Pike",
+   "zip": "21014",
    "phone": "410-420-7297",
-   "service_area": "Harford, Cecil and Baltimore counties",
-   "run_by": "private emergency hospital",
-   "website": "https://www.marylandpetemergency.com",
-   "about": "An emergency and critical care hospital in Bel Air whose own site says it is open 24/7 and treats the sickest patients first. It has an on-site lab, digital radiology, ultrasound, endoscopy, surgery and round-the-clock monitoring and hospitalization. The site includes pages on payment options such as credit cards, insurance and financing. It states that it serves Harford, Cecil and Baltimore counties and has served the area for well over 16 years.",
+   "website": "https://www.marylandpetemergency.com/",
+   "service_area": "Harford, Cecil and Baltimore counties, MD",
+   "run_by": "private emergency and critical care hospital",
+   "about": "Animal Emergency Hospital in Bel Air is an emergency and critical care practice serving Harford, Cecil and Baltimore counties since 2008. Its own site says it is open 24/7 and treats the sickest and most seriously injured patients first. It has in-house lab work, digital X-ray, ultrasound, endoscopy, surgery suites, oxygen cages, ventilators and separate dog and cat intensive care wards. It does not offer routine vaccines, routine dentals or check-ups. It lists several ways to pay or finance a bill.",
    "services": [
-    "24-hour emergency and critical care",
-    "on-site laboratory and digital radiology",
-    "ultrasound and endoscopy",
-    "emergency surgery",
-    "hospitalization with round-the-clock monitoring"
+    "24/7 emergency and critical care",
+    "in-house diagnostics, X-ray and ultrasound",
+    "emergency soft tissue surgery",
+    "intensive care and oxygen therapy",
+    "cremation services"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Walk in directly to the hospital in an emergency.",
+   "booking": "Walk-in emergencies; call 410-420-7297 for advice or to check in.",
    "hours": "Open 24/7",
    "open_24h_confirmed": true,
-   "payment": "Site lists a page on credit cards, insurance and financing options",
+   "payment": "Accepts cash, Visa, Mastercard, Discover, American Express and Trupanion DirectPay; financing through CareCredit (for purchases of $200 or more, subject to credit approval) and Scratchpay. Checks are not accepted.",
    "species": "dogs, cats and other pets",
    "src": [
-    "https://www.marylandpetemergency.com"
+    "https://www.marylandpetemergency.com",
+    "https://www.marylandpetemergency.com/",
+    "https://marylandpetemergency.com/our-hospital.html",
+    "https://www.marylandpetemergency.com/payment-options.html"
    ],
    "checked": "December 2026"
   },
@@ -2084,6 +2089,116 @@
    ],
    "src": "https://humanesocietycarrollcounty.org/spay-neuter/",
    "checked": "2026-12-14"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Harford County Humane Euthanasia for Owners Who Cannot Afford a Clinic",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Fallston",
+   "street": "2208 Connolly Road",
+   "zip": "21047",
+   "phone": "(410) 836-1090",
+   "website": "https://www.harfordshelter.org/",
+   "service_area": "Harford County residents (Bel Air, Fallston and the rest of the county)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Harford County, a private nonprofit, offers humane euthanasia for pets owned by Harford County residents who cannot afford the service at a veterinary clinic. The procedure is carried out by shelter staff certified in euthanasia by injection. Owners must call to book an appointment; the shelter says it can also point people to other help, such as its pet food pantry, behavior resources and low-cost veterinary or spay/neuter referrals, so a pet does not have to be given up.",
+   "services": [
+    "owner-requested humane euthanasia for residents who cannot afford a clinic",
+    "appointment-based owner surrender (residents only)",
+    "pet food pantry referral",
+    "low-cost veterinary and spay/neuter referrals"
+   ],
+   "eligibility": "Pets owned by Harford County residents who cannot afford euthanasia at a veterinary clinic.",
+   "prices": [],
+   "booking": "Call 410-836-1090 ext. 105 to make an appointment. Mondays and Fridays appointments run 11am-4pm; Tuesdays, Wednesdays and Thursdays 11am-5pm. No weekend appointments.",
+   "hours": "Shelter Mon-Fri 11am-6pm, Sat-Sun 10am-5pm; euthanasia and surrender by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "owned pets",
+   "src": [
+    "https://www.harfordshelter.org/services/parting-ways",
+    "https://www.harfordshelter.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Howard County Health Department Monthly Rabies Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Columbia",
+   "street": "8576 Davis Road",
+   "zip": "21045",
+   "phone": "410-313-1773",
+   "website": "https://www.howardcountymd.gov/health/rabies-prevention",
+   "service_area": "Howard County; held at the Animal Control and Adoption Center",
+   "run_by": "county health department with county animal control",
+   "about": "The Howard County Health Department and the county Animal Control and Adoption Center hold monthly rabies vaccination clinics for dogs, cats and ferrets at the Davis Road shelter in Columbia. The fee is $10 per pet, paid in cash or check. Pets must be at least 4 months old, and either a 1-year or 3-year vaccine is given depending on past vaccination history, so owners should bring previous vaccine records. The county page says the December and January clinics are cancelled, with the next one planned for February depending on weather and veterinarian availability.",
+   "services": [
+    "rabies vaccination for dogs, cats and ferrets",
+    "county pet license purchase on site"
+   ],
+   "eligibility": "Dogs, cats and ferrets at least 4 months old; bring prior vaccine history from a veterinarian. Dogs on non-retractable leashes, cats and ferrets in escape-proof carriers; muzzles required for aggressive dogs.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "county license, altered pet (proof required)",
+     "price": "$6.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "county license, unaltered pet",
+     "price": "$24.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in clinic; call the Bureau of Environmental Health at 410-313-1773 for information.",
+   "hours": "Monthly clinics 1:00pm-2:30pm (December and January 2026-27 cancelled; next planned February)",
+   "open_24h_confirmed": false,
+   "payment": "Cash or check",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://www.howardcountymd.gov/health/rabies-prevention"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Sunshine's Friends Cat and Dog Rescue Spay/Neuter Assistance",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jessup",
+   "phone": "",
+   "website": "https://sunshinesfriends.org/",
+   "service_area": "Howard County area; income and geographic restrictions apply (not detailed on the site)",
+   "run_by": "nonprofit cat and dog rescue",
+   "about": "Sunshine's Friends Cat and Dog Rescue is a nonprofit rescue with a Jessup mailing address. Besides adoption and fostering, it helps pet owners who cannot afford spay or neuter surgery by arranging free or low-cost procedures through partner veterinarians, subject to income and geographic restrictions. It also takes part in trap-neuter-return projects for feral cats with partner specialists. Owners ask for help through the contact form or by emailing the rescue's spay and neuter address. The rescue's resource page lists partner clinics in the Columbia area.",
+   "services": [
+    "arranged free or low-cost spay and neuter through partner veterinarians",
+    "trap-neuter-return projects for feral cats"
+   ],
+   "eligibility": "Subject to income and geographic restrictions; the site does not list the limits. Contact the rescue to ask.",
+   "prices": [],
+   "booking": "Use the contact form on the spay/neuter page or email spay-neuter@sunshinesfriends.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://sunshinesfriends.org/spay-and-neuter/",
+    "https://sunshinesfriends.org/contacts/",
+    "https://sunshinesfriends.org/local-vet-resources/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
