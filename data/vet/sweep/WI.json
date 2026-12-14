@@ -1994,6 +1994,67 @@
     "https://communitypaws.ngo/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Washington County Humane Society Outdoor Cat Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Slinger",
+   "street": "3650 State Road 60",
+   "zip": "53086",
+   "phone": "262-677-4388",
+   "website": "https://wchspets.org/",
+   "service_area": "Washington County including West Bend; outdoor, community and barn cats only",
+   "run_by": "nonprofit humane society",
+   "about": "Washington County Humane Society in Slinger runs an Outdoor Cat Clinic that offers low-cost spay/neuter and vaccination for community, feral and barn cats at least 12 weeks old that live mainly outdoors. Surgeries are by appointment only after the cat has been trapped, with up to four cats per appointment, morning drop-off and afternoon pickup. The flat fee covers surgery, an ear tip and core vaccines plus parasite treatment, with optional extras. Trap rental needs a refundable deposit. New clinic dates open on the third Monday of each month.",
+   "services": [
+    "low-cost spay/neuter for outdoor, feral and barn cats",
+    "FVRCP and rabies vaccination included with surgery",
+    "microchipping and FeLV/FIV testing as add-ons",
+    "trap rental with refundable deposit"
+   ],
+   "eligibility": "Cats must be community, feral or barn cats at least 12 weeks old that primarily live outside; strays are accepted only if living on or around your property for at least one month before the clinic date. Not a full-service clinic.",
+   "prices": [
+    {
+     "item": "outdoor cat spay or neuter package (ear tip, FVRCP, rabies, selamectin)",
+     "price": "$45 per cat",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "injectable antibiotics if needed",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap deposit, refundable when trap returned undamaged",
+     "price": "$75 per trap",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online on the Outdoor Cat Clinic page after the cat has been caught; drop-off 8:00-8:30am, pickup 4:00-4:30pm; new dates are released the third Monday of each month.",
+   "hours": "Donation and stray intake Mon and Wed 8am-8pm, Tue/Thu/Fri 8am-6pm, Sat 8am-5pm, closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "Trap deposit by cash or check.",
+   "species": "outdoor cats",
+   "src": [
+    "https://wchspets.org/cat-clinic/",
+    "https://wchspets.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2593,6 +2654,52 @@
      "Kenosha Forgotten Friends Meals4Paws",
      "https://www.kenoshaforgottenfriends.org/meals4paws",
      "already have"
+    ]
+   ]
+  },
+  "West Bend": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Washington County Humane Society",
+     "https://wchspets.org/",
+     "recorded"
+    ],
+    [
+     "Woodview Veterinary Clinic",
+     "https://www.woodviewvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Parkdale Pet Care",
+     "https://parkdalepet.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Whiting": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Portage County",
+     "https://hspcwi.org/",
+     "no prices or services published"
+    ],
+    [
+     "Woodhaven Animal Health",
+     "https://woodhavenanimalhealth.com/",
+     "not low-cost"
+    ],
+    [
+     "Point Area Veterinary Clinic",
+     "https://www.pointareavet.com/",
+     "not low-cost"
     ]
    ]
   }
