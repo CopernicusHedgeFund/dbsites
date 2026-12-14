@@ -12190,6 +12190,37 @@
     "https://www.sdshots.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Corona Animal Shelter Monthly Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Corona",
+   "street": "1646 Dawnridge Dr",
+   "zip": "92882",
+   "phone": "(951) 279-3618",
+   "website": "https://coronaca.gov/animals",
+   "service_area": "Corona; the shelter says it does not serve Coronita, El Cerrito, Temescal Canyon, Home Gardens, Eastvale, Norco or Riverside",
+   "run_by": "city animal services department",
+   "about": "The City of Corona's animal shelter holds a pet vaccine clinic on the second Saturday of every month, advertised on city pages as a low-cost clinic. It takes place in the parking lot of Brentwood Park rather than at the shelter itself, from 9 am to noon. Appointments are required and walk-ins are turned away. A flyer on the city site lists details, and the shelter's main number handles general questions. The shelter on Magnolia Avenue is open Monday to Saturday.",
+   "services": [
+    "pet vaccine clinic held monthly",
+    "flyer with clinic details on the city site"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "By appointment only; no walk-ins. See the clinic flyer on the Corona animals page.",
+   "hours": "Second Saturday of each month, 9am-12pm, Brentwood Park parking lot",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://coronaca.gov/animals"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -16884,6 +16915,54 @@
      "Happy Pet Network",
      "http://www.happypetnetwork.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Corona": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "City of Corona Animal Services and Enforcement",
+     "https://coronaca.gov/animals",
+     "recorded"
+    ],
+    [
+     "City of Corona Animal Shelter Microchipping",
+     "https://coronaca.gov/departments/animal-services/microchipping",
+     "already have"
+    ],
+    [
+     "City of Corona spay and neuter info",
+     "https://coronaca.gov/government/departments-divisions/animal-services-enforcement/spay-and-neuter-info",
+     "page would not load"
+    ],
+    [
+     "Riverside County Department of Animal Services",
+     "https://rcdas.org/node/4236",
+     "page would not load"
+    ],
+    [
+     "FTA Spay (For the Animals Low-Cost Spay and Neuter)",
+     "https://www.ftaspay.org/",
+     "page would not load"
+    ],
+    [
+     "Corona Animal Emergency Center",
+     "https://www.coronaanimalemergency.com/",
+     "page would not load"
+    ],
+    [
+     "VCA California Veterinary Specialists Ontario Emergency",
+     "https://vcahospitals.com/california-veterinary-specialists-ontario/departments/emergency-critical-care",
+     "already have"
+    ],
+    [
+     "Joybound community cat services",
+     "https://joybound.org/services/get-help/community-cats/",
+     "page would not load"
     ]
    ]
   }
