@@ -393,6 +393,75 @@
     "https://www.dbqhumane.org/copy-of-working-cats"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Ames Pet Food Pantry (Bailing Out Benji)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Ames",
+   "street": "2521 University Blvd Suite 123",
+   "zip": "50010",
+   "phone": "",
+   "website": "https://bailingoutbenji.com/ia-pantry/",
+   "service_area": "Ames and Story County, Iowa",
+   "run_by": "nonprofit (Bailing Out Benji)",
+   "about": "Bailing Out Benji started this pantry in summer 2017 as the first pet food pantry in Story County, to help families keep their pets when money is tight. It now hands out food and supplies for roughly 550 pets a month. Instead of regular office hours it runs one Free Pet Food Day a month. Most of the food comes from donations, including the Animal Rescue League of Iowa, local stores and the public.",
+   "services": [
+    "free dog and cat food",
+    "rabbit and guinea pig food",
+    "pet supplies such as litter, leashes and collars",
+    "referrals to low-cost spay/neuter"
+   ],
+   "eligibility": "One visit per month for pet food and supplies. No food or supplies for people who are actively breeding their animals. Patrons are asked to give a donation of any size that fits their budget if they are able.",
+   "prices": [],
+   "booking": "No appointment: monthly Free Pet Food Day on the second Sunday of each month, 1-3 pm (weather and holidays permitting). Dates are posted on the pantry's Facebook page. No delivery.",
+   "hours": "Second Sunday of each month, 1-3 pm",
+   "open_24h_confirmed": false,
+   "payment": "Donation of any size requested, not required.",
+   "species": "dogs, cats, rabbits, guinea pigs",
+   "src": [
+    "https://bailingoutbenji.com/ia-pantry/",
+    "https://www.cityofames.org/My-Government/Departments/Animal-Shelter-and-Animal-Control/Pet-Ownership-Support"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Iowa State University Lloyd Veterinary Medical Center Emergency Service",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Ames",
+   "street": "1809 S Riverside Dr",
+   "zip": "50011",
+   "phone": "515-294-4900",
+   "website": "https://vetmed.iastate.edu/vmc/",
+   "service_area": "Ames and central Iowa; also takes referrals; large animal line 515-294-1500",
+   "run_by": "Iowa State University College of Veterinary Medicine (teaching hospital)",
+   "about": "The teaching hospital of Iowa State's veterinary college runs an emergency and critical care service for urgent cases every day of the year, led by board-certified emergency specialists. Owners can walk in or be referred by their own vet, and the hospital asks people to phone ahead. Payment is due in full on the day of service; inpatients need an approved estimate and a deposit equal to the low end of the estimate. Financing is available through CareCredit. Current ISU students, faculty and staff get 15% off veterinary services for animals they own.",
+   "services": [
+    "24-hour emergency and critical care for small animals",
+    "24-hour emergency for large animals and equine (separate phone line)",
+    "specialty care",
+    "primary care"
+   ],
+   "eligibility": "Open to the public. A 15% discount applies to animals owned by current Iowa State students, faculty and staff, ADA-recognized service animals, and law enforcement, military and emergency response working dogs, if full payment is made at time of service.",
+   "prices": [],
+   "booking": "Call 515-294-4900 (small animal) or 515-294-1500 (equine and food animal) before bringing the animal; patients also arrive on referral.",
+   "hours": "Emergency service open 24 hours a day, 365 days a year; regular client hours 8am-5pm Mon-Fri",
+   "open_24h_confirmed": true,
+   "payment": "Cash, personal check, American Express, MasterCard, Visa, Discover or CareCredit; full payment on day of service; deposit equal to low end of estimate for inpatients; hospital does not finance accounts directly.",
+   "species": "dogs, cats, horses, livestock and other animals",
+   "src": [
+    "https://vetmed.iastate.edu/vmc/?p=4470",
+    "https://vetmed.iastate.edu/vmc/?p=4629",
+    "https://vetmed.iastate.edu/vmc/?p=4472",
+    "https://vetmed.iastate.edu/vmc/clients/payment-policies/",
+    "https://vetmed.iastate.edu/vmc/clients/discount-for-isu-employees-students-and-working-dogs/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
