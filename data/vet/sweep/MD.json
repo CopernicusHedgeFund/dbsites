@@ -546,34 +546,51 @@
    "state": "MD",
    "name": "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "euthanasia"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Reisterstown",
    "street": "1601 Nicodemus Road",
    "zip": "21136",
    "phone": "410-833-8848",
-   "website": "https://bmorehumane.org/",
-   "service_area": "Baltimore County and surrounding area; open to the community",
-   "run_by": "nonprofit humane society",
-   "about": "The Baltimore Humane Society, operating since 1927, runs a shelter plus a low-cost spay and neuter clinic and a preventive wellness clinic from its Reisterstown campus. The wellness clinic is aimed at low and moderate-income families and is funded by private donors rather than public money. Visits are by appointment with a deposit. Sick or injured animals are not seen and are referred to full-service vets. Public euthanasia is offered on limited days.",
+   "website": "https://bmorehumane.org/veterinary-clinic/",
+   "service_area": "Baltimore County and the Baltimore area",
+   "run_by": "nonprofit humane society, privately funded",
+   "about": "The Baltimore Humane Society's wellness clinic gives low and moderate income families preventive care by appointment: exams, vaccines, tests and microchips. It is funded by private donors and takes no public money. It cannot see sick or injured animals. A separate spay and neuter center does surgery for healthy dogs and cats within set age, weight and breed limits, with payment at drop-off. The wellness page also lists public humane euthanasia on Mondays and Fridays only.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "annual wellness exams",
+    "wellness exams",
     "vaccinations",
-    "heartworm and tick-borne disease testing",
-    "feline leukemia and FIV testing",
-    "fecal testing",
+    "heartworm, Lyme, FeLV/FIV and fecal tests",
     "microchipping",
+    "spay and neuter surgery",
     "flea prevention",
-    "public humane euthanasia (Mondays and Fridays only)",
-    "trap-neuter-return for stray cats"
+    "public euthanasia Mondays and Fridays"
    ],
-   "eligibility": "Spay/neuter dogs: 4 months to 7 years, females 5-60 lbs, males 5-80 lbs, current rabies and distemper vaccination, not a brachycephalic breed. Cats: 3 months to 7 years, over 3 lbs, current rabies and distemper, not a hairless or Persian breed. Pets with illness, injury or medical conditions are declined for surgery. Wellness clinic does not see sick or injured animals.",
+   "eligibility": "Wellness clinic is for low and moderate income families. Spay/neuter: dogs 4 months-7 years (females 5-60 lbs, males 5-80 lbs), cats 3 months-7 years over 3 lbs; current rabies and distemper; no brachycephalic dogs, no hairless or Persian cats; healthy animals only.",
    "prices": [
+    {
+     "item": "wellness exam (required for vaccines)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
     {
      "item": "dog spay (5-60 lbs)",
      "price": "$240",
@@ -595,50 +612,15 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine at surgery",
-     "price": "$16",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine (wellness visit, dog or cat)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "DHPP (dog)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "FVRCP (cat)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Bordetella",
-     "price": "$33",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchipping",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "heartworm test",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "feral cat TNR surgery with ear tip, rabies and FVRCP",
-     "price": "$182",
+     "item": "4Dx test",
+     "price": "$45",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter and wellness visits are by appointment only, booked online; no walk-ins. A $25 non-refundable deposit reserves a spay/neuter slot. As of December 2026 spay/neuter appointments were listed as full with more availability expected mid December. Wellness line 410-833-8848 ext. 209 or 210.",
-   "hours": "Spay/Neuter Clinic Monday-Friday 8am-4pm; wellness visits Tues, Wed and Thurs 10am-2pm, Saturdays 9am-3pm (site also notes Saturday wellness appointments ending)",
+   "booking": "Appointments only, booked online; $25 deposit for wellness and for spay/neuter. Spay/neuter slots were listed as full with more expected mid-December. Stray cat TNR: call 410-833-8848. Euthanasia: call ext. 209.",
+   "hours": "Wellness visits Tue and Thu 10AM-2PM, Wed 10AM-1PM (no Saturday wellness appointments)",
    "open_24h_confirmed": false,
-   "payment": "Cash, Visa, Mastercard and Discover; checks not accepted.",
+   "payment": "Spay/neuter paid at admission by cash, Visa, Mastercard or Discover; no checks.",
    "species": "dogs and cats",
    "src": [
     "https://bmorehumane.org/veterinary-clinic/spay-neuter-guidelines/",
@@ -1004,6 +986,37 @@
     "https://www.montgomerycountymd.gov/animal-services-adoption-center/pet-resource-center/financial-resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Bmore Kind Pet Food Bank (Baltimore Humane Society)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Reisterstown",
+   "street": "1601 Nicodemus Road",
+   "zip": "21136",
+   "phone": "410-833-8848",
+   "website": "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+   "service_area": "Baltimore County and nearby; Baltimore Humane Society serves Towson, Reisterstown and the Baltimore area",
+   "run_by": "nonprofit humane society",
+   "about": "The Baltimore Humane Society runs the Bmore Kind Pet Food Bank for households under temporary financial stress who cannot pay for pet food. After an application is approved, a household can receive help for three months, picking up once a month. Staff portion out a month of food for up to 3 cats and 3 dogs, for indoor house pets only. Supplies depend on donations and brands cannot be requested. Current clients must book a pickup time by phone; no walk-ins.",
+   "services": [
+    "monthly pet food for dogs and cats",
+    "3 months of assistance per approval",
+    "food bank donations accepted in a shed at the shelter"
+   ],
+   "eligibility": "Head of household earning $25,000 a year or less as an individual, or $42,000 or less with dependents listed on tax forms. Proof: photo ID matching the benefit recipient plus a W2, 1099 or tax statement, or four consecutive pay stubs, or a current letter of government benefits. Indoor house pets only; maximum 3 cats and 3 dogs per household.",
+   "prices": [],
+   "booking": "Fill out the online application. Once approved, current clients make a pickup appointment by calling 410-833-8848 ext. 2. No walk-ins.",
+   "hours": "Open every day 9AM-4PM, closed some holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1200,6 +1213,54 @@
     [
      "Pets of the Homeless",
      "https://petsofthehomeless.org/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Towson": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/",
+     "updated"
+    ],
+    [
+     "Bmore Kind Pet Food Bank (Baltimore Humane Society)",
+     "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+     "recorded"
+    ],
+    [
+     "Baltimore County Animal Services",
+     "https://www.baltimorecountymd.gov/departments/animal-services/spay-neuter",
+     "page would not load"
+    ],
+    [
+     "Best Friends Fur Ever Pet Food Pantry",
+     "https://www.bestfriendsfurever.com/pet-food-pantry/",
+     "not low-cost"
+    ],
+    [
+     "Maryland SPCA",
+     "https://mdspca.org/veterinary-assistance/",
+     "already have"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Towson",
+     "https://www.banfield.com/locations/veterinarians/md/towson/tow",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Neurology and Imaging of the Chesapeake",
+     "https://vetneurochesapeake.com/giving-back",
      "not low-cost"
     ]
    ]
