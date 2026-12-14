@@ -1902,6 +1902,157 @@
     "https://mcminnvilletn.gov/departments/animal_control.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Wags & Walks Nashville Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "free_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Hermitage",
+   "street": "100 Bonnabrook Dr.",
+   "phone": "",
+   "website": "https://www.wagsandwalks.org/vet-clinic",
+   "service_area": "Nashville area; community members",
+   "run_by": "nonprofit (Wags & Walks)",
+   "about": "Wags & Walks, a 501(c)(3) nonprofit, runs a low-cost veterinary clinic for dogs in the Nashville area. It offers low-cost spay and neuter surgery by appointment, a limited number of free spay and neuter surgeries for households that qualify for income-based assistance, and walk-in exams and vaccines on set days. The clinic also provides emergency medical relief for dogs whose families face sudden, unaffordable medical costs. Dogs only.",
+   "services": [
+    "low-cost spay and neuter surgery for dogs",
+    "free spay and neuter for income-qualifying households",
+    "walk-in wellness exams for dogs",
+    "vaccines",
+    "microchipping",
+    "emergency medical relief application"
+   ],
+   "eligibility": "Free spay/neuter is for community members who qualify for income-based assistance (application reviewed in 48-72 hours, documentation required if approved). Dogs only; dogs with behavioral concerns cannot be accommodated. Spay/neuter from age 10 weeks or 5 pounds.",
+   "prices": [
+    {
+     "item": "rabies vaccine if no proof of rabies vaccination at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter dates announced monthly, by appointment only; free surgeries via online application; walk-in exam days paused for 2026 with 2027 dates to be announced. Email nashclinic@wagsandwalks.org.",
+   "hours": "Walk-in exam days 8:00 AM - 2:00 PM (dates paused; 2027 dates to come)",
+   "open_24h_confirmed": false,
+   "payment": "Credit or debit card only through an online payment link; no cash, checks or CareCredit; no financial assistance beyond free spay/neuter for qualifying households.",
+   "species": "dogs only",
+   "src": [
+    "https://www.wagsandwalks.org/vet-clinic",
+    "https://www.wagsandwalks.org/free-spay-neuter",
+    "https://www.wagsandwalks.org/faq-nashville"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Metro Animal Care and Control Low-Cost Rabies and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Nashville",
+   "street": "",
+   "phone": "",
+   "website": "https://www.nashville.gov/departments/health/animal-care-and-control/rabies-information",
+   "service_area": "Nashville and Davidson County",
+   "run_by": "Metro Nashville government animal shelter (Metro Public Health Department)",
+   "about": "Metro Animal Care and Control holds annual Saturday rabies clinics at its Nashville shelter, as required by a Metro ordinance. The clinics sell a three-year rabies vaccine bundled with a three-year license, and add registered microchips. Owners must bring proof of previous vaccination, and only cash or check is accepted. The 2026 clinic dates were March 28, May 30, July 25, September 26 and December 12.",
+   "services": [
+    "three-year rabies vaccine with three-year license",
+    "registered microchip"
+   ],
+   "eligibility": "Owner must provide proof of previous rabies vaccination, such as the earlier certificate.",
+   "prices": [
+    {
+     "item": "three-year rabies vaccine and three-year license",
+     "price": "$26.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in at the Saturday clinics held at the shelter; check the page for new dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or check only at the Saturday rabies clinics.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nashville.gov/departments/health/animal-care-and-control/rabies-information"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Pet Community Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Nashville",
+   "street": "5233 Harding Place #5247",
+   "zip": "37217",
+   "phone": "(615) 512-5001",
+   "website": "https://www.petcommunitycenter.org/",
+   "service_area": "Nashville",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "Pet Community Center is a nonprofit veterinary clinic in Nashville offering spay and neuter, a vaccine and wellness clinic, a community cat program, a Pets for Life program and a food security program. The clinic is being renovated to add surgical and wellness capacity and is running at limited capacity. From November 16 until February 2027 spay and neuter appointments are held at Donelson Animal Hospital, 2518 Lebanon Pike, Nashville, TN 37214, with limited cat surgeries only. Limited wellness appointments continue at Harding Place, and its Stella's Drive food program is paused until February 2027.",
+   "services": [
+    "spay and neuter (cats only until February 2027)",
+    "vaccine clinic and wellness visits by appointment",
+    "community cat program",
+    "Pets for Life program with monthly food deliveries",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Wellness appointments booked online; community cat forms on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petcommunitycenter.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "BluePearl Pet Hospital Nashville Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Nashville",
+   "street": "2409 21st Ave S",
+   "zip": "37212",
+   "phone": "615.383.2600",
+   "website": "https://bluepearlvet.com/hospital/nashville-tn/",
+   "service_area": "Nashville",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl Pet Hospital in Nashville lists emergency medicine as available around the clock, every day, with a phone line at 615.383.2600 and an address on 21st Avenue South. Specialty services at the same hospital are by appointment only. The BluePearl website also offers an intake form for pet owners and a page for paying with CareCredit. This is a full-price emergency and specialty hospital, not a low-cost clinic, and is recorded for its 24-hour emergency availability.",
+   "services": [
+    "24/7 emergency medicine",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency walk-in or call the hospital; specialty appointments by request.",
+   "hours": "Emergency: 24/7",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit listed on the BluePearl site.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/nashville-tn/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
