@@ -11892,6 +11892,304 @@
     "https://catcburbank.org/community-cat-appointment/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Shots for Pets Walk-In Vaccine Clinics (San Diego and Bonita)",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Bonita",
+   "street": "4440 Bonita Rd",
+   "zip": "91902",
+   "phone": "619-436-4372",
+   "website": "https://bestpetshots.com/",
+   "service_area": "San Diego County, including a weekly stop in Bonita next to Chula Vista; other stops in Point Loma, Miramar, Encinitas and Lakeside",
+   "run_by": "private mobile vaccine clinic operating since 1981",
+   "about": "Shots for Pets runs walk-in vaccine clinics at pet stores and daycares around San Diego County, with no appointment needed. The Bonita stop, in the shopping center behind the Arco on Bonita Road, is the closest to Chula Vista. The website lists a priced menu of dog and cat vaccines, parasite prevention and microchips, and a monthly calendar of clinic dates. It also lists house calls and a wellness center. Express online registration speeds up check-in.",
+   "services": [
+    "dog and puppy core vaccines",
+    "rabies vaccine",
+    "oral Bordetella",
+    "leptospirosis vaccine",
+    "canine flu vaccine",
+    "cat and kitten vaccines",
+    "flea, tick and heartworm products",
+    "house calls"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog DAPPv (distemper-parvo) vaccine",
+     "price": "$38",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$28",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "oral Bordetella vaccine",
+     "price": "$38",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$38",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "rattlesnake vaccine",
+     "price": "$43",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "canine flu H3N2/H3N8 vaccine",
+     "price": "$50",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "cat FVRCP (HCP) vaccine",
+     "price": "$38",
+     "as_shown": "updated July 25, 2026"
+    },
+    {
+     "item": "feline leukemia (FeLV) vaccine",
+     "price": "$38",
+     "as_shown": "updated July 25, 2026"
+    }
+   ],
+   "booking": "Walk in, no appointment. Optional express registration online for faster check-in. Proof of previous rabies vaccination is needed for a 3-year rabies certificate.",
+   "hours": "Bonita (Pet Supply, 4440 Bonita Rd): every Saturday 10am-1pm and every Wednesday 10-11:30am; Point Loma (Pet Kingdom): Sundays 1-3pm and Wednesdays 2-3:30pm; other stops on the site calendar",
+   "open_24h_confirmed": false,
+   "payment": "Card, cash, Apple Pay and Google Pay, Venmo and Afterpay; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bestpetshots.com/",
+    "https://bestpetshots.com/prices-%26-services",
+    "https://bestpetshots.com/vaccine-clinic-locations"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Feral Cat Coalition of San Diego",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "San Diego",
+   "street": "",
+   "zip": "92126",
+   "phone": "(855) 322-2287",
+   "website": "https://www.feralcat.com/",
+   "service_area": "San Diego County; people outside the county may be asked to bring their own traps",
+   "run_by": "nonprofit (founded 1992)",
+   "about": "The Feral Cat Coalition is a San Diego nonprofit that has run a cats-only spay and neuter clinic since 1992. Spay and neuter for feral and stray cats is free, and each cat also gets an ear tip, vaccines and flea treatment. Humane traps are lent out and every cat needs a reservation before trapping. The clinic also takes a limited number of owned cats at low cost, by appointment, with a deposit. It does not accept flat-faced breeds.",
+   "services": [
+    "free spay and neuter for feral and stray cats",
+    "ear tip, rabies and FVRCP vaccines and flea treatment for community cats",
+    "trap loans for trap-neuter-return",
+    "low-cost spay and neuter for owned cats",
+    "microchips",
+    "FVRCP and rabies vaccines for owned cats"
+   ],
+   "eligibility": "Free program is for unowned, free-roaming cats that will return outside after surgery. Owned-cat appointments are limited, are on Tuesdays, Wednesdays and Fridays, and require a $50 deposit. Flat-faced (brachycephalic) breeds are not accepted; purebred cats pay an extra $225.",
+   "prices": [
+    {
+     "item": "community cat spay or neuter, vaccines, flea treatment and ear tip",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat spay (female)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat neuter (male)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "purebred cat extra fee",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP or rabies vaccine for owned cat, each",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implant and registration, owned cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Community cats: fill out the stray/feral request form on the site; urgent matters through the hotline. Owned cats: fill out the owned pet request form and pay the $50 deposit when an appointment is offered.",
+   "hours": "Owned-cat surgery Tue, Wed and Fri; drop-off 8:00-9:00 am, pick-up 3:00-4:30 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or card in person at pick-up; checks accepted for donations only.",
+   "species": "cats",
+   "src": [
+    "https://www.feralcat.com/",
+    "https://www.feralcat.com/faqs",
+    "https://www.feralcat.com/community-cats-services",
+    "https://www.feralcat.com/owned-cat-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "San Diego Affordable Spay & Neuter Clinic (North Park and Escondido)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental",
+    "microchip"
+   ],
+   "city": "San Diego",
+   "street": "2860 University Ave",
+   "zip": "92104",
+   "phone": "(760) 532-9335",
+   "website": "https://www.sdaspay.com/",
+   "service_area": "San Diego County; second clinic at 855 E. Valley Parkway, Escondido 92025",
+   "run_by": "private low-cost high-volume spay and neuter clinic",
+   "about": "San Diego Affordable Spay & Neuter Clinic does high-volume spay and neuter for dogs and cats at a North Park location and in Escondido, with a dental clinic as well. Pets are dropped off at an assigned time, not seen at a set appointment, and procedures take 4 to 8 hours. Pets must be 16 weeks, at least 4 lb, fully vaccinated and on a prescription flea preventative. Extra care packages and special anesthesia are required for some pets.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "dental cleanings",
+    "microchips",
+    "vaccines on the day of surgery",
+    "deworming"
+   ],
+   "eligibility": "Pets at least 16 weeks old and 4 lb, no longer nursing, with proof of all vaccines and prescription flea medication. Rescues with 501(c)(3) status book by email.",
+   "prices": [
+    {
+     "item": "female dog spay under 40 lbs (base fee)",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter under 40 lbs (base fee)",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra care package",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (insertion only)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental special with anesthesia",
+     "price": "$550",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Escondido or North Park appointment page; drop-off time is assigned.",
+   "hours": "North Park: Wednesday and Friday 8am-5pm; Escondido: Saturday and Sunday 8am-6:30pm; closed Monday, Tuesday and Thursday",
+   "open_24h_confirmed": false,
+   "payment": "Cherry financing is listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sdaspay.com/",
+    "https://www.sdaspay.com/plansandpricing.html",
+    "https://www.sdaspay.com/faq.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "SDSHOTS Weekly Vaccine Clinics (North Park and Escondido)",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "San Diego",
+   "street": "2860 University Ave",
+   "zip": "92104",
+   "phone": "760-532-9335",
+   "website": "https://www.sdshots.com/",
+   "service_area": "San Diego County; North Park clinic in the parking lot behind Affordable Veterinary Services, plus Escondido at 855 E Valley Pkwy",
+   "run_by": "private low-cost vaccine clinic",
+   "about": "SDSHOTS holds weekly walk-up vaccine clinics for dogs and cats, in a North Park parking lot on Fridays and in an Escondido parking lot on Sundays. The site lists package and single-vaccine prices and says clinics need no appointment and charge no exam fee. Owners may bring up to three pets, must show proof of earlier vaccines, and should have first rounds of puppy and kitten shots done by their own veterinarian. Availability can change, so the site advises checking its calendar before going.",
+   "services": [
+    "dog vaccine packages",
+    "cat vaccine packages",
+    "rabies vaccine",
+    "microchips",
+    "deworming",
+    "FeLV/FIV test"
+   ],
+   "eligibility": "Walk-up only; three pets maximum; proof of previous vaccines required. First rounds of kitten and puppy vaccines must be done by the pet's regular veterinarian.",
+   "prices": [
+    {
+     "item": "healthy dog package: distemper/parvo and Bordetella",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "healthy dog plus package: adds microchip",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "healthy cat or kitten package: FeLV, FVRCP and microchip",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 or 3 year)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "biohazard waste fee per pet",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk up, no appointment.",
+   "hours": "North Park: Fridays 1-2pm walk-up only; Escondido: Sundays 1-2pm walk-up only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sdshots.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -16518,6 +16816,74 @@
      "Burbank Animal Shelter",
      "https://www.burbankca.gov/web/parks-recreation/burbank-animal-shelter-homepage",
      "already have"
+    ]
+   ]
+  },
+  "Chula Vista": {
+   "date": "2026-12-14",
+   "examined": 12,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "City of Chula Vista Animal Care Facility rabies and microchip services",
+     "https://www.chulavistaca.gov/departments/animal-care",
+     "already have"
+    ],
+    [
+     "Chula Vista Animal Care spaying and neutering page",
+     "https://chulavistaca.gov/departments/animal-care/spaying-neutering",
+     "page would not load"
+    ],
+    [
+     "Chula Vista Animal Care community cats page",
+     "https://www.chulavistaca.gov/departments/animal-care/trap-neuter-return",
+     "page would not load"
+    ],
+    [
+     "San Diego Humane Society Community Veterinary Program",
+     "https://sdhumane.org/resources/vaccination-services/",
+     "already have"
+    ],
+    [
+     "Shots for Pets",
+     "http://bestpetshots.com/",
+     "recorded"
+    ],
+    [
+     "Feral Cat Coalition of San Diego",
+     "https://www.feralcat.com/",
+     "recorded"
+    ],
+    [
+     "San Diego Affordable Spay & Neuter Clinic",
+     "https://www.sdaspay.com/",
+     "recorded"
+    ],
+    [
+     "SDSHOTS",
+     "https://www.sdshots.com/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Otay Ranch",
+     "https://veg.com/locations/california/otay-ranch",
+     "no prices or services published"
+    ],
+    [
+     "Pet Emergency and Specialty Center Chula Vista",
+     "https://www.thrivepetcare.com/locations/california/chula-vista/pet-emergency-and-specialty-center",
+     "page would not load"
+    ],
+    [
+     "SNAP San Diego",
+     "https://www.snap-sandiego.org/additional-resources/",
+     "page would not load"
+    ],
+    [
+     "Happy Pet Network",
+     "http://www.happypetnetwork.com/",
+     "no prices or services published"
     ]
    ]
   }
