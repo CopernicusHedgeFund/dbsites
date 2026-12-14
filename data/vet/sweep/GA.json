@@ -2811,6 +2811,228 @@
     "https://www.rockdalecountyanimalservices.org/resources/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "DeKalb County Animal Services Free Pet Services for Residents",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Chamblee",
+   "street": "3280 Chamblee Dunwoody Rd",
+   "zip": "30341",
+   "phone": "",
+   "website": "https://dekalbanimalservices.com/",
+   "service_area": "DeKalb County residents; mobile clinic locations vary by date, free spay/neuter done at the LifeLine Community Animal Center",
+   "run_by": "DeKalb County in partnership with LifeLine Animal Project (nonprofit)",
+   "about": "DeKalb County and LifeLine Animal Project, the nonprofit that operates the county shelter, run a program of no-cost pet care for people who live in DeKalb County. Mobile clinics are held at least every Tuesday of the month in 2026 at changing locations, and residents pick the location nearest to them when they register. Free spay and neuter surgery is offered through the Spay Neuter Impact Program. All free services are by appointment, booked through an online registration form. Twice a year the county also hosts Healthy Pets events with free vaccines, spay/neuter vouchers, microchips, food and supplies.",
+   "services": [
+    "free vaccines at mobile clinics for up to 2 pets (DHPP for dogs, FVRCP for cats)",
+    "free rabies vaccine",
+    "free health and wellness exam",
+    "free microchip",
+    "free spay/neuter for up to 3 pets through the Spay Neuter Impact Program (SNIP)",
+    "Healthy Pets events twice a year (spring and fall) with free vaccines, spay/neuter vouchers, microchips, food and supplies, no registration needed"
+   ],
+   "eligibility": "Free services are for DeKalb County residents. Vaccines cover up to 2 pets per household visit; free spay/neuter covers up to 3 pets.",
+   "prices": [],
+   "booking": "Appointment only; register through the online form linked from the DeKalb Animal Services pet care page and choose the mobile clinic date and location nearest you. Free spay/neuter appointments are booked through the same page. Healthy Pets events need no registration.",
+   "hours": "Mobile clinics at least every Tuesday in 2026 (locations vary)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dekalbanimalservices.com/pet-care/",
+    "https://dekalbanimalservices.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Georgia SPOT Society",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Atlanta",
+   "street": "",
+   "zip": "30366",
+   "phone": "404-584-7768",
+   "website": "https://www.spotsociety.org/",
+   "service_area": "Metro Atlanta and rural communities with no low-cost spay/neuter resources",
+   "run_by": "volunteer-run nonprofit (Stopping Pet Overpopulation Together)",
+   "about": "Georgia SPOT Society is an all-volunteer nonprofit that became a registered charity in June 2001. Its stated purpose is to cut the number of animals impounded and killed at Atlanta-area animal control facilities by paying for and arranging low-cost or no-cost spay and neuter surgery for pets owned by financially disadvantaged residents of metro Atlanta and rural areas that lack low-cost options. It also offers community education on pet overpopulation, spay/neuter benefits, responsible ownership and pet identification, and keeps lists of Atlanta spay/neuter resources and pet food banks. Donations go into its spay/neuter fund.",
+   "services": [
+    "funded low-cost or no-cost spay/neuter for pets of low-income owners",
+    "education on spay/neuter and pet identification",
+    "lists of Atlanta-area spay/neuter resources and pet food banks"
+   ],
+   "eligibility": "Pets of financially disadvantaged residents of the metro Atlanta area and rural communities without low-cost spay/neuter resources. Specific income limits are not stated on the home page.",
+   "prices": [],
+   "booking": "Contact by phone at 404-584-7768 or by email through the contact details on the site; mailing address is a P.O. box.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spotsociety.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "PALS Atlanta (Pets Are Loving Support)",
+   "kinds": [
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Atlanta",
+   "street": "1530 DeKalb Avenue NE, Suite A",
+   "zip": "30307",
+   "phone": "404-876-7257",
+   "website": "https://www.palsatlanta.org/",
+   "service_area": "Atlanta region: Cherokee, Clayton, Cobb, Coweta, DeKalb, Douglas, Fayette, Forsyth, Fulton, Gwinnett, Henry and Rockdale counties and the city of Atlanta",
+   "run_by": "volunteer-driven 501(c)(3) nonprofit",
+   "about": "PALS Atlanta has served the Atlanta area since 1990, helping people with critical illnesses such as HIV/AIDS and cancer, people with disabilities, veterans and adults 65 and older keep their pets. Qualifying low-income clients get annual vaccinations, heartworm tests, heartworm and flea/tick prevention (dogs) and dry pet food for up to 2 pets. A monthly low-cost vaccination clinic, held January through November, is also open to the general public by appointment once qualified clients are booked. PALS does not provide spay/neuter, sick-pet care, emergency care or grooming.",
+   "services": [
+    "monthly appointment-only vaccination clinic open to the public (rabies, DHPP/FVRCP combo, Bordetella, heartworm testing)",
+    "annual vaccines, heartworm tests and heartworm/flea-tick prevention for enrolled clients (up to 2 pets)",
+    "dry dog and cat food for enrolled clients (up to 2 pets)",
+    "referrals to other low-cost resources"
+   ],
+   "eligibility": "Enrolled program: low-income Atlanta-area people (income under $30,000 per year) who have a critical illness or disability, are US armed forces veterans, or are 65 or older; proof of income and of diagnosis or veteran status required; pets must be at least 12 months old. The public vaccination clinic is open to anyone with a pet at least one year old, after qualified clients are scheduled.",
+   "prices": [
+    {
+     "item": "dog or cat rabies vaccination (public clinic)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat combo vaccination (public clinic)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella shot, dogs only (public clinic)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test, dogs only (public clinic)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual enrollment fee per cat (enrolled clients)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual enrollment fee per dog (enrolled clients)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic appointments are required (small deposit to confirm; public clients pay in full in advance). Enrollment is by application with income and diagnosis or veteran documents. Food pickup by appointment, with two weeks notice.",
+   "hours": "Office by appointment only; vaccination clinics monthly January-November, afternoons 1:55-3:40; no clinic in December",
+   "open_24h_confirmed": false,
+   "payment": "Public clinic payment due in full in advance, non-refundable",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.palsatlanta.org/",
+    "https://www.palsatlanta.org/services/",
+    "https://www.palsatlanta.org/services/vaccination-clinics/",
+    "https://www.palsatlanta.org/services/pet-food-basic-care/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Community Veterinary Care",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Kennesaw",
+   "street": "200 Chastain Rd NW",
+   "zip": "30144",
+   "phone": "678-640-3512",
+   "website": "https://communityvetcare.org/",
+   "service_area": "North Cobb and south Cherokee County, Georgia",
+   "run_by": "all-volunteer Christian ministry",
+   "about": "Community Veterinary Care is an all-volunteer Christian ministry that treats sick or injured dogs and cats for owners facing severe financial hardship in north Cobb and south Cherokee counties. It sees clients by appointment only, usually Saturday mornings plus one weekday often kept for surgeries, from a clinic trailer parked at Community Bible Church in Kennesaw. Clients pay what they can and when they can, and care is not refused for inability to pay. It does not do routine care such as vaccines or nail trims, does not act as a regular vet, and is not set up for emergencies.",
+   "services": [
+    "care for sick and injured dogs and cats",
+    "surgery by appointment",
+    "spay/neuter referrals"
+   ],
+   "eligibility": "Dog and cat owners in severe financial hardship who cannot get help elsewhere; no routine care, vaccines or emergencies.",
+   "prices": [],
+   "booking": "Text or call 678-640-3512 describing the pet's need; appointments only, as many cases as volunteers can handle.",
+   "hours": "Saturday mornings and one weekday, by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Pay what you can, when you can; donation based",
+   "species": "dogs and cats",
+   "src": [
+    "https://communityvetcare.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Columbia County Animal Services Rabies Clinics and Microchips",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Grovetown",
+   "street": "1940 William Few Parkway",
+   "zip": "30813",
+   "phone": "706-541-4077",
+   "website": "https://columbiacountyga.gov/175/Animal-Services",
+   "service_area": "Columbia County, Georgia (Evans, Martinez, Grovetown, Harlem)",
+   "run_by": "county government animal services department",
+   "about": "Columbia County Animal Services runs the county shelter in Grovetown and publishes a county fee schedule. A one-year rabies vaccination costs $5 but is available only at scheduled rabies clinics, which are announced on the department's social media or by calling the office. A microchip with lifetime registration costs $15. The department also sells cremation services and takes owner surrenders from county residents for set fees. Georgia law requires all dogs and cats to have a current rabies vaccination given by a licensed veterinarian.",
+   "services": [
+    "one-year rabies vaccination at scheduled clinics",
+    "microchip with lifetime registration",
+    "cremation of pet remains",
+    "owner surrender for county residents"
+   ],
+   "eligibility": "Rabies vaccine only at scheduled rabies clinics; owner surrender limited to Columbia County residents.",
+   "prices": [
+    {
+     "item": "rabies vaccination, 1 year (scheduled clinics only)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implant and lifetime registration",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation with ashes returned",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation without ashes returned (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 706-541-4077 or dial 311 to ask when the next rabies clinic is scheduled.",
+   "hours": "Office Mon-Fri 8am-5pm; kennel Mon-Fri 10:30am-4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://columbiacountyga.gov/175/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3044,6 +3266,112 @@
      "Spay Neuter Vets",
      "https://sites.google.com/spayneutervets.com/spayneutervets/home",
      "page would not load"
+    ]
+   ]
+  },
+  "Druid Hills": {
+   "date": "2026-12-14",
+   "examined": 12,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "LifeLine Animal Project",
+     "https://lifelineanimal.org/",
+     "already have"
+    ],
+    [
+     "DeKalb County Animal Services",
+     "https://dekalbanimalservices.com/",
+     "recorded"
+    ],
+    [
+     "DeKalb County Animal Services & Enforcement",
+     "https://www.dekalbcountyga.gov/animal-enforcement-services/dekalb-county-animal-services-and-enforcement-0",
+     "not low-cost"
+    ],
+    [
+     "PAWS Atlanta",
+     "https://www.pawsatlanta.org/",
+     "already have"
+    ],
+    [
+     "Pet Buddies Food Pantry",
+     "https://www.petbuddiesfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Georgia SPOT Society",
+     "https://www.spotsociety.org/",
+     "recorded"
+    ],
+    [
+     "PALS Atlanta",
+     "https://www.palsatlanta.org/",
+     "recorded"
+    ],
+    [
+     "WellPet Humane",
+     "https://www.wellpethumane.com/",
+     "closed"
+    ],
+    [
+     "Community Veterinary Care",
+     "https://communityvetcare.org/",
+     "recorded"
+    ],
+    [
+     "The Pet Fund",
+     "https://www.thepetfund.com/",
+     "already have"
+    ],
+    [
+     "Atlanta Humane Society",
+     "https://atlantahumane.org/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Brookhaven",
+     "https://veterinaryemergencygroup.com/locations/brookhaven-ga",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Evans": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Columbia County Animal Services",
+     "https://columbiacountyga.gov/175/Animal-Services",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Augusta",
+     "https://bluepearlvet.com/hospital/augusta-ga/specialties-services/emergency-medicine/",
+     "not low-cost"
+    ],
+    [
+     "Georgia Dog and Cat Sterilization Program (DCSP)",
+     "https://www.agr.georgia.gov/dog-and-cat-sterilization-program-dcsp",
+     "already have"
+    ],
+    [
+     "CSRA Humane Society",
+     "https://www.csrahumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Heartsong Animal Rescue and Sanctuary",
+     "https://www.heartsongrescue.org/",
+     "page would not load"
+    ],
+    [
+     "Augusta Georgia government",
+     "https://augustaga.gov/",
+     "no prices or services published"
     ]
    ]
   }
