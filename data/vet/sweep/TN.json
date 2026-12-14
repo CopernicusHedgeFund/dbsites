@@ -787,6 +787,45 @@
     "http://clarksvillehumanesociety.org/pet-food-bank"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Young-Williams Animal Center Low-Cost Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Knoxville",
+   "street": "6400 Kingston Pike",
+   "zip": "37919",
+   "phone": "(865) 265-1470",
+   "website": "https://www.young-williams.org/care-clinic/",
+   "service_area": "Knoxville and Knox County; open to the public (Farragut is a short drive west)",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Care Clinic opened in 2025 at the Young-Williams Animal Village as a full-service veterinary clinic meant to make routine and essential pet care affordable for local families. It is open to the public, works by appointment only, and does not take emergencies or walk-ins. A deposit is collected when the appointment is booked. Spay and neuter surgery is handled separately by the shelter's Spay/Neuter Solutions program. The shelter also offers discount microchipping at its Division Street site.",
+   "services": [
+    "wellness and preventive care",
+    "medical and surgical care",
+    "discount microchipping with registration (booked at the Division Street location)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip with registration (Division Street, by appointment)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (865) 265-1470 Monday to Friday, 8am-5pm (closed 12-1pm) to book. Appointments only, no walk-ins; deposit required when scheduling. Microchip appointments: call (865) 433-9922.",
+   "hours": "Open several days a week, 9am-4pm, closed 12-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.young-williams.org/care-clinic/",
+    "https://www.young-williams.org/need-pet-help/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
