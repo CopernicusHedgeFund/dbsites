@@ -2606,6 +2606,142 @@
     "https://thekgfoundation.org/programs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "VEG Ann Arbor",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Ann Arbor",
+   "street": "3157 Ann Arbor-Saline Rd Suite D",
+   "zip": "48103",
+   "phone": "(734) 802-1248",
+   "website": "https://www.veg.com/lp/ann-arbor-mi",
+   "service_area": "Washtenaw County and surrounding area",
+   "run_by": "Veterinary Emergency Group (VEG), private full-price emergency hospital",
+   "about": "VEG Ann Arbor is an emergency room and urgent care clinic for pets on Ann Arbor-Saline Road. Its own page says the hospital is open 24/7 and treats any kind of pet, including exotics, for problems ranging from wounds and vomiting to complex surgeries. Owners are invited to call and speak with a veterinarian before coming in. It is a regular-price emergency hospital, not a low-cost clinic, and the page lists no prices.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care for pets",
+    "emergency surgery",
+    "care for exotic pets",
+    "phone consult with a veterinarian"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (734) 802-1248 to speak with a veterinarian; emergencies are seen around the clock.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, exotics and other pets",
+   "src": [
+    "https://www.veg.com/lp/ann-arbor-mi",
+    "https://www.veg.com/locations/michigan/ann-arbor/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Huron Valley Friends for Life Free Vaccine Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Ann Arbor",
+   "street": "3100 Cherry Hill Rd",
+   "zip": "48105",
+   "phone": "734-661-3550",
+   "website": "https://www.hshv.org/resources/freevaccine",
+   "service_area": "Washtenaw County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Huron Valley runs a free vaccine clinic through its Friends for Life program for dog and cat owners in Washtenaw County who are seniors, face housing insecurity, qualify for low-income services or are in extreme financial difficulty. Vaccines and microchips are free, first-come and first-served while supplies last, with check-in at 9 a.m. and vaccinations starting around 9:30 a.m. Donations are welcome but not required. The page lists the next clinic as Spring 2027, date to be announced, and offers an email list for reminders.",
+   "services": [
+    "free rabies vaccine, 1 year or 3 year",
+    "free distemper booster or annual vaccine for dogs and cats",
+    "free leptospirosis vaccine for dogs",
+    "free 24PetWatch microchip",
+    "pet supplies and community program tables on clinic days"
+   ],
+   "eligibility": "Dog and cat owners in Washtenaw County who are seniors, facing housing insecurity, qualifying for low-income services, or in extreme financial difficulty. 3-year rabies needs proof of previous vaccination; bring any vaccine records; dogs on non-retractable leashes.",
+   "prices": [],
+   "booking": "Line up at the check-in signs from 9 a.m. on clinic day; no appointment. Next date Spring 2027 (TBD). HSHV clinic clients can call 734-662-4365 the week before for vaccine records.",
+   "hours": "Check-in 9 a.m. on clinic days",
+   "open_24h_confirmed": false,
+   "payment": "Vaccines are free; donations accepted on the day.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hshv.org/resources/freevaccine",
+    "https://www.hshv.org/help-rescue/pet-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Humane Society of Huron Valley Community Cat TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Ann Arbor",
+   "street": "3100 Cherry Hill Rd",
+   "zip": "48105",
+   "phone": "(734) 661-3523",
+   "website": "https://www.hshv.org/tnr",
+   "service_area": "Washtenaw County (in-county price) and out-of-county residents (higher price)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Huron Valley offers trap-neuter-return surgery for free-roaming community cats by appointment on Thursdays and Fridays. Each cat must arrive in its own live trap, and a basic package covers spay or neuter surgery, rabies and FVRCP vaccines and an ear tip. Pricing is per cat and differs for in-county and out-of-county residents. Optional add-ons include a microchip, dewormer and flea treatment, and the site lists set fees for injury care and for trap rental. Spring and summer slots can book one to two months ahead.",
+   "services": [
+    "community cat spay and neuter",
+    "rabies and FVRCP vaccines with surgery",
+    "ear tipping",
+    "injury and illness care for trapped cats",
+    "live trap rental"
+   ],
+   "eligibility": "Free-roaming community cats arriving in their own live trap; appointments required; ear tips required.",
+   "prices": [
+    {
+     "item": "basic in-county TNR package (surgery, rabies, FVRCP, ear tip), per cat",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic out-of-county TNR package, per cat",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip add-on",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic repair or illness care",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "7-day trap rental ($65 refunded on return)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fee when cat arrives in a carrier instead of a live trap",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the Community Cat Coordinator at (734) 661-3523 or email TNR@hshv.org; Thursday and Friday appointments only.",
+   "hours": "TNR appointments Thursdays and Fridays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.hshv.org/tnr"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4023,6 +4159,77 @@
     [
      "All About Animals Rescue (Midland County spay/neuter listing)",
      "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-midland/",
+     "already have"
+    ]
+   ]
+  },
+  "Ann Arbor": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "VEG Ann Arbor",
+     "https://www.veg.com/lp/ann-arbor-mi",
+     "recorded"
+    ],
+    [
+     "Humane Society of Huron Valley Free Vaccine Clinic",
+     "https://www.hshv.org/resources/freevaccine",
+     "recorded"
+    ],
+    [
+     "Humane Society of Huron Valley Community Cat TNR Program",
+     "https://www.hshv.org/tnr",
+     "recorded"
+    ],
+    [
+     "Humane Society of Huron Valley Veterinary Clinic",
+     "https://www.hshv.org/clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Huron Valley Bountiful Bowls Pet Food Pantry",
+     "https://www.hshv.org/help-rescue/pet-assistance",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Ann Arbor",
+     "https://bluepearlvet.com/?p=125966",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Flint": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "All About Animals Rescue Flint spay/neuter clinic",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-genesee/",
+     "already have"
+    ],
+    [
+     "Genesee County Animal Care Free Pet Vaccine Clinics",
+     "https://1836-place.com/2026/08/20/september-19-free-pet-vaccine-clinic-for-genesee-county-residents/",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue Traveling Shot Clinics",
+     "https://allaboutanimalsrescue.org/veterinary-services/traveling-shot-clinics/",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "Michigan Community Street Clinic (MSU student clinic)",
+     "https://cvm.msu.edu/hospital/services/community-medicine/community-medicine-services-for-partners",
      "already have"
     ]
    ]
