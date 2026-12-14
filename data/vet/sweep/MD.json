@@ -267,26 +267,46 @@
    "name": "Hanna's Clinic at Montgomery County Humane Society",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Rockville",
-   "street": "601 S. Stonestreet Ave.",
+   "street": "601 S Stonestreet Ave",
    "zip": "20850",
-   "service_area": "Montgomery County and nearby; no residency rule stated",
+   "phone": "(240) 380-3950",
+   "website": "https://www.mchumane.org/spay-neuter-clinic/",
+   "service_area": "Rockville and Montgomery County",
    "run_by": "nonprofit humane society",
-   "website": "https://www.mchumane.org/low-cost-clinic",
    "about": "The Montgomery County Humane Society's clinic in Rockville offers priced-by-weight spay and neuter surgery, vaccinations, microchips and tests, all by online appointment only. Appointments are scheduled up to 60 days ahead and fill quickly. A deposit is due when booking ($85 for surgery, $20 for vaccines) and counts toward the bill. Surgeries run Monday to Wednesday with morning drop-off and afternoon pick-up. E-collars and take-home medications are charged separately.",
    "services": [
-    "dog and cat spay and neuter",
-    "core and optional vaccines",
+    "spay and neuter for dogs and cats",
+    "vaccinations",
     "microchips",
-    "heartworm/tick test",
-    "flea/tick and heartworm preventives for sale"
+    "4dx combo test"
    ],
    "eligibility": "",
    "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 50 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-70 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
     {
      "item": "dog spay up to 30 lbs",
      "price": "$275",
@@ -303,31 +323,6 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "dog neuter up to 50 lbs",
-     "price": "$200",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 51-70 lbs",
-     "price": "$250",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay",
-     "price": "$150",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$85",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "DAPP/DHPP or FVRCP distemper vaccine",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "rabies vaccine",
      "price": "$20",
      "as_shown": "December 2026"
@@ -336,20 +331,16 @@
      "item": "microchip",
      "price": "$50",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "4dx combo test",
-     "price": "$50",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule and pay the deposit online; no phone booking stated.",
-   "hours": "Mon-Thu 7:30 am-5 pm",
+   "booking": "Online appointment only; $85 deposit for spay/neuter, $20 for vaccines; no walk-ins.",
+   "hours": "Mon-Thu 7:30am-5pm",
    "open_24h_confirmed": false,
-   "payment": "Deposit due at booking; non-refundable for no-shows or cancellations under 7 days",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.mchumane.org/low-cost-clinic"
+    "https://www.mchumane.org/low-cost-clinic",
+    "https://www.mchumane.org/spay-neuter-clinic/"
    ],
    "checked": "December 2026"
   },
@@ -816,6 +807,203 @@
     "https://aacspca.org/services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Montgomery County Office of Animal Services Wellness Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Derwood",
+   "street": "7315 Muncaster Mill Rd",
+   "zip": "20855",
+   "phone": "240-773-5900",
+   "website": "https://www.montgomerycountymd.gov/animal-services-adoption-center",
+   "service_area": "Montgomery County residents, including Bethesda, Rockville and Gaithersburg",
+   "run_by": "Montgomery County government (Office of Animal Services)",
+   "about": "The county animal shelter runs a weekly wellness vaccine clinic for pets of Montgomery County residents. It is held by appointment only on Wednesday mornings. Rabies shots cost nothing when the owner buys a county pet license, and the other core vaccines and microchips are offered at small flat fees. Appointments open up to four weeks ahead and the clinic ends promptly at noon.",
+   "services": [
+    "rabies vaccine for dogs and cats",
+    "DAPP, Bordetella and leptospirosis vaccines for dogs",
+    "FVRCP vaccine for cats",
+    "microchips"
+   ],
+   "eligibility": "Must be a Montgomery County resident. Pet license purchase required to receive the free rabies vaccine; Gaithersburg City and Rockville City residents pay a $4 administrative fee for rabies instead. No walk-ins; each cat in a separate carrier; dogs on a non-retractable leash of 6 feet or less.",
+   "prices": [
+    {
+     "item": "cat FVRCP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog or cat)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies with county pet license",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies without license (Gaithersburg and Rockville city residents only)",
+     "price": "$4",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the county's appointment scheduler; appointments open up to four weeks ahead and new slots appear Wednesdays after 9:30 a.m. Staff may request documents and will confirm by phone or email.",
+   "hours": "Wednesdays 9:30 a.m. to 12:00 p.m., by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://montgomerycountymd.gov/animalservices/Ownerresources/rabiesclinics.html",
+    "https://www.montgomerycountymd.gov/animal-services-adoption-center/pet-resource-center"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Animal Welfare League of Montgomery County Chompers Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Gaithersburg",
+   "street": "12 Park Ave",
+   "zip": "20877",
+   "phone": "301.740.2511",
+   "website": "https://awlmc.org/",
+   "service_area": "Montgomery County, MD residents",
+   "run_by": "nonprofit no-kill cat shelter (501(c)(3))",
+   "about": "Chompers Pet Food Bank, started in 2010 by the Animal Welfare League of Montgomery County, gives free pet food to households in economic hardship so they can keep their animals. The league reports serving an average of 75 guardians and 200 cats and dogs a month, many of them seniors. Pickup is in person at the league's Gaithersburg distribution center, first come, first served, and brands vary.",
+   "services": [
+    "free dog and cat food for households in economic need",
+    "distribution at the Gaithersburg center"
+   ],
+   "eligibility": "Montgomery County residents in economic need (proof may be required); household cats and dogs only; proof that each pet is spayed or neutered; owner must affirm the pets live with them; food is not for foster, outdoor community or TNR/feral cats; limit of ten pets per household; participants agree not to adopt additional pets while in the program; no pickup for other people.",
+   "prices": [],
+   "booking": "Fill out the Chompers application on the league's site, then pick up in person at 12 Park Avenue, Gaithersburg.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://awlmc.org/chompers-pet-food-bank/",
+    "https://www.awlmc.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Animal Welfare League of Montgomery County Special Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Gaithersburg",
+   "street": "12 Park Ave",
+   "zip": "20877",
+   "phone": "301.740.2511",
+   "website": "https://awlmc.org/",
+   "service_area": "Montgomery County, MD residents",
+   "run_by": "nonprofit no-kill cat shelter (501(c)(3))",
+   "about": "The Animal Welfare League of Montgomery County pays for spay or neuter surgery for dogs and cats owned by low-income Montgomery County residents. Approved applicants get a certificate naming a partner veterinary practice, which must be used within 60 days of issue, and the surgery can only be done at that practice. The league covers the surgery fee only; owners pay other charges that day. The page says the funding is for a limited time.",
+   "services": [
+    "spay and neuter certificates for dogs and cats",
+    "surgery fee covered by the league at partner veterinary practices",
+    "preoperative exam, anesthesia, pain medication and stitch removal included in the surgery fee"
+   ],
+   "eligibility": "Cat and dog owners living in Montgomery County, MD whose household meets low-income thresholds under current Maryland guidelines; proof of residence and of income qualification required. Certificate must be used by the owner. Extra charges apply for complications, pregnancy, obesity or pets over 60 lbs.",
+   "prices": [],
+   "booking": "Complete the online application; if approved you receive a certificate by mail or email, then call the named veterinary practice to book. The league does not schedule appointments.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Owner pays vaccinations, lab tests, medications and other extras to the vet on the day of surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://awlmc.org/spay-neuter-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Montgomery County Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Rockville",
+   "street": "601 S Stonestreet Ave",
+   "zip": "20850",
+   "phone": "(240) 252-2555",
+   "website": "https://www.mchumane.org/",
+   "service_area": "Rockville and Montgomery County",
+   "run_by": "nonprofit humane society",
+   "about": "The Montgomery County Humane Society keeps a pet food pantry at its Rockville building for people who need help through hard times. It stocks dog food, cat food and cat litter, all from donations, so what is on the shelf depends on what came in that week and nothing is guaranteed. The pantry opens on Wednesdays and stays open while supplies last. Visitors ring the doorbell at the back entrance; it is a short walk from the Rockville Metro station.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "cat litter"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in on Wednesdays and ring the doorbell at the back of the building.",
+   "hours": "Wednesdays from 11 a.m. while supplies last (except major holidays)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mchumane.org/community-support/pet-food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Montgomery County Partners for Animal Well-Being (MCPAW)",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Derwood",
+   "website": "https://mcpawmd.org/",
+   "phone": "301-437-6189",
+   "service_area": "Montgomery County, MD",
+   "run_by": "all-volunteer nonprofit (501(c)(3))",
+   "about": "MCPAW is an all-volunteer animal welfare group in Montgomery County. Besides fostering and adopting out pets, it helps underserved residents with spay or neuter and emergency veterinary care so families can stay together. It also runs a bi-monthly pet food pantry on Saturday mornings at the Shrine of St. Jude in Rockville. The county lists MCPAW for medical grants and for pet food distribution in Silver Spring.",
+   "services": [
+    "bi-monthly pet food pantry",
+    "spay and neuter help for owned and unowned pets",
+    "emergency vet care assistance",
+    "medical grants listed by the county"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the MCPAW site or call 301-437-6189.",
+   "hours": "Pet food pantry Saturdays 7:30-8:15 at the Shrine of St Jude, 12701 Veirs Mill Road, Rockville",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://mcpawmd.org/",
+    "https://www.montgomerycountymd.gov/animal-services-adoption-center/pet-resource-center/financial-resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -960,6 +1148,59 @@
      "Maryland SPCA",
      "https://mdspca.org/",
      "already have"
+    ]
+   ]
+  },
+  "Bethesda": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Montgomery County Office of Animal Services Wellness Vaccine Clinic",
+     "https://www.montgomerycountymd.gov/animal-services-adoption-center",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Chompers Pet Food Bank",
+     "https://awlmc.org/",
+     "recorded"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Special Spay/Neuter Program",
+     "https://awlmc.org/",
+     "recorded"
+    ],
+    [
+     "Montgomery County Humane Society Pet Food Pantry",
+     "https://www.mchumane.org/",
+     "recorded"
+    ],
+    [
+     "Hanna's Clinic at Montgomery County Humane Society",
+     "https://www.mchumane.org/spay-neuter-clinic/",
+     "updated"
+    ],
+    [
+     "Montgomery County Partners for Animal Well-Being (MCPAW)",
+     "https://mcpawmd.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Rockville",
+     "https://bluepearlvet.com/hospital/rockville-md/",
+     "not low-cost"
+    ],
+    [
+     "Best Friends Fur Ever Pet Food Pantry",
+     "https://www.bestfriendsfurever.com/pet-food-pantry/",
+     "not low-cost"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "not low-cost"
     ]
    ]
   }
