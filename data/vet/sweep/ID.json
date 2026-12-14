@@ -712,6 +712,121 @@
     "https://bettertogetheranimalalliance.org/contact-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Hunt PRN Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Spirit Lake",
+   "street": "",
+   "zip": "83869",
+   "phone": "208-352-2825",
+   "website": "https://huntprnveterinaryservices.com/",
+   "service_area": "Spirit Lake and surrounding North Idaho communities; pop-up vaccine clinics also held in Sandpoint and Priest River",
+   "run_by": "independent small-animal veterinary practice",
+   "about": "Hunt PRN Veterinary Services is a small-animal practice in Spirit Lake, Idaho that markets itself as affordable veterinary care for cats and dogs. It runs a spay and neuter clinic by appointment, walk-in pop-up vaccine clinics at community locations on Saturdays, same-day exams, dental cleanings and in-home euthanasia. Package pricing applies to pets under two years old, and older pets need an exam first for an estimate. Spay and neuter packages bundle surgery, pain medication, nail trim and vaccines, and proof of current vaccines earns a discount. Vaccine clinics are first come, first served with no appointments.",
+   "services": [
+    "spay and neuter packages for dogs and cats",
+    "walk-in pop-up vaccine clinics",
+    "microchipping",
+    "same-day wellness and problem-focused exams",
+    "dental cleanings",
+    "in-home euthanasia",
+    "trap-neuter-vaccinate-release partner link",
+    "flea, tick and worm preventatives"
+   ],
+   "eligibility": "Spay/neuter package prices are for cats and dogs over 3 lbs and under 2 years old; older pets need a $35 exam for an estimate; short-faced breeds (French Bulldogs, English Bulldogs, Pugs) need doctor approval. Dental patients must be current on rabies and DHPP (dogs) or FVRCP (cats).",
+   "prices": [
+    {
+     "item": "cat neuter package",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay package",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter package, 3-25 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay package, 3-25 lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "discount on spay/neuter package with proof of rabies and DHPP/FVRCP vaccines",
+     "price": "up to $30 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at vaccine clinic",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP or FVRCP vaccine at vaccine clinic",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brief exam at vaccine clinic",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "problem-focused exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning grade I, starting at",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "in-home euthanasia for Spirit Lake residents",
+     "price": "$250",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter and dental estimates by appointment through the online scheduler (walk-ins turned away); vaccine clinics are walk-in only, first come, first served; call or text for same-day exams.",
+   "hours": "Tue-Fri 7am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "At vaccine clinics: cash preferred, debit accepted, credit cards with 3% fee; no checks or CareCredit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://huntprnveterinaryservices.com/",
+    "https://huntprnveterinaryservices.com/spay-and-neuter",
+    "https://huntprnveterinaryservices.com/vaccine-clinic-services-and-prices",
+    "https://huntprnveterinaryservices.com/vaccine-clinic-locations",
+    "https://huntprnveterinaryservices.com/same-day-appointments",
+    "https://huntprnveterinaryservices.com/cat-and-dog-dentals",
+    "https://huntprnveterinaryservices.com/in-home-euthanasia",
+    "https://huntprnveterinaryservices.com/contact"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
