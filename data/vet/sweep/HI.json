@@ -296,6 +296,70 @@
     "https://www.mauihumanesociety.org/about-us/faqs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Good Karma Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Hilo",
+   "street": "399 Hualani Street #14A, Suite 107",
+   "zip": "96720",
+   "phone": "808-657-4663",
+   "website": "https://goodkarmaspay.com/",
+   "service_area": "Hawaii Island",
+   "run_by": "private spay/neuter clinic working with Aloha Ilio Rescue and Hui Pono Holoholona",
+   "about": "Good Karma Spay and Neuter Clinic in Hilo does affordable spay and neuter surgery for dogs and cats from anywhere on the Big Island. It lists set prices by pet and surgery, a lower price for community (feral) cats, and a discounted microchip when done with surgery. Cash, check and cards are accepted. The clinic says owners who cannot afford the prices should contact its partner rescue groups about grants, and it only returns calls on days when it is not in surgery.",
+   "services": [
+    "dog and cat spay and neuter surgery",
+    "community (feral) cat surgery",
+    "microchip with surgery",
+    "online appointment scheduling"
+   ],
+   "eligibility": "Open to dogs and cats from across Hawaii Island. Owners who cannot afford the prices are pointed to partner rescues for grants.",
+   "prices": [
+    {
+     "item": "Dog spay",
+     "price": "$165",
+     "as_shown": "effective 1/1/27"
+    },
+    {
+     "item": "Dog neuter",
+     "price": "$130",
+     "as_shown": "effective 1/1/27"
+    },
+    {
+     "item": "Cat spay",
+     "price": "$120",
+     "as_shown": "effective 1/1/27"
+    },
+    {
+     "item": "Cat neuter",
+     "price": "$90",
+     "as_shown": "effective 1/1/27"
+    },
+    {
+     "item": "Community (feral) cat, male or female",
+     "price": "$65",
+     "as_shown": "effective 1/1/27"
+    },
+    {
+     "item": "Microchip with surgery",
+     "price": "$20",
+     "as_shown": "effective 1/1/27"
+    }
+   ],
+   "booking": "Schedule online through the clinic website, or call 808-657-4663 (calls returned only on non-surgery days) or text 808-987-1178.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check or cards",
+   "species": "dogs and cats",
+   "src": [
+    "https://goodkarmaspay.com/",
+    "https://goodkarmaspay.com/contact/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
