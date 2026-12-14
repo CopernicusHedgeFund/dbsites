@@ -12537,6 +12537,168 @@
     "https://www.ninelives.org/vaccinations-more/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "The PAW Mission",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "Fontana",
+   "street": "14755 Foothill Blvd",
+   "zip": "92335",
+   "phone": "909.784.5895",
+   "website": "https://thepawmission.org/",
+   "service_area": "San Bernardino County and the Inland Empire; weekly vaccine clinics in San Bernardino and Los Angeles Counties",
+   "run_by": "nonprofit",
+   "about": "The PAW Mission is a nonprofit that runs a veterinary hospital in Fontana and a mobile surgery unit to offer subsidized care to pets in underserved Inland Empire neighborhoods. It does spay and neuter surgery, preventive care and vaccine clinics. It also partners with San Bernardino County Animal Care on free spay and neuter events for pets from unincorporated areas of the county, and holds a community cat day at the Fontana hospital on the first Saturday of every month.",
+   "services": [
+    "subsidized spay and neuter",
+    "wellness appointments",
+    "subsidized vaccine clinics",
+    "mobile spay/neuter unit",
+    "community cat TNVR day",
+    "microchip registration"
+   ],
+   "eligibility": "Free county events are only for residents of the unincorporated areas of San Bernardino County (check the county service area map); people with city government services likely do not qualify. TNVR days are for community cats brought in humane traps, not pet cats; ear tip required; limit 3 cats per person. The mobile unit does not operate on brachycephalic breeds such as pugs, French bulldogs, bulldogs, chow chows, pekingese and shih tzus.",
+   "prices": [
+    {
+     "item": "community cat TNVR day (first Saturday of the month, Fontana)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit for mobile spay/neuter",
+     "price": "$20 (refundable or kept as account credit; nonrefundable for no-shows or cancellations under 2 days before)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and wellness visits online through the links on the website; mobile clinic appointments are released in the last week of the previous month. TNVR days are first come, first served with check-in from 7am at the Fontana clinic. Join the waitlist for free county events.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://thepawmission.org/",
+    "https://www.thepawmission.org/veterinary-services-update-6-30-2025",
+    "https://www.thepawmission.org/mobile-clinic",
+    "https://www.thepawmission.org/vaccine-clinics",
+    "https://www.thepawmission.org/faqs",
+    "https://www.thepawmission.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "San Bernardino County Animal Care Mobile Services and Free Spay/Neuter Events",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "free_vet"
+   ],
+   "city": "San Bernardino",
+   "street": "658 E. Brier Dr.",
+   "phone": "800.472.5609",
+   "website": "https://animalcare.sbcounty.gov/",
+   "service_area": "Unincorporated areas of San Bernardino County (events at community sites such as Twin Peaks, Lucerne Valley)",
+   "run_by": "county government",
+   "about": "San Bernardino County Animal Care runs scheduled community events in the unincorporated parts of the county. Some are free spay and neuter days for owned pets and community cats, held with partner clinic The PAW Mission. Others are mobile service days with low-cost vaccines, free microchips and dog licensing. Events are by appointment only and fill quickly, so the events calendar on the county website is the place to watch for new dates.",
+   "services": [
+    "free spay and neuter surgery at events",
+    "free microchipping at events",
+    "low-cost vaccinations at mobile events",
+    "dog licensing",
+    "community cat trap-neuter-vaccinate-return days"
+   ],
+   "eligibility": "Pet must live in the unincorporated San Bernardino County service area (check the service area map); a valid ID or a recent utility bill is required as proof of residence. Dogs on a leash, cats in non-cardboard individual carriers. Pets must pass a wellness check at drop-off for surgery. Discounted dog licenses need proof of spay/neuter, and a license needs proof of a prior rabies vaccine.",
+   "prices": [
+    {
+     "item": "vaccines at mobile services events (FVRCP, rabies, Bordetella, DA2PP, leptospirosis), each",
+     "price": "$10",
+     "as_shown": "August 2025 event page"
+    },
+    {
+     "item": "spay/neuter surgery at free events",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at free events",
+     "price": "free",
+     "as_shown": "August 2025 event page"
+    }
+   ],
+   "booking": "Register for each event through its listing on the county Animal Care events calendar; appointments are limited and first come, first served.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalcare.sbcounty.gov/events/",
+    "https://animalcare.sbcounty.gov/event/animal-care-mobile-services-licensing-vaccinations-microchipping-and-free-pet-adoptions-8/",
+    "https://animalcare.sbcounty.gov/?p=27769"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "San Bernardino County Animal Care Community Cat TNVR Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic"
+   ],
+   "city": "San Bernardino",
+   "street": "658 E. Brier Dr.",
+   "phone": "800.472.5609",
+   "website": "https://animalcare.sbcounty.gov/tnvr/",
+   "service_area": "Unincorporated areas of San Bernardino County and the contract city of Big Bear Lake",
+   "run_by": "county government",
+   "about": "San Bernardino County Animal Care funds trap-neuter-vaccinate-return for community cats trapped in unincorporated parts of the county. Residents trap the cat, book an appointment at a partner mobile clinic (Priceless Pets or The PAW Mission) or use a voucher at a participating veterinarian, and return the cat to where it was trapped after recovery. Traps can be rented from the Devore or Big Bear animal shelters for up to 10 days.",
+   "services": [
+    "free spay/neuter and vaccination of community cats at partner clinics",
+    "ear-tipping",
+    "voucher toward spay/neuter at participating veterinarians",
+    "humane trap rental"
+   ],
+   "eligibility": "The cat must be trapped at an address in the unincorporated county service area; the trapping address, not the home address, decides eligibility. Pet cats do not qualify. Clinics generally do not accept community cats in carriers.",
+   "prices": [
+    {
+     "item": "partner mobile clinic TNVR appointment, Priceless Pets, refundable deposit",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "partner mobile clinic TNVR appointment, The PAW Mission, refundable deposit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher toward spay/neuter at a participating veterinarian",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental deposit (rental $4 per day deducted, up to 10 days)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check eligibility with the county service area map, then book with a partner clinic or request a voucher on the program page; trap rental at the Devore or Big Bear shelter.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community (feral and stray) cats",
+   "src": [
+    "https://animalcare.sbcounty.gov/tnvr/",
+    "https://animalcare.sbcounty.gov/community-cats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
