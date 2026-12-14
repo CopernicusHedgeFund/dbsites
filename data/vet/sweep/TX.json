@@ -484,71 +484,107 @@
    "eligibility": "Cats must be at least 3 months old for spay or neuter. Feral cats must arrive in a humane trap, limit 2 per household per day and 6 per day in total. Animals that are not already fixed must be spayed or neutered during their visit for special services.",
    "prices": [
     {
-     "item": "dog spay (female)",
-     "price": "$165",
+     "item": "dog rabies vaccine",
+     "price": "$17",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog neuter (male)",
-     "price": "$150",
+     "item": "dog DA2PPC vaccine (puppies under 12 weeks)",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat spay (female)",
-     "price": "$100",
+     "item": "dog DA2LPPC vaccine (12 weeks and older)",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat neuter (male)",
-     "price": "$95",
+     "item": "dog Bordetella oral vaccine",
+     "price": "$24",
      "as_shown": "December 2026"
     },
     {
-     "item": "flat-faced breed surgery",
-     "price": "$210",
+     "item": "dog canine influenza bivalent vaccine",
+     "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "feral cat special, each cat",
-     "price": "$85",
+     "item": "dog heartworm test",
+     "price": "$31",
      "as_shown": "December 2026"
     },
     {
-     "item": "blood work for dogs 5 and older (Total Health Profile)",
-     "price": "$120",
+     "item": "dog fecal test",
+     "price": "$31",
      "as_shown": "December 2026"
     },
     {
-     "item": "dental cleaning, starting at",
-     "price": "$250",
+     "item": "dog parvo test",
+     "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "dental consultation (required first)",
-     "price": "$50",
+     "item": "microchip with lifetime registration",
+     "price": "$31",
      "as_shown": "December 2026"
     },
     {
-     "item": "umbilical hernia repair during surgery",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "baby tooth extraction during surgery, per tooth",
+     "item": "microchip added to another clinic service",
      "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary exam (appointment only, Mon-Sat)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog nail clipping",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog ear cleaning",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog anal gland expression",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle PUPPY-101",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bundle DOG-102 The Basics",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bundle DOG-103 Basics Plus",
+     "price": "$62",
      "as_shown": "December 2026"
     }
    ],
    "booking": "Call or text 713-433-6421. Spay/neuter can be requested online. A non-refundable $50 prepayment by card over the phone confirms a surgery; 48 hours notice is needed to move it. Exams are by appointment and a non-refundable exam fee applies.",
-   "hours": "Mon-Sat 9am-4pm; exams and surgery by appointment, vaccinations walk-in",
+   "hours": "Exams and spay/neuter by appointment Mon-Sat 9am-4pm; vaccinations walk-in Mon-Sat 9am-4pm (arrive before 3:30 PM)",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Credit/debit cards and cash accepted; checks not accepted",
    "species": "dogs and cats",
    "src": [
     "https://www.houstonhumane.org/clinic",
     "https://www.houstonhumane.org/clinic/about-our-clinic",
     "https://www.houstonhumane.org/clinic/spay-neuter",
-    "https://www.houstonhumane.org/clinic/dental-care"
+    "https://www.houstonhumane.org/clinic/dental-care",
+    "https://www.houstonhumane.org/clinic/animal-services"
    ],
    "checked": "December 2026"
   },
