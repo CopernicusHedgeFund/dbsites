@@ -9416,6 +9416,434 @@
     "https://bluepearlvet.com/hospital/los-angeles-ca/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Solano-Napa Pet Specialty and Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Fairfield",
+   "street": "4400 Central Place",
+   "zip": "94534",
+   "phone": "(707) 864-1444",
+   "website": "https://solanopetemergency.com/",
+   "service_area": "Solano and Napa counties, including Vallejo",
+   "run_by": "private specialty and emergency veterinary hospital",
+   "about": "A specialty and emergency animal hospital in Fairfield that serves pets from Solano and Napa counties. Its own site says it is open 24 hours a day, 7 days a week, with no appointment needed (calling ahead is asked). Emergency patients are seen first-come, first-served, with life-threatening cases taking priority. Payment is required at the time of service; a deposit equal to the low end of the treatment estimate is taken, and the hospital says it will try to work within an owner's stated budget.",
+   "services": [
+    "24-hour emergency care",
+    "intensive care",
+    "surgery",
+    "diagnostic imaging and blood testing"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call ahead; no appointment needed.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "Deposit of cash, ATM or major credit card for the low end of the estimate; CareCredit financing offered; no billing",
+   "species": "dogs and cats",
+   "src": [
+    "https://solanopetemergency.com/index.html",
+    "https://solanopetemergency.com/services/pets/emergency",
+    "https://solanopetemergency.com/faqs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Humane Society of the North Bay Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Vallejo",
+   "street": "1121 Sonoma Blvd",
+   "zip": "94590",
+   "phone": "(707) 645-7905",
+   "website": "https://www.hsnb.org/",
+   "service_area": "Vallejo and Solano County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the North Bay is a nonprofit that runs the animal shelter on Sonoma Boulevard in Vallejo, working with the City of Vallejo and Solano County Animal Care Services on sheltering. Besides adoptions and lost-pet help, it microchips pets for a flat fee of $20, booked by calling the shelter. The shelter says few animals arriving at its doors carry a chip with current contact details, which is why it encourages owners to chip pets and keep the registration up to date. Wednesday and Thursday are limited service days.",
+   "services": [
+    "microchipping by appointment",
+    "lost and found pet help",
+    "animal sheltering and adoption"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (707) 645-7905 to make a microchip appointment.",
+   "hours": "Mon, Tue, Fri, Sat, Sun 10:30am-4:30pm; Wed and Thu limited service days",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsnb.org/services-resources/",
+    "https://www.cityofvallejo.net/residents/city_services/animal_care_services/animal_sheltering"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Napa Humane Spay/Neuter Clinic and Drop-In Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Napa",
+   "street": "3265 California Blvd",
+   "zip": "94558",
+   "phone": "(707) 252-7442",
+   "website": "https://napahumane.org/",
+   "service_area": "Napa County residents for surgery and the Friday drop-in clinic; paid technician vaccine appointments open to residents of any county",
+   "run_by": "nonprofit humane society (Napa Humane)",
+   "about": "Napa Humane has run an affordable spay/neuter clinic in Napa since 1990, staffed by licensed veterinarians and supported by donations and grants. Surgery fees depend on household income in three tiers, and appointments are required and currently booked out several months. The clinic also runs a Friday drop-in vaccine and microchip clinic for Napa County residents, which it calls the only low-cost vaccine clinic in the county. It says its services do not replace full-service veterinary care.",
+   "services": [
+    "spay and neuter for cats, dogs and rabbits",
+    "drop-in vaccine clinic",
+    "microchips for dogs, cats and rabbits",
+    "technician vaccine appointments",
+    "community cat spay/neuter"
+   ],
+   "eligibility": "Surgery appointments are only open to Napa County residents. Income-eligible pricing (Tier 1) needs an approved application at least 24 hours before the appointment, with proof of income or of CalFresh, CalWorks/TANF, WIC or AT&T Lifeline participation; Tier 1 limits are household income under $48,450 for 1 person, $55,350 for 2, $62,250 for 3 and $69,150 for 4. Drop-in vaccine clinic: Napa County residents only, proof of residency required. Dogs on leash, cats and rabbits in carriers. Dogs and rabbits must be 4 months or older and kittens at least 2 pounds for surgery.",
+   "prices": [
+    {
+     "item": "cat neuter (income eligible / Napa County resident)",
+     "price": "$75 / $100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (income eligible / Napa County resident)",
+     "price": "$75 / $160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small dog neuter (income eligible / Napa County resident)",
+     "price": "$125 / $250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small dog spay (income eligible / Napa County resident)",
+     "price": "$125 / $310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog neuter (income eligible / Napa County resident)",
+     "price": "$125 / $275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog spay (income eligible / Napa County resident)",
+     "price": "$125 / $350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter (income eligible / Napa County resident)",
+     "price": "$125 / $300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dogs and cats)",
+     "price": "$9",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospira vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cats)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dogs, cats and rabbits)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "technician vaccine appointment fee",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery: call (707) 252-7442 or submit the online request form; appointments are required and booked out several months. Vaccines and microchips: drop in on Fridays (paperwork taken from 9:15am, about the first 60 clients seen), or pay a $25 deposit for a technician appointment by phone.",
+   "hours": "Clinic Mon-Fri 7:30am-4:30pm; drop-in vaccine clinic Fri 9:30am-1:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://napahumane.org/our-work/spayneuter-vaccinations-microchipping/about-our-clinic/",
+    "https://napahumane.org/our-work/spayneuter-vaccinations-microchipping/clinic-fees/",
+    "https://napahumane.org/our-work/spayneuter-vaccinations-microchipping/vaccination-and-microchip-clinic/",
+    "https://napahumane.org/our-work/spayneuter-vaccinations-microchipping/request-an-appointment/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Napa Humane Preventive Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Napa",
+   "street": "3265 California Blvd",
+   "zip": "94558",
+   "phone": "(707) 252-7442",
+   "website": "https://napahumane.org/our-work/preventive-care-clinic/",
+   "service_area": "Open to residents of all counties, including Solano County and Vallejo",
+   "run_by": "nonprofit humane society (Napa Humane)",
+   "about": "Napa Humane's Preventive Care Clinic offers affordable wellness exams, vaccinations, parasite prevention and treatment of minor medical concerns such as eye, ear or skin problems. It is held at the Napa Humane spay and neuter clinic building, by appointment only with no walk-ins, and is open to residents of every county. Exams are on Tuesdays from 9am and technician visits for vaccines, microchips and nail trims are on Thursdays. It is not a full-service hospital and refers complex cases elsewhere.",
+   "services": [
+    "wellness and preventive care exams",
+    "medical concern exams for minor eye, ear and skin problems",
+    "vaccinations",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm preventives",
+    "nail trims"
+   ],
+   "eligibility": "Open to residents of all counties. Appointments required, no walk-ins. Not for advanced diagnostics, chronic disease management, surgery or multiple complex problems.",
+   "prices": [
+    {
+     "item": "wellness and preventive care exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical concern exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary technician appointment",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dogs and cats)",
+     "price": "$9",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cats)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cats)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dogs and cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dogs and cats)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (707) 252-7442 or book online for exam appointments; technician appointments by phone only. A deposit equal to the fee is taken at booking and is refundable with 48 hours notice.",
+   "hours": "Exam appointments Tuesdays from 9:00am; technician appointments Thursdays",
+   "open_24h_confirmed": false,
+   "payment": "Deposit applied toward the visit total",
+   "species": "dogs and cats",
+   "src": [
+    "https://napahumane.org/our-work/preventive-care-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Meals on Wheels Solano County PAWS Pet Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fairfield",
+   "street": "1000 Union Ave",
+   "zip": "94533",
+   "phone": "(707) 425-0638",
+   "website": "https://www.mealsonwheelssolano.org/paws-program/",
+   "service_area": "Solano County: Benicia, Dixon, Fairfield, Rio Vista, Suisun City, Vacaville and Vallejo",
+   "run_by": "nonprofit (Meals on Wheels Solano County)",
+   "about": "Pets Assisting the Well-being of Seniors, or PAWS, is a program of Meals on Wheels Solano County that gives qualified seniors free supplemental pet food and, on request, flea and tick medicine, so people on fixed incomes can keep their pets. It is limited to current Meals on Wheels clients, and the form asks about social or economic need. Seniors or people referring them fill in an online interest form or call the PAWS coordinator on extension 8.",
+   "services": [
+    "free supplemental pet food",
+    "free flea and tick medicine on request"
+   ],
+   "eligibility": "Age 60 or older, resident of Solano County, a current Meals on Wheels of Solano County client, with a social or economic need for pet food.",
+   "prices": [],
+   "booking": "Fill in the PAWS Interest Form on the website (as the senior or as a referrer) or call (707) 425-0638 extension 8.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets of enrolled seniors",
+   "src": [
+    "https://www.mealsonwheelssolano.org/paws-program/",
+    "https://www.mealsonwheelssolano.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Pet Orphans of Southern California Affordable Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Van Nuys",
+   "street": "7720 Gloria Ave",
+   "zip": "91406",
+   "phone": "(818) 901-0190",
+   "website": "https://petorphans.org/veterinary-clinic/",
+   "service_area": "Van Nuys and the San Fernando Valley; open to the public",
+   "run_by": "501(c)(3) charitable animal shelter (Pet Orphans of Southern California, founded 1973)",
+   "about": "Pet Orphans of Southern California is a long-running nonprofit shelter in Van Nuys that also operates an affordable veterinary clinic for the public. The clinic, by appointment only, does wellness exams, vaccines, deworming, microchips, spay and neuter, dental cleanings and extractions, treatment of common problems such as skin and ear infections, diagnostics, and other surgeries priced on request. Appointments are booked online and an exam deposit is taken at booking. New clients get 10 percent off a first visit.",
+   "services": [
+    "wellness and full physical exams",
+    "vaccinations including rabies, DAPP, Bordetella and FVRCP",
+    "deworming and parasite treatment",
+    "microchips",
+    "spay and neuter",
+    "dental consultations, cleanings and extractions",
+    "diagnostics such as blood work and urinalysis",
+    "other surgeries priced on request"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "pre-operative exam fee (deposit at booking)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "full physical exam fee (deposit at booking)",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consultation fee (deposit at booking)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "technician visit fee (deposit at booking)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online through the clinic page; phone (818) 901-0190 extension 35 for pricing questions. Deposits are non-refundable but can be transferred if rescheduled at least 48 hours ahead (valid 6 months). Surgery drop-off is 8:00am.",
+   "hours": "Vet clinic by appointment Mon-Fri; surgery drop-off 8:00am (surgeries Mon, Tue, Wed, Fri); wellness and vaccine appointments Tue and Thu 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Deposit required at booking",
+   "species": "dogs and cats",
+   "src": [
+    "https://petorphans.org/veterinary-clinic/",
+    "https://petorphans.org/contact/",
+    "https://www.petorphans.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "PAWS/LA Pet Care for Seniors, Veterans and People with HIV/AIDS",
+   "kinds": [
+    "free_vet",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Los Angeles",
+   "street": "150 W 24th St",
+   "zip": "90007",
+   "phone": "(213) 741-1950",
+   "website": "https://www.pawsla.org/program-services.html",
+   "service_area": "Los Angeles County residents, including the San Fernando Valley and Van Nuys",
+   "run_by": "nonprofit (PAWS/LA, founded 1989)",
+   "about": "PAWS/LA helps low-income seniors aged 65 and over, U.S. veterans and people living with HIV/AIDS keep their pets. Enrolled clients get free services case by case as funds and volunteers allow: subsidized veterinary care, pet food and supplies, dog walking and litter box help for homebound clients, animal transport, and short-term foster for a hospital stay of up to 30 days. It states that it is not a shelter or a veterinary clinic. Vet help starts after a 30-day wait following enrollment.",
+   "services": [
+    "subsidized veterinary care",
+    "pet food and supplies",
+    "dog walking and litter box maintenance for homebound clients",
+    "animal transport",
+    "short-term foster during a hospital stay"
+   ],
+   "eligibility": "Must live in Los Angeles County, be low-income and have a companion animal at least 6 months old that is spayed or neutered (or will be). Seniors program: age 65 or older. Veterans program: retired member of the U.S. Armed Forces. HIV/AIDS program: client is HIV positive. 30-day wait for vet services after enrollment; services depend on funds and volunteers.",
+   "prices": [],
+   "booking": "Apply through the program page for your group (seniors, veterans or HIV/AIDS) or call client services at (213) 741-1950.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Services are free to qualified clients",
+   "species": "dogs, cats and other companion animals of enrolled clients",
+   "src": [
+    "https://www.pawsla.org/program-services.html",
+    "https://www.pawsla.org/seniors.html",
+    "https://www.pawsla.org/veterans.html",
+    "https://www.pawsla.org/people-with-hivaids.html",
+    "https://www.pawsla.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -13201,6 +13629,127 @@
      "San Bernardino County Animal Care Mobile Services",
      "https://animalcare.sbcounty.gov/event/animal-care-mobile-services",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Vallejo": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Solano County Animal Care Services Low Cost Clinic",
+     "https://solanocounty.com/depts/sheriff/animalcare/acac.asp",
+     "already have"
+    ],
+    [
+     "City of Vallejo Spay Neuter Project",
+     "https://www.vallejo.gov/our_city/departments_divisions/city_manager/participatory_budgeting/cycle_1_projects/spay_neuter",
+     "closed"
+    ],
+    [
+     "Humane Society of the North Bay",
+     "https://hsnb.org/",
+     "recorded"
+    ],
+    [
+     "Solano-Napa Pet Specialty and Emergency",
+     "https://solanopetemergency.com/",
+     "recorded"
+    ],
+    [
+     "Napa Humane Spay/Neuter Clinic",
+     "https://napahumane.org/",
+     "recorded"
+    ],
+    [
+     "Napa Humane Preventive Care Clinic",
+     "https://napahumane.org/our-work/preventive-care-clinic/",
+     "recorded"
+    ],
+    [
+     "Meals on Wheels Solano County PAWS",
+     "https://www.mealsonwheelssolano.org/",
+     "recorded"
+    ],
+    [
+     "SPCA of Solano County",
+     "https://www.spcasolano.org/",
+     "page would not load"
+    ],
+    [
+     "Vetco Vaccination Clinic",
+     "https://www.vetcoclinics.com/",
+     "page would not load"
+    ],
+    [
+     "VCA Benicia Animal Hospital",
+     "https://vcahospitals.com/benicia",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Van Nuys": {
+   "date": "2026-12-14",
+   "examined": 11,
+   "searches": 22,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "CAMP LA (Community Animal Medicine Project)",
+     "https://www.campla.org/",
+     "already have"
+    ],
+    [
+     "WesternU Spay and Neuter Center",
+     "https://www.westernu.edu/pethealth/snc/",
+     "closed"
+    ],
+    [
+     "LA County Animal Care and Control",
+     "https://animalcare.lacounty.gov/vaccination/",
+     "already have"
+    ],
+    [
+     "ASPCA Los Angeles Initiative",
+     "https://www.aspca.org/los-angeles-initiative",
+     "already have"
+    ],
+    [
+     "Kahoots Feed and Pet",
+     "https://kahootsfeedandpet.com/pages/vet-services",
+     "already have"
+    ],
+    [
+     "VCA Veterinary Specialists of the Valley",
+     "https://vcahospitals.com/veterinary-specialists-valley/hospital",
+     "not low-cost"
+    ],
+    [
+     "Pet Orphans of Southern California",
+     "https://petorphans.org/",
+     "recorded"
+    ],
+    [
+     "PAWS/LA",
+     "https://www.pawsla.org/",
+     "recorded"
+    ],
+    [
+     "LA Animal Services Pet Food Pantry",
+     "https://laanimalservices.com/petfoodpantry",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "no prices or services published"
+    ],
+    [
+     "Vetco Vaccination Clinic",
+     "https://www.vetcoclinics.com/",
+     "page would not load"
     ]
    ]
   }
