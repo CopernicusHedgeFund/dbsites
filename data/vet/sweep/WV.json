@@ -358,5 +358,83 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Huntington": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Help For Animals",
+     "https://www.helpforanimals.org/",
+     "page would not load"
+    ],
+    [
+     "Huntington Cabell Wayne Animal Shelter",
+     "https://www.cabellwayneanimalshelter.org/",
+     "page would not load"
+    ],
+    [
+     "Cabell County Commission",
+     "https://www.cabellcounty.org/",
+     "no prices or services published"
+    ],
+    [
+     "Bernie's Buddies",
+     "https://www.berniesbuddies.org/",
+     "no prices or services published"
+    ],
+    [
+     "Ayers Animal Hospital",
+     "https://www.ayersanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "West Virginia Spay and Neuter Assistance Program",
+     "https://agriculture.wv.gov/divisions/animal-health/west-virginia-spay-and-neuter-assistance-program/",
+     "already have"
+    ],
+    [
+     "City of Huntington",
+     "https://www.huntingtonwv.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Martinsburg": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Berkeley County Humane Society",
+     "https://berkeley.wvhumane.com/",
+     "already have"
+    ],
+    [
+     "Rescue Me WV",
+     "https://www.rescuemewv.org/",
+     "no prices or services published"
+    ],
+    [
+     "Operation Press Paws",
+     "https://www.operationpresspaws.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Morgan County",
+     "https://www.morgancountyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "West Virginia Spay and Neuter Assistance Program",
+     "https://agriculture.wv.gov/wvsnp-grantee-list",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
