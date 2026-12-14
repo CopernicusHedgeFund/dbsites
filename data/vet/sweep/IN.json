@@ -1596,6 +1596,37 @@
     "https://nafcanimalshelter.org/shelter-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Mitzy's Morsels Pet Food Pantry (Ambassadors for God's Creatures)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Anderson",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.mchsandersonin.org/resources",
+   "service_area": "Madison County and Middletown, Indiana",
+   "run_by": "nonprofit (Ambassadors for God's Creatures)",
+   "about": "Mitzy's Morsels is a temporary pet food resource in Anderson for qualifying families and individuals in Madison County and Middletown who are going through financial hardship, with the aim of keeping pets with their families. It also supplies food to people who care for cat colonies. Distribution runs on the third Saturday of each month. The Madison County Humane Society and the Animal Protection League both list it on their resource pages.",
+   "services": [
+    "temporary pet food assistance",
+    "food for cat colony caretakers"
+   ],
+   "eligibility": "Qualifying families and individuals in Madison County and Middletown facing financial hardship; assistance is temporary. Exact documents required are not stated on the sources read.",
+   "prices": [],
+   "booking": "Pantry distribution on the third Saturday of each month.",
+   "hours": "Third Saturday of each month, 10am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mchsandersonin.org/resources",
+    "https://www.inapl.org/resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1710,6 +1741,82 @@
      "Wildcat Valley Animal Clinic",
      "https://www.alleycat.org/listing/wildcat-valley-animal-clinic/",
      "already have"
+    ]
+   ]
+  },
+  "Georgetown": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "New Albany Animal Shelter",
+     "https://nafcanimalshelter.org/",
+     "already have"
+    ],
+    [
+     "Floyd County Animal Rescue League",
+     "https://nafcanimalshelter.org/pet-owner-support/",
+     "already have"
+    ],
+    [
+     "Hillside Animal Clinic",
+     "https://www.hillsideanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "PetVet365 Jefferson Ridge",
+     "https://www.petvet365.com/indiana",
+     "not low-cost"
+    ],
+    [
+     "BluePearl Pet Hospital Louisville",
+     "https://bluepearlvet.com/louisville-ky/",
+     "not low-cost"
+    ],
+    [
+     "Pet Friendly Services of Indiana SNAP",
+     "https://petfriendlyservices.org/spay-neuter-services/spay-neuter-assistance-program-snap/",
+     "already have"
+    ]
+   ]
+  },
+  "Anderson": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Madison County Humane Society",
+     "https://www.mchsandersonin.org/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Protection League (Anderson animal shelter)",
+     "https://www.inapl.org/",
+     "not low-cost"
+    ],
+    [
+     "Mitzy's Morsels Pet Food Pantry (Ambassadors for God's Creatures)",
+     "https://www.mchsandersonin.org/resources",
+     "recorded"
+    ],
+    [
+     "Pet Friendly Services of Indiana SNAP",
+     "https://petfriendlyservices.org/spay-neuter-services/spay-neuter-assistance-program-snap/",
+     "already have"
+    ],
+    [
+     "IndyHumane",
+     "https://indyhumane.org/clinics/",
+     "already have"
+    ],
+    [
+     "FACE Low Cost Animal Clinic",
+     "https://faceanimalclinic.org/",
+     "page would not load"
     ]
    ]
   }
