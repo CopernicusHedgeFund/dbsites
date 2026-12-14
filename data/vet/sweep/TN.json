@@ -1352,6 +1352,88 @@
     "https://memphishumane.org/events-media/humane-society-of-memphis-shelby-countys-pet-food-pantry-surpasses-the-2023-annual-total-of-pet-food-given-away-before-the-2024-half-year-mark/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Oak Ridge Animal Shelter Low-Cost Microchips",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Oak Ridge",
+   "street": "395 Belgrade Road",
+   "zip": "37830",
+   "phone": "(865) 425-3423",
+   "website": "https://www.oakridgetn.gov/227/Adopt-A-Pet",
+   "service_area": "Oak Ridge; microchip service is by appointment",
+   "run_by": "City of Oak Ridge animal shelter (no-kill municipal shelter)",
+   "about": "The Oak Ridge Animal Shelter is the city's no-kill municipal shelter. Outside of adoptions it offers a stand-alone microchip service for a flat $20 fee for both dogs and cats, using Home Again 134 kHz chips, by appointment. City residents can also buy a pet registration tag there when their vet is outside city limits. The shelter states plainly that it does not offer spay or neuter services to the public, so owners needing surgery must look elsewhere.",
+   "services": [
+    "microchip implant for dogs and cats",
+    "city pet registration tags",
+    "lost and found pet scanning"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip, dog or cat",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "city registration tag, spayed or neutered pet",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "city registration tag, unaltered pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (865) 425-3423 to make a microchip appointment.",
+   "hours": "Tuesday-Saturday 12pm-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.oakridgetn.gov/227/Adopt-A-Pet"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "The Pet Compassion Centers",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Memphis",
+   "service_area": "Mid-South, including Memphis and Shelby County; owned pets by referral only through partner shelters and veterinarians",
+   "run_by": "nonprofit (formerly Kitty City)",
+   "website": "https://www.thepetcompassioncenters.org/",
+   "about": "The Pet Compassion Centers is a Memphis nonprofit working to make veterinary care affordable in underserved Mid-South communities. Its low-cost clinic and network handles spay and neuter plus basic and ancillary care such as vaccinations, flea treatment, antibiotics, bloodwork, urinalysis and some surgeries, and can arrange dental work, x-rays and after-hours care through partner veterinarians. Care goes to pets of partner shelters, and to owned pets only on referral from a partner shelter or vet who has qualified the need. A separate program distributes pet food and supplies through shelter pet pantries, rescues and home-delivered meal services. The group is not open to the general public.",
+   "services": [
+    "spay and neuter",
+    "vaccinations and wellness care",
+    "flea treatment, antibiotics, bloodwork and urinalysis",
+    "dental work and x-rays through partner veterinarians",
+    "pet food and supply distribution through partner pantries"
+   ],
+   "eligibility": "Not open to the general public. Owned pets are seen on referral only, through partner shelters and veterinarians who have qualified the need to keep the pet with its owner. Contact your local shelter.",
+   "prices": [],
+   "booking": "Ask a local shelter or veterinarian for a referral; the organization states it is not open to the general public.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.thepetcompassioncenters.org/our-programs/",
+    "https://www.thepetcompassioncenters.org/our-programs/pet-food-supply.html",
+    "https://www.thepetcompassioncenters.org/about-us/contact-us.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1471,6 +1553,92 @@
      "Spay Memphis",
      "https://www.alleycat.org/listing/spay-memphis/",
      "already have"
+    ]
+   ]
+  },
+  "Oak Ridge": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Oak Ridge Animal Shelter",
+     "https://www.oakridgetn.gov/227/Adopt-A-Pet",
+     "recorded"
+    ],
+    [
+     "Anderson County Animal Care & Control",
+     "https://andersonanimals.org",
+     "not low-cost"
+    ],
+    [
+     "Helping Paws Animal Network",
+     "https://www.helpingpawsanimalnetwork.org/",
+     "no prices or services published"
+    ],
+    [
+     "UT Veterinary Medical Center Animal Emergency",
+     "https://vetmed.tennessee.edu/vmc/animal-emergency/",
+     "not low-cost"
+    ],
+    [
+     "VEG ER for Pets Knoxville",
+     "https://www.veg.com/locations/tennessee/knoxville",
+     "no prices or services published"
+    ],
+    [
+     "Planned Pet-Hood",
+     "https://www.plannedpethood.com/",
+     "page would not load"
+    ],
+    [
+     "Young-Williams Animal Center",
+     "https://www.young-williams.org/",
+     "already have"
+    ],
+    [
+     "The Gentle Doctor of East Tennessee",
+     "https://www.thegentledoctoroftn.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Collierville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Collierville Animal Services",
+     "https://www.colliervilletn.gov/government/animal-services",
+     "page would not load"
+    ],
+    [
+     "CareVet of Collierville",
+     "https://www.carevet.com/collierville/",
+     "not low-cost"
+    ],
+    [
+     "Memphis Veterinary Specialists & Emergency",
+     "https://www.memphisveterinaryspecialists.com/",
+     "already have"
+    ],
+    [
+     "The Pet Compassion Centers",
+     "https://www.thepetcompassioncenters.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Memphis and Shelby County",
+     "https://www.hsmsc.org/",
+     "already have"
+    ],
+    [
+     "Town of Germantown Animal Shelter",
+     "https://www.germantown-tn.gov/live/public-works/animal-shelter",
+     "page would not load"
     ]
    ]
   }
