@@ -684,6 +684,68 @@
     "https://www.bluepawvet.com/pricing-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "The Fix Foundation Low Cost Spay, Neuter and Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Franklin",
+   "street": "2132 Kenneth Utley Drive",
+   "zip": "42134",
+   "phone": "(270) 586-6600",
+   "website": "https://thefixfoundation.com/",
+   "service_area": "Open to everyone regardless of where they live; serves Simpson County and surrounding communities",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "The Fix Foundation is a high-volume, low-cost spay and neuter clinic in Franklin, built in 2009, that says it has served more than 40,000 clients. It sits next to the Simpson County Animal Shelter. Surgery is by appointment through a phone call, with prepayment to secure the date, and a weekly walk-in clinic covers vaccines, heartworm and FeLV/FIV tests, microchips and nail trims. The clinic also sells flea, tick and heartworm preventatives and runs a program that places fixed rescue cats in pet store adoption habitats.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines for dogs and cats",
+    "microchipping with free registration",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm preventatives",
+    "nail trims",
+    "trap-neuter-return"
+   ],
+   "eligibility": "No income restrictions and no residency requirement. Dogs from 5 to 90 lbs can currently be accommodated. Rabies vaccines are by appointment only. Prescription preventatives require that the pet was seen at the clinic in the last year.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, depending on weight",
+     "price": "$55 to $125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines",
+     "price": "$10 to $15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (270) 586-6600 to schedule surgery and leave a detailed message if no one answers; prepayment is needed to secure the date. Follow the drop-off time given. Walk-in clinic is Wednesdays for vaccines, tests, microchips and nail trims.",
+   "hours": "Walk-in clinic Wed 10am-2pm; preventative sales Tue-Fri 10am-2pm and Sat 10am-1pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment required for surgery",
+   "species": "dogs and cats",
+   "src": [
+    "https://thefixfoundation.com/",
+    "https://thefixfoundation.com/our-services/",
+    "https://thefixfoundation.com/about-us/",
+    "https://simpsoncountyky.gov/animal-shelter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -818,6 +880,82 @@
      "Lexington Pet Pantry",
      "https://www.lexingtonpetpantry.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Bellevue": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Campbell County Animal Services",
+     "https://www.campbellcountyky.gov/departments/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "Bellevue Animal Hospital",
+     "https://www.bahky.com/",
+     "not low-cost"
+    ],
+    [
+     "PetVet 365 Newport",
+     "https://www.petvet365.com/locations/newport/",
+     "not low-cost"
+    ],
+    [
+     "VEG ER for Pets Kentucky",
+     "https://www.veg.com/locations/kentucky",
+     "not low-cost"
+    ],
+    [
+     "Queen City Bulldog Rescue",
+     "https://queencitybulldogrescue.com/",
+     "page would not load"
+    ],
+    [
+     "AcutePet Urgent Care Bellevue",
+     "https://acutepeturgentcare.com/locations/bellevue/",
+     "page would not load"
+    ],
+    [
+     "Friends of the Shelter Spay/Neuter Assistance",
+     "https://www.friendsoftheshelterky.org/",
+     "already have"
+    ],
+    [
+     "NKADD Regional Cat Spay/Neuter Program",
+     "https://www.nkadd.org/regional-cat-spay-neuter-program/",
+     "already have"
+    ]
+   ]
+  },
+  "Franklin": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "The Fix Foundation",
+     "https://thefixfoundation.com/",
+     "recorded"
+    ],
+    [
+     "Simpson County Animal Shelter (Friends of the Shelter)",
+     "https://simpsoncokyanimalshelter.org/",
+     "not low-cost"
+    ],
+    [
+     "Simpson County Fiscal Court Animal Shelter page",
+     "https://simpsoncountyky.gov/animal-shelter/",
+     "not low-cost"
+    ],
+    [
+     "Grateful Dogs Inc",
+     "https://gratefuldogs.org/",
+     "no prices or services published"
     ]
    ]
   }
