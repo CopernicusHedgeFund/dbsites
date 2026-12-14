@@ -3223,6 +3223,38 @@
     "https://bluepearlvet.com/hospital/northfield-il/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Cook County Vets and Pets Free Rabies Vaccine and Microchip Clinics",
+   "kinds": [
+    "free_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.cookcountyil.gov/vetsandpets",
+   "service_area": "Cook County, IL (clinics held at sites across the county, including Chicago, Melrose Park and Lansing)",
+   "run_by": "county government (Department of Veterans Affairs with Animal and Rabies Control)",
+   "about": "Cook County's Department of Veterans Affairs and Animal and Rabies Control hold Vets and Pets clinics giving free or low-cost rabies vaccines and microchips to pets of veterans, service members, military spouses and dependents. The 2026 clinics were May 30 at Kedzie Armory in Chicago, July 18 at Leyden Township Westdale Park in Melrose Park and Aug. 29 at Bethel Church in Lansing. Each is first come, first served for the first 100 dogs.",
+   "services": [
+    "free or low-cost rabies vaccines",
+    "microchips"
+   ],
+   "eligibility": "Pets of veterans, service members, military spouses and dependents. Bring a copy of military, veteran or dependent ID or discharge paperwork.",
+   "prices": [],
+   "booking": "No appointment; first come, first served for the first 100 dogs.",
+   "hours": "2026 clinics: May 30 10am-1pm; July 18 10am-1pm; Aug. 29 8am-noon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://www.cookcountyil.gov/vetsandpets"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3755,6 +3787,82 @@
      "Ruth Helen Wolf Animal Clinic and Hospital",
      "http://wolfanimalhospital.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Lincolnwood": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Cook County Animal and Rabies Control Partners in Prevention Clinics",
+     "https://www.cookcountyil.gov/node/2259",
+     "already have"
+    ],
+    [
+     "Cook County Spay and Neuter Rebate Program",
+     "https://www.cookcountyil.gov/content/spay-and-neuter-rebate-program",
+     "already have"
+    ],
+    [
+     "Cook County Vets and Pets Clinics",
+     "https://www.cookcountyil.gov/vetsandpets",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Skokie",
+     "https://bluepearlvet.com/hospital/skokie-il/",
+     "already have"
+    ],
+    [
+     "Anti-Cruelty Society",
+     "https://anticruelty.org/pantries",
+     "already have"
+    ],
+    [
+     "Care for Real",
+     "https://www.careforreal.org",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Lombard": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "DuPage County Animal Services",
+     "https://dupageco.org/government/departments/animal_services/services/affordable_vet_care.php",
+     "already have"
+    ],
+    [
+     "DuPage Senior Citizens Council Pet Food",
+     "https://www.dupageseniorcouncil.org",
+     "recorded"
+    ],
+    [
+     "Wet Nose Pet Food Pantry",
+     "https://wetnosepetfoodpantry.webstarts.com/index.html",
+     "recorded"
+    ],
+    [
+     "VEG Oak Brook",
+     "https://veterinaryemergencygroup.com/locations/illinois/oak-brook",
+     "no prices or services published"
+    ],
+    [
+     "Hinsdale Humane Society area pet pantries list",
+     "https://www.hinsdalehumanesociety.org/programs/community-resources/pet-food-support-resources/area-resources",
+     "page would not load"
+    ],
+    [
+     "Feral Fixers NFP",
+     "",
+     "no prices or services published"
     ]
    ]
   }
