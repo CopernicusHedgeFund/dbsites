@@ -2437,6 +2437,49 @@
     "https://www.hsppr.org/services/veterinary-services/cos-spay-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Society of the Pikes Peak Region Community Cat Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Colorado Springs",
+   "street": "610 Abbot Lane",
+   "zip": "80905",
+   "phone": "719.302.8786",
+   "website": "https://www.hsppr.org/springs/tnr",
+   "service_area": "City of Colorado Springs, plus Pueblo and Pueblo County; El Paso County residents outside Colorado Springs are asked to contact the community cat coordinator",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the Pikes Peak Region runs a trap-neuter-return program for outdoor community cats. Approved colony managers bring in the cats, the shelter sterilizes and vaccinates them (including rabies), ear-tips them for identification, and the cats go back to where they live. Colonies must be sanctioned under local ordinance before the service can be used, and managers pay a small per-cat fee. Separate application and scheduling pages exist for Colorado Springs and for Pueblo.",
+   "services": [
+    "spay and neuter surgery for community cats",
+    "rabies and other vaccinations for colony cats",
+    "ear tipping"
+   ],
+   "eligibility": "Colony managers must be at least 18, own the property or have the owner's permission, visit the colony at least once a day to feed and check on the cats, transport the cats to and from surgery, and complete an application and sign a contract. Colonies must be sanctioned before services are used.",
+   "prices": [
+    {
+     "item": "per cat, sanctioned colony manager (Colorado Springs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "per cat, unsanctioned colony manager (Colorado Springs)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online as a colony manager, then schedule a TNR surgery through the Springs TNR scheduling page; questions by phone or the program email.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community (outdoor) cats",
+   "src": [
+    "https://www.hsppr.org/springs/tnr"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
