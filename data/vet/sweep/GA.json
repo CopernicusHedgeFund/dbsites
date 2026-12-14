@@ -3642,6 +3642,53 @@
     "https://www.newtoncountypawsandpurpose.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Dawson County Humane Society Free Spay/Neuter Program and Microchipping",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Dawsonville",
+   "street": "633 Martin Rd",
+   "zip": "30534",
+   "phone": "(706) 265-9160",
+   "website": "https://dawsoncountyhumanesociety.org/",
+   "service_area": "Dawson County residents (spay/neuter program)",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Dawson County Humane Society runs the county's no-kill animal shelter beside Rock Creek Park off Highway 9. Besides adoptions, it offers a spay/neuter program that is free for qualifying Dawson County residents, with appointments made through a partner veterinary clinic, and it microchips pets at its shelter for a flat fee. The shelter itself does not pick up strays; that is handled by Dawson County Animal Control.",
+   "services": [
+    "free spay and neuter for qualifying Dawson County residents",
+    "income-based spay/neuter eligibility review by phone",
+    "microchipping at the shelter"
+   ],
+   "eligibility": "Dawson County residents who are DFCS clients or active military families automatically qualify, and proof of DFCS client or active military status must be brought to the appointment. The program is income based, so others should call to ask whether they can take part.",
+   "prices": [
+    {
+     "item": "microchip at the shelter",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter for qualifying residents",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the partner veterinary clinic at (706) 216-8387 and ask about the FREE SPAY/NEUTER PROGRAM; call the shelter at (706) 265-9160 to ask whether you qualify under the income-based rule.",
+   "hours": "Shelter: Tue-Sat 10:00 am to 4:30 pm; closed Sunday and Monday; call ahead for an appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dawsoncountyhumanesociety.org/education-and-resources/low-cost-spay-neuter-program/",
+    "https://dawsoncountyhumanesociety.org/education-and-resources/microchipping/",
+    "https://dawsoncountyhumanesociety.org/about-us/location-hours/",
+    "https://dawsoncountyhumanesociety.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4285,6 +4332,82 @@
      "Emergency Vets USA",
      "https://www.emergencyvetsusa.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Dacula": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Gwinnett County Steve and Julie Helman Free Pet Vaccine Clinics",
+     "https://www.gwinnettcounty.com/government/departments/community-services/animal-welfare/pet-vaccine-clinics",
+     "already have"
+    ],
+    [
+     "Gwinnett County Animal Welfare adoption and shelter services",
+     "https://www.gwinnettcounty.com/government/departments/community-services/animal-welfare/animal-shelter/adopt",
+     "not low-cost"
+    ],
+    [
+     "Georgia Dog and Cat Sterilization Program (DCSP)",
+     "https://www.agr.georgia.gov/dog-and-cat-sterilization-program-dcsp",
+     "already have"
+    ],
+    [
+     "LifeLine Animal Project",
+     "https://www.lifelineanimal.org/pet-care",
+     "already have"
+    ],
+    [
+     "VEG ER for Pets Snellville",
+     "https://www.veg.com/locations/georgia/snellville",
+     "page would not load"
+    ],
+    [
+     "VCA Falcon Village Animal Hospital",
+     "https://vcahospitals.com/falcon-village/hospital",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Dawsonville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Dawson County Humane Society",
+     "https://dawsoncountyhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "The Place (Dawson County)",
+     "https://www.theplacega.org/food-pantry",
+     "no prices or services published"
+    ],
+    [
+     "Dawson County Animal Control",
+     "https://www.dawsoncountyga.gov/587/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "City of Dawsonville animal control information",
+     "https://www.dawsonville-ga.gov/publicworks/faq/who-do-i-call-animal-control-services",
+     "not low-cost"
+    ],
+    [
+     "Georgia Department of Agriculture DCSP",
+     "https://www.agr.georgia.gov/dog-and-cat-sterilization-program-dcsp",
+     "already have"
+    ],
+    [
+     "Good Shepherd Clinic of Dawson County",
+     "https://www.dawsoncountyga.gov/community/page/good-shepherd-clinic",
+     "page would not load"
     ]
    ]
   }
