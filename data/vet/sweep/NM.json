@@ -380,6 +380,42 @@
     "https://apalascruces.org/programs-and-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Doña Ana County Humane Society Animal Relief Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Las Cruces",
+   "street": "424 N. Main St., Suite 400",
+   "zip": "88001",
+   "phone": "(575) 647-4808",
+   "website": "https://www.dachslc.org/animal-relief-fund/",
+   "service_area": "Doña Ana County",
+   "run_by": "nonprofit humane society",
+   "about": "The Doña Ana County Humane Society runs an Animal Relief Fund that gives financial help with veterinary bills to qualifying low-income pet owners in the county. The aim is to prevent suffering and keep pets out of the shelter when owners cannot afford care. The fund issues vouchers that are taken to a veterinary office, and it is not an emergency clinic. Clients must meet the fund's guidelines and be able to pay a $50 co-pay. Applications start with a downloadable form and an appointment by phone, Tuesday to Friday between 11am and 3pm.",
+   "services": [
+    "veterinary care vouchers for qualifying low-income owners",
+    "application by appointment with the humane society office"
+   ],
+   "eligibility": "Low-income individuals whose cases meet fund guidelines and who can pay a $50 co-pay.",
+   "prices": [
+    {
+     "item": "client co-pay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Download the qualification form and call to make an appointment; appointments only, Tuesday-Friday 11am-3pm.",
+   "hours": "By appointment, Tue-Fri 11am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "Site suggests asking your vet about CareCredit for emergencies.",
+   "species": "pets",
+   "src": [
+    "https://www.dachslc.org/animal-relief-fund/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
