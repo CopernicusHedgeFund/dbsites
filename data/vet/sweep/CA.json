@@ -3171,38 +3171,130 @@
    "state": "CA",
    "name": "Valley Oak SPCA Affordable Spay Neuter and Vaccination Clinic",
    "kinds": [
+    "dental",
+    "euthanasia",
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
    "city": "Visalia",
-   "street": "9405 W Goshen Avenue",
+   "street": "9405 W Goshen Ave",
    "zip": "93291",
-   "phone": "(559)741-1121",
+   "phone": "(559) 741-1121",
    "website": "https://vospca.org/",
    "service_area": "Visalia and Tulare County",
    "run_by": "nonprofit no-kill SPCA",
    "about": "Valley Oak SPCA is a no-kill nonprofit in Visalia that runs a veterinary clinic on West Goshen Avenue offering affordable spay and neuter surgery and vaccinations. Appointments are required for both and are scheduled online. A booking fee is charged when a surgery is scheduled and is credited toward the final cost. Surgery prices depend on the pet's weight and sex, and extra fees can apply for health issues. The clinic describes itself as high volume and is typically booked about two months out. Vaccinations start as low as $25 depending on the number and type given. The SPCA also partners with the Visalia Feral Cat Coalition for affordable surgery on stray cats.",
    "services": [
-    "affordable dog and cat spay and neuter by appointment",
-    "vaccinations by appointment",
-    "affordable spay and neuter for stray and feral cats through the Visalia Feral Cat Coalition partnership"
+    "dog and cat spay and neuter",
+    "vaccination clinic",
+    "microchips",
+    "flea and tick prevention",
+    "heartworm and parvo testing",
+    "medical exams",
+    "dental cleaning",
+    "owner-requested euthanasia and cremation"
    ],
    "eligibility": "",
    "prices": [
     {
-     "item": "vaccinations, starting price",
-     "price": "as low as $25",
+     "item": "cat spay",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 4-30 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 4-30 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter deposit, cat",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter deposit, dog",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP with Lepto (dog)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog annual combo rabies + DAPP + Lepto 4",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat annual combo rabies + 1-HCPCh",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner request euthanasia under 50 lbs with communal cremation",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner request euthanasia over 50 lbs with communal cremation",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning including blood work",
+     "price": "$400 and up",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule online at vospca.org/vetappts or email clinic@vospca.org; a booking fee applies to surgeries and counts toward the final cost. No food after midnight before surgery.",
+   "booking": "Online appointments only through the clinic portal; text (559) 741-1121 for faster service. Surgeries need a deposit at booking; 3 business days notice to reschedule.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://vospca.squarespace.com/faqs"
+    "https://vospca.squarespace.com/faqs",
+    "https://vospca.squarespace.com/affordable-spay-neuter",
+    "https://vospca.squarespace.com/clinicservices",
+    "https://vospca.squarespace.com/medical-services",
+    "https://vospca.squarespace.com/vetappts"
    ],
    "checked": "December 2026"
   },
@@ -12822,6 +12914,269 @@
     "https://turlockspayneuter.com/spay-neuter/",
     "https://turlockspayneuter.com/vacinations/",
     "https://turlockspayneuter.com/contact-information/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Animal Protection League Low-Cost and Free Spay/Neuter Clinic and Wellness Center",
+   "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Stockton",
+   "street": "1409 W Oak St",
+   "zip": "95203",
+   "phone": "(209) 420-4776",
+   "website": "https://apl209.org/",
+   "service_area": "Stockton and San Joaquin County",
+   "run_by": "nonprofit (Animal Protection League)",
+   "about": "The Animal Protection League runs a donation-supported clinic in Stockton that offers low-cost spay and neuter for dogs and cats, plus feral cat trap-neuter-return surgeries, vaccines, microchips and a few parasite treatments. Some pets can get free surgery after an evaluation. All visits are by appointment, and the league also operates a mobile spay and neuter van that serves the wider county, according to San Joaquin County's board announcement.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "feral cat trap-neuter-return",
+    "vaccines",
+    "microchipping",
+    "flea prevention",
+    "deworming",
+    "free-service evaluations"
+   ],
+   "eligibility": "Free services require an evaluation: fill out the evaluation form on the clinic page, call the clinic, or walk in for an evaluation 9-11 a.m. Tuesday to Thursday. Pets need proof of rabies vaccination or a rabies shot at the time of surgery.",
+   "prices": [
+    {
+     "item": "female dog spay 1-25 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 26-50 lbs",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 51-75 lbs",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 76-99 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 1-25 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 26-50 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 51-75 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 76-99 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat spay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat trap-neuter-return (in trap, weight noted)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1yr/3yr",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dog)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella intranasal (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HCP vaccine (cat)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$8",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine office visit",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online or call (209) 420-4776; the clinic team confirms the time. Walk-ins are accepted when available. Non-refundable deposits: $50 for dogs, $25 for pet cats, $50 for trap-neuter-return; forfeited for a no-show or a reschedule under 48 hours before the appointment.",
+   "hours": "Opens between 7:00 AM and 8:00 AM on clinic days; closed 12:30-1:00 PM for lunch; days and hours change week to week, so check the clinic calendar",
+   "open_24h_confirmed": false,
+   "payment": "3% fee on credit card payments.",
+   "species": "dogs and cats",
+   "src": [
+    "https://apl209.org/",
+    "https://apl209.org/low-cost-free-spay-and-neuter-clinic-and-wellness-center/",
+    "https://apl209.org/clinic-hours",
+    "https://apl209.org/contact-2/",
+    "https://www.sanjoaquin.gov/department/bos/board-news/board-news-detail/2024/01/24/board-approves-district4-funds-for-mobile-spay-neuter-van"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Cornerstone Animal Center",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Visalia",
+   "street": "4240 S Mooney Blvd",
+   "zip": "93277",
+   "phone": "(559) 338-1767",
+   "website": "https://cornerstoneac.org/",
+   "service_area": "Tulare County and the Central Valley",
+   "run_by": "nonprofit (501(c)(3), incubated by the San Francisco SPCA)",
+   "about": "Cornerstone Animal Center is a nonprofit clinic inside the Visalia PetSmart. It focuses on spay and neuter surgery and a short list of preventive services: core vaccines, microchips, flea and tick treatment and deworming. It is not a full-service hospital and does not offer emergency care, complex diagnostics or surgery other than spay and neuter. Financial assistance, discounts and Cherry payment plans are mentioned for qualifying owners.",
+   "services": [
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "community and feral cat surgery",
+    "walk-in vaccine clinic",
+    "microchips",
+    "flea and tick treatment",
+    "deworming"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male dog neuter 1.5-30 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 31-60 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 61+ lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 1.5-30 lbs",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 31-60 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 61+ lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "domestic cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community or feral cat surgery with ear tip and rabies vaccine (humane trap required)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "parvo/distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "topical flea/tick treatment",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's booking page or call (559) 338-1767. Surgery is by appointment. The vaccine clinic takes appointments and welcomes walk-ins. No exam fee for vaccine clinic visits.",
+   "hours": "Vaccine clinic Monday, Tuesday and Thursday 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Cherry payment plans; financial assistance and subsidies for qualifying owners.",
+   "species": "dogs and cats",
+   "src": [
+    "https://cornerstoneac.org/",
+    "https://cornerstoneac.org/services-pricing",
+    "https://cornerstoneac.org/contact-us",
+    "https://cornerstoneac.org/about-us",
+    "https://www.sfspca.org/blog/introducing-cornerstone-animal-center/"
    ],
    "checked": "December 2026"
   }
