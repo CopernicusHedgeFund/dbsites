@@ -2028,6 +2028,62 @@
     "small animals"
    ],
    "src": "https://wicomicohumane.org/services/food-bank-vaccines-and-trap-rental/"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Carroll County Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Westminster",
+   "street": "2517 Littlestown Pike",
+   "zip": "21158",
+   "phone": "410-848-4810 ext. 813",
+   "website": "https://humanesocietycarrollcounty.org/",
+   "service_area": "Carroll County, MD and nearby",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Carroll County offers a surgery-only spay and neuter service for local pet owners at its Westminster shelter. The flat price covers the surgery, pain medication, rabies and distemper shots if they are due, ear tipping for outdoor cats and a required microchip. Pets are dropped off early in the morning and usually picked up the same afternoon. The clinic does not do wellness care or treat sick animals and does not run pre-surgery bloodwork. It takes only cats and dogs aged 3 months to 6 years and weighing 3 to 80 pounds, and it cannot accept short-nosed dog breeds.",
+   "services": [
+    "cat and dog spay and neuter",
+    "rabies and distemper vaccine if needed (included)",
+    "microchip (included, required)",
+    "ear tipping for outdoor cats (included)"
+   ],
+   "eligibility": "Cats and dogs only, 3 months to 6 years old, 3-80 lbs; short-nosed breeds such as bulldogs, pugs and boxers not accepted.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 5-40 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter, 41-80 lbs",
+     "price": "$450",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rescheduling within 24 hours",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the shelter's website; full payment is due when booking and is non-refundable for missed visits.",
+   "hours": "Lobby: Mon, Tue, Wed, Fri 8:30am-4:30pm; Thu 8:30am-7pm; Sat 9am-2pm. Surgery drop-off 7:30-8:00am.",
+   "open_24h_confirmed": false,
+   "payment": "Paid in full online by credit card at booking",
+   "species": [
+    "cats",
+    "dogs"
+   ],
+   "src": "https://humanesocietycarrollcounty.org/spay-neuter/",
+   "checked": "2026-12-14"
   }
  ],
  "cities2": {
@@ -2944,6 +3000,82 @@
     [
      "Anne Arundel Veterinary Emergency Clinic (AAVEC)",
      "https://www.aavec.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Silver Spring": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 1,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hanna's Clinic at Montgomery County Humane Society",
+     "https://www.mchumane.org/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Montgomery County Office of Animal Services Wellness Vaccine Clinic",
+     "https://www.montgomerycountymd.gov/animal-services-adoption-center",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Chompers Pet Food Bank",
+     "https://awlmc.org/",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Special Spay/Neuter Program",
+     "https://awlmc.org/",
+     "already have"
+    ],
+    [
+     "Montgomery County Humane Society Pet Food Pantry",
+     "https://www.mchumane.org/community-support-pet-food-bank",
+     "already have"
+    ],
+    [
+     "Montgomery County Partners for Animal Well-Being (MCPAW)",
+     "https://mcpawmd.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Westminster": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Carroll County Spay/Neuter Clinic",
+     "https://humanesocietycarrollcounty.org/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/veterinary-clinic/free-spayneuter/",
+     "already have"
+    ],
+    [
+     "Bmore Kind Pet Food Bank (Baltimore Humane Society)",
+     "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://mdspca.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "B-More Dog Wellness Clinics",
+     "https://www.bmoredog.org/",
+     "already have"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
      "already have"
     ]
    ]
