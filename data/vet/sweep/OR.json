@@ -1277,6 +1277,39 @@
     "https://www.sovsc.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FIDO Pet Food Bank (Friends Involved in Dog Outreach)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Oregon City",
+   "street": "14186 Fir Street",
+   "zip": "97045",
+   "phone": "503-655-3663",
+   "website": "https://fidoanimeals.org/",
+   "service_area": "Clackamas County, including Happy Valley and Oregon City",
+   "run_by": "nonprofit",
+   "about": "Friends Involved in Dog Outreach runs a dog food bank and a cat food bank so people of limited means can keep their animals. The group reports serving 3,936 families and 14,909 pets in 2025. Food goes to pets the owner already houses, and spayed or neutered pets get priority. New clients complete a standard or veteran application before arriving. Distribution is monthly, with extra emergency hours early in the month.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "veterans program",
+    "AniMeals delivery program"
+   ],
+   "eligibility": "Anyone in need of pet food assistance or on a state-assisted program. Only for pets the owner already owns and houses that are spayed or neutered (or have a booked appointment). No litters of puppies or kittens, and not for fosters or rescues. Proof of assistance such as food stamps, Medicaid, Social Security or a sponsorship letter from a church is listed.",
+   "prices": [],
+   "booking": "Download and fill out the standard or veteran application before the first visit. Come to the monthly distribution; for emergencies call 503-655-FOOD (3663).",
+   "hours": "3rd Saturday of each month 9:00am-1:00pm (in line by 12:45pm); first two Wednesdays 9:00-11:30am by appointment or emergency",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fidoanimeals.org/post-2/",
+    "https://fidoanimeals.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1625,6 +1658,87 @@
     [
      "No Pet Left Behind",
      "https://www.nopetleftbehind.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Happy Valley": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "FIDO Pet Food Bank",
+     "https://fidoanimeals.org/",
+     "recorded"
+    ],
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "no prices or services published"
+    ],
+    [
+     "Oregon Humane Society",
+     "https://www.oregonhumane.org/care/",
+     "already have"
+    ],
+    [
+     "Feral Cat Coalition of Oregon",
+     "https://www.feralcats.com/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+     "https://www.multcopets.org/spayneuter",
+     "already have"
+    ],
+    [
+     "Portland Animal Welfare Team (PAW Team)",
+     "https://www.multcopets.org/spayneuter",
+     "already have"
+    ]
+   ]
+  },
+  "Redmond": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "FIXbend by The Rawley Project",
+     "https://www.fixbend.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Central Oregon",
+     "https://www.hsco.org/",
+     "no prices or services published"
+    ],
+    [
+     "Deschutes County spay and neuter grant program",
+     "https://deschutescounty.gov/administration/page/spay-and-neuter-grant-program-solicitation",
+     "page would not load"
+    ],
+    [
+     "Highland Veterinary Hospital",
+     "https://www.highlandvh.com/",
+     "page would not load"
+    ],
+    [
+     "Snip Central",
+     "https://www.snipcentral.org/",
+     "page would not load"
+    ],
+    [
+     "BrightSide Animal Center",
+     "https://www.brightsideanimals.org/",
+     "page would not load"
+    ],
+    [
+     "Bend Spay and Neuter Project",
+     "https://www.bendspayneuter.org/",
      "page would not load"
     ]
    ]
