@@ -550,6 +550,7 @@
    "state": "NJ",
    "name": "Jersey City Division of Animal Care and Control",
    "kinds": [
+    "low_cost_vet",
     "spay_neuter"
    ],
    "city": "Jersey City",
@@ -559,21 +560,25 @@
    "website": "https://www.jerseycitynj.gov/animals",
    "service_area": "Jersey City, Hoboken and Guttenberg",
    "run_by": "city government (Health and Human Services)",
-   "about": "Jersey City's Division of Animal Care and Control, part of the city's Health and Human Services department, runs the municipal shelter at 235 Jersey City Blvd. and enforces state animal laws and city ordinances in Jersey City, Hoboken and Guttenberg. It responds to animal complaints, handles stray and dangerous animals and dog bites, and offers adoption, fostering and lost-pet services. The page says it provides low cost spay and neuter programs for both stray and owned animals, but it lists no prices or booking steps, so owners need to call the shelter.",
+   "about": "Since January 2024 Jersey City has run its own animal control and shelter through the Health and Human Services department, serving Jersey City, Hoboken and Guttenberg. Besides sheltering, adoption, fostering and lost-pet services, the city says it offers low cost spay and neuter programs for stray and owned animals, a targeted trap-neuter-return program for community cats, on-site dog licensing and wellness checks, and free and low-cost veterinary care. No price list is published on these pages, so owners need to call to learn what the programs cost. Animal control is staffed around the clock.",
    "services": [
     "low cost spay and neuter programs for stray and owned animals",
+    "trap-neuter-return program for community cats",
+    "wellness checks at the shelter",
     "dog licensing at the shelter",
-    "adoption and fostering"
+    "adoption and fostering",
+    "24/7 animal control response"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call the shelter at 201-547-4888 to ask about the spay/neuter program.",
-   "hours": "Tuesday-Sunday 12PM-5PM public hours (closed Monday); open seven days a week 8AM-5PM by appointment only",
+   "booking": "Call the shelter at 201-547-4888 to ask about the spay/neuter program; appointments are strongly encouraged.",
+   "hours": "Public hours Tuesday-Sunday 12PM-5PM (closed Monday); open seven days a week 8AM-5PM by appointment only. Animal control staffed 24x7; 10pm-7am and city holidays emergency calls only.",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Adoption fees accepted by check or cash only.",
    "species": "dogs and cats",
    "src": [
-    "https://www.jerseycitynj.gov/animals"
+    "https://www.jerseycitynj.gov/animals",
+    "https://www.jerseycitynj.gov/news/jersey_city_s_animal_shelter_is_a_game-_changer"
    ],
    "checked": "December 2026"
   },
