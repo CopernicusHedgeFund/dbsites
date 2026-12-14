@@ -1439,6 +1439,40 @@
     "https://healkc.org/get-help"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Horton Animal Hospital-Discovery 24-Hour Emergency Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Columbia",
+   "street": "3609 Endeavor Ave.",
+   "zip": "65201",
+   "phone": "(573) 777-3609",
+   "website": "https://hortondiscovery.com/services/emergency-vet",
+   "service_area": "Columbia area, including Moberly, Jefferson City, Centralia, Ashland, Boonville and Fulton",
+   "run_by": "private veterinary hospital",
+   "about": "Horton Animal Hospital-Discovery in Columbia says it is always open, 24 hours a day, 7 days a week, 365 days a year. It offers emergency care for dogs and cats around the clock and limited emergency services for pocket pets and exotic pets. General practice appointments are handled on weekdays during the daytime. Owners with an emergency are told to call first, drive in, and call again from the parking lot on arrival. Payment is due when services are given, and the hospital accepts cash, major cards and CareCredit, with ScratchPay financing also listed.",
+   "services": [
+    "24-hour emergency care for dogs and cats",
+    "limited emergency care for pocket pets and exotic pets",
+    "soft tissue and orthopedic surgery",
+    "in-house diagnostics"
+   ],
+   "eligibility": "Open to the public; call (573) 777-3609 on the way and again on arrival.",
+   "prices": [],
+   "booking": "Call (573) 777-3609; on arrival call again from the parking lot.",
+   "hours": "Open 24 hours a day, 7 days a week, 365 days a year. General practice hours: Mon-Thu 7:30am-5:30pm, Fri 7:30am-12pm, Sat-Sun closed.",
+   "open_24h_confirmed": true,
+   "payment": "Payment due at time of service. Accepts cash, Visa, Mastercard, Discover, American Express and CareCredit; ScratchPay financing of $200 to $10,000 is also listed.",
+   "species": "dogs, cats, limited pocket pets and exotics",
+   "src": [
+    "https://hortondiscovery.com/location-and-hours",
+    "https://hortondiscovery.com/services/emergency-vet",
+    "https://hortondiscovery.com/policies"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2334,6 +2368,82 @@
     [
      "Wayside Waifs",
      "https://waysidewaifs.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Jefferson City": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 1,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Friends of JCAS Local Low Cost Options list (PDF)",
+     "https://friendsofjcas.org/wp-content/uploads/2026/03/Local-Low-Cost-Options-2026-1.pdf",
+     "page would not load"
+    ],
+    [
+     "Capital City Animal Hospital Spay and Neuter Clinic",
+     "https://capitalcityanimalhospital.com/service/spay-and-neuter-clinic/",
+     "page would not load"
+    ],
+    [
+     "Central Missouri Humane Society",
+     "https://www.centralmohumane.org/",
+     "already have"
+    ],
+    [
+     "The Spay Neuter Project (No Kill Columbia)",
+     "https://spayneuterproject.org/",
+     "already have"
+    ],
+    [
+     "Missouri Department of Agriculture Spay and Neuter Grant Program and I'm Pet Fri",
+     "https://agriculture.mo.gov/",
+     "already have"
+    ],
+    [
+     "Operation Spot (OpSPOT)",
+     "https://opspot.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Columbia": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Horton Animal Hospital-Discovery 24-Hour Emergency Care",
+     "https://hortondiscovery.com/",
+     "recorded"
+    ],
+    [
+     "Vetco Vaccination Clinics Columbia",
+     "https://www.vetcoclinics.com/services-and-clinics/clinic-locations-and-schedules/columbia-missouri-vaccination-clinics/",
+     "no prices or services published"
+    ],
+    [
+     "Central Missouri Humane Society",
+     "https://www.centralmohumane.org/",
+     "already have"
+    ],
+    [
+     "The Spay Neuter Project (No Kill Columbia)",
+     "https://spayneuterproject.org/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Creve Coeur",
+     "https://www.vetcoclinics.com/",
+     "already have"
+    ],
+    [
+     "Humane Society of Missouri Operation SNIP",
+     "https://hsmo.org/operation-snip/",
      "already have"
     ]
    ]
