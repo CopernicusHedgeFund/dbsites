@@ -846,6 +846,70 @@
     "https://www.boonecountyky.org/services/animal_services/rehoming_support/pet_food_pantry/index.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "LIFE House for Animals Emergency Pet Food and Litter Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Frankfort",
+   "street": "14 Fido Ct",
+   "zip": "40601",
+   "phone": "502.875.3436",
+   "website": "https://www.lifehouse4animals.org/33218-2/",
+   "service_area": "Frankfort and Franklin County, Kentucky",
+   "run_by": "LIFE House for Animals, a nonprofit shelter and rescue",
+   "about": "LIFE House for Animals in Frankfort runs an emergency pet food and litter pantry meant to keep family pets in their homes when owners hit a temporary money problem. It gives a short-term supply of food or litter, not a full nutrition service, so owners are not forced to give up a pet during a hard stretch. People ask for help through an online request form, and a staff member contacts them to set a pickup day and time at the shelter. The program is funded by community donors.",
+   "services": [
+    "emergency pet food assistance",
+    "emergency cat litter assistance"
+   ],
+   "eligibility": "For pet owners needing temporary help making ends meet; no income documents are listed on the page.",
+   "prices": [],
+   "booking": "Fill out the online request form on the pantry page; LIFE House then contacts you to arrange a pickup day and time at 14 Fido Ct.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lifehouse4animals.org/33218-2/",
+    "https://www.lifehouse4animals.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Cat Crusaders of Franklin County TNR",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.catcrusadersoffranklincounty.org/",
+   "service_area": "Franklin County, Kentucky",
+   "run_by": "volunteer nonprofit",
+   "about": "Cat Crusaders of Franklin County is a volunteer group that works to reduce free-roaming cat numbers and stabilize barn cat colonies through trap-neuter-return. Its team goes out into the county to work with farmers, homeowners and caretakers, providing spay and neuter services and vaccinations for outdoor cats, and placing adoptable cats and kittens through shelter partners. The group points out that many caretakers are elderly or on tight budgets. The site lists no prices or sign-up steps, so owners should use its contact page.",
+   "services": [
+    "trap-neuter-return for outdoor cats",
+    "spay and neuter for community cats",
+    "vaccinations for outdoor cats",
+    "placement of adoptable cats and kittens through shelter partners"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Use the contact page on the group's website; no price list or sign-up steps are published.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.catcrusadersoffranklincounty.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1056,6 +1120,49 @@
      "Grateful Dogs Inc",
      "https://gratefuldogs.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Frankfort": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Franklin County Humane Society",
+     "https://www.fchsanimals.org/",
+     "recorded"
+    ],
+    [
+     "LIFE House for Animals",
+     "https://www.lifehouse4animals.org/",
+     "recorded"
+    ],
+    [
+     "Cat Crusaders of Franklin County",
+     "https://www.catcrusadersoffranklincounty.org/",
+     "recorded"
+    ],
+    [
+     "Vetco Clinics Frankfort",
+     "https://www.vetcoclinics.com/",
+     "no prices or services published"
+    ],
+    [
+     "Frankfort Animal Clinic",
+     "https://frankfortanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Franklin County Animal Control",
+     "https://franklincounty.ky.gov/animal-control/",
+     "no prices or services published"
+    ],
+    [
+     "All Pets Veterinary Clinic",
+     "https://www.allpetsky.com/",
+     "not low-cost"
     ]
    ]
   }
