@@ -856,6 +856,255 @@
     "https://www.young-williams.org/need-pet-help/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Major Mike's Spay & Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cookeville",
+   "street": "180 Miller Rd",
+   "zip": "38501",
+   "phone": "931-854-5055",
+   "website": "https://major-mikes.com/",
+   "service_area": "Upper Cumberland region of Tennessee, including Putnam County; some nearby counties route financial assistance through local groups",
+   "run_by": "program of Wags and Whiskers Pet Rescue, Inc, a 501(c)(3) public charity",
+   "about": "Nonprofit clinic in Cookeville whose stated mission is low-cost spay and neuter for families in the Upper Cumberland region. Surgeries are booked online or by phone with a refundable deposit, and rabies vaccination is included with surgery for animals old enough to receive it. Add-on vaccines, microchips and tests are offered at the time of surgery. Dogs are dropped off in the morning and picked up the same afternoon; cats are picked up the next day.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine included with surgery",
+    "add-on vaccines at time of surgery",
+    "microchips",
+    "heartworm, 4DX and FeLV/FIV tests",
+    "fecal exams",
+    "presurgical blood panel and CBC",
+    "nail trim for surgical patients"
+   ],
+   "eligibility": "Surgery prices listed for cats and dogs under 6 years old; dogs up to 75 lbs listed. Residents of Overton, White, Jackson and Cumberland counties are told to contact local groups about financial assistance. A $50 breeder fee applies.",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, up to 75 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, up to 75 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "added vaccines (FVRCP, DA2PP, FeLV, Bordetella)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "required deposit per appointment (applied to cost, refundable if cancelled before date)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mandatory heartworm test for dogs over 1 year (from September 1)",
+     "price": "$5 added charge",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "breeder fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "presurgical panel and CBC",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal exam",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online through the clinic's booking page or call 931-854-5055. A $35 deposit is required per appointment. Drop-off is 9:15am on surgery day; no food or water after midnight.",
+   "hours": "Tue-Fri 10am-4pm; closed Sat, Sun, Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://major-mikes.com/",
+    "https://major-mikes.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "The Gentle Doctor of East Tennessee",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Knoxville",
+   "street": "3524 Neal Drive",
+   "zip": "37918",
+   "phone": "(865) 377-3236",
+   "website": "https://www.gentledoctortn.com/",
+   "service_area": "Knoxville and Knox County, including Farragut",
+   "run_by": "locally owned veterinary clinic that advertises low-cost wellness, dental and surgical care",
+   "about": "Knoxville clinic that describes its care as low cost and limits itself to wellness care, soft-tissue surgery, dental care and minor medical problems to keep fees down. It posts full price lists for spay and neuter, dental cleanings, exams, vaccines and microchips. It does not do emergency care, x-rays, chronic disease management, grooming or boarding. Large older dogs over 60 lbs needing spay are referred elsewhere.",
+   "services": [
+    "low-cost spay and neuter",
+    "dental cleaning and extractions",
+    "vaccines",
+    "microchips",
+    "wellness exams",
+    "soft-tissue surgery",
+    "limited in-house lab tests",
+    "wellness bundles"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 20 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 21-50 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-79 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 20 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 21-50 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-79 lbs",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning under 50 lbs (extractions extra)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP/FVRCP 1 year",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic wellness exam (puppies and kittens under 6 months)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or contact the clinic to make an appointment; Saturday walk-in hours for basic exams.",
+   "hours": "Tue-Fri 7:30am-5:30pm, Sat 9am-1pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.gentledoctortn.com/",
+    "https://www.gentledoctortn.com/services.html",
+    "https://www.gentledoctortn.com/basic-pricing.html",
+    "https://www.gentledoctortn.com/surgery-pricing.html",
+    "https://www.gentledoctortn.com/vaccineservices-pricing.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Kindness Counts Spay Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Sevierville",
+   "street": "240 Pleasant Hill Rd",
+   "zip": "37876",
+   "phone": "865-500-5508",
+   "website": "https://kindnesscountstn.org/",
+   "service_area": "Sevier County, Knoxville and the Smoky Mountains area",
+   "run_by": "all-volunteer 501(c)(3) nonprofit",
+   "about": "Nonprofit spay, neuter and vaccination clinic in Sevierville serving cats, dogs and other small pets from the Knoxville and Smoky Mountains area. It offers reduced rates, lower rates for households with three or more pets fixed at once, and a low-income rate. It also loans live traps for feral cat colonies and runs a pick-up and delivery service for elderly or housebound owners. Vaccines are given only to already-fixed pets or alongside a scheduled surgery.",
+   "services": [
+    "spay and neuter",
+    "vaccinations with surgery or for fixed pets",
+    "live trap loans for feral cat colonies",
+    "pet pickup and delivery for elderly or housebound owners",
+    "cat counseling"
+   ],
+   "eligibility": "Low-income rate: household of 1-2 people with combined income of $30K or less, or 3 or more people with combined income of $40K or less. Minimum age: kittens at least 2 lbs; puppies at least 2 lbs and 3 months old. Rabies vaccine required (not included in surgery price).",
+   "prices": [],
+   "booking": "Appointment only; call 865-500-5508 for current pricing and scheduling.",
+   "hours": "8am-6pm by appointment only; days vary",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs and other small pets",
+   "src": [
+    "https://kindnesscountstn.org/",
+    "https://kindnesscountstn.org/kindness-counts-spay-neuter-faqs/",
+    "https://kindnesscountstn.org/animal-vaccination-services/",
+    "https://kindnesscountstn.org/animal-spay-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
