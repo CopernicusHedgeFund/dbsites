@@ -6439,6 +6439,105 @@
    ],
    "checked": "December 2026",
    "open_24h_confirmed": false
+  },
+  {
+   "state": "TX",
+   "city": "Beaumont",
+   "street": "2050 Spindletop Ave.",
+   "zip": "77705",
+   "phone": "(409) 853-1588",
+   "website": "https://humanesocietyofsoutheasttexas.org/",
+   "service_area": "Southeast Texas",
+   "run_by": "nonprofit humane society",
+   "open_24h_confirmed": false,
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Rogers' Spay, Neuter & Wellness Clinic at the Humane Society of Southeast Texas",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "about": "The Humane Society of Southeast Texas runs a low-cost clinic on its Beaumont shelter grounds, set up to cut unwanted litters and make routine pet care affordable for families across the region. It offers spay and neuter surgery, vaccinations, microchipping and wellness visits, all by appointment only. Surgery is on Wednesdays and the fourth Monday of each month, and wellness visits fall on Mondays and Wednesdays. An income-based surgery price is available by phone.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccinations",
+    "microchipping",
+    "wellness exams",
+    "dental cleaning and minor surgeries"
+   ],
+   "eligibility": "Dogs up to 75 lbs; pets must be at least 3 months old and 3 lbs; feral cats must arrive in a trap; rabies vaccine required",
+   "prices": [
+    {
+     "item": "Spay or neuter, dog",
+     "price": "$160",
+     "as_shown": "$160 – Includes surgery, pain injection, post-op pain meds, & e-collar"
+    },
+    {
+     "item": "Spay or neuter, domestic cat",
+     "price": "$100",
+     "as_shown": "$100 – Includes surgery, pain injection, & e-collar"
+    },
+    {
+     "item": "Spay or neuter, feral cat in trap",
+     "price": "$100",
+     "as_shown": "$100 – Includes surgery, ear tip, & pain injection"
+    },
+    {
+     "item": "Income-based spay or neuter",
+     "price": "$85-$115",
+     "as_shown": "$85 – $115 Please call for full details"
+    },
+    {
+     "item": "Office visit",
+     "price": "$30",
+     "as_shown": "OFFICE VISIT: $30"
+    },
+    {
+     "item": "Dental cleaning",
+     "price": "$250",
+     "as_shown": "$250 – Includes pre-op labs, up to 4 simple extractions, & post-op antibiotics"
+    }
+   ],
+   "booking": "By appointment only; call (409) 853-1588 or use the self-schedule client portal. $65 non-refundable deposit for surgery, applied to the bill.",
+   "hours": "Wellness Mon and Wed 8:00 am-4:30 pm by appointment; surgery Wed and 4th Monday of the month",
+   "payment": "",
+   "src": [
+    "https://humanesocietyofsoutheasttexas.org/services/",
+    "https://humanesocietyofsoutheasttexas.org/about-our-clinic/",
+    "https://www.hsset.org"
+   ]
+  },
+  {
+   "state": "TX",
+   "city": "Beaumont",
+   "street": "2050 Spindletop Ave.",
+   "zip": "77705",
+   "phone": "(409) 833-0504",
+   "website": "https://humanesocietyofsoutheasttexas.org/",
+   "service_area": "Southeast Texas",
+   "run_by": "nonprofit humane society",
+   "open_24h_confirmed": false,
+   "species": "dogs and cats",
+   "checked": "December 2026",
+   "name": "Humane Society of Southeast Texas Share Food Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "about": "The Humane Society of Southeast Texas offers a Share Food Program that gives supplemental pet food to low-income households in the Beaumont area. Eligible families can get food once a month for up to five animals per home, roughly a week of food per animal, depending on stock. Applicants apply online and show proof of low income, and pets must be spayed or neutered unless too young or small.",
+   "services": [
+    "monthly pet food assistance, about one week of food per animal",
+    "application online with proof of low income"
+   ],
+   "eligibility": "Proof of low income; pets spayed or neutered unless too young or small; up to 5 animals per residence",
+   "prices": [],
+   "booking": "Apply online through the Share Food Program link on the pet pantry page.",
+   "hours": "Shelter open Tue-Sat 11:00 am-4:30 pm, Sun 12:00-4:00 pm",
+   "payment": "",
+   "src": [
+    "https://humanesocietyofsoutheasttexas.org/pet-pantry/"
+   ]
   }
  ],
  "cities2": {
