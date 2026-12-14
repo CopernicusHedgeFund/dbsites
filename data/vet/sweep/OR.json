@@ -1242,6 +1242,41 @@
     "https://www.spotspayneuter.org/apply/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Southern Oregon Veterinary Specialty Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Central Point",
+   "street": "4901 Biddle Rd",
+   "zip": "97502",
+   "phone": "(541) 282-7711",
+   "website": "https://www.sovsc.com/",
+   "service_area": "Rogue Valley, including Ashland, Medford and Central Point",
+   "run_by": "private specialty and emergency hospital",
+   "about": "Southern Oregon Veterinary Specialty Center is a specialty and emergency animal hospital in Central Point that says it has provided veterinary care since 2004. Its own site lists every day of the week as open 24 hours for emergency and critical care, with specialty care by appointment and urgent care on set daytime hours. Services include surgery, internal medicine, advanced diagnostics, ICU and hospitalization, and an on-site pharmacy. The site links to financial resources and CareCredit.",
+   "services": [
+    "24-hour emergency and critical care",
+    "urgent care",
+    "surgery",
+    "internal medicine",
+    "advanced diagnostics",
+    "ICU and hospitalization",
+    "pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (541) 282-7711 for emergencies; specialty appointments by request on the website.",
+   "hours": "Open 24 hours, 7 days a week for emergency care; urgent care Thu-Tue 8am-6pm, closed Wed",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit listed on the site; a financial resources page is provided.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sovsc.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1510,6 +1545,87 @@
      "The Pixie Project",
      "https://www.pixieproject.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Ashland": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Southern Oregon Veterinary Specialty Center",
+     "https://www.sovsc.com/",
+     "recorded"
+    ],
+    [
+     "Jackson County Animal Services",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/index.php",
+     "no prices or services published"
+    ],
+    [
+     "FOTAS Friends of the Animals",
+     "https://www.fotas.org/",
+     "already have"
+    ],
+    [
+     "FOTAS Low-Cost Vaccination and Microchip Clinic",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/low_cost_vacci",
+     "already have"
+    ],
+    [
+     "Southern Oregon Humane Society",
+     "https://www.sohumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "SNYP Spay Neuter Your Pet",
+     "https://www.snyp.org/",
+     "page would not load"
+    ],
+    [
+     "Street Dog Coalition",
+     "https://www.streetdogcoalition.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Central Point": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Southern Oregon Veterinary Specialty Center",
+     "https://www.sovsc.com/",
+     "recorded"
+    ],
+    [
+     "FOTAS Friends of the Animals",
+     "https://www.fotas.org/",
+     "already have"
+    ],
+    [
+     "Jackson County Animal Services",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/_spay_neuter.p",
+     "no prices or services published"
+    ],
+    [
+     "Southern Oregon Humane Society",
+     "https://www.sohumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "SNYP Spay Neuter Your Pet",
+     "https://snypclinic.org/",
+     "page would not load"
+    ],
+    [
+     "No Pet Left Behind",
+     "https://www.nopetleftbehind.org/",
+     "page would not load"
     ]
    ]
   }
