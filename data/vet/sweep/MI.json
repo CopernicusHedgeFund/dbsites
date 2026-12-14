@@ -2537,6 +2537,75 @@
     "https://www.allaboutanimalsrescue.org/veterinary-services/traveling-shot-clinics/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "City of Warren Animal Welfare Commission Low-Cost Vaccination Clinics",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Warren",
+   "street": "One City Square",
+   "zip": "48093",
+   "phone": "(586) 275-5181",
+   "website": "https://www.cityofwarren.org/boards-and-commissions/animal-welfare-commission",
+   "service_area": "City of Warren and nearby communities; the page does not state a residency rule",
+   "run_by": "city government advisory commission",
+   "about": "The Warren Animal Welfare Commission is a seven-member body appointed by the mayor of Warren, Michigan, set up in 1998 to advise the city on animal care and spay and neuter promotion. Its own page says it organizes and holds two low-cost vaccination clinics every year and provides low-cost vaccines to more than 2000 pets annually. The page does not list clinic dates, vaccine prices or eligibility, so owners should contact the commission by phone or email to learn the next date. Animal Control for lost pets is a separate line.",
+   "services": [
+    "two low-cost pet vaccination clinics per year",
+    "spay and neuter education brochures",
+    "community animal welfare programs"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the commission at (586) 275-5181 or WarrenAnimalWelfare@gmail.com for upcoming clinic dates; the commission meets monthly at the Warren Community Center, 5460 Arden Rd.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityofwarren.org/boards-and-commissions/animal-welfare-commission",
+    "https://www.cityofwarren.org/spay-neuter-your-pet"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "The KG Foundation Fixing the Future Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Mount Clemens",
+   "street": "",
+   "zip": "48046",
+   "phone": "",
+   "website": "https://thekgfoundation.org/programs/",
+   "service_area": "Detroit and the surrounding Metro Detroit area",
+   "run_by": "nonprofit dog and cat rescue",
+   "about": "The KG Foundation is a Michigan rescue whose Fixing the Future program offers low-cost or no-cost spay and neuter for families that struggle to afford basic veterinary care. It focuses on Detroit and neighboring Metro Detroit communities and helps with cost, transportation, education and basic pet supplies. The foundation books weekly appointments at partnered veterinary clinics, where pets can be spayed or neutered, microchipped, vaccinated or treated for health problems. The site says the program began in November 2022 and has helped about 175 owned dogs and roughly 300 cats, mostly through trap-neuter-return.",
+   "services": [
+    "low-cost or no-cost spay and neuter",
+    "microchipping through partner clinics",
+    "vaccination through partner clinics",
+    "community cat trap-neuter-return",
+    "low-cost dog training classes"
+   ],
+   "eligibility": "Aimed at families in financial need in Detroit and Metro Detroit; the site does not publish income limits.",
+   "prices": [],
+   "booking": "Weekly appointments at partner clinics; see the programs page for how to apply.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://thekgfoundation.org/programs/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3741,6 +3810,97 @@
     [
      "City of Southfield Animal Control",
      "https://www.cityofsouthfield.com/node/2057",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Southgate": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Downriver Central Animal Control",
+     "https://www.southgatemi.gov/departments/downriver_central_animal_control_dcac/index.php",
+     "no prices or services published"
+    ],
+    [
+     "Wyandotte Animal Adoption Center",
+     "https://www.wacshelter.com/",
+     "page would not load"
+    ],
+    [
+     "The PAWS Clinic",
+     "https://thepawsclinic.com/",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-wayne/",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "The KG Foundation Fixing the Future",
+     "https://thekgfoundation.org/",
+     "recorded"
+    ],
+    [
+     "Michigan Humane Caplan Family Pet Food Pantry",
+     "https://michiganhumane.org/pet-food-access/",
+     "already have"
+    ]
+   ]
+  },
+  "Warren": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "City of Warren Animal Welfare Commission Low-Cost Vaccination Clinics",
+     "https://www.cityofwarren.org/boards-and-commissions/animal-welfare-commission",
+     "recorded"
+    ],
+    [
+     "The KG Foundation Fixing the Future",
+     "https://thekgfoundation.org/",
+     "recorded"
+    ],
+    [
+     "All About Animals Rescue Warren spay/neuter clinic",
+     "https://allaboutanimalsrescue.org/veterinary-services/vet-sub-1/",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue Traveling Shot Clinics",
+     "https://allaboutanimalsrescue.org/veterinary-services/traveling-shot-clinics/",
+     "already have"
+    ],
+    [
+     "Macomb County Animal Control Pet Food Pantry",
+     "https://macombgov.org/departments/animal-control/programs/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "UrgentVet Warren",
+     "https://urgentvet.com/?p=8838",
+     "not low-cost"
+    ],
+    [
+     "Petco Vetco Warren",
+     "https://stores.petco.com/mi/warren/vet-hospital-warren-mi-2802.html",
+     "no prices or services published"
+    ],
+    [
+     "Warren Animal Control",
+     "https://www.cityofwarren.org/how_do_i/animal-control/",
      "no prices or services published"
     ]
    ]
