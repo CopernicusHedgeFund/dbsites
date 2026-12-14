@@ -10174,6 +10174,451 @@
     "https://www.fullbellybus.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "HOPE Animal Foundation Low-Cost Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Fresno",
+   "street": "5490 W. Spruce Ave.",
+   "zip": "93722",
+   "phone": "(559) 271-0209",
+   "website": "https://www.hopeaf.com/",
+   "service_area": "Fresno, Clovis and Madera residents for the feral cat TNR program; spay/neuter and vaccines open to anyone regardless of income",
+   "run_by": "nonprofit (501c3) veterinary clinic",
+   "about": "HOPE (Halt Overpopulation with Prevention and Education) Animal Foundation is a nonprofit low-cost veterinary clinic in Fresno, founded in 1999. It offers spay and neuter surgery by appointment, a walk-in vaccine clinic, wellness exams, flat-rate dental packages and a feral cat trap-neuter-return program. It states that prices are at least 50% below traditional animal hospitals and available regardless of income. Periodic grant-funded promotions lower spay/neuter prices further.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccine clinic with walk-ins",
+    "wellness exams by appointment",
+    "dental cleaning and extractions (flat rate)",
+    "microchips",
+    "feral cat TNR",
+    "flea and tick products",
+    "deworming"
+   ],
+   "eligibility": "Spay/neuter: dogs and cats older than 8 weeks and younger than 10 years, over 2 lbs (dogs under 80 lbs), healthy, no medication in the past 2 weeks, no history of seizures or belly surgery; flat-faced dog breeds (French Bulldogs, English Bulldogs, Pugs) and Sphynx cats cannot be done at this clinic; no services for breeders. Open to anyone regardless of income.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter up to 40 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter up to 60 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter up to 80 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-operative bloodwork",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPv",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat feline leukemia vaccine",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic or combo deworming",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental package, cleaning only",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental package, cleaning with up to 5 simple extractions",
+     "price": "$750",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental package, cleaning with complicated extractions (maximum)",
+     "price": "$1,000",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter promotion price when selected at online checkout",
+     "price": "$80",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter and wellness exams by appointment through the online booking system; vaccine clinic takes appointments and walk-ins. Dogs on a leash, cats in carriers.",
+   "hours": "Spay/neuter Mon-Fri 7:30am-4:30pm; wellness Mon-Thu 7:30am-4:30pm (closed 12-1pm); vaccine clinic Mon-Fri 10:00am-3:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hopeaf.com/",
+    "https://hopeaf.com/price-list/",
+    "https://hopeaf.com/spay-and-neuter-fresno/",
+    "https://hopeaf.com/vaccine-clinic/",
+    "https://hopeaf.com/dental-services/",
+    "https://hopeaf.com/current-promotions/",
+    "https://hopeaf.com/frequently-asked-questions/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Central California SPCA Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Fresno",
+   "street": "103 South Hughes Ave.",
+   "zip": "93706",
+   "phone": "(559) 233-7722",
+   "website": "https://www.ccspca.com/spay-neuter-surgery/",
+   "service_area": "Fresno area",
+   "run_by": "nonprofit SPCA (Central California SPCA)",
+   "about": "The Central California SPCA runs a low-cost spay/neuter clinic at its Fresno hospital, with published surgery prices and add-ons. It also offers soft tissue and some orthopedic surgery and wellness services such as vaccinations, microchips, flea and tick control and dentals. Surgery needs a non-refundable deposit that goes toward the bill, and pets are dropped off early in the morning and picked up in the afternoon.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay/neuter",
+    "microchips",
+    "vaccinations",
+    "soft tissue surgery and mass removals",
+    "flea/tick control and deworming"
+   ],
+   "eligibility": "Dogs and cats between 10 weeks and 5 years old, current on rabies (proof at check-in; vaccine can be added for a fee), healthy and not on medication, no history of seizures, c-sections or abdominal surgery. Dogs on leash, cats in secure carriers; aggressive pets cannot be accepted.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter up to 40 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 41-60 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 61-80 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter 81-100 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "preoperative lab work",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "toenail trim with surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cats)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit, cats",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit, dogs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online or email spayneuter@ccspca.com. Cats drop off 6:40-7:10am, dogs 7:00-7:30am; pickup 1:00-2:00pm with balance due; $25 late fee after 2:30pm; cancel at least three business days ahead to keep the deposit.",
+   "hours": "Surgery drop-off 6:40am-7:30am, pickup 1:00pm-2:00pm; doors close at 3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ccspca.com/spay-neuter-surgery/",
+    "https://www.ccspca.com/spay-neuter-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Halo Cafe Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fresno",
+   "street": "5277 E Airways Blvd",
+   "zip": "93727",
+   "phone": "(559) 425-6717",
+   "website": "https://halocafe.org/",
+   "service_area": "Fresno and surrounding towns",
+   "run_by": "all-volunteer pet retention program",
+   "about": "Halo Cafe is an all-volunteer pet food pantry serving low-income, unhoused and elderly pet owners in Fresno County since 2011. It holds a monthly distribution at the Fresno Animal Center (a separate organization that lends space) and connects clients with spay/neuter assistance and other resources. It buys pallets of dog and cat food each month and helps over 150 pets.",
+   "services": [
+    "free dog and cat food",
+    "spay/neuter assistance referrals"
+   ],
+   "eligibility": "Low-income residents of Fresno and surrounding towns facing temporary hardship. By the second visit clients need photo ID, spay/neuter certificates for all pets, and proof of financial need (low income letter or card such as EBT, Medi-Cal, SSI, disability, unemployment or a recent check stub); first-time visitors need an application on file.",
+   "prices": [],
+   "booking": "Call (559) 425-6717 (updated 24 hours a day) before each visit for the next pantry date; the application can be submitted ahead or at the pantry.",
+   "hours": "Monthly, 10am-11am at the Fresno Animal Center distribution site",
+   "open_24h_confirmed": false,
+   "payment": "Free.",
+   "species": "dogs and cats",
+   "src": [
+    "https://halocafe.org/",
+    "https://www.halocafe.org/pantry-info"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Fresno TNR",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Fresno",
+   "street": "",
+   "zip": "",
+   "phone": "559-248-1744",
+   "website": "https://www.fresnotnr.org/",
+   "service_area": "Fresno and surrounding communities",
+   "run_by": "nonprofit (501c3)",
+   "about": "Fresno TNR is a nonprofit that traps, neuters and returns community cats and offers low-cost spay/neuter for community and domestic cats. It states that it asks $30 to fix a cat including vaccinations, below its own cost of about $40. It also lists low-cost cat vaccines, deworming, flea treatment and microchips. It has fixed over 30,000 cats.",
+   "services": [
+    "cat spay and neuter",
+    "community cat TNR",
+    "FVRCP vaccine",
+    "deworming",
+    "flea treatment",
+    "microchips"
+   ],
+   "eligibility": "Cats only; community cats must be ear tipped. Owners who cannot afford the fee can ask for sponsorship.",
+   "prices": [
+    {
+     "item": "community cat spay/neuter with ear tip (includes rabies and FVRCP vaccines)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter without ear tip (includes rabies and FVRCP vaccines)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment, 1 month",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact through the website or phone; see the FAQ for current clinic scheduling.",
+   "hours": "Low-cost vaccines and services Mon-Thu 3:00pm-6:00pm (per FAQ)",
+   "open_24h_confirmed": false,
+   "payment": "Sponsorship may be available for owners who cannot pay.",
+   "species": "cats",
+   "src": [
+    "https://www.fresnotnr.org/",
+    "https://www.fresnotnr.org/faq",
+    "https://www.fresnotnr.org/spay-and-neuter-programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Family Veterinary Inc Low-Cost Wellness and Spay/Neuter Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "dental",
+    "mobile_clinic"
+   ],
+   "city": "Los Angeles",
+   "street": "",
+   "zip": "",
+   "phone": "(818) 439-4096",
+   "website": "https://familyveterinaryinc.com/",
+   "service_area": "Los Angeles and San Fernando Valley area, with recurring clinics at Centinela Feed stores in Culver City (third Wednesday of the month, 3:00-5:00pm) and Burbank",
+   "run_by": "mobile veterinary practice",
+   "about": "Family Veterinary Inc is a mobile veterinary practice that holds low-cost vaccine, non-anesthesia dental and spay/neuter clinics at partner locations around Los Angeles and the San Fernando Valley. Wellness clinics offer core vaccines for dogs and cats, flea, tick and heartworm preventives and a brief exam. Spay/neuter clinics are surgery only, with no full exam or bloodwork. It redeems Los Angeles Animal Services spay/neuter vouchers.",
+   "services": [
+    "core vaccines for cats and dogs",
+    "non-anesthesia dental cleaning",
+    "flea, tick and heartworm preventives",
+    "brief wellness exam",
+    "spay and neuter surgery clinics"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "spay/neuter clinic registration fee (applied to post-operative pain medication and E-collar)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, starting price up to 20 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter, starting price",
+     "price": "$135",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment through the event calendar; register with the host location for wellness clinics (no deposit); spay/neuter clinics need the non-refundable registration fee. Check in by 4:40pm for the Culver City wellness clinic.",
+   "hours": "Culver City clinic: third Wednesday of each month, 3:00pm-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://familyveterinaryinc.com/services/low-cost-spay-neuter-clinic-los-angeles-sherman-oaks-beverly-hills/",
+    "https://familyveterinaryinc.com/services/low-cost-pet-wellness-clinic-los-angeles-sherman-oaks-beverly-hills/",
+    "https://familyveterinaryinc.com/event-calendar/",
+    "https://www.centinelafeed.com/Mobile-Vet.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Fresno Humane Animal Services Microchips and ID Tags",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Fresno",
+   "street": "1510 West Dan Ronquillo Drive",
+   "zip": "93706",
+   "phone": "559-600-7387",
+   "website": "https://www.fresnohumane.org/microchipping",
+   "service_area": "Fresno",
+   "run_by": "Fresno Humane Animal Services",
+   "about": "Fresno Humane Animal Services, the animal shelter organization on West Dan Ronquillo Drive in Fresno, microchips pets for $10.00 including registration with 24PetWatch, and sells engraved metal ID tags for $5.00 during regular business hours. It says it is not currently running vaccine clinics, and instead points owners to its veterinary resource list, a HOPE Animal Foundation spay/neuter link, Fresno TNR for cats and the Halo Cafe pet food pantry for people who need help feeding pets.",
+   "services": [
+    "microchips with registration",
+    "engraved ID tags"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip (includes registration)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "engraved metal ID tag",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "During regular business hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fresnohumane.org/microchipping",
+    "https://www.fresnohumane.org/events-vaccine"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -14224,6 +14669,117 @@
      "Contra Costa Humane Society",
      "https://www.cchumanesociety.org/",
      "already have"
+    ]
+   ]
+  },
+  "Fresno": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 6,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "HOPE Animal Foundation",
+     "https://www.hopeaf.com/",
+     "recorded"
+    ],
+    [
+     "Central California SPCA",
+     "https://www.ccspca.com/spay-neuter-surgery/",
+     "recorded"
+    ],
+    [
+     "Halo Cafe Pet Food Pantry",
+     "https://halocafe.org/",
+     "recorded"
+    ],
+    [
+     "Fresno TNR",
+     "https://www.fresnotnr.org/",
+     "recorded"
+    ],
+    [
+     "Fresno Humane Animal Services",
+     "https://www.fresnohumane.org/",
+     "recorded"
+    ],
+    [
+     "Central Valley Spay/Neuter (CVFIX)",
+     "https://www.cvfix.org/",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Fresno",
+     "https://bluepearlvet.com/hospital/fresno-ca/",
+     "not low-cost"
+    ],
+    [
+     "Fresno County Rabies and Animal Control Program",
+     "https://fresnocountyca.gov/Departments/Public-Health/Environmental-Health/Rabies-and-Animal-Control-Program",
+     "no prices or services published"
+    ],
+    [
+     "Cat House on the Kings",
+     "https://www.cathouseonthekings.com/spayneuter",
+     "page would not load"
+    ],
+    [
+     "Valley Animal Center",
+     "https://valleyanimalcenter.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Culver City": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 2,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Family Veterinary Inc and Centinela Feed Mobile Vet",
+     "https://familyveterinaryinc.com/",
+     "recorded"
+    ],
+    [
+     "Centinela Feed Culver City",
+     "https://www.centinelafeed.com/Mobile-Vet.html",
+     "recorded"
+    ],
+    [
+     "Modern Animal Culver City",
+     "https://www.modernanimal.com/clinics/culver-city",
+     "not low-cost"
+    ],
+    [
+     "Western University Spay and Neuter Center",
+     "https://www.westernu.edu/pethealth/snc/",
+     "closed"
+    ],
+    [
+     "Los Angeles County Animal Care and Control",
+     "https://animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "CAMP LA (Community Animal Medicine Project)",
+     "https://www.snpla.org/",
+     "already have"
+    ],
+    [
+     "Holiday Humane Society",
+     "http://www.holidayhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Shelter Vet West Los Angeles",
+     "https://www.myvaluevet.com/",
+     "page would not load"
+    ],
+    [
+     "Los Angeles Animal Services",
+     "https://www.laanimalservices.com/",
+     "page would not load"
     ]
    ]
   }
