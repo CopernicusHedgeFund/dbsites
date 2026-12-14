@@ -89,37 +89,40 @@
    "state": "CT",
    "name": "Connecticut Humane Society Veterinary Clinics",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "vaccines",
     "microchip",
-    "euthanasia"
+    "vaccines"
    ],
    "city": "Newington",
    "street": "701 Russell Road",
    "zip": "06111",
    "phone": "860-594-4500",
-   "website": "https://cthumane.org/veterinary-care/clinic-basics/",
-   "service_area": "Connecticut; clinics in Newington (Fox Memorial Clinic) and Wilton",
+   "website": "https://cthumane.org/clinic/",
+   "service_area": "Open to the public statewide; Fox Memorial Clinic in Newington and CHS Veterinary Clinic in Wilton (863 Danbury Road, Wilton, CT 06897, 800-452-0114)",
    "run_by": "nonprofit humane society (Connecticut Humane Society)",
    "about": "The Connecticut Humane Society offers reduced-fee veterinary care to the public at its Fox Memorial Clinic in Newington and a second clinic at 863 Danbury Road in Wilton. Donor support lets it charge typically 20 to 30 percent less than many local clinics, according to its site. Services include wellness exams, vaccinations, parasite prevention, diagnostics, microchips, radiology, lab work, limited surgery and end-of-life care. All visits are by appointment only, availability is described as extremely limited, and spay/neuter is currently limited to existing clients. The clinics do not handle emergencies, boarding or grooming.",
    "services": [
-    "wellness exams",
+    "wellness examinations",
     "vaccinations",
     "parasite control",
-    "microchipping",
-    "X-rays and lab tests",
-    "limited surgery",
+    "microchips",
+    "radiology",
+    "laboratory testing",
+    "limited surgical services",
     "compassionate euthanasia"
    ],
-   "eligibility": "Spay/neuter surgeries currently available on a limited basis to existing clients only.",
+   "eligibility": "",
    "prices": [],
-   "booking": "Appointment only, no walk-ins; the clinic calls to confirm and unconfirmed appointments may be canceled with deposit forfeited. Newington 860-594-4500; Wilton 800-452-0114.",
-   "hours": "Newington Mon-Fri by appointment 9am-3:30pm (closed 1-2pm); Wilton Tue-Sat by appointment 9am-4pm (closed 12-1pm)",
+   "booking": "By appointment only; call 800-452-0114 (Wilton) or 860-594-4500 (Newington). Spay/neuter surgeries currently limited to existing clients.",
+   "hours": "Newington: Mon-Fri by appointment, first appointment 9:00am, closed 1-2pm, last appointment 3:30pm. Wilton: Tue-Sat by appointment, first appointment 9:00am, closed 12-1pm, last appointment 4pm. Closed New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas.",
    "open_24h_confirmed": false,
-   "payment": "",
-   "species": "",
+   "payment": "Site says CareCredit and Scratchpay are not accepted at the Newington and Wilton clinics.",
+   "species": "dogs and cats",
    "src": [
-    "https://cthumane.org/veterinary-care/clinic-basics/"
+    "https://cthumane.org/veterinary-care/clinic-basics/",
+    "https://cthumane.org/clinic/",
+    "https://cthumane.org/financial-aid-resources/"
    ],
    "checked": "December 2026"
   },
@@ -1215,6 +1218,92 @@
      "The Greater New Haven Cat Project",
      "https://gnhcp.squarespace.com",
      "no prices or services published"
+    ]
+   ]
+  },
+  "New Haven": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "The Greater New Haven Cat Project",
+     "https://gnhcp.squarespace.com/low-cost-spayneuter",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/clinic/",
+     "updated"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/pet-food-pantry-program/",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Pop-Up Pet Wellness Clinics",
+     "https://cthumane.org/veterinary-care/popup-pet-wellness-clinics/",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+     "already have"
+    ],
+    [
+     "Central Hospital for Veterinary Medicine Emergency (North Haven)",
+     "https://centralpetvet.com/about-central",
+     "already have"
+    ],
+    [
+     "New Haven Animal Shelter (city)",
+     "https://www.newhavenct.gov/government/departments-divisions/animal-shelter-division",
+     "page would not load"
+    ],
+    [
+     "East Haven Animal Shelter",
+     "https://www.easthaven-ct.gov/node/85631",
+     "already have"
+    ]
+   ]
+  },
+  "Madison": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/clinic/",
+     "already have"
+    ],
+    [
+     "VCA Shoreline Veterinary Referral and Emergency Center",
+     "https://vcahospitals.com/shoreline/hospital",
+     "already have"
+    ],
+    [
+     "Greater New Haven Cat Project",
+     "https://gnhcp.squarespace.com/our-mission",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+     "already have"
+    ],
+    [
+     "Dan Cosgrove Animal Shelter (Branford)",
+     "https://branford-ct.gov/node/1271",
+     "page would not load"
+    ],
+    [
+     "Madison town animal control",
+     "https://www.madisonct.gov",
+     "page would not load"
     ]
    ]
   }
