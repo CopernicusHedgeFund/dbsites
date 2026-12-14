@@ -242,6 +242,81 @@
     "https://sanjuananimalleague.org/spay-and-neuter/low-income-spay-neuter-application/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Animal Services Center of the Mesilla Valley",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "spay_neuter"
+   ],
+   "city": "Las Cruces",
+   "street": "3543 Bataan Memorial W",
+   "zip": "88012",
+   "phone": "575-382-0018",
+   "website": "https://www.ascmv.org/",
+   "service_area": "Las Cruces and Doña Ana County; drive-thru vaccine clinics open to pets from any county",
+   "run_by": "municipal animal shelter operated by the Animal Services Center of the Mesilla Valley",
+   "about": "The Las Cruces area animal shelter also offers community pet services. It holds drive-thru vaccine clinics with free distemper/parvo and feline distemper shots (provided by Petco Love) plus $10 rabies and Bordetella shots, gives free microchips, offers owner-requested euthanasia for $25, and partners with the Spay Neuter Action Program (SNAP) New Mexico for income-based public spay and neuter surgeries with limited spots.",
+   "services": [
+    "drive-thru vaccine clinics",
+    "free microchips",
+    "owner-requested euthanasia",
+    "income-based spay and neuter through SNAP partnership"
+   ],
+   "eligibility": "Public spay/neuter is income-based and spots are limited; drive-thru vaccine clinics are open to pets from any county. Microchips require proof of rabies vaccination.",
+   "prices": [
+    {
+     "item": "rabies vaccine at drive-thru clinic",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine at drive-thru clinic",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo (dog) and feline distemper at drive-thru clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "disposal fee",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "remains holding, per day (up to 3 days)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinics are first-come first-served with no appointment. Spay/neuter: email the shelter's spay/neuter coordinator to schedule. Euthanasia: call 575-382-0018.",
+   "hours": "Return to owner Mon-Fri 8am-11am and 12pm-6pm, Sat-Sun 8am-11am and 12pm-5pm; closed daily 11am-12pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash and card accepted at vaccine clinics.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ascmv.org/drive-thru-vaccine-clinic/",
+    "https://www.ascmv.org/pet-sterilization/",
+    "https://www.ascmv.org/microchipping/",
+    "https://www.ascmv.org/end-of-life-services/",
+    "https://www.ascmv.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
