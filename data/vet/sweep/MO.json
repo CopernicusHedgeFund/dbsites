@@ -1276,6 +1276,38 @@
     "https://stores.petco.com/mo/creve-coeur/vaccinations-crevecoeur-mo-1685.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "New Nodaway Humane Society Free Spay and Neuter Vouchers",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Maryville",
+   "phone": "660-562-3333",
+   "website": "https://www.newnodawayhumanesociety.org/events",
+   "service_area": "Nodaway County, Missouri (Maryville and surrounding towns)",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "New Nodaway Humane Society is a no-kill shelter in Maryville, Missouri, formed in 1985 and serving northwest Missouri. Its events page says that when funding is available it offers a limited number of free spay and neuter vouchers, usually several times a year. In July 2021 it paired a larger voucher giveaway with a low-cost vaccine clinic at Franklin Park, and says it hopes to offer this service again. The shelter also acts as the local animal control unit for Maryville and several nearby towns. No current voucher dates or prices are published.",
+   "services": [
+    "limited free spay and neuter vouchers when funded",
+    "occasional low-cost vaccine clinics",
+    "animal control for Maryville and nearby towns"
+   ],
+   "eligibility": "Not stated for current vouchers. A 2021 voucher event on the chamber of commerce page required proof of Nodaway County residency, one voucher per household, and a city tag for dogs living in Maryville.",
+   "prices": [],
+   "booking": "Call 660-562-3333 or watch the shelter's events page for the next voucher event; availability depends on funding.",
+   "hours": "Shelter adoption hours: Tue 1-5pm; Wed 1-7pm; Fri 1-5pm; Sat 1-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.newnodawayhumanesociety.org/events",
+    "https://www.newnodawayhumanesociety.org/",
+    "https://www.newnodawayhumanesociety.org/services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1553,6 +1585,82 @@
     [
      "Independence Animal Services",
      "https://independencemo.gov/government/city-departments/animal-services/spayneuter-options",
+     "already have"
+    ]
+   ]
+  },
+  "Maryville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "New Nodaway Humane Society Free Spay and Neuter Vouchers",
+     "https://www.newnodawayhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Nodaway Veterinary Clinic",
+     "https://www.petinsurancereview.com/find-a-vet/mo/maryville",
+     "page would not load"
+    ],
+    [
+     "Northwest Missouri State University community vaccine clinic",
+     "https://nwmissouri.edu/media/news/2021/01/22vaccineclinic.htm",
+     "page would not load"
+    ],
+    [
+     "Greater Maryville Chamber of Commerce free spay and neuter event listing",
+     "https://www.maryvillechamber.com/events/details/free-spay-neuter-5011999",
+     "closed"
+    ],
+    [
+     "Spay Neuter Project of Missouri",
+     "https://www.spayneuterprojectmo.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Southwest Missouri Cooper Clinic",
+     "https://www.swh.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Belton": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "CareVet of Belton",
+     "https://www.carevet.com/belton/",
+     "not low-cost"
+    ],
+    [
+     "HELP Humane",
+     "https://helphumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "already have"
+    ],
+    [
+     "Fix'em KC",
+     "https://www.fixemkc.org/",
+     "already have"
+    ],
+    [
+     "Independence Animal Services",
+     "https://independencemo.gov/",
      "already have"
     ]
    ]
