@@ -948,115 +948,33 @@
     "vaccines"
    ],
    "city": "Cocoa",
-   "street": "1020 Cox Rd",
-   "zip": "32926",
+   "street": "1020 Cox Road",
+   "zip": "32936",
    "phone": "(321) 636-3343 x206",
    "website": "https://brevardhumanesociety.org/",
    "service_area": "Brevard County; open to all area residents",
    "run_by": "nonprofit humane society",
    "about": "Brevard Humane Society has run a low-cost spay/neuter and wellness clinic since 2009, in a building behind its Cocoa adoption center. Licensed veterinary staff provide surgery, exams, vaccines, microchips, preventive medicine and nail trims, and the clinic says it is open to all area residents. Surgery runs Tuesday to Thursday, while Friday and Saturday are for wellness visits only. A grant program may help qualifying Brevard County residents with spay or neuter costs, using a 2026 application sent by email.",
    "services": [
-    "cat and dog spay and neuter",
-    "canine and feline vaccines",
-    "microchipping",
-    "wellness exams",
-    "heartworm and FeLV/FIV testing",
-    "deworming and fecal exams",
-    "nail trims and ear cleaning",
-    "pet pharmacy",
-    "euthanasia and cremation through Heavenly Paws Chapel"
+    "spay and neuter",
+    "wellness checks",
+    "vaccinations",
+    "microchips",
+    "preventative medications",
+    "nail trims",
+    "heartworm treatment"
    ],
-   "eligibility": "Open to all area residents. Spay/neuter grant assistance is for qualifying Brevard County residents who submit the 2026 application.",
-   "prices": [
-    {
-     "item": "cat spay",
-     "price": "$53.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$38.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay under 25 lbs",
-     "price": "$78.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter under 25 lbs",
-     "price": "$68.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 25.1-40 lbs",
-     "price": "$88.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 25.1-40 lbs",
-     "price": "$78.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay 85.1-100 lbs",
-     "price": "$135.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter 85.1-100 lbs",
-     "price": "$125.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine (1 year)",
-     "price": "$21.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine (3 year)",
-     "price": "$26.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "DA2PP or FVRCP (1 year)",
-     "price": "$21.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "heartworm test",
-     "price": "$26.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "FeLV/FIV test",
-     "price": "$32.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip",
-     "price": "$32.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "basic exam",
-     "price": "$40.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "nail trim",
-     "price": "$20.00",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Call (321) 636-3343 x206 to schedule; last appointment is one hour before closing. Grant application is emailed to the clinic office.",
-   "hours": "Tue 8am-5pm, Wed 8am-6pm, Thu 8am-5pm (wellness and spay/neuter); Fri 9am-5pm and Sat 9am-4pm (wellness visits only); closed Sun and Mon",
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (321) 636-3343 x206 to schedule an appointment.",
+   "hours": "Sun-Mon closed; Tue 8am-5pm (wellness and spay/neuter); Wed 8am-6pm (wellness and spay/neuter); Thu 8am-5pm (wellness and spay/neuter); Fri 9am-5pm (wellness visits only); Sat 9am-4pm (wellness visits only). Last appointment 1 hour before closing. Closed Memorial Day, Fourth of July, Thanksgiving, Christmas Day and New Year's.",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs and cats",
+   "species": "",
    "src": [
     "https://brevardhumanesociety.org/health-wellness",
-    "https://brevardhumanesociety.org/heavenly-paws-chapel/"
+    "https://brevardhumanesociety.org/heavenly-paws-chapel/",
+    "https://brevardhumanesociety.org/partnerships"
    ],
    "checked": "December 2026"
   },
@@ -7340,6 +7258,38 @@
    "src": [
     "https://www.spcabrevard.com/community-resources",
     "https://www.spcabrevard.com/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Brevard Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Cocoa",
+   "street": "",
+   "zip": "",
+   "phone": "(321) 636-3343",
+   "website": "https://brevardhumanesociety.org/",
+   "service_area": "Brevard County",
+   "run_by": "nonprofit humane society",
+   "about": "The Brevard Humane Society says on its own site that it offers a pet food pantry to pet owners in need, along with medical referrals and pet-friendly housing referrals. The society is a 501(c)(3) animal welfare organization that has served Brevard County since 1952. Pantry hours, location and qualification rules are not published on the pages checked, so call the society to ask.",
+   "services": [
+    "pet food pantry",
+    "medical referrals",
+    "pet-friendly housing referrals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the society to ask how to get pet food.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://brevardhumanesociety.org/partnerships",
+    "https://brevardhumanesociety.org/?p=12308"
    ],
    "checked": "December 2026"
   }
