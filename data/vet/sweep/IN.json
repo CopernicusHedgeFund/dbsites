@@ -2505,6 +2505,63 @@
     "https://fidoindy.org/who-we-serve/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Terre Haute Humane Society Spay/Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Terre Haute",
+   "street": "1811 S Fruitridge Ave",
+   "zip": "47803",
+   "phone": "812-232-0293",
+   "website": "https://www.thhs.org/info/display?PageID=12435",
+   "service_area": "Terre Haute and Vigo County",
+   "run_by": "nonprofit humane society",
+   "about": "The Terre Haute Humane Society, a non-profit shelter on South Fruitridge Avenue, offers low-cost spay and neuter surgery to the public and a wellness appointment option, scheduled through an online booking link or by phone. The published prices cover surgery plus all vaccinations, and microchips are available. Surgery is limited to pets under 6 years old and under 75 pounds, and flat-faced bulldogs are excluded; extra charges can apply. The society says that since the earlier SPOT clinic closed in early 2021, it has been one of the few local low-cost options, and it was building a dedicated low-cost clinic beside its shelter.",
+   "services": [
+    "low-cost dog and cat spay and neuter",
+    "all vaccinations included with surgery pricing",
+    "microchipping",
+    "wellness appointments"
+   ],
+   "eligibility": "Animals must be under 6 years old and under 75 pounds; flat-faced bulldogs are not accepted; extra charges may apply.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the scheduling link on the spaying and neutering page, or call 812-232-0293.",
+   "hours": "Shelter open Tue-Sun 1pm-4pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thhs.org/info/display?PageID=12435",
+    "https://www.thhs.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2971,6 +3028,72 @@
      "All Pet Low Cost Surgery Center",
      "https://allpetlowcost.com/",
      "already have"
+    ]
+   ]
+  },
+  "Jeffersonville": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Jeffersonville Animal Shelter Spay/Neuter Voucher",
+     "https://cityofjeff.net/animals/",
+     "already have"
+    ],
+    [
+     "PetVet365 Jefferson Ridge",
+     "https://www.petvet365.com/indiana",
+     "not low-cost"
+    ],
+    [
+     "Clark County Animal Welfare",
+     "https://www.clarkcounty.in.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Association of Clark County",
+     "https://www.clarkcountyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Agape Animal Advocates",
+     "https://www.agapeanimaladvocates.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Terre Haute": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Terre Haute Humane Society Spay/Neuter and Wellness Clinic",
+     "https://www.thhs.org/",
+     "recorded"
+    ],
+    [
+     "Terre Haute Humane Society Public Microchipping",
+     "https://www.thhs.org/",
+     "already have"
+    ],
+    [
+     "SPOT Low Cost Clinic",
+     "https://spotlowcostclinic.org/",
+     "closed"
+    ],
+    [
+     "Animal Emergency Clinic of Terre Haute",
+     "https://www.animalemergencyclinicth.com/",
+     "page would not load"
+    ],
+    [
+     "Terre Haute Police Environmental Protection Division",
+     "https://www.terrehaute.in.gov/departments/pd/department-divisions/support-services/environmental-protection-division",
+     "page would not load"
     ]
    ]
   }
