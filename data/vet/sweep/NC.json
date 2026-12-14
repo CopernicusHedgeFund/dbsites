@@ -1284,16 +1284,18 @@
     "vaccines"
    ],
    "city": "Salisbury",
+   "street": "160 Adoption Way",
+   "zip": "28146",
    "phone": "(704) 216-7768",
-   "website": "https://www.rowancountync.gov/2025/Rabies-Vaccination-Program",
-   "service_area": "Rowan County residents (Salisbury, China Grove, Kannapolis area, Spencer and the rest of the county)",
-   "run_by": "county government animal services",
+   "website": "https://www.rowancountync.gov/172/Animal-Shelter",
+   "service_area": "Rowan County residents",
+   "run_by": "county animal services (Rowan County Animal Shelter)",
    "about": "Rowan County Animal Services runs an ongoing low-cost rabies vaccination service for the public. Residents book by phone, bring a pet that is at least four months old, and pay a flat fee per shot. The county gives the one-year vaccine only, so owners who want a three-year rabies vaccine are told to see a full-service veterinarian once the current shot expires. Dogs must be on a secure leash and each cat must come in its own carrier. The county can refuse service if an animal's behavior or condition is a risk to staff or to the animal.",
    "services": [
     "one-year rabies vaccine for dogs, cats and ferrets",
-    "appointment-based public vaccination service"
+    "appointment-based vaccination at the county animal shelter in Salisbury"
    ],
-   "eligibility": "Rowan County residents. Dogs, cats and ferrets four months of age or older. Owners must show a valid ID such as a driver's license.",
+   "eligibility": "Offered to Rowan County residents. Owners must show a valid ID such as a driver's license. Dogs, cats and ferrets over four months old. The county may refuse service if an animal's behavior or condition is a risk to staff or the animal.",
    "prices": [
     {
      "item": "1-year rabies vaccine",
@@ -1308,7 +1310,8 @@
    "species": "dogs, cats and ferrets",
    "src": [
     "https://www.rowancountync.gov/2025/Rabies-Vaccination-Program",
-    "https://www.rowancountync.gov/2062/Cat-Resources"
+    "https://www.rowancountync.gov/2062/Cat-Resources",
+    "https://www.rowancountync.gov/172/Animal-Shelter"
    ],
    "checked": "December 2026"
   },
@@ -6262,6 +6265,57 @@
      "Operation Catnip",
      "https://operationcatnip.org/",
      "already have"
+    ]
+   ]
+  },
+  "Marion": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "McDowell County Animal Services",
+     "https://mcdowellnc.gov/departments/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "North Carolina Spay/Neuter Program (NCDA&CS Animal Welfare Section)",
+     "https://www.ncagr.gov/divisions/veterinary/aws/Fix/PetOwners",
+     "already have"
+    ],
+    [
+     "Mercy Fund Animal Rescue",
+     "",
+     "already have"
+    ]
+   ]
+  },
+  "Salisbury": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Rowan County Animal Services Low-Cost Rabies Vaccination Program",
+     "https://www.rowancountync.gov/172/Animal-Shelter",
+     "recorded"
+    ],
+    [
+     "Rowan County Animal Services Spay & Neuter referral page",
+     "https://www.rowancountync.gov/1945/Spay-Neuter",
+     "no prices or services published"
+    ],
+    [
+     "Rowan Neuter Scooter",
+     "",
+     "page would not load"
+    ],
+    [
+     "Community Pets Mobile Veterinary Services",
+     "",
+     "page would not load"
     ]
    ]
   }
