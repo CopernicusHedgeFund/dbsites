@@ -6032,6 +6032,164 @@
     "https://bluepearlvet.com/locations/tampa"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Tampa Bay Tampa Animal Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "euthanasia"
+   ],
+   "city": "Tampa",
+   "street": "3809 N Armenia Ave",
+   "zip": "33607",
+   "phone": "813-870-3304",
+   "website": "https://hstb.org/veterinary-services/",
+   "service_area": "Tampa Bay area, including Lutz and the rest of Hillsborough County; open to the public",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Tampa Bay runs a full-service, AAHA-accredited animal hospital at its Tampa campus that it describes as donor-subsidized and affordable. It is open to the public with no income limits or other requirements and sees dogs and cats by appointment, with a $25 non-refundable deposit. The hospital does wellness exams and vaccines, spay and neuter surgery, and has a private room for humane euthanasia. Package prices for kittens and adults and spay/neuter fees are posted on the site, and a flat vaccine special is offered on weekdays.",
+   "services": [
+    "wellness exams and vaccine packages",
+    "spay and neuter for dogs and cats",
+    "vaccine special for rabies and distemper",
+    "humane euthanasia in a private room",
+    "full-service veterinary care and dental",
+    "pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay package (includes pain meds, rabies, biohazard fee)",
+     "price": "$117",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter package (includes pain meds, rabies, biohazard fee)",
+     "price": "$107",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 50 lbs (package)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 50 lbs (package)",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 50 lbs (package)",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 50 lbs (package)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine special, rabies and distemper (Mon-Thu)",
+     "price": "$55 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Basic Kitten package",
+     "price": "$88",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Kitten Plus package",
+     "price": "$124",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Basic Adult cat package",
+     "price": "$109",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only; call 813-870-3304. Spay/neuter drop-off 5:30-6:30 AM. A $25 non-refundable deposit is required.",
+   "hours": "Mon-Sat 7:00 AM-3:00 PM; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (rabbit spay/neuter prices also listed)",
+   "src": [
+    "https://hstb.org/veterinary-services/",
+    "https://hstb.org/spay-and-neuter-services/",
+    "https://hstb.org/service/pet-assistance/",
+    "https://hstb.org/service/humane-euthanasia/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Tampa Bay Pet Food Assistance and AniMeals",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Tampa",
+   "street": "3607 N Armenia Ave",
+   "zip": "33607",
+   "phone": "(813) 876-7138",
+   "website": "https://hstb.org/service/pet-assistance/",
+   "service_area": "Tampa Bay area, including Hillsborough County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Tampa Bay gives out free dog and cat food at its Tampa campus every Tuesday and Saturday on a first-come, first-served basis, limited to one bag of dog food and one bag of cat food per person per week because supplies are limited. A separate AniMeals program delivers pet food monthly to homebound and elderly people who cannot travel to the shelter; recipients must apply and qualify.",
+   "services": [
+    "free dog and cat food every Tuesday and Saturday",
+    "monthly AniMeals pet food delivery for homebound and elderly owners",
+    "referrals to affordable vet care and vaccine special"
+   ],
+   "eligibility": "Walk-in food pickup has no stated requirements. AniMeals recipients must apply and qualify; the program is for homebound and elderly people.",
+   "prices": [],
+   "booking": "Walk in Tuesday or Saturday 9 AM-1 PM; apply online for AniMeals.",
+   "hours": "Food distribution Tue and Sat 9 AM-1 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hstb.org/service/pet-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Tampa Bay TNVR and Feral Cat Services",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Tampa",
+   "street": "3809 N Armenia Ave",
+   "zip": "33607",
+   "phone": "813-625-0910",
+   "website": "https://hstb.org/tnvr-feral-cat-service/",
+   "service_area": "Tampa Bay area, including Hillsborough County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Tampa Bay offers a trap-neuter-vaccinate-return program for stray and free-roaming community cats at its Tampa hospital, by appointment. Cats are humanely trapped, sterilized, vaccinated and returned to where they live. Appointments are booked by phone or by email to the TNVR team, and cats are dropped off and picked up during set morning and afternoon windows.",
+   "services": [
+    "community cat spay/neuter",
+    "vaccination of community cats",
+    "return of cats to their outdoor homes"
+   ],
+   "eligibility": "Stray, feral and free-roaming community cats.",
+   "prices": [],
+   "booking": "Call 813-625-0910 or email tnvr@hstb.org to book. Drop-off 5:30-6:30 AM; pick-up 2:00-3:45 PM.",
+   "hours": "Drop-off 5:30-6:30 AM; pick-up 2:00-3:45 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://hstb.org/tnvr-feral-cat-service/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
