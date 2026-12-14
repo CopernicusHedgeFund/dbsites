@@ -462,6 +462,63 @@
     "https://vetmed.iastate.edu/vmc/clients/discount-for-isu-employees-students-and-working-dogs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Humane Society of Scott County",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Davenport",
+   "street": "2802 W Central Park Ave",
+   "zip": "52804",
+   "phone": "563.388.6655",
+   "website": "https://hssc.us/",
+   "service_area": "Scott County, Iowa (Davenport, Bettendorf and surrounding towns); events open to dogs and cats, with a higher price for residents outside the county",
+   "run_by": "nonprofit humane society",
+   "about": "Nonprofit animal shelter in Scott County, Iowa that also runs the animal protection (animal control) service for Davenport, Bettendorf and many neighboring towns. It holds periodic microchip and vaccine clinics, some at the shelter and some at partner sites in Bettendorf, with free microchips and vaccines for Scott County residents at its shelter clinics. It also runs a community cat trap-neuter-return program.",
+   "services": [
+    "microchips at scheduled clinics",
+    "rabies vaccines at scheduled clinics",
+    "distemper/parvo combo vaccines at scheduled clinics",
+    "community cat trap-neuter-return information"
+   ],
+   "eligibility": "The October 20, 2026 shelter clinic offered free microchips, distemper/parvo combo and rabies vaccines to Scott County residents for dogs and cats; residents outside Scott County paid $10 each. A separate Bettendorf clinic was for dogs only.",
+   "prices": [
+    {
+     "item": "microchip, Scott County residents (Oct 20, 2026 clinic)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, residents outside Scott County",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo combo vaccine, residents outside Scott County",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, residents outside Scott County",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinics are scheduled events listed on the Microchip/Vaccine Clinics page; dogs must be leashed (no retractable leashes) and cats must be in carriers.",
+   "hours": "Adoption hours posted on site; Contact page showed 12:00 pm-5:30 pm on the day read",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hssc.us/",
+    "https://hssc.us/microchip%2Fvaccine-clinics",
+    "https://hssc.us/contact",
+    "https://hssc.us/animal-protection-service"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
