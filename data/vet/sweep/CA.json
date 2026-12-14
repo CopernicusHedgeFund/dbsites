@@ -937,6 +937,26 @@
      "item": "fecal test, follow-up",
      "price": "$44",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP vaccine",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test for cats",
+     "price": "$55",
+     "as_shown": "December 2026"
     }
    ],
    "hours": "",
@@ -944,16 +964,16 @@
    "payment": "$10 discount for veterans and active U.S. military with valid ID.",
    "eligibility": "Mobile clinics are open to pet owners from any city. Safe Haven program: homelessness in Orange County or U.S. veteran residing in Orange County, working with a case worker or health professional, extreme financial hardship, pet spayed or neutered (if over 6 months).",
    "checked": "December 2026",
-   "service_area": "Orange County and nearby; open to pet owners from any city",
+   "service_area": "Orange County and nearby; open to pet owners from any city. Monthly clinics in Irvine, Tustin, Placentia, Rancho Santa Margarita, Anaheim, Fullerton and Corona, plus a walk-in clinic in La Puente",
    "booking": "Check the HEART calendar for clinic dates and reserve a spot; Safe Haven applications by email or fax.",
    "city": "Irvine",
    "name": "HEART (Healthcare & Emergency Animal Rescue Team)",
    "kinds": [
-    "vaccines",
+    "free_vet",
+    "low_cost_vet",
     "microchip",
     "mobile_clinic",
-    "low_cost_vet",
-    "free_vet"
+    "vaccines"
    ],
    "website": "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
    "run_by": "501(c)(3) nonprofit",
@@ -962,13 +982,15 @@
     "low-cost vaccines at mobile clinics",
     "microchips with prepaid lifetime AVID registration",
     "fecal tests and parasite control",
-    "free boarding and health care through the Safe Haven for Pets and Packs program"
+    "free boarding and health care through the Safe Haven for Pets and Packs program",
+    "low-cost blood work and lab tests by special appointment"
    ],
    "species": "dogs and cats",
    "src": [
     "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
     "https://heart4pets.org/safe-haven-program/",
-    "https://heart4pets.org/microchip-information-prices/"
+    "https://heart4pets.org/microchip-information-prices/",
+    "https://heart4pets.org/low-cost-lab-work-services/"
    ]
   },
   {
@@ -6089,13 +6111,13 @@
   {
    "name": "OC Animal Care Free Microchip Clinic and Family Fur-st Pet Food Pantry",
    "kinds": [
+    "free_vet",
     "microchip",
-    "pet_food",
-    "free_vet"
+    "pet_food"
    ],
    "city": "",
    "website": "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
-   "service_area": "OC Animal Care contract cities, including Fountain Valley, Huntington Beach and Anaheim, plus unincorporated Orange County",
+   "service_area": "OC Animal Care contract cities (Anaheim, Brea, Cypress, Fountain Valley, Fullerton, Huntington Beach, Lake Forest, Los Alamitos, Orange, Placentia, San Juan Capistrano, Santa Ana, Tustin, Villa Park, Yorba Linda) plus unincorporated Orange County",
    "run_by": "county animal care agency",
    "about": "OC Animal Care runs a monthly Family Fur-st drive-thru pet food pantry for families in need on the second Saturday of each month from 8 a.m. to 10 a.m. It also holds an annual free microchip clinic, sponsored by Noble Friends Foundation, for the first 100 dogs and cats, limited to 2 pets per household. Residents of its contract cities or the unincorporated county need proof of residency. The agency's site also lists monthly low-cost vaccine clinics with H.E.A.R.T. and Vet Care Pet Clinic.",
    "services": [
@@ -8196,6 +8218,203 @@
    "species": "dogs and cats",
    "src": [
     "https://mercypethospital.com/lp-spayneuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Vet Care Pet Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Garden Grove",
+   "street": "12453 Valley View Street",
+   "zip": "92845",
+   "phone": "714-895-8600",
+   "website": "https://vetcarepetclinic.com/",
+   "service_area": "Orange County and Southern California; mobile clinics visit communities, including select Sundays at OC Animal Care in Tustin",
+   "run_by": "independent family-owned veterinary hospital with outreach mobile clinics",
+   "about": "Vet Care Pet Clinic is a family-owned veterinary hospital in west Garden Grove that markets affordable spay and neuter surgery and a full line of dog and cat vaccines. It also runs outreach mobile vaccination clinics across Southern California, and OC Animal Care lists its Sunday vaccine and microchip clinics at the county shelter. The hospital publishes fixed prices for neutering and spaying, with a deposit to hold the surgery date, and sells vaccine packs for puppies, kittens, dogs and cats.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "dog and cat vaccines and vaccine packs",
+    "microchipping with HomeAgain chips",
+    "mobile vaccination clinics",
+    "wellness exams",
+    "flea, tick and heartworm prevention"
+   ],
+   "eligibility": "Spay and neuter: pets must be at least 5 months old and fully vaccinated; dogs and cats over 4 years old need an exam and blood work first; IV catheter required for flat-faced breeds and dogs under 10 lbs.",
+   "prices": [
+    {
+     "item": "male dog neuter, up to 30 lbs (dogs 4 years and under)",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, up to 30 lbs (dogs 4 years and under)",
+     "price": "$485",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter over 30 lbs",
+     "price": "$5.00 per lb",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (4 years and under)",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay (4 years and under)",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office exam, dog or cat",
+     "price": "$68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat leukemia vaccine",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV/FIV test",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 714-895-8600 to schedule surgery; a $100 deposit is required to reserve the appointment. Hospital appointments by request form; mobile clinic locations listed on the site's mobile clinic schedule.",
+   "hours": "Mon-Wed 8am-6pm, Thu closed, Fri 8am-6pm, Sat 9am-4pm, Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vetcarepetclinic.com/",
+    "https://vetcarepetclinic.com/garden-grove-ca-spay-and-neuter/",
+    "https://vetcarepetclinic.com/garden-grove-ca-veterinary-services/",
+    "https://vetcarepetclinic.com/garden-grove-ca-feline-services/",
+    "https://animalcare.oc.gov/education-resources/spayneuter-vaccination-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "HEART Low-Cost Mobile Vaccine and Microchip Clinic in Fullerton",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Fullerton",
+   "street": "1207 N. Lemon Street",
+   "zip": "",
+   "phone": "",
+   "website": "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
+   "service_area": "Fullerton and Orange County; pet owners from any city or county may attend",
+   "run_by": "501(c)(3) nonprofit (Healthcare & Emergency Animal Rescue Team, HEART)",
+   "about": "HEART, a nonprofit, parks its mobile unit in Fullerton every month for an affordable dog and cat vaccine and microchip clinic. The usual spot is the American Red Cross building at Hillcrest Park, and some months the clinic moves to the Hunt Branch of the Fullerton Public Library. Visitors get a short exam on request, vaccines, microchips, parasite medicine and fecal tests at posted prices. Reservations are needed and owners can come from any city or county.",
+   "services": [
+    "dog and cat vaccines",
+    "microchipping with lifetime registration",
+    "fecal tests",
+    "flea, tick and heartworm control",
+    "de-worming medication",
+    "nail trims and anal gland expression when time allows"
+   ],
+   "eligibility": "Open to pet owners from any city or county. HEART cannot vaccinate pets that ever reacted to a vaccine, showed illness in the prior two weeks, are nursing, or might be pregnant.",
+   "prices": [
+    {
+     "item": "dog rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP vaccine",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHLPP vaccine",
+     "price": "$41",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog oral bordetella vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine, 1 year (non-adjuvanted)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine, 3 year",
+     "price": "$72",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip including registration",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test, initial",
+     "price": "$64",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "de-worming, two-dose treatment",
+     "price": "$30 to $70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve a time for each pet on the HEART clinic calendar; reservations are required at most clinics. Dates and times change monthly.",
+   "hours": "Monthly; see the HEART calendar for dates and times",
+   "open_24h_confirmed": false,
+   "payment": "$10 discount for veterans and active U.S. military with valid military ID.",
+   "species": "dogs and cats",
+   "src": [
+    "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
+    "https://heart4pets.org/vaccine-descriptions-prices/",
+    "https://heart4pets.org/microchip-information-prices/"
    ],
    "checked": "December 2026"
   }
@@ -10945,6 +11164,107 @@
     [
      "City of Sacramento Front Street Animal Shelter",
      "https://www.cityofsacramento.gov/community-development/animal-care",
+     "page would not load"
+    ]
+   ]
+  },
+  "Fullerton": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "OC Animal Care",
+     "https://animalcare.oc.gov/",
+     "updated"
+    ],
+    [
+     "HEART (Healthcare & Emergency Animal Rescue Team)",
+     "https://heart4pets.org/",
+     "updated"
+    ],
+    [
+     "HEART Low-Cost Mobile Vaccine and Microchip Clinic in Fullerton",
+     "https://heart4pets.org/low-cost-vaccine-microchip-clinics/",
+     "recorded"
+    ],
+    [
+     "Vet Care Pet Clinic",
+     "https://vetcarepetclinic.com/",
+     "recorded"
+    ],
+    [
+     "Animal Assistance League of Orange County",
+     "https://aaloc.org/",
+     "already have"
+    ],
+    [
+     "Orange County Humane Society",
+     "http://www.ochumanesociety.com/",
+     "not low-cost"
+    ],
+    [
+     "City of Fullerton Dog and Cat Vaccine Clinic",
+     "https://www.cityoffullerton.com/government/departments/city-manager-s-office/public-information/animal-information/dog-c",
+     "page would not load"
+    ],
+    [
+     "Orange County Emergency Pet Clinic",
+     "https://www.ocemergencypetclinic.com/",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://www.petsofthehomeless.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Gilroy": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
+     "https://www.hssv.org/mobile-sn/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Pet Pantry",
+     "https://www.hssv.org/pet-pantry/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Vaccine and Microchip Clinics",
+     "https://www.hssv.org/vaccine-and-wellness/",
+     "already have"
+    ],
+    [
+     "Humane Society Silicon Valley Mobile Wellness Clinics",
+     "https://www.hssv.org/mobilewellness",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society Silicon Valley Community Cat Program",
+     "https://www.hssv.org/services/community-cat-spay-neuter-program/",
+     "no prices or services published"
+    ],
+    [
+     "Santa Clara County Animal Services",
+     "https://animals.santaclaracounty.gov/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group San Jose",
+     "https://www.veg.com/locations/san-jose-ca/",
+     "no prices or services published"
+    ],
+    [
+     "Joybound Animal Foundation",
+     "https://joybound.org/services/get-help/",
      "page would not load"
     ]
    ]
