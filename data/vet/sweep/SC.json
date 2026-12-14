@@ -276,51 +276,40 @@
    "state": "SC",
    "name": "Greenville County Animal Care Clinic",
    "kinds": [
-    "spay_neuter",
     "free_vet",
-    "low_cost_vet"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Greenville",
    "street": "",
    "zip": "",
-   "phone": "",
-   "website": "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx",
-   "service_area": "Greenville County, SC residents only",
+   "phone": "(864) 467-3988",
+   "website": "https://greenvillecountysc.gov/ACS/VeterinaryCare.aspx",
+   "service_area": "Greenville County, SC residents (includes Greer, Mauldin, Simpsonville and Fountain Inn)",
    "run_by": "county animal care department",
-   "about": "Greenville County Animal Care runs a spay and neuter clinic for pets of county residents. Several programs are free: outdoor community cat TNR with no income limit, a public-assistance program for low-income residents, a Fix-A-Pit program for pit bull type dogs with no income limit, and a program for county veterans. Everyone else can book low-cost surgery. All free surgeries include core vaccines. Because of demand, the clinic no longer serves owners who live outside Greenville County.",
+   "about": "Greenville County Animal Care runs a clinic that gives affordable veterinary care to qualified low-income pet owners who live in the county. Services are limited and include exams, vaccinations, microchips, dewormer, heartworm and FeLV/FIV testing and heartworm prevention. Every pet using the clinic must be spayed or neutered, and if a pet is not yet fixed the clinic books a free surgery as part of qualifying. The clinic does not take major surgery or emergency cases. Owners call to confirm eligibility and book, then bring proof of income, any current medicines and rabies records.",
    "services": [
-    "free community cat TNR",
-    "free spay/neuter for low-income residents",
-    "free spay/neuter for pit bull and pit bull mix dogs",
-    "free spay/neuter for veterans",
-    "low-cost spay/neuter",
-    "core vaccines with free surgeries"
+    "pet exams",
+    "vaccinations",
+    "microchip implant",
+    "dewormer",
+    "heartworm testing",
+    "FeLV/FIV testing",
+    "heartworm prevention",
+    "free spay/neuter for clinic clients"
    ],
-   "eligibility": "Greenville County residents only. Public-assistance program requires meeting low-income standards listed on the county site. Veterans must show a Veteran ID card, DoD ID card or a driver's license with veteran designation. Fix-A-Pit and community cat TNR have no income restrictions.",
-   "prices": [
-    {
-     "item": "low-cost spay/neuter, cats and kittens",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "low-cost spay/neuter, dogs up to 80 pounds",
-     "price": "$200",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "low-cost spay/neuter, dogs over 80 pounds",
-     "price": "$250",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Appointments are requested online (cats check in 7:45-8:15 AM, dogs 8:15-8:45 AM); community cat TNR is first-come, first-served without an appointment. Check-out 3:00-4:00 PM.",
-   "hours": "",
+   "eligibility": "Low-income Greenville County residents; bring proof of low-income eligibility. All pets using the clinic must be spayed or neutered. Pets 3 months or older need a current rabies vaccination (printed records, or vaccinated at the visit). No major surgery or emergency care.",
+   "prices": [],
+   "booking": "Call (864) 467-3988 to confirm eligibility and schedule; leave a message and a call back comes within 48 hours. Dogs on a leash, cats in an individual carrier. 24 hours notice for prescription refills.",
+   "hours": "Limited services; call to schedule",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx"
+    "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx",
+    "https://greenvillecountysc.gov/ACS/VeterinaryCare.aspx"
    ],
    "checked": "December 2026"
   },
@@ -452,6 +441,170 @@
     "https://bluepearlvet.com/hospital/summerville-sc"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "No Empty Bowls Pet Food Pantry (Greenville County Animal Care)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Greenville",
+   "street": "",
+   "zip": "",
+   "phone": "(864) 467-3951",
+   "website": "https://greenvillecountysc.gov/ACS/foodpantry.aspx",
+   "service_area": "Greenville County, SC (run by county Animal Care; pantry says it helps families keep pets during difficult times)",
+   "run_by": "county animal care department",
+   "about": "The No Empty Bowls Pet Food Pantry is run by Greenville County Animal Care to help families keep their pets at home during hard times. It gives short-term help with dog and cat food on three set days a week, with no appointment needed during distribution hours. The county says it is temporary support, not a long-term solution, and supplies are limited and handed out by availability and need. Food is for dogs and cats only, and it can only be given out during the scheduled hours. The pantry closes on county-observed holidays.",
+   "services": [
+    "dog food",
+    "cat food",
+    "short-term pet food assistance"
+   ],
+   "eligibility": "Not stated beyond families who need help during difficult times; dogs and cats only; supplies limited and based on availability and need.",
+   "prices": [],
+   "booking": "Walk in during distribution hours; no appointment. Questions: call 864.467.3951 or text 864.467.3906.",
+   "hours": "Tue 2:00 PM-5:00 PM; Wed 9:00 AM-11:00 AM; Sat 12:00 PM-2:00 PM; closed county holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://greenvillecountysc.gov/ACS/foodpantry.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Florence County Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Florence",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.florencecountysc.gov/offices/environmental-services/services/",
+   "service_area": "Florence County, SC residents",
+   "run_by": "county environmental services (animal shelter)",
+   "about": "The Florence County Pet Pantry is a county program run through Environmental Services and its animal shelter. It aims to make sure pets have food and supplies whatever their owners' finances, and the county invites donations of pet food, toys and supplies. The page says it is there for Florence County citizens who are struggling to make ends meet and want to keep a pet's bowl full. The pantry hours are listed as weekdays from noon to 2 PM. The page does not give a street address, a phone number or any rules on amounts.",
+   "services": [
+    "pet food",
+    "pet supplies"
+   ],
+   "eligibility": "Florence County citizens struggling to make ends meet.",
+   "prices": [],
+   "booking": "Visit during pantry hours; no other steps are stated on the page.",
+   "hours": "Monday-Friday 12:00 PM-2:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.florencecountysc.gov/offices/environmental-services/services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Florence Area Community Cat Project",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Florence",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.florencecountysc.gov/offices/environmental-services/commcatpro/",
+   "service_area": "Florence County and City of Florence, SC",
+   "run_by": "Florence County government program",
+   "about": "The Florence Area Community Cat Project is a county program that humanely lowers the number of free-roaming cats through trap, vaccinate, alter and return. Cats are spayed or neutered and returned to where they were found, not kept at the shelter. It began with Best Friends Animal Society funding in 2023 after the county council passed an ordinance allowing it, Charleston Animal Society veterinarians did the first surgeries, and since April 2025 the county pays for the whole program. More than 3,000 cats have been served. Residents of Florence County and the City of Florence request service by text message.",
+   "services": [
+    "trap-vaccinate-alter-return for community cats",
+    "spay and neuter of free-roaming cats"
+   ],
+   "eligibility": "Florence County and Florence City residents.",
+   "prices": [],
+   "booking": "Text 855-770-4689 with your name, phone number, address and the number of cats; the program then contacts you with a service date.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.florencecountysc.gov/offices/environmental-services/commcatpro/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Greer": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Greenville County Animal Care Clinic",
+     "https://greenvillecountysc.gov/ACS/VeterinaryCare.aspx",
+     "updated"
+    ],
+    [
+     "No Empty Bowls Pet Food Pantry (Greenville County Animal Care)",
+     "https://greenvillecountysc.gov/ACS/foodpantry.aspx",
+     "recorded"
+    ],
+    [
+     "Greenville Humane Society",
+     "https://www.greenvillehumane.com/",
+     "already have"
+    ],
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/",
+     "already have"
+    ],
+    [
+     "VEG Greenville",
+     "https://veterinaryemergencygroup.com/locations/greenville-sc",
+     "no prices or services published"
+    ],
+    [
+     "SC Community Cat Project (Spartanburg)",
+     "https://scccp.neocities.org/financial-help",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Florence": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Florence County Pet Pantry",
+     "https://www.florencecountysc.gov/offices/environmental-services/services/",
+     "already have"
+    ],
+    [
+     "Florence Area Community Cat Project",
+     "https://www.florencecountysc.gov/offices/environmental-services/commcatpro/",
+     "already have"
+    ],
+    [
+     "City of Florence Animal Shelter",
+     "https://www.cityofflorencesc.gov/public-works-department/animal-shelter",
+     "no prices or services published"
+    ],
+    [
+     "Florence Area Humane Society",
+     "https://www.florencehumane.org/",
+     "page would not load"
+    ],
+    [
+     "Hewitt Animal Hospital",
+     "https://www.thrivepetcare.com/locations/south-carolina/florence/hewitt-animal-hospital",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
