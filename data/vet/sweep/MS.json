@@ -200,6 +200,49 @@
     "https://www.vethospitals.msstate.edu/aerc"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MS",
+   "name": "Mississippi Animal Rescue League Low Cost Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jackson",
+   "street": "5221 Greenway Drive Ext.",
+   "zip": "39204",
+   "phone": "601-969-1631",
+   "website": "https://www.msarl.org/",
+   "service_area": "Jackson and surrounding central Mississippi communities",
+   "run_by": "nonprofit open-admission animal shelter",
+   "about": "The Mississippi Animal Rescue League is an open-admission shelter in Jackson, chartered in 1969, that accepts animals from fifteen city and municipal animal control agencies as well as walk-in surrenders. Alongside sheltering, it runs a reduced-cost spay and neuter program for owners on fixed or low incomes, delivered in cooperation with veterinarians in Jackson and surrounding communities. Applicants must show proof of qualifying income status, and the program is limited to people who meet those guidelines.",
+   "services": [
+    "reduced-cost spay and neuter for cats",
+    "reduced-cost spay and neuter for dogs",
+    "income-based voucher application"
+   ],
+   "eligibility": "Owners who receive Medicaid, Medicare, VA disability, Social Security disability, current unemployment benefits, Social Security retirement, food stamps or SNAP, and veterans. Proof of low or fixed income status is required.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (male or female)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter (male or female)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply through the LCSN application on the shelter website or call 601-969-1631.",
+   "hours": "Shelter hours Mon closed; Tue-Fri 10am-12pm and 1pm-5pm; Sat 10am-12pm and 1pm-4pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://msarl.org/lcsn-program",
+    "https://www.msarl.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -207,7 +250,7 @@
    "date": "2026-12-14",
    "examined": 7,
    "searches": 10,
-   "records_now": 0,
+   "records_now": 1,
    "outcomes": [
     [
      "Mississippi Animal Rescue League Low Cost Spay/Neuter Program",
