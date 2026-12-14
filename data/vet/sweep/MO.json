@@ -1337,6 +1337,79 @@
     "https://www.snap123.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Franklin County Humane Society Spay/Neuter Vouchers, Pet Food Pantry and Microchipping",
+   "kinds": [
+    "spay_neuter",
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Union",
+   "street": "1222 W. Main Street",
+   "zip": "63084",
+   "phone": "636-583-4300",
+   "website": "https://fchsmo.org/services/spay-and-neuter-program/",
+   "service_area": "Franklin County, Missouri",
+   "run_by": "nonprofit humane society",
+   "about": "The Franklin County Humane Society in Union sells spay and neuter vouchers that act as payment at participating veterinarians on the day of surgery. It takes part in two voucher programs: OpSPOT 909 vouchers, priced by pet sex and species, and low-income vouchers for households earning under $35,000 a year, which require proof of income. The shelter also runs a low-income pet food pantry for households under $30,000 a year, gives away straw in winter, and microchips pets without an appointment during regular business hours.",
+   "services": [
+    "OpSPOT 909 spay/neuter vouchers",
+    "low-income spay/neuter vouchers",
+    "low-income pet food pantry",
+    "free winter straw for outdoor pets",
+    "walk-in microchipping"
+   ],
+   "eligibility": "Low-income spay/neuter voucher: household income under $35,000 a year with proof (W-2, food stamp card, Medicaid card or two paycheck stubs). Pet food pantry: household income under $30,000 a year with proof, one visit every two weeks. OpSPOT 909 vouchers have no income test listed.",
+   "prices": [
+    {
+     "item": "OpSPOT 909 voucher, healthy male cat",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "OpSPOT 909 voucher, healthy female cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "OpSPOT 909 voucher, healthy male dog",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "OpSPOT 909 voucher, healthy female dog",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Low-income voucher bought at the shelter for use at Washington Veterinary Clinic",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Low-income surgery paid at Pet Station (Union) with the blue verification slip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Microchip per pet",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book the surgery with a participating clinic first, then buy the voucher at the shelter 30 days or less before the appointment (not the day of). Call 636-583-4300 with questions.",
+   "hours": "Mon 11am-6pm; Tue closed; Wed 11am-6pm; Thu 11am-6pm; Fri 11am-4pm; Sat 11am-4pm; first Sunday of the month 12pm-3pm; closed major holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://fchsmo.org/services/spay-and-neuter-program/",
+    "https://fchsmo.org/services/low-income-pet-food-pantry-and-straw/",
+    "https://fchsmo.org/services/microchipping/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1928,6 +2001,82 @@
     [
      "Wayside Waifs",
      "https://waysidewaifs.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Saint Joseph": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "St. Joseph Animal Services Pet Pantry",
+     "https://www.stjosephmo.gov/m/newsflash/Home/Detail/2352",
+     "closed"
+    ],
+    [
+     "Northpointe Veterinary Hospital",
+     "https://northpointevethosp.com/",
+     "page would not load"
+    ],
+    [
+     "Spay & Neuter Collaborative of Kansas City (SNCKC)",
+     "https://snckc.org/",
+     "already have"
+    ],
+    [
+     "Operation Spot (OpSPOT)",
+     "https://opspot.org/",
+     "already have"
+    ],
+    [
+     "Missouri Department of Agriculture Spay and Neuter Grant Program and I'm Pet Fri",
+     "https://agriculture.mo.gov/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prc.kc.gov/",
+     "already have"
+    ]
+   ]
+  },
+  "Union": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 1,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Franklin County Humane Society Spay/Neuter Vouchers, Pet Food Pantry and Microch",
+     "https://fchsmo.org/",
+     "recorded"
+    ],
+    [
+     "Carol House Quick Fix Pet Clinic",
+     "https://stlspayneuter.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Missouri Operation SNIP",
+     "https://hsmo.org/operation-snip/",
+     "already have"
+    ],
+    [
+     "Operation Spot (OpSPOT)",
+     "https://opspot.org/",
+     "already have"
+    ],
+    [
+     "Bi-State Pet Food Pantry",
+     "https://bi-statepetfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "BARC St. Louis Spay/Neuter Assistance Program",
+     "https://barcstl.org/",
      "already have"
     ]
    ]
