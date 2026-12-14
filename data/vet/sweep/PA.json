@@ -4180,6 +4180,156 @@
     "https://humaneanimalrescue.org/hhc"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Because You Care TNR (Trap-Neuter-Return) Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "McKean",
+   "street": "6041 West Road",
+   "zip": "16426",
+   "phone": "814-476-1212",
+   "website": "https://www.becauseyoucare.org/tnr",
+   "service_area": "Erie County and Crawford County, PA (per the program's regional listing); feral and stray outdoor cats only",
+   "run_by": "nonprofit no-kill rescue",
+   "about": "A no-kill rescue in McKean that gives out a limited number of vouchers each month for feral and outdoor stray cats. A voucher pays for the spay or neuter surgery, a rabies vaccine and the required ear tip, and the surgery is done through the Erie Humane Society wellness clinic. Caretakers trap and transport the cat themselves. The rescue lends humane traps when it has one free, with a refundable deposit.",
+   "services": [
+    "spay/neuter vouchers for feral and stray outdoor cats",
+    "rabies vaccine with the voucher",
+    "ear tipping",
+    "humane trap loans",
+    "trapping advice"
+   ],
+   "eligibility": "For feral and stray cats living outdoors, applied for by the caretaker. Completing the application does not guarantee a voucher, and there is no waitlist.",
+   "prices": [
+    {
+     "item": "humane trap rental refundable deposit",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply on the TNR page of the website. Vouchers are issued in the first week of each month and are good for 120 days, then emailed to the caretaker. A set number is issued monthly; the page showed December 2026 as closed, so apply in the first week of a later month.",
+   "hours": "Rescue open Tue 1-5pm, Wed 1-5pm, Thu 3-7pm, Fri 1-5pm, Sat 11am-3pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral and stray cats",
+   "src": [
+    "https://www.becauseyoucare.org/tnr",
+    "https://www.becauseyoucare.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Fix'N Wag'N Mobile Spay/Neuter Clinic and Feral Walk-Ins",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Glenshaw",
+   "street": "2901 Mount Royal Blvd",
+   "zip": "15116",
+   "phone": "(724) 201-9413",
+   "website": "https://www.fixnwagn.com/",
+   "service_area": "Mobile stops in Allegheny, Bedford, Blair, Butler, Cambria, Clarion, Crawford, Erie, Jefferson, Lawrence, Mercer, Somerset and Westmoreland counties, PA",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "A nonprofit veterinary service based in Glenshaw that brings a mobile surgery clinic to stops across western and northwestern Pennsylvania, with a separate calendar page for each county including Crawford. It offers spay and neuter, vaccines, wellness care and parasite prevention. Feral cats can be dropped off without an appointment at listed stops in a humane trap; pet cats and other patients need an appointment.",
+   "services": [
+    "spay and neuter",
+    "vaccines",
+    "wellness",
+    "parasite prevention",
+    "feral cat walk-in package",
+    "online pharmacy"
+   ],
+   "eligibility": "Feral walk-in package is for feral cats only, in a humane trap or transfer cage (not a standard carrier); limit of 3 cats per trapper per day and 10 feral cats per day per location. The cat must receive an ear tip.",
+   "prices": [
+    {
+     "item": "feral cat package (spay/neuter, extended-release pain medication, 1-year rabies, FVRCP booster, flea treatment, ear mite treatment, ear tip, Profender dose)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Public appointments are booked through the website; feral cats are walk-in at stops on the Where's the Wag'N calendar (drop-off usually 7:45-8:30am).",
+   "hours": "Office Mon-Fri 9am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.fixnwagn.com/",
+    "https://www.fixnwagn.com/feral-walkin"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Precious Paws Animal Rescue SNYP (Spay Neuter Your Pet) Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Seneca",
+   "street": "3636 PA-257",
+   "zip": "16346",
+   "phone": "814-676-8581",
+   "website": "https://www.pparfranklin.com/wordpress/programs/snyp-clinic/",
+   "service_area": "Venango County area and neighboring northwestern PA",
+   "run_by": "nonprofit animal rescue",
+   "about": "Spay Neuter Your Pet is the low-cost spay and neuter program of a Franklin rescue, started in 2014. Since February 2020 it has run its own clinic and wellness center in Seneca. Wellness exams are on Mondays, Wednesdays and Fridays and surgeries are on Tuesdays and Thursdays. Vaccines, testing and deworming can be added at the time of surgery. The rescue lists CareCredit and Cherry payment plans for vet bills.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "wellness exams",
+    "vaccines at time of surgery",
+    "testing and deworming",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Cats: online form. Dogs or cats: call 814-676-8581. A signed surgical consent form is required.",
+   "hours": "Mon-Fri 8am-6pm (wellness exams Mon, Wed, Fri; surgeries Tue, Thu)",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit and Cherry financing are listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pparfranklin.com/wordpress/programs/snyp-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Precious Paws Animal Rescue Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Franklin",
+   "street": "720 Atlantic Avenue",
+   "zip": "16323",
+   "phone": "814-671-9827",
+   "website": "https://www.pparfranklin.com/wordpress/programs/pet-food-bank/",
+   "service_area": "Franklin, PA area",
+   "run_by": "nonprofit animal rescue",
+   "about": "Precious Paws is a nonprofit foster and rescue group in Franklin, Pennsylvania, and its pet food bank is one of its listed programs. The site says it gave away over 6 tons of food in 2017. It stocks adult dog and cat food and occasionally puppy or kitten food. People must demonstrate financial need and can take part for a maximum of six months without interruption. Caregivers of feral cat colonies have a special program and should ask at the SNYP office on Tuesdays.",
+   "services": [
+    "adult dog and cat food",
+    "puppy and kitten food when available",
+    "feral colony caregiver program"
+   ],
+   "eligibility": "Must demonstrate financial need; maximum of six months of uninterrupted participation.",
+   "prices": [],
+   "booking": "Feral colony caregivers inquire at SNYP on Tuesdays at 720 Atlantic Avenue; call 814-671-9827 for the food bank.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.pparfranklin.com/wordpress/programs/pet-food-bank/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
