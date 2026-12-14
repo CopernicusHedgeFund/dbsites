@@ -269,19 +269,19 @@
    "state": "IL",
    "name": "Fox Valley Animal Welfare League Spay/Neuter Clinic",
    "kinds": [
-    "spay_neuter",
+    "dental",
     "low_cost_vet",
-    "vaccines",
-    "dental"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "North Aurora",
-   "street": "",
+   "street": "11 John Street",
    "zip": "60542",
    "phone": "630-800-2254",
    "website": "https://www.fvawl.org/sn-clinic",
    "service_area": "Fox Valley area, Illinois",
    "run_by": "nonprofit animal welfare league",
-   "about": "The Fox Valley Animal Welfare League runs a clinic that offers affordable spay and neuter surgery, routine dental cleanings and preventive care for cats and dogs. Surgeries are normally done Monday through Thursday, and vaccination clinics are usually held on Saturdays and some weekdays by appointment. Other surgeries such as growth removals are available, and a price sheet is on the site. Appointments must be made by phone or in person, not by email. Dental care has a waiting list joined by emailing the clinic.",
+   "about": "The Fox Valley Animal Welfare League runs a volunteer-staffed preventive care clinic in North Aurora that keeps prices low by relying on volunteers. It offers spay and neuter surgery, routine dental cleanings, vaccines and exams for cats and dogs, and other elective outpatient surgery. It does not treat sick or injured animals, apart from pyometra cases. Every service requires an appointment, scheduled by phone or in person rather than email, and the clinic posts an annual price list on its site. The clinic closes for the weeks of Christmas and New Year, with surgery resuming January 4, 2027.",
    "services": [
     "spay and neuter surgery",
     "routine dental cleanings (waiting list)",
@@ -290,15 +290,16 @@
     "fecal, blood panel and urinalysis tests",
     "growth removals and other elective outpatient surgery"
    ],
-   "eligibility": "",
+   "eligibility": "Pets must be spayed or neutered to use the clinic; vaccines are not given to unaltered animals. Surgery is safe from 8 weeks or two pounds. Sick or injured animals are not seen (pyometra excepted).",
    "prices": [],
-   "booking": "Schedule surgery or vaccine visits by phone or in person; required forms must be completed. Join the dental waiting list by emailing the clinic.",
-   "hours": "Hours are 10-2 on days when surgeries are not being performed",
+   "booking": "Appointments required for all services; schedule by phone or in person Mon-Thu 9-4 and Fri 10-2, fill in the surgical, clinic or dental form, and join the dental waiting list by emailing the clinic. Vaccination clinic is one Saturday a month.",
+   "hours": "Mon-Thu 7:30am-6pm; Fri 10am-2pm; vaccination clinic one Saturday a month; closed Sunday",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Cash, Visa, Mastercard, Discover, American Express and Apple Pay (3% processing fee on cards); checks and CareCredit not accepted.",
    "species": "dogs and cats",
    "src": [
-    "https://www.fvawl.org/sn-clinic"
+    "https://www.fvawl.org/sn-clinic",
+    "https://www.fvawl.org/"
    ],
    "checked": "December 2026"
   },
@@ -3973,6 +3974,39 @@
     "https://www.cuhumane.org/programs-and-services/pet-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "VCA Aurora Animal Hospital Emergency and Critical Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Aurora",
+   "street": "2600 West Galena Blvd.",
+   "zip": "60506",
+   "phone": "630-301-6100",
+   "website": "https://vcahospitals.com/aurora",
+   "service_area": "Aurora and the western Chicago suburbs",
+   "run_by": "private veterinary hospital (VCA)",
+   "about": "VCA Aurora Animal Hospital runs an emergency and critical care department that its own site says is staffed around the clock, every day of the year, with emergency veterinarians, technicians and assistants on duty at all hours. No appointment is needed. Owners are asked to call ahead so staff can advise them on the way, and a triage technician sees each arriving pet first, so the most critical animals are treated first. The site warns of long waits during heavy caseloads. The same hospital also has an intensive care unit staffed 24 hours a day that takes referrals from other clinics. Regular primary care hours are separate and shorter.",
+   "services": [
+    "24-hour emergency care",
+    "intensive care unit staffed around the clock",
+    "triage on arrival",
+    "diagnostic imaging referrals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed; call 630-301-6100 or come in immediately for an emergency.",
+   "hours": "Emergency department open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats and other small animals",
+   "src": [
+    "https://vcahospitals.com/aurora/specialty/departments/emergency-critical-care",
+    "https://vcahospitals.com/aurora"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4963,6 +4997,87 @@
      "University of Illinois Community Medicine Spay/Neuter Program",
      "https://vetmed.illinois.edu/hospital/shelter-medicine/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Aurora": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Aurora Animal Care and Control Free Microchips and Owner-Requested Euthanasia",
+     "https://animalcontrol.aurora.il.us/Services/Affordable-Care",
+     "already have"
+    ],
+    [
+     "Fox Valley Animal Welfare League Spay/Neuter Clinic",
+     "https://www.fvawl.org/",
+     "updated"
+    ],
+    [
+     "VCA Aurora Animal Hospital Emergency and Critical Care",
+     "https://vcahospitals.com/aurora",
+     "recorded"
+    ],
+    [
+     "Kane County Animal Control",
+     "https://pets.kanecountyil.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Sunshine Pet Hospital",
+     "https://www.sunshinepethospital.com/",
+     "no prices or services published"
+    ],
+    [
+     "Tails Humane Society Spay/Neuter Clinic",
+     "https://www.tailshumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic North Aurora",
+     "https://stores.petco.com/vaccination-clinics/il/north-aurora",
+     "page would not load"
+    ]
+   ]
+  },
+  "North Aurora": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Fox Valley Animal Welfare League Spay/Neuter Clinic",
+     "https://www.fvawl.org/sn-clinic",
+     "updated"
+    ],
+    [
+     "Vetco Vaccination Clinic North Aurora",
+     "https://stores.petco.com/vaccination-clinics/il/north-aurora",
+     "page would not load"
+    ],
+    [
+     "Kane County Animal Control",
+     "https://pets.kanecountyil.gov/Fees.aspx",
+     "no prices or services published"
+    ],
+    [
+     "VCA Aurora Animal Hospital Emergency and Critical Care",
+     "https://vcahospitals.com/aurora/specialty/departments/emergency-critical-care",
+     "recorded"
+    ],
+    [
+     "Aurora Animal Care and Control",
+     "https://animalcontrol.aurora.il.us/Services/Affordable-Care",
+     "already have"
+    ],
+    [
+     "Tails Humane Society Spay/Neuter Clinic",
+     "https://www.tailshumanesociety.org/",
+     "already have"
     ]
    ]
   }
