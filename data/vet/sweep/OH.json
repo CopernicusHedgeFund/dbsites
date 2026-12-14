@@ -3680,6 +3680,43 @@
     "https://portageapl.org/pet-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Franklin County Dog Shelter End-of-Life Services",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "city": "Columbus",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/End-of-life-Services",
+   "service_area": "Franklin County residents, including Dublin",
+   "run_by": "county government dog shelter",
+   "about": "The Franklin County Dog Shelter and Adoption Center offers end-of-life care for owned dogs at a reduced cost. It is described as meant for dogs with an untreatable injury or illness, poor quality of life, advanced age or an unsafe temperament. Owners bring the dog in person, with proof of ownership, during posted service hours; no appointment is needed. Owners cannot stay with the pet during the procedure. Private cremation can be arranged by the owner with a company of their choice before surrender.",
+   "services": [
+    "reduced-cost euthanasia for dogs",
+    "owner-arranged private cremation coordination at surrender"
+   ],
+   "eligibility": "Dogs only. Owner must come in person with the dog and proof of ownership. Service is for dogs with untreatable injury or illness, poor quality of life, advanced age, or unsafe temperament.",
+   "prices": [
+    {
+     "item": "end-of-life service (dog)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during service hours; no appointment required. Fee is due at the time of surrender.",
+   "hours": "Mon-Fri 10AM-4PM; Sat-Sun 9AM-3PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/End-of-life-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5203,6 +5240,67 @@
      "South Euclid Animal Control",
      "https://southeuclidpolice.gov/wp-content/uploads/2025/05/SE-Animal-Control.pdf",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Mount Gilead": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Morrow County",
+     "https://bestfriends.org/partners/morrow-county-humane-society",
+     "already have"
+    ],
+    [
+     "Morrow County Dog Shelter",
+     "https://www.adoptapet.com/shelter/72110",
+     "no prices or services published"
+    ],
+    [
+     "Franklin County Dog Shelter Microchipping and Other Resources",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Microchipping-Other-Resources",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Dublin": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Franklin County Dog Shelter End-of-Life Services",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/End-of-life-Services",
+     "recorded"
+    ],
+    [
+     "Franklin County Dog Shelter Microchipping and Other Resources",
+     "https://www.franklincountyohio.gov/Resident-Services/Dogs/Dog-Shelter-Services/Microchipping-Other-Resources",
+     "no prices or services published"
+    ],
+    [
+     "Ohio State Veterinary Medical Center at Dublin",
+     "https://vmc.vet.osu.edu/dublin",
+     "not low-cost"
+    ],
+    [
+     "Columbus Humane veterinary resources",
+     "https://columbushumane.org/veterinary-resources",
+     "page would not load"
+    ],
+    [
+     "Rascal Unit",
+     "https://www.alleycat.org/listing/rascal-unit/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Dublin",
+     "https://veterinaryemergencygroup.com/locations/dublin-oh",
+     "already have"
     ]
    ]
   }
