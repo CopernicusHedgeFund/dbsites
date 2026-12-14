@@ -2717,6 +2717,100 @@
     "https://www.gwinnettcounty.gov/government/departments/community-services/animal-welfare/animal-shelter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Lowndes County Animal Services Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Valdosta",
+   "street": "337 Gil Harbin Industrial Blvd",
+   "zip": "31601",
+   "phone": "229-671-2760",
+   "website": "https://lowndescounty.com/484/Animal-Services",
+   "service_area": "Lowndes County; the county site does not limit microchipping to residents",
+   "run_by": "county government animal shelter",
+   "about": "The Lowndes County animal shelter in Valdosta offers microchip implants to the public during its normal business hours for a flat fee. The county explains that shelters scan every found pet for a chip, so a registered chip with current contact details is the best way to get a lost pet home. The same shelter also handles stray intake, rabies quarantine and adoptions, and refers people looking for local low-cost spay and neuter programs to the Humane Society of Valdosta-Lowndes County.",
+   "services": [
+    "microchip implants for the public",
+    "adoptions with spay or neuter, rabies vaccine and microchip included",
+    "referral to local low-cost spay and neuter programs"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip implant",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog adoption fee (includes neuter or spay, exam, rabies vaccine, microchip)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat adoption fee (includes neuter or spay, exam, rabies vaccine, microchip)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit the shelter during business hours or call 229-671-2760.",
+   "hours": "Adoption and reclaim: Monday and Saturday 12:00 pm to 3:00 pm; Tuesday through Friday 12:00 pm to 4:00 pm. Intake: Monday through Saturday 12:00 pm to 3:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lowndescounty.com/372/Microchipping",
+    "https://lowndescounty.com/371/SpayNeuter",
+    "https://lowndescounty.com/182/Adoptions",
+    "https://lowndescounty.com/177/Services-Provided"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Rockdale County Animal Services Rabies Voucher",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Conyers",
+   "street": "1506 Rockbridge Rd NW",
+   "zip": "30012",
+   "phone": "770-278-8403",
+   "website": "https://rockdalecountyanimalservices.org/",
+   "service_area": "Rockdale County",
+   "run_by": "county government animal services",
+   "about": "Rockdale County Animal Services, based in Conyers, publishes a county fee schedule that lists a rabies voucher at a flat fee. The shelter also lists adoption fees for dogs, puppies, cats and kittens that bundle spay or neuter, a rabies voucher, vaccines and a microchip into one price. Its resource page lists local veterinary clinics, a mobile veterinarian and an after-hours emergency clinic in Covington. Fees shown were approved by the county commissioners in December 2022.",
+   "services": [
+    "rabies voucher",
+    "adoptions including spay or neuter, rabies voucher, vaccines and microchip",
+    "local veterinarian and after-hours emergency referral list"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies voucher",
+     "price": "$15",
+     "as_shown": "fees effective December 2022, page read December 2026"
+    },
+    {
+     "item": "dog or cat adoption (includes spay or neuter, rabies voucher, vaccines, microchip)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 770-278-8403 or visit the shelter.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.rockdalecountyanimalservices.org/service-and-fees/",
+    "https://rockdalecountyanimalservices.org/",
+    "https://www.rockdalecountyanimalservices.org/resources/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
