@@ -634,6 +634,84 @@
     "https://jkirkfoundation.org/programs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Better Together Animal Alliance",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Ponderay",
+   "street": "870 Kootenai Cutoff Rd.",
+   "zip": "83852",
+   "phone": "208-265-7297",
+   "website": "https://bettertogetheranimalalliance.org/",
+   "service_area": "North Idaho: Bonner, Boundary and Kootenai Counties (includes Coeur d'Alene and Dalton Gardens area)",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Better Together Animal Alliance runs an animal care center in Ponderay and describes its mission as improving life for dogs, cats and their owners across Bonner, Boundary and Kootenai Counties. Its veterinary clinic offers spay and neuter surgery at posted flat prices that include a brief exam, anesthesia, surgery and pain control, with dog surgeries also including a nail trim. Support programs include door-to-door free spay/neuter, vaccines and food in underserved neighborhoods, income-qualified spay/neuter vouchers, low-cost vaccine and wellness clinics through the year, temporary boarding during hardship, and a pet food bank. A helpline answers questions about which program fits.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "income-qualified spay/neuter vouchers",
+    "low-cost vaccine and wellness clinics",
+    "pet food bank for cats and dogs",
+    "Pets for Life free spay/neuter, vaccines and supplies through community outreach",
+    "temporary emergency boarding during hardship",
+    "community cat trap-neuter-return program",
+    "behavior support helpline"
+   ],
+   "eligibility": "Spay/neuter vouchers are described as income-qualified; the clinic's standard spay/neuter prices are posted for the public. The pet food bank is described as no questions asked.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 0-30 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 31-50 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 51-75 lbs",
+     "price": "$135 - $165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 76-100 lbs",
+     "price": "$160 - $195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 101+ lbs",
+     "price": "$200 - $220",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book clinic services online through the clinic scheduling link on the site; a $20 deposit is required and you should have the dog's weight ready. Check-in is 7:30-8 a.m. Helpline: 208-265-7297 ext. 107.",
+   "hours": "Office hours Monday-Saturday 10am-6pm; Sunday closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bettertogetheranimalalliance.org/clinic/",
+    "https://bettertogetheranimalalliance.org/get-help/",
+    "https://bettertogetheranimalalliance.org/resources/",
+    "https://bettertogetheranimalalliance.org/contact-us/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
