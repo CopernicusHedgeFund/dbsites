@@ -9303,6 +9303,58 @@
     "https://friendsofuplandanimalshelter.wildapricot.org/about"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Solano County Animal Care Services Low Cost Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Fairfield",
+   "street": "2510 Clay Bank Rd",
+   "zip": "94533",
+   "phone": "(707) 784-1356",
+   "website": "https://solanocounty.com/depts/sheriff/animalcare/gi.asp",
+   "service_area": "Solano County: Benicia, Dixon, Fairfield, Rio Vista, Suisun City, Vacaville and Vallejo",
+   "run_by": "county sheriff's office animal care division",
+   "about": "The county animal shelter runs a public low-cost clinic that serves the seven cities it covers, including Vallejo. It holds a monthly appointment-only vaccine clinic for Solano County residents and microchips pets any time it is open. Public spay/neuter surgery for owned pets is paused for lack of veterinary staff, but Thursday trap-neuter-release appointments for community (free-roaming) cats are offered to county residents who are not affiliated with a rescue.",
+   "services": [
+    "monthly low-cost vaccine clinic",
+    "microchipping",
+    "trap-neuter-release appointments for community cats",
+    "optional FVRCP vaccine with TNR"
+   ],
+   "eligibility": "Solano County residents only. Vaccine clinic: by appointment, maximum 2 pets per appointment, no feral, vicious or fractious animals, cats in carriers, dogs on leash or in a carrier. TNR: one appointment per person per week, not for indoor domesticated cats, cannot be affiliated with a rescue organization.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$34.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNR",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine with TNR (optional)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinic sign-up opens online on a set date before each monthly clinic (next: January 13, 2027, sign-up opens December 23 at 10am); staff phone to collect fees. TNR slots are released online monthly. Microchips need no appointment. A new fee schedule applies from July 1, 2026 and staff confirm pricing when booking.",
+   "hours": "Tue-Fri 10am-6pm; Sat 9am-5pm; closed daily 1pm-2pm; closed Sun, Mon and county holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://solanocounty.com/depts/sheriff/animalcare/acac.asp",
+    "https://solanocounty.com/depts/sheriff/animalcare/gi.asp"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
