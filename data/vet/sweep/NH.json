@@ -397,6 +397,42 @@
     "https://urgentvet.com/location/manchester-nh/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "UNH PAWS Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Durham",
+   "street": "34 Sage Way",
+   "zip": "03824",
+   "phone": "(603) 862-5306",
+   "website": "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic",
+   "service_area": "Durham and the Seacoast area, including Exeter",
+   "run_by": "University of New Hampshire student-run teaching clinic",
+   "about": "PAWS, short for Pet Access to Wellness Services, is a wellness clinic in Barton Hall on the University of New Hampshire campus in Durham. Students in the Veterinary Technology and Animal Science programs help deliver the care as part of their training. It offers exams, vaccinations, parasite treatment and prevention, spay and neuter surgery, and dentistry, with prices set on a sliding scale. It has no full-time veterinary staff, so it does not handle emergencies or chronic conditions, and it keeps academic-year hours.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "parasite treatment and preventatives",
+    "spay and neuter surgery",
+    "dentistry"
+   ],
+   "eligibility": "Prices are on a sliding scale and the clinic decides eligibility after discussing your individual situation. No emergency or chronic condition care.",
+   "prices": [],
+   "booking": "Services are by appointment only. Call (603) 862-5306 or text (844) 936-0229.",
+   "hours": "Fall 2026 term (Aug 31 - Dec 14, 2026): Mon 1:30-4:30 pm; Tue 8:30 am-3:30 pm; Wed 4:00-6:00 pm (select dates); Thu 8:30-11:30 am and 1:30-4:30 pm; closed Fri-Sun and UNH holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -473,6 +509,82 @@
      "New Hampshire Department of Military and Veterans Services pet owner resources",
      "https://dmavs.nh.gov/transition-and-career-resources-militaryveterans/resources-militaryveteran-pet-owners",
      "page would not load"
+    ]
+   ]
+  },
+  "Exeter": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "UNH PAWS Veterinary Clinic",
+     "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic",
+     "recorded"
+    ],
+    [
+     "New Hampshire SPCA Vet Center",
+     "https://nhspca.org/",
+     "already have"
+    ],
+    [
+     "Town of Exeter",
+     "https://www.exeternh.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Kitty Angels Spay and Neuter Assistance",
+     "https://www.kittyangels.org/spay-neuter.html",
+     "already have"
+    ],
+    [
+     "New Hampshire Department of Military and Veterans Services pet owner resources",
+     "https://dmavs.nh.gov/transition-and-career-resources-militaryveterans/resources-militaryveteran-pet-owners",
+     "page would not load"
+    ],
+    [
+     "Upper Valley Humane Society",
+     "https://uvhs.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Lebanon": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Upper Valley Humane Society",
+     "https://uvhs.org/",
+     "already have"
+    ],
+    [
+     "SAVES Small Animal Veterinary Emergency and Specialty",
+     "https://www.savesvet.com/",
+     "page would not load"
+    ],
+    [
+     "New Hampshire SPCA Vet Center",
+     "https://nhspca.org/",
+     "already have"
+    ],
+    [
+     "Kitty Angels Spay and Neuter Assistance",
+     "https://www.kittyangels.org/spay-neuter.html",
+     "already have"
+    ],
+    [
+     "New Hampshire Department of Military and Veterans Services pet owner resources",
+     "https://dmavs.nh.gov/transition-and-career-resources-militaryveterans/resources-militaryveteran-pet-owners",
+     "page would not load"
+    ],
+    [
+     "UNH PAWS Veterinary Clinic",
+     "https://www.unh.edu/colsa/thompson-school-applied-science/paws-veterinary-clinic",
+     "recorded"
     ]
    ]
   }
