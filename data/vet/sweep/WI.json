@@ -161,107 +161,72 @@
    "state": "WI",
    "name": "Wisconsin Community Veterinary Center",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "dental",
+    "free_vet",
+    "low_cost_vet",
     "microchip",
     "pet_food",
-    "free_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Madison",
    "street": "4475 Robertson Rd",
    "zip": "53714",
    "phone": "608-224-1400",
    "website": "https://www.wicvc.org/",
-   "service_area": "Madison and Dane County; also serves more than 60 area shelters and rescues",
-   "run_by": "nonprofit program of Shelter From the Storm Animal Alliance",
+   "service_area": "Madison and Dane County; also serves over 60 area shelters and rescues",
+   "run_by": "nonprofit (program of Shelter From the Storm Animal Alliance)",
    "about": "Wisconsin Community Veterinary Center is a nonprofit full-service veterinary clinic on Madison's east side, run as a program of Shelter From the Storm Animal Alliance, a 501(c)3 welfare organization. It aims at affordable, accessible care for the public and for rescues. It does high-volume spay and neuter surgery four days a week, runs weekly pre-registered vaccine clinics with no exam fee, and offers wellness visits, dental care, special surgeries and an outdoor cat package. A Lifeline program subsidizes or fully covers some care for low-income families, and a thrift store and pet food pantry sit on site. It also trains veterinary externs.",
    "services": [
     "spay and neuter for dogs and cats",
-    "outdoor cat spay/neuter package with rabies vaccine, flea and ear mite treatment and ear tip",
-    "weekly vaccine clinics with no exam fee",
-    "wellness and sick-pet visits",
-    "dental care from cleanings to extractions",
-    "special surgeries",
-    "microchips",
-    "puppy and kitten vaccine bundles",
+    "wellness exams and vaccines",
+    "dental care",
+    "special surgery",
     "online pharmacy",
-    "pay-what-you-can thrift store",
-    "free pet food pantry"
+    "pet food pantry and thrift store"
    ],
-   "eligibility": "Lifeline Veterinary Care Program is for low-income families; the site does not publish an income limit. Outdoor cat package is for barn, community and outdoor cats. Vaccine clinics are for healthy pets and require pre-registration.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "routine wellness visit (dog or cat)",
+     "item": "routine wellness visit, dog or cat",
      "price": "$40",
-     "as_shown": "prices current as of 9/21/2026"
+     "as_shown": "December 2026"
     },
     {
      "item": "sick or injured urgent wellness visit",
      "price": "$60",
-     "as_shown": "prices current as of 9/21/2026"
+     "as_shown": "December 2026"
     },
     {
      "item": "rabies vaccine, 1 year",
      "price": "$20",
-     "as_shown": "prices current as of 9/21/2026"
+     "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 3 year (proof of previous vaccine required)",
+     "item": "rabies vaccine, 3 year",
      "price": "$30",
-     "as_shown": "prices current as of 9/21/2026"
+     "as_shown": "December 2026"
     },
     {
-     "item": "DHPP distemper vaccine, 1 year (dog)",
+     "item": "distemper vaccine, 1 year",
      "price": "$20",
-     "as_shown": "prices current as of 9/21/2026"
-    },
-    {
-     "item": "FVRCP vaccine, 1 year (cat)",
-     "price": "$20",
-     "as_shown": "prices current as of 9/21/2026"
-    },
-    {
-     "item": "Bordetella intranasal vaccine (dog)",
-     "price": "$25",
-     "as_shown": "prices current as of 9/21/2026"
+     "as_shown": "December 2026"
     },
     {
      "item": "microchip",
      "price": "$30",
-     "as_shown": "prices current as of 9/21/2026"
-    },
-    {
-     "item": "fecal exam",
-     "price": "$35",
-     "as_shown": "prices current as of 9/21/2026"
-    },
-    {
-     "item": "heartworm test (dog)",
-     "price": "$30",
-     "as_shown": "prices current as of 9/21/2026"
-    },
-    {
-     "item": "puppy bundle 1 (8 to 11 weeks)",
-     "price": "$75",
      "as_shown": "December 2026"
     },
     {
-     "item": "kitten bundle 1 (8 to 11 weeks)",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dental consult (required before a dental procedure)",
+     "item": "dental consult",
      "price": "$30",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online or call. Vaccine clinics need pre-registration (online or by phone). Outdoor cats can be dropped off Monday to Wednesday 8am to 12pm without an appointment unless noted. Dental procedures typically book two or more months ahead.",
+   "booking": "Book online or call 608-224-1400.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "Cherry payment plans, from 6 weeks interest-free up to 60 months, subject to approval.",
+   "payment": "Cherry payment plans listed on the site.",
    "species": "dogs and cats",
    "src": [
     "https://www.wicvc.org/",
@@ -1044,30 +1009,26 @@
    "name": "Madison Cat Project",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Madison",
-   "street": "3205 Latham Drive",
-   "zip": "53713",
+   "street": "",
+   "zip": "",
+   "phone": "",
    "website": "https://madisoncatproject.org/",
-   "service_area": "Madison, Dane County and surrounding communities",
-   "run_by": "nonprofit cat shelter and clinic",
+   "service_area": "Madison and Dane County area",
+   "run_by": "nonprofit",
    "about": "Madison Cat Project is a nonprofit cat shelter on Madison's south side that also runs a public low-cost clinic for cats only. It offers spay and neuter surgery with optional packages that bundle vaccines, a microchip and parasite treatment, plus a wellness clinic for exams, vaccines, tests and minor medical visits. Care is by appointment request. The wellness clinic is curbside, with check-in in the parking lot. It does not provide urgent or emergency care and has no x-ray or ultrasound.",
    "services": [
-    "cat spay and neuter surgery",
-    "indoor and outdoor cat packages with vaccines and microchip",
-    "ear tipping for outdoor cats at no charge",
-    "rabies, FVRCP and FeLV vaccines",
-    "wellness exams",
-    "minor medical exams",
-    "FeLV/FIV testing",
-    "microchips",
-    "fecal parasite screening",
-    "general health blood panels"
+    "cat spay and neuter",
+    "rabies and FVRCP vaccines",
+    "microchipping",
+    "wellness services",
+    "dental services"
    ],
-   "eligibility": "Cats only. Proof of rabies vaccination is required for cats 12 weeks or older, otherwise a rabies vaccine is given at the appointment for $20. A $10 discount per cat is offered to students, people on government assistance and anyone in significant financial hardship. Annual wellness exams are required to receive vaccines at the wellness clinic.",
+   "eligibility": "",
    "prices": [
     {
      "item": "indoor cat package, spay",
@@ -1090,12 +1051,12 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "spay surgery alone",
+     "item": "spay surgery only",
      "price": "$100",
      "as_shown": "December 2026"
     },
     {
-     "item": "neuter surgery alone",
+     "item": "neuter surgery only",
      "price": "$80",
      "as_shown": "December 2026"
     },
@@ -1115,45 +1076,26 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "FeLV/FIV/heartworm test (surgery menu)",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "microchip",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "wellness exam (2026 price; rises $5 on January 1, 2027)",
-     "price": "$50",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "minor medical exam",
-     "price": "$70",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "fecal parasite screening",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "general health blood panel",
-     "price": "$55-$70",
+     "item": "FeLV/FIV/heartworm test",
+     "price": "$30",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Request an appointment through the online form. Requests are reviewed during business hours, 7am-3pm. A $30 deposit per cat is required and is applied to the bill. Large groups of outdoor cats and rescues should email the clinic for volume pricing.",
-   "hours": "Spay/neuter appointments generally Monday through Thursday, drop-off 7:30am; wellness appointments Wednesday and Friday",
+   "booking": "Submit an appointment request on the website; $30 deposit per cat required to confirm.",
+   "hours": "Surgery appointments generally Monday-Thursday",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "cats",
    "src": [
     "https://madisoncatproject.squarespace.com/snservices",
     "https://madisoncatproject.squarespace.com/affordable-vet",
-    "https://madisoncatproject.squarespace.com/snfaq"
+    "https://madisoncatproject.squarespace.com/snfaq",
+    "https://madisoncatproject.org/snservices"
    ],
    "checked": "December 2026"
   },
@@ -1614,6 +1556,152 @@
     "https://www.kenoshaforgottenfriends.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "VEG Madison (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Madison",
+   "street": "7456 Mineral Point Road",
+   "zip": "53717",
+   "phone": "(608) 716-2352",
+   "website": "https://www.veg.com/lp/madison",
+   "service_area": "Dane County; says it is minutes from Fitchburg, Monona, Middleton, Stoughton and Sun Prairie",
+   "run_by": "private emergency hospital group",
+   "about": "VEG Madison is a walk-in animal emergency hospital in the Cambridge Court complex at the corner of Mineral Point Road and Randolph Drive. Its own site says it is open 24 hours a day, seven days a week, including holidays, and that no appointment is ever needed. It treats cats, dogs, birds, ferrets and exotic pets, and says it is within minutes of Monona and other Dane County communities. No prices or payment programs are listed on the page read.",
+   "services": [
+    "24-hour emergency care for dogs and cats",
+    "emergency care for birds, ferrets and exotic pets",
+    "urgent care and emergency surgery",
+    "walk-in visits with no appointment needed"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time, or call to speak with a veterinarian before arriving.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, ferrets and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/madison"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Oneida County Humane Society",
+   "kinds": [
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Rhinelander",
+   "street": "1852 North Stevens Street",
+   "zip": "54501",
+   "phone": "(715) 362-5992",
+   "website": "https://www.ochspets.org/",
+   "service_area": "Oneida County and nearby Northwoods communities",
+   "run_by": "nonprofit humane society",
+   "about": "Oneida County Humane Society runs the Adoption Center in Rhinelander, which serves animals from across Oneida County. Besides adoptions, lost and found help and surrender intake, it microchips pets for the public for a flat fee and arranges transport for owners to low-cost spay/neuter clinics elsewhere in Wisconsin. Owners call the center to schedule a microchip or to ask about the transport sign-up. The site also lists other Wisconsin low-cost spay/neuter programs.",
+   "services": [
+    "microchipping for the public",
+    "transport to low-cost spay/neuter clinics",
+    "lost and found pet help",
+    "pet surrender intake",
+    "list of other Wisconsin low-cost spay/neuter options"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the Adoption Center at (715) 362-5992 to book a microchip or to schedule spay/neuter transport; transport sign-up is also on the website.",
+   "hours": "Mon, Tue, Thu, Fri, Sat noon-4pm; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ochspets.org/",
+    "https://www.ochspets.org/contact-us/",
+    "https://ochspets.org/how-you-can-help/microchipping/",
+    "https://ochspets.org/resources/",
+    "https://www.ochspets.org/about-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Northwoods Animal Alliance",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Saint Germain",
+   "street": "",
+   "zip": "54558",
+   "phone": "",
+   "website": "https://northwoodsanimalalliance.org/",
+   "service_area": "Wisconsin Northwoods, including Vilas and Oneida counties",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Northwoods Animal Alliance is a licensed nonprofit based in Saint Germain that does not run a shelter but helps owners keep pets. Its Last Litter Program gives free spay and neuter vouchers for cats and dogs with unexpected litters, redeeming them at partner veterinary clinics. It also describes a free microchipping program, a pet food assistance program that can ship an owner's current brand to the home, and a very limited emergency financial assistance fund. Help depends on funding and space.",
+   "services": [
+    "free spay/neuter vouchers through the Last Litter Program",
+    "free microchipping program",
+    "pet food assistance shipped to the home",
+    "emergency financial assistance with limited funding"
+   ],
+   "eligibility": "Assistance is contingent on qualifying factors, available space and funding; the food and emergency programs are reserved for emergency situations.",
+   "prices": [],
+   "booking": "Contact the alliance through the form on its contact page or at its published email; program details were still being finalized on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://northwoodsanimalalliance.org/services/",
+    "https://northwoodsanimalalliance.org/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Northwoods Humane Society",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Hayward",
+   "street": "10812 N O'Brien Hill Road",
+   "zip": "54843",
+   "phone": "(715) 634-5394",
+   "website": "https://www.northwoodshumanesociety.org/",
+   "service_area": "Hayward area and Sawyer County, northwest Wisconsin",
+   "run_by": "nonprofit humane society",
+   "about": "Northwoods Humane Society is a no-kill shelter east of Hayward that also runs two help programs for owners. Its spay and neuter assistance covers the surgery and a rabies vaccination for low and fixed income households, with local partner clinics supporting it, and may be free or low cost. Its Pat Geddeis Memorial Fund gives limited help with medical care for pets of low and fixed income families; applicants first apply for CareCredit and are asked to trade volunteer time at the shelter.",
+   "services": [
+    "spay/neuter assistance for dogs and cats including rabies vaccination",
+    "Pat Geddeis Memorial Fund medical help for low and fixed income owners",
+    "list of other pet medical funding organizations"
+   ],
+   "eligibility": "Low or fixed income households; the medical fund application asks for household size, income and proof of income such as a pay stub, tax document or SNAP approval, and asks applicants to contribute volunteer hours (minimum 6 hours for every $50).",
+   "prices": [],
+   "booking": "Fill out the dog or cat spay/neuter online application, or the Pat Geddeis Medical Fund application, on the website; office phone (715) 634-5394.",
+   "hours": "Office Mon-Sat 11:00am-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "The medical fund application asks owners to apply for CareCredit first.",
+   "species": "dogs and cats",
+   "src": [
+    "https://northwoodshumanesociety.org/community-outreach/spay-neuter-2/",
+    "https://northwoodshumanesociety.org/community-outreach/pet-medical-help/",
+    "https://www.northwoodshumanesociety.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1889,6 +1977,92 @@
      "St. Croix Animal Friends",
      "https://www.stcroixanimalfriends.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Monona": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Dane County Humane Society",
+     "https://www.giveshelter.org/",
+     "already have"
+    ],
+    [
+     "Wisconsin Community Veterinary Center",
+     "https://www.wicvc.org/",
+     "updated"
+    ],
+    [
+     "Madison Cat Project",
+     "https://madisoncatproject.org/",
+     "updated"
+    ],
+    [
+     "VEG Madison",
+     "https://www.veg.com/lp/madison",
+     "recorded"
+    ],
+    [
+     "VCA Veterinary Emergency Service and Veterinary Specialty Center Madison",
+     "https://vcahospitals.com/veterinary-specialty-center-madison",
+     "not low-cost"
+    ],
+    [
+     "MADACC",
+     "https://madacc.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Southern Wisconsin",
+     "https://www.petsgohome.org/",
+     "already have"
+    ],
+    [
+     "WisCARES Pet Care Clinic",
+     "https://wiscares.wisc.edu/",
+     "already have"
+    ]
+   ]
+  },
+  "Rhinelander": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Oneida County Humane Society",
+     "https://www.ochspets.org/",
+     "recorded"
+    ],
+    [
+     "Northwoods Animal Alliance",
+     "https://northwoodsanimalalliance.org/",
+     "recorded"
+    ],
+    [
+     "Northwoods Humane Society",
+     "https://www.northwoodshumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Vilas County",
+     "http://vilascountypets.org/",
+     "no prices or services published"
+    ],
+    [
+     "Forest County Humane Society",
+     "https://www.forestcountyhumanesociety.org/",
+     "no prices or services published"
+    ],
+    [
+     "Oneida County Health Department",
+     "https://publichealth.oneidacountywi.gov/",
+     "not low-cost"
     ]
    ]
   }
