@@ -1543,29 +1543,27 @@
    "name": "Pet Central Helps PetFix Low-Cost Spay/Neuter and Pet Food Distribution",
    "kinds": [
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "pet_food"
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Normal",
    "street": "360 Wylie Dr Suite 720",
-   "zip": "61761",
-   "phone": "(309) 846-9534",
-   "website": "https://www.petcentralhelps.org/",
-   "service_area": "Bloomington-Normal and McLean County, Central Illinois",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.petcentralhelps.org/petfix",
+   "service_area": "Bloomington-Normal and Central Illinois",
    "run_by": "nonprofit animal rescue",
-   "about": "Pet Central Helps is a Central Illinois animal rescue based in Normal that also runs community programs meant to keep pets with their families. Its PetFix program offers low-cost spay and neuter bundled with vaccines, and it takes trapped community cats. A separate pet food distribution for low-income households runs once a month as a drive-through line at the shelter. Dog spay/neuter applications are paused because of a long waiting list.",
+   "about": "PetFix is the low-cost spay/neuter program of Pet Central Helps, a nonprofit rescue in Normal. Package prices bundle surgery with core vaccines, and owners can add extras such as microchipping, flea control and deworming. Community cats trapped by caretakers are accepted, and cat ear tipping costs nothing. Dog applications are paused because of a waiting list. The rescue also runs a monthly drive-through pet food distribution for low-income households, with proof of assistance required.",
    "services": [
-    "low-cost cat spay/neuter with FVRCP and rabies vaccines",
-    "dog spay/neuter with rabies and DAPPv vaccines (applications currently closed)",
-    "community cat spay/neuter",
+    "cat and dog spay/neuter with rabies and core vaccines",
     "microchip and registration",
-    "flea and parasite treatments",
-    "engraved ID tags",
-    "monthly pet food distribution"
+    "flea and worm treatments",
+    "community cat surgeries",
+    "simple hernia repair"
    ],
-   "eligibility": "PetFix: apply online; the $65.00 cat price is the low-income rate. Food distribution: bring a current Social Security, Link, SNAP or Medicaid eligibility letter or current check stubs for all family members; up to 4 pets per household; pets over 6 months must be spayed or neutered.",
+   "eligibility": "Lower cat price is for low-income applicants. Dog applications are not being taken at this time. Pet food distribution: bring a current Social Security, Link, SNAP or Medicaid letter, or check stubs for all family members; up to 4 pets per household; pets over 6 months must be spayed or neutered.",
    "prices": [
     {
      "item": "cat spay/neuter with FVRCP and rabies vaccines",
@@ -1593,8 +1591,13 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "intranasal Bordetella vaccine",
+     "item": "Bordetella intranasal vaccine (dog)",
      "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat ear tip",
+     "price": "$0.00",
      "as_shown": "December 2026"
     },
     {
@@ -1606,18 +1609,13 @@
      "item": "simple hernia repair",
      "price": "$25.00",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "cat ear tip",
-     "price": "$0.00",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Complete the online cat application; a secure payment link is texted and services must be paid to reserve a slot, then the appointment is emailed. Questions: petfix@petcentralhelps.org. Food distribution: drive-through, second Saturday of each month, 11:00 AM-1:00 PM, while supplies last.",
-   "hours": "Tues-Fri 1:00 PM-5:00 PM; Saturday adoptions by appointment; closed Sunday and Monday",
+   "booking": "Complete the online cat application; a text link for secure payment follows, and paid services reserve the appointment slot, which is sent by email. Questions: petfix@petcentralhelps.org",
+   "hours": "Pet food distribution: second Saturday of each month, 11:00 AM-1:00 PM",
    "open_24h_confirmed": false,
-   "payment": "PetFix services must be paid in advance by secure link.",
-   "species": "cats (dog applications currently closed)",
+   "payment": "Services must be paid in advance to reserve an appointment",
+   "species": "cats (dogs paused)",
    "src": [
     "https://www.petcentralhelps.org/petfix",
     "https://www.petcentralhelps.org/help",
@@ -4135,6 +4133,38 @@
    "species": "dogs and cats",
    "src": [
     "https://www.tailshumanesociety.org/programs/safe-pets/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Highland Pet Hospital Veterinary Care Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Bloomington",
+   "street": "118 Greenwood Ave",
+   "zip": "61704",
+   "phone": "(309) 828-7722",
+   "website": "https://highland-aec-website.vercel.app/",
+   "service_area": "Patients of Highland Pet Hospital and the Animal Emergency Clinic of McLean County, Bloomington-Normal",
+   "run_by": "veterinary practice charitable fund",
+   "about": "A donor-supported charitable fund run through Highland Pet Hospital and its after-hours Animal Emergency Clinic in Bloomington. It helps cover emergency veterinary costs for pet owners who are in financial hardship. Owners first need to have been turned down for financing, the pet needs a good outlook with treatment, and each client can receive help only once, up to a stated maximum per patient. Funds are limited and not guaranteed, and the team talks through eligibility during the visit.",
+   "services": [
+    "help paying emergency veterinary costs",
+    "after-hours emergency care at the Animal Emergency Clinic"
+   ],
+   "eligibility": "Pet has a good prognosis with treatment; owner shows financial hardship; owner has been declined for financing (Cherry, CareCredit, Affirm); owner has not received fund help before. Maximum assistance up to $1,000 per patient.",
+   "prices": [],
+   "booking": "Eligibility is discussed with the team during the visit; call (309) 828-7722.",
+   "hours": "Highland Pet Hospital Mon-Fri 7:00 AM-5:30 PM; Animal Emergency Clinic Mon-Thu 6:00 PM-8:00 AM, Fri 6:00 PM to Mon 8:00 AM, major holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cherry, CareCredit and Affirm financing; cards and cash; payment due at time of service for emergency care",
+   "species": "pets",
+   "src": [
+    "https://highland-aec-website.vercel.app/client-resources/vcf",
+    "https://highland-aec-website.vercel.app/locations",
+    "https://highland-aec-website.vercel.app/client-resources/payment-options"
    ],
    "checked": "December 2026"
   }
