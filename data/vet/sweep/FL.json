@@ -1212,77 +1212,86 @@
    "name": "Spay N Save",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Longwood",
    "street": "988 N Ronald Reagan Blvd",
    "zip": "32750",
    "phone": "407-920-4894",
-   "website": "https://www.spaynsave.org/services.html",
+   "website": "https://www.spaynsave.org/",
    "service_area": "Seminole County and Central Florida, including Lake Mary",
    "run_by": "nonprofit 501(c)(3) clinic",
    "about": "Spay N Save is a nonprofit clinic in Longwood that says it was the first in Seminole County devoted only to low-cost spay and neuter surgery, and it has operated since July 2012 under the Humane Alliance mentoring program. It is not a full-service vet and treats no sick or injured animals. Besides surgery it offers Healthy Pet wellness visits on Tuesdays and Thursdays by appointment, plus microchips with free registration. Booking is online around the clock, with deposits paid at booking.",
    "services": [
-    "low-cost spay and neuter for dogs and cats",
-    "community cat sterilization",
-    "Healthy Pet wellness visits by appointment",
-    "microchipping with free registration",
-    "heartworm and flea medications"
+    "spay and neuter for dogs and cats",
+    "feral and community cat surgery",
+    "wellness clinic and vaccines",
+    "accepts Orange County Animal Services vouchers",
+    "online pharmacy"
    ],
-   "eligibility": "",
+   "eligibility": "Reduced dog surgery price is based on income; proof is required. Feral cats must arrive in a trap. Pets 8 years or older need blood work before surgery.",
    "prices": [
+    {
+     "item": "feral cat spay/neuter",
+     "price": "$45",
+     "as_shown": "December 2026 (home page says it rises to $50 starting 1/5)"
+    },
+    {
+     "item": "feral cat spay/neuter with grant",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "domestic cat spay/neuter with vaccines",
+     "price": "$77",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, income-reduced price (proof required)",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay, standard price",
+     "price": "$310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, income-reduced price (proof required)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter, standard price",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
     {
      "item": "wellness visit exam fee",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "wellness visit with a technician instead of a veterinarian",
-     "price": "$10",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "booking deposit, wellness visit",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "booking deposit, spay/neuter of a domestic cat",
-     "price": "$77",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "booking deposit, spay/neuter of a dog",
+     "item": "required booking deposit, dog",
      "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "senior bloodwork required for pets 8 years and older having surgery",
-     "price": "$125",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "surcharge for flat-faced (brachycephalic) pets having surgery",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "unaltered-pet fee per wellness visit for pets 4 months or older",
-     "price": "$50",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online 24 hours a day or call 407-920-4894 Mon-Fri 9 a.m.-4 p.m.; a deposit is required and is not refunded for no-shows or cancellations under 48 business hours. Rabies vaccine is free with surgery unless a current certificate is shown. Dogs over 90 lbs: call. Surgery slots can be booked 2-3 months ahead.",
-   "hours": "Operating hours Mon-Fri 8 a.m.-5:15 p.m.; wellness visits Tue and Thu 9:30-4:00 by appointment",
+   "booking": "Book online 24 hours a day; phone booking Mon-Fri 9am-4pm. Deposit is due at booking and is not refunded for no-shows or cancellations under 48 business hours.",
+   "hours": "Mon-Fri 8am-5:15pm",
    "open_24h_confirmed": false,
-   "payment": "Deposits by credit or debit card.",
+   "payment": "Deposits by credit or debit card; co-pay assistance grants are advertised.",
    "species": "dogs and cats",
    "src": [
     "https://www.spaynsave.org/services.html",
     "https://www.spaynsave.org/book-your-appointment.html",
-    "https://www.spaynsave.org/about-our-clinic.html"
+    "https://www.spaynsave.org/about-our-clinic.html",
+    "https://www.spaynsave.org/",
+    "https://www.spaynsave.org/spayneuter-price-list.html",
+    "https://www.spaynsave.org/about-us.html",
+    "https://www.spaynsave.org/contact.html"
    ],
    "checked": "December 2026"
   },
@@ -5889,6 +5898,108 @@
     "https://ffhumane.org/clinic-pharmacy/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "VCA Palm Beach Veterinary Specialists 24-Hour Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "West Palm Beach",
+   "street": "3884 Forest Hill Blvd",
+   "zip": "33406",
+   "phone": "561-434-5700",
+   "website": "https://vcahospitals.com/palm-beach-vet-specialists/hospital",
+   "service_area": "Palm Beach County, including Lake Worth",
+   "run_by": "private specialty and emergency hospital (VCA)",
+   "about": "VCA Palm Beach Veterinary Specialists is a referral and emergency hospital in West Palm Beach. Its own site lists the hospital as open 24 hours on every day of the week and describes a 24/7 emergency service for dogs and cats, backed by surgery, internal medicine, neurology, critical care, oncology, rehabilitation and imaging with MRI and CT. It is a full-price specialty hospital, not a low-cost clinic.",
+   "services": [
+    "24/7 emergency and critical care for dogs and cats",
+    "surgery",
+    "internal medicine",
+    "neurology and neurosurgery",
+    "oncology",
+    "rehabilitation",
+    "diagnostic imaging including MRI and CT"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 561-434-5700; the emergency room is open every day around the clock.",
+   "hours": "Open 24 hours, every day",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vcahospitals.com/palm-beach-vet-specialists/hospital",
+    "https://discover.pbcgov.org/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Furry Friends Humane Veterinary Clinic",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Jupiter",
+   "street": "100 Capital St",
+   "zip": "33458",
+   "phone": "(561) 747-5311 ext. 1",
+   "website": "https://ffhumane.org/clinic-pharmacy/",
+   "service_area": "Palm Beach County; open to the public",
+   "run_by": "nonprofit humane rescue organization",
+   "about": "Furry Friends Humane is a nonprofit rescue in Jupiter whose full-service veterinary clinic is open to the public on weekdays; clinic revenue supports the rescue. It offers wellness exams, vaccines, microchips, parasite prevention, spay/neuter, dental care, surgery, lab work and X-rays. The rescue's help page says its clinic offers affordable spay/neuter for dogs and owned cats, and that community cat TNVR surgeries are done on Fridays at its West Palm Beach location. No prices are posted.",
+   "services": [
+    "wellness exams and vaccines",
+    "microchipping",
+    "spay/neuter for dogs and owned cats",
+    "dental and surgery",
+    "on-site lab and digital radiography",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Request an appointment on the clinic page, call (561) 747-5311 ext. 1 or email the clinic.",
+   "hours": "Mon-Fri 8am-5pm; closed Saturday and Sunday",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit is accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ffhumane.org/clinic-pharmacy/",
+    "https://ffhumane.org/resources-need-help/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Veterinary Emergency Group (VEG) Boynton Beach",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Boynton Beach",
+   "street": "2246 N Congress Ave",
+   "zip": "33426",
+   "phone": "(561) 782-8245",
+   "website": "https://veterinaryemergencygroup.com/locations/boynton-beach-fl",
+   "service_area": "Palm Beach County, including Lake Worth",
+   "run_by": "private emergency animal hospital",
+   "about": "Veterinary Emergency Group runs an emergency animal hospital in Boynton Beach, a short drive from Lake Worth. The location page is titled as a 24 hour emergency vet and says it is open 24/7. Palm Beach County Animal Care and Control also lists the hospital on its local emergency hospitals list. This is a full-price emergency hospital, not a low-cost clinic.",
+   "services": [
+    "24/7 emergency veterinary care",
+    "walk-in emergency exams and treatment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk-in emergency care; call (561) 782-8245 to speak with the hospital.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://veterinaryemergencygroup.com/locations/boynton-beach-fl",
+    "https://discover.pbcgov.org/publicsafety/animalcare/Pages/localpetresources.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7628,6 +7739,97 @@
     [
      "Animal Guardians of Brevard",
      "https://www.animalguardiansofbrevard.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Lake Mary": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 17,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Seminole County Animal Services",
+     "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services",
+     "page would not load"
+    ],
+    [
+     "Pet Alliance of Greater Orlando (Sanford clinic)",
+     "https://petallianceorlando.org/",
+     "page would not load"
+    ],
+    [
+     "UrgentVet Lake Mary",
+     "https://urgentvet.com/location/lake-mary-orlando-fl/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Lake Mary",
+     "https://www.banfield.com/veterinarians/fl/lake-mary/lkm",
+     "not low-cost"
+    ],
+    [
+     "Spay N Save",
+     "https://www.spaynsave.org/",
+     "updated"
+    ]
+   ]
+  },
+  "Lake Worth": {
+   "date": "2026-12-14",
+   "examined": 10,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Palm Beach County Animal Care and Control",
+     "https://discover.pbcgov.org/publicsafety/animalcare/",
+     "already have"
+    ],
+    [
+     "Peggy Adams Animal Rescue League Wellness Clinic",
+     "https://www.peggyadams.org/wellnessclinic",
+     "already have"
+    ],
+    [
+     "Peggy's Pantry (Peggy Adams Animal Rescue League)",
+     "https://peggyadams.org/services/pet-resources/peggys-pantry/",
+     "already have"
+    ],
+    [
+     "Kibblez of Love",
+     "https://www.kol-fl.org/",
+     "already have"
+    ],
+    [
+     "VCA Palm Beach Veterinary Specialists",
+     "https://vcahospitals.com/palm-beach-vet-specialists/hospital",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Boynton Beach",
+     "https://veterinaryemergencygroup.com/locations/boynton-beach-fl",
+     "recorded"
+    ],
+    [
+     "Furry Friends Humane Veterinary Clinic",
+     "https://furryfriendsadoption.org/",
+     "recorded"
+    ],
+    [
+     "MidCounty Veterinary Hospital",
+     "https://www.midcountyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Vetco Clinics",
+     "https://vetcoclinics.com/",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare",
+     "https://www.vippetcare.com/",
      "page would not load"
     ]
    ]
