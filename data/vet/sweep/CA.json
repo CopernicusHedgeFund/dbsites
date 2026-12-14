@@ -10619,6 +10619,113 @@
     "https://www.fresnohumane.org/events-vaccine"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Valley Humane Society Phil Scholz Veterinary Surgery Center",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Pleasanton",
+   "street": "120 Spring Street",
+   "zip": "94566",
+   "phone": "(925) 426-8656",
+   "website": "https://valleyhumane.org/surgery-center/",
+   "service_area": "Tri-Valley; public spay/neuter surgeries on Tuesdays",
+   "run_by": "nonprofit humane society (Valley Humane Society, 501c3)",
+   "about": "Valley Humane Society runs the Phil Scholz Veterinary Surgery Center in Pleasanton, which offers public spay and neuter surgery for dogs and cats with published weight-based prices. Surgery includes nail trim, a cone collar and pain medication. Appointments are released one month at a time on the online scheduler, and a deposit is required to book. A limited number of community cat TNR appointments are available, and payment plan options can be arranged by email.",
+   "services": [
+    "dog and cat spay/neuter",
+    "community cat TNR",
+    "vaccines at time of surgery",
+    "microchips at time of surgery"
+   ],
+   "eligibility": "Dogs 6 months to 5 years, cats 4 months to 6 years, all animals 4 to 75 lbs; healthy with no conditions such as heart murmur, seizure history, medication allergies or previous abdominal surgery. Extra fees and review required for flat-faced breeds. Surgery does not include bloodwork or an IV catheter.",
+   "prices": [
+    {
+     "item": "dog spay, 4 to 30.9 lbs",
+     "price": "$380",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 31 to 50 lbs",
+     "price": "$435",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 50.1 to 65 lbs",
+     "price": "$480",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 65.1 to 75 lbs",
+     "price": "$620",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 4 to 30.9 lbs",
+     "price": "$360",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 31 to 50 lbs",
+     "price": "$380",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 50.1 to 65 lbs",
+     "price": "$435",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 65.1 to 75 lbs",
+     "price": "$515",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNR surgery (each)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccination at time of surgery (each)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at time of surgery",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; appointments are released one month at a time (check the first business day of the next month if none are open). Check-in cats 7:30-7:45am, dogs 7:45-8:15am; pickup dogs 3-4pm, cats 3:30-4:30pm. Questions through the online contact form.",
+   "hours": "Tue-Fri 7:30am-5pm; public spay/neuter on Tuesdays",
+   "open_24h_confirmed": false,
+   "payment": "Payment plan options are available; email the surgery center.",
+   "species": "dogs and cats",
+   "src": [
+    "https://valleyhumane.org/surgery-center/",
+    "https://valleyhumane.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -14779,6 +14886,102 @@
     [
      "Los Angeles Animal Services",
      "https://www.laanimalservices.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Pleasanton": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Valley Humane Society Surgery Center",
+     "https://valleyhumane.org/surgery-center/",
+     "recorded"
+    ],
+    [
+     "Valley Humane Society Vaccine Clinic",
+     "https://valleyhumane.org/vaccine-clinic/",
+     "recorded"
+    ],
+    [
+     "Valley Humane Society AniMeals",
+     "https://valleyhumane.org/get-help/get-pet-food-from-animeals/",
+     "recorded"
+    ],
+    [
+     "Valley Humane Society Medical Assistance Fund",
+     "https://valleyhumane.org/donate/medical-assistance-fund/",
+     "no prices or services published"
+    ],
+    [
+     "Tri-Valley Animal Rescue",
+     "https://www.tvar.org/",
+     "not low-cost"
+    ],
+    [
+     "East Bay SPCA pet food pantry",
+     "https://eastbayspca.org/resources/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "Berkeley Humane low-cost resources list",
+     "https://berkeleyhumane.org/community-resources/low-cost-resources/",
+     "already have"
+    ],
+    [
+     "City of Fremont low cost services",
+     "https://www.fremont.gov/government/departments/animal-services/tri-city/animal-shelter/services/low-cost-services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Mission Viejo": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Mission Viejo Animal Services",
+     "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination",
+     "already have"
+    ],
+    [
+     "OC Animal Care",
+     "https://ocpetinfo.com/",
+     "already have"
+    ],
+    [
+     "City of Rancho Santa Margarita and HEART vaccine clinic",
+     "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
+     "already have"
+    ],
+    [
+     "Lake Forest Animal Clinic",
+     "https://lakeforestanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "The Pet Rescue Center pet pantry",
+     "https://www.thepetrescuecenter.org/pet-pantry",
+     "page would not load"
+    ],
+    [
+     "Animal Emergency of South Orange County (Thrive)",
+     "https://www.thrivepetcare.com/locations/california/mission-viejo/animal-urgent-care-soc",
+     "page would not load"
+    ],
+    [
+     "VCA Mission Referral Emergency",
+     "https://vcahospitals.com/mission-referral-emergency",
+     "page would not load"
+    ],
+    [
+     "BrightCare Animal ER",
+     "https://www.brightcarevet.com/",
      "page would not load"
     ]
    ]
