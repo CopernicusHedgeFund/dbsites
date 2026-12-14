@@ -228,6 +228,193 @@
     "https://www.snipidaho.org"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Copper Quill Haven",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Nampa",
+   "street": "3752 E Amity Ave Unit 105",
+   "zip": "83687",
+   "phone": "208-936-4300",
+   "website": "https://copperquillhaven.org/",
+   "service_area": "Canyon County communities",
+   "run_by": "nonprofit (501(c)(3)) spay and neuter clinic",
+   "about": "Copper Quill Haven is a nonprofit clinic in Nampa that focuses on high-quality, high-volume spay and neuter surgery for pets in Canyon County. It says it keeps prices low so cost does not block essential care, supports trap-neuter-return for community cats, and works with shelters and rescues. Surgery is by appointment through an online scheduler, and a separate walk-in vaccine clinic offers rabies and core vaccines at flat prices.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabbit spay and neuter",
+    "rabies, DAPP, Bordetella and FVRCP vaccines",
+    "walk-in vaccine clinic",
+    "microchips",
+    "dewormer",
+    "flea and tick treatment",
+    "nail trims"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "canine neuter, small dog (2-14 lbs)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, medium dog (14-49 lbs)",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter, large dog (50+ lbs)",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, small dog (2-14 lbs)",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, medium dog (14-49 lbs)",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay, large dog (50-99 lbs)",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay (2+ lbs)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter (2+ lbs)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP, DAPP or Bordetella vaccine",
+     "price": "$20 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic consult, first pet (includes free microchip)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic consult, each additional pet (includes free microchip)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with services",
+     "price": "$0 (regularly $20)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book surgery appointments through the online scheduler linked on the website; vaccine clinics are walk-in. Feral cats: the site refers owners to Operation Community Cats.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://copperquillhaven.org/",
+    "https://www.copperquillhaven.org/services",
+    "https://www.copperquillhaven.org/vaccine-clinic",
+    "https://www.copperquillhaven.org/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "East Idaho Spay & Neuter Coalition",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Idaho Falls",
+   "street": "",
+   "zip": "",
+   "phone": "208-206-4735",
+   "website": "https://eastidahospayneuter.org/",
+   "service_area": "Bonneville County and Jefferson County, Idaho",
+   "run_by": "volunteer-run coalition of local animal welfare groups",
+   "about": "The East Idaho Spay & Neuter Coalition was founded in 2016 by local animal welfare groups, including Snake River Animal Shelter and the Idaho Falls Animal Shelter. It is run entirely by volunteers and sells discounted spay and neuter vouchers for cats and dogs to owners who need financial help, with the coalition paying the balance at partner veterinarians. Vouchers are handed out in person at monthly events, and appointments are pre-booked so the owner can pick a slot on the spot.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "pre-booked surgery appointments at partner veterinarians",
+    "monthly in-person voucher distribution in Bonneville and Jefferson counties"
+   ],
+   "eligibility": "Meant for owners who need financial help, but no documentation is required. Feline vouchers are for socialized pets, not community or feral cats. Limit 2 feline vouchers and 1 canine voucher per household. The owner or a designated representative must be present to get a voucher. Jefferson County vouchers are limited to Jefferson County residents.",
+   "prices": [
+    {
+     "item": "Bonneville County cat spay or neuter voucher copay",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bonneville County dog spay voucher copay",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bonneville County dog neuter voucher copay",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Jefferson County cat spay or neuter voucher copay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Jefferson County dog spay voucher copay",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Jefferson County dog neuter voucher copay",
+     "price": "$110",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Bonneville County vouchers are typically given out on the third Wednesday of the month at 10 a.m. and Jefferson County vouchers on the third Friday at 10 a.m., first come first served, in person only; the location is posted on the coalition's Facebook page. Appointments are already pre-booked to choose from.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash only; exact copay due when the voucher is issued and non-refundable if the appointment is missed.",
+   "species": "dogs and cats",
+   "src": [
+    "https://eastidahospayneuter.org/",
+    "https://eastidahospayneuter.org/how-it-works",
+    "https://eastidahospayneuter.org/events"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
