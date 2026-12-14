@@ -3689,6 +3689,211 @@
     "https://dawsoncountyhumanesociety.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Lake Oconee Humane Society Low-Cost Spay/Neuter Clinic and Free Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Greensboro",
+   "street": "1020 Park Avenue, Suite 101",
+   "zip": "30642",
+   "phone": "706-454-1508",
+   "website": "https://lohspets.org/",
+   "service_area": "Greene, Putnam, Hancock, Morgan, Baldwin (Milledgeville), Jasper, Newton, Taliaferro, McDuffie and Columbia counties for the spay/neuter clinic; free vaccine clinics are held at set dates and sites in the same region",
+   "run_by": "nonprofit humane society (formerly Oconee Regional Humane Society)",
+   "about": "A nonprofit humane society in Greensboro that runs a low-cost spay and neuter clinic for households with limited means in a ten-county area that includes Baldwin County. Appointments are requested online or by phone and are confirmed by email. Truly unowned community cats are fixed, vaccinated against rabies and returned at no cost through its trap-neuter-vaccinate-return program. The group also holds free drive-thru and on-site vaccine and microchip clinics, lists partner pantries where pet food can be picked up, and keeps a small emergency fund for minor veterinary care.",
+   "services": [
+    "low-cost spay and neuter for owned cats and dogs",
+    "free trap-neuter-vaccinate-return for unowned community cats",
+    "free vaccine and microchip clinics for qualifying households",
+    "add-on vaccines, tests and microchips at surgery visits",
+    "pet food pickup at the adoption center and listed partner pantries",
+    "emergency medical assistance fund for minor veterinary care"
+   ],
+   "eligibility": "The spay/neuter clinic is for people who take part in public assistance programs (SNAP, WIC, TANF, Medicaid, SSI, Section 8 housing, free or reduced school lunch) or whose annual income is within 200% of the federal poverty level, shown as up to $42,300 for 1 to 2 people and $64,300 for 3 to 4 people. Residents of the listed counties only. The free vaccine clinics use the same kind of public-assistance or income test, take dogs and cats only (at least 3 months old), and require advance registration. The TNVR program is only for truly unowned, unsocialized cats; owned outdoor cats pay the standard fee.",
+   "prices": [
+    {
+     "item": "spay/neuter, owned cat",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, dog up to 50 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, dog 50-75 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, dog 75-100 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, dog over 100 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year vaccine added at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine added at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine added at surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine added at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test added at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV snap test added at surgery",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip added at surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim added at surgery",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning added at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap-neuter-vaccinate-return for unowned community cats",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online (appointments stay pending until staff confirm by email, which can take up to 48 hours) or call 706-454-1508. Each animal needs its own request; dogs over 50 lbs need the weight package added; cats must arrive in a carrier. Free vaccine clinics need advance registration. Community cat TNVR needs an application and an appointment, with a waitlist if full.",
+   "hours": "Monday-Saturday 11 AM to 3 PM or by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Emergency medical assistance fund covers or contributes to minor veterinary care as resources permit; call 706-454-1508.",
+   "species": "dogs and cats",
+   "src": [
+    "https://lohspets.org/clinic/",
+    "https://lohspets.org/tnvr/",
+    "https://lohspets.org/community/pet-food/",
+    "https://lohspets.org/community/medical-assistance/",
+    "https://lohspets.org/events/baldwin-vaccine-clinic-october24/",
+    "https://lohspets.org/events/category/vaccine-clinic/",
+    "https://lohspets.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "National Spay Alliance Savannah",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Savannah",
+   "street": "11 Gateway Blvd South, Suite 18",
+   "zip": "31419",
+   "phone": "",
+   "website": "https://www.nationalspayalliancesavannah.com/",
+   "service_area": "Savannah and the Chatham County area; the clinic says it does not exclude clients by geography or income",
+   "run_by": "nonprofit spay/neuter and primary care clinic (501(c)(3) since 2015)",
+   "about": "A nonprofit clinic in Savannah built around high-volume spay and neuter surgery plus basic low-cost primary care. It has no x-ray machine and does no hospitalization, which it says keeps its prices down. Services include walk-in vaccines and microchips, wellness and sick-pet exams by appointment, in-house lab tests and flea, tick and heartworm products after a brief exam. It serves the public as well as rescue groups and does not limit clients by income or location.",
+   "services": [
+    "spay and neuter packages for dogs and cats",
+    "walk-in vaccines including rabies",
+    "microchipping",
+    "doctor and brief exams",
+    "in-house laboratory testing",
+    "heartworm, flea and tick prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay or neuter package",
+     "price": "$190.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay package",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter package",
+     "price": "$115.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office exam",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brief exam (for flea/tick and heartworm products or heartworm test)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit at booking",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: email info.nsasavannah@gmail.com to book (reply within 24 hours; $100 deposit, non-refundable unless cancelled by email 48 business hours ahead). Vaccines and microchips: walk in, no appointment. Doctor exams: appointment with a deposit equal to the $48 exam fee. Cats must be in separate carriers; no retractable leads.",
+   "hours": "Mon, Tue, Thu, Fri 9:00 AM to 5:00 PM (vaccine walk-in closes for lunch 12:00 to 2:30); closed Wed, Sat, Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash, or credit or debit card with a 4% fee; detailed receipts provided for pet insurance claims.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nationalspayalliancesavannah.com/",
+    "https://www.nationalspayalliancesavannah.com/spayneutervaccines.html",
+    "https://www.nationalspayalliancesavannah.com/vaccine-pricing.html",
+    "https://www.nationalspayalliancesavannah.com/medical-exams.html",
+    "https://www.nationalspayalliancesavannah.com/about.html",
+    "https://www.nationalspayalliancesavannah.com/services.html",
+    "https://www.nationalspayalliancesavannah.com/payment-options.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4489,6 +4694,82 @@
      "CSRA Humane Society",
      "https://www.csrahumane.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Milledgeville": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lake Oconee Humane Society",
+     "https://lohspets.org/",
+     "recorded"
+    ],
+    [
+     "Animal Rescue Foundation (Milledgeville)",
+     "https://animalrescuefoundation.org/",
+     "not low-cost"
+    ],
+    [
+     "Baldwin County government (animal control information)",
+     "https://www.baldwincountyga.com/",
+     "no prices or services published"
+    ],
+    [
+     "Friends of Baldwin County Animal Services",
+     "https://www.gagives.org/organization/Friends-Of-Baldwin-County-Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "Georgia Department of Agriculture DCSP",
+     "https://www.agr.georgia.gov/dog-and-cat-sterilization-program-dcsp",
+     "already have"
+    ]
+   ]
+  },
+  "Pooler": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pet Fix Savannah",
+     "https://humanesocietysav.org/pet-fix-savannah",
+     "already have"
+    ],
+    [
+     "Humane Society for Greater Savannah Pet Food Pantry",
+     "https://humanesocietysav.org/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "National Spay Alliance Savannah",
+     "https://www.nationalspayalliancesavannah.com/",
+     "recorded"
+    ],
+    [
+     "Chatham County Animal Services",
+     "https://animalservices.chathamcountyga.gov/Resources/CommunityResources",
+     "no prices or services published"
+    ],
+    [
+     "Islands Feral Cat Project",
+     "https://islandsferalcatproject.org/about-ifcp/",
+     "no prices or services published"
+    ],
+    [
+     "Pooler Paws",
+     "https://www.poolerpaws.org/",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Savannah",
+     "https://bluepearlvet.com/hospital/savannah-ga/",
+     "not low-cost"
     ]
    ]
   }
