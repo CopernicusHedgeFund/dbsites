@@ -944,6 +944,83 @@
     "https://urgentvet.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Vetco Vaccination Clinic at Petco Waterbury",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Waterbury",
+   "street": "201 Union St",
+   "zip": "06706",
+   "phone": "(203) 596-3623",
+   "website": "https://stores.petco.com/ct/waterbury/vaccinations-waterbury-ct-3757.html",
+   "service_area": "Waterbury and nearby towns; open to anyone",
+   "run_by": "Vetco clinic inside a Petco store",
+   "about": "A vaccination clinic that operates inside the Petco store on Union Street in Waterbury and advertises low-cost pet vaccines. It sells single vaccines, puppy visit packages, adult dog packages, tests and microchips. The page says clinic availability varies, so an appointment is needed to be sure a team is on site, and that these clinics give only routine vaccines and preventive tests, not emergency care.",
+   "services": [
+    "rabies vaccine",
+    "distemper and parvo vaccines",
+    "leptospirosis, bordetella, Lyme and canine influenza vaccines",
+    "heartworm and tick-borne disease test",
+    "microchip",
+    "dewormers",
+    "puppy vaccine packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$54",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1 package",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$289",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the store page; appointment recommended because clinic availability varies. Rabies license fees and local tax are extra.",
+   "hours": "Store hours: Sun 9:00 AM-8:00 PM, Mon-Sat 9:00 AM-9:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/ct/waterbury/vaccinations-waterbury-ct-3757.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1473,6 +1550,82 @@
      "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
      "https://portal.ct.gov/doag",
      "already have"
+    ]
+   ]
+  },
+  "Wallingford": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Wallingford Animal Control",
+     "https://wallingfordct.gov/government/departments/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "The Greater New Haven Cat Project",
+     "https://gnhcp.squarespace.com/low-cost-spayneuter",
+     "already have"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag",
+     "already have"
+    ],
+    [
+     "VIP Petcare Vaccination Clinic",
+     "https://www.vippetcare.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Waterbury": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Waterbury",
+     "https://stores.petco.com/ct/waterbury/vaccinations-waterbury-ct-3757.html",
+     "recorded"
+    ],
+    [
+     "Waterbury Animal Control (Police Department)",
+     "https://www.wtbypd.org/resources/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "Naugatuck Animal Control",
+     "https://www.naugatuckpd.gov/content/157/202/default.aspx",
+     "already have"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/pet-food-pantry-program/",
+     "already have"
+    ],
+    [
+     "City of Waterbury rabies vaccine clinic notice",
+     "https://waterburyct.org/filestorage/103431/106404/106443/10.23.24_Waterbury_Rabies_Vaccine_Clinic.pdf",
+     "page would not load"
     ]
    ]
   }
