@@ -317,6 +317,69 @@
     "https://www.ascmv.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Spay Neuter Action Program (SNAP) New Mexico",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Las Cruces",
+   "street": "2405 Picacho Suite 103",
+   "zip": "88007",
+   "phone": "(575) 524-9265",
+   "website": "https://www.snapnewmexico.org/",
+   "service_area": "Doña Ana County",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "SNAP is a nonprofit that has helped Doña Ana County residents spay or neuter their pets since 1998. Low-income owners of dogs or cats can contact the office in Las Cruces for help. The program works with a list of participating local veterinary clinics, including the county animal shelter, where surgeries are done under its vouchers. SNAP also issues rabies vaccines and microchips. Its website reports 2,236 vouchers issued, 2,086 surgeries, 1,597 rabies vaccines and 1,371 microchips in 2026. The office is open Tuesday through Friday, 11am to 3pm.",
+   "services": [
+    "spay and neuter vouchers",
+    "rabies vaccine",
+    "microchips"
+   ],
+   "eligibility": "Low-income Doña Ana County residents with dogs or cats to be spayed or neutered.",
+   "prices": [],
+   "booking": "Call or email the office; open Tuesday to Friday 11am-3pm.",
+   "hours": "Tue-Fri 11:00am-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snapnewmexico.org/",
+    "https://www.snapnewmexico.org/participating-veterinarians"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "ACTion Programs for Animals Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Las Cruces",
+   "street": "537 N. Solano Dr.",
+   "zip": "88001",
+   "phone": "575-644-0505",
+   "website": "https://apalascruces.org/",
+   "service_area": "Doña Ana County",
+   "run_by": "nonprofit animal rescue",
+   "about": "ACTion Programs for Animals, a Las Cruces nonprofit that rescues dogs and cats, runs the local pet food bank, which it started in 2009 as its pilot program. Volunteers hand out pet food and supplies such as collars, leashes and brushes to Doña Ana County residents on the first and third Saturday of every month, from 9am to 11am at the adoption center on North Solano Drive. New clients only need to bring an ID, and staff explain the requirements, which differ for temporary and long-term use.",
+   "services": [
+    "pet food distribution",
+    "pet supplies"
+   ],
+   "eligibility": "Doña Ana County residents; bring ID. Requirements differ for temporary and long-term use.",
+   "prices": [],
+   "booking": "Come to the distribution; call 575-644-0505 with questions.",
+   "hours": "1st and 3rd Saturday each month, 9am-11am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://apalascruces.org/programs-and-services/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
