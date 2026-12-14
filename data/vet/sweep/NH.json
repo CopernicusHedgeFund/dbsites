@@ -366,6 +366,115 @@
     "https://www.kittyangels.org/spay-neuter.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NH",
+   "name": "UrgentVet Manchester",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Manchester",
+   "street": "2305 Brown Avenue Suite 2",
+   "zip": "03103",
+   "phone": "603-999-4848",
+   "website": "https://urgentvet.com/location/manchester-nh/",
+   "service_area": "Manchester and surrounding area",
+   "run_by": "private urgent care veterinary clinic",
+   "about": "UrgentVet Manchester is a walk-in veterinary urgent care clinic that opens evenings, weekends and holidays, 365 days a year. It treats dogs and cats for non-life-threatening illness and injury and says its care costs up to 40 percent less than an emergency vet. It is not a 24-hour emergency hospital. Owners can save a spot online or walk in, and are taken to a private exam room. The clinic sits near Highway 293.",
+   "services": [
+    "same-day urgent care for illness and injury in dogs and cats",
+    "after-hours and holiday walk-in visits",
+    "online check-in"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Save a spot online or walk in; phone 603-999-4848.",
+   "hours": "3PM-11PM Mon-Fri; 10AM-8PM Sat-Sun; 12PM-8PM holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://urgentvet.com/location/manchester-nh/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Nashua": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Medical Center of New England",
+     "https://www.amcne.com/",
+     "not low-cost"
+    ],
+    [
+     "Humane Society for Greater Nashua",
+     "https://www.hsgn.org/",
+     "page would not load"
+    ],
+    [
+     "Kitty Angels Spay and Neuter Assistance",
+     "https://www.kittyangels.org/spay-neuter.html",
+     "already have"
+    ],
+    [
+     "New Hampshire SPCA Vet Center",
+     "https://nhspca.org/",
+     "page would not load"
+    ],
+    [
+     "New Hampshire Department of Military and Veterans Services pet owner resources",
+     "https://dmavs.nh.gov/transition-and-career-resources-militaryveterans/resources-militaryveteran-pet-owners",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of New Hampshire",
+     "https://www.arlnh.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Manchester": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "UrgentVet Manchester",
+     "https://urgentvet.com/location/manchester-nh/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Center of Manchester",
+     "https://www.vecnh.com/",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of New Hampshire",
+     "https://www.arlnh.org/",
+     "page would not load"
+    ],
+    [
+     "Kitty Angels Spay and Neuter Assistance",
+     "https://www.kittyangels.org/spay-neuter.html",
+     "already have"
+    ],
+    [
+     "New Hampshire SPCA Vet Center",
+     "https://nhspca.org/",
+     "page would not load"
+    ],
+    [
+     "New Hampshire Department of Military and Veterans Services pet owner resources",
+     "https://dmavs.nh.gov/transition-and-career-resources-militaryveterans/resources-militaryveteran-pet-owners",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
