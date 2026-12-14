@@ -1201,6 +1201,215 @@
     "https://mdspca.org/end-of-life-services/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Harford County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fallston",
+   "street": "2208 Connolly Road",
+   "zip": "21047",
+   "phone": "(410) 836-1090",
+   "service_area": "Harford County residents (includes Forest Hill, Bel Air and Aberdeen)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Harford County runs a pantry that gives free dog and cat food to Harford County residents who are struggling to feed their pets, with the aim of keeping pets at home and out of shelters. Visitors show a photo ID with a Harford County address and may come once a month. The pantry is for owned companion animals living in a home; it does not hand out food for community or feral cat colonies and cannot distribute veterinary-prescribed diets. It also takes donations of unopened, unexpired, USA-made food.",
+   "services": [
+    "free dog and cat food for owned pets",
+    "donation drop-off for pet food"
+   ],
+   "eligibility": "Harford County residents in financial need. Bring a driver's license or state-issued ID showing a Harford County address. One visit per month. No veterinary-prescribed food. No food for community or feral cat colonies.",
+   "prices": [],
+   "booking": "Walk in during pantry hours with ID.",
+   "hours": "Mon-Fri 11am-6pm; Sat-Sun 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.harfordshelter.org/services/pet-food-pantry",
+   "src": [
+    "https://www.harfordshelter.org/services/pet-food-pantry",
+    "https://www.harfordshelter.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Harford County Low-Cost Vaccine and Microchip Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fallston",
+   "street": "2208 Connolly Road",
+   "zip": "21047",
+   "phone": "(410) 836-1090",
+   "service_area": "Pop-up clinics at fire companies and similar sites around Harford County; dates posted by the society",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Harford County holds public pop-up clinics at community sites such as volunteer fire companies, offering discounted core vaccines, microchips, dewormer and nail trims for dogs, cats and ferrets. The society began them in August 2023 because many owners could not afford routine care. A February 2025 clinic with the Harford County Health Department and a mobile pet care company handled 279 dogs, 147 cats and 2 ferrets in four hours. Dates are announced on the society's site; the society says it offers no public veterinary services at its shelter.",
+   "services": [
+    "rabies vaccines for dogs, cats and ferrets",
+    "distemper and Bordetella vaccines",
+    "microchips",
+    "dewormer",
+    "nail trims"
+   ],
+   "eligibility": "The November 2023 clinic notice said animals had to be at least 4 months old, dogs on a non-retractable leash and collar, cats and ferrets in carriers. Check the current notice for each clinic.",
+   "prices": [
+    {
+     "item": "vaccine, each (Nov 2023 clinic)",
+     "price": "$10",
+     "as_shown": "November 2023 clinic notice"
+    },
+    {
+     "item": "microchip with registration (Nov 2023 clinic)",
+     "price": "$25",
+     "as_shown": "November 2023 clinic notice"
+    }
+   ],
+   "booking": "The November 2023 clinic took no appointments, first come first served while supplies lasted; see harfordshelter.org for current dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit/debit accepted at the November 2023 clinic.",
+   "species": "dogs, cats and ferrets",
+   "website": "https://www.harfordshelter.org/",
+   "src": [
+    "https://www.harfordshelter.org/?p=21954",
+    "https://www.harfordshelter.org/news-events/2025/02/430-pets-vaccinated-at-clinic-hosted-by-humane-society-of-harford-county",
+    "https://www.harfordshelter.org/services/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "All Paws Animal Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Perryville",
+   "street": "1098 Principio Furnace Road",
+   "zip": "21903",
+   "phone": "410-642-6396",
+   "service_area": "Cecil County and nearby; takes cats from feral colony caretakers for trap-neuter-return",
+   "run_by": "private veterinary clinic that advertises low-cost spay/neuter",
+   "about": "All Paws Animal Wellness Clinic in Perryville says it offers low-cost spay and neuter for cats and dogs along with exams, vaccines, parasite prevention, microchips, bloodwork, fecal tests and dental care. It runs a cats-only spay/neuter voucher program and works with feral cat colony caretakers, spaying or neutering, ear-tipping, rabies-vaccinating and deworming trapped cats. Everything is by appointment; surgery check-in is 7:30 to 8:30am with same-day pickup.",
+   "services": [
+    "low cost spay/neuter for cats and dogs",
+    "cat spay/neuter voucher",
+    "feral cat trap-neuter-return",
+    "vaccinations",
+    "microchips",
+    "dental scaling and extractions",
+    "exams and bloodwork"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$170.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$190.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat ear dock and ear tattoo",
+     "price": "N/C",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-50 lbs",
+     "price": "$400.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-100 lbs",
+     "price": "$500.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 100 lbs",
+     "price": "$600.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter voucher (includes rabies vaccine, deworming, ear tattoo)",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness or sick exam",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with 1 year HomeAgain",
+     "price": "$65.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccinations and surgeries by appointment only; call the clinic. Cat voucher is bought online and the PayPal receipt brought to the appointment.",
+   "hours": "Mon 10am-5pm appts; Tue-Wed 7:30am-4pm (surgery by appt); Thu 11am-6pm appts; some Fridays by appt; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "http://www.allpawsawc.net/",
+   "src": [
+    "http://www.allpawsawc.net/",
+    "http://www.allpawsawc.net/services-and-fees-",
+    "http://www.allpawsawc.net/low-cost-spayneuter-voucher---cats-only",
+    "http://www.allpawsawc.net/location"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Shadow Cats TNR",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Abingdon",
+   "phone": "(443) 390-6676",
+   "service_area": "Harford County, MD",
+   "run_by": "volunteer-run nonprofit (501(c)(3)), formerly Best Friends in Harford County",
+   "about": "Shadow Cats TNR is a volunteer and foster based group serving Harford County that traps, neuters, vaccinates and returns community cats, funded by donations and a Maryland Department of Agriculture grant. For pet owners it offers low-cost cat spay/neuter with rabies and distemper vaccination through partner veterinary offices, with microchip and FeLV/FIV testing available for an extra charge. Its free pet spay/neuter program is temporarily suspended for lack of funds. It helps with cats only and cannot help with dogs, and says it generally cannot assist outside Harford County. The group has no facility; the phone is voicemail only.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "low cost cat spay/neuter with rabies and distemper vaccines",
+    "microchip and FeLV/FIV test for an extra charge"
+   ],
+   "eligibility": "Harford County cats; kittens and cats must be at least 3 months old and at least 3 lbs. Dogs not served. Free pet spay/neuter program suspended at time of reading.",
+   "prices": [],
+   "booking": "Apply for pet spay/neuter or report community cats needing TNR through the sign-up forms on the group's site; phone is voicemail only.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "website": "https://shadowcatstnr.org/",
+   "src": [
+    "https://shadowcatstnr.org/services-resources",
+    "https://shadowcatstnr.org/about",
+    "https://shadowcatstnr.org/contact"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1552,6 +1761,102 @@
      "Maryland Department of Agriculture Spay and Neuter Grants Program",
      "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
      "already have"
+    ]
+   ]
+  },
+  "Forest Hill": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Harford County Pet Food Pantry",
+     "https://www.harfordshelter.org/services/pet-food-pantry",
+     "recorded"
+    ],
+    [
+     "Humane Society of Harford County Low-Cost Vaccine and Microchip Clinics",
+     "https://www.harfordshelter.org/",
+     "recorded"
+    ],
+    [
+     "All Paws Animal Wellness Clinic",
+     "http://www.allpawsawc.net/",
+     "recorded"
+    ],
+    [
+     "Shadow Cats TNR",
+     "https://shadowcatstnr.org/",
+     "recorded"
+    ],
+    [
+     "Animal Emergency Hospital of Bel Air",
+     "https://marylandpetemergency.com",
+     "already have"
+    ],
+    [
+     "Chesapeake Feline Association",
+     "https://www.chesapeakefelineassociation.org/spayneuter.html",
+     "page would not load"
+    ],
+    [
+     "Harford County Health Department",
+     "https://www.harfordcountyhealth.com/",
+     "no prices or services published"
+    ],
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/veterinary-clinic/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://mdspca.org/spay-neuter/",
+     "already have"
+    ]
+   ]
+  },
+  "Friendship Village": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hanna's Clinic at Montgomery County Humane Society",
+     "https://www.mchumane.org/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Montgomery County Office of Animal Services Wellness Vaccine Clinic",
+     "https://www.montgomerycountymd.gov/animal-services-adoption-center",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Montgomery County Chompers Pet Food Bank",
+     "https://awlmc.org/",
+     "already have"
+    ],
+    [
+     "Montgomery County Partners for Animal Well-Being (MCPAW)",
+     "https://mcpawmd.org/",
+     "already have"
+    ],
+    [
+     "Montgomery County Humane Society Pet Food Pantry",
+     "https://www.mchumane.org/pet-food-pantry",
+     "page would not load"
+    ],
+    [
+     "Livewell Animal Hospital of Chevy Chase",
+     "https://www.livewellanimal.com/our-locations/washington-dc/chevy-chase/patient-resources/insurance-payment-options",
+     "not low-cost"
+    ],
+    [
+     "Montgomery County Animal Services free vets list",
+     "https://www.montgomerycountymd.gov/animalservices/Resources/Files/freevets.pdf",
+     "page would not load"
     ]
    ]
   }
