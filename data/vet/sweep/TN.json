@@ -1506,6 +1506,171 @@
     "https://atime4paws.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "East Tennessee Spay & Neuter (ETSN) Spay and Neuter Sign-up Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Elizabethton",
+   "street": "",
+   "zip": "37644",
+   "phone": "423-289-5548",
+   "website": "https://www.etnspay-neuter.org/",
+   "service_area": "Carter County and the Tri-Cities area; residents of any county may sign up",
+   "run_by": "nonprofit (501(c)3)",
+   "about": "East Tennessee Spay & Neuter is an Elizabethton nonprofit that arranges low-priced spay and neuter surgery for dogs and cats. Owners sign up in person at the group's table in Elizabethton and pay at sign-up; the surgery itself is done at the Bristol Humane Society clinic in Bristol, VA, about a 45 minute drive away, and pets stay overnight. The group says it is not affiliated with any clinic, shelter or humane society, and relies on donations, grants and volunteers. It reports more than 7,000 pets fixed so far.",
+   "services": [
+    "low-cost spay and neuter surgery for dogs and cats",
+    "rabies shot and supplemental pain injection included in the price",
+    "scheduling help for surgery at the Bristol Humane Society",
+    "transport-assisted appointment dates for a $5 processing fee"
+   ],
+   "eligibility": "Residents of any county are welcome. Low-income Carter County residents may get lower or discounted fees when funds are available: household income must be $30,000 or less per year, with current proof of income and current proof of Carter County residency. Pets must be healthy, 12 weeks to 7 years old and at least 4 lbs; no nursing females; dogs in heat and flat-faced breeds such as Pugs or Persians are not accepted.",
+   "prices": [
+    {
+     "item": "dog spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "discount if current rabies certificate is shown",
+     "price": "$10 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnant female spay surcharge",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "In-person sign-up only (not by phone or online) at 150 E. Elk Ave., Elizabethton, on the 1st and 3rd Saturdays of each month, 10 AM to 1 PM; new sign-ins stop at 12:45 PM. Payment due at sign-up. You then receive a certificate and book the surgery date with the Bristol Humane Society, or take an ETSN-provided date.",
+   "hours": "Sign-up 1st and 3rd Saturdays, 10 AM-1 PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash or debit/credit card (no checks); $3 extra processing fee on cards.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.etnspay-neuter.org/spay-neuter-assistance",
+    "https://www.etnspay-neuter.org/",
+    "https://www.etnspay-neuter.org/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "East Tennessee Spay & Neuter (ETSN) Critter Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Elizabethton",
+   "street": "",
+   "zip": "37644",
+   "phone": "423-289-5548",
+   "website": "https://www.etnspay-neuter.org/",
+   "service_area": "Carter County: Roan Mountain, Johnson City (Happy Valley), Elizabethton and Hampton host sites; open to everyone",
+   "run_by": "nonprofit (501(c)3)",
+   "about": "The Critter Care Clinic is a mobile low-cost vaccination and wellness clinic run by East Tennessee Spay & Neuter. It travels on a published 2026 schedule to four host locations in the Carter County and Johnson City area, serving first come, first served with no reservations and a daily limit of 25 pets. It offers vaccines, heartworm and FIV/FeLV testing, preventives, microchips and basic wellness checks, and does not perform surgery or euthanasia.",
+   "services": [
+    "rabies and combination vaccines",
+    "bordetella vaccine",
+    "heartworm and FIV/FeLV tests",
+    "flea, tick and heartworm preventives",
+    "microchipping and registration",
+    "wellness checkups, nail trims, deworming"
+   ],
+   "eligibility": "Open to everyone; first come, first served. Dogs on leashes, cats in secure carriers.",
+   "prices": [
+    {
+     "item": "rabies 1-year vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine combo vaccine (DA PPv+L4)",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline combo vaccine (HCPCh+FeLV)",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies plus combo vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness checkup",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping and registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (canine)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test (feline)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming treatment",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea and tick preventative (30 day)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up, first come, first served, no reservations. Sign-in closes 60 minutes before the scheduled end time or when 25 pets are seen.",
+   "hours": "2026 schedule on 1st-4th Saturdays at four host sites: Roan Mountain Community Park (146 Carter St.), Happy Valley Elementary (1840 Milligan Hwy, Johnson City), First United Methodist Church (325 East E St., Elizabethton), Harmony Baptist Church (3405 Gap Creek Rd., Hampton); typically 10am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.etnspay-neuter.org/critter-care-cruiser",
+    "https://www.etnspay-neuter.org/our-programs"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
