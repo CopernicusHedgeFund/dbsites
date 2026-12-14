@@ -6382,6 +6382,86 @@
     "https://www.fortbendcountytx.gov/government/departments/health-and-human-services/animal-services/community-involvement-and-outreach/trap-neuter-return-and-shelter-neuter-return"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Animal Protection League Low Cost Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "Sulphur Springs",
+   "phone": "(903) 753-7387",
+   "website": "https://aplspayneuter.org/",
+   "service_area": "Northeast Texas and nearby areas, with rotating clinic stops in about 42 towns including Texarkana, Marshall, Kilgore, Canton, Commerce and Emory",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "The Animal Protection League is a nonprofit based in Sulphur Springs that runs low-cost spay, neuter and vaccination clinics at set stops across northeast Texas, using parking lots and store sites. Its Texarkana stop is at the PetSmart on Richmond Road, with dates posted on its locations page. Vaccines, microchips and parasite preventives are walk-in from 10 am to 2 pm, while sterilization surgery must be booked ahead online or by phone. It says it receives no local, state or federal funding. It does not operate on dogs over 80 pounds or on pets older than 5 years.",
+   "services": [
+    "spay and neuter by appointment",
+    "walk-in vaccines with dog and cat vaccine packages",
+    "microchips including lifetime registration",
+    "heartworm, flea and tick preventives",
+    "nail trims",
+    "heartworm tests"
+   ],
+   "eligibility": "Spay and neuter by appointment only. No surgery on pets over 5 years old, dogs over 80 pounds, or Great Danes over 8 months. Surgeries start at 12 weeks of age. Dogs must be leashed or in a carrier and cats in a carrier; food and water withheld after midnight before surgery.",
+   "prices": [
+    {
+     "item": "neuter, male dog 2.0-79.9 lb",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay, female dog 2.0-79.9 lb",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter, male cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay, female cat",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine given at time of surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at time of surgery (includes lifetime registration)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine vaccine package (rabies, distemper/parvo, bordetella)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline vaccine package (rabies, FVRCP, leukemia)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book surgery online through the Book Now page or call 903-440-4911; vaccine clinics are walk-in 10 am-2 pm. Check the locations page for dates at the Texarkana PetSmart (117 Richmond Rd).",
+   "hours": "Vaccine clinics 10 am-2 pm on posted dates; surgery check-in 9:00 am, check-out 3:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "Visa, Mastercard, Discover or cash; no checks",
+   "species": "dogs and cats",
+   "src": [
+    "https://aplspayneuter.org/",
+    "https://aplspayneuter.org/Locations.html",
+    "https://aplspayneuter.org/Vaccination-Fees.html",
+    "https://aplspayneuter.org/Surgery-Appointments.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
