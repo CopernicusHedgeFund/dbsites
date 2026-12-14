@@ -139,6 +139,109 @@
     "https://sfhumanesociety.org/services/guardian-assistance/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "San Juan Animal League",
+   "kinds": [
+    "bill_help",
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Farmington",
+   "website": "https://sanjuananimalleague.org/",
+   "service_area": "San Juan County, NM and the Four Corners region",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "San Juan Animal League is a Farmington-area nonprofit working for companion animals in San Juan County. It runs appointment-only vaccine clinics with a posted price list, arranges affordable spay and neuter surgery through a partner veterinary clinic in Bloomfield, offers free trap-neuter-return for community cats in the county (donations fund it), and keeps an emergency fund that helps with part of the bill for traumatic or life-threatening injuries treated at partner veterinarians. Its page on the state-funded free spay/neuter program says that funding is discontinued indefinitely.",
+   "services": [
+    "low-cost vaccine clinics by appointment",
+    "1-year and 3-year rabies vaccines",
+    "microchips",
+    "affordable spay and neuter through Angels Among Us veterinary clinic in Bloomfield",
+    "free trap-neuter-return for community cats in San Juan County",
+    "emergency financial assistance for traumatic injuries"
+   ],
+   "eligibility": "Emergency fund covers traumatic injury or life-threatening acute conditions (for example being shot or hit by a car) treated by a partner veterinarian; chronic issues, vaccinations, spay/neuter, ear conditions, parvovirus, dental care, rashes, cherry eye, heartworm treatment and torn ACL are not covered, and owners pay part of the bill. Angels Among Us surgery: dogs over 70 pounds are not accepted and forfeit the deposit; pets with fleas or ticks are turned away; proof of current vaccinations required. Wolves and wolf-hybrids and coyote-hybrids are not accepted.",
+   "prices": [
+    {
+     "item": "dog combo vaccine (distemper-adenovirus type 2-parainfluenza-parvovirus)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat combo vaccine (rhinotracheitis-calici-panleukopenia)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies vaccine",
+     "price": "$11.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3 year rabies vaccine (pets 2 years and older)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at vaccine clinic",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 70 pounds (Angels Among Us, Bloomfield)",
+     "price": "$230.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 70 pounds (Angels Among Us, Bloomfield)",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (Angels Among Us, Bloomfield)",
+     "price": "$160.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (Angels Among Us, Bloomfield)",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines at surgery (FVRCP, DA2PPv, 1 year rabies)",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at surgery",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinics are by appointment only: sign up and pay online for each pet; no refund without 48 hours notice. Spay/neuter: book through the Angels Among Us page; slots are limited and scheduling runs about 1 to 2 months out; surgery drop-off 11am-1pm at 664 E. Broadway, Bloomfield. Emergency fund: submit the emergency assistance application and email sanjuananimalleague@gmail.com. TNR: email the same address.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sanjuananimalleague.org/",
+    "https://sanjuananimalleague.org/vaccination-clinics/",
+    "https://sanjuananimalleague.org/spay-and-neuter/",
+    "https://sanjuananimalleague.org/spay-and-neuter/angels-among-us-clinic/",
+    "https://sanjuananimalleague.org/emergency-financial-assistance/",
+    "https://sanjuananimalleague.org/tnr/",
+    "https://sanjuananimalleague.org/spay-and-neuter/low-income-spay-neuter-application/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
