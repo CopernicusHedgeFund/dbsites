@@ -9232,6 +9232,77 @@
     "https://vcahospitals.com/petcare-east/specialty/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Tracy Animal Services Sunday Vaccine Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Tracy",
+   "street": "2375 Paradise Rd",
+   "zip": "95304",
+   "phone": "(209) 831-6364",
+   "website": "https://www.cityoftracy.org/I-Want-To/View/Animal-Shelter-Services",
+   "service_area": "Tracy shelter; page does not limit the clinic to residents",
+   "run_by": "city police department animal services unit",
+   "about": "Tracy Animal Services, part of the city police department, runs the city animal shelter on Paradise Road. The shelter page lists a recurring vaccine clinic held at the shelter every Sunday afternoon. The page does not publish prices or eligibility for the clinic. The shelter also issues dog licenses ($37 per year) and requires rabies vaccination for dogs over four months old under city code.",
+   "services": [
+    "vaccine clinic at the shelter on Sundays",
+    "dog licensing",
+    "rabies vaccine/voucher included with dog adoptions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Page lists the Sunday clinic; call the shelter at (209) 831-6364 to confirm what is offered. Shelter appointments can be booked online; walk-ins welcome.",
+   "hours": "Clinic Sundays 1:00pm-2:30pm; shelter Tue-Sun 12pm-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityoftracy.org/I-Want-To/View/Animal-Shelter-Services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Friends of Upland Animal Shelter Free Community Cat TNR and Microchips",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Upland",
+   "street": "1275 San Bernardino Rd",
+   "zip": "91786",
+   "phone": "(909) 931-4185",
+   "website": "https://friendsofuplandanimalshelter.wildapricot.org/",
+   "service_area": "Upland residents and businesses (TNR); microchips open to anyone",
+   "run_by": "nonprofit that operates the Upland Animal Shelter for the city",
+   "about": "Friends of Upland Animal Shelter, a 501(c)(3), operates the city's Upland Animal Shelter. Its trap-neuter-return program spays and neuters unowned, free-roaming cats at no charge to Upland residents and businesses. Anyone can have a pet microchipped at the shelter for $35 by calling for an appointment. The shelter also posts adoption fees that include spay/neuter, vaccines and a microchip.",
+   "services": [
+    "free trap, neuter/spay, return for community cats",
+    "microchipping",
+    "dog licensing for Upland residents"
+   ],
+   "eligibility": "TNR is free to Upland residents and businesses for unowned, free-roaming cats.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Microchips daily by appointment; call (909) 931-4185.",
+   "hours": "Dog licensing daily 11:00 a.m. to 5:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (TNR); dogs and cats (microchips)",
+   "src": [
+    "https://friendsofuplandanimalshelter.wildapricot.org/TNR",
+    "https://friendsofuplandanimalshelter.wildapricot.org/fees",
+    "https://friendsofuplandanimalshelter.wildapricot.org/about"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12946,6 +13017,77 @@
      "Sonoma County Animal Services Love Me Fix Me Spay and Neuter Programs",
      "https://sonomacounty.ca.gov/",
      "already have"
+    ]
+   ]
+  },
+  "Tracy": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Tracy Animal Services",
+     "https://www.cityoftracy.org/I-Want-To/View/Animal-Shelter-Services",
+     "recorded"
+    ],
+    [
+     "Animal Protection League Stockton",
+     "https://www.sjgov.org/department/bos/board-news/board-news-detail/2024/01/24/board-approves-district4-funds-for-mobile-s",
+     "recorded"
+    ],
+    [
+     "City of Stockton Animal Services",
+     "https://www.stocktonca.gov/services/animal_services/",
+     "already have"
+    ],
+    [
+     "San Francisco SPCA Stockton Mobile Vaccine Clinic",
+     "https://www.sfspca.org/press-releases/san-francisco-spca-stockton-animal-shelter-and-other-partners-to-host-free-mobile-",
+     "no prices or services published"
+    ],
+    [
+     "VCA Old River Animal Hospital",
+     "https://vcahospitals.com/old-river/hospital",
+     "not low-cost"
+    ],
+    [
+     "San Joaquin County Sheriff Animal Services",
+     "https://sjsheriff.org/animal-services",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Upland": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 15,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Friends of Upland Animal Shelter",
+     "https://friendsofuplandanimalshelter.wildapricot.org/",
+     "recorded"
+    ],
+    [
+     "City of Upland Animal Services",
+     "https://uplandca.gov/spay-neuter-your-pet",
+     "page would not load"
+    ],
+    [
+     "San Bernardino County Animal Sterilization Assistance Program",
+     "https://animalcare.sbcounty.gov/animal-sterilization-assistance-program/",
+     "already have"
+    ],
+    [
+     "Inland Valley Humane Society and SPCA",
+     "https://ivhsspca.org/low-cost-vet/",
+     "already have"
+    ],
+    [
+     "San Bernardino County Animal Care Mobile Services",
+     "https://animalcare.sbcounty.gov/event/animal-care-mobile-services",
+     "no prices or services published"
     ]
    ]
   }
