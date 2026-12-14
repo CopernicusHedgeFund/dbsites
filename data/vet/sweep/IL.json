@@ -3317,6 +3317,103 @@
     "https://search.211dupage.gov/search/e7fe7b9c-a1f2-54d9-a893-2e5174e99efa"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Vetco Vaccination Clinic at Petco Oak Lawn",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Oak Lawn",
+   "street": "6220 W 95th St",
+   "zip": "60453",
+   "phone": "(708) 430-4400",
+   "website": "https://stores.petco.com/il/oak-lawn/vaccinations-oaklawn-il-868.html",
+   "service_area": "Oak Lawn and the southwest Chicago suburbs",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on West 95th Street in Oak Lawn. The page is titled low-cost pet vaccinations and lists puppy series, dog package and single-vaccine prices, plus a microchip price. Clinic availability varies, so the page says to book an appointment to be sure a clinic is onsite. Only routine vaccines and preventive tests are given; emergencies are referred to an emergency hospital.",
+   "services": [
+    "puppy vaccine series and bundle",
+    "dog vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test",
+    "microchip",
+    "dewormer"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza H3N2 and H3N8 (dog)",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog All-Age Bundle",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$269",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page (Book Now). Rabies license fees and state or local tax are extra; proof of prior vaccination is required for a 3-year rabies vaccine.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 9:00 AM-8:00 PM; vaccine clinic availability varies, book ahead",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/il/oak-lawn/vaccinations-oaklawn-il-868.html",
+    "https://stores.petco.com/vaccination-clinics/il/oak-lawn"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3923,6 +4020,87 @@
     ],
     [
      "Feral Fixers NFP",
+     "",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Oak Lawn": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Oak Lawn",
+     "https://stores.petco.com/il/oak-lawn/vaccinations-oaklawn-il-868.html",
+     "recorded"
+    ],
+    [
+     "Cook County Spay and Neuter Rebate Program",
+     "https://www.cookcountyil.gov/node/5883",
+     "already have"
+    ],
+    [
+     "Cook County Animal and Rabies Control Spay and Neuter Program",
+     "https://www.cookcountyil.gov/node/2277",
+     "already have"
+    ],
+    [
+     "Cook County Vets and Pets Clinics",
+     "https://www.cookcountyil.gov/vetsandpets",
+     "already have"
+    ],
+    [
+     "Cook County Partners in Prevention Clinics",
+     "https://www.cookcountyil.gov/node/2259",
+     "already have"
+    ],
+    [
+     "South Suburban Humane Society Low-Cost Vet Clinic",
+     "https://southsuburbanhumane.org/low-cost-vet-clinic",
+     "already have"
+    ],
+    [
+     "Chicago Animal Care and Control vaccine clinic dates",
+     "https://www.chicago.gov/city/en/depts/cacc/supp_info/low_cost_pet_vaccineclinicdates.html",
+     "page would not load"
+    ]
+   ]
+  },
+  "O'Fallon": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "St. Clair County Animal Services",
+     "https://www.stclaircountyil.gov/Departments/AnimalServices",
+     "already have"
+    ],
+    [
+     "St. Clair County Animal Services community resources list",
+     "https://www.stclaircountyil.gov/departments/animal-services/resources",
+     "already have"
+    ],
+    [
+     "Paws for a Cause Vet Care (formerly Spay Illinois)",
+     "https://www.spayillinois.org",
+     "already have"
+    ],
+    [
+     "Bi-State Pet Food Pantry",
+     "https://www.bistatepetfoodpantry.org/need-help/",
+     "no prices or services published"
+    ],
+    [
+     "Metro-east rescues pet surrender article",
+     "https://www.aol.com/articles/metro-east-rescues-see-spike-112000029.html",
+     "page would not load"
+    ],
+    [
+     "Hartz Second Chance",
      "",
      "no prices or services published"
     ]
