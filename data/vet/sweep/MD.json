@@ -1217,21 +1217,21 @@
    "street": "2208 Connolly Road",
    "zip": "21047",
    "phone": "(410) 836-1090",
-   "service_area": "Harford County residents (includes Forest Hill, Bel Air and Aberdeen)",
+   "website": "https://www.harfordshelter.org/services/pet-food-pantry",
+   "service_area": "Harford County residents",
    "run_by": "nonprofit humane society",
-   "about": "The Humane Society of Harford County runs a pantry that gives free dog and cat food to Harford County residents who are struggling to feed their pets, with the aim of keeping pets at home and out of shelters. Visitors show a photo ID with a Harford County address and may come once a month. The pantry is for owned companion animals living in a home; it does not hand out food for community or feral cat colonies and cannot distribute veterinary-prescribed diets. It also takes donations of unopened, unexpired, USA-made food.",
+   "about": "The Humane Society of Harford County runs a pet food pantry at its Fallston shelter that gives free food to Harford County residents who are struggling to feed their pets, with the stated goal of keeping pets in homes and out of shelters. Visitors bring a driver's license or state ID showing a Harford County address and may come once a month. Food prescribed by a veterinarian is not given out, and the pantry does not serve community or feral cat colonies. The pantry also accepts donated dog and cat food during its open hours.",
    "services": [
-    "free dog and cat food for owned pets",
-    "donation drop-off for pet food"
+    "free pet food for owners in financial need",
+    "pet food donation drop-off"
    ],
-   "eligibility": "Harford County residents in financial need. Bring a driver's license or state-issued ID showing a Harford County address. One visit per month. No veterinary-prescribed food. No food for community or feral cat colonies.",
+   "eligibility": "Harford County residents in financial need with a driver's license or state ID showing a Harford County address; one visit per month; owned companion animals only; no prescription diets; no feral or community cat colonies.",
    "prices": [],
-   "booking": "Walk in during pantry hours with ID.",
+   "booking": "Walk in during pantry hours with ID showing a Harford County address.",
    "hours": "Mon-Fri 11am-6pm; Sat-Sun 10am-5pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
-   "website": "https://www.harfordshelter.org/services/pet-food-pantry",
    "src": [
     "https://www.harfordshelter.org/services/pet-food-pantry",
     "https://www.harfordshelter.org/"
@@ -2199,6 +2199,129 @@
     "https://sunshinesfriends.org/local-vet-resources/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Small Miracles Cat & Dog Rescue",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Ellicott City",
+   "street": "10236 Baltimore National Pike",
+   "zip": "21042",
+   "phone": "410-461-0516",
+   "website": "https://www.smallmiraclesrescue.org/",
+   "service_area": "Howard County, Maryland and nearby areas",
+   "run_by": "private nonprofit (501(c)(3)) cat and dog rescue",
+   "about": "Small Miracles is a nonprofit cat and dog shelter on Route 40 West in Ellicott City, in Howard County. Besides adoptions, it now runs a low-cost spay and neuter clinic for the public, covering cats and dogs up to 100 pounds, booked through an online appointment page or a QR code on its services page. The listed surgery fees go up with a dog's weight, and cones are required for an extra fee. The shelter also posts set vaccination hours on two weekdays and asks owners to bring earlier vaccination records. Rabies shots depend on availability, so people phone first.",
+   "services": [
+    "low-cost spay and neuter for cats and dogs up to 100 lbs",
+    "vaccinations during posted vaccination hours (Tuesday and Friday)",
+    "rabies vaccine by phone confirmation",
+    "pet adoption"
+   ],
+   "eligibility": "Cats and dogs up to 100 lbs for spay/neuter. Bring prior vaccination records to vaccination hours. Call during adoption hours to confirm rabies vaccine availability.",
+   "prices": [
+    {
+     "item": "cat spay/neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 4-30 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 31-60 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter, 60-100 lbs",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cone (required)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Make a spay/neuter appointment through the online link or QR code on the services page; the site says fees are subject to change. For rabies vaccine call 410-461-0516 during adoption hours.",
+   "hours": "Adoption hours: Tue 11am-3pm, Thu 5pm-8pm, Fri 11am-3pm, Sat 11am-4pm, Sun noon-3pm; closed Mon and Wed. Vaccination hours: Tue 11am-3pm, Fri 11am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.smallmiraclesrescue.org/",
+    "https://www.smallmiraclesrescue.org/services.shtml",
+    "https://www.smallmiraclesrescue.org/contact.shtml"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "VEG Columbia (Veterinary Emergency Group) Elkridge",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Elkridge",
+   "street": "6630a Marie Curie Drive",
+   "zip": "21075",
+   "phone": "(410) 690-4670",
+   "website": "https://www.veg.com/lp/columbia",
+   "service_area": "Howard County, Columbia, Ellicott City and south Baltimore area",
+   "run_by": "private emergency and urgent care hospital",
+   "about": "Veterinary Emergency Group's Columbia hospital sits in Elkridge, just east of Columbia, in the Howard County area close to Ellicott City. Its own page says it is open 24 hours a day, seven days a week, including holidays, with walk-in service and no appointment needed. It treats dogs, cats, birds, reptiles, chinchillas and other exotic pets. Staff triage arrivals right away, and owners may stay with their pet during treatment. Not a low-cost clinic; listed for after-hours emergencies.",
+   "services": [
+    "24-hour emergency care",
+    "urgent care",
+    "walk-in triage",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time or call (410) 690-4670; no appointment needed.",
+   "hours": "Open 24 hours a day, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats, birds, reptiles, chinchillas and other exotics",
+   "src": [
+    "https://www.veg.com/lp/columbia"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Harford Hounds, Inc.",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "",
+   "service_area": "Harford County, Maryland",
+   "run_by": "volunteer-supported nonprofit-style organization (Harford Hounds, Inc.)",
+   "about": "Harford Hounds helps Harford County dog owners get low-cost spay and neuter appointments at supporting clinics outside the county, since its site says no clinic inside Harford County currently offers low-cost surgery. In many cases it also arranges transport. The package covers the surgery, an e-collar cone, take-home anti-inflammatory medicine and a nail trim, with low-cost vaccines if needed alongside surgery and low-cost microchipping available. Owners email details about the dog, complete forms and pay in cash before services. Cats are sent to Shadow Cats TNR instead.",
+   "services": [
+    "help booking low-cost dog spay/neuter at partner clinics",
+    "transport to the clinic in many cases",
+    "low-cost vaccines with surgery if needed",
+    "low-cost microchipping"
+   ],
+   "eligibility": "Harford County residents; dogs only (cat owners are referred to Shadow Cats TNR). Support is described on the site as limited.",
+   "prices": [],
+   "booking": "Email the organization with subject Spay or Neuter and include owner name and phone, dog name, gender, age or birth date, description or breed, and weight. Forms and cash payment are required before services.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash payment required before services.",
+   "species": "dogs",
+   "src": [
+    "https://www.harfordhounds.org/",
+    "https://www.harfordhounds.org/resources/spay-or-neuter"
+   ],
+   "checked": "December 2026",
+   "website": "https://www.harfordhounds.org/"
   }
  ],
  "cities2": {
@@ -3191,6 +3314,82 @@
     [
      "Maryland Department of Agriculture Spay and Neuter Grants Program",
      "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+     "already have"
+    ]
+   ]
+  },
+  "Bel Air": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Emergency Hospital of Bel Air",
+     "https://www.marylandpetemergency.com/",
+     "already have"
+    ],
+    [
+     "Humane Society of Harford County Pet Food Pantry",
+     "https://www.harfordshelter.org/services/pet-food-pantry",
+     "updated"
+    ],
+    [
+     "Shadow Cats TNR",
+     "https://duck-wolverine-8g2e.squarespace.com/",
+     "already have"
+    ],
+    [
+     "Harford Hounds, Inc.",
+     "https://www.harfordhounds.org/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Bel Air",
+     "https://banfield.com/locations/veterinarians/md/bel-air/blr",
+     "not low-cost"
+    ],
+    [
+     "Heart to Heart Mobile Pet Care",
+     "https://www.hearttoheartmobilepetcarellc.com/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Ellicott City": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Small Miracles Cat & Dog Rescue",
+     "https://www.smallmiraclesrescue.org/",
+     "recorded"
+    ],
+    [
+     "Howard County Animal Control and Adoption Center",
+     "https://www.howardcountymd.gov/animal-control",
+     "already have"
+    ],
+    [
+     "VEG Columbia (Veterinary Emergency Group) Elkridge",
+     "https://www.veg.com/lp/columbia",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Ellicott City",
+     "https://www.banfield.com/locations/veterinarians/md/ellicott-city/elc",
+     "not low-cost"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+     "already have"
+    ],
+    [
+     "Howard County Health Department Monthly Rabies Vaccination Clinic",
+     "https://howardcountymd.gov/health/rabies-prevention",
      "already have"
     ]
    ]
