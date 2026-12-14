@@ -153,55 +153,30 @@
    "street": "1116 E. 59th Street",
    "zip": "64110",
    "phone": "816-353-0940",
-   "website": "https://prckc.org/",
-   "service_area": "Kansas City metro; pet food pantry has no geographic restriction",
-   "run_by": "nonprofit (501(c)(3))",
+   "website": "https://prckc.org/pet-vaccinations/drive-thru-mobile-vaccinations/",
+   "service_area": "Kansas City metro including Independence and Jackson County",
+   "run_by": "nonprofit",
    "about": "Pet Resource Center of Kansas City is a nonprofit clinic on E. 59th Street that has run for 23 years with the stated aim of keeping pets and people together. It offers spay and neuter surgery, a vaccination and wellness department, walk-in urgent care for minor problems, dental exams, microchips and a pet food pantry. Spay and neuter pricing is set in bundles, and owners who need financial aid can ask for it when they book. Drive-thru vaccination events at discounted bundle prices are held around the metro. The clinic accepts cash and credit or debit cards only.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "vaccination bundles for dogs and cats",
+    "drive-thru vaccine clinics",
     "microchips",
-    "heartworm tests and flea, tick and heartworm prevention",
-    "walk-in urgent care (Monday to Wednesday)",
-    "dental exams",
-    "euthanasia (Monday to Wednesday)",
-    "pet food pantry",
-    "drive-thru vaccination clinics"
+    "vaccine bundles",
+    "spay and neuter surgery"
    ],
-   "eligibility": "Spay/neuter: pets 8 weeks to 10 years old and at least 2 lbs; bloodwork required for pets 7 and older; feral cats must arrive in a live humane trap. Pet food pantry: application required; pets must be spayed or neutered with current rabies vaccine and records provided; no geographic restriction. Urgent care is not an emergency hospital and sees a limited number of patients per day.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "dog spay or neuter, Bronze Bones Bundle (up to 90 lbs)",
-     "price": "$200",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay or neuter, Bronze Bones Bundle (90.1+ lbs)",
-     "price": "$250",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay or neuter, Bronze Whiskers Bundle",
-     "price": "$125",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "spay/neuter reservation deposit (applied to cost)",
+     "item": "adult dog drive-thru bundle (rabies, DA2PP+Lepto, bordetella, microchip)",
      "price": "$50",
      "as_shown": "December 2026"
     },
     {
-     "item": "drive-thru adult dog bundle (rabies, DA2PP+Lepto, Bordetella, microchip)",
-     "price": "$50",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "drive-thru adult cat bundle",
+     "item": "adult cat drive-thru bundle (rabies, FVRCP, microchip, Advantage Multi 1 month)",
      "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "drive-thru puppy or kitten bundle",
+     "item": "puppy or kitten drive-thru bundle",
      "price": "$25",
      "as_shown": "December 2026"
     },
@@ -211,20 +186,15 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "clinic Basic Dog Wellness Package (2-100 lbs)",
-     "price": "$85",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "clinic Basic Cat Wellness Package",
-     "price": "$75",
+     "item": "drive-thru a la carte vaccine",
+     "price": "$20",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter and vaccinations are by online appointment; urgent care is walk-in only on Mondays to Wednesdays from 8am until daily capacity is reached (5829 Troost Ave.). Drive-thru vaccination events need no appointment. Pantry applications are emailed with pet records.",
-   "hours": "Main clinic Tue-Fri 7:30am-5pm; Monday dentals and urgent care only; spay/neuter drop-off Tue-Fri 7:10-10am; vaccination clinic Tue-Fri 10am-12pm and 1-3:45pm",
+   "booking": "No appointment for drive-thru events. Dec 19 2026 9am-12pm at 1116 E. 59th St, Kansas City; Jan 8 10am-2pm at Jackson County Animal Shelter, 21001 E. 78 Hwy, Independence; Jan 23 9am-12pm at Fairmount Community Center, 217 S Cedar Ave, Independence.",
+   "hours": "",
    "open_24h_confirmed": false,
-   "payment": "Cash and credit/debit cards only; Apple Pay and CareCredit are not accepted.",
+   "payment": "Cash and credit/debit cards only; no Apple Pay or CareCredit.",
    "species": "dogs and cats",
    "src": [
     "https://prckc.org/affordable-spay-neuter/",
@@ -1143,6 +1113,100 @@
     "https://barcstl.org/?page_id=4"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "St. Charles County Pet Adoption Center Low-Cost Spay/Neuter, Microchip and Pet Food Pantry",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "St. Peters",
+   "street": "4850 Mid Rivers Mall Dr.",
+   "zip": "63376",
+   "phone": "636-949-7387",
+   "website": "https://www.sccmo.org/1979/Low-Cost-Animal-Programs",
+   "service_area": "St. Charles County residents (includes O'Fallon, St. Charles, St. Peters, Wentzville)",
+   "run_by": "county Division of Humane Services",
+   "about": "St. Charles County's Division of Humane Services runs community programs from its Pet Adoption Center in St. Peters. A monthly low-cost spay/neuter program serves qualifying county pet owners with a flat fee that includes surgery and a rabies vaccine if needed. The center microchips any pet for a small fee during business hours with no appointment, and a monthly pet food pantry gives free dry food to registered qualifying families. The Operation Sterile Feral program alters feral and barn cats once a month for county residents by appointment.",
+   "services": [
+    "monthly low-cost dog and cat spay/neuter",
+    "rabies vaccination with surgery if needed",
+    "microchipping with no appointment",
+    "monthly free pet food pantry",
+    "Operation Sterile Feral program for feral and barn cats"
+   ],
+   "eligibility": "Spay/neuter: St. Charles County residents with ID or utility bill as proof of residency, proof of need, and proof of current rabies vaccination (or updated at surgery). Pet food pantry: advance registration with photo ID, proof of county residency, proof of need, proof of rabies vaccination and that the pet is spayed or neutered (or arrangements made); bring a container for at least 3 pounds of food. Feral cat program: St. Charles County residents only.",
+   "prices": [
+    {
+     "item": "low-cost cat spay or neuter (includes rabies vaccine if needed)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost dog spay or neuter (includes rabies vaccine if needed)",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag if rabies vaccine is needed",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (registration not included)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: call 636-949-7366 for an advance appointment (operates once a month). Pet food pantry: call 636-949-7387 to register. Operation Sterile Feral: call 636-229-1220 for an appointment. Microchips: walk in during business hours.",
+   "hours": "Mon, Tue, Thu, Fri 10am-5pm; Wed 10am-6:30pm; Sat 10am-4pm; closed county holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sccmo.org/1979/Low-Cost-Animal-Programs",
+    "https://www.sccmo.org/1783/Pet-Food-Pantry",
+    "https://www.sccmo.org/830/Microchipping",
+    "https://www.sccmo.org/855/Spaying-Neutering",
+    "https://www.sccmo.org/824/Pet-Adoption-Center"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Animal Emergency Clinic O'Fallon",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "O'Fallon",
+   "street": "334 Fort Zumwalt Square",
+   "zip": "63366",
+   "phone": "636-240-5496",
+   "website": "https://www.stlouisanimalemergencyclinic.org/site/emergency-veterinary-care-o-fallon",
+   "service_area": "O'Fallon and the St. Charles County area",
+   "run_by": "private emergency veterinary hospital",
+   "about": "Animal Emergency Clinic runs a location in O'Fallon, Missouri, with a sister location in Kirkwood. Its own site says its emergency veterinarians provide care 24 hours a day, 7 days a week. It handles emergency and critical care, surgery, diagnostics and lab work, and exotics. The site has a page on financing options. This is a full-price emergency hospital, listed here so owners can find after-hours care.",
+   "services": [
+    "24/7 emergency and critical care",
+    "emergency surgery",
+    "diagnostics and lab",
+    "exotics care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead if you can (636-240-5496); walk-ins accepted for emergencies.",
+   "hours": "24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "The site lists a financing options page; details not on the page read.",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.stlouisanimalemergencyclinic.org/site/emergency-veterinary-care-o-fallon",
+    "https://www.stlouisanimalemergencyclinic.org/site/emergency-animal-hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1234,6 +1298,97 @@
      "City of St. Louis Animal Care Center",
      "https://www.stlouis-mo.gov/government/departments/health/animal-care-control/shelter.cfm",
      "not low-cost"
+    ]
+   ]
+  },
+  "O'Fallon": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "St. Charles County Pet Adoption Center Low-Cost Spay/Neuter, Microchip and Pet F",
+     "https://www.sccmo.org/",
+     "recorded"
+    ],
+    [
+     "Animal Emergency Clinic O'Fallon",
+     "https://www.stlouisanimalemergencyclinic.org/",
+     "recorded"
+    ],
+    [
+     "UrgentVet O'Fallon",
+     "https://urgentvet.com/location/ofallon-mo/",
+     "not low-cost"
+    ],
+    [
+     "Operation Sterile Feral (St. Charles County)",
+     "https://www.sccmo.org/855/Spaying-Neutering",
+     "recorded"
+    ],
+    [
+     "City of St. Charles Adoptable Pets",
+     "https://www.stcharlescitymo.gov/1212/Adoptable-Pets",
+     "no prices or services published"
+    ],
+    [
+     "Carol House Quick Fix Pet Clinic",
+     "https://stlspayneuter.org/",
+     "already have"
+    ],
+    [
+     "Bi-State Pet Food Pantry",
+     "https://bi-statepetfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Missouri Coalition of Animal Care Organizations",
+     "https://www.missourianimals.org/spayneuter",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Blue Springs": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "updated"
+    ],
+    [
+     "Fix'em KC",
+     "https://www.fixemkc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
+     "already have"
+    ],
+    [
+     "Independence Animal Services",
+     "https://independencemo.gov/government/city-departments/animal-services/spayneuter-options",
+     "already have"
+    ],
+    [
+     "KC Pet Project",
+     "https://kcpetproject.org/contact/resources/",
+     "no prices or services published"
+    ],
+    [
+     "Great Plains SPCA Pet Food Pantry",
+     "https://greatplainsspca.org/programs/pet-food-pantry",
+     "closed"
+    ],
+    [
+     "Spay & Neuter Collaborative of Kansas City (SNCKC)",
+     "https://www.greatplainsspca.org/",
+     "already have"
     ]
    ]
   }
