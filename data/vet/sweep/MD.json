@@ -1092,6 +1092,115 @@
     "https://bowiespay.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "B-More Dog Wellness Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Baltimore",
+   "service_area": "Baltimore, Maryland dog owners; clinic dates and sites are set by the group",
+   "run_by": "nonprofit, volunteer-run dog organization",
+   "about": "B-More Dog is a Baltimore nonprofit that runs volunteer-staffed wellness clinic events for dog owners who need help. Its own page says the events give a short vet exam with access to medicines, rabies and puppy vaccines, flea, tick and dewormer treatment, nail trims, extra food and treats, and leash and collar swaps, all at no charge. Dogs can also be signed up for spay or neuter surgery where available. The group says it has helped more than 5,500 Baltimore dogs since 2011 and served over 500 at clinic events in 2023.",
+   "services": [
+    "brief vet exam with access to medications",
+    "rabies vaccines and puppy shots",
+    "flea, tick and dewormer treatment",
+    "spay/neuter sign-up where available",
+    "nail trims",
+    "supplemental dog food and treats",
+    "leash and collar check"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "The site lists no dates, addresses or booking method; see the group's website for events.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "website": "https://www.bmoredog.org/",
+   "src": [
+    "https://www.bmoredog.org/b-more-dog-clinics",
+    "https://www.bmoredog.org/",
+    "https://www.bmoredog.org/lowcost-vaccine-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Maryland SPCA End-of-Life Services",
+   "kinds": [
+    "low_cost_vet",
+    "euthanasia"
+   ],
+   "city": "Baltimore",
+   "street": "3300 Falls Road",
+   "zip": "21211",
+   "phone": "410-235-8826",
+   "service_area": "Baltimore area",
+   "run_by": "nonprofit humane society",
+   "about": "The Maryland SPCA offers low-cost, owner-requested humane euthanasia for pets that are seriously ill or injured and near the end of life, plus cremation open to the public. It will not euthanize healthy or adoptable pets and may ask for veterinary records. For procedures at the shelter, owners cannot be in the room. Euthanasia is by appointment only. Cremation fees depend on the animal's weight and the cremation price covers the euthanasia service as well.",
+   "services": [
+    "owner-requested humane euthanasia for seriously ill or injured pets",
+    "private cremation",
+    "communal cremation"
+   ],
+   "eligibility": "Seriously ill or injured pets at the end of life; healthy or adoptable pets are not euthanized and records may be required.",
+   "prices": [
+    {
+     "item": "private cremation, 6-30 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 31-70 lbs",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 71-100 lbs",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, 101-130 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, 6-30 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, 31-70 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, 71-100 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, 101-130 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "By appointment only: call 410-235-8826 ext. 2502 or email info@mdspca.org.",
+   "hours": "Euthanasia appointments Mon-Fri 12pm-5pm, Sat 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "website": "https://mdspca.org/end-of-life-services/",
+   "src": [
+    "https://mdspca.org/end-of-life-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1337,6 +1446,112 @@
      "Veterinary Neurology and Imaging of the Chesapeake",
      "https://vetneurochesapeake.com/giving-back",
      "not low-cost"
+    ]
+   ]
+  },
+  "Nottingham": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/veterinary-clinic/",
+     "already have"
+    ],
+    [
+     "Bmore Kind Pet Food Bank (Baltimore Humane Society)",
+     "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://mdspca.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Kibble Connection Pet Food Pantry",
+     "https://mdspca.org/kibble-connection/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA End-of-Life Services",
+     "https://mdspca.org/end-of-life-services/",
+     "recorded"
+    ],
+    [
+     "B-More Dog Wellness Clinics",
+     "https://www.bmoredog.org/",
+     "recorded"
+    ],
+    [
+     "BARCS Low-Cost Vaccine and Microchip Clinic",
+     "https://www.barcs.org/clinic",
+     "already have"
+    ],
+    [
+     "Best Friends Fur Ever Pet Food Pantry",
+     "https://www.bestfriendsfurever.com/pet-food-pantry/",
+     "not low-cost"
+    ],
+    [
+     "Baltimore County Animal Services",
+     "https://www.baltimorecountymd.gov/departments/animal-services/spay-neuter",
+     "page would not load"
+    ]
+   ]
+  },
+  "Catonsville": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/veterinary-clinic/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://mdspca.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA End-of-Life Services",
+     "https://mdspca.org/end-of-life-services/",
+     "recorded"
+    ],
+    [
+     "B-More Dog Wellness Clinics",
+     "https://www.bmoredog.org/",
+     "recorded"
+    ],
+    [
+     "BARCS Low-Cost Vaccine and Microchip Clinic",
+     "https://www.barcs.org/clinic",
+     "already have"
+    ],
+    [
+     "HEART 4 Animals mobile clinic",
+     "https://www.heart4animals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Thrive Pet Healthcare Catonsville emergency",
+     "https://www.thrivepetcare.com/locations/maryland/catonsville/emergency-veterinary-clinic",
+     "page would not load"
+    ],
+    [
+     "Baltimore County Animal Services rabies clinics",
+     "https://baltimorecountymd.gov/departments/animal-services/rabies-clinics",
+     "page would not load"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Free-Spay-and-Neuter-Services.aspx",
+     "already have"
     ]
    ]
   }
