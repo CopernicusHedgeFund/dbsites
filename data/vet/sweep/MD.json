@@ -2322,6 +2322,37 @@
    ],
    "checked": "December 2026",
    "website": "https://www.harfordhounds.org/"
+  },
+  {
+   "state": "MD",
+   "name": "Montgomery County Office of Animal Services Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Derwood",
+   "street": "7315 Muncaster Mill Road",
+   "zip": "20855",
+   "phone": "240-773-5900",
+   "website": "https://montgomerycountymd.gov/animalservices/Ownerresources/financialresources.html",
+   "service_area": "Montgomery County, Maryland",
+   "run_by": "county government animal services",
+   "about": "Montgomery County's Office of Animal Services lists pet food and supply assistance for county residents on its financial resources page. Residents can phone the Animal Services and Adoption Center in Derwood or email the office to ask for help. The same page points to partner pantries, including a distribution at a Silver Spring church pantry on the first and third Saturday of each month run with the county's animal welfare partners, a humane society pantry and a food bank run by another local animal welfare group. It also links spay and neuter help and vet-bill grant programs.",
+   "services": [
+    "pet food and supply assistance for residents",
+    "referrals to partner pet food pantries",
+    "referrals to spay/neuter assistance and veterinary grants"
+   ],
+   "eligibility": "Montgomery County residents.",
+   "prices": [],
+   "booking": "Call 240-773-5900 or email the Animal Services office to ask about pet food or supply help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://montgomerycountymd.gov/animalservices/Ownerresources/financialresources.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3391,6 +3422,82 @@
      "Howard County Health Department Monthly Rabies Vaccination Clinic",
      "https://howardcountymd.gov/health/rabies-prevention",
      "already have"
+    ]
+   ]
+  },
+  "Bowie": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Bowie Spay & Neuter",
+     "https://www.bowiespay.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Bowie",
+     "https://www.banfield.com/veterinarians/md/bowie/bow",
+     "not low-cost"
+    ],
+    [
+     "Prince George's County Animal Services Spay Spot clinic",
+     "https://www.princegeorgescountymd.gov/236/Spaying-Neutering",
+     "page would not load"
+    ],
+    [
+     "Prince George's County Animal Services Nibbles Nook Pet Pantry",
+     "https://www.princegeorgescountymd.gov/departments-offices/events/2026/12/nibbles-nook-pet-pantry",
+     "page would not load"
+    ],
+    [
+     "Prince George's County Low-Cost Drive-Up Pet Clinic",
+     "https://www.princegeorgescountymd.gov/departments-offices/events/2026/09/low-cost-drive-pet-clinic",
+     "page would not load"
+    ],
+    [
+     "Petco Vetco vaccination clinic Bowie",
+     "https://www.petco.com/shop/en/petcostore/veterinary-services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Rockville": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Hanna's Clinic at Montgomery County Humane Society",
+     "https://www.mchumane.org/low-cost-clinic",
+     "already have"
+    ],
+    [
+     "Montgomery County Humane Society Pet Food Pantry",
+     "https://www.mchumane.org/community-support-pet-food-bank",
+     "already have"
+    ],
+    [
+     "Montgomery County Office of Animal Services Wellness Vaccine Clinic",
+     "https://www.montgomerycountymd.gov/animalservices/Ownerresources/rabiesclinics.html",
+     "already have"
+    ],
+    [
+     "Montgomery County Office of Animal Services Pet Food Assistance",
+     "https://montgomerycountymd.gov/animalservices/Ownerresources/financialresources.html",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Rockville",
+     "https://bluepearlvet.com/hospital/rockville-md/",
+     "not low-cost"
+    ],
+    [
+     "Metropolitan Animal Emergency and Specialty Center",
+     "https://www.thrivepetcare.com/locations/maryland/rockville/metropolitan-animal-emergency-and-specialty-center",
+     "page would not load"
     ]
    ]
   }
