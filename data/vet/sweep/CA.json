@@ -12221,6 +12221,158 @@
     "https://coronaca.gov/animals"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Mary S. Roberts Pet Adoption Center Low-Cost Spay/Neuter and Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Riverside",
+   "street": "6165 Industrial Ave",
+   "zip": "",
+   "phone": "(951) 977-8634",
+   "website": "https://www.petsadoption.org/index.php/services-main/spay-neuter",
+   "service_area": "Riverside and nearby Riverside County communities, including Moreno Valley",
+   "run_by": "nonprofit pet adoption center",
+   "about": "The Mary S. Roberts Pet Adoption Center runs a low-cost spay and neuter clinic beside its main building in Riverside. Public surgeries are done Tuesday through Thursday and must be booked online, since the clinic does not schedule by phone. Community cats can be brought Monday to Friday in covered humane traps for a flat fee, with a larger walk-in community cat day on the fourth Tuesday of each month. Pets that are not having surgery can get vaccines Monday to Friday from 10 am to 2 pm, with an office visit fee. The clinic is not a full-service veterinary hospital.",
+   "services": [
+    "dog and cat spay and neuter surgery",
+    "community cat trap-neuter-return surgeries",
+    "vaccines for pets without surgery",
+    "microchips with registration",
+    "FeLV/FIV testing",
+    "trap rentals"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay/neuter 0-24.9 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 25-39.9 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 40-54.9 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 55-69.9 lbs",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 70-84.9 lbs",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or kitten spay/neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter (flat fee)",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV vaccine (canine)",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (feline)",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$44",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for vaccine-only appointment, per animal",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in fee for vaccine-only visit, per animal",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental per day (with $75 refundable deposit)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery appointments are made online only. Vaccine visits are by appointment or walk-in. Community cats need no appointment on the fourth Tuesday of each month.",
+   "hours": "Clinic Monday-Friday 7am-5:30pm; public surgery Tuesday-Thursday; vaccines Monday-Friday 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.petsadoption.org/index.php/services-main/spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Operation Spay & Neuter Riverside (Foster Army Animal Rescue)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "bill_help"
+   ],
+   "city": "Riverside",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.fosterarmy.org/operation-spay-neuter-riverside-2/",
+   "service_area": "City of Riverside and unincorporated Riverside County",
+   "run_by": "nonprofit rescue",
+   "about": "Foster Army Animal Rescue runs Operation Spay & Neuter Riverside to help pet owners who need financial help with spaying or neutering dogs and cats. The program pays for low-cost and no-cost surgeries and vaccines at clinics it sponsors, with a goal of one clinic each quarter depending on funding. Residents of the city of Riverside or unincorporated Riverside County apply online with proof of residency, and seniors, veterans, active-duty military and low-income households are given preference. Approved applicants pay a deposit to hold a spot. Funding is limited.",
+   "services": [
+    "sponsored low-cost and no-cost spay/neuter surgeries",
+    "sponsored vaccines",
+    "online application for assistance"
+   ],
+   "eligibility": "Must live in the City of Riverside or unincorporated Riverside County; proof of residency required; preference for seniors, veterans and active-duty military, and low-income households; owner applies for own pet.",
+   "prices": [
+    {
+     "item": "non-refundable deposit once approved",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online with the spay and neuter request application; first come, first served.",
+   "hours": "Clinics are sponsored about once a quarter, depending on funding",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fosterarmy.org/operation-spay-neuter-riverside-2/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -17048,6 +17200,54 @@
     [
      "Oakland Animal Services",
      "https://oaklandanimalservices.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Moreno Valley": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 3,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Moreno Valley Animal Services",
+     "https://www.moreno-valley.ca.us/resident_services/animal/",
+     "already have"
+    ],
+    [
+     "Moreno Valley Community Vet Care shelter clinic",
+     "https://www.moreno-valley.ca.us/resident_services/animal/clinic.html",
+     "no prices or services published"
+    ],
+    [
+     "Mary S. Roberts Pet Adoption Center spay/neuter clinic",
+     "https://www.petsadoption.org/index.php/services-main/spay-neuter",
+     "recorded"
+    ],
+    [
+     "Operation Spay & Neuter Riverside (Foster Army)",
+     "https://www.fosterarmy.org/operation-spay-neuter-riverside-2/",
+     "recorded"
+    ],
+    [
+     "Animal Friends of the Valleys clinic",
+     "https://www.afv.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Riverside County Animal Services mobile wellness",
+     "https://rcdas.org/mobile-wellness",
+     "page would not load"
+    ],
+    [
+     "Moreno Valley Animal Hospital",
+     "https://www.morenovalleyanimalhospital.com/service-category/surgicalservices/",
+     "page would not load"
+    ],
+    [
+     "PetVet Moreno Valley",
+     "https://locations.petvet.vippetcare.com/ca/moreno-valley/27330-eucalyptus-ave/5147/",
      "page would not load"
     ]
    ]
