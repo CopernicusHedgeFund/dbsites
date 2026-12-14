@@ -925,6 +925,75 @@
     "https://pocatello.gov/Directory.aspx?DID=5"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Hand & Paw",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Star",
+   "street": "",
+   "zip": "83669",
+   "phone": "",
+   "website": "https://www.handandpaw.org/",
+   "service_area": "Treasure Valley (Meridian, Star, Boise area); prioritizes Treasure Valley pet families",
+   "run_by": "nonprofit 501(c)(3), all-volunteer",
+   "about": "Idaho nonprofit that helps pet owners in financial hardship keep their animals. It holds a free pet food pantry event about once a month, typically the first Saturday, at LifeSpring Church in Star, and runs Nilla's Grant, an emergency veterinary grant that pays the veterinarian directly. It also supports pets of the homeless or displaced, injured first responders, veterans and referred hospice, cancer and domestic-violence clients.",
+   "services": [
+    "monthly free pet food pantry",
+    "emergency veterinary grant (Nilla's Grant)",
+    "pet food for homeless and displaced pet families"
+   ],
+   "eligibility": "Food: pet owner 18 or older unable to feed pet due to financial hardship (low or fixed income, unemployment, homelessness); pets for companionship, not breeding; may request proof of income. Grant: proof of income, vet cost estimate with diagnosis and treatment plan, and consent to access pet's medical records.",
+   "prices": [],
+   "booking": "Pet food pantry events listed at handandpaw.org/events; apply for Nilla's Grant through the online application; mailing address PO Box 92, Star, ID 83669.",
+   "hours": "Pantry typically first Saturday of month, 10:00 AM to 11:00 AM",
+   "open_24h_confirmed": false,
+   "payment": "Grant is paid directly to the veterinarian within 30 days of approval and covers part of the total cost.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.handandpaw.org/assistance",
+    "https://www.handandpaw.org/services",
+    "https://www.handandpaw.org/nillas-grant-info",
+    "https://www.handandpaw.org/events",
+    "https://www.handandpaw.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "WestVet Meridian 24/7 Animal Emergency & Specialty Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Meridian",
+   "street": "212 S. Innovation Ln.",
+   "zip": "83642",
+   "phone": "208.813.6477",
+   "website": "https://www.medvet.com/",
+   "service_area": "Meridian and the Treasure Valley",
+   "run_by": "MedVet emergency and specialty hospital network",
+   "about": "WestVet Meridian is an emergency and specialty animal hospital at 212 S. Innovation Ln. in Meridian, part of the MedVet network of hospitals. The hospital's own page says its emergency room is open 24/7, every day of the year, and that pet owners do not need an appointment for emergency care. Listed specialty services are critical care, emergency medicine, ophthalmology, surgery and urgent care. The team says it partners with each pet's regular family veterinarian.",
+   "services": [
+    "emergency medicine",
+    "critical care",
+    "surgery",
+    "ophthalmology",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies; no appointment needed. Phone 208.813.6477.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://medvet.com/?p=39246"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
