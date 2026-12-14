@@ -283,17 +283,33 @@
      "item": "scheduling fee for owned pet surgery",
      "price": "$50",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling fee for vet visit",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling fee for technician visit",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduling fee for special procedures",
+     "price": "$200",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Call 412-847-7004 to schedule spay/neuter for owned dogs, owned cats or community cats.",
-   "hours": "",
+   "booking": "Call 412-847-7004 or email the clinic services team to schedule; appointments only, no walk-ins, and a scheduling fee is paid when booking.",
+   "hours": "Mon-Fri 8am-6pm (vet clinic); no walk-ins or emergency care",
    "open_24h_confirmed": false,
    "payment": "A $50 scheduling fee is required to book an owned pet's surgery.",
    "species": "dogs and cats",
    "src": [
     "https://thinkingoutsidethecage.org/vet-clinic/schedule-vet-clinic/",
     "https://thinkingoutsidethecage.org/about-us",
-    "https://thinkingoutsidethecage.org/vet-clinic/services/"
+    "https://thinkingoutsidethecage.org/vet-clinic/services/",
+    "https://thinkingoutsidethecage.org/vet-clinic/"
    ],
    "checked": "December 2026"
   },
