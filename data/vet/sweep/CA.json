@@ -11781,6 +11781,117 @@
     "https://dogwoodanimalrescue.org/about-us/spay-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Community Animal Treatment Center (CATC) Burbank",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Burbank",
+   "street": "2706 W. Burbank Blvd.",
+   "zip": "91505",
+   "phone": "(818) 330-3403",
+   "website": "https://catcburbank.org/",
+   "service_area": "Burbank and the Los Angeles area; community cat program serves Los Angeles area cats with no owner",
+   "run_by": "501(c)(3) nonprofit clinic",
+   "about": "Community Animal Treatment Center is a nonprofit high-quality, high-volume spay and neuter clinic in Burbank that focuses on low-income residents and on community (feral and stray) cats. It sells set-price surgery for tame cats and pet dogs, offers subsidized Trap-Neuter-Return surgery for homeless cats, and also lists dental cleanings, vaccines and some soft-tissue surgery. The site says it has stopped general wellness exams and routine visits to concentrate on surgery. Services such as vaccines, microchips and deworming are given around the time of the surgery.",
+   "services": [
+    "spay and neuter for tame cats and pet dogs",
+    "subsidized spay/neuter and ear tip for community cats",
+    "dental cleaning under anesthesia",
+    "vaccines",
+    "microchip implantation",
+    "deworming and flea treatment at surgery",
+    "select soft tissue surgeries",
+    "humane euthanasia"
+   ],
+   "eligibility": "Pet dogs and tame cats pay listed fees; Los Angeles City residents can use LA Animal Services spay/neuter vouchers presented at check-in. The community cat program is only for homeless, feral and stray cats, not pets, foster or rescue cats or other tame cats; cats must be at least 8 weeks old and 2 lb. Pre-op bloodwork is required for pets over six years old. American and French Bulldogs and Persian and Sphynx cats are not given anesthesia there, and purebred Dobermans need a normal von Willebrand test result.",
+   "prices": [
+    {
+     "item": "cat spay (female), pet cat",
+     "price": "$140",
+     "as_shown": "effective February 1, 2026"
+    },
+    {
+     "item": "cat neuter (male), pet cat",
+     "price": "$140",
+     "as_shown": "effective February 1, 2026"
+    },
+    {
+     "item": "small dog spay/neuter (under 40 lbs)",
+     "price": "$275",
+     "as_shown": "effective February 1, 2026"
+    },
+    {
+     "item": "large dog spay/neuter (40-80 lbs)",
+     "price": "$325",
+     "as_shown": "effective February 1, 2026"
+    },
+    {
+     "item": "extra large dog (over 80 lbs) surcharge",
+     "price": "$75 additional",
+     "as_shown": "effective February 1, 2026"
+    },
+    {
+     "item": "community cat neuter (male), without voucher",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay (female), without voucher",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning, no extractions",
+     "price": "$550",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning with up to 5 extractions",
+     "price": "$1050",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DA2PP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam, first time",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet appointments are requested online through the clinic's booking form; community cat appointments through its community cat application. Monday to Saturday by appointment only.",
+   "hours": "Mon-Sat 7am-4:30pm by appointment only; closed Sundays",
+   "open_24h_confirmed": false,
+   "payment": "Payment is due the day of service; cash, debit and credit cards accepted, no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://catcburbank.org/",
+    "https://catcburbank.org/pricing-for-pets/",
+    "https://catcburbank.org/pricing-for-community-cats/",
+    "https://catcburbank.org/pricing-for-other-services/",
+    "https://catcburbank.org/contact-us/",
+    "https://catcburbank.org/community-cat-appointment/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -16359,6 +16470,54 @@
      "Affordable Animal Clinic Torrance",
      "https://www.affordableanimalclinic.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Burbank": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 9,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Burbank Animal Shelter Spay and Neuter Rebate Program",
+     "https://burbankca.gov/web/parks-recreation/resources-for-pet-owners",
+     "already have"
+    ],
+    [
+     "Community Animal Treatment Center (CATC)",
+     "https://catcburbank.org/",
+     "recorded"
+    ],
+    [
+     "Community Animal Treatment Center listing at Burbank Chamber of Commerce",
+     "https://www.burbankchamber.org/product-page/community-animal-treatment-center-catc",
+     "page would not load"
+    ],
+    [
+     "JustFoodForDogs Burbank Pantry",
+     "https://justfoodfordogs.com/blog/new-jffd-pantry-open-in-burbank.html",
+     "not low-cost"
+    ],
+    [
+     "START Rescue veterinary resource list",
+     "https://www.startrescue.org/veterinary",
+     "no prices or services published"
+    ],
+    [
+     "Pasadena Humane Low-Cost Clinic",
+     "https://pasadenahumane.org/?p=1536334",
+     "already have"
+    ],
+    [
+     "Pets for Patriots",
+     "https://petsforpatriots.org/help-with-pet-veterinary-costs/",
+     "already have"
+    ],
+    [
+     "Burbank Animal Shelter",
+     "https://www.burbankca.gov/web/parks-recreation/burbank-animal-shelter-homepage",
+     "already have"
     ]
    ]
   }
