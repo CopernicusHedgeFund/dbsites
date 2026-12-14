@@ -339,6 +339,60 @@
     "https://www.cedarbendhumane.org/services/memorial-garden"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Dubuque Regional Humane Society Free Vaccine and Pet Pantry",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Dubuque",
+   "street": "4242 Chavenelle Road",
+   "zip": "52002",
+   "phone": "(563) 582-6766",
+   "website": "https://www.dbqhumane.org/",
+   "service_area": "Dubuque area, including Dubuque County, Iowa",
+   "run_by": "nonprofit humane society",
+   "about": "The Dubuque Regional Humane Society runs two free programs for pet owners who struggle with cost. Its Wayne Stewart clinics give core vaccines and microchips at no charge four times a year, both at the shelter and at off-site community locations, and may also offer parasite and flea and tick prevention. Its Pet Pantry hands out donated dry and wet dog and cat food and cat litter at no cost to anyone who needs help feeding a pet, though supplies vary from visit to visit.",
+   "services": [
+    "free dog vaccines (distemper combo, leptospirosis, rabies)",
+    "free cat vaccines (feline combo, rabies)",
+    "free microchipping",
+    "parasite and flea and tick prevention at clinics",
+    "free pet pantry with dog food, cat food and cat litter"
+   ],
+   "eligibility": "Vaccine clinics are for dogs and cats 7 months and older; dogs on a secure leash and cats in a carrier. Pantry visitors should bring a photo ID.",
+   "prices": [
+    {
+     "item": "core vaccines at Wayne Stewart clinics",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at Wayne Stewart clinics",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet pantry food and litter",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic dates and places are posted in the shelter's event calendar. Pantry pickup is during open hours with a photo ID.",
+   "hours": "Tuesday-Friday 12pm-6pm, Saturday 11am-5pm, Sunday 1pm-4pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.dbqhumane.org/services",
+    "https://www.dbqhumane.org/pet-pantry",
+    "https://www.dbqhumane.org/copy-of-working-cats"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -557,6 +611,44 @@
      "Animal Rescue League of Iowa",
      "https://www.arl-iowa.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Dubuque": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Dubuque Regional Humane Society",
+     "https://www.dbqhumane.org/",
+     "recorded"
+    ],
+    [
+     "Animal Rescue League of Iowa",
+     "https://www.arl-iowa.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Northeast Iowa Wellness Center",
+     "https://www.hsnei.org/",
+     "already have"
+    ],
+    [
+     "Iowa Humane Alliance Regional Spay/Neuter Clinic",
+     "https://www.iowahumanealliance.org/",
+     "already have"
+    ],
+    [
+     "PetMed Animal Health Center Dubuque",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "North Star Mobile Veterinary Clinic",
+     "",
+     "no prices or services published"
     ]
    ]
   }
