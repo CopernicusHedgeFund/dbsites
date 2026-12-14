@@ -371,6 +371,39 @@
     "https://petsforpatriots.org/help-with-pet-veterinary-costs/",
     "https://www.petsforpatriots.org/about-us/"
    ]
+  },
+  {
+   "state": "US",
+   "name": "Waggle (crowdfunding for pet vet bills)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.waggle.org/",
+   "service_area": "nationwide",
+   "run_by": "nonprofit 501(c)(3) crowdfunding platform",
+   "about": "Waggle is a nonprofit crowdfunding platform for veterinary bills. Pet owners and animal welfare organizations can sign up to raise money for a pet's treatment. Waggle works with veterinary partners who establish the cost of care, and it sends money raised directly to approved veterinarians and animal welfare providers, not to individuals. A Waggle Foundation program can add grants for pets whose campaigns fall short. Its stated aim is to prevent pets being euthanized only because owners cannot pay.",
+   "services": [
+    "crowdfunding campaigns for emergency or essential veterinary care",
+    "matching funds on some campaigns",
+    "grants for showcased pets whose fundraising falls short"
+   ],
+   "eligibility": "Grant criteria on the site: the cost of care for the showcased pet has been set and checked by one of Waggle's veterinary partners; the guardian's or rescue's inability to pay has been verified; and the guardian either could not take part in fundraising on Waggle or the campaign did not raise the needed amount.",
+   "prices": [],
+   "booking": "Sign up on the Waggle website to raise funds or request help.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Funds are paid directly to the treating veterinary provider or approved animal welfare organization.",
+   "species": "pets",
+   "src": [
+    "https://waggle.org/",
+    "https://www.waggle.org/about-us/who-we-are",
+    "https://www.waggle.org/about-us/our-programs"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
