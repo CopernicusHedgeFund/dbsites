@@ -1807,13 +1807,13 @@
    "state": "TX",
    "name": "Fix West Texas",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
+    "bill_help",
     "euthanasia",
+    "low_cost_vet",
+    "microchip",
     "pet_food",
-    "bill_help"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Midland",
    "street": "9507 W County Road 77",
@@ -1822,18 +1822,6 @@
    "website": "https://fixwesttexas.org/",
    "service_area": "Midland and West Texas",
    "run_by": "501(c)(3) nonprofit",
-   "about": "Fix West Texas is a nonprofit in Midland that provides low-cost spay, neuter, vaccinations and microchips, along with adoptions, a pet pantry and a low-cost end-of-life euthanasia program. Its clinic sits behind a church on County Road 77 and is open Wednesday through Saturday. Money from its Pets in Need fund and other programs can cover part of the cost for owners who cannot pay in full, with payment plans offered. Midland city and county residents are asked to use available spay/neuter vouchers first. Trapped community cats are sterilized and vaccinated by appointment.",
-   "services": [
-    "low-cost spay and neuter",
-    "vaccinations",
-    "microchips",
-    "community cat TNR surgery by appointment",
-    "pet pantry by appointment",
-    "end-of-life euthanasia",
-    "Lifetime Care for owners who cannot reach a full-service vet",
-    "Pets in Need fund and payment plans"
-   ],
-   "eligibility": "Midland city and county residents must use the available voucher programs before Fix West Texas covers any further spay/neuter cost. Owners who cannot pay anything for spay/neuter are asked to volunteer at the clinic while the pet is being fixed. Pet pantry patrons are asked to volunteer sorting and serving.",
    "prices": [
     {
      "item": "end-of-life euthanasia",
@@ -1846,21 +1834,18 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "individual cremation with ashes in an urn",
+     "item": "individual cremation with ashes returned in an urn",
      "price": "$200",
      "as_shown": "December 2026"
     },
     {
-     "item": "Lifetime Care services",
-     "price": "$50-$500",
+     "item": "Lifetime Care services (fee based)",
+     "price": "$50-500",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book spay/neuter and vaccines through the online Book Now button on the site; community cat surgery is by appointment only and cats must already be trapped; email info@fixwesttexas.org to request a Pets in Need appointment or to schedule euthanasia; the pet pantry is by appointment only.",
    "hours": "Wed-Sat 8am-2pm",
-   "open_24h_confirmed": false,
-   "payment": "Quick payment plan, Pets in Need fund, Mile High Stop the Cycle and Petco Love Vaccination Program",
-   "species": "dogs and cats",
+   "payment": "Payment plan; Pets in Need fund and Petco Love Vaccination Program help reduce costs",
    "src": [
     "https://fixwesttexas.org/",
     "https://fixwesttexas.org/financial-assistance/",
@@ -1868,7 +1853,18 @@
     "https://fixwesttexas.org/end-of-life-euthanasia-program/",
     "https://fixwesttexas.org/community-cats/"
    ],
-   "checked": "December 2026"
+   "checked": "December 2026",
+   "about": "Fix West Texas is a nonprofit in Midland offering low-cost spay, neuter, vaccines and microchips, plus adoptions and a pet pantry used by appointment. Its end-of-life program charges $125 for euthanasia and lets owners choose burial, communal cremation for $50, or individual cremation with an urn for $200. A Lifetime Care service covers basic care for owners who cannot reach a full-service vet, with fees from $50 to $500. Payment plans and its Pets in Need fund reduce what owners pay; owners who cannot pay for spay or neuter are asked to volunteer at the clinic.",
+   "services": [
+    "low-cost spay and neuter",
+    "vaccines, microchips and preventatives",
+    "community cat TNR surgery by appointment",
+    "pet pantry co-op by appointment",
+    "end-of-life euthanasia",
+    "Lifetime Care for owners without access to a full-service vet"
+   ],
+   "eligibility": "Midland city and county residents must use the available voucher programs before Fix West Texas covers any further spay/neuter cost. Owners who cannot pay anything for spay/neuter are asked to volunteer at the clinic while the pet is fixed.",
+   "booking": "Book online through the Book Now button; email info@fixwesttexas.org to request a Pets in Need appointment or a euthanasia appointment."
   },
   {
    "state": "TX",
@@ -6303,6 +6299,40 @@
    "species": "dogs and cats",
    "src": [
     "https://www.cityofkyle.gov/police/page/animal-control"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Humane Society of Odessa",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Odessa",
+   "street": "2230 Sycamore Drive",
+   "zip": "79763",
+   "phone": "(432) 257-4311",
+   "website": "https://www.odessahumanesociety.org/",
+   "service_area": "Odessa",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "The Humane Society of Odessa is a no-kill shelter that takes in and rehomes abandoned and neglected animals. Besides adoptions it lists a services page that offers discounted vaccines and medications every day, with vaccine clinics promised later, plus grooming, in-home pet sitting and cremation through a partner crematory. It states plainly that it does not offer spay and neuter to the public. Vaccine appointments are arranged by text message.",
+   "services": [
+    "discounted vaccines and medications offered daily",
+    "grooming (nail trims, baths, flea and tick dips, ear cleaning)",
+    "in-home pet sitting",
+    "pet cremation through a partner crematory"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Text 432-934-6088 to schedule vaccinations; pricing is not listed on the page.",
+   "hours": "Mon-Sat 10:00 am-3:00 pm; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.odessahumanesociety.org/",
+    "https://odessahumanesociety.org/services",
+    "https://odessahumanesociety.org/faq"
    ],
    "checked": "December 2026"
   }
