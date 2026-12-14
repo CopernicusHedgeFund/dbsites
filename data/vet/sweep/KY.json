@@ -746,6 +746,106 @@
     "https://simpsoncountyky.gov/animal-shelter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Franklin County Humane Society Spay/Neuter, Microchip and TNR Services",
+   "kinds": [
+    "spay_neuter",
+    "microchip",
+    "vaccines",
+    "low_cost_vet",
+    "free_vet"
+   ],
+   "city": "Frankfort",
+   "street": "100 Companion Place",
+   "zip": "40601",
+   "phone": "502-875-7297",
+   "website": "https://www.fchsanimals.org/services.html",
+   "service_area": "Frankfort and Franklin County, Kentucky",
+   "run_by": "Franklin County Humane Society, a nonprofit shelter",
+   "about": "The Franklin County Humane Society in Frankfort lists spay and neuter among its services, free for cats and pit bull type dogs owned by Franklin County residents and at set low prices for other dogs. It also microchips pets, takes owner surrenders for no charge, sells city licenses and runs a trap-neuter-return program that provides free surgery and vaccinations for feral cats in the county. Payment for surgery must be made in advance and checks are not accepted. Pets must have current rabies vaccination or one is given for a fee.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "microchip identification",
+    "free trap-neuter-return with vaccinations for feral cats",
+    "free owner surrender for Franklin County residents",
+    "animal licensing"
+   ],
+   "eligibility": "Free cat and pit bull type dog surgery is for Franklin County residents (proof of residency required at scheduling). Pets must be current on rabies vaccination or one is given for a fee.",
+   "prices": [
+    {
+     "item": "cat and pit bull type dog spay/neuter, Franklin County residents",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "other dog spay/neuter",
+     "price": "$85 to $95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for females in heat",
+     "price": "+$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license, altered pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license, unaltered pet",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact the shelter at 502-875-7297 or contact.fchsky@gmail.com; payment must be made in advance, no checks. Community cat TNR requests go through the TNR Request Form or 502-330-5582.",
+   "hours": "Tue-Sat 12pm-5pm; Sun 12pm-4pm; closed Mon",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment required; no checks",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fchsanimals.org/services.html",
+    "https://www.fchsanimals.org/community-cats--tnr.html",
+    "https://www.fchsanimals.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Boone County Animal Shelter Kibble Kitchen Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Burlington",
+   "street": "5620 Idlewild Road",
+   "zip": "41005",
+   "phone": "859-586-5285",
+   "website": "https://www.boonecountyky.org/services/animal_services/rehoming_support/pet_food_pantry/index.php",
+   "service_area": "Boone County, Kentucky (includes Florence)",
+   "run_by": "Boone County Animal Services (county government)",
+   "about": "Kibble Kitchen is a free pet food pantry run at the Boone County Animal Shelter in Burlington. It opens on the last Friday of each month for two hours in the afternoon, and each owner receives one 3-pound bag of cat or dog food per animal at no charge. The county says the program exists to keep families together and animals out of the shelter, and that the food comes from volunteers, residents and sometimes manufacturers. The shelter also shares recommendations for low-cost veterinary care and other community resources.",
+   "services": [
+    "free cat and dog food, one 3-pound bag per animal",
+    "referrals to low-cost veterinary care and community resources"
+   ],
+   "eligibility": "No income or residency rules are stated on the page; owners can receive one 3-pound bag of food per animal.",
+   "prices": [],
+   "booking": "Walk in on pantry day; call 859-586-5285 with questions.",
+   "hours": "Last Friday of every month 3pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.boonecountyky.org/services/animal_services/rehoming_support/pet_food_pantry/index.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
