@@ -1207,6 +1207,75 @@
     "https://www.stlouisanimalemergencyclinic.org/site/emergency-animal-hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Vetco Vaccination Clinic at Petco Creve Coeur",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Creve Coeur",
+   "street": "12519 Olive Blvd",
+   "zip": "63141",
+   "phone": "(314) 205-1337",
+   "website": "https://stores.petco.com/mo/creve-coeur/vaccinations-crevecoeur-mo-1685.html",
+   "service_area": "Creve Coeur and west St. Louis County",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on Olive Boulevard in Creve Coeur. The page is titled low-cost pet vaccinations and lists puppy series visits, dog packages and bundles at set prices. Clinic availability varies, so the page says to book an appointment to be sure a clinic is onsite. Only routine vaccines and preventive tests are given; for emergencies owners are sent to the nearest emergency hospital.",
+   "services": [
+    "puppy vaccine series and bundle",
+    "dog vaccine packages",
+    "heartworm and tick-borne disease test",
+    "dewormer",
+    "single vaccines"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "puppy visit 1",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 2",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 3",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$279",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package (6+ months)",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package (6+ months)",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog All-Age Bundle",
+     "price": "$219",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page (Book Now) or call (314) 205-1337.",
+   "hours": "Store hours: Sun 9:00 AM-7:00 PM; Mon-Sat 9:00 AM-9:00 PM; clinic availability varies, book ahead",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/mo/creve-coeur/vaccinations-crevecoeur-mo-1685.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1388,6 +1457,102 @@
     [
      "Spay & Neuter Collaborative of Kansas City (SNCKC)",
      "https://www.greatplainsspca.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Creve Coeur": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Creve Coeur",
+     "https://stores.petco.com/mo/creve-coeur/vaccinations-crevecoeur-mo-1685.html",
+     "recorded"
+    ],
+    [
+     "Humane Society of Missouri Operation SNIP",
+     "https://hsmo.org/operation-snip/",
+     "already have"
+    ],
+    [
+     "Carol House Quick Fix Pet Clinic",
+     "https://stlspayneuter.org/",
+     "already have"
+    ],
+    [
+     "Animal Medical Center of Mid-America (AMCMA) Low-Cost Spay and Neuter",
+     "https://amcma.org/",
+     "already have"
+    ],
+    [
+     "APA Wellness Clinic",
+     "https://apamo.org/wellness/",
+     "already have"
+    ],
+    [
+     "BARC St. Louis Spay/Neuter Assistance Program",
+     "https://barcstl.org/",
+     "already have"
+    ],
+    [
+     "Bi-State Pet Food Pantry",
+     "https://bi-statepetfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "St. Louis County Animal Care and Control",
+     "https://stlouiscountymo.gov/st-louis-county-departments/public-health/animal-care-control/voucher-program/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Liberty": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Liberty Animal Control and Shelter",
+     "https://libertymissouri.gov/AnimalShelter",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Liberty",
+     "https://urgentvet.com/location/liberty-mo/",
+     "not low-cost"
+    ],
+    [
+     "Clay County Animal Services",
+     "https://www.claycountygov.com/community/animal-services/programs-and-services",
+     "page would not load"
+    ],
+    [
+     "Northland Animal Welfare Society (NAWS)",
+     "https://www.naws-kc.org/",
+     "page would not load"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prckc.org/",
+     "already have"
+    ],
+    [
+     "Fix'em KC",
+     "https://www.fixemkc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
+     "already have"
+    ],
+    [
+     "Independence Animal Services",
+     "https://independencemo.gov/government/city-departments/animal-services/spayneuter-options",
      "already have"
     ]
    ]
