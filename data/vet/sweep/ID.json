@@ -827,6 +827,104 @@
     "https://huntprnveterinaryservices.com/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Bannock Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Pocatello",
+   "street": "850 Barton Road",
+   "zip": "83204",
+   "phone": "208.232.0371",
+   "website": "https://www.bannockhumanesociety.org/",
+   "service_area": "Pocatello and Bannock County, Idaho",
+   "run_by": "nonprofit humane society (foster-based, no public shelter building)",
+   "about": "Bannock Humane Society is a volunteer-run, foster-based nonprofit in Pocatello. It describes its Healthy Pets program as low-cost: for one flat fee, a dog or cat gets spay or neuter surgery, health shots and a rabies shot through partner veterinary hospitals. Owners sign up on Wednesday evenings at the society's building on Barton Road, where the vet gives the first shot and the surgery is scheduled. Microchips are offered at the same weekly session. Donated pet food is handed out once a month to people in need, with food limited and animals required to be spayed or neutered.",
+   "services": [
+    "low-cost spay and neuter program for dogs and cats (vaccines and rabies shot included in the program fee)",
+    "weekly Wednesday evening shot and sign-up clinic",
+    "microchipping",
+    "monthly donated pet food distribution",
+    "limited medical assistance for animals",
+    "foster program and adoption days"
+   ],
+   "eligibility": "Shot clinic is for foster animals and Healthy Pet program animals only; it does not give booster shots or give shots to animals that are not signed up for spay/neuter, and it does not provide rabies shots outside the program. Pet food: animals getting help must be spayed or neutered; food is limited and quantities may be capped. Extra charges may apply if the pet is pregnant, overweight or older.",
+   "prices": [
+    {
+     "item": "cat spay/neuter program fee (surgery, vaccinations and rabies shot)",
+     "price": "$120.00",
+     "as_shown": "December 2026 (fees rise January 1, 2027)"
+    },
+    {
+     "item": "dog spay/neuter program fee (surgery, vaccinations and rabies shot)",
+     "price": "$140.00",
+     "as_shown": "December 2026 (fees rise January 1, 2027)"
+    },
+    {
+     "item": "microchip per cat or dog",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip per cat or dog, owners age 60 and over",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Bring the pet to a Wednesday 7:00-8:00 p.m. clinic at 850 Barton Road to sign up; dogs on a sturdy leash, cats in a carrier. Call 208.232.0371 with questions. Pet food pickup is the 3rd Wednesday of the month, 6:30-7:00 p.m.",
+   "hours": "Shot, spay/neuter sign-up and microchip clinic: Wednesdays 7:00-8:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Microchips: cash or PayPal, no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bannockhumanesociety.org/",
+    "https://www.bannockhumanesociety.org/shot-clinics/",
+    "https://www.bannockhumanesociety.org/shot-clinics/shot-clinic-fees/",
+    "https://www.bannockhumanesociety.org/about-the-bannock-humane-society/bannock-humane-society-services/",
+    "https://www.bannockhumanesociety.org/contact-the-bannock-humane-society/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Pocatello Animal Services",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pocatello",
+   "street": "3100 Avenue of the Chiefs",
+   "zip": "83204",
+   "phone": "208-234-6156",
+   "website": "https://pocatello.gov/150/Animal-Services",
+   "service_area": "City of Pocatello, Idaho",
+   "run_by": "city animal services department and municipal shelter",
+   "about": "Pocatello Animal Services runs the city animal shelter in Upper Ross Park. The department collects donated pet food each winter through a holiday pet food drive and says residents who need pet food assistance can call the shelter. The city's own local resources list names the shelter as a pet food assistance contact. The shelter also offers low-cost and sponsored adoptions that include vaccines, spay or neuter surgery and a microchip, and it has held low-cost rabies vaccination clinics at the shelter in the past.",
+   "services": [
+    "pet food assistance by phone request",
+    "community pet food drive",
+    "low-cost and sponsored adoptions including vaccinations, spay or neuter and microchip",
+    "occasional low-cost rabies and microchip clinics announced by the city"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 208-234-6156 to ask about pet food assistance; shelter hours below.",
+   "hours": "Shelter open Mon-Fri 10am-5pm, Sat 11am-5pm; closed Sundays and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pocatello.gov/150/Animal-Services",
+    "https://pocatello.gov/976/Local-Resources",
+    "https://pocatello.gov/CivicAlerts.asp?AID=2266",
+    "https://pocatello.gov/Directory.aspx?DID=5"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -913,6 +1011,44 @@
      "Idaho Humane Society",
      "https://idahohumanesociety.org/programs/pet-food-pantry/",
      "already have"
+    ]
+   ]
+  },
+  "Pocatello": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bannock Humane Society",
+     "https://www.bannockhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Pocatello Animal Services",
+     "https://pocatello.gov/150/Animal-Services",
+     "recorded"
+    ],
+    [
+     "East Idaho Spay & Neuter Coalition",
+     "https://www.eastidahospayneuter.org/",
+     "already have"
+    ],
+    [
+     "Snake River Animal Shelter",
+     "https://snakeriveranimalshelter.org/",
+     "no prices or services published"
+    ],
+    [
+     "Bannock Feral Friends",
+     "https://www.bannockferalfriends.org/",
+     "page would not load"
+    ],
+    [
+     "Mountain View Veterinary Hospital",
+     "https://clinics.thepets.net/idaho/pocatello/mountain-view-veterinary-hospital",
+     "page would not load"
     ]
    ]
   }
