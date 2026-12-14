@@ -1308,6 +1308,35 @@
     "https://www.newnodawayhumanesociety.org/services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Spay Neuter Assistance Program (SNAP) Certificates",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Springfield",
+   "service_area": "Christian, Greene, Webster, Dallas, Polk and Lawrence counties in southwest Missouri",
+   "website": "https://www.snap123.org/",
+   "run_by": "all-volunteer nonprofit",
+   "phone": "417-823-7627",
+   "about": "SNAP is an all-volunteer nonprofit based in Springfield that helps pet owners in six southwest Missouri counties who cannot afford the standard rate for spay or neuter surgery. Owners leave a voicemail so a volunteer can check whether they qualify, which can take four to five days because of call volume. Qualifying owners are mailed a certificate once payment is received, then call a participating veterinary clinic themselves to schedule and hand in the certificate at surgery. The site says owners who can afford surgery without help should leave the donated funds for those who cannot.",
+   "services": [
+    "spay and neuter certificates redeemed at participating partner veterinary clinics",
+    "qualification check by phone voicemail"
+   ],
+   "eligibility": "Pet owners in Christian, Greene, Webster, Dallas, Polk or Lawrence county who cannot afford the standard spay/neuter rate; a volunteer calls back to confirm qualification.",
+   "prices": [],
+   "booking": "Call 417-823-7627 and leave a daytime phone number on the voicemail; after qualifying, a certificate is mailed once payment is received, then call the clinic to book.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snap123.org/contact.html",
+    "https://www.snap123.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1823,6 +1852,82 @@
     [
      "Bi-State Pet Food Pantry",
      "https://bi-statepetfoodpantry.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Nixa": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Heartland Animal Clinic",
+     "https://www.heartlandnixa.com/spay-neuter.pml",
+     "no prices or services published"
+    ],
+    [
+     "Spay Neuter Assistance Program (SNAP) Certificates",
+     "https://www.snap123.org/",
+     "recorded"
+    ],
+    [
+     "Ozarks Kat and K9 Spay/Neuter Voucher Program",
+     "https://www.ozarkskatandk9.com/spay-neuter",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Southwest Missouri Cooper Clinic and Spay/Neuter Program",
+     "https://hshsmo.org/",
+     "already have"
+    ],
+    [
+     "Rescue One Pet Food Assistance and Spay/Neuter Help",
+     "https://rescueonemo.org/",
+     "already have"
+    ],
+    [
+     "Missouri Department of Agriculture Spay and Neuter Grant Program and I'm Pet Fri",
+     "https://agriculture.mo.gov/",
+     "already have"
+    ]
+   ]
+  },
+  "Raytown": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Blue Ridge Plaza Animal Clinic",
+     "https://www.blueridgeplazaanimalclinic.com/",
+     "no prices or services published"
+    ],
+    [
+     "Kennedy's Animal Clinic Raytown",
+     "https://kennedysanimalclinic.com/veterinary-emergency-urgent-care-raytown-mo/",
+     "not low-cost"
+    ],
+    [
+     "Fix'em KC",
+     "https://fixemkc.org/",
+     "already have"
+    ],
+    [
+     "Pet Resource Center of Kansas City",
+     "https://prc.kc.gov/",
+     "already have"
+    ],
+    [
+     "Spay & Neuter Collaborative of Kansas City (SNCKC)",
+     "https://snckc.org/",
+     "already have"
+    ],
+    [
+     "Wayside Waifs",
+     "https://waysidewaifs.org/",
      "already have"
     ]
    ]
