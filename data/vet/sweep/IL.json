@@ -2167,18 +2167,19 @@
    "zip": "60435",
    "phone": "(815) 630-4411",
    "website": "https://www.snipsociety.org/",
-   "service_area": "Will County and nearby; also runs offsite vaccine clinics at local businesses",
+   "service_area": "Will County and nearby; also runs offsite vaccine clinics at local businesses and a monthly clinic at Will County Animal Protection Services",
    "run_by": "nonprofit veterinary clinic",
    "about": "SNIP Society is a Joliet clinic that was started in 2019 to give Will County pet owners spay, neuter, vaccine, dental and surgery care at lower prices. The site posts a full price list. Spay and neuter surgery is priced by weight for dogs and flat for cats, with a surcharge for flat-faced breeds and a non-refundable deposit to book. Vaccine appointments are available at the Joliet site and at pop-up clinics at local businesses. Spay and neuter appointments are booked by phone only. Specialty and dental requests go through an online request form.",
    "services": [
     "dog and cat spay and neuter",
     "vaccines",
     "microchips",
-    "dental cleaning and tooth extraction",
+    "dental cleaning and extractions",
     "heartworm and flea and tick preventatives",
-    "health and sick exams",
+    "wellness and sick exams",
     "specialty and orthopedic surgery",
-    "offsite vaccine clinics"
+    "offsite vaccine clinics",
+    "rescue group surgery pricing"
    ],
    "eligibility": "",
    "prices": [
@@ -2198,18 +2199,58 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay 20-40 lb",
-     "price": "$210",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "dog neuter 2-20 lb",
      "price": "$150",
      "as_shown": "December 2026"
     },
     {
+     "item": "dog spay 20-40 lb",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "dog neuter 20-40 lb",
      "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40-60 lb",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 40-60 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 60-80 lb",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 60-80 lb",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 80-100 lb",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 80-100 lb",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 100 lb",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 100 lb",
+     "price": "$325",
      "as_shown": "December 2026"
     },
     {
@@ -2233,8 +2274,38 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "lepto vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lyme vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "influenza vaccine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "microchip",
      "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
@@ -2248,24 +2319,86 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "basic pre-op blood panel",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "dental cleaning",
      "price": "Starting at $285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-dental bloodwork",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine or carnassial tooth extraction",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental care deposit (non-refundable)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "CCL repair",
+     "price": "Starting at $1,550",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic pet surgery surcharge",
+     "price": "$200",
      "as_shown": "December 2026"
     },
     {
      "item": "spay/neuter appointment deposit (non-refundable)",
      "price": "$50",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "soft tissue surgery deposit (non-refundable)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "orthopedic surgery deposit (non-refundable)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, altered pet, 1 year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, altered pet, 3 years",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, intact pet, 1 year",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, intact pet, 3 years",
+     "price": "$90",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay and neuter: call 815-630-4411 (the site says not to email). Vaccines: book online or call. Specialty surgery or dental: request by email.",
+   "booking": "Spay and neuter: call 815-630-4411 (the site says not to email). Vaccines: book online or call. Specialty surgery or dental: request through the site form or by email. Rescue groups: email for multi-surgery pricing.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.snipsociety.org/",
-    "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services"
+    "https://willcounty.gov/County-Offices/Public-Health-and-Safety/Animal-Protection-Services/Free-Low-Cost-Services",
+    "https://www.snipsociety.org/pricing",
+    "https://www.snipsociety.org/about"
    ],
    "checked": "December 2026"
   },
