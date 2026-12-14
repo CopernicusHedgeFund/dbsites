@@ -210,15 +210,70 @@
    "run_by": "nonprofit animal welfare organization",
    "about": "San Juan Animal League is a nonprofit based in the Farmington area that serves San Juan County and the Four Corners region. Besides its appointment-only vaccine clinics and partner spay/neuter surgeries, it administers the James P. O'Hearn Memorial Fund. The fund gives small grants, paid mostly to the veterinary provider, to private individuals who take in stray, abandoned or feral animals and need help with medical care, spay or neuter costs, shelter items or kitten and puppy feeding supplies. A separate emergency fund covers part of the bill for traumatic injuries.",
    "services": [
-    "O'Hearn Fund grants for care of stray or abandoned animals (vet costs, spay/neuter above rebate amounts, shelter items, bottle-feeding supplies)",
-    "grants toward spay or neuter costs above the league's rebate amounts for rescued animals"
+    "monthly low-cost vaccine clinics (by appointment, prepaid online)",
+    "microchips",
+    "discounted dog and cat spay/neuter through partner clinic in Bloomfield",
+    "free trap-neuter-return for community cats in San Juan County",
+    "emergency financial assistance for traumatic injuries",
+    "O'Hearn Fund grants for care of stray or abandoned animals"
    ],
-   "eligibility": "O'Hearn Fund: private individuals who adopt or foster stray, abandoned or feral animals; rescue groups, shelter-adopted pets and pets from stores, breeders or private individuals are generally not eligible. Grant is limited to documented cost or $300, whichever is lower, paid to the provider or to the rescuer against receipts; usually awarded once per person; keepers must have the animal spayed or neutered. Food (unless vet-prescribed), basic supplies, vaccinations above clinic cost, non-essential vet care and grooming are not covered.",
-   "prices": [],
-   "booking": "Complete the O'Hearn Fund application on the SJAL site with receipts, bills or estimates.",
+   "eligibility": "Vaccine clinics are open to pet owners who book and pay online per pet. Emergency fund: traumatic injury or life-threatening acute emergency only, at a partner vet; chronic issues, vaccinations, spay/neuter, dental, parvovirus and similar are not covered and the owner still pays part of the bill. O'Hearn Fund: private individuals who adopt or foster stray, abandoned or feral animals, up to $300 or the documented cost, whichever is lower. Wolves, wolf-hybrids and coyote-hybrids cannot be spayed or neutered.",
+   "prices": [
+    {
+     "item": "dog combo vaccine (distemper-adenovirus type 2-parainfluenza-parvovirus)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat combo vaccine (rhinotracheitis-calici-panleukopenia)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies",
+     "price": "$11.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3 year rabies (pets 2 years and older)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at vaccine clinic",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 70 pounds (Angels Among Us, Bloomfield)",
+     "price": "$230.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 70 pounds (Angels Among Us, Bloomfield)",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (Angels Among Us, Bloomfield)",
+     "price": "$160.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (Angels Among Us, Bloomfield)",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccine clinics: sign up and pay online for each pet; no refund if you miss the appointment without 48 hours notice. Spay/neuter: register through the Angels Among Us page; slots are limited and booking was running about 1 to 2 months out. TNR and questions: email sanjuananimalleague@gmail.com.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Vaccine clinic fees are paid online when booking.",
    "species": "dogs and cats",
    "src": [
     "https://sanjuananimalleague.org/",
