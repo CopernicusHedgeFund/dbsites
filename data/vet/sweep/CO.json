@@ -53,13 +53,13 @@
    "state": "CO",
    "name": "Humane Colorado Veterinary Hospital at CSU Spur",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "mobile_clinic",
     "dental",
     "euthanasia",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Denver",
    "street": "4817 National Western Drive",
@@ -68,7 +68,7 @@
    "website": "https://humanecolorado.org/",
    "service_area": "Denver metro for vaccine and wellness clinics; spay/neuter clinics held in Denver and elsewhere in Colorado",
    "run_by": "nonprofit humane society (Humane Colorado)",
-   "about": "Humane Colorado runs a donor-subsidized veterinary hospital at CSU Spur in Denver for owned cats and dogs whose families need help with costs. It offers same-day urgent care and surgery by appointment, dentistry, and low-cost community clinics for spay/neuter, vaccines and wellness exams (Healthy Pets Plus). Vaccine clinics are mobile and rotate through Denver metro locations. The hospital cannot manage critical cases or overnight stays, and the spay/neuter clinics do not serve for-profit breeders or rescue groups.",
+   "about": "Humane Colorado runs a donor-subsidized veterinary hospital at CSU Spur in Denver for owned cats and dogs whose families need help with costs. It offers same-day urgent care and surgery by appointment, dentistry, and low-cost community clinics for spay/neuter, vaccines and wellness exams (Healthy Pets Plus). Vaccine clinics are mobile and rotate through Denver metro locations. The hospital cannot manage critical cases or overnight stays, and the spay/neuter clinics do not serve for-profit breeders or rescue groups. Dental procedures are done under anesthesia with full-mouth dental X-rays, and the site says no pet is denied humane end-of-life care because the owner cannot pay.",
    "services": [
     "urgent care for owned cats and dogs (same-day appointments, no overnight hospitalization)",
     "spay and neuter clinic for owned cats and dogs",
@@ -129,6 +129,56 @@
      "item": "dog heartworm test",
      "price": "$35",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "dental procedure (cleaning to advanced dentistry with extractions), range",
+     "price": "$575 to $1,200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "new-patient veterinarian consultation at CSU Spur hospital",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-present euthanasia with communal cremation at CSU Spur, under 50 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-present euthanasia with communal cremation at CSU Spur, 50 lbs or more",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-present euthanasia with individual cremation at CSU Spur, under 50 lbs",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-present euthanasia with individual cremation at CSU Spur, 50 lbs or more",
+     "price": "$365",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia with communal cremation at shelter centers",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia with individual cremation at shelter centers, dogs and cats under 50 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia with individual cremation at shelter centers, dogs and cats 50 lbs or more",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia with individual cremation at shelter centers, exotics and pocket pets under 3 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Vaccine clinics and Healthy Pets Plus: request an appointment online through the patient portal (walk-ins limited). Spay/neuter: schedule online. Hospital urgent care: call 303.722.5800.",
@@ -141,7 +191,9 @@
     "https://humanecolorado.org/services/vaccine-clinic/",
     "https://humanecolorado.org/services/community-veterinary-services/",
     "https://humanecolorado.org/services/community-veterinary-services/healthy-pets-plus/",
-    "https://humanecolorado.org/locations/veterinary-hospital-at-csu-spur/"
+    "https://humanecolorado.org/locations/veterinary-hospital-at-csu-spur/",
+    "https://humanecolorado.org/pet-dental-care/",
+    "https://humanecolorado.org/services/end-of-life/"
    ],
    "checked": "December 2026"
   },
@@ -2752,6 +2804,38 @@
     "https://adamscountyco.gov/riverdale-animal-shelter/low-cost-pet-services/end-of-life/",
     "https://adamscountyco.gov/riverdale-animal-shelter/adopt/service-fees/",
     "https://adamscountyco.gov/riverdale-animal-shelter/what-we-do/contact-us/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "VEG Denver Tech Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Denver",
+   "street": "6305 East Hampden Avenue",
+   "zip": "80222",
+   "phone": "(720) 739-1899",
+   "website": "https://www.veg.com/lp/denver-tech-center",
+   "service_area": "Denver south metro, including Centennial and Greenwood Village",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "Veterinary Emergency Group runs this emergency room and urgent care clinic for pets on East Hampden Avenue in the Denver Tech Center area. The clinic's own pages say it is open 24/7 and tell owners to call and speak with a veterinarian. It is a full-price emergency hospital, listed here as a round-the-clock option for owners in Centennial and the south metro.",
+   "services": [
+    "24/7 emergency room",
+    "urgent care for pets",
+    "phone consultation with a veterinarian"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (720) 739-1899 to speak with a veterinarian; the site describes a 24/7 emergency room and urgent care clinic.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.veg.com/lp/denver-tech-center",
+    "https://veterinaryemergencygroup.com/locations/denver-tech-center-co"
    ],
    "checked": "December 2026"
   }
