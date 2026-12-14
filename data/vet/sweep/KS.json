@@ -2071,6 +2071,66 @@
     "https://saline.govbuilt.com/meals-on-wheels-healthcare-and-food-for-pets"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas City Kansas Animal Services Free Pet Clinics and Trap Loan",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Kansas City",
+   "street": "3301 Park Dr",
+   "zip": "66102",
+   "phone": "(913) 321-1445",
+   "website": "https://www.kckpd.org/Animal-Services",
+   "service_area": "Wyandotte County, Kansas",
+   "run_by": "city/county animal services (Unified Government of Wyandotte County and Kansas City, Kansas; part of the KCK Police Department)",
+   "about": "Kansas City, Kansas Animal Services is the municipal no-kill shelter and animal control service for Wyandotte County. Working with the Banfield Foundation and a friends-of-the-shelter nonprofit, it has held free pet clinics for county residents. A June 2026 Saturday clinic served 45 dogs and cats with rabies and other preventive vaccines, microchips and heartworm tests for dogs at no cost, and a free vaccine clinic for more than 100 animals was held the previous fall. A free spay/neuter day ran in November 2023 as part of a metro-wide collaborative. The department lends humane traps for community cat trap-neuter-return and points owners to nearby spay/neuter providers. More clinics are planned; dates are posted on its social media.",
+   "services": [
+    "free rabies and preventive vaccines at periodic clinics",
+    "free microchipping at periodic clinics",
+    "free heartworm testing for dogs at periodic clinics",
+    "humane trap loan for community cat TNR",
+    "referrals for feral cat spay/neuter"
+   ],
+   "eligibility": "Clinics were for pet owners in Wyandotte County, Kansas. Pet licensing requires proof of spay/neuter and a current rabies vaccination.",
+   "prices": [
+    {
+     "item": "humane trap loan deposit (refunded on return; no charge to use)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet license, 1 year",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet license, 5 years",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet license, 10 years",
+     "price": "$85",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No standing appointment system. Follow KCK Animal Services on social media for clinic dates; call (913) 321-1445 for the shelter.",
+   "hours": "Mon-Fri 8:00am-4:30pm; after hours and weekends (913) 596-3000",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kckpd.org/Animal-Services",
+    "https://www.kckpd.org/Animal-Services/Feral-Cat",
+    "https://www.kckpd.org/Animal-Services/Licensing",
+    "https://www.wycokck.org/Engage-With-Us/News-articles/Free-Vet-Clinic-Services",
+    "https://www.wycokck.org/Engage-With-Us/News-articles/KCK-Animal-Services-Participates-in-First-Metro-wide-Spay-Neuter-Clinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
