@@ -1808,6 +1808,243 @@
     "https://www.silverstray.org/partners"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Four Directions Vet Mobile Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Fort Wayne",
+   "street": "",
+   "zip": "",
+   "phone": "260-699-7977",
+   "website": "https://www.4directionsvet.org/",
+   "service_area": "Mobile cat-only clinic based in Fort Wayne that travels to parts of Indiana, Ohio and Michigan; December 2026 stops included Columbia City, Wabash, Warsaw, Kendallville, Auburn and Fort Wayne",
+   "run_by": "privately owned mobile veterinary practice",
+   "about": "Four Directions Vet runs a high quality, high volume spay and neuter mobile clinic that treats cats only. The team travels to smaller towns, rescues, shelters and tribal communities that have little access to affordable surgery, and also contracts its surgeons to shelters that already have a surgical suite. Appointments are booked online through the clinic's scheduling page. Add-on care at the time of surgery includes vaccines, microchips, testing for heartworm, FeLV and FIV, and prescription flea medication. The Humane Society of Whitley County lists the clinic among its local spay and neuter options.",
+   "services": [
+    "feline spay and neuter",
+    "microchips",
+    "rabies and PureVax RCP and FeLV vaccines at surgery",
+    "feline heartworm, FeLV and FIV combination test",
+    "dewormer and tapeworm treatment",
+    "prescription flea medication",
+    "nail trims"
+   ],
+   "eligibility": "Cats only; no income limit is stated.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (required if not up to date)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "PureVax RCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline triple test (heartworm, FeLV, FIV)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pregnant surcharge",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's scheduling page; dates and towns are posted for each clinic. The Furry Fix program offered $60 cat spay/neuter slots on some December 2026 dates.",
+   "hours": "By appointment at scheduled clinic stops",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats only",
+   "src": [
+    "https://www.4directionsvet.org/",
+    "https://www.4directionsvet.org/spay-neuter",
+    "https://www.4directionsvet.org/about-us",
+    "https://hswc.org/resources/neuter-scooter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Public Vet Mobile Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "mobile_clinic",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "(812) 412-2494",
+   "website": "https://pub.vet/",
+   "service_area": "Mobile clinics across Indiana and Ohio (cats only) and California; see the clinic schedule on the website",
+   "run_by": "nonprofit mobile veterinary clinic",
+   "about": "Public Vet is a nonprofit mobile spay and neuter clinic, formerly known as the Neuter Scooter, which began in Bloomington, Indiana in 1999. It brings surgery, vaccines and microchips to low-income households and rural communities. In Indiana and Ohio the clinics treat cats only. Check-in is drive-thru style, with owners staying in their vehicles. Kittens can be altered from 6 weeks old, and pregnant, in-heat or nursing females are accepted. A separate financial aid application exists for Indiana cat owners and should be filed at least 3 days before the clinic date.",
+   "services": [
+    "feline spay and neuter",
+    "rabies vaccine",
+    "5-way cat vaccine",
+    "FIV and FeLV testing",
+    "microchips",
+    "flea medication, dewormer and ear mite treatment",
+    "nail trims"
+   ],
+   "eligibility": "Open to anyone; financial aid is available by separate application for Indiana cat owners (apply at least 3 days before the clinic). Indiana and Ohio clinics currently treat cats only.",
+   "prices": [
+    {
+     "item": "feline spay/neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat wellness package",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "5-way cat vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "AVID microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register for a clinic date online; apply for Indiana financial aid separately, since aid does not hold an appointment slot.",
+   "hours": "By appointment at scheduled clinic dates",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit accepted at the clinic; financial assistance may be available.",
+   "species": "cats (Indiana and Ohio)",
+   "src": [
+    "https://pub.vet/",
+    "https://pub.vet/services",
+    "https://pub.vet/faq",
+    "https://pub.vet/financial-aid",
+    "https://pub.vet/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Furry Fix Spay/Neuter Funding Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Wabash",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.furryfix.net/",
+   "service_area": "Northeast and north central Indiana; recent vouchers were for Four Directions Vet clinics and partner clinics in Bluffton and nearby",
+   "run_by": "nonprofit (501(c)(3)) fundraising program",
+   "about": "Furry Fix is a Wabash-based nonprofit that raises money to pay for spay and neuter surgeries rather than performing them. It has two divisions. Feral Furry Fix is free and is handled by trap-neuter-return representatives. Friendly Furry Fix covers friendly barn, homeless or abandoned cats at a discount of 50 percent or more. Openings are sold online as vouchers by month and often sell out; new ones appear on the first of the month. In December 2026 it offered cat spay/neuter, including rabies, at Four Directions Vet mobile clinics.",
+   "services": [
+    "discounted spay and neuter vouchers for friendly cats",
+    "free trap-neuter-return surgeries for feral cats through representatives"
+   ],
+   "eligibility": "Friendly Furry Fix is for friendly barn, homeless or abandoned cats that can be handled; feral cats go through its trap-neuter-return representatives.",
+   "prices": [
+    {
+     "item": "cat spay/neuter including rabies at Four Directions Vet clinic",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Buy an opening on the website; the $60 slots take a $30 online deposit with $30 due on surgery day, limited to 20 cats per clinic. Vouchers for some partner clinics were sold out for December, with more due January 1, 2027.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.furryfix.net/",
+    "https://www.furryfix.net/pages/contact",
+    "https://www.furryfix.net/pages/current-spay-neuter-events-in-our-area"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Emergency Veterinary Care Centers (EVCC) Highland",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Highland",
+   "street": "8501 Indianapolis Blvd",
+   "zip": "46322",
+   "phone": "(219) 881-1600",
+   "website": "https://evcc.com/",
+   "service_area": "Hammond, Munster, Crown Point, Cedar Lake, Lowell and nearby Northwest Indiana; less than 10 minutes from downtown Hammond",
+   "run_by": "private emergency hospital group",
+   "about": "EVCC Highland is a 24/7 emergency and critical care animal hospital that serves Hammond and surrounding Lake County communities, including nights, weekends and holidays when regular vets are closed. It is AAHA accredited and treats trauma, poisoning, breathing trouble, seizures and similar urgent problems. The website offers an online wait-time and get-in-line feature, and asks owners to call before arriving for non-life-threatening cases. Services include emergency surgery, digital X-rays, ultrasound, lab testing, laser therapy, overnight hospitalization and humane euthanasia.",
+   "services": [
+    "24/7 emergency and critical care",
+    "emergency surgery",
+    "digital X-rays, ultrasound and lab diagnostics",
+    "overnight hospitalization",
+    "humane euthanasia and end-of-life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for life-threatening emergencies; call (219) 881-1600 first for other cases, or reserve a place in line online.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://evcc.com/emergency-vet-hammond/",
+    "https://evcc.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2041,6 +2278,97 @@
      "Animal Urgent Care",
      "https://animalurgentcarenwi.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Columbia City": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Whitley County",
+     "https://hswc.org/",
+     "not low-cost"
+    ],
+    [
+     "Four Directions Vet Mobile Spay/Neuter Clinic",
+     "https://www.4directionsvet.org/",
+     "recorded"
+    ],
+    [
+     "Furry Fix Spay/Neuter Funding Program",
+     "https://www.furryfix.net/",
+     "recorded"
+    ],
+    [
+     "Public Vet Mobile Spay/Neuter Clinic",
+     "https://pub.vet/",
+     "recorded"
+    ],
+    [
+     "Line Street Veterinary Hospital",
+     "https://www.linestreetvet.com",
+     "not low-cost"
+    ],
+    [
+     "Eel River Veterinary Clinic",
+     "https://www.eelrivervet.com",
+     "not low-cost"
+    ],
+    [
+     "C.C. Veterinary Hospital",
+     "http://columbiacityvet.vetstreet.com",
+     "page would not load"
+    ],
+    [
+     "Humane Fort Wayne Spay/Neuter and Wellness Clinic",
+     "https://humanefw.org/clinic/",
+     "already have"
+    ]
+   ]
+  },
+  "Hammond": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hammond Animal Control",
+     "https://www.gohammond.com/departments/animal-control/",
+     "not low-cost"
+    ],
+    [
+     "Humane Indiana Estelle Marcus Animal Clinic",
+     "https://www.humaneindiana.org/animal-clinic",
+     "already have"
+    ],
+    [
+     "Humane Indiana Pet Food Pantry",
+     "https://www.humaneindiana.org/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "EVCC Highland",
+     "https://evcc.com/",
+     "recorded"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Hobart",
+     "https://hshobart.org/",
+     "page would not load"
+    ],
+    [
+     "Pet Friendly Services of Indiana - Spay/Neuter Assistance Program (SNAP)",
+     "https://petfriendlyservices.org/",
+     "already have"
     ]
    ]
   }
