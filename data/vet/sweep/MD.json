@@ -1530,6 +1530,44 @@
     "https://www.hswcmd.org/public-assistance"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Washington County H.E.L.P. Emergency Assistance",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Hagerstown",
+   "street": "13011 Maugansville Road",
+   "zip": "21740",
+   "phone": "(301) 733-2060",
+   "service_area": "Washington County, MD residents",
+   "run_by": "nonprofit humane society",
+   "about": "H.E.L.P. (Humane Emergency Link-Up Program) is run by the Humane Society of Washington County to help owners keep their pets during an emergency. Depending on the situation, it can cover part of veterinary costs, temporary boarding for a pet, pet deposits for housing and similar needs, up to a stated limit of $100. It is meant for Washington County residents who are currently facing economic hardship and who can show proof of that hardship, and the help depends on how much program funding is available at the time. Contact the shelter by phone to ask about it.",
+   "services": [
+    "help with emergency veterinary costs",
+    "temporary boarding",
+    "pet deposits"
+   ],
+   "eligibility": "Washington County residents currently in hardship; proof of hardship such as unemployment benefits, pending foreclosure notice, bankruptcy notice or workers' compensation. Subject to available funding.",
+   "prices": [
+    {
+     "item": "assistance limit",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 301-733-2060.",
+   "hours": "Mon, Tue, Thu, Fri, Sat 10am-6pm; Wed 1pm-6pm; closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "website": "https://www.hswcmd.org/public-assistance",
+   "src": [
+    "https://www.hswcmd.org/public-assistance",
+    "https://www.hswcmd.org/contact-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
