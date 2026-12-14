@@ -1421,6 +1421,99 @@
     "https://www.operationdog.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Animal Shelter Partners",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Coos Bay",
+   "street": "",
+   "zip": "97420",
+   "phone": "",
+   "website": "https://www.animalshelterpartners.com/",
+   "service_area": "Coos County residents",
+   "run_by": "nonprofit supporting the Coos County Animal Shelter",
+   "about": "Animal Shelter Partners is a nonprofit formed in 2017 to raise money for the Coos County Animal Shelter. Since 2021 it also pays most of the cost of spay and neuter surgery for pets owned by Coos County residents. Owners apply online, pay a non-refundable fee to the group, and the surgery is done at a partner veterinary clinic in Coos Bay or Coquille. The application portal closes when the month is full and reopens at the end of each month; appointments are booked 30 to 60 days out.",
+   "services": [
+    "cat spay and neuter program",
+    "limited low-income dog spay and neuter program"
+   ],
+   "eligibility": "Coos County residents 18 or older with proof of residence; personal pets only, not for breeders or animals to be sold. Cats must be under 4 years, at least 5 pounds and easy to handle, limit 2 cats per month per family. Dog program is for low-income owners, 1 dog per month, ages 5 months to 7 years, maximum 75 pounds, no cryptorchids.",
+   "prices": [
+    {
+     "item": "owner fee per cat (spay or neuter)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner fee per dog (spay or neuter)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "application fee per animal (non-refundable)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat post-op medication paid to clinic",
+     "price": "$14 - $21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog post-op medication",
+     "price": "$12",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the cat or dog application on the website, then pay the fee with the Donate button; staff email within 24 hours to schedule.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Fee paid by debit or credit card through the website's donate button; no PayPal account needed.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalshelterpartners.com/",
+    "https://www.animalshelterpartners.com/low-cost-spay-neuter-program",
+    "https://www.animalshelterpartners.com/dog-spay-neuter-program",
+    "https://www.animalshelterpartners.com/application",
+    "https://www.animalshelterpartners.com/meet-the-asp-board"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "S/Nipped",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Coquille",
+   "street": "290 N Central Blvd",
+   "zip": "97423",
+   "phone": "(541) 808-2377",
+   "website": "https://www.snippedinfo.com/",
+   "service_area": "Coos County, including Coos Bay",
+   "run_by": "nonprofit spay/neuter voucher organization",
+   "about": "S/Nipped raises donations and grants to provide vouchers that help families pay to spay or neuter cats and dogs, owned, stray or feral, at partner clinics. The Coos County Sheriff's animal shelter page lists it as a low-cost spay/neuter option. Its own website says it is under construction and the voucher program rules are still being set. S/Nipped is also a partner clinic for the Animal Shelter Partners spay/neuter program, which sends feral and hard-to-handle cats there; it does not spay or neuter animals over 5 years old.",
+   "services": [
+    "spay and neuter vouchers",
+    "spay and neuter for cats and dogs including feral cats (through Animal Shelter Partners program)"
+   ],
+   "eligibility": "Voucher eligibility not yet published. Animals over 5 years old are not done through the Animal Shelter Partners program.",
+   "prices": [],
+   "booking": "Website says to contact Myrtle Veterinary Hospital at 541 396-2129 about scheduling; Animal Shelter Partners applicants are assigned a clinic by that group.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snippedinfo.com/",
+    "https://cooscounty-or.specialdistrict.org/spay-neuter",
+    "https://www.animalshelterpartners.com/application"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
