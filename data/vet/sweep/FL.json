@@ -6421,11 +6421,11 @@
    "state": "FL",
    "name": "Florida Aid to Animals (Palm Bay and Melbourne Clinics)",
    "kinds": [
+    "bill_help",
+    "dental",
     "low_cost_vet",
     "spay_neuter",
-    "vaccines",
-    "dental",
-    "bill_help"
+    "vaccines"
    ],
    "city": "Melbourne",
    "street": "741 Creel Street",
@@ -6444,7 +6444,7 @@
     "minor medical visits",
     "financial aid program for low-income owners"
    ],
-   "eligibility": "Surgery and dental patients must weigh more than four pounds, be healthy (no heart murmur, seizures or major health condition), show proof of rabies vaccination (or get it at the clinic), and have a pre-surgical consultation. Dental patients must be under 10 years old and already spayed or neutered. Dogs need a negative heartworm test within the last year (or the in-house test) plus heartworm prevention. Patients over 6 years need pre-anesthetic blood tests. Financial aid has its own qualification information on the site.",
+   "eligibility": "Surgery and dental patients must weigh more than four pounds, be healthy (no heart murmur, seizures or major health condition), show proof of rabies vaccination (or get it at the clinic), and have a pre-surgical consultation. Dental patients must be under 10 years old and already spayed or neutered. Dogs need a negative heartworm test within the last year (or the in-house test) plus heartworm prevention. Patients over 6 years need pre-anesthetic blood tests. Financial aid has its own qualification information on the site. Pets do not need a county license tag to be seen. Clinic says it takes appointments by phone only, no walk-ins and no emergencies.",
    "prices": [
     {
      "item": "cat spay",
@@ -6510,10 +6510,40 @@
      "item": "dental cleaning (starting price, dogs and cats under 10, already spayed or neutered)",
      "price": "$199.95",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "cat vaccine visit (doctor exam)",
+     "price": "$47.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$27.75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual feline vaccine package",
+     "price": "$199.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$32.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-anesthetic blood tests, pets over 6 years",
+     "price": "$115",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the Melbourne clinic at (321) 242-9826 or the Palm Bay clinic at (321) 676-7777, or use the appointment request on the website. Surgery drop-off is at 8:00am and pick-up at 3:00pm. Dental appointments need a $50 deposit; new patients leave a $30.00 deposit.",
-   "hours": "",
+   "booking": "Appointments by phone only (no walk-ins, not an emergency clinic): Melbourne (321) 242-9826 or Palm Bay (321) 676-7777. Surgery drop-off 8:00am, pick-up 3:00pm. Dental appointments need a $50 deposit; new patients leave a $30.00 deposit.",
+   "hours": "Mon, Tue, Wed, Fri 9am-4pm; Thu 9am-6pm; Sat 9am-1pm; closed Sun (phones closed noon-1pm on weekdays)",
    "open_24h_confirmed": false,
    "payment": "Cash and debit carry no fee; credit cards add a 3% fee. Financial Aid Program for eligible low-income owners.",
    "species": "dogs and cats",
@@ -6523,7 +6553,11 @@
     "https://floridaaidtoanimals.org/dog-puppy-spay-neuter/",
     "https://floridaaidtoanimals.org/dog-vaccinations/",
     "https://floridaaidtoanimals.org/dog-dental-cleanings/",
-    "https://floridaaidtoanimals.org/melbourne-2/"
+    "https://floridaaidtoanimals.org/melbourne-2/",
+    "https://floridaaidtoanimals.org/cat-vaccinations/",
+    "https://floridaaidtoanimals.org/appointments/",
+    "https://floridaaidtoanimals.org/about/",
+    "https://floridaaidtoanimals.org/county-tags/"
    ],
    "checked": "December 2026"
   },
