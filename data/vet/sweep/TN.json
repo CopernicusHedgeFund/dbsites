@@ -322,36 +322,43 @@
    "name": "Humane Society of Memphis and Shelby County Low-Cost Community Vet Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Memphis",
    "street": "935 Farm Road",
    "zip": "38134",
    "phone": "(901) 937-3900",
    "website": "https://memphishumane.org/low-cost-vet-clinic/",
-   "service_area": "Memphis and Shelby County",
+   "service_area": "Memphis and Shelby County, including Germantown",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of Memphis and Shelby County offers non-emergency low-cost veterinary care to Shelby County residents who receive income assistance. Services include vaccines, microchips, heartworm tests and discounted spay and neuter surgery, plus a spay/neuter voucher. Animals over six months old must be fixed to qualify for the vaccine service, and the clinic cannot treat sick or injured pets or those with chronic conditions. Appointments open 30 days ahead and a deposit is required. The society also runs quarterly drive-through vaccine clinics listed on its events page.",
    "services": [
-    "low-cost vaccinations",
-    "spay and neuter for dogs and cats",
-    "microchipping",
+    "low-cost spay and neuter for dogs and cats",
+    "rabies vaccine",
+    "free DAPP vaccine for dogs and free FVRCP vaccine for cats (donor funded)",
+    "bordetella vaccine",
     "heartworm tests",
-    "spay/neuter voucher",
+    "microchips",
+    "rabies tags on site",
     "quarterly drive-through vaccine clinics"
    ],
-   "eligibility": "Shelby County residents with a state-issued photo ID and proof of assistance in the same name and address, such as Social Security, disability, unemployment, food stamps, TennCare/Medicare/Medicaid, reduced lunch, Section 8 or WIC. Dogs must be at least 16 weeks old for surgery; cats at least 12 weeks and 3 pounds.",
+   "eligibility": "Shelby County residents with a valid state-issued photo ID and proof of assistance in the same name and address: Social Security, disability, unemployment, food stamps, TennCare/Medicare/Medicaid, reduced lunch, Section 8 or WIC. Dogs must be at least 16 weeks old for surgery; cats at least 12 weeks and 3 pounds. 501c3 rescues and municipal shelters email for pricing.",
    "prices": [
     {
-     "item": "dog spay or neuter",
+     "item": "dog spay or neuter (includes pain medication, e-collar, nail trim)",
      "price": "$65",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat spay or neuter",
+     "item": "cat spay or neuter (includes pain medication, e-collar, nail trim)",
      "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid surgery extra fee",
+     "price": "$15",
      "as_shown": "December 2026"
     },
     {
@@ -365,8 +372,28 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
-     "price": "$15",
+     "item": "rabies tag, spayed or neutered dog",
+     "price": "$6",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies tag, unaltered dog",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine for dogs",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine for cats",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$5",
      "as_shown": "December 2026"
     },
     {
@@ -375,12 +402,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "vaccine appointment deposit",
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit (non-refundable, applied to total)",
      "price": "$35",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online; appointments only 30 days ahead and the clinic is often booked about a month out. A $35 non-refundable deposit applies to the total.",
+   "booking": "Book online; appointments open only 30 days ahead and the clinic is typically booked about a month out. A $35 non-refundable deposit is applied to the total. Dogs on a leash, cats in a carrier; rabies vaccine required at the visit unless current proof is shown.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
