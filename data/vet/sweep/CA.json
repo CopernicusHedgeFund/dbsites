@@ -12373,6 +12373,80 @@
     "https://www.fosterarmy.org/operation-spay-neuter-riverside-2/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Rancho Cucamonga Animal Center Spay/Neuter Vouchers",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Rancho Cucamonga",
+   "street": "11780 Arrow Route",
+   "zip": "91730",
+   "phone": "(909) 466-7387",
+   "website": "https://www.cityofrc.us/animal-center",
+   "service_area": "City of Rancho Cucamonga residents",
+   "run_by": "city animal center",
+   "about": "The Rancho Cucamonga Animal Center gives spay and neuter vouchers to people who live in the city, worth $100 toward a cat and $200 toward a dog. To get one, the pet must first be licensed, and choosing the spayed or neutered license rate is part of that step. Vouchers are requested by email or at the front desk. The center also offers microchipping by appointment, and a separate low-cost vaccine clinic run by a private company is held at the center every weekend as a drive-thru service. The center is open every day.",
+   "services": [
+    "spay and neuter vouchers for residents",
+    "microchipping by appointment",
+    "weekend low-cost vaccine clinic held on site by a private provider"
+   ],
+   "eligibility": "Voucher is for cats and dogs belonging to City of Rancho Cucamonga residents; pet must be licensed first.",
+   "prices": [
+    {
+     "item": "cat spay/neuter voucher value",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter voucher value",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email field.services@cityofrc.us or ask at the front desk; microchips by appointment by phone.",
+   "hours": "General services Monday-Sunday 8:30am-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.cityofrc.us/animal-center"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Puff's Pantry Pet Food Pantry (Rancho Cucamonga Animal Care Foundation)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Rancho Cucamonga",
+   "street": "11780 Arrow Route",
+   "zip": "91730",
+   "phone": "(909) 466-7387",
+   "website": "https://rcanimalcarefoundation.org/puffspantry",
+   "service_area": "City of Rancho Cucamonga residents",
+   "run_by": "nonprofit foundation supporting the city animal center",
+   "about": "Puff's Pantry gives donated dog and cat food, as available, to pet owners in need who live in the City of Rancho Cucamonga. People stop by the front office of the Rancho Cucamonga Animal Center during opening hours, and food can be picked up once a month. A limited supply of pet items may also be found at the outdoor community pantry. Donations of pet food are accepted at the same front office, which makes the pantry run on community giving.",
+   "services": [
+    "free dog and cat food as available",
+    "limited pet supplies at outdoor community pantry"
+   ],
+   "eligibility": "Residents of the City of Rancho Cucamonga; food may be picked up once a month.",
+   "prices": [],
+   "booking": "Visit the Animal Center front office; no appointment stated on the foundation page.",
+   "hours": "Front office 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://rcanimalcarefoundation.org/puffspantry"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -17350,6 +17424,44 @@
      "Stray Cat Alliance",
      "https://www.straycatalliance.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Ontario": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Rancho Cucamonga Animal Center",
+     "https://www.cityofrc.us/animal-center",
+     "recorded"
+    ],
+    [
+     "Puff's Pantry (RCAC Foundation)",
+     "https://rcanimalcarefoundation.org/puffspantry",
+     "recorded"
+    ],
+    [
+     "Ontario Spay and Neuter",
+     "https://www.ontariospayandneuter.com/",
+     "no prices or services published"
+    ],
+    [
+     "Dorado Hospital",
+     "https://www.doradohospital.com/",
+     "page would not load"
+    ],
+    [
+     "KARMA Rescue vaccinations resource list",
+     "https://www.karmarescue.org/vaccinations",
+     "no prices or services published"
+    ],
+    [
+     "Inland Valley Humane Society & SPCA Low-Cost Veterinary Care",
+     "https://www.ivhsspca.org/",
+     "already have"
     ]
    ]
   }
