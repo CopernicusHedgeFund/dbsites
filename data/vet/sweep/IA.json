@@ -212,6 +212,130 @@
     "https://www.siouxlandhumanesociety.org/services/microchipping/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Heart of Ankeny Animal Hospital Prevention Plans",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Ankeny",
+   "street": "701 SW Ordnance Rd",
+   "zip": "50023",
+   "phone": "(515) 635-0095",
+   "website": "https://www.heartofankeny.com/",
+   "service_area": "Ankeny, Iowa",
+   "run_by": "private veterinary hospital",
+   "about": "Heart of Ankeny Animal Hospital in Ankeny offers yearly prevention plans meant to spread the cost of routine pet care over monthly payments or one upfront payment. Each plan covers the recommended core vaccines once a year plus boosters, parasite and heartworm screening, internal organ screening, and exams whenever a concern comes up. Plans are made for puppies and kittens, adult pets with dental cleanings, and seniors. Plans start at $34.95 a month for cats and $40.95 a month for dogs. Full payment is due at each visit outside the plan, and CareCredit is accepted.",
+   "services": [
+    "annual core vaccines and boosters",
+    "parasite, heartworm and tick-borne illness screening",
+    "internal organ function screens",
+    "exams as needed for plan members",
+    "dental cleanings on adult plans"
+   ],
+   "eligibility": "Open to any pet owner; plan members pay a one-time membership fee.",
+   "prices": [
+    {
+     "item": "monthly prevention plan for cats, from",
+     "price": "$34.95/month",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "monthly prevention plan for dogs, from",
+     "price": "$40.95/month",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-time membership fee (annual plans)",
+     "price": "$49.95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-time membership fee (Rookie, Gold, Platinum monthly plans)",
+     "price": "$99.95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call ahead to schedule; no checks accepted.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, MasterCard, Discover, American Express, CareCredit",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.heartofankeny.com/prevention-plans-new.pml",
+    "https://www.heartofankeny.com/other-faqs.pml"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "West Des Moines": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Rescue League of Iowa",
+     "https://www.arl-iowa.org/",
+     "page would not load"
+    ],
+    [
+     "UrgentVet West Des Moines",
+     "https://urgentvet.com/",
+     "no prices or services published"
+    ],
+    [
+     "VEG Des Moines",
+     "https://www.veg.com/locations/iowa/des-moines",
+     "page would not load"
+    ],
+    [
+     "Petco Vetco Vaccination Clinic West Des Moines",
+     "https://stores.petco.com/ia/westdesmoines/vaccinations-westdesmoines-ia-1623.html",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Des Moines",
+     "https://bluepearlvet.com/hospital/des-moines/",
+     "already have"
+    ],
+    [
+     "Iowa Humane Alliance",
+     "https://www.iowahumanealliance.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Ankeny": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Heart of Ankeny Animal Hospital",
+     "https://www.heartofankeny.com/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Ankeny",
+     "https://www.banfield.com/locations/veterinarians/ia/ankeny/afa",
+     "no prices or services published"
+    ],
+    [
+     "Animal Rescue League of Iowa Ankeny",
+     "https://www.arl-iowa.org/",
+     "page would not load"
+    ],
+    [
+     "CodaPet Des Moines",
+     "https://www.codapet.com/cities/des-moines-ia",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
