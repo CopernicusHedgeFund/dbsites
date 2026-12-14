@@ -1571,6 +1571,40 @@
     "https://caringhandshs.org/forever-loved/",
     "https://caringhandshs.org/about-us/faq/"
    ]
+  },
+  {
+   "state": "KS",
+   "name": "Leavenworth County Council on Aging PALS Pet Food and Pet2Vet",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Leavenworth",
+   "street": "711 Marshall Street, Suite 100",
+   "zip": "66048",
+   "phone": "(913) 684-0777",
+   "website": "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/",
+   "service_area": "Leavenworth County, Kansas, including Basehor, Lansing and Leavenworth",
+   "run_by": "county government (Council on Aging)",
+   "about": "Leavenworth County's Council on Aging runs two pet programs for older residents. PALS, Pets and Loving Seniors, helps seniors age 60 and older with the cost of feeding their pets, supplying pet food and necessary supplies funded by community donations. Pet2Vet drives eligible seniors' pets to and from veterinary and grooming appointments, offers flea and tick preventative applications on request, and considers financial help for basic veterinary care case by case. Eligibility and costs are explained by phone.",
+   "services": [
+    "pet food and supplies for seniors (PALS)",
+    "transport of pets to veterinary and grooming appointments (Pet2Vet)",
+    "flea and tick preventative applications on request",
+    "case-by-case financial assistance for basic veterinary health care"
+   ],
+   "eligibility": "Seniors age 60 and older. Pet2Vet is for seniors who have no transportation or cannot drive; pets must be controllable and of good temperament, cats ride in owner-provided carriers, and unaccompanied pets require a signed release of liability. The site refers questions on qualifications and costs to the office by phone.",
+   "prices": [],
+   "booking": "Call the Council on Aging at (913) 684-0777 for qualifications, costs and sign-up.",
+   "hours": "County offices Mon-Fri 8:00AM-5:00PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats (pet food and supplies; the site does not list other species)",
+   "src": [
+    "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/",
+    "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/pet-2-vet.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2396,6 +2430,52 @@
      "Kansas Department of Agriculture Spay/Neuter Cost Share Program",
      "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
      "page would not load"
+    ]
+   ]
+  },
+  "Baldwin City": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Baldwin City",
+     "https://www.baldwincity.org/",
+     "no prices or services published"
+    ],
+    [
+     "Lawrence Humane Society Pet Resource Center",
+     "https://lawrencehumane.org/publicservices",
+     "already have"
+    ],
+    [
+     "Great Plains SPCA Pet Food Pantry",
+     "https://www.greatplainsspca.org/programs/pet-food-pantry",
+     "closed"
+    ]
+   ]
+  },
+  "Basehor": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Leavenworth County Council on Aging PALS Pet Food and Pet2Vet",
+     "https://www.leavenworthcounty.gov/departments/council_on_aging/pet_services/",
+     "recorded"
+    ],
+    [
+     "City of Basehor",
+     "https://www.basehorks.gov/",
+     "page would not load"
+    ],
+    [
+     "Great Plains SPCA Pet Food Pantry",
+     "https://www.greatplainsspca.org/programs/pet-food-pantry",
+     "closed"
     ]
    ]
   }
