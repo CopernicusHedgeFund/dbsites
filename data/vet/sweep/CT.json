@@ -534,6 +534,74 @@
     "https://dogstarrescue.org/programs/fullbowls-petpantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Central Hospital for Veterinary Medicine Emergency (North Haven)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "North Haven",
+   "street": "4 Devine Street",
+   "zip": "06473",
+   "phone": "203-865-0878",
+   "website": "https://centralpetvet.com/?p=197",
+   "service_area": "Greater New Haven area and the Connecticut shoreline, including North Haven and Guilford",
+   "run_by": "Central Hospital for Veterinary Medicine (private veterinary hospital)",
+   "about": "Central Hospital for Veterinary Medicine runs an emergency and critical care service for cats and dogs at its North Haven hospital, and its own website lists its locations as open 24/7/365. No appointment is needed, and the hospital asks owners to call on the way so staff can prepare. The emergency service has an intensive care unit led by board-certified criticalists, on-site bloodwork, MRI, CT, digital X-ray, ultrasound, emergency surgery and hyperbaric oxygen therapy. It is a full-price private hospital, not a reduced-fee clinic, listed for owners who need round-the-clock emergency care. The hospital also has a second location in Guilford.",
+   "services": [
+    "emergency and critical care",
+    "intensive care unit",
+    "diagnostic imaging",
+    "emergency surgery",
+    "hyperbaric oxygen therapy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed; call 203-865-0878 on the way.",
+   "hours": "Open 24/7/365",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://centralpetvet.com/?p=197",
+    "https://centralpetvet.com/about-central"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Central Hospital for Veterinary Medicine Emergency (Guilford)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Guilford",
+   "street": "535 Boston Post Road",
+   "zip": "06437",
+   "phone": "203-533-6444",
+   "website": "https://centralpetvet.com/?p=197",
+   "service_area": "Greater New Haven area and the Connecticut shoreline, including North Haven and Guilford",
+   "run_by": "Central Hospital for Veterinary Medicine (private veterinary hospital)",
+   "about": "Central Hospital for Veterinary Medicine runs an emergency and critical care service for cats and dogs at its Guilford hospital, and its own website lists its locations as open 24/7/365. No appointment is needed, and the hospital asks owners to call on the way so staff can prepare. The emergency service has an intensive care unit led by board-certified criticalists, on-site bloodwork, MRI, CT, digital X-ray, ultrasound, emergency surgery and hyperbaric oxygen therapy. It is a full-price private hospital, not a reduced-fee clinic, listed for owners who need round-the-clock emergency care. The hospital also has a second location in North Haven.",
+   "services": [
+    "emergency and critical care",
+    "intensive care unit",
+    "diagnostic imaging",
+    "emergency surgery",
+    "hyperbaric oxygen therapy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed; call 203-533-6444 on the way.",
+   "hours": "Open 24/7/365",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://centralpetvet.com/?p=197",
+    "https://centralpetvet.com/about-central"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -684,6 +752,82 @@
     ],
     [
      "STARelief and Pet Assistance",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ]
+   ]
+  },
+  "Guilford": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Central Hospital for Veterinary Medicine Emergency (Guilford)",
+     "https://centralpetvet.com/?p=197",
+     "recorded"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag/knowledge-base/articles/public-resources/pet-spay-and-neuter-program-in-connecticut",
+     "already have"
+    ],
+    [
+     "Halfway Home Rescue CT spay/neuter options page",
+     "https://halfwayhomerescue.simdif.com/spay_neuter_options.html",
+     "no prices or services published"
+    ],
+    [
+     "Berlin Low Cost Spay/Neuter Information",
+     "https://www.berlinct.gov/topic/index.php?topicid=12",
+     "no prices or services published"
+    ],
+    [
+     "Branford town animal programs page",
+     "https://branford-ct.gov/node/3418",
+     "page would not load"
+    ]
+   ]
+  },
+  "North Haven": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Central Hospital for Veterinary Medicine Emergency (North Haven)",
+     "https://centralpetvet.com/?p=197",
+     "recorded"
+    ],
+    [
+     "Greater New Haven Cat Project Low Cost Spay/Neuter",
+     "https://gnhcp.squarespace.com/low-cost-spayneuter",
+     "no prices or services published"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Connecticut Veterinary Medical Foundation Companion Assistance Program",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "East Haven $10 Rabies Vaccine Clinic",
+     "https://www.easthaven-ct.gov/node/85631",
+     "page would not load"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
      "https://cthumane.org/financial-aid-resources/",
      "already have"
     ]
