@@ -757,8 +757,7 @@
    "about": "Horizons AniMeals is a pet food delivery program run by the Horizons family service nonprofit in Cedar Rapids. It started in 2000 as Cedar Rapids AniMeals and merged into Horizons in 2025. The program bags dry dog and cat food each month and delivers it to the homes of enrolled households in Cedar Rapids, Marion and Hiawatha, so that people who are older, disabled or on limited income can keep their pets. Per its site, about 350 clients and more than 490 dogs and cats are served. Households apply by form and are reviewed for eligibility.",
    "services": [
     "monthly home delivery of dry dog food",
-    "monthly home delivery of dry cat food",
-    "help with spay or neuter interest noted on the enrollment form"
+    "monthly home delivery of dry cat food"
    ],
    "eligibility": "Residents of Cedar Rapids, Marion or Hiawatha who meet one of three tests: a current Meals on Wheels client; referred by a social services agency caseworker; or receiving SSI, SSDI or Social Security (current-year benefits letter must be attached). Covers up to two indoor companion pets, cats or dogs only, per address; reviewed case by case.",
    "prices": [],
@@ -804,6 +803,67 @@
    "species": "",
    "src": [
     "https://bluepearlvet.com/hospital/cedar-rapids-ia/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IA",
+   "name": "Cedar Rapids Animal Care & Control",
+   "kinds": [
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Cedar Rapids",
+   "street": "7241 Washington View Parkway SW",
+   "zip": "52404",
+   "phone": "319-286-5993",
+   "website": "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php",
+   "service_area": "Cedar Rapids, Iowa",
+   "run_by": "City of Cedar Rapids (municipal animal shelter and animal control)",
+   "about": "Cedar Rapids Animal Care & Control is the city's animal shelter and animal control agency. Its published fee schedule lists a microchip for $25 and owner-requested euthanasia with community cremation for $75, alongside adoption fees that include spay or neuter. The shelter is open to the public Monday to Saturday from noon to 5 pm and closed Sundays and holidays; after-hours animal emergencies go through police dispatch. Owners who must give up a pet are asked to call first and pay a $50 surrender fee.",
+   "services": [
+    "microchipping",
+    "owner-requested euthanasia with community cremation",
+    "pet adoption with spay or neuter included",
+    "owner surrender by appointment call"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, includes community cremation",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat adoption fee, includes spay/neuter",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog adoption fee, includes spay/neuter",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner surrender fee",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 319-286-5993 first; shelter open Mon-Sat noon to 5 pm.",
+   "hours": "Mon-Sat 12pm-5pm; closed Sundays and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php",
+    "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/animal_control_fees.php",
+    "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/animal_surrenders.php"
    ],
    "checked": "December 2026"
   }
@@ -1143,6 +1203,62 @@
      "The Pet Project Midwest Pet Pantry",
      "https://www.thepetprojectmidwest.org/",
      "already have"
+    ]
+   ]
+  },
+  "Cedar Rapids": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Horizons AniMeals",
+     "https://horizonsfamily.org/animeals/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Cedar Rapids",
+     "https://bluepearlvet.com/hospital/cedar-rapids-ia/",
+     "recorded"
+    ],
+    [
+     "Cedar Rapids Animal Care & Control",
+     "https://www.cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php",
+     "recorded"
+    ],
+    [
+     "Iowa Humane Alliance Regional Spay/Neuter Clinic",
+     "http://iowahumanealliance.org/",
+     "already have"
+    ],
+    [
+     "For Pets' Sake",
+     "https://forpetssake.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Rescue League of Iowa",
+     "https://www.arl-iowa.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Ottumwa": {
+   "date": "2026-12-14",
+   "examined": 2,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Heartland Humane Society (Ottumwa)",
+     "",
+     "page would not load"
+    ],
+    [
+     "City of Ottumwa animal control",
+     "https://ottumwa.us/services/animal_control",
+     "page would not load"
     ]
    ]
   }
