@@ -4007,6 +4007,136 @@
     "https://vcahospitals.com/aurora"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Vetco Vaccination Clinic at Petco Crystal Lake",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Crystal Lake",
+   "street": "230 W Virginia St 880",
+   "zip": "60014",
+   "phone": "(815) 356-7387",
+   "website": "https://stores.petco.com/il/crystallake/vaccinations-crystallake-il-673.html",
+   "service_area": "Crystal Lake and McHenry County, Illinois",
+   "run_by": "Vetco Vaccination Clinics inside a Petco store",
+   "about": "A Vetco vaccination clinic operates inside the Petco store on West Virginia Street in Crystal Lake. The page is titled low-cost pet vaccinations and lists puppy series, dog package, single-vaccine and microchip prices. Clinic availability varies, so the page tells owners to book an appointment to be sure a clinic is onsite. The clinic gives only routine vaccines and preventive tests, and emergencies are referred to an emergency hospital. Rabies license fees and state or local tax are charged on top of the posted prices.",
+   "services": [
+    "puppy vaccine series and bundle",
+    "dog vaccine packages",
+    "single vaccines for dogs",
+    "heartworm and tick-borne disease test",
+    "fecal test kit",
+    "dewormers",
+    "microchip"
+   ],
+   "eligibility": "Proof of prior vaccination is required for a 3-year rabies vaccine.",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$41",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$62",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$54",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza H3N2 and H3N8 (dog)",
+     "price": "$58",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$53",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog All-Age Bundle",
+     "price": "$219",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$279",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Petco page (Book Now) or call the store; rabies license fees and state or local tax are extra.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM; Sun 9:00 AM-7:00 PM; vaccine clinic availability varies, book ahead",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/il/crystallake/vaccinations-crystallake-il-673.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "Tails Humane Society Safe Pets Program",
+   "kinds": [
+    "free_vet",
+    "pet_food"
+   ],
+   "city": "DeKalb",
+   "street": "2250 Barber Greene Road",
+   "zip": "60115",
+   "phone": "815-758-2457",
+   "website": "https://www.tailshumanesociety.org/programs/safe-pets/",
+   "service_area": "DeKalb, Illinois area; for clients of partner agencies",
+   "run_by": "nonprofit humane society",
+   "about": "Tails Humane Society's Safe Pets Program gives temporary care to pets whose owners are fleeing domestic violence or dealing with homelessness. Many women's shelters cannot house pets, so the humane society partners with a DeKalb domestic violence agency and with a homeless services agency to shelter the animals of their clients while the owners get back on their feet. The program says all pet food and preventive veterinary care for the animals in it is provided free of charge. Owners interested in the program are asked to leave a voicemail or send an email.",
+   "services": [
+    "temporary shelter for pets of domestic violence survivors",
+    "temporary shelter for pets of clients experiencing homelessness",
+    "free pet food for pets in the program",
+    "free preventive veterinary care for pets in the program"
+   ],
+   "eligibility": "Owners who are victims of domestic violence or experiencing homelessness and are working with the partner agencies Safe Passage or Hope Haven.",
+   "prices": [],
+   "booking": "Leave a voicemail at 815-758-2457 ext. 2 or email the humane society for more information.",
+   "hours": "Shelter hours Mon-Fri 12:00pm-7:00pm; Sat-Sun 12:00pm-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.tailshumanesociety.org/programs/safe-pets/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5143,6 +5273,57 @@
     [
      "Pet Supplies Plus Quincy",
      "https://www.petsuppliesplus.com/store/il/quincy/179-quincy/179",
+     "page would not load"
+    ]
+   ]
+  },
+  "Crystal Lake": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Crystal Lake",
+     "https://stores.petco.com/il/crystallake/vaccinations-crystallake-il-673.html",
+     "recorded"
+    ],
+    [
+     "Assisi Animal Foundation",
+     "https://assisi.org/",
+     "no prices or services published"
+    ],
+    [
+     "McHenry County Animal Control",
+     "https://www.mchenrycountyil.gov/departments/health-department/veterinary-division-animal-control",
+     "page would not load"
+    ]
+   ]
+  },
+  "DeKalb": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Tails Humane Society Spay/Neuter Clinic",
+     "https://www.tailshumanesociety.org/clinic/",
+     "already have"
+    ],
+    [
+     "Tails Humane Society Safe Pets Program",
+     "https://www.tailshumanesociety.org/programs/safe-pets/",
+     "recorded"
+    ],
+    [
+     "City of DeKalb",
+     "https://www.cityofdekalb.com/",
+     "no prices or services published"
+    ],
+    [
+     "DeKalb County Animal Welfare League",
+     "https://www.dekalbcountyawl.org/",
      "page would not load"
     ]
    ]
