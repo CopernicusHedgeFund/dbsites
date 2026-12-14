@@ -657,6 +657,136 @@
     "https://rutherfordcountytn.gov/microchip-vaccinations"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Humane Society of Clarksville-Montgomery County Low-Cost Spay-Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Clarksville",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "http://clarksvillehumanesociety.org/spayneuter-clinic",
+   "service_area": "Clarksville and Montgomery County, TN",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Clarksville-Montgomery County runs its own in-house low-cost spay and neuter clinic staffed by licensed veterinarians, with online booking. Posted prices vary by sex and weight for cats and dogs, include a rabies vaccine and pain medication, and feral or community cats cost less if they arrive in a live trap with an ear tip. Vaccines, microchips, heartworm and FIV/FeLV tests and other extras are sold only at the time of surgery. The society also offers financial-aid referrals, and a Spay It Forward campaign lets donors fund surgeries for families in need.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "feral and community cat sterilization",
+    "vaccines at time of surgery",
+    "microchipping at time of surgery",
+    "heartworm and FIV/FeLV tests at time of surgery",
+    "donated surgeries through the Spay It Forward campaign"
+   ],
+   "eligibility": "Open to the public by appointment. Pets must be at least 2 months old and 2+ pounds; senior pets (10+ years for cats and small dogs, 8+ years for dogs over 40 lbs.) must be in very good health and may need bloodwork from their regular vet.",
+   "prices": [
+    {
+     "item": "adult male cat neuter",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult female cat spay",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral or community cat (ear tip required, in live trap)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter under 50 lbs",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay under 50 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 50-79 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 50-79 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 80-99 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 80-99 lbs",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at time of surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PPV, cat FVRCP or Bordetella vaccine at time of surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a spay-neuter appointment online on the society's Book Appointment page. Cancel at least 24 hours ahead or a $25 non-refundable deposit is required for future bookings. Surgery fee includes the rabies vaccine; a $5 county rabies tag fee applies.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://clarksvillehumanesociety.org/spayneuter-clinic",
+    "http://clarksvillehumanesociety.org/programs/spay-it-forward"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Humane Society of Clarksville-Montgomery County Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Clarksville",
+   "street": "940 Tennessee Ave",
+   "zip": "",
+   "phone": "",
+   "website": "http://clarksvillehumanesociety.org/pet-food-bank",
+   "service_area": "Clarksville and Montgomery County, TN",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Clarksville-Montgomery County runs a pet food bank that gives dry pet food and litter to families in need, stating it hands out about 40,000 pounds a year to over 600 families. Food can be picked up once every three months on set weekday and Saturday hours. To take part, every dog and cat in the home must be spayed or neutered, or at least one pet must be fixed before the next pickup, and families may not add new pets while receiving help. Discounted surgery at the society's clinic is offered to help families meet this rule.",
+   "services": [
+    "dry pet food pickup once every 3 months",
+    "cat litter",
+    "donation drop-off for food and partly used bags"
+   ],
+   "eligibility": "Families in need; all dogs and cats in the home must be spayed or neutered (or at least one fixed before the next allocation); no new pets while receiving assistance.",
+   "prices": [],
+   "booking": "Come during pickup hours; see the pet food bank page for program requirements.",
+   "hours": "Pickup Tue, Thu and Sat noon-2pm; donation drop-off Mon-Sat 9am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://clarksvillehumanesociety.org/pet-food-bank"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
