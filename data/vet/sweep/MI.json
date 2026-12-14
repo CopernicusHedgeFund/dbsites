@@ -2742,6 +2742,73 @@
     "https://www.hshv.org/tnr"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Capital Area Humane Society Community Veterinary Center",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Lansing",
+   "street": "3303 West Saginaw Street",
+   "zip": "48917",
+   "phone": "(517) 908-0756",
+   "website": "https://adoptlansing.org/",
+   "service_area": "Greater Lansing: Ingham, Eaton and Clinton counties and beyond",
+   "run_by": "nonprofit humane society",
+   "about": "Capital Area Humane Society runs a public spay and neuter clinic, the Community Veterinary Center, in Lansing, a service it has offered since 2011. Its site says demand for low-cost surgery is high and appointments can book out about four months, especially for large dogs and female cats. Low-cost vaccines, flea treatment and a microchip can be added at surgery for an extra fee. The society plans to begin offering non-surgical wellness care in early 2027. Separately, the shelter on West Grand River Avenue lists set fees for pet euthanasia and cremation and asks owners facing hardship to tell staff.",
+   "services": [
+    "public spay and neuter surgery",
+    "low-cost vaccines added at surgery",
+    "flea treatment and microchip at surgery",
+    "euthanasia, including owner-present appointments",
+    "private and general cremation",
+    "wellness care planned for early 2027"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat euthanasia with general cremation or body returned",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia under 50 lbs with general cremation or body returned",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia over 50 lbs with general cremation or body returned",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small animal euthanasia with general cremation or body returned",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "disposal of remains of a pet that has already passed",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter: appointment drop-off at the Community Veterinary Center, cats 7:30 a.m., dogs 8 a.m., pick-up 3 p.m.; call (517) 908-0756. End-of-life services: call the shelter at (517) 626-6060.",
+   "hours": "Spay/neuter drop-off by appointment: cats 7:30 a.m., dogs 8 a.m.; pick-up 3 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Owners facing financial difficulty are asked to tell staff when calling about end-of-life services.",
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://adoptlansing.org/",
+    "https://adoptlansing.org/services",
+    "https://adoptlansing.org/end-of-life-services-2/",
+    "https://adoptlansing.org/capital-campaign/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4231,6 +4298,72 @@
      "Michigan Community Street Clinic (MSU student clinic)",
      "https://cvm.msu.edu/hospital/services/community-medicine/community-medicine-services-for-partners",
      "already have"
+    ]
+   ]
+  },
+  "Lansing": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Capital Area Humane Society Community Veterinary Center",
+     "https://adoptlansing.org/",
+     "recorded"
+    ],
+    [
+     "Ingham County Animal Control & Shelter Community Outreach (vaccine clinics)",
+     "https://ac.ingham.org/community_outreach/vaccine_clinics.php",
+     "already have"
+    ],
+    [
+     "Ingham County Animal Control spay and neuter assistance",
+     "https://ac.ingham.org/community_outreach/spay___neuter.php",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue (Ingham County listing)",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-ingham/",
+     "already have"
+    ],
+    [
+     "Constellation Cat Cafe",
+     "https://constellationcatcafe.com/",
+     "no prices or services published"
+    ],
+    [
+     "Michigan Community Street Clinic",
+     "https://cvm.msu.edu/hospital/services/community-medicine/community-medicine-services-for-partners",
+     "already have"
+    ]
+   ]
+  },
+  "Jackson": {
+   "date": "2026-12-14",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Cascades Humane Society",
+     "https://www.chspets.org/",
+     "already have"
+    ],
+    [
+     "Cascades Humane Society low-cost vaccine clinic pages",
+     "https://cascadeshumanesociety.salsalabs.org/vaccineclinicmay20",
+     "already have"
+    ],
+    [
+     "All About Animals Rescue (Jackson County listing)",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-jackson/",
+     "already have"
+    ],
+    [
+     "Mitten Misfits Farm Sanctuary",
+     "https://mittenmisfits.org/",
+     "no prices or services published"
     ]
    ]
   }
