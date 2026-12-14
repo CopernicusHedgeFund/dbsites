@@ -1831,6 +1831,77 @@
     "https://paulsclinicinc.com/index.html_1"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Animal Shelter of Sullivan County Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Blountville",
+   "street": "380 Masengill Road",
+   "zip": "37617",
+   "phone": "423-279-2741",
+   "website": "https://animalshelter-sullivancounty.org/services/food-bank/",
+   "service_area": "Sullivan County, TN",
+   "run_by": "county animal shelter",
+   "about": "The Animal Shelter of Sullivan County in Blountville runs a pet food bank for people in the community. Households complete a food bank application, either online or in person at the shelter during business hours. Food is handed out on Tuesdays and Fridays in the early afternoon, but only when supplies are available. Applicants must show photo identification and proof of residence such as an electric or water bill. The program is funded only by donations, so stock varies.",
+   "services": [
+    "pet food assistance for households",
+    "food pick-up on Tuesdays and Fridays when stock is available"
+   ],
+   "eligibility": "Application required; bring ID and proof of residence (electric or water bill).",
+   "prices": [],
+   "booking": "Complete the food bank application online or at the shelter; questions at 423-279-2741 option 3. Pick-up Tuesday or Friday 1:00pm-3:00pm only, if food is available.",
+   "hours": "Pick-up Tue and Fri 1:00pm-3:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalshelter-sullivancounty.org/services/food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "City of McMinnville Linda McGee Spay and Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "McMinnville",
+   "street": "101 E. Main St.",
+   "zip": "37110",
+   "phone": "(931) 473-1200",
+   "website": "https://mcminnvilletn.gov/departments/animal_control.php",
+   "service_area": "McMinnville and Warren County, TN",
+   "run_by": "city government (Animal Control / Public Works)",
+   "about": "The City of McMinnville's Animal Control page links a Spay/Neuter Assistance Application for residents who need help paying to have their pets altered. The department also takes in stray and unwanted animals, enforces local animal ordinances and puts shelter pets up for adoption. Its adoption fee covers spaying or neutering, and the separate spay or neuter charge is waived for animals that are already fixed. Rabies vaccination is required by law.",
+   "services": [
+    "spay/neuter assistance application",
+    "pet adoption with spay/neuter included in the fee"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "adoption fee including spay or neuter",
+     "price": "$97.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter fee waived if adopted pet already altered (normally)",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Use the Spay/Neuter Assistance Application linked on the city Animal Control page; Animal Control office 931-473-2553.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mcminnvilletn.gov/departments/animal_control.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
