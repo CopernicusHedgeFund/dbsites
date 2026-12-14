@@ -1538,8 +1538,8 @@
    "state": "CA",
    "checked": "December 2026",
    "open_24h_confirmed": false,
-   "payment": "",
-   "hours": "",
+   "payment": "Cash, credit card or check.",
+   "hours": "2027 clinic dates: Saturdays March 13, May 8, August 28 and October 23, 8:30-10 a.m., weather permitting",
    "species": "dogs and cats",
    "name": "Mission Viejo Animal Services Low-Cost Vaccination and Microchip Clinics",
    "kinds": [
@@ -1551,7 +1551,7 @@
    "street": "28095 Hillcrest",
    "zip": "92692",
    "phone": "949-470-3045",
-   "website": "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
+   "website": "https://cityofmissionviejo.org/departments/animal-services/services-provided/vaccination",
    "service_area": "Residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita",
    "run_by": "city animal services",
    "about": "Mission Viejo Animal Services holds low-cost vaccination and microchip clinics at its shelter on Hillcrest, from 8:30 to 10 a.m., weather permitting, for residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only. Every vaccination carries a $2 medical disposal fee per pet. A rabies shot costs $12, the dog combination vaccine $25 and the cat FVRCP $30, and a microchip is $20. The city of Rancho Santa Margarita also lists a separate monthly appointment-only clinic run by H.E.A.R.T.",
@@ -1564,7 +1564,7 @@
    "eligibility": "Residents of Mission Viejo, Laguna Niguel, Aliso Viejo, Laguna Hills and Rancho Santa Margarita only.",
    "prices": [
     {
-     "item": "rabies vaccine",
+     "item": "rabies vaccine, dogs and cats 4 months and older",
      "price": "$12",
      "as_shown": "December 2026"
     },
@@ -1574,32 +1574,37 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "Bordetella nasal vaccine",
-     "price": "$22",
+     "item": "Bordetella nasal vaccine, dogs",
+     "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "Bordetella oral vaccine",
+     "item": "Bordetella oral vaccine, dogs",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "rattlesnake vaccine",
-     "price": "$39",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Lyme vaccine",
-     "price": "$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "K9 flu combo vaccine",
+     "item": "rattlesnake vaccine, dogs 16 weeks and older",
      "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "FVRCP vaccine, cats",
+     "item": "Lyme vaccine, dogs",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine, dogs 12 weeks and older",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine flu vaccine, dogs 12 weeks and older",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP (3 in 1) vaccine, cats",
      "price": "$30",
      "as_shown": "December 2026"
     },
@@ -1614,16 +1619,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "medical disposal fee per pet",
-     "price": "$2",
+     "item": "medical waste disposal fee, per pet",
+     "price": "$3",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Dates announced on the Mission Viejo Animal Services site; call 949-470-3045.",
+   "booking": "Drive-through clinic at the Mission Viejo Animal Services Center; call 949-470-3045 for details.",
    "src": [
     "https://www.cityofrsm.org/579/Low--Cost-Pet-Vaccination-Clinic",
     "https://www.missionviejo.gov/departments/animal-services/services-provided/vaccination",
-    "https://www.missionviejo.gov/department/animal-services"
+    "https://www.missionviejo.gov/department/animal-services",
+    "https://cityofmissionviejo.org/departments/animal-services/services-provided/vaccination"
    ]
   },
   {
@@ -8841,6 +8847,131 @@
     "https://www.kittybungalow.org/tnr"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Rise Pet Health Emergency and Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Laguna Hills",
+   "street": "24721 Alicia Parkway",
+   "zip": "92653",
+   "phone": "(949) 787-7473",
+   "website": "https://www.risepethealth.com/",
+   "service_area": "Laguna Hills and south Orange County",
+   "run_by": "independently owned emergency and specialty veterinary hospital",
+   "about": "Rise Pet Health is an independently owned emergency and specialty veterinary hospital on Alicia Parkway in Laguna Hills. Its website states the hospital is open 24/7 for emergencies and tells owners to call ahead to reserve an appointment. Services listed include emergency and critical care, surgery, oncology, internal medicine, neurology, imaging, and acupuncture and integrative medicine. It is a full-price hospital, recorded here only as a confirmed round-the-clock emergency option for south Orange County pet owners.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "diagnostic imaging",
+    "oncology, internal medicine and neurology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (949) 787-7473 for emergencies and to reserve an appointment.",
+   "hours": "Open 24/7 for emergencies",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.risepethealth.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Fix My Pet Now Antelope Valley Spay and Neuter Program (Caravita Foundation)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Lancaster",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.caravitafoundation.org",
+   "service_area": "Lancaster, unincorporated Palmdale, Rosamond and surrounding Antelope Valley communities; incorporated Palmdale (ZIP 93550, 93551, 93552 as listed) has a separate city-subsidized application",
+   "run_by": "nonprofit (Caravita Foundation) with Community Effort Spay and Neuter, a division of Community Effort Animal Rescue",
+   "about": "Fix My Pet Now, a program of the Caravita Foundation, offers low-cost spay and neuter for dogs, cats and feral cats across the Antelope Valley, working with Community Effort Animal Rescue and partner veterinary hospitals. Residents of Lancaster, unincorporated Palmdale, Rosamond and nearby areas apply online and are contacted within 72 hours. Posted program prices are 150 dollars per dog and 100 dollars per cat, with surcharges for very large dogs, and certified TNR trappers get community cats fixed free. Residents of the incorporated City of Palmdale use a city-subsidized application instead.",
+   "services": [
+    "low-cost dog and cat spay and neuter",
+    "free spay/neuter for community cats from certified TNR trappers",
+    "partner veterinary hospital surgeries"
+   ],
+   "eligibility": "Any resident in and around the Antelope Valley except the incorporated City of Palmdale (which has its own subsidized program). Cats at least 2 months and 2 lbs; dogs at least 4 months old (male puppies must have testicles present). Rabies vaccine required (can be given the day of surgery at extra cost). Pets over 6 years need pre-op bloodwork.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for dogs over 90 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge for dogs over 100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cats from certified TNR trappers",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online application on the Fix My Pet Now Antelope Valley page; the team replies within 72 hours. Community cat TNR requires applying to be a certified trapper.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Additional costs for health, age or breed are the owner's responsibility; prices discussed at booking.",
+   "species": "dogs and cats",
+   "src": [
+    "https://sponge-megalodon-exkk.squarespace.com/antelope-valley",
+    "https://www.caravitafoundation.org",
+    "https://communityeffortanimalrescue.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Community Effort Animal Rescue Littlerock Pet Clinic",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Littlerock",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://communityeffortanimalrescue.com/",
+   "service_area": "Antelope Valley, including Lancaster and Palmdale",
+   "run_by": "licensed nonprofit dog and cat rescue and sanctuary",
+   "about": "Community Effort Animal Rescue, founded in 2015, is a licensed nonprofit rescue and sanctuary in Littlerock. With the City of Palmdale through Measure AV and the Caravita Foundation, it provides affordable spay and neuter for pets across the Antelope Valley, and its Littlerock Pet Clinic is described as a low-cost spay and neuter clinic serving the valley. The site also lists a reduced-cost spay/neuter page and a trap-neuter-return program for community cats.",
+   "services": [
+    "low-cost spay and neuter at Littlerock Pet Clinic",
+    "Palmdale city-subsidized spay/neuter program",
+    "TNR program for community cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Apply through the Reduced Cost Spay/Neuter and TNR Program pages on the Community Effort Animal Rescue site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://communityeffortanimalrescue.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11897,6 +12028,102 @@
      "Michelson Found Animals Foundation",
      "https://www.foundanimals.org/spay-neuter-tnr",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Laguna Hills": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Mission Viejo Animal Services Low-Cost Vaccination and Microchip Clinics",
+     "https://cityofmissionviejo.org/departments/animal-services/services-provided/vaccination",
+     "updated"
+    ],
+    [
+     "HEART (Healthcare & Emergency Animal Rescue Team)",
+     "https://heart4pets.org/",
+     "already have"
+    ],
+    [
+     "OC Animal Care",
+     "https://animalcare.oc.gov/",
+     "already have"
+    ],
+    [
+     "Rise Pet Health Emergency and Specialty Hospital",
+     "https://www.risepethealth.com/",
+     "recorded"
+    ],
+    [
+     "Healing Hearts Emergency Animal Hospital",
+     "https://www.healingheartsemergency.com/",
+     "page would not load"
+    ],
+    [
+     "Animal Emergency of South Orange County",
+     "https://www.thrivepetcare.com/locations/california/mission-viejo/animal-urgent-care-soc",
+     "page would not load"
+    ],
+    [
+     "Orange County Humane Society",
+     "http://www.ochumanesociety.com/",
+     "not low-cost"
+    ],
+    [
+     "Vet Care Pet Clinic",
+     "https://vetcarepetclinic.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Lancaster": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Fix My Pet Now Antelope Valley Spay and Neuter Program (Caravita Foundation)",
+     "https://www.caravitafoundation.org",
+     "recorded"
+    ],
+    [
+     "Community Effort Animal Rescue Littlerock Pet Clinic",
+     "https://communityeffortanimalrescue.com/",
+     "recorded"
+    ],
+    [
+     "Caravita Foundation",
+     "https://www.caravitafoundation.org",
+     "recorded"
+    ],
+    [
+     "LA County Animal Care Center Lancaster",
+     "https://animalcare.lacounty.gov/acc-lancaster/",
+     "already have"
+    ],
+    [
+     "LA County Animal Care Center Palmdale",
+     "https://animalcare.lacounty.gov/acc-palmdale/",
+     "already have"
+    ],
+    [
+     "SPCA International",
+     "https://www.spcai.org/",
+     "no prices or services published"
+    ],
+    [
+     "LA County Animal Care and Control Low-Cost Vaccinations and Spay Neuter Vouchers",
+     "https://animalcare.lacounty.gov/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "City of Palmdale Spay and Neuter Program",
+     "https://communityeffortanimalrescue.com/palmdale-spay-and-neuter-1",
+     "page would not load"
     ]
    ]
   }
