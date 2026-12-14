@@ -357,6 +357,43 @@
     "https://berkeley.wvhumane.com/services-provided/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WV",
+   "name": "Animal Friends of North Central West Virginia Spay/Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Morgantown",
+   "street": "252 Brewer Road",
+   "zip": "26508",
+   "phone": "304-290-4738",
+   "website": "https://www.animalfriendswv.org/",
+   "service_area": "Monongalia, Preston and Marion counties",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "Animal Friends of North Central West Virginia is a no-kill shelter on Brewer Road in Morgantown. Funded by grants from the Peterman Foundation, it runs a spay and neuter assistance program that pays for surgery on cats and dogs whose owners cannot otherwise afford it. Applicants must show proof of financial need before they are accepted. Part of the grant money can also go toward medical costs for rescued or abandoned animals in the shelter's care. Residents of Monongalia, Preston and Marion counties call to request details.",
+   "services": [
+    "free spay and neuter assistance for cats and dogs of owners in financial need",
+    "medical expenses for rescued animals in the shelter's care (part of grant funds)"
+   ],
+   "eligibility": "Proof of financial need required before acceptance: photo identification plus an active West Virginia Food Stamp card or active West Virginia Medicaid card; if neither applies, proof of household income. Residents of Monongalia, Preston and Marion counties can request details.",
+   "prices": [
+    {
+     "item": "spay or neuter for approved applicants",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 304-290-4738 (4PET) and leave a message; someone returns the call.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://www.animalfriendswv.org/spayneuter/",
+    "https://animalfriendswv.org/?p=768"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -431,6 +468,92 @@
     ],
     [
      "West Virginia Spay and Neuter Assistance Program",
+     "https://agriculture.wv.gov/wvsnp-grantee-list",
+     "already have"
+    ]
+   ]
+  },
+  "Morgantown": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Animal Friends of North Central West Virginia",
+     "https://www.animalfriendswv.org/",
+     "recorded"
+    ],
+    [
+     "SNIP WV (Spay Neuter Incentive Program of West Virginia)",
+     "https://www.snipwv.org/",
+     "already have"
+    ],
+    [
+     "Homeward Bound WV",
+     "https://www.homewardboundwv.org/",
+     "no prices or services published"
+    ],
+    [
+     "Monongalia County",
+     "https://www.monongaliacounty.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Mountaineer Spay Neuter Assistance Program",
+     "https://www.mountaineerspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "Mountaineers for Mutts",
+     "https://www.mountaineersformutts.org/",
+     "page would not load"
+    ],
+    [
+     "City of Morgantown PATHWAYS to Help",
+     "https://morgantownwv.gov/708/PATHWAYS-to-Help",
+     "no prices or services published"
+    ],
+    [
+     "West Virginia Spay and Neuter Assistance Program (WVSNP)",
+     "https://agriculture.wv.gov/divisions/animal-health/west-virginia-spay-and-neuter-assistance-program/",
+     "already have"
+    ]
+   ]
+  },
+  "Charleston": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Kanawha-Charleston Humane Association (Fix Charleston and pet food bank)",
+     "https://www.kchumane.org/",
+     "already have"
+    ],
+    [
+     "The Fix'Em Clinic",
+     "https://www.fixcharleston.org/",
+     "already have"
+    ],
+    [
+     "Kanawha-Charleston Health Department",
+     "https://kchd.wv.gov/environmental/Pages/Amimals.aspx",
+     "no prices or services published"
+    ],
+    [
+     "City of Charleston",
+     "https://charlestonwv.gov/node/1881",
+     "no prices or services published"
+    ],
+    [
+     "Kanawha Valley Veterinary Emergency Hospital",
+     "https://www.kvveh.com/",
+     "page would not load"
+    ],
+    [
+     "West Virginia Spay and Neuter Assistance Program (WVSNP)",
      "https://agriculture.wv.gov/wvsnp-grantee-list",
      "already have"
     ]
