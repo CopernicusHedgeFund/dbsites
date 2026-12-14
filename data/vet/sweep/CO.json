@@ -2025,6 +2025,38 @@
     "https://vetsoftherockies.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "BluePearl Pet Hospital Lafayette",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Lafayette",
+   "street": "2000 W South Boulder Rd",
+   "zip": "80026",
+   "phone": "720.699.7766",
+   "website": "https://bluepearlvet.com/",
+   "service_area": "Lafayette, Boulder County and the northern Denver metro",
+   "run_by": "BluePearl Pet Hospital (private specialty and emergency hospital network)",
+   "about": "BluePearl Pet Hospital in Lafayette is a private emergency and specialty animal hospital on West South Boulder Road. Its own hospital page lists emergency service as open 24/7, with specialty care available by appointment. The emergency team treats trauma, bleeding, bloat, collapse, breathing trouble, straining to urinate, poisonings and swallowed objects, seizures, and severe vomiting or diarrhea, and can consult the hospital's other specialty departments. BluePearl's site also points owners to CareCredit as a way to pay. No fee schedule is published on the page read, so no prices are recorded here.",
+   "services": [
+    "24/7 emergency care",
+    "treatment of trauma, poisoning, bloat and breathing emergencies",
+    "specialty services by appointment",
+    "CareCredit payment option"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: call 720.699.7766 or come in; specialty care by appointment through the hospital page.",
+   "hours": "Emergency: 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit is listed on the BluePearl site as a payment option.",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/?p=125318"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2374,6 +2406,92 @@
      "Weld County Human Services community resources",
      "https://www.weld.gov/Government/Departments/Human-Services/Community-Resources",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Lafayette": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Lafayette",
+     "https://bluepearlvet.com/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Boulder Valley Veterinary Hospital",
+     "https://boulderhumane.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Boulder Valley Safety Net Services",
+     "https://boulderhumane.org/safety-net-services/",
+     "already have"
+    ],
+    [
+     "Longmont Humane Society Well Pet Clinic",
+     "https://longmonthumane.org/services/well-pet-clinic/",
+     "page would not load"
+    ],
+    [
+     "Humane Colorado Spay/Neuter Clinic",
+     "https://humanecolorado.org/services/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Healthy Pets Plus",
+     "https://humanecolorado.org/healthy-pets-plus",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ]
+   ]
+  },
+  "Littleton": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of the South Platte Valley",
+     "https://hsspv.org/",
+     "page would not load"
+    ],
+    [
+     "PetAid Colorado",
+     "https://www.petaidcolorado.org/",
+     "page would not load"
+    ],
+    [
+     "VCA Littleton Animal Hospital",
+     "https://vcahospitals.com/littleton/hospital",
+     "not low-cost"
+    ],
+    [
+     "SpayToday Healthy Pet Center",
+     "https://foothillsanimalshelter.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ],
+    [
+     "Humane Colorado Community Vaccine Clinics",
+     "https://humanecolorado.org/services/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "Foothills Animal Shelter Vaccine Clinic",
+     "https://foothillsanimalshelter.org/vaccinations",
+     "already have"
     ]
    ]
   }
