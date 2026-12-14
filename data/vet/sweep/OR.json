@@ -1310,6 +1310,117 @@
     "https://fidoanimeals.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Friends of Felines Spay & Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Keizer",
+   "street": "4155 Cherry Ave. NE",
+   "zip": "97303",
+   "phone": "971-701-5651",
+   "website": "https://sfof.org/services/",
+   "service_area": "Marion and Polk counties; Salem and Keizer area",
+   "run_by": "nonprofit cat rescue",
+   "about": "Friends of Felines, a Keizer cat rescue, runs a cats-only low-cost clinic next to its adoption center. It offers feline spay and neuter, a wellness clinic for healthy cats, dental cleanings and a feral cat package. Income-based financial assistance for surgery is reviewed case by case and requires proof of government assistance. The clinic works by appointment only with no walk-ins, and surgery appointments often book weeks ahead. Sick or injured cats are referred to emergency hospitals. It accepts CareCredit for totals of $200 or more.",
+   "services": [
+    "cat spay and neuter",
+    "feral cat TNR package",
+    "wellness exams",
+    "rabies, FVRCP and FeLV vaccines",
+    "microchips",
+    "flea and dewormer treatment",
+    "FIV/FeLV testing",
+    "dental cleaning for cats"
+   ],
+   "eligibility": "Cats only; no dogs. Cats must be at least 2 months old and 2.5 lbs for surgery and arrive in their own secure carrier. Financial assistance: income restrictions apply with proof of enrollment in a government assistance program, subject to grant funding. Wellness clinic does not see sick or injured cats.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (surgery fee)",
+     "price": "$99.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (TNR)",
+     "price": "$99.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness physical exam",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIV/FeLV test",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (from July 1, 2026)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental package (exam, x-rays, cleaning and polishing)",
+     "price": "$475",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery appointments open online Tuesday-Friday at 9:00 AM; email surgery@sfof.org for financial assistance instead of booking online. Wellness by appointment: call or text 971-701-5651. Surgery drop-off starts at 8:00 AM.",
+   "hours": "By appointment only; scheduling Tue-Fri",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit accepted for services totaling $200 or more.",
+   "species": "cats",
+   "src": [
+    "https://sfof.org/services/",
+    "https://www.salemfriendsoffelines.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Operation D.O.G. Veterinary Assistance",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Rickreall",
+   "phone": "(971) 468-6175",
+   "website": "https://www.operationdog.org/",
+   "service_area": "Marion and Polk counties, Oregon (including Salem and Keizer)",
+   "run_by": "nonprofit",
+   "about": "Operation D.O.G. is a nonprofit founded in 2015 that gives financial help for veterinary care to families in Marion and Polk counties who cannot afford treatment for their dogs. It aims to keep dogs out of shelters and from being euthanized because an owner cannot pay. It says it helps over 45 dogs a year, working with cost-effective partner clinics, and is funded by community donations. Assistance is requested through the website.",
+   "services": [
+    "financial assistance for dog veterinary care",
+    "dental care assistance"
+   ],
+   "eligibility": "Individuals and families experiencing financial hardship with dogs in need of veterinary care, living in Marion or Polk County, Oregon.",
+   "prices": [],
+   "booking": "Use the Request Assistance page on the website; contact operationdoonlygood@gmail.com or (971) 468-6175.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://www.operationdog.org/",
+    "https://www.operationdog.org/contact"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1740,6 +1851,44 @@
      "Bend Spay and Neuter Project",
      "https://www.bendspayneuter.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Keizer": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Friends of Felines",
+     "https://sfof.org/",
+     "recorded"
+    ],
+    [
+     "Operation D.O.G.",
+     "https://www.operationdog.org/",
+     "recorded"
+    ],
+    [
+     "Marion County Dog Services",
+     "https://www.co.marion.or.us/CS/DogServices",
+     "no prices or services published"
+    ],
+    [
+     "Oregon Humane Salem Spay & Neuter Clinic",
+     "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "Heartland Humane Pawsitive Care Clinic",
+     "https://www.heartlandhumane.org/",
+     "already have"
+    ],
+    [
+     "Marion-Polk Food Share",
+     "https://www.marionpolkfoodshare.org/",
+     "no prices or services published"
     ]
    ]
   }
