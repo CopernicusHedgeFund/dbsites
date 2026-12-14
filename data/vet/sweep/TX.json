@@ -5793,6 +5793,250 @@
     "https://www.castrovilletx.gov/2464/Castroville-Nip-and-Tuck"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "BluePearl Pet Hospital Stone Oak Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "San Antonio",
+   "street": "503 E Sonterra Blvd, Ste 102",
+   "zip": "78258",
+   "phone": "(210) 930-8383",
+   "website": "https://bluepearlvet.com/hospital/stone-oak-tx/",
+   "service_area": "San Antonio, Helotes and northwest Bexar County",
+   "run_by": "private specialty and emergency hospital group",
+   "about": "Specialty and emergency animal hospital on the north side of San Antonio. Its own page lists the emergency room as open around the clock, every day, with a separate urgent care service on four weekdays and specialty visits by appointment. The page mentions payment through CareCredit. Full-price care, listed because it is a confirmed round-the-clock emergency option.",
+   "services": [
+    "24/7 emergency medicine",
+    "urgent care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the hospital or request an appointment on its website; emergencies are seen in the ER.",
+   "hours": "ER open 24/7; urgent care Mon, Tue, Wed, Sat 8am-6pm; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit accepted (per the hospital's page)",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/stone-oak-tx/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SNIPSA Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "San Antonio",
+   "phone": "210-237-9400",
+   "website": "https://snipsa.org/",
+   "service_area": "San Antonio; no-cost packages for listed Bexar County zip codes, low-cost surgery for any area",
+   "run_by": "nonprofit rescue",
+   "about": "San Antonio rescue group that runs a spay and neuter clinic for the public. Through a partnership with the city's Animal Care Services it offers no-cost packages (surgery, core vaccine, rabies vaccine, microchip) to pets in a list of eligible zip codes, and charges set low prices to owners elsewhere in the San Antonio area. Free spay and neuter for community cats is offered through its Feral Community Cat Program. A reservation fee applies when booking.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine",
+    "DHPP and FVRCP vaccines",
+    "lepto and bordetella vaccines",
+    "microchip",
+    "Feral Community Cat Program"
+   ],
+   "eligibility": "No-cost packages: eligible dogs and cats living in zip codes 78201, 78202, 78203, 78204, 78205, 78207, 78208, 78210, 78211, 78213, 78214, 78218, 78219, 78220, 78221, 78222, 78223, 78224, 78225, 78226, 78227, 78228, 78229, 78235, 78237, 78238, 78242, 78264 (zip list set by San Antonio Animal Care Services). Other zip codes pay the listed prices.",
+   "prices": [
+    {
+     "item": "male dog neuter package (surgery, vaccines, rabies, microchip)",
+     "price": "$245",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay package",
+     "price": "$295",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay package",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter alone",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay alone",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter alone",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay alone",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lepto vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$33",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment through the online form on the Schedule a Surgery page. A $40 reservation fee is required; refundable with at least 24 hours notice of cancellation.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://snipsa.org/schedule/",
+    "https://snipsa.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SNAP Spay-Neuter and Animal Wellness Clinic San Antonio Ingram",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "San Antonio",
+   "street": "6758 Ingram Rd",
+   "zip": "78238",
+   "phone": "(210) 673-7722",
+   "website": "https://snapus.org/san-antonio/",
+   "service_area": "San Antonio and Bexar County",
+   "run_by": "nonprofit spay-neuter assistance program",
+   "about": "San Antonio location of a nonprofit spay and neuter program. It does high-volume, affordable surgery by appointment for healthy dogs and cats, runs vaccine and prevention visits, and offers free or discounted surgery to owners of pets who qualify under subsidy programs while funding lasts. Subsidized surgery is available only on select days; feral and community cats are taken as same-day walk-ins when space allows.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccine and prevention care",
+    "subsidized spay and neuter",
+    "feral and community cat surgery (walk-in)"
+   ],
+   "eligibility": "Surgery: healthy dogs and cats 3 months or older and 3 to 120 lbs; proof of current rabies vaccination needed (certificate or vet record, not a tag). Subsidy programs: owned pets only (no fosters, strays or ferals), owner 18 or older, proof of eligibility and address required; qualifying zip codes 78201, 78202, 78203, 78204, 78205, 78207, 78208, 78210, 78211, 78213, 78214, 78218, 78219, 78220, 78221, 78222, 78223, 78224, 78225, 78226, 78227, 78228, 78229, 78235, 78237, 78238, 78242, 78264; limits may apply by zip, size or species.",
+   "prices": [],
+   "booking": "Book online (appointment only). $25 deposit required for surgery, refunded or applied to services if the appointment is kept. Subsidy requests by application form, phone or in person 11am-3pm; no online booking for subsidies; waitlist available. Surgery drop-off starts 7:05am for dogs and 8:00am for cats.",
+   "hours": "Vaccine and prevention visits by appointment on Monday and Friday; closed for lunch 12:45pm-1:45pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://snapus.org/san-antonio/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "MissionVet Specialty and Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "San Antonio",
+   "street": "8202 N Loop 1604 W",
+   "zip": "78249",
+   "phone": "(210) 737-7373",
+   "website": "http://www.missionpetemergency.com/",
+   "service_area": "San Antonio and northwest Bexar County",
+   "run_by": "private emergency and specialty hospital",
+   "about": "Emergency and specialty animal hospital in northwest San Antonio near Loop 1604. Its own website says emergency services are available 24 hours a day, including weekends and holidays, and that owners can check in online and wait from home instead of in the lobby. Specialty departments listed include critical care, internal medicine, neurology and neurosurgery, and surgery and orthopedics. The page also links to a financing option. This is a full-price hospital, included here because it states round-the-clock emergency hours.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "internal medicine",
+    "neurology and neurosurgery",
+    "surgery and orthopedics"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Online emergency check-in or call; the site mentions a financing page.",
+   "hours": "Emergency available 24 hours a day including weekends and holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "http://www.missionpetemergency.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "San Antonio Animal Care Services Free Pet Vaccination and Microchip Events",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "San Antonio",
+   "phone": "210-207-6000",
+   "website": "https://www.sa.gov/Directory/Departments/ACS/About/News/Events",
+   "service_area": "City of San Antonio residents",
+   "run_by": "city animal services department with partner nonprofits",
+   "about": "The City of San Antonio's animal services department lists a recurring series of free pet vaccination and microchip clinics, held roughly monthly on Saturday mornings at rotating city parks and at the Paul Jolly adoption center, with partner nonprofits running each event. Pets are served first come, first served, up to a cap per event and per household. The city says times and places can change because of weather, so owners should check its events page before going. Services are for city residents with proof of residency.",
+   "services": [
+    "rabies vaccine",
+    "DHPP vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "bordetella vaccine (at some events)",
+    "microchips"
+   ],
+   "eligibility": "San Antonio residents only, with proof of residency. Limit of 100 pets per event and 3 pets per household.",
+   "prices": [
+    {
+     "item": "vaccines and microchip at the clinic",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment; first come, first served. Next listed dates: Saturday December 19, 2026 and Saturday January 9, 2027, 9:00am-11:00am (see the city events page for places).",
+   "hours": "Events 9:00am-11:00am on listed Saturdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sa.gov/Directory/Departments/ACS/About/News/Events"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6890,6 +7134,122 @@
      "Dallas Animal Services",
      "https://dallascityhall.com/departments/dallas-animal-services/",
      "already have"
+    ]
+   ]
+  },
+  "Helotes": {
+   "date": "2026-12-14",
+   "examined": 12,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "San Antonio Animal Care Services Free Spay/Neuter Program",
+     "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter",
+     "already have"
+    ],
+    [
+     "San Antonio Humane Society Spay and Neuter Clinic",
+     "https://sahumane.org/",
+     "already have"
+    ],
+    [
+     "DaisyCares / San Antonio Food Bank pet food program",
+     "https://safoodbank.org/pets/",
+     "already have"
+    ],
+    [
+     "Animal Defense League of Texas",
+     "https://adltexas.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Stone Oak Emergency",
+     "https://bluepearlvet.com/hospital/stone-oak-tx/",
+     "recorded"
+    ],
+    [
+     "MissionVet Specialty and Emergency",
+     "http://www.missionpetemergency.com/",
+     "recorded"
+    ],
+    [
+     "SNIPSA",
+     "https://snipsa.org/",
+     "recorded"
+    ],
+    [
+     "SNAP San Antonio Ingram",
+     "https://snapus.org/san-antonio/",
+     "recorded"
+    ],
+    [
+     "San Antonio ACS free vaccination and microchip events",
+     "https://www.sa.gov/Directory/Departments/ACS/About/News/Events",
+     "recorded"
+    ],
+    [
+     "Town and Country Veterinary Hospital",
+     "https://www.yoursanantoniovet.com/",
+     "not low-cost"
+    ],
+    [
+     "Pet Shotz",
+     "https://petshotzinc.com/",
+     "no prices or services published"
+    ],
+    [
+     "City of Helotes pet wellness and vaccination clinic page",
+     "https://helotes-tx.gov/?p=13408",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hunters Creek Village": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://www.houstonhumane.org/clinic",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "BARC Houston Low-Cost Wellness Center",
+     "https://www.houstontx.gov/barc/wellnesscenter.html",
+     "already have"
+    ],
+    [
+     "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+     "https://www.pct3.com/petservices",
+     "already have"
+    ],
+    [
+     "Gulf Coast Veterinary Specialists Houston Emergency Room",
+     "https://www.gcvs.com/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Houston",
+     "https://www.veg.com/locations/texas/houston",
+     "page would not load"
+    ],
+    [
+     "Houston SPCA Veterinary Clinic",
+     "https://houstonspca.org/clinic/",
+     "page would not load"
+    ],
+    [
+     "Houston Food Bank pet food information",
+     "https://info.houstonfoodbank.org/",
+     "page would not load"
     ]
    ]
   }
