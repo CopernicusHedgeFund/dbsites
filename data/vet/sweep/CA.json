@@ -13346,6 +13346,87 @@
     "https://spcasc.org/dr-jeans-senior-friends/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Long Beach Community Cat Clinic (The Little Lion Foundation)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Long Beach",
+   "street": "1175 E. Wardlow Rd.",
+   "zip": "90807",
+   "phone": "(562) 247-4401",
+   "website": "https://lbccatclinic.org/",
+   "service_area": "Long Beach and nearby cities; free community-cat spay/neuter for Long Beach, Signal Hill and Cerritos",
+   "run_by": "nonprofit (The Little Lion Foundation)",
+   "about": "A cat-only clinic run by The Little Lion Foundation, an all-volunteer rescue nonprofit. It offers low-cost spay and neuter for owned cats, a wellness service with vaccines, microchips, flea treatment and deworming, and low-cost veterinary exams with basic lab work and treatment for common illnesses. Free-roaming community cats enrolled in the Long Beach Community Cat Program get free spay/neuter through a partnership with Long Beach Animal Care Services. X-rays and surgery beyond spay/neuter are not offered.",
+   "services": [
+    "low-cost spay and neuter for owned cats",
+    "feral and community cat spay/neuter package",
+    "wellness visits: vaccines, microchips, flea treatment, deworming",
+    "low-cost veterinary exam for common illnesses and routine blood work",
+    "free spay/neuter for enrolled community cats"
+   ],
+   "eligibility": "Cats only. Spay/neuter prices listed apply to owned and rescue cats, not feral cats. Voucher users: a City of Long Beach voucher must be marked Owned for owned cats; TNR vouchers are only for community cats. Los Alamitos vouchers are no longer accepted. The community cat program covers free-roaming cats in Long Beach, Signal Hill and Cerritos. The clinic says people who can afford a regular vet should leave appointments for those who cannot.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (owned cat)",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter package (spay or neuter, FVRCP, rabies, flea treatment, ear tip)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "administrative fee added to every appointment",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "disposal fee added to every appointment",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-op blood work",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge: pregnant cat",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge: hernia repair during surgery",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments are required for veterinary exams, wellness and spay/neuter, booked online through the clinic site. Veterinary exams need a $35 deposit applied to the visit, forfeited if not canceled at least 48 hours ahead. Veterinary exams are offered Tuesdays and select Thursdays.",
+   "hours": "Hours vary; see the clinic's monthly calendar",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats only",
+   "src": [
+    "https://lbccatclinic.org/",
+    "https://lbccatclinic.org/veterinary",
+    "https://lbccatclinic.org/services",
+    "https://lbccatclinic.org/ccp",
+    "https://lbccatclinic.org/new-page-2-1"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -18484,6 +18565,92 @@
     [
      "Pacific and Santa Cruz Veterinary Specialists",
      "https://www.pacificvetspecialists.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "El Cajon": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 3,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "San Diego Humane Society El Cajon Campus",
+     "https://sdhumane.org/services/low-cost-veterinary-services/",
+     "already have"
+    ],
+    [
+     "SNAP San Diego (Spay Neuter Action Project)",
+     "https://www.snap-sandiego.org/",
+     "already have"
+    ],
+    [
+     "Rancho Coastal Humane Society",
+     "https://rchumanesociety.org/",
+     "already have"
+    ],
+    [
+     "East County Animal Rescue",
+     "https://www.eastcountyanimalrescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "County of San Diego Department of Animal Services resource guide",
+     "https://www.sddac.com/",
+     "page would not load"
+    ],
+    [
+     "VCA Rancho San Diego Animal Hospital",
+     "https://vcahospitals.com/animal-medical-center-el-cajon/hospital",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital El Cajon",
+     "https://www.banfield.com/veterinarians/ca/el-cajon/caj",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Long Beach": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "The Little Lion Foundation / Long Beach Community Cat Clinic",
+     "https://lbccatclinic.org/",
+     "recorded"
+    ],
+    [
+     "Long Beach Animal Care Services",
+     "https://www.longbeach.gov/acs/",
+     "already have"
+    ],
+    [
+     "Long Beach Multi-Service Center Pet Food Pantry",
+     "https://longbeach.gov/press-releases/long-beachs-multi-service-center-selected-as-site-for-pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Golden State Humane Society",
+     "https://www.longbeach.gov/acs/resources/i-need-help-with-my-pet/spayneuter-clinics/",
+     "already have"
+    ],
+    [
+     "CAMP (Community Animal Medicine Project)",
+     "https://www.longbeach.gov/acs/resources/i-need-help-with-my-pet/spayneuter-clinics/",
+     "already have"
+    ],
+    [
+     "Long Beach Animal Emergency",
+     "https://thrivepetcare.com/locations/california/long-beach/long-beach-animal-emergency",
+     "page would not load"
+    ],
+    [
+     "Helen Sanders CatPAWS",
+     "https://helensanderscatpaws.org/",
      "page would not load"
     ]
    ]
