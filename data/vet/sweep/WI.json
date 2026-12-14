@@ -2106,6 +2106,83 @@
     "https://www.foxvalleypets.org/services/low-cost-vaccine-clinics/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WI",
+   "name": "Purple Cat Vet (Eau Claire)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Eau Claire",
+   "street": "1520 Westgate Rd",
+   "zip": "54703",
+   "website": "https://www.purplecatvet.com/",
+   "service_area": "Eau Claire and the Chippewa Valley; also serves northwest Wisconsin and eastern Minnesota",
+   "run_by": "nonprofit high-volume low-cost cat spay and neuter clinic (Purple Cat People 501(c)3)",
+   "about": "The Eau Claire site of Purple Cat Vet is one of three locations of a nonprofit clinic that spays and neuters cats only and gives select vaccines. Surgery is booked online with a card deposit, and cats are dropped off in the morning and go home the same afternoon. The clinic states there are no income requirements and that feral and farm cats are welcome in live traps with a mandatory ear tip. Walk-in cat vaccine clinics run on posted dates, cash only. All sites close December 24, 2026 through January 4, 2027.",
+   "services": [
+    "cat spay and neuter",
+    "feral and farm cat package with ear tip, rabies and distemper vaccines",
+    "walk-in rabies and FVRCP vaccine clinics for cats",
+    "ear mite treatment, flea treatment and nail trim at surgery"
+   ],
+   "eligibility": "No income requirements. Cats only. Friendly cats must be under 7 years old (farm and TNR cats excluded) and vaccinated for FVRCP distemper before surgery. $25 non-refundable deposit. Walk-in vaccine clinic cats must arrive in a kennel or live trap; cash only.",
+   "prices": [
+    {
+     "item": "pet cat spay",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "farm or feral cat surgery with mandatory ear tip and vaccines",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear mite topical treatment at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim while anesthetized",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a surgery appointment through the website; surgery drop-off 8:00-9:30 am and pick-up 12-3 pm. Vaccine clinics are walk-in on posted dates (Eau Claire: Wednesday December 16 and 23, 2026, and Friday January 15 and 29, 2027, 10am-1pm).",
+   "hours": "Surgery drop-off 8:00-9:30 a.m., pick-up 12-3 p.m.; walk-in vaccine clinics 10am-1pm on posted dates",
+   "open_24h_confirmed": false,
+   "payment": "Deposit by card; remainder at pick-up; vaccine clinics cash only",
+   "species": "cats only",
+   "src": [
+    "https://www.purplecatvet.com/",
+    "https://www.purplecatvet.com/services/",
+    "https://www.purplecatvet.com/low-cost-vaccine-clinics/",
+    "https://www.purplecatvet.com/requirements-for-surgery-appointments-2/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2789,6 +2866,62 @@
      "BluePearl Pet Hospital Fox Valley",
      "https://bluepearlvet.com/hospital/fox-valley-wi/",
      "already have"
+    ]
+   ]
+  },
+  "Eau Claire": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Eau Claire Community Humane Association",
+     "https://eccha.org/",
+     "already have"
+    ],
+    [
+     "Purple Cat Vet (Eau Claire)",
+     "https://www.purplecatvet.com/",
+     "recorded"
+    ],
+    [
+     "Voyaging Vet and Tech Services",
+     "https://voyagingvts.com/",
+     "not low-cost"
+    ],
+    [
+     "Eau Claire County",
+     "https://www.eauclairecounty.gov/",
+     "no prices or services published"
+    ],
+    [
+     "City of Eau Claire",
+     "https://www.eauclairewi.gov/",
+     "page would not load"
+    ],
+    [
+     "Allied Veterinary Emergency and Referral",
+     "https://www.alliedvetemergency.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Wisconsin Rapids": {
+   "date": "2026-12-14",
+   "examined": 2,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "South Wood County Humane Society",
+     "https://www.swchs.com/",
+     "no prices or services published"
+    ],
+    [
+     "Wood County",
+     "https://www.co.wood.wi.us/",
+     "no prices or services published"
     ]
    ]
   }
