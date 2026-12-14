@@ -415,6 +415,225 @@
     "https://eastidahospayneuter.org/events"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Companions Animal Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "Hayden",
+   "street": "10275 N Atlas Rd",
+   "zip": "83835",
+   "phone": "208.772.4019",
+   "website": "https://www.companionsanimalcenter.org/",
+   "service_area": "Kootenai County, Idaho (Hayden, Coeur d'Alene, Dalton Gardens, Post Falls); the food pantry requires Kootenai County residency",
+   "run_by": "nonprofit animal shelter (501(c)(3), formerly Kootenai Humane Society)",
+   "about": "Companions Animal Center is a nonprofit shelter in Hayden that also runs public clinics by appointment. It offers a low-cost spay and neuter clinic for healthy dogs and cats, a weekly vaccine and microchip clinic, appointment-only euthanasia for owners who cannot afford a private practice, and a monthly pet food pantry for Kootenai County households facing financial hardship. Pre-payment by card is required when an appointment is booked.",
+   "services": [
+    "spay and neuter for healthy dogs and cats",
+    "feral cat spay and neuter",
+    "vaccines (rabies, DA2PP, bordetella, FVRCP)",
+    "microchipping",
+    "flea prevention and deworming",
+    "dog licensing at the vaccine clinic",
+    "euthanasia by appointment",
+    "pet food pantry"
+   ],
+   "eligibility": "Spay/neuter and vaccine clinics are for healthy dogs and cats only; pets must be at least 16 weeks old for surgery, and spay is not offered for female dogs 7 years and older or female cats 10 years and older. Food pantry: live in Kootenai County and receive federal or state assistance or meet federal poverty income guidelines; photo ID, proof of residency and benefits documentation required; applications reviewed every six months.",
+   "prices": [
+    {
+     "item": "dog spay, under 25 lb",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 26-50 lb",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 51-80 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 81-100 lb",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 101+ lb",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, under 25 lb",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 26-50 lb",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 51-80 lb",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 81-100 lb",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 101+ lb",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP or FVRCP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea prevention",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter, vaccines and microchips are by appointment only, booked online or by phone at 208.772.4019. Vaccine clinic runs every Wednesday 12-5 pm in five-minute slots. Spay/neuter drop-off is 8:00-8:45 AM. Euthanasia is by appointment on Tuesdays and Thursdays.",
+   "hours": "Tue-Sat 12-6 pm, Sun 12-4 pm, closed Mondays",
+   "open_24h_confirmed": false,
+   "payment": "Payment in full by credit card is charged when the appointment is booked.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.companionsanimalcenter.org/khs-spay-neuter-clinic",
+    "https://www.companionsanimalcenter.org/vaccination-microchip",
+    "https://www.companionsanimalcenter.org/food-pantry",
+    "https://www.companionsanimalcenter.org/euthanasia",
+    "https://www.companionsanimalcenter.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "TAILS Foundation Inc",
+   "kinds": [
+    "bill_help",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Post Falls",
+   "street": "",
+   "zip": "83877",
+   "phone": "208.773.8245",
+   "website": "https://www.tailsfoundationinc.com/",
+   "service_area": "Kootenai County, Idaho",
+   "run_by": "nonprofit (501(c)(3), founded April 2016)",
+   "about": "TAILS Foundation is a Kootenai County nonprofit that helps families facing financial hardship keep their pets. Its TAILS4Life program issues vaccination and microchip vouchers on a first come, first served basis while funding lasts, redeemed at one approved clinic. Spay/neuter vouchers were not available at the time of checking. It also runs the Food4TAILS pet food pantry and a RainbowTAILS end-of-life assistance program.",
+   "services": [
+    "vaccination vouchers",
+    "microchip vouchers",
+    "Food4TAILS pet food pantry",
+    "RainbowTAILS end-of-life assistance"
+   ],
+   "eligibility": "Families facing financial hardship; vouchers are limited by funding.",
+   "prices": [],
+   "booking": "Request a voucher through the online TAILS4Life voucher request form on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.tailsfoundationinc.com/tails4life.html",
+    "https://www.tailsfoundationinc.com/help-center.html",
+    "https://www.tailsfoundationinc.com/our-story.html",
+    "https://www.tailsfoundationinc.com/contact-us.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "J. Kirk Foundation and Animal Assistance League",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://jkirkfoundation.org/",
+   "service_area": "Kootenai County, Idaho",
+   "run_by": "nonprofit foundation",
+   "about": "The J. Kirk Foundation and Animal Assistance League is a nonprofit serving Kootenai County, Idaho. It does not run a clinic. Instead it reimburses low-income pet owners for the cost of low-cost spay and neuter surgery, and it reimburses emergency purchases of pet food and supplies of up to $100 and emergency veterinary costs of up to $200 per owner, per year, per address. It also funds a partial tuition reimbursement for a veterinary graduate who has worked in spay and neuter. Applications are made through forms on the foundation's website.",
+   "services": [
+    "spay and neuter reimbursement",
+    "emergency pet food and supplies reimbursement",
+    "emergency veterinary cost reimbursement"
+   ],
+   "eligibility": "Low-income residents of Kootenai County, Idaho.",
+   "prices": [
+    {
+     "item": "emergency food or supplies reimbursement, maximum per owner per year per address",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "emergency veterinary medical reimbursement, maximum per owner per year per address",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Applications are made through forms on the foundation's website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals",
+   "src": [
+    "https://jkirkfoundation.org/",
+    "https://jkirkfoundation.org/programs"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
