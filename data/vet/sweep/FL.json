@@ -6825,6 +6825,37 @@
     "https://bluepearlvet.com/hospital/brandon-fl/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Port St. Lucie Animal Control Community Cat Program (TNVR)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Port St. Lucie",
+   "street": "",
+   "zip": "",
+   "phone": "772-292-7612",
+   "website": "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Community-Cat-Program",
+   "service_area": "City of Port St. Lucie",
+   "run_by": "city animal control (Port St. Lucie Police Department)",
+   "about": "Port St. Lucie Animal Control runs a trap-neuter-vaccinate-return program for stray and feral community cats. Residents call to be placed on a surgery list; the city then lends traps, transports the cats to partner veterinary organizations, and returns them to where they were trapped after surgery. Each cat is sterilized, given a rabies vaccine, microchipped and ear-tipped, and the city says it covers all surgery costs. Traps can also be borrowed free for owners who have their own surgery date.",
+   "services": [
+    "trap-neuter-vaccinate-return for community cats",
+    "free loan of humane traps",
+    "sterilization, rabies vaccine, microchip and ear-tip at no charge to the resident"
+   ],
+   "eligibility": "Residents of the City of Port St. Lucie caring for or dealing with community cats. Animal Control cannot take cats in until a surgery date is set, so call first.",
+   "prices": [],
+   "booking": "Call Animal Control at 772-292-7612 with the location, number of cats and any issues; a surgery date is set, traps are delivered the day before, and staff transport the cats.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "The page says all costs of the surgery are covered by the City.",
+   "species": "community and feral cats",
+   "src": [
+    "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Community-Cat-Program"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8906,6 +8937,54 @@
      "SPCA Tampa Bay",
      "https://spcatampabay.org/pet-vaccine-clinics/",
      "already have"
+    ]
+   ]
+  },
+  "Port Saint Lucie": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Port St. Lucie Animal Control Spay and Neuter (Operation SOS)",
+     "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Spay-and-Neuter",
+     "already have"
+    ],
+    [
+     "Port St. Lucie Animal Control Community Cat Program",
+     "https://cityofpsl.com/Government/Your-City-Government/Departments/Police-Department/Animal-Control/Community-Cat-Program",
+     "recorded"
+    ],
+    [
+     "Operation SOS",
+     "https://www.operationsos.net/",
+     "already have"
+    ],
+    [
+     "Humane Society of St. Lucie County Pet Food Pantry",
+     "https://hsslc.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Humane Society of St. Lucie County Emergency Medical Fund",
+     "https://hsslc.org/emergency-medical-fund/",
+     "closed"
+    ],
+    [
+     "St. Lucie County Animal Safety, Services and Protection",
+     "https://www.stlucieco.gov/departments-and-services/public-safety/animal-safety",
+     "page would not load"
+    ],
+    [
+     "Veterinary Medical Center of St. Lucie County",
+     "https://www.poyst.com/business/veterinary-medical-center-of-st-lucie-county",
+     "page would not load"
+    ],
+    [
+     "Port St. Lucie Pet Licensing",
+     "https://cityofpsl.com/Government/Your-City-Government/Departments/Police/Animals-and-Pets/Pet-Licensing",
+     "no prices or services published"
     ]
    ]
   }
