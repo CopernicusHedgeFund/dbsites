@@ -10726,6 +10726,82 @@
     "https://valleyhumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Valley Humane Society Vaccine Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Pleasanton",
+   "street": "3670 Nevada Street",
+   "zip": "94566",
+   "phone": "(925) 426-8656",
+   "website": "https://valleyhumane.org/vaccine-clinic/",
+   "service_area": "Tri-Valley",
+   "run_by": "nonprofit humane society (Valley Humane Society, 501c3)",
+   "about": "Valley Humane Society, a nonprofit in the Tri-Valley, runs a vaccine clinic in Pleasanton that offers affordable dog and cat vaccines and microchipping by online appointment. Dogs can get DAPP, Bordetella and rabies shots, and cats can get FVRCP and rabies. The clinic does preventive care only: it is not for sick pets or general exams, and it does not take walk-ins, so owners book through the online form first.",
+   "services": [
+    "dog vaccines (DAPP, Bordetella, rabies)",
+    "cat vaccines (FVRCP, rabies)",
+    "microchips"
+   ],
+   "eligibility": "Healthy pets; not for sick pets or general exams. Rabies minimum age 12 to 16 weeks.",
+   "prices": [
+    {
+     "item": "vaccine (each)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule through the online form; no walk-ins.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://valleyhumane.org/vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Valley Humane Society AniMeals Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Pleasanton",
+   "street": "3670 Nevada Street",
+   "zip": "94566",
+   "phone": "(925) 426-8656",
+   "website": "https://valleyhumane.org/get-help/get-pet-food-from-animeals/",
+   "service_area": "Pleasanton and Livermore (Tri-Valley)",
+   "run_by": "nonprofit humane society (Valley Humane Society, 501c3)",
+   "about": "AniMeals is Valley Humane Society's free pet food pantry for guardians who struggle to feed their own cats and dogs, so that families can keep pets instead of surrendering them. Food is a two-week supply based on pet size, one person per household may sign up, and items may not be resold or returned to a store. Distribution is in Pleasanton on the first Thursday of each month and in Livermore twice a month.",
+   "services": [
+    "free cat food",
+    "free dog food",
+    "two-week supply based on pet size"
+   ],
+   "eligibility": "Personal pets only that live with the guardian in a healthy environment with access to shelter; one person per household may sign up.",
+   "prices": [],
+   "booking": "Come to a distribution; times and locations may change. Pleasanton: Valley Humane Society, 3670 Nevada Street (back parking lot by the shed), first Thursday of the month 4:30-5:30. Livermore: Robert Livermore Community Center, 4444 East Avenue (rear lot off Loyola Avenue), first and third Wednesday of the month 1-2pm.",
+   "hours": "Pleasanton first Thursday 4:30-5:30; Livermore first and third Wednesday 1-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Free.",
+   "species": "dogs and cats",
+   "src": [
+    "https://valleyhumane.org/get-help/get-pet-food-from-animeals/",
+    "https://valleyhumane.org/programs/about-animeals/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
