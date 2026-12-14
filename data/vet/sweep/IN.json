@@ -748,6 +748,360 @@
     "https://cityofnewalbany.com/animal-shelter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Society of Johnson County Vaccination Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Franklin",
+   "street": "3827 North Graham Rd",
+   "zip": "46131",
+   "phone": "(317) 535-6626",
+   "website": "https://www.hsjc.org/",
+   "service_area": "Johnson County, Indiana, including Greenwood; some clinic days are held at other Johnson County locations",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Johnson County runs a drive-through vaccination clinic for dogs and cats, supported by an annual grant from the Banfield Foundation. Owners stay in their car while staff take the animals in to see the vet. Dates are announced in sets, at least one day of each pair is held at the Franklin shelter, and a waitlist gets first pick of the next clinic when one fills. There is no limit on the number of pets per household.",
+   "services": [
+    "distemper vaccine for dogs and cats",
+    "parvo vaccine",
+    "rabies vaccine for dogs and cats",
+    "microchipping",
+    "30-day flea and tick medication supply sent home"
+   ],
+   "eligibility": "Dogs and cats in Johnson County, Indiana. Puppies and kittens are vaccinated according to age.",
+   "prices": [
+    {
+     "item": "vaccination clinic services per pet",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 317-535-6626 once new clinic dates are released; leave a voicemail with a call-back number if lines are busy. A waitlist starts when a clinic fills.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsjc.org/services/vaccination-clinic",
+    "https://www.hsjc.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Society of Johnson County Low-Cost Spay and Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Franklin",
+   "street": "3827 North Graham Rd",
+   "zip": "46131",
+   "phone": "(317) 535-6626",
+   "website": "https://www.hsjc.org/",
+   "service_area": "Johnson County, Indiana",
+   "run_by": "nonprofit humane society",
+   "about": "Through a partnership with the Brownsburg Low Cost Spay Neuter Clinic, the shelter offers low-cost spay and neuter surgery to Johnson County residents. Owners drop pets at the Franklin shelter on surgery days; staff drive them to Brownsburg and return them to Franklin the same day for pick-up. Space is limited. The shelter says it is also building its own low-cost spay and neuter clinic on site, with first animals planned in 2026.",
+   "services": [
+    "low-cost spay and neuter via partner clinic",
+    "same-day transport from Franklin to Brownsburg and back"
+   ],
+   "eligibility": "Residents of Johnson County; limited space; pre-registration required.",
+   "prices": [],
+   "booking": "Pre-register by calling 317-675-0072; drop-off at the Franklin shelter.",
+   "hours": "Surgery days: 2nd and 4th Tuesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsjc.org/services/low-cost-spay-neuter",
+    "https://www.hsjc.org/spay-neuter-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Johnson County Community Cats",
+   "kinds": [
+    "low_cost_vet",
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Franklin",
+   "street": "",
+   "zip": "",
+   "phone": "(317) 914-4211",
+   "website": "https://jcccats.org/",
+   "service_area": "Johnson County, Indiana",
+   "run_by": "volunteer-run nonprofit cat rescue",
+   "about": "A volunteer-run, donation-funded nonprofit that does trap-neuter-return for community cats and low-cost spay/neuter for indoor cats in Johnson County. Since January 2024 it has operated its own low-cost spay/neuter clinic, which it calls the first and only one in the county. It also offers a cat food pantry for low-income households and community cat caregivers, and medical help for feral cats. Help requests go on a waitlist that the site says is long.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "low-cost spay/neuter for indoor cats",
+    "cat food pantry for low-income households and community cat caregivers",
+    "medical assistance for feral community cats"
+   ],
+   "eligibility": "Cats in Johnson County, Indiana.",
+   "prices": [],
+   "booking": "Submit a help request on the website to join the waitlist; email tnr@jcccats.org or call.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://jcccats.org/",
+    "https://jcccats.org/about/",
+    "https://jcccats.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "All Pet Express by Noah's",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Indianapolis",
+   "street": "",
+   "zip": "",
+   "phone": "(317) 481-1738",
+   "website": "https://allpetnoahs.com/",
+   "service_area": "",
+   "run_by": "Noah's Animal Hospitals",
+   "about": "All Pet Express is a Noah's Animal Hospitals clinic that markets affordable exams, vaccines and wellness packages for dogs and cats. Besides appointments it runs a drive-up express service where owners stay in the car and no appointment is needed. Vaccines require a wellness exam within the past year. Prices are posted online and may change without notice. The clinic sits in Indianapolis and lists a phone number and an email contact on its site. Wellness packages bundle an exam with age-appropriate vaccines, and late-day express visits may not be possible when demand is high, so the site suggests calling first.",
+   "services": [
+    "wellness exams",
+    "vaccines",
+    "wellness packages",
+    "microchipping",
+    "heartworm and FeLV/FIV testing",
+    "nail trims"
+   ],
+   "eligibility": "Must be current on a wellness exam within the year to receive vaccines.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "illness exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "recheck exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3 year (documented prior vaccine history required)",
+     "price": "$29",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP or FVRCP, 1 year",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult dog wellness package",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult indoor cat wellness package",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten package per visit",
+     "price": "$95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments, or drive-up express service with no appointment; call ahead to check availability.",
+   "hours": "Express service: Mon and Fri 9:00 AM-4:00 PM; Sat 8:00 AM-3:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit and Scratchpay accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://allpetnoahs.com/prices/",
+    "https://allpetnoahs.com/express/",
+    "https://allpetnoahs.com/payment-options/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "All Pet Low Cost Surgery Center",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Indianapolis",
+   "street": "3825 W. Washington St.",
+   "zip": "46241",
+   "phone": "(317) 586-4152",
+   "website": "https://allpetsurgerycenter.com/",
+   "service_area": "",
+   "run_by": "Noah's Animal Hospitals",
+   "about": "A surgery-only center that describes itself as low cost, taking dog and cat surgeries such as soft-tissue, eye and ear, emergency and reproductive procedures, plus orthopedic work and amputations. Price ranges are posted per procedure; owners ask for a cost estimate. Primary vets can refer patients. The center is in Indianapolis, takes patients Monday through Thursday, and accepts financing through CareCredit and Scratchpay. Its price list gives ranges, and final cost depends on the animal's weight and condition.",
+   "services": [
+    "soft tissue surgery",
+    "emergency surgery",
+    "orthopedic procedures",
+    "amputations",
+    "head and neck procedures"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "C-section",
+     "price": "$1,100-$1,900",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyometra surgery",
+     "price": "$1,100+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mass removal",
+     "price": "$800+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "entropion repair, one eye",
+     "price": "$700-$1,000",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call for a cost estimate and to schedule.",
+   "hours": "Mon-Thu 7am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit and Scratchpay accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://allpetsurgerycenter.com/services/",
+    "https://allpetsurgerycenter.com/payment-options/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Noah's Animal Hospital & 24 Hour Emergency Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Indianapolis",
+   "street": "",
+   "zip": "",
+   "phone": "(317) 253-1327",
+   "website": "https://noahshospitals.com/central/",
+   "service_area": "",
+   "run_by": "Noah's Animal Hospitals",
+   "about": "Noah's central Indianapolis hospital runs an emergency center that its own site lists as open 24/7. Patients are seen by urgency, not arrival order. The site lists CareCredit and Scratchpay financing and says services are paid in full the day they are given. The site explains triage: poisoning, collapse, seizures, breathing trouble, major trauma and similar cases are seen first, while less urgent cases may wait. Two other emergency hospitals in the same group are also listed.",
+   "services": [
+    "emergency care",
+    "urgent care",
+    "dentistry",
+    "surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk-in emergencies; call (317) 253-1327.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit and Scratchpay accepted.",
+   "species": "",
+   "src": [
+    "https://noahshospitals.com/emergencies/",
+    "https://noahshospitals.com/central/24-hour-emergency-center/",
+    "https://noahshospitals.com/central/payment-options/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Veterinary Specialty & Emergency Care South",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Indianapolis",
+   "street": "4625 East Stop 11 Road",
+   "zip": "46237",
+   "phone": "(317) 534-6000",
+   "website": "https://vsecindy.com/south/",
+   "service_area": "",
+   "run_by": "Noah's Animal Hospitals family of hospitals",
+   "about": "A south-side Indianapolis emergency and specialty animal hospital whose own site says Open 24 Hours. It is one of three emergency hospitals listed by Noah's Animal Hospitals. It is on East Stop 11 Road in Indianapolis, a short drive north of Greenwood. A sister hospital on the west side, on Crawfordsville Road, also lists 24-hour opening, and a third emergency site is run by Noah's central hospital.",
+   "services": [
+    "emergency care",
+    "specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (317) 534-6000 or walk in.",
+   "hours": "Open 24 Hours",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vsecindy.com/south/",
+    "https://noahshospitals.com/emergencies/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "IN",
+   "name": "Humane Society of Johnson County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Franklin",
+   "street": "3827 North Graham Rd",
+   "zip": "46131",
+   "phone": "(317) 535-6626",
+   "website": "https://www.hsjc.org/",
+   "service_area": "Johnson County, Indiana",
+   "run_by": "nonprofit humane society",
+   "about": "The shelter's pantry hands out supplemental pet food to families facing a temporary need, as supplies allow. Brand, type and wet or dry food cannot be guaranteed and each distribution is at the staff's discretion. It is stocked by community food and money donations and run with volunteers. The pantry meets once a month at the shelter on North Graham Road in Franklin, and households are asked to sign up online ahead of each date. Families outside Johnson County are not covered by this program, according to the page.",
+   "services": [
+    "supplemental dog and cat food",
+    "monthly pantry distribution day at the shelter"
+   ],
+   "eligibility": "Residents of Johnson County, Indiana facing a temporary need.",
+   "prices": [],
+   "booking": "Sign up online for the next pantry date through the pantry page.",
+   "hours": "1st Monday of each month, 1:00-3:00 p.m. (2nd Monday if the 1st is a holiday)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsjc.org/services/pet-food-pantry"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -778,6 +1132,49 @@
    "searches": 12,
    "records_now": 0,
    "outcomes": []
+  },
+  "Greenwood": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 0,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Johnson County",
+     "https://www.hsjc.org/",
+     "recorded"
+    ],
+    [
+     "Johnson County Community Cats",
+     "https://jcccats.org/",
+     "recorded"
+    ],
+    [
+     "All Pet Express by Noah's",
+     "https://allpetnoahs.com/",
+     "recorded"
+    ],
+    [
+     "All Pet Low Cost Surgery Center",
+     "https://allpetsurgerycenter.com/",
+     "recorded"
+    ],
+    [
+     "Noah's Animal Hospital & 24 Hour Emergency Center",
+     "https://noahshospitals.com/central/",
+     "recorded"
+    ],
+    [
+     "Veterinary Specialty & Emergency Care South",
+     "https://vsecindy.com/south/",
+     "recorded"
+    ],
+    [
+     "UrgentVet Greenwood",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ]
+   ]
   }
  }
 }
