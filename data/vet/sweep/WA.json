@@ -4617,6 +4617,111 @@
     "https://cohr.deohs.washington.edu/one-health-clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Kim's Angel Fund at Valley Veterinary Hospital",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Ellensburg",
+   "street": "2090 Vantage Hwy",
+   "zip": "98926",
+   "phone": "(509) 925-6146",
+   "website": "https://www.valleyvetandcascadeeast.com/",
+   "service_area": "Animals across Kittitas County; run through Valley Veterinary Hospital in Ellensburg and Cascade East Animal Clinic in Cle Elum",
+   "run_by": "private veterinary practice (Cascade to Columbia Veterinary Services), funded by donations",
+   "about": "Kim's Angel Fund is a charity fund kept by Cascade to Columbia Veterinary Services, the practice behind Valley Veterinary Hospital in Ellensburg and Cascade East Animal Clinic in Cle Elum. The practice says the fund is dedicated to animals needing urgent care and life-saving procedures whose owners have limited financial resources. It is paid for by donations given by phone or in person. The site does not describe an application process, so owners should call the hospital to ask.",
+   "services": [
+    "financial help for urgent care and life-saving procedures for animals of owners with limited resources",
+    "accepts donations by phone or in person"
+   ],
+   "eligibility": "Described as for animals in need of urgent care and life-saving procedures whose owners have limited financial resources. No income limits or application steps are published.",
+   "prices": [],
+   "booking": "Call Valley Veterinary Hospital in Ellensburg at (509) 925-6146 or Cascade East Animal Clinic in Cle Elum at (509) 674-4367.",
+   "hours": "Monday-Friday 8:00am-5:00pm; every other Saturday 8:00am-12:00pm; Sunday closed",
+   "open_24h_confirmed": false,
+   "payment": "The practice requires full payment at the time of service and accepts Visa, MasterCard, CareCredit, Discover, American Express, cash and personal check.",
+   "species": "dogs, cats and other animals",
+   "src": [
+    "https://www.valleyvetandcascadeeast.com/charity-fund.pml",
+    "https://www.valleyvetandcascadeeast.com/hospital-policies.pml"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Yakima Humane Society Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Yakima",
+   "street": "2405 W Birchfield Rd",
+   "zip": "98901",
+   "phone": "509-457-6854",
+   "website": "https://yakimahumane.org/",
+   "service_area": "Community members in need; the society also runs an adoption center in Ellensburg (509-925-7387)",
+   "run_by": "nonprofit humane society",
+   "about": "The Yakima Humane Society runs a pet pantry that gives dog and cat food to community members who are struggling with the cost of feeding their animals. The pantry is stocked mainly by public donations of dog and cat food, and the society accepts all types and brands, including opened items, at its adoption center. The stated aim is to keep pets in their homes when money is tight. The site lists no income test or schedule.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "pantry stocked by community donations"
+   ],
+   "eligibility": "Offered to community members in need; no income limit or proof requirement is published.",
+   "prices": [],
+   "booking": "Call the Yakima Adoption Center at 509-457-6854 or the Ellensburg Adoption Center at 509-925-7387 to ask about pickup.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://yakimahumane.org/services/programs/",
+    "https://yakimahumane.org/locations/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Yakima Humane Society End of Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Yakima",
+   "street": "106 S 6th Ave",
+   "zip": "98902",
+   "phone": "509-426-2460",
+   "website": "https://yakimahumane.org/",
+   "service_area": "Yakima and surrounding area; call to schedule",
+   "run_by": "nonprofit humane society",
+   "about": "The Yakima Humane Society offers euthanasia for owned cats and dogs through its spay and neuter clinic in Yakima. Owners call the clinic to talk through the service and schedule an appointment. Procedures are done by injection by trained technicians certified by a licensed veterinarian. The society says it cannot let owners be present during the procedure, and it does not euthanize for behavioral issues. The flat fee is the same for cats and dogs.",
+   "services": [
+    "euthanasia for cats and dogs by injection",
+    "appointment scheduling by phone"
+   ],
+   "eligibility": "Not stated; the service is not offered for behavioral issues, and owners cannot be present.",
+   "prices": [
+    {
+     "item": "cat euthanasia",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia",
+     "price": "$99",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 509-426-2460 to discuss the service or schedule an appointment.",
+   "hours": "Mon-Thu 8:00AM-4:00PM (clinic)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://yakimahumane.org/spay-and-neuter/end-of-life/",
+    "https://yakimahumane.org/locations/clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6370,6 +6475,82 @@
      "VEG ER for Pets Federal Way",
      "https://www.veg.com/locations/washington/federal-way",
      "already have"
+    ]
+   ]
+  },
+  "Ellensburg": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Yakima Humane Society Ellensburg Adoption Center programs",
+     "https://yakimahumane.org/services/programs/",
+     "already have"
+    ],
+    [
+     "Yakima Humane Society Spay & Neuter Clinic",
+     "https://yakimahumane.org/spay-and-neuter/pricing/",
+     "already have"
+    ],
+    [
+     "Yakima Humane Society Pet Pantry",
+     "https://yakimahumane.org/services/programs/",
+     "recorded"
+    ],
+    [
+     "Yakima Humane Society End of Life Services",
+     "https://yakimahumane.org/spay-and-neuter/end-of-life/",
+     "recorded"
+    ],
+    [
+     "Valley Veterinary Hospital / Cascade to Columbia Veterinary Services",
+     "https://www.valleyvetandcascadeeast.com/",
+     "recorded"
+    ],
+    [
+     "Kittitas County Public Health food resource guide",
+     "https://www.co.kittitas.wa.us/uploads/documents/health/programs/food-access-coalition/EnglishFoodResourceGuideSpring2019",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Lakewood": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society for Tacoma & Pierce County",
+     "https://www.thehumanesociety.org/services-resources/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Pasado's Safe Haven Pierce County",
+     "https://www.pasadosafehaven.org/spayneuter/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Tacoma Lakewood",
+     "https://www.bluepearlvet.com/hospital/tacoma-wa",
+     "already have"
+    ],
+    [
+     "Humane Society for Tacoma & Pierce County Pet Food & Supply Pantry",
+     "https://www.thehumanesociety.org/services-resources/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "City of Lakewood low-cost pet vaccinations page",
+     "https://www.lakewoodcity.org/News/General-city-info-news-stories/Low-cost-pet-vaccinations-and-services",
+     "page would not load"
+    ],
+    [
+     "Pierce County food banks directory",
+     "https://www.piercecountywa.gov/454/Food-Banks",
+     "no prices or services published"
     ]
    ]
   }
