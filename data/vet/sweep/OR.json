@@ -546,8 +546,8 @@
    "name": "FOTAS Low-Cost Vaccination and Microchip Clinic",
    "kinds": [
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "Talent",
    "street": "",
@@ -598,13 +598,14 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "By appointment only through the FOTAS events page; the Talent address is sent with the booking.",
-   "hours": "Monthly on posted dates (December 6 shown)",
+   "booking": "Book online at calendly.com/fotas; the location and appointment time are emailed and texted after you register. Jackson County Animal Services also lists the clinic on its low-cost vaccination page.",
+   "hours": "3rd Saturday of each month, by appointment only",
    "open_24h_confirmed": false,
    "payment": "Cash and credit cards only; no checks.",
    "species": "dogs and cats",
    "src": [
-    "https://www.fotas.org/event/low-cost-vaccination-and-microchip-clinic-10/"
+    "https://www.fotas.org/event/low-cost-vaccination-and-microchip-clinic-10/",
+    "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/low_cost_vaccination_clinics.php"
    ],
    "checked": "December 2026"
   },
@@ -1576,6 +1577,69 @@
     "https://www.multcopets.org/spayneuter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "SnowCap Community Charities Emergency Food Pantry (pet food)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Portland",
+   "street": "17805 SE Stark St",
+   "zip": "",
+   "phone": "(503) 674-8785",
+   "website": "https://www.snowcap.org/",
+   "service_area": "Multnomah County residents living east of 82nd Avenue, including the Gresham area",
+   "run_by": "nonprofit charity",
+   "about": "SnowCap Community Charities runs an emergency food pantry on SE Stark Street that serves Multnomah County residents living east of 82nd Avenue, the part of the county that includes Gresham. Pet food is handed out during the pantry's regular hours, so people who come for groceries can ask for it too. Seniors who receive monthly food boxes from SnowCap can also request pet food as part of their delivery. Multnomah County Animal Services lists the pantry on its pet food assistance page and says to contact SnowCap for eligibility rules and current pantry hours.",
+   "services": [
+    "pet food during regular emergency food pantry hours",
+    "pet food added to monthly senior food box deliveries on request"
+   ],
+   "eligibility": "Not stated on the county page; contact SnowCap for eligibility requirements. Serves Multnomah County residents east of 82nd Avenue.",
+   "prices": [],
+   "booking": "Visit during regular pantry hours, or ask for pet food with a monthly senior food box delivery. Call (503) 674-8785 for hours and eligibility.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.multcopets.org/pet-food-assistance-resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Meals on Wheels People Pet Program",
+   "kinds": [
+    "pet_food",
+    "low_cost_vet"
+   ],
+   "city": "Portland",
+   "street": "",
+   "zip": "",
+   "phone": "503-953-8160",
+   "website": "https://mowp.org/pet-program/",
+   "service_area": "Multnomah County seniors (Portland area, including Gresham)",
+   "run_by": "nonprofit (Meals on Wheels People)",
+   "about": "The Pet Program of Meals on Wheels People helps homebound older adults keep their pets healthy. Through partnerships with local veterinarians and other providers it can, depending on location, connect seniors with free or discounted veterinary care, pet food delivered to the door, grooming and pet supplies. Multnomah County Animal Services describes it as a program for seniors living in Multnomah County, says meal sites do not offer pet support at this time, and notes that support is limited, with referrals to other community resources.",
+   "services": [
+    "pet food delivered to the doorstep (depending on location)",
+    "connection to free or discounted veterinary care (depending on location)",
+    "grooming and pet supplies (depending on location)"
+   ],
+   "eligibility": "Older adults served by Meals on Wheels People; the county lists the program for seniors residing in Multnomah County. Support is limited.",
+   "prices": [],
+   "booking": "Call the Pet Program at 503-953-8160 and ask for support.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://mowp.org/pet-program/",
+    "https://www.multcopets.org/pet-food-assistance-resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2092,6 +2156,82 @@
      "The Pixie Project",
      "https://www.pixieproject.org/",
      "recorded"
+    ]
+   ]
+  },
+  "Eagle Point": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Jackson County Animal Services",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/index.php",
+     "no prices or services published"
+    ],
+    [
+     "FOTAS Low-Cost Vaccination and Microchip Clinic",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/low_cost_vacci",
+     "updated"
+    ],
+    [
+     "FOTAS Community Spay & Neuter Clinic",
+     "https://fotasclinic.org/",
+     "already have"
+    ],
+    [
+     "Rogue Valley Veterinary Emergency",
+     "https://rv-times.com/2024/12/04/new-24-hour-veterinary-er-hopes-to-help-meet-critical-local-need",
+     "not low-cost"
+    ],
+    [
+     "Southern Oregon Veterinary Specialty Center",
+     "https://www.sovsc.com/",
+     "already have"
+    ],
+    [
+     "Rogue Valley Humane Society Spay/Neuter Clinic",
+     "https://www.rvhumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Gresham": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Multnomah County Animal Services",
+     "https://www.multcopets.org/spayneuter",
+     "already have"
+    ],
+    [
+     "SnowCap Community Charities Emergency Food Pantry",
+     "https://www.snowcap.org/",
+     "recorded"
+    ],
+    [
+     "Meals on Wheels People Pet Program",
+     "https://mowp.org/pet-program/",
+     "recorded"
+    ],
+    [
+     "Oregon Humane Community Veterinary Hospital",
+     "https://oregonhumane.org/care",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Gresham",
+     "https://www.banfield.com/veterinarians/or/gresham/gsm",
+     "not low-cost"
+    ],
+    [
+     "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+     "https://www.multcopets.org/spayneuter",
+     "already have"
     ]
    ]
   }
