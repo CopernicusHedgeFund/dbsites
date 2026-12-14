@@ -944,6 +944,112 @@
     "https://vcahospitals.com/northwest-veterinary-specialists"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Greenhill Humane Society Community Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Eugene",
+   "street": "88530 Green Hill Rd",
+   "zip": "97402",
+   "phone": "541-689-1503",
+   "website": "https://www.green-hill.org/",
+   "service_area": "Lane County, including Eugene and Springfield; delivery available through United Way of Lane County for people who cannot reach a site",
+   "run_by": "nonprofit humane society",
+   "about": "Greenhill Humane Society runs a year-round pet pantry that gives free pet food and supplies to people and families in need. Food is available at the shelter and through partner nonprofits across Lane County, and the pantry delivers to people who cannot reach a pickup site. The shelter reported distributing over 186 thousand pounds of pet food in 2024.",
+   "services": [
+    "free pet food",
+    "free pet supplies",
+    "partner-agency distribution",
+    "home delivery for people unable to reach a site"
+   ],
+   "eligibility": "For people and families in need; clients of partner agencies (such as Catholic Community Services, White Bird, Looking Glass, Homes for Good) also have access.",
+   "prices": [],
+   "booking": "Call 541-689-1503 or stop by the shelter any day between 11:00 AM and 6:00 PM.",
+   "hours": "Daily 11am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.green-hill.org/pet-pantry/",
+    "https://www.green-hill.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Greenhill Humane Society Community Cat TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Eugene",
+   "street": "88530 Green Hill Rd",
+   "zip": "97402",
+   "phone": "541-689-1503",
+   "website": "https://www.green-hill.org/spay-and-neuter-resources/",
+   "service_area": "Lane County; community (feral, stray, barn) cats only, not owned cats",
+   "run_by": "nonprofit humane society",
+   "about": "Greenhill's trap-neuter-return program, running since 2009, sterilizes community cats and does about 900 surgeries a year. Cats must arrive in a humane live trap, one cat per trap, with an appointment booked first. Free trap rentals with a refundable deposit are offered. Every cat is ear-tipped. The shelter does not offer spay/neuter for owned pets and refers owners to the City of Eugene clinic and Pro-Bone-O.",
+   "services": [
+    "spay/neuter for community cats",
+    "FVRCP and rabies vaccines",
+    "flea treatment",
+    "ear tip",
+    "pain medication",
+    "free trap rental with refundable deposit"
+   ],
+   "eligibility": "Community, feral, stray and barn cats only; owned cats are not accepted.",
+   "prices": [
+    {
+     "item": "TNR package (surgery, FVRCP and rabies vaccines, flea treatment, ear tip, pain medication)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email tnr@green-hill.org for colonies of 3 or more cats, or felinereceiving@green-hill.org for an individual cat; schedule before trapping.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Financial assistance may be available through grant funding; request it when scheduling.",
+   "species": "cats",
+   "src": [
+    "https://www.green-hill.org/spay-and-neuter-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "The Pongo Fund Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Portland",
+   "phone": "503-939-7555",
+   "website": "https://pongofund.org/",
+   "service_area": "Portland metro, through a SE Portland hub and about 50 satellite locations",
+   "run_by": "nonprofit charity",
+   "about": "The Pongo Fund is a volunteer-driven 501(c)(3) charity based in Portland that runs a pet food bank. It gives dog and cat food to people in honest need who are temporarily unable to keep their pets fed, working from a distribution hub in southeast Portland and a network of about 50 satellite locations. It also does emergency kibble response, pet food delivery alongside Meals On Wheels, and referrals to veterinary care and spay/neuter help.",
+   "services": [
+    "free dog and cat food",
+    "emergency kibble response",
+    "veterinary care referral",
+    "pet food with Meals On Wheels"
+   ],
+   "eligibility": "People in honest need, including seniors, veterans, unemployed, disabled and unhoused owners; register by calling.",
+   "prices": [],
+   "booking": "Call 503-939-7555 to register for assistance; see the If You Need Help page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pongofund.org/",
+    "https://www.multcopets.org/pet-food-assistance-resources"
+   ],
+   "checked": "December 2026",
+   "street": ""
   }
  ],
  "cities2": {
