@@ -228,6 +228,33 @@
     "https://nehumanesociety.org/services/community-cat-program/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NE",
+   "name": "Town and Country Animal Rescue Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Papillion",
+   "website": "https://townandcountryanimalrescue.org/",
+   "service_area": "Sarpy, Douglas, Pottawattamie and Cass counties",
+   "run_by": "nonprofit animal rescue",
+   "about": "Town and Country Animal Rescue in Papillion runs a Pet Food Pantry twice a month for families in Sarpy, Douglas, Pottawattamie and Cass counties. The rescue says the pantry exists so pets stay in their homes rather than a shelter, and so families facing financial hardship do not have to choose between feeding themselves and feeding their pets. Pantry days and hours are posted on the rescue's event calendar. The rescue also takes part in Vets Get Pets Nebraska, which can cover adoption expenses for eligible veterans.",
+   "services": [
+    "twice-monthly pet food pantry",
+    "Vets Get Pets Nebraska participation covering up to $350 of adoption expenses for eligible veterans"
+   ],
+   "eligibility": "Offered to families in Sarpy, Douglas, Pottawattamie and Cass counties; the page names financial hardship as the need served and lists no income test.",
+   "prices": [],
+   "booking": "Check the rescue's event calendar for pantry days and hours.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://townandcountryanimalrescue.org/programs"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -289,6 +316,87 @@
      "Kearney Area Animal Shelter",
      "https://www.kearneyanimalshelter.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Papillion": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Town and Country Animal Rescue",
+     "https://townandcountryanimalrescue.org/",
+     "recorded"
+    ],
+    [
+     "NeighborGood Community Pantry",
+     "https://neighborgood.org/",
+     "page would not load"
+    ],
+    [
+     "Sarpy County government",
+     "https://www.sarpy.gov/",
+     "no prices or services published"
+    ],
+    [
+     "City of La Vista Animal Control",
+     "https://www.cityoflavista.org/1260/Animal-Control",
+     "page would not load"
+    ],
+    [
+     "City of Papillion",
+     "https://www.papillion.org/",
+     "page would not load"
+    ],
+    [
+     "Urgent Pet Care of Papillion",
+     "https://www.urgentpetcarenebraska.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Chalco": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Chalco Hills Animal Hospital",
+     "https://www.chalcohillsanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Nebraska Humane Society Community Pet Assistance Programs",
+     "https://nehumanesociety.org/services/community-programs/",
+     "already have"
+    ],
+    [
+     "Nebraska Humane Society Spay & Neuter Center",
+     "https://nehumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Town and Country Animal Rescue",
+     "https://townandcountryanimalrescue.org/",
+     "recorded"
+    ],
+    [
+     "Good Sam Fund",
+     "https://www.goodsamfund.com/",
+     "page would not load"
+    ],
+    [
+     "Every Pet Matters",
+     "https://www.everypetmatters.com/",
+     "page would not load"
+    ],
+    [
+     "The Street Dog Coalition",
+     "https://www.streetdogcoalition.org/",
+     "page would not load"
     ]
    ]
   }
