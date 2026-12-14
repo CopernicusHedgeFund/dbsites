@@ -3033,6 +3033,107 @@
     "https://columbiacountyga.gov/175/Animal-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "HELP Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Newnan",
+   "street": "12 The Crescent",
+   "zip": "30263",
+   "phone": "770-304-7911",
+   "website": "https://helpspayneuter.org/",
+   "service_area": "Coweta County plus Butts, Clayton, Fayette, Heard, Henry, Lamar, Meriwether, Pike, Spalding, Troup and Upson counties through its transport program",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "HELP Spay/Neuter Clinic in Newnan is a nonprofit that has operated since September 2010 and relies on donations and grants to keep prices low. It performs dog and cat spay/neuter surgery by appointment Monday through Thursday, runs vaccine clinics on select Saturdays, and offers a transport service that picks pets up at county locations across a twelve-county area. Surgery packages bundle the exam, microchip and pain medication. Feral cats are accepted only in humane traps at a reduced package price. The clinic refers sick or injured pets to partner veterinarians and lists financial assistance programs for eligible owners.",
+   "services": [
+    "dog and cat spay/neuter surgery packages",
+    "feral cat TNVR package with ear tip",
+    "rabies, core and lifestyle vaccines",
+    "monthly Saturday vaccine clinics",
+    "heartworm and FeLV/FIV testing",
+    "flea, tick and heartworm preventatives",
+    "microchip included with surgery packages",
+    "transport service from partner county pickup sites",
+    "financial assistance for spay/neuter"
+   ],
+   "eligibility": "Open to pet owners; surgery pricing applies to everyone. Financial assistance is for eligible owners within the twelve-county service area and is applied for separately (low income, SpayGeorgia certificates, Canticle of the Creatures, Georgia SPOT Society). Assistance programs cannot be combined with other discounts.",
+   "prices": [
+    {
+     "item": "dog surgery package (spay or neuter, includes exam, microchip, pain meds)",
+     "price": "$250 plus $25 per weight range (26-50, 51-75, 76-100 lbs)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat surgery package (includes exam and microchip)",
+     "price": "$175, plus $25 if 8 pounds or over",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "unowned feral TNVR cat package (humane trap only; exam, surgery, rabies vaccine, FVRCP)",
+     "price": "$65, plus $10 if over 8 pounds, plus $10 if pregnant or cryptorchid",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25 for 1-year or $60 for 3-year",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "core vaccine, dogs (Da2PPv or Leptospirosis), each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "core vaccine, cats (FVRCP or FELV), each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella or canine influenza vaccine, each",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat heartworm/FeLV/FIV test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgical bloodwork",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery is by appointment only, Monday through Thursday, check-in at 7:30 AM with same-day release at 4:00 PM; book online through the clinic's appointment portal or call 770-304-7911. Transport riders check in at 8:30 AM at their county pickup site. Vaccine clinics run on select Saturdays; 2026 dates through December 19.",
+   "hours": "Mon-Thu 7:30am-4pm; Fri and Sun closed; select Saturdays for vaccine clinics",
+   "open_24h_confirmed": false,
+   "payment": "Cash, major credit and debit cards, PayPal; CareCredit and Scratchpay financing",
+   "species": "dogs and cats",
+   "src": [
+    "https://helpspayneuter.org/",
+    "https://helpspayneuter.org/service/pet-spay-neuter-newnan-ga/",
+    "https://helpspayneuter.org/service/pet-vaccinations-newnan-ga/",
+    "https://helpspayneuter.org/help-spay-neuter-clinic-payment-options/",
+    "https://helpspayneuter.org/transport-pickup-times-and-locations/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3372,6 +3473,82 @@
      "Augusta Georgia government",
      "https://augustaga.gov/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Macon": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Bibb County Sheriff's Office Animal Services",
+     "https://bibbsheriff.us/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "Macon-Bibb County Animal Services page",
+     "https://maconbibb.us/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "Macon Volunteer Clinic",
+     "https://www.maconvolunteerclinic.org/",
+     "not low-cost"
+    ],
+    [
+     "People & Pets Project",
+     "https://www.peopleandpetsproject.org/",
+     "page would not load"
+    ],
+    [
+     "Changing the Streets",
+     "https://www.changingthestreets.org/",
+     "page would not load"
+    ],
+    [
+     "SAFE Adoption Center",
+     "https://www.safemacon.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Newnan": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "HELP Spay/Neuter Clinic",
+     "https://helpspayneuter.org/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Newnan",
+     "https://www.banfield.com/veterinarians/ga/newnan/nwn",
+     "not low-cost"
+    ],
+    [
+     "Coweta County government",
+     "https://www.coweta.ga.us/",
+     "no prices or services published"
+    ],
+    [
+     "Newnan-Coweta Humane Society",
+     "https://www.nchumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Sharpsburg Animal Services",
+     "https://sharpsburg-ga.gov/AnimalServices.aspx",
+     "no prices or services published"
+    ],
+    [
+     "South Atlanta Veterinary Emergency and Specialists",
+     "https://www.thrivepetcare.com/locations/georgia/fayetteville/south-atlanta-veterinary-emergency-and-specialists",
+     "page would not load"
     ]
    ]
   }
