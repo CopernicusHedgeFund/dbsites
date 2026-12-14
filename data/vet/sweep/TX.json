@@ -5453,6 +5453,53 @@
     "https://www.animalbirthcontrol.org/treasured-tails"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Garland Animal Shelter Low-Cost Vaccine and Free Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Garland",
+   "street": "1902 State Highway 66",
+   "zip": "75040",
+   "phone": "972-205-3570",
+   "website": "https://www.garlandtx.gov/194/Low-Cost-Pet-Care",
+   "service_area": "Garland; open to anyone seeking care for their pets",
+   "run_by": "city animal shelter (City of Garland Animal Services)",
+   "about": "The city shelter does not provide veterinary or sterilization services to the public, but it hosts recurring low-cost vaccine clinics at its Highway 66 location. Its $10 VIP bundle gives dogs or cats a rabies vaccine plus a free core vaccine (DAPPv for dogs, FVRCP for cats) and a free microchip. Microchips and the core vaccines are free even without buying the bundle, thanks to donor support. The shelter also hosts visiting clinics from Spay Neuter Network and the Texas Coalition for Animal Protection.",
+   "services": [
+    "rabies vaccine",
+    "free DAPPv for dogs and free FVRCP for cats",
+    "free microchips",
+    "hosts Spay Neuter Network low-cost vaccine clinics",
+    "hosts Texas Coalition for Animal Protection vaccine and wellness clinics"
+   ],
+   "eligibility": "Walk-up and first come, first served; no stated income or residency limit. Dogs on a secure leash, cats in a secure carrier.",
+   "prices": [
+    {
+     "item": "VIP bundle (rabies plus core vaccine plus microchip)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up, first come first served. 2026 clinic dates listed were October 7, November 11 and December 9, 1:00 PM - 6:00 PM; a Texas Coalition for Animal Protection clinic ran November 21, 2026, 10 AM - 12 PM. Check the page for 2027 dates. Shelter: 972-205-3570, option 2.",
+   "hours": "Shelter Mon, Tue, Thu-Sun from 11 a.m.; clinic days as listed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.garlandtx.gov/194/Low-Cost-Pet-Care",
+    "https://www.garlandtx.gov/184/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6468,6 +6515,87 @@
     [
      "Low Cost Pet Vet",
      "https://www.lowcostpetvet.net/",
+     "already have"
+    ]
+   ]
+  },
+  "University Park": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VCA Park Cities Animal Hospital",
+     "https://vcahospitals.com/park-cities/hospital",
+     "not low-cost"
+    ],
+    [
+     "SPCA of Texas Myron K. Martin Spay/Neuter and Wellness Clinic",
+     "https://spca.org/",
+     "already have"
+    ],
+    [
+     "Dallas Animal Services Pet Food Pantry and Low-Cost Wellness Clinics",
+     "https://dallascityhall.com/departments/dallas-animal-services/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Network Dallas Clinic",
+     "https://spayneuternet.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Dallas County Pet Food Pantry",
+     "https://www.hsdallas.org/",
+     "already have"
+    ],
+    [
+     "Dallas Pets Alive",
+     "https://dallaspetsalive.org/pass-program/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Garland": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Garland Animal Services",
+     "https://www.garlandtx.gov/194/Low-Cost-Pet-Care",
+     "recorded"
+    ],
+    [
+     "Spay Neuter Network",
+     "https://spayneuternet.org/",
+     "already have"
+    ],
+    [
+     "Texas Coalition for Animal Protection",
+     "https://texasforthem.org/garland/",
+     "page would not load"
+    ],
+    [
+     "SPCA of Texas",
+     "https://spca.org/",
+     "already have"
+    ],
+    [
+     "Dallas Pets Alive",
+     "https://dallaspetsalive.org/",
+     "no prices or services published"
+    ],
+    [
+     "Dallas Dog",
+     "https://www.dallasdog.org/",
+     "not low-cost"
+    ],
+    [
+     "Dallas Animal Services",
+     "https://dallascityhall.com/departments/dallas-animal-services/",
      "already have"
     ]
    ]
