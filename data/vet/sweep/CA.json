@@ -13179,6 +13179,173 @@
     "https://www.sfspca.org/blog/introducing-cornerstone-animal-center/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "FOWAS Low-Cost Spay and Neuter Clinic (Friends of Watsonville Animal Shelter)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Watsonville",
+   "street": "40 Penny Lane, Suite 101",
+   "zip": "95076",
+   "phone": "831-724-4988",
+   "website": "https://fowas.org/",
+   "service_area": "Santa Cruz County and the wider Pajaro Valley, including northern Monterey County",
+   "run_by": "nonprofit (Friends of Watsonville Animal Shelter)",
+   "about": "FOWAS is a nonprofit that has helped fund low-cost spay and neuter in the Watsonville area since 2004 and set up its own clinic in 2013. In 2018 the clinic's service area widened to the whole Pajaro Valley, and FOWAS subsidizes it to hold prices down. Surgery is by appointment only for dogs, cats and rabbits. Vaccines and microchips can be added to a surgery invoice. The group also pays for extra medical care for adoptable shelter animals.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "rabies vaccine",
+    "FVRCP vaccine for cats",
+    "DA2PP vaccine for dogs",
+    "microchips",
+    "nail trims"
+   ],
+   "eligibility": "Cats must be at least 3 months old and dogs at least 4 months old, and both over 2 pounds on surgery day. Males must have both testicles descended or an extra fee applies. Only rabbits from Santa Cruz County are currently sponsored.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$349",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "French bulldog spay or neuter",
+     "price": "$425",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra fee: dog over 80 pounds",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra fee: late pickup",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment required; call 831-724-4988. An invoice is emailed when you book and full payment is due at least 1 week before surgery. Payment is accepted by phone, online or in person.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Full non-refundable cost required in advance; the site asks people who have trouble paying to call for help.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://grouse-cobalt-dlpg.squarespace.com/spay-and-neuter",
+    "https://grouse-cobalt-dlpg.squarespace.com/about",
+    "https://grouse-cobalt-dlpg.squarespace.com/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Santa Cruz SPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Santa Cruz",
+   "street": "2601 Chanticleer Avenue",
+   "zip": "95065",
+   "phone": "831-465-5000",
+   "website": "https://spcasc.org/pet-food-pantry/",
+   "service_area": "Santa Cruz County",
+   "run_by": "nonprofit SPCA (not affiliated with other SPCAs or humane societies)",
+   "about": "The Santa Cruz SPCA hands out free dog and cat food from its shelter every Sunday to anyone in the community who needs help feeding a pet. Dry and wet food is offered as supplies allow, along with used pet supplies when available. Two partner sites in Santa Cruz County also give out pet food on other days. The SPCA reports that about a quarter of the pet owners using the pantry are seniors on fixed incomes.",
+   "services": [
+    "free dog and cat food",
+    "free used pet supplies when available",
+    "partner giveaway days at the Santa Cruz Salvation Army and Twin Lakes People's Pantry"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during pantry hours; no appointment stated. Partner sites: Santa Cruz Salvation Army, 721 Laurel St., Monday to Thursday 9:00 am to 11:30 am; Twin Lakes People's Pantry, 2701 Cabrillo College Drive, Wednesdays 4:00 pm to 5:15 pm.",
+   "hours": "Pantry: Sundays 1:00 pm-3:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcasc.org/pet-food-pantry/",
+    "https://spcasc.org/who-we-are/locations-and-contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Dr. Jean's Senior Friends (Santa Cruz SPCA)",
+   "kinds": [
+    "bill_help",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Santa Cruz",
+   "street": "2601 Chanticleer Avenue",
+   "zip": "95065",
+   "phone": "831-465-5000",
+   "website": "https://spcasc.org/dr-jeans-senior-friends/",
+   "service_area": "Santa Cruz County",
+   "run_by": "nonprofit SPCA program",
+   "about": "A Santa Cruz SPCA program for low-income seniors. It waives adoption fees for senior dogs and cats, holds twice-yearly Wellness Day clinics with free preventive care, and gives veterinary care grants of up to $1,000 for diagnostics and treatment. Grant care is done by veterinarians under contract with the SPCA who charge discounted prices. Grants do not cover dental work or routine preventive care.",
+   "services": [
+    "Wellness Day clinics twice a year: vaccinations, parasite control, nail trims, ear cleaning, microchipping, basic health exam",
+    "veterinary care grants up to $1,000 for diagnostics and treatment of injury or illness",
+    "no-fee adoption of pets aged six or older for qualified seniors"
+   ],
+   "eligibility": "Age 62 or older, living on a fixed or low income, and residing in Santa Cruz County. Care grants also require proof of income and a signed agreement. Funding is limited and decisions weigh the pet's condition and the likelihood of a good outcome.",
+   "prices": [
+    {
+     "item": "veterinary care grant (maximum)",
+     "price": "up to $1,000",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Care grants: submit the online application or email programs@spcasc.org or call 831-465-5000; the site says applicants usually hear back within 48 hours. Wellness Days: email programs@spcasc.org to join the notification list.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcasc.org/dr-jeans-senior-friends/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -18231,6 +18398,92 @@
     [
      "Dorado Hospital",
      "https://www.doradohospital.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "San Jose": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Society Silicon Valley",
+     "https://www.hssv.org/",
+     "already have"
+    ],
+    [
+     "Santa Clara County Animal Services",
+     "https://animals.santaclaracounty.gov/",
+     "page would not load"
+    ],
+    [
+     "MedVet Silicon Valley 24/7 Emergency and Specialty Hospital",
+     "https://www.medvet.com/location/medvet-silicon-valley/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group San Jose",
+     "https://www.veg.com/locations/san-jose-ca/",
+     "no prices or services published"
+    ],
+    [
+     "Palo Alto Humane",
+     "https://www.paloaltohumane.org/",
+     "already have"
+    ],
+    [
+     "Pets In Need",
+     "https://pets-in-need.squarespace.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital San Jose",
+     "https://www.banfield.com/veterinarians/ca/san-jose/sjb",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Santa Cruz": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Santa Cruz SPCA",
+     "https://spcasc.org/",
+     "recorded"
+    ],
+    [
+     "Friends of the Watsonville Animal Shelter (FOWAS)",
+     "https://fowas.org/",
+     "recorded"
+    ],
+    [
+     "Santa Cruz County Animal Shelter",
+     "https://scanimalshelter.org/",
+     "already have"
+    ],
+    [
+     "Animal Balance",
+     "https://animalbalance.org/",
+     "no prices or services published"
+    ],
+    [
+     "VCA Animal Hospital of Santa Cruz",
+     "https://vcahospitals.com/santa-cruz/hospital",
+     "not low-cost"
+    ],
+    [
+     "BirchBark Foundation",
+     "https://petsofthehomeless.org/",
+     "already have"
+    ],
+    [
+     "Pacific and Santa Cruz Veterinary Specialists",
+     "https://www.pacificvetspecialists.com/",
      "page would not load"
     ]
    ]
