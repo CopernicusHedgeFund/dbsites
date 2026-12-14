@@ -2438,6 +2438,105 @@
     "https://www.barrycountyhumane.org/projects-8"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "BluePearl Pet Hospital Southfield",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Southfield",
+   "street": "29080 Inkster Rd.",
+   "zip": "48034",
+   "phone": "(248) 354-6640",
+   "website": "https://bluepearlvet.com/hospital/southfield-mi/",
+   "service_area": "Southfield and the northern Detroit suburbs",
+   "run_by": "BluePearl veterinary hospital network (private, full-price)",
+   "about": "BluePearl Pet Hospital in Southfield is a combined emergency and specialty animal hospital on Inkster Road. Its own pages list emergency care as available 24/7, with no appointment needed; owners are asked to call ahead so the team can prepare. Specialty services at the same site are by appointment, usually on referral from a primary care vet. The hospital treats trauma, bleeding, bloat, breathing trouble, poisoning and seizures. It is a regular-price hospital rather than a low-cost clinic, and its site mentions CareCredit as a payment option.",
+   "services": [
+    "24/7 emergency care",
+    "trauma and wound care",
+    "poison and toxin ingestion treatment",
+    "critical care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "No appointment needed for emergencies; call (248) 354-6640 ahead of arrival.",
+   "hours": "Emergency: 24/7; specialty by appointment",
+   "open_24h_confirmed": true,
+   "payment": "Pay with CareCredit is listed on the BluePearl site.",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://bluepearlvet.com/hospital/southfield-mi/",
+    "https://bluepearlvet.com/hospital/southfield-mi/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "All About Animals Rescue Traveling Shot Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "mobile_clinic",
+    "low_cost_vet"
+   ],
+   "city": "Auburn Hills",
+   "street": "",
+   "zip": "",
+   "phone": "248-212-0781",
+   "website": "https://allaboutanimalsrescue.org/",
+   "service_area": "Oakland County and other Michigan communities; clinics held at parks, fire departments and public works yards (Waterford Oaks and Orion Oaks parks in Oakland County in 2026)",
+   "run_by": "nonprofit animal rescue",
+   "about": "All About Animals Rescue holds pop-up shot clinics in Michigan communities during spring and fall, in addition to its four stationary wellness clinics. Dogs and cats are welcome, and the organization says no residency is required. Clinics run 10am to 2pm rain or shine, with cash preferred and major cards accepted. Vaccines, microchips and heartworm tests are priced at a flat low rate. Owners should bring a printed vaccine history, and the 3-year rabies vaccine needs proof of an earlier rabies shot. The 2027 schedule is listed as to be determined.",
+   "services": [
+    "dog and cat rabies vaccines",
+    "DHPP distemper vaccine for dogs with or without lepto",
+    "bordetella vaccine",
+    "FVRCP and feline leukemia vaccines",
+    "Lyme and canine influenza vaccines",
+    "HomeAgain microchips",
+    "heartworm tests",
+    "parasite preventatives"
+   ],
+   "eligibility": "Open to everyone; no residency required. Puppies and kittens must be 8 weeks or older for vaccines; heartworm tests start at 7 months. 3-year rabies requires proof of prior rabies vaccination.",
+   "prices": [
+    {
+     "item": "each vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in at the clinic dates posted on the site; 2027 dates not yet announced.",
+   "hours": "Clinic days 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash preferred; Visa, Master Card and Discover accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.allaboutanimalsrescue.org/veterinary-services/traveling-shot-clinics/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3547,6 +3646,102 @@
      "Oakland County Animal Shelter and Pet Adoption Center Vaccine and Pet Wellness C",
      "https://www.oakgov.com/community/pet-adoption",
      "already have"
+    ]
+   ]
+  },
+  "Roosevelt Park": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Big Lake Humane Society Pet Food Pantry",
+     "https://biglakehumane.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Big Lake Community Animal Clinic",
+     "https://biglakehumane.org/",
+     "already have"
+    ],
+    [
+     "Lakeshore Animal Hospital",
+     "https://lakeshoreanimal.com/",
+     "not low-cost"
+    ],
+    [
+     "Dunstan Animal Care Clinic",
+     "https://www.dunstananimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Glenpark Animal Hospital",
+     "https://www.glenparkanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "CSNIP",
+     "https://csnip.org/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society and Animal Rescue of Muskegon County",
+     "https://www.hsarmc.org/",
+     "page would not load"
+    ],
+    [
+     "Heaven Can Wait Animal Haven",
+     "https://www.heavencanwaitanimalhaven.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Southfield": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Southfield",
+     "https://bluepearlvet.com/hospital/southfield-mi/",
+     "recorded"
+    ],
+    [
+     "All About Animals Rescue Traveling Shot Clinics",
+     "https://allaboutanimalsrescue.org/",
+     "recorded"
+    ],
+    [
+     "Oakland County Animal Shelter and Pet Adoption Center",
+     "https://www.oakgov.com/community/pet-adoption",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/protect-a-pet-clinics/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group (VEG) Northville",
+     "https://www.veg.com/locations/michigan/northville",
+     "already have"
+    ],
+    [
+     "Dworkis Dog & Cat Hospital",
+     "https://dworkisdogcat.com/",
+     "not low-cost"
+    ],
+    [
+     "Luv-N-Care Animal Hospital",
+     "https://www.luv-n-carevets.com/",
+     "not low-cost"
+    ],
+    [
+     "City of Southfield Animal Control",
+     "https://www.cityofsouthfield.com/node/2057",
+     "no prices or services published"
     ]
    ]
   }
