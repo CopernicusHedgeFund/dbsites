@@ -3499,6 +3499,74 @@
     "https://medinameowfix.org/authorization-form/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Summit County Public Health Rabies Vaccination Clinics",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Akron",
+   "street": "",
+   "zip": "",
+   "phone": "330-929-0007",
+   "website": "https://www.scph.org/pest-control/rabies-clinics",
+   "service_area": "Summit County; clinics run with Pet Guards, Inc.",
+   "run_by": "county public health department",
+   "about": "Summit County Public Health works with Pet Guards, Inc. to hold low-cost rabies vaccination clinics for dogs and cats. The health department's page lists upcoming clinic dates, and says other pet vaccines are available at a reduced cost on clinic days. For more details the page directs people to call 330-929-0007 and points to the Pet Guards and VIP Petcare clinic listings for more low-cost vaccine clinics.",
+   "services": [
+    "rabies vaccine for dogs and cats",
+    "additional pet vaccines at reduced cost"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine per animal",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 330-929-0007 for clinic information; see the health department page for dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.scph.org/pest-control/rabies-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OH",
+   "name": "Heart of Gold Humane Fund (Barberton Community Foundation)",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Barberton",
+   "street": "460 West Paige Avenue",
+   "zip": "44203",
+   "phone": "",
+   "website": "https://barbertoncf.org/heart-of-gold-humane-fund",
+   "service_area": "Barberton residents",
+   "run_by": "community foundation fund",
+   "about": "A fund set up in 2006 at the Barberton Community Foundation. It helps low-income Barberton residents pay to spay or neuter their dogs and cats and helps cover the cost of rabies vaccines. The fund currently works with the Humane Society of Summit County's MABEL Mobile Veterinary Clinic, and appointments and further services are arranged through the humane society.",
+   "services": [
+    "help paying for dog and cat spay/neuter",
+    "help with rabies vaccine cost"
+   ],
+   "eligibility": "Low-income Barberton residents.",
+   "prices": [],
+   "booking": "Schedule through the Humane Society of Summit County MABEL Mobile Veterinary Clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://barbertoncf.org/heart-of-gold-humane-fund"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4870,6 +4938,82 @@
      "MedVet Cincinnati",
      "https://medvet.com/location/cincinnati/",
      "already have"
+    ]
+   ]
+  },
+  "Findlay": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society & SPCA of Hancock County",
+     "https://hancockhumanesociety.com/",
+     "already have"
+    ],
+    [
+     "VCA Findlay Animal Care Center",
+     "https://vcahospitals.com/findlay-animal-care-center/hospital/hours-information",
+     "not low-cost"
+    ],
+    [
+     "Hancock County Humane Foundation (West Virginia)",
+     "https://www.hancockhumane.org/",
+     "not low-cost"
+    ],
+    [
+     "MedVet Toledo",
+     "https://www.medvet.com/location/toledo/",
+     "not low-cost"
+    ],
+    [
+     "Hancock Public Health",
+     "https://www.hancockpublichealth.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Hancock County alt site",
+     "https://www.hshancock.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Cuyahoga Falls": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "PetGuards Clinic",
+     "https://petguardsclinic.com/",
+     "already have"
+    ],
+    [
+     "Summit County Public Health Rabies Vaccination Clinics",
+     "https://www.scph.org/pest-control/rabies-clinics",
+     "recorded"
+    ],
+    [
+     "Heart of Gold Humane Fund (Barberton Community Foundation)",
+     "https://barbertoncf.org/heart-of-gold-humane-fund",
+     "recorded"
+    ],
+    [
+     "MedVet Akron",
+     "https://www.medvet.com/location/akron/",
+     "already have"
+    ],
+    [
+     "Humane Society of Summit County",
+     "https://www.humanesocietysummit.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Summit County alt site",
+     "https://hsosc.org/",
+     "page would not load"
     ]
    ]
   }
