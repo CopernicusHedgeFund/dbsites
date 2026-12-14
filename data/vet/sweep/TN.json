@@ -454,6 +454,244 @@
     "https://nashvillehumane.org/resources/petmedicalhelp/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Beesley Animal Clinic (Beesley Animal Foundation)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Murfreesboro",
+   "street": "2215 Keeneland Commercial Blvd",
+   "zip": "37127",
+   "phone": "(615) 890-6878",
+   "website": "https://www.beesleyanimalclinic.com/",
+   "service_area": "Murfreesboro and Rutherford County, TN",
+   "run_by": "nonprofit (Beesley Animal Foundation, 501(c)(3))",
+   "about": "Beesley Animal Clinic is the nonprofit clinic of the Beesley Animal Foundation in Murfreesboro, set up mainly to keep spay and neuter affordable and to decrease suffering from pet overpopulation. It performs published-price spay and neuter surgery for dogs and cats, runs a no-appointment drive-up vaccine and microchip line, and offers wellness visits by appointment. Pricing is posted on the site, and owners on government assistance or with military ID can get surgery help while funds last. The clinic works curbside, so staff come to your car. Surgery is Monday to Wednesday.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "drive-up vaccines with no appointment",
+    "microchipping",
+    "wellness exams by appointment",
+    "heartworm and FeLV/FIV testing",
+    "community cat sterilization"
+   ],
+   "eligibility": "Anyone may use the clinic. Financial assistance for spay/neuter is for people who show proof of TennCare, Medicaid, SNAP, Section 8, Families First, unemployment, disability benefits or a military ID, and pets must be up to date on vaccines; help is given only while funds last. Surgery pets must be healthy, at least 16 weeks old and 4 pounds, no animals over 10 years old, no dogs over 80 pounds.",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 35 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 36-70 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 71-80 lbs",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 35 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 36-70 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 71-80 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat (unowned, handleable) sterilization with rabies, FVRCP and ear tip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine (after a prior 1-year)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP (distemper/parvo) for dogs",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella (kennel cough)",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP for cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip during surgery",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test during surgery",
+     "price": "$28",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines and microchips: drive up during posted hours, no appointment, up to 3 pets per car. Surgery and wellness: text the clinic at (615) 802-0476 or call. The site says surgery applications were paused briefly before a scheduling system change and would resume soon; clinic closed December 21-24, 2026.",
+   "hours": "Clinic Mon-Thu 8:00am-12:30pm and 1:30pm-5:00pm; closed Fri-Sun. Drive-up vaccines Mon-Wed 10:00am-12:30pm and 1:30pm-4:30pm, Thu 8:00am-12:30pm and 1:30pm-4:30pm (subject to change). Surgery days Mon, Tue and Wed.",
+   "open_24h_confirmed": false,
+   "payment": "Cash, in-state checks and debit or credit cards (4% fee added to card payments).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.beesleyanimalclinic.com/services",
+    "https://www.beesleyanimalclinic.com/faqs",
+    "https://www.beesleyanimalclinic.com/contact",
+    "https://www.beesleyanimalfoundation.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Oliver Pet Assistance Fund (Beesley Animal Foundation)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Murfreesboro",
+   "street": "2215 Keeneland Commercial Blvd",
+   "zip": "37127",
+   "phone": "(615) 217-1030",
+   "website": "https://www.beesleyanimalclinic.com/the-oliver-pet-assistance-fund",
+   "service_area": "Rutherford and Cannon Counties, TN",
+   "run_by": "nonprofit (Beesley Animal Foundation)",
+   "about": "The Oliver Pet Assistance Fund was created by the Beesley Animal Foundation to give grants toward urgent, non-emergency veterinary care for family-owned dogs and cats in Rutherford and Cannon Counties. It is meant for low-income, elderly and other underserved owners whose pet has a treatable condition with a good outlook, so the pet is not euthanized or surrendered. Dental, eye, ear, skin and heartworm problems take priority. Awards go to the treating veterinary clinic, never the owner, and most grants cover only part of the bill.",
+   "services": [
+    "grants toward urgent non-emergency veterinary treatment",
+    "payments made directly to the treating veterinarian"
+   ],
+   "eligibility": "Family-owned dog or cat in Rutherford or Cannon County; owner low-income, elderly or otherwise underserved (hardship may be considered above 300% of the federal poverty guideline). Needs a diagnosis, cost estimate and treatment plan with a good prognosis from a full-service vet, or a referral from Beesley Animal Clinic. Applicant must first apply for CareCredit or Scratchpay, and the pet must be spayed or neutered or scheduled to be. Chronic long-term conditions and care already performed are not covered; one award per household per 12 months, up to $2,000.",
+   "prices": [],
+   "booking": "Apply through the fund page on the Beesley site after getting a vet estimate and treatment plan.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant paid directly to the treating clinic; CareCredit or Scratchpay application required first.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.beesleyanimalclinic.com/the-oliver-pet-assistance-fund"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TN",
+   "name": "Rutherford County PAWS Free Spay/Neuter Program and $15 Rabies and Microchip Walk-Ins",
+   "kinds": [
+    "spay_neuter",
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Murfreesboro",
+   "street": "285 John R Rice Boulevard",
+   "zip": "37129",
+   "phone": "615-898-7740",
+   "website": "https://rutherfordcountytn.gov/spay-and-neuter",
+   "service_area": "Rutherford County, TN residents",
+   "run_by": "county animal services (PAWS)",
+   "about": "PAWS is the Rutherford County animal services department. Thanks to grants it offers free spay and neuter surgery for dogs and cats owned by county residents, including a free rabies shot if the pet is not current. Owners fill out an application in person, by email or fax, then get a surgery appointment at a vet office; waits are often two months or more. PAWS also gives walk-in rabies vaccines and microchips for $15 each on set weekday hours, first come, first served, without appointment.",
+   "services": [
+    "free spay and neuter for county residents by application",
+    "free rabies vaccine with surgery if not current",
+    "rabies vaccine with license walk-ins",
+    "microchip with lifetime registration walk-ins"
+   ],
+   "eligibility": "Free spay/neuter is for Rutherford County, TN residents. Applicants must be scheduled by the vet office; PAWS does not accept pets without an appointment. Rabies and microchip walk-ins are open to guests during service hours.",
+   "prices": [
+    {
+     "item": "spay or neuter for Rutherford County residents",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine including license",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter: apply in person (Mon-Fri 12-5pm recommended), by email or by fax 615-898-7994; call 615-898-7740 ext. 2115 with questions. Rabies and microchip: walk-in only.",
+   "hours": "Rabies and microchip walk-ins Tue-Thu 12:00-1:30pm and 2:00-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://rutherfordcountytn.gov/spay-and-neuter",
+    "https://rutherfordcountytn.gov/microchip-vaccinations"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Murfreesboro": {
+   "date": "2026-12-14",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Beesley Animal Clinic (Beesley Animal Foundation)",
+     "https://www.beesleyanimalclinic.com/",
+     "recorded"
+    ],
+    [
+     "Oliver Pet Assistance Fund",
+     "https://www.beesleyanimalclinic.com/the-oliver-pet-assistance-fund",
+     "recorded"
+    ],
+    [
+     "Rutherford County PAWS",
+     "https://rutherfordcountytn.gov/spay-and-neuter",
+     "recorded"
+    ],
+    [
+     "VEG ER for Pets Murfreesboro",
+     "https://www.veg.com/locations/tennessee/murfreesboro",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Murfreesboro area (page showed Brentwood hospital)",
+     "https://bluepearlvet.com/hospital/murfreesboro-tn",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
