@@ -2031,28 +2031,44 @@
    "state": "WA",
    "name": "Seattle Veterinary Outreach",
    "kinds": [
-    "mobile_clinic"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "vaccines"
    ],
    "city": "Seattle",
-   "website": "https://www.seattlevet.org/",
-   "service_area": "Seattle area; see the clinic calendar for current locations",
+   "website": "https://seattlevet.org/",
+   "service_area": "Seattle and the Puget Sound area; the clinic calendar lists current locations (it is also listed as a resource by the City of Lynnwood)",
    "run_by": "nonprofit (operates as a DBA of Unify Seattle)",
    "about": "Seattle Veterinary Outreach provides veterinary services through mobile outreach clinics for people in under-resourced communities, with a focus on unhoused neighbors and their pets. Its stated belief is that people should be able to keep the bond with their animals regardless of income. Clinics pair veterinary care with community outreach and human services, and the group publishes a clinic calendar and a resource list covering spay/neuter, veterinary care, food, lost pets and end of life. Its site also mentions a voucher program.",
    "services": [
-    "mobile veterinary outreach clinics",
-    "community and human services outreach",
-    "published clinic calendar",
-    "resource lists for spay/neuter, veterinary care, food and end of life"
+    "exams and wellness care",
+    "sick pet care and lab testing",
+    "DHPP/FVRCP, rabies and lepto/bordetella vaccines",
+    "microchips",
+    "flea treatment and deworming",
+    "euthanasia with public or private cremation",
+    "free pet supplies and food at clinics"
    ],
-   "eligibility": "Aimed at under-resourced communities and unhoused people with pets; check the clinic calendar and FAQ for specifics.",
-   "prices": [],
-   "booking": "See the Clinic Calendar page on the organization's site for dates and places.",
-   "hours": "",
+   "eligibility": "Veterinary services are for people who are unhoused or have low incomes, including those receiving state subsidies such as SNAP, EBT, WIC, SSDI or TANF, or living in subsidized housing. Limit of two pets per household per visit. No spay or neuter surgeries are done at clinics.",
+   "prices": [
+    {
+     "item": "suggested payment per pet (pay what you can)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointments; first come, first served. Staff arrive at 9am and pets are seen from about 10:00am to 2:00pm. Check the Clinic Calendar page for locations before going.",
+   "hours": "Clinics most Wednesdays, Fridays and the second Saturday of each month; vet visits about 10:00am-2:00pm",
    "open_24h_confirmed": false,
-   "payment": "",
-   "species": "pets",
+   "payment": "Cash, debit and credit cards accepted; pay-what-you-can model.",
+   "species": "dogs and cats",
    "src": [
-    "https://www.seattlevet.org/"
+    "https://www.seattlevet.org/",
+    "https://seattlevet.org/clinic-calendar/",
+    "https://seattlevet.org/faqs/",
+    "https://seattlevet.org/"
    ],
    "checked": "December 2026"
   },
@@ -4535,6 +4551,72 @@
     "https://www.tukwilawa.gov/?p=41325"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Beck's Place",
+   "kinds": [
+    "pet_food",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Monroe",
+   "phone": "(425) 419-8992",
+   "website": "https://www.becksplace.org",
+   "service_area": "Snohomish County, including a monthly stop at the Lynnwood Food Bank",
+   "run_by": "nonprofit human-services organization",
+   "about": "Beck's Place is a Snohomish County nonprofit that removes pet-related barriers for people who need housing, medical care or safety services. Its mobile outreach van visits set locations each month and hands out pet food and supplies, helps owners find low-cost spay/neuter and veterinary care, and offers microchips and flea treatment when stock allows. A separate foster boarding program keeps pets safe while families use other services. Supplies and the schedule depend on donations.",
+   "services": [
+    "pet food and supplies such as collars, leashes and carriers",
+    "pet navigator help finding low-cost spay/neuter and veterinary care",
+    "microchips and flea treatments on a limited basis",
+    "foster boarding for pets while owners access housing, medical or safety services"
+   ],
+   "eligibility": "Low-income families living in, or receiving services from a human service provider in, Snohomish County. Pets must be spayed or neutered to be eligible for services.",
+   "prices": [],
+   "booking": "Visit the mobile outreach van at a scheduled stop: second Wednesday monthly at Take The Next Step in Monroe (5:30pm-7:00pm); second Friday monthly at Sky Valley Community Resource Center in Sultan (9:30am-noon); third Friday monthly at the Lynnwood Food Bank (10:00am-1:00pm); last Monday monthly at Our Lady of Hope Chapel in Everett (5:00pm-7:00pm). Call for details.",
+   "hours": "Mobile outreach schedule as listed under booking",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.becksplace.org",
+    "https://www.becksplace.org/mobileoutreach",
+    "https://www.becksplace.org/faqs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "One Health Clinic Seattle",
+   "kinds": [
+    "free_vet",
+    "mobile_clinic"
+   ],
+   "city": "Seattle",
+   "website": "https://www.onehealthclinic.org/seattle-clinic",
+   "service_area": "Seattle; clinics are held at partner locations in Belltown and Mount Baker",
+   "run_by": "University of Washington Center for One Health Research with Washington State University veterinary students and faculty",
+   "about": "The One Health Clinic in Seattle offers free veterinary care for the pets of people experiencing homelessness or housing insecurity, alongside human health care at the same visit. Veterinary students and a faculty preceptor from Washington State University provide wellness exams, vaccinations and deworming, flea or tick treatment, and referrals for other needs. Clinics run on a biweekly and bimonthly schedule at partner sites, and free care is currently limited to three pets per family per year.",
+   "services": [
+    "free veterinary wellness exams",
+    "vaccinations",
+    "deworming and flea or tick treatment",
+    "referrals for further veterinary care",
+    "human primary care at the same clinic"
+   ],
+   "eligibility": "Pet owners aged 13-25 experiencing homelessness are welcome at the 2nd and 4th Wednesday clinic at New Horizons in Belltown; owners over 18 experiencing homelessness, living in supportive housing or at risk of housing insecurity are welcome at the 3rd Wednesday clinic at Hobson Place in Mount Baker. Free care for up to 3 pets per family per year.",
+   "prices": [],
+   "booking": "Drop in on clinic days; contact the clinic by email or check its Facebook page for the current schedule.",
+   "hours": "2nd and 4th Wednesdays from 2pm (Belltown); 3rd Wednesdays from 12pm (Mount Baker)",
+   "open_24h_confirmed": false,
+   "payment": "Free",
+   "species": "dogs, cats and other companion animals",
+   "src": [
+    "https://www.onehealthclinic.org/seattle-clinic",
+    "https://cohr.deohs.washington.edu/one-health-clinic"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6197,6 +6279,97 @@
      "Yelm Community Services",
      "https://www.yelmcommunityservices.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Lynnwood": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "PAWS Lynnwood Spay/Neuter Clinic",
+     "https://paws.org/services-resources/low-income-spay-neuter-services",
+     "closed"
+    ],
+    [
+     "Feral Cat Spay/Neuter Project",
+     "https://www.feralcatproject.org/",
+     "already have"
+    ],
+    [
+     "Homeward Pet Adoption Center",
+     "https://www.homewardpet.org/",
+     "already have"
+    ],
+    [
+     "Bella's Voice",
+     "https://bellasvoice.org/",
+     "already have"
+    ],
+    [
+     "Beck's Place",
+     "https://www.becksplace.org",
+     "recorded"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://seattlevet.org/",
+     "updated"
+    ],
+    [
+     "VEG Lynnwood",
+     "https://www.veg.com/locations/washington/lynnwood",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Specialty Center of Seattle",
+     "https://www.thrivepetcare.com/locations/washington/lynnwood/veterinary-specialty-center-seattle",
+     "page would not load"
+    ]
+   ]
+  },
+  "Kent": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Regional Animal Services of King County",
+     "https://kingcounty.gov/en/dept/executive-services/animals-pets-pests/regional-animal-services/pet-owner-assistance-progr",
+     "already have"
+    ],
+    [
+     "Seattle Humane",
+     "https://www.seattlehumane.org/services/veterinary-care-center/community-clinic/",
+     "already have"
+    ],
+    [
+     "Doney Coe Pet Clinic",
+     "https://doneycoe.org/",
+     "already have"
+    ],
+    [
+     "Washington Health Outreach",
+     "https://www.wahealthoutreach.org/",
+     "already have"
+    ],
+    [
+     "Seattle Veterinary Outreach",
+     "https://seattlevet.org/",
+     "updated"
+    ],
+    [
+     "One Health Clinic Seattle",
+     "https://www.onehealthclinic.org/seattle-clinic",
+     "recorded"
+    ],
+    [
+     "VEG ER for Pets Federal Way",
+     "https://www.veg.com/locations/washington/federal-way",
+     "already have"
     ]
    ]
   }
