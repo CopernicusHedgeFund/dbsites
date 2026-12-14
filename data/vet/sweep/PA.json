@@ -461,12 +461,13 @@
    "state": "PA",
    "name": "Humane Animal Rescue of Pittsburgh Veterinary Centers",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
     "dental",
-    "euthanasia"
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Pittsburgh",
    "street": "6926 Hamilton Avenue",
@@ -475,7 +476,7 @@
    "website": "https://humaneanimalrescue.org/veterinary-care/",
    "service_area": "Pittsburgh; open to all dogs and cats",
    "run_by": "nonprofit humane society",
-   "about": "Humane Animal Rescue of Pittsburgh runs two low-cost veterinary centers, East Side at 6926 Hamilton Avenue and North Side at 1101 Western Avenue, for dogs and cats whether or not they were adopted from the shelter. They provide wellness exams, vaccinations, dentistry, minor soft tissue surgery, illness and injury care, spay and neuter, microchips, a pharmacy and end-of-life care. Every pet seen must be spayed or neutered or scheduled to be. The centers are not emergency facilities. Proceeds fund care for shelter animals, and a H.O.P.E.S. program helps owners in urgent need.",
+   "about": "Humane Animal Rescue of Pittsburgh runs two low-cost veterinary centers, East Side at 6926 Hamilton Avenue and North Side at 1101 Western Avenue, for dogs and cats whether or not they were adopted from the shelter. They provide wellness exams, vaccinations, dentistry, minor soft tissue surgery, illness and injury care, spay and neuter, microchips, a pharmacy and end-of-life care. Every pet seen must be spayed or neutered or scheduled to be. The centers are not emergency facilities. Proceeds fund care for shelter animals, and a H.O.P.E.S. program helps owners in urgent need. The Humane Health Coalition, run with Allegheny Health Network, brings a mobile clinic (M.O.V.E.S.) to Pittsburgh neighborhoods for people facing financial hardship, with exams, vaccines, microchips, flea and tick prevention and some spay and neuter, alongside human health screenings.",
    "services": [
     "wellness and pre-surgical exams",
     "vaccinations",
@@ -484,17 +485,54 @@
     "microchipping",
     "minor uncomplicated surgeries",
     "onsite pharmacy",
-    "end-of-life services"
+    "end-of-life services",
+    "community cat trap-neuter-return surgeries",
+    "Humane Health Coalition mobile clinics (M.O.V.E.S.)"
    ],
-   "eligibility": "All pets must be spayed or neutered or scheduled to be. Dogs and cats only. No emergencies.",
-   "prices": [],
-   "booking": "Call 412-345-7300 ext. 211; clients use an online pet portal for records, refills and invoices.",
+   "eligibility": "All pets must be spayed or neutered or scheduled to be. Dogs and cats only. Not for emergencies. Community-cat pricing is for feral cats.",
+   "prices": [
+    {
+     "item": "canine spay (female)",
+     "price": "$284",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter (male)",
+     "price": "$264",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community (feral) cat spay or neuter with rabies and FVRCP vaccines, Advantage Multi and ear-tip",
+     "price": "$96",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay/neuter (listed under Cost Information)",
+     "price": "$147",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter with rabies and FVRCP vaccines and microchip, no exam (as stated on the same page)",
+     "price": "$133",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at the clinics",
+     "price": "$23",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 412-345-7300 ext. 211. Surgeries are by appointment only. Cats are dropped off in carriers in the morning and picked up that evening; cat surgeries are scheduled Tue-Fri at both centers and Sundays at the North location. Dogs must be vaccinated before surgery and the clinic needs a copy of vaccine and exam records by fax or at clinic@humaneanimalrescue.org.",
    "hours": "Business hours Tue-Fri 8am-5pm, Sat 8am-5pm, Sun 9am-5pm; appointments Tue-Fri 10am-5pm, Sat 8am-4pm, Sun by appointment; closed Monday.",
    "open_24h_confirmed": false,
    "payment": "H.O.P.E.S. (Helping Owners & Pets by Edgar Snyder) program supports owners in urgent need; details on the site.",
    "species": "dogs and cats",
    "src": [
-    "https://humaneanimalrescue.org/veterinary-care/"
+    "https://humaneanimalrescue.org/veterinary-care/",
+    "https://humaneanimalrescue.org/spay-and-neuter-services/",
+    "https://humaneanimalrescue.org/microchipping/",
+    "https://humaneanimalrescue.org/hhc",
+    "https://humaneanimalrescue.org/about/location-and-contact/"
    ],
    "checked": "December 2026"
   },
