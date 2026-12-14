@@ -336,6 +336,7 @@
    "state": "CO",
    "name": "Humane Society of Boulder Valley Veterinary Hospital",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
     "spay_neuter"
    ],
@@ -346,13 +347,13 @@
    "website": "https://www.boulderhumane.org/",
    "service_area": "Boulder and Broomfield counties for the SHARE discount program",
    "run_by": "nonprofit humane society",
-   "about": "The Humane Society of Boulder Valley runs a full-service veterinary hospital whose revenue supports care for shelter animals. It offers spay and neuter surgery with published prices, and its SHARE Safety Net program gives clients who qualify as low-income 45% off listed spay/neuter prices and other medical care. SHARE is limited to families living in Boulder or Broomfield counties, who bring proof of residence and income to the hospital. Payment in full is due at service, with CareCredit and Scratch Pay accepted.",
+   "about": "The Humane Society of Boulder Valley runs a full-service veterinary hospital whose revenue supports care for shelter animals. It is open to the public by appointment Monday through Saturday and is not an emergency hospital. It offers spay and neuter surgery with published prices, euthanasia and cremation with published fees, and its SHARE program gives clients who qualify as low-income discounts on medical care, including 45% off listed spay/neuter prices. SHARE is limited to families living in Boulder or Broomfield counties, who bring proof of residence and income to the hospital; it cannot be prequalified by phone. Payment in full is due at service, with CareCredit and Scratch Pay accepted.",
    "services": [
     "spay and neuter surgery for dogs, cats and small animals",
     "preventive exams and vaccinations",
-    "SHARE Safety Net discounts for income-limited families",
+    "SHARE discounts for income-limited families",
     "trap-neuter-return for feral cats",
-    "dentistry and euthanasia"
+    "euthanasia and cremation"
    ],
    "eligibility": "SHARE discount: low-income families living in Boulder or Broomfield counties; bring proof of residence and income to the hospital during business hours. Dogs and cats must be at least four months old and current on rabies and distemper for surgery.",
    "prices": [
@@ -375,16 +376,38 @@
      "item": "dog spay under 20 lbs",
      "price": "$275",
      "as_shown": "pricing effective October 2023, page read December 2026"
+    },
+    {
+     "item": "feral cat trap-neuter-release package",
+     "price": "$35",
+     "as_shown": "pricing effective October 2023, page read December 2026"
+    },
+    {
+     "item": "dog euthanasia",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat, rabbit or ferret euthanasia",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general cremation up to 60 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Complete the online spay/neuter registration form (reply within three business days) or call 303-442-4030, option 2.",
-   "hours": "",
+   "booking": "Complete the online spay/neuter registration form (reply within three business days) or call 303-442-4030, option 2. Euthanasia appointments: existing clients call ext. 680.",
+   "hours": "Monday through Saturday, by appointment only",
    "open_24h_confirmed": false,
    "payment": "Cash, checks, CareCredit, Scratch Pay and major credit cards; payment in full at time of service.",
    "species": "dogs, cats, rabbits and small animals",
    "src": [
     "https://www.boulderhumane.org/spay-neuter-information/",
-    "https://boulderhumane.org/veterinary-services/"
+    "https://boulderhumane.org/veterinary-services/",
+    "https://boulderhumane.org/?p=1121",
+    "https://boulderhumane.org/?p=1082"
    ],
    "checked": "December 2026"
   },
@@ -1933,6 +1956,41 @@
     "https://coloradopetpantry.org/events/category/pet-food-banks/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Society of Boulder Valley Safety Net Services",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Boulder",
+   "street": "2323 55th Street",
+   "zip": "80301",
+   "phone": "303-442-4030",
+   "website": "https://boulderhumane.org/",
+   "service_area": "Boulder County and Broomfield (City and County of Broomfield); services limited to people located in Boulder and Broomfield counties",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Boulder Valley runs a Safety Net program meant to keep pets with the people who love them. It combines a no-cost pet food and supply share at the shelter, temporary housing for pets of hospitalized people, domestic violence victims and people displaced by disasters, discounted behavior help, and grants or discounted care through its veterinary hospital's SHARE program for owners facing financial hardship. Owners fill out a questionnaire online, and a staff member reviews it and follows up. The services are open only to people located in Boulder and Broomfield counties, which makes this a main option for Broomfield residents.",
+   "services": [
+    "free pet food and supply share at the shelter",
+    "temporary pet housing for hospitalized people, domestic violence victims and people displaced from their homes",
+    "urgent and wellness veterinary care grants and SHARE discounts",
+    "discounted behavior consultations and group classes",
+    "discounted pet medical transportation through a partner"
+   ],
+   "eligibility": "Limited to people located within Boulder and Broomfield counties. Apply with the Safety Net questionnaire; staff review each request. SHARE discounts require proof of residence and income brought to the veterinary hospital.",
+   "prices": [],
+   "booking": "Fill out the Safety Net questionnaire on the website (Spanish version available) or contact the Safety Net team at 303-442-4030 ext. 691. Pet food share is walk-in at the shelter; delivery may be available on a limited basis on request.",
+   "hours": "Pet food share: 7 days a week, 11 a.m. to 6 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Veterinary hospital offers payment options and Safety Net grants funded by donors.",
+   "species": "dogs, cats and other companion animals",
+   "src": [
+    "https://boulderhumane.org/safety-net-services/",
+    "https://boulderhumane.org/?p=1121"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2100,6 +2158,107 @@
      "Larimer County food pantries list",
      "https://www.larimer.gov/sites/default/files/food_pantries_in_larimer_county.pdf",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Highlands Ranch": {
+   "date": "2026-12-14",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Colorado Healthy Pets Plus",
+     "https://humanecolorado.org/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Community Vaccine Clinics",
+     "https://humanecolorado.org/services/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ],
+    [
+     "Douglas County Sheriff's Office animal licensing and vaccination",
+     "https://dcsheriff.net/",
+     "no prices or services published"
+    ],
+    [
+     "Douglas County Canine Rescue",
+     "https://www.coloradogives.org/DouglasCountyCanineRescue",
+     "not low-cost"
+    ],
+    [
+     "CityVet Highlands Ranch",
+     "https://www.cityvet.com/cityvet/highlands-ranch/",
+     "not low-cost"
+    ],
+    [
+     "Sploot Veterinary Care Highlands Ranch",
+     "https://www.splootvets.com/locations/denver/highlands-ranch",
+     "not low-cost"
+    ],
+    [
+     "VCA Highlands Ranch Animal Specialty and Emergency Center",
+     "https://vcahospitals.com/highlands-ranch",
+     "page would not load"
+    ],
+    [
+     "Douglas County food banks list",
+     "https://douglas.co.us/human-services/resources/food-banks",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Broomfield": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Boulder Valley Veterinary Hospital",
+     "https://boulderhumane.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of Boulder Valley Safety Net Services",
+     "https://boulderhumane.org/safety-net-services/",
+     "recorded"
+    ],
+    [
+     "Broomfield Animal Services",
+     "https://broomfield.org/297/Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Broomfield",
+     "https://urgentvet.com/?p=4757",
+     "not low-cost"
+    ],
+    [
+     "Broomfield FISH food bank",
+     "https://www.broomfieldfish.org/",
+     "no prices or services published"
+    ],
+    [
+     "Bow Wow Buddies Foundation",
+     "https://www.bowwowbuddies.com/",
+     "page would not load"
+    ],
+    [
+     "Adams County Animal Shelter",
+     "https://animalshelter.adcogov.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Colorado Spay/Neuter Clinic",
+     "https://humanecolorado.org/services/spay-neuter-clinic/",
+     "already have"
     ]
    ]
   }
