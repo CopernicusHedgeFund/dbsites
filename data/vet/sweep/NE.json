@@ -131,6 +131,166 @@
     "https://nehumanesociety.org/services/low-cost-spay-and-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NE",
+   "name": "VEG Omaha",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Omaha",
+   "street": "13110 Birch Dr, Suite 180",
+   "zip": "68164",
+   "phone": "(402) 607-8149",
+   "website": "https://www.veg.com/",
+   "service_area": "Omaha metro including Elkhorn and northwest Omaha",
+   "run_by": "VEG (private emergency hospital group)",
+   "about": "VEG Omaha is an emergency room and urgent care clinic for pets in northwest Omaha, close to Elkhorn. Its own page describes it as a 24/7 emergency clinic for any kind of pet, including exotics, handling problems from accident wounds and vomiting to complex surgeries. Owners are invited to call and speak with a veterinarian before coming in. It is a private hospital, so fees are not published on the page.",
+   "services": [
+    "24/7 emergency room care",
+    "urgent care for illness and injury",
+    "surgery",
+    "care for exotic pets"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the clinic to speak with a veterinarian before or on the way in.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/omaha-ne"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska Humane Society Spay & Neuter Center",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Omaha",
+   "street": "8929 Fort Street",
+   "zip": "68134",
+   "phone": "402-444-7800",
+   "website": "https://nehumanesociety.org/",
+   "service_area": "Omaha metro; serves the public, cat colonies and rescue partners",
+   "run_by": "nonprofit humane society",
+   "about": "The Nebraska Humane Society runs a Spay & Neuter Center that has handled roughly 6,450 animals a year through essential procedures for the public, community cat colonies and rescue partners. The shelter is turning the center into a low-cost Pet Wellness Center, with an expansion expected to finish in mid-2027, adding preventive care, vaccinations, dental work and other basic care. The new center is not a full veterinary hospital and will have no overnight stay.",
+   "services": [
+    "spay and neuter surgery for the public",
+    "spay and neuter for community cat colonies and rescue partners",
+    "planned low-cost Pet Wellness Center with vaccinations, dental and minor medical care (expected mid-2027)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the shelter at 402-444-7800; the page lists no online booking details.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nehumanesociety.org/services/pet-wellness-center/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NE",
+   "name": "Nebraska Humane Society Community Cat Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Omaha",
+   "street": "8929 Fort Street",
+   "zip": "68134",
+   "phone": "402-444-7800",
+   "website": "https://nehumanesociety.org/",
+   "service_area": "Omaha metro",
+   "run_by": "nonprofit humane society",
+   "about": "The Nebraska Humane Society's Community Cat Program handles free-roaming cats that come into its facility. Suitable cats are vaccinated, spayed or neutered, ear tipped and returned to their outdoor homes. People who care for outdoor cats can apply for a caretaker permit and ask about support, including a food pantry offering free or low-cost cat food, winter shelter supplies and help getting community cats altered.",
+   "services": [
+    "vaccination of community cats",
+    "spay and neuter with ear tipping",
+    "free or low-cost cat food for caretakers",
+    "winter community cat shelter supplies"
+   ],
+   "eligibility": "Aimed at outdoor community cats and their caretakers; the page offers a caretaker permit application.",
+   "prices": [],
+   "booking": "Email CCP@nehumanesociety.org about altering community cats or the food pantry.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://nehumanesociety.org/services/community-cat-program/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Elkhorn": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Nebraska Humane Society",
+     "https://nehumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "VEG Omaha",
+     "https://www.veg.com/",
+     "recorded"
+    ],
+    [
+     "VCA MidWest Veterinary Referral & Emergency Center",
+     "https://vcahospitals.com/midwest",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Feline Friendz in Nebraska",
+     "https://www.felinefriendz.org/",
+     "no prices or services published"
+    ],
+    [
+     "Every Pet Matters",
+     "https://www.everypetmatters.org/",
+     "page would not load"
+    ],
+    [
+     "Good Sam Fund",
+     "https://www.goodsamfund.org/",
+     "page would not load"
+    ],
+    [
+     "Community Cats of Omaha",
+     "https://www.communitycatsofomaha.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Kearney": {
+   "date": "2026-12-14",
+   "examined": 1,
+   "searches": 17,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kearney Area Animal Shelter",
+     "https://www.kearneyanimalshelter.com/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
