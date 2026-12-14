@@ -9005,6 +9005,39 @@
     "https://vcahospitals.com/california-veterinary-specialists-murrieta/hospital"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Irvine Animal Care Center Low-Cost Vaccine and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Irvine",
+   "street": "6443 Oak Canyon",
+   "zip": "92620",
+   "phone": "949-724-7740",
+   "website": "https://cityofirvine.gov/node/89106",
+   "service_area": "Irvine and nearby Orange County",
+   "run_by": "city animal care center with HEART and Vet Care Vaccination Services",
+   "about": "The City of Irvine's Animal Care Center partners with HEART and Vet Care Vaccination Services to offer low-cost pet vaccines and microchipping in its parking lot on Oak Canyon. The city's page, posted in March 2025, lists a monthly morning clinic from 9 to 11 a.m. that is first come, first served, plus a monthly evening clinic from 5:30 to 8:30 p.m. run by HEART where a reservation is required. The page does not publish prices, so call or check the partner sites. Questions about the Vet Care clinics go to 1-800-988-8387.",
+   "services": [
+    "low-cost dog and cat vaccines",
+    "microchipping",
+    "monthly morning walk-up clinics",
+    "monthly evening HEART clinics by reservation"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Morning clinics are first come, first served; HEART evening clinics need a reservation at heart4pets.org; Vet Care questions 1-800-988-8387.",
+   "hours": "Monthly clinics 9-11 a.m. (first come) and 5:30-8:30 p.m. (reservation required); check the city page for current dates",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cityofirvine.gov/node/89106"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12318,6 +12351,82 @@
     [
      "Animal Friends of the Valleys Low-Cost Spay/Neuter and Vaccine Clinic",
      "https://www.afotv.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Newman": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 2,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SNIP Bus (Spay Neuter Imperative Project California)",
+     "https://snipbus.org/",
+     "already have"
+    ],
+    [
+     "Newman Animal Services",
+     "https://bestfriends.org/es/partners/newman-animal-services",
+     "page would not load"
+    ],
+    [
+     "Westside Animal Hospital Newman",
+     "https://local.demandforce.com/b/newmanvet",
+     "not low-cost"
+    ],
+    [
+     "Pets In Need",
+     "https://www.petsinneed.org/",
+     "already have"
+    ],
+    [
+     "Merced SPCA Low-Cost Clinics and Free Pet Euthanasia",
+     "https://www.mercedspca.org/",
+     "already have"
+    ],
+    [
+     "City of Turlock Animal Services Microchips",
+     "https://www.cityofturlock.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Newport Beach": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Irvine Animal Care Center",
+     "https://cityofirvine.gov/node/89106",
+     "recorded"
+    ],
+    [
+     "City of Newport Beach Animal Shelter",
+     "https://newportbeachca.gov/how-do-i-/find/animal-shelter",
+     "page would not load"
+    ],
+    [
+     "City of Costa Mesa Animal Services",
+     "https://www.costamesaca.gov/government/departments-and-divisions/police/animal-services-unit/animal-shelter-list",
+     "page would not load"
+    ],
+    [
+     "OC Animal Care resources for pet owners",
+     "https://animalcare.oc.gov/education-resources/resources-pet-owners-0",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Irvine 24/7 Emergency and Specialty",
+     "https://bluepearlvet.com/hospital/irvine-ca/",
+     "already have"
+    ],
+    [
+     "HEART (Healthcare & Emergency Animal Rescue Team)",
+     "https://heart4pets.org/",
      "already have"
     ]
    ]
