@@ -481,38 +481,74 @@
    "name": "Carol House Quick Fix Pet Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "St. Louis",
-   "street": "1218 S. Jefferson Ave.",
+   "street": "1218 S. Jefferson Ave",
    "zip": "63104",
    "phone": "314-771-7387",
    "website": "https://stlspayneuter.org/",
-   "service_area": "St. Louis metro; second clinic in Rolla",
-   "run_by": "nonprofit (501(c)(3))",
+   "service_area": "St. Louis area",
+   "run_by": "nonprofit clinic",
    "about": "Carol House Quick Fix Pet Clinic is a not-for-profit spay and neuter clinic in south St. Louis that says it has performed over 160,000 surgeries since opening in 2012. It offers subsidized spay and neuter by appointment, plus wellness services such as vaccines, heartworm and flea prevention, microchips, nail trims and heartworm, FIV and feline leukemia testing on a walk-in or reserved-place basis. Feral cats are accepted in traps with arrangements made by phone or email. The clinic does not see sick or injured pets and asks about income-based programs.",
    "services": [
-    "subsidized spay and neuter",
-    "feral cat spay/neuter",
+    "spay and neuter",
+    "wellness exams",
     "vaccinations",
-    "heartworm and flea prevention",
     "microchips",
-    "nail trims",
-    "heartworm and FIV/FeLV testing"
+    "heartworm and FIV/FeLV testing",
+    "flea prevention"
    ],
-   "eligibility": "The clinic says to ask about income-based programs. Cats must be in hard-sided carriers, one per carrier; ferals in size-appropriate traps. Sick or injured pets are not seen.",
-   "prices": [],
-   "booking": "Spay/neuter by appointment only: call 314-771-PETS (7387) or book online; wellness by place-holder reservation or walk-in on posted calendar days.",
-   "hours": "Mon 8:00am-5:00pm, Tue-Fri 7:30am-5:00pm, closed weekends",
+   "eligibility": "Income-based spay/neuter programs available; ask the clinic.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper (DHLPP) vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kennel cough vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment: call 314-771-7387 or book online. Wellness: reserve a place in line online up to the night before, or walk in during designated times.",
+   "hours": "Mon 8am-5pm; Tue-Fri 7:30am-5pm; closed Sat and Sun",
    "open_24h_confirmed": false,
-   "payment": "Cash, debit, Visa or MasterCard only; no checks.",
+   "payment": "Cash, debit, Visa and Mastercard only; no checks.",
    "species": "dogs and cats",
    "src": [
     "https://stlspayneuter.org/stl/",
     "https://stlspayneuter.org/spay-neuter-services/",
-    "https://www.stlspayneuter.org/"
+    "https://www.stlspayneuter.org/",
+    "https://stlspayneuter.org/wellness/"
    ],
    "checked": "December 2026"
   },
@@ -870,6 +906,336 @@
     "https://poundpals.org/spay-neuter-assistance/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Humane Society of Southwest Missouri Cooper Clinic and Spay/Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Springfield",
+   "street": "3161 W. Norton Road",
+   "zip": "65803",
+   "phone": "(417) 833-2526",
+   "website": "https://www.swh.org/cooper-clinic.html",
+   "service_area": "Springfield and southwest Missouri",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "The Humane Society of Southwest Missouri runs a low-cost wellness clinic inside its Springfield shelter, open since April 2022, plus a low-cost spay and neuter program and a monthly walk-in vaccine and microchip clinic. The Cooper Clinic handles routine care only and cannot treat emergencies. Wellness visits are by appointment and require an entry exam and a rabies vaccine. Surgeries need a non-refundable deposit. Profits go back to the shelter. Prices below are as published on its pages.",
+   "services": [
+    "low-cost wellness exams",
+    "vaccines",
+    "microchips",
+    "spay and neuter surgery",
+    "routine dentistry and soft tissue surgery (pricing quoted at visit)",
+    "monthly walk-in low-cost vaccination and microchip clinic",
+    "Friday walk-in microchip clinic"
+   ],
+   "eligibility": "Low-cost spay/neuter pricing is for people on government assistance (food stamps, welfare, WIC, disability, Social Security, etc.); all others pay regular pricing. Pets must be at least 8 weeks old and 2 lb. Cooper Clinic surgeries, euthanasia and medications require established-client status. Feral cats and unmedicated aggressive animals are not seen at the Cooper Clinic.",
+   "prices": [
+    {
+     "item": "Cooper Clinic entry exam, dog or cat (required)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year (required)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP, bordetella or leptospirosis vaccine (dog), each",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost female cat spay",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost male cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost female dog spay, 2-30 lb",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost male dog neuter, 2-30 lb",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost female dog spay, 80 lb and up",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "low-cost male dog neuter, 80 lb and up",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR cat surgery (includes ear tip and rabies vaccine)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "monthly clinic dog package (bordetella, DHPP, rabies)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "monthly clinic cat package (FVRCP, rabies)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cooper Clinic: call 417-833-2526 ext. 207 for an appointment (Mon-Fri 8:30am-3:30pm). Spay/neuter: submit the online request form; intake is Mon-Fri, closed 12-1:30pm; payment due when booking. Monthly vaccine clinic: walk-in only, first come first served, limited to 90 people and up to 3 pets each (listed dates Nov 21 and Dec 12). Friday microchip clinic: walk-in 1:30-4pm.",
+   "hours": "Mon-Fri 8am-5pm (office)",
+   "open_24h_confirmed": false,
+   "payment": "No checks, CareCredit or payment plans at the Cooper Clinic; payment due at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.swh.org/cooper-clinic.html",
+    "https://www.swh.org/spay-and-neuter--appointment-request-form.html",
+    "https://www.swh.org/low-cost-vaccination-and-microchip-clinic.html",
+    "https://www.swh.org/friday-walk-in-microchip-clinic.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "Rescue One Pet Food Assistance and Spay/Neuter Help",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Springfield",
+   "street": "1927 E. Bennett STE B",
+   "zip": "65804",
+   "website": "https://rescueonespringfield.com/pet-food-assistance/",
+   "service_area": "Springfield and southwest Missouri",
+   "run_by": "nonprofit foster-based dog rescue",
+   "about": "Rescue One is a state-licensed foster-based rescue in Springfield, Missouri, formed in 2013. Besides rescue work it runs outreach for pet owners who are struggling: temporary pet food assistance as supplies allow, and spay and neuter assistance by email request. Food is picked up on Thursdays and requires an in-person application. The rescue also points owners to a Springfield nonprofit spay and neuter clinic that has no income or residency limits. Prices are not published on these pages.",
+   "services": [
+    "temporary pet food assistance",
+    "spay and neuter assistance requests",
+    "community cat program",
+    "referral to a low-cost spay and neuter clinic"
+   ],
+   "eligibility": "Pet owners in need; in-person application required for food assistance. Food is given as available.",
+   "prices": [],
+   "booking": "Food: pick up Thursdays 9am-2pm at the address above after an in-person application. Spay/neuter help: email rescueoneinfo@gmail.com.",
+   "hours": "Pet food pickup Thursday 9am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://rescueonespringfield.com/pet-food-assistance/",
+    "https://rescueonespringfield.com/resources/outreach/",
+    "https://rescueonespringfield.com/about-rescue-one/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "APA Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "euthanasia"
+   ],
+   "city": "Brentwood",
+   "street": "1705 S Hanley Rd",
+   "zip": "63144",
+   "phone": "314.645.4611",
+   "website": "https://apamo.org/wellness/",
+   "service_area": "St. Louis area; open to the public",
+   "run_by": "nonprofit animal adoption center",
+   "about": "The Animal Protective Association of Missouri runs a wellness clinic in Brentwood that says it prioritizes affordable and accessible care. It is not a full-service hospital: it gives vaccines, sells flea, tick and heartworm prevention, treats minor ailments and has a limited pharmacy, but has no x-ray, bloodwork, surgery or health certificates. Visits are by appointment requested online, with a reply within one business day. Wellness packages are offered at set prices, and all services are also available a la carte.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "heartworm and flea and tick prevention",
+    "minor illness treatment",
+    "euthanasia",
+    "wellness packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog 1-year wellness package (exam, DHPP, lepto, heartworm test, parasite screen, rabies)",
+     "price": "$173",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat 1-year wellness package (exam, FVRCP, rabies, parasite screen)",
+     "price": "$134",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package A or B",
+     "price": "$74",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment online up to 4 weeks ahead, or call 314.645.4611.",
+   "hours": "Mon 10am-4:30pm; Tue 10am-4:30pm; Wed 9:30am-4:30pm; Thu-Fri 9:30am-5:30pm; Sat 9:30am-4pm; closed Sun; closed daily 1-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://apamo.org/wellness/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MO",
+   "name": "BARC St. Louis Spay/Neuter Assistance Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "St. Louis",
+   "service_area": "No residency restrictions; surgeries done through Carol House Quick Fix Pet Clinic",
+   "website": "https://barcstl.org/?page_id=4",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "BARC St. Louis provides year-round spay and neuter financial assistance for families who would otherwise struggle with the cost. There are no residency restrictions. Qualifying owners schedule their pet's surgery directly with Carol House Quick Fix Pet Clinic and mention the BARC program. Assistance covers only privately owned family pets and is limited to three pets per owner. Since November 1, 2024 the program requires a minimum copay from each owner.",
+   "services": [
+    "subsidized spay and neuter for family pets",
+    "income and benefits-based eligibility screening",
+    "booking through Carol House Quick Fix Pet Clinic"
+   ],
+   "eligibility": "Receiving government assistance (WIC, Social Security, SSDI, Medicaid, SNAP, Illinois Link Card, Section 8 or similar, in the owner's name) or meeting income guidelines: under $20,000 for an individual or under $32,000 for a family. Proof on surgery day. Rescues, breeders and people helping animals they are rehoming are not eligible. Limit 3 pets per owner.",
+   "prices": [
+    {
+     "item": "minimum copay per cat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "minimum copay per dog",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call Carol House Quick Fix Pet Clinic at 314-771-7387 (St. Louis) and reference BARC.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://barcstl.org/?page_id=4"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Springfield": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 11,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Society of Southwest Missouri Cooper Clinic and Spay/Neuter Program",
+     "https://www.swh.org/",
+     "recorded"
+    ],
+    [
+     "Rescue One",
+     "https://rescueonespringfield.com/",
+     "recorded"
+    ],
+    [
+     "SAAF Spay Neuter Clinic",
+     "https://spayneuterspringfield.org/",
+     "page would not load"
+    ],
+    [
+     "Havaheart Rescue",
+     "https://www.havaheartrescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Springfield Animal Control",
+     "https://www.springfieldmo.gov/1219/Animal-Control",
+     "page would not load"
+    ],
+    [
+     "Emergency Veterinary Clinic of Southwest Missouri",
+     "https://www.emergencyvetsw-mo.com/",
+     "page would not load"
+    ],
+    [
+     "Ozarks Food Harvest",
+     "https://www.ozarksfoodharvest.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Saint Louis": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Carol House Quick Fix Pet Clinic",
+     "https://stlspayneuter.org/",
+     "updated"
+    ],
+    [
+     "BARC St. Louis Spay/Neuter Assistance Program",
+     "https://barcstl.org/",
+     "recorded"
+    ],
+    [
+     "APA Wellness Clinic",
+     "https://apamo.org/wellness/",
+     "recorded"
+    ],
+    [
+     "Animal Medical Center of Mid-America (AMCMA) Low-Cost Spay and Neuter",
+     "https://amcma.org/",
+     "already have"
+    ],
+    [
+     "Bi-State Pet Food Pantry",
+     "https://bi-statepetfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Missouri Operation SNIP",
+     "https://hsmo.org/operation-snip/",
+     "already have"
+    ],
+    [
+     "Stray Rescue of St. Louis",
+     "https://www.strayrescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of St. Louis Animal Care Center",
+     "https://www.stlouis-mo.gov/government/departments/health/animal-care-control/shelter.cfm",
+     "not low-cost"
+    ]
+   ]
+  }
+ }
 }
