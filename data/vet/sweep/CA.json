@@ -11661,6 +11661,54 @@
     "https://placerspca.org/end-of-life-care/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "FieldHaven Citrus Heights Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Citrus Heights",
+   "street": "7569 Old Auburn Road",
+   "zip": "95610",
+   "phone": "(916) 434-6022",
+   "website": "https://fieldhaven.com/hathaway-spay-neuter-clinic/",
+   "service_area": "Citrus Heights clinic for cats; the page states no residency rule",
+   "run_by": "nonprofit feline rescue (FieldHaven Feline Center)",
+   "about": "FieldHaven Feline Center, a Lincoln-based cat nonprofit, opened this small spay and neuter clinic in Citrus Heights on September 21, 2026, after the city council approved it. It treats cats only. Surgeries run on Mondays, Wednesdays, Thursdays and Fridays, depending on staffing, and the site warns that capacity is limited and a waitlist exists. Each package bundles the surgery with parasite treatment, FVRCP and rabies vaccines and a microchip. Fees are prepaid, and owned-cat fees help cover community cat surgeries.",
+   "services": [
+    "cat spay and neuter",
+    "FVRCP and rabies vaccines (included in package)",
+    "microchip (included in package)",
+    "parasite treatment for fleas, worms and ear mites (included)",
+    "community cat ear-tip package"
+   ],
+   "eligibility": "Cats only. Owned cats and feral or community cats are priced differently. Owned cats must come in individual hard-sided plastic carriers; community cats must arrive in a trap or transfer cage. Rescue groups can ask about rescue rates and must show current 501c3 status.",
+   "prices": [
+    {
+     "item": "feral or community cat package: spay/neuter, ear tip, rabies, FVRCP, microchip",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat package (no ear tip): spay/neuter, rabies, FVRCP, microchip",
+     "price": "$195",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email the clinic to ask for an appointment or join the standby list for a same-morning call; appointments must be prepaid online. Cancel by email at least 12 hours ahead. Trap loans (deposit required) via (916) 434-6022.",
+   "hours": "Surgery days Mon, Wed, Thu, Fri; drop-off 8 AM to 8:30 AM, pickup 4 PM to 4:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "Appointments must be prepaid online.",
+   "species": "cats",
+   "src": [
+    "https://fieldhaven.com/hathaway-spay-neuter-clinic/",
+    "https://fieldhaven.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -16061,6 +16109,97 @@
     [
      "Butte County Animal Control",
      "https://www.buttecounty.net/625/Animal-Control",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hollister": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Hollister Animal Shelter (Hollister Police Animal Care and Services)",
+     "https://files.hollister.ca.gov/government/departments/police/animalservicesfaq.php",
+     "already have"
+    ],
+    [
+     "Animal Hospital of Hollister",
+     "https://www.animalhospitalofhollister.com/",
+     "page would not load"
+    ],
+    [
+     "Family Pet Care Center",
+     "https://www.familypetcarecenter.com/",
+     "page would not load"
+    ],
+    [
+     "San Benito Veterinary Center",
+     "https://www.sanbenitovet.com/",
+     "page would not load"
+    ],
+    [
+     "Pet Friends and Rescue",
+     "https://www.petfriendsrescue.org/",
+     "page would not load"
+    ],
+    [
+     "Community Food Bank of San Benito County",
+     "https://www.cfbsbc.org/",
+     "page would not load"
+    ],
+    [
+     "For Ferals' Sake",
+     "https://www.forferalssake.org/",
+     "no prices or services published"
+    ],
+    [
+     "BirchBark Foundation PetAid",
+     "https://www.birchbarkfoundation.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Lincoln": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 15,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Placer SPCA",
+     "https://placerspca.org/",
+     "already have"
+    ],
+    [
+     "FieldHaven Feline Center",
+     "https://fieldhaven.com/",
+     "already have"
+    ],
+    [
+     "FieldHaven Citrus Heights Spay/Neuter Clinic",
+     "https://fieldhaven.com/hathaway-spay-neuter-clinic/",
+     "recorded"
+    ],
+    [
+     "Sierra Animal Hospital",
+     "https://sierraanimal.com/emergency-care",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Lincoln",
+     "https://www.banfield.com/locations/veterinarians/ca/lincoln/lnc",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Roseville",
+     "https://www.veg.com/locations/california/roseville",
+     "no prices or services published"
+    ],
+    [
+     "Placer County Animal Services",
+     "https://www.placer.ca.gov/1909/Animal-Services",
      "page would not load"
     ]
    ]
