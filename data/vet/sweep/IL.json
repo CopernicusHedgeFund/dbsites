@@ -4464,6 +4464,59 @@
     "https://peoriahs.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "IL",
+   "name": "K9 Enrichment Initiative Vaccine and Wellness Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet",
+    "pet_food"
+   ],
+   "city": "Joliet",
+   "service_area": "Joliet and Will County area; recurring pop-up clinics in Joliet and Plainfield",
+   "website": "https://k9ei.dog/pop-up-clinic-vaccines-4-your-dog/",
+   "run_by": "nonprofit dog rescue with volunteer veterinary technicians",
+   "about": "K9 Enrichment Initiative is a dog rescue that holds recurring pop-up vaccine and wellness clinics for pet owners in the Joliet area. Volunteer certified veterinary technicians work under a veterinarian. Clinics use grant-supplied vaccines, charge no exam fee and register owners in advance, with capacity limited to a set number of pets. Core dog and cat vaccines, microchips and nail trims are offered, and limited pet food is on hand for owners in hardship. Dates and venues change from clinic to clinic.",
+   "services": [
+    "distemper/parvo vaccine for dogs",
+    "feline HCP vaccine",
+    "bordetella vaccine",
+    "rabies vaccine at some clinics",
+    "microchips",
+    "free nail trims on request",
+    "pet food assistance for owners in hardship",
+    "low-cost heartworm and flea and tick preventatives"
+   ],
+   "eligibility": "Healthy pets only; register in advance (clinics can fill up). Dogs must be leashed and cats in carriers. Dogs reactive to people should not attend. December 20, 2026 clinic: free vaccines and microchip for US military veterans with military ID.",
+   "prices": [
+    {
+     "item": "distemper/parvo vaccine (April 19, 2026 Joliet clinic)",
+     "price": "free",
+     "as_shown": "March 2026"
+    },
+    {
+     "item": "bordetella vaccine or microchip (April 19, 2026 Joliet clinic, suggested donation)",
+     "price": "$15",
+     "as_shown": "March 2026"
+    },
+    {
+     "item": "microchip (December 20, 2026 Plainfield clinic)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online through the link on the clinic page; pet food help by emailing info@k9ei.dog with dog size and breed.",
+   "hours": "Dec 20, 2026 clinic: 2pm-6pm at Narnia Pet Behavior and Training, 10143 Clow Creek, Plainfield",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://k9ei.dog/pop-up-clinic-vaccines-4-your-dog/",
+    "https://k9ei.dog/2026/03/19/k9-enrichment-initiative-march-pet-wellness-clinic-in-joliet-il/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5900,6 +5953,54 @@
      "Tazewell County Animal Control",
      "https://tazewell-il.gov/animalcontrol/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Joliet": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "SNIP Society",
+     "https://www.snipsociety.org/",
+     "updated"
+    ],
+    [
+     "Will County Animal Protection Services",
+     "https://willcounty.gov/AnimalServices",
+     "already have"
+    ],
+    [
+     "Will County APS HOPE Program (free spay/neuter voucher)",
+     "https://willcounty.gov/will-county-aps-launches-new-pet-assistance-program",
+     "closed"
+    ],
+    [
+     "K9 Enrichment Initiative Vaccine and Wellness Clinics",
+     "https://k9ei.dog/",
+     "recorded"
+    ],
+    [
+     "VCA Joliet Animal Hospital",
+     "https://vcahospitals.com/joliet/hospital",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Joliet",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Will County Humane Society",
+     "https://www.willcountyhumane.com/",
+     "no prices or services published"
+    ],
+    [
+     "VEG Naperville Emergency and Urgent Care",
+     "https://www.veg.com/lp/naperville",
+     "already have"
     ]
    ]
   }
