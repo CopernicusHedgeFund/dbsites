@@ -37,10 +37,10 @@
    "state": "MD",
    "name": "Maryland SPCA Spay/Neuter Clinic",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
+    "euthanasia",
     "microchip",
-    "euthanasia"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Baltimore",
    "street": "3300 Falls Road",
@@ -91,7 +91,7 @@
     }
    ],
    "booking": "Call 410-889-SPAY (7729) and leave a message or email spay@mdspca.org. A $25 per pet deposit holds the appointment. Euthanasia: call 410-235-8826 ext. 2502 or email info@mdspca.org.",
-   "hours": "",
+   "hours": "Mon-Fri 8am-4pm; closed Sat-Sun",
    "open_24h_confirmed": false,
    "payment": "$25 deposit per pet; remaining balance due at the appointment",
    "species": "dogs and cats",
