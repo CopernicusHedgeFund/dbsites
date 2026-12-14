@@ -242,23 +242,24 @@
    "state": "HI",
    "name": "Maui Humane Society Community Spay/Neuter",
    "kinds": [
+    "microchip",
     "spay_neuter"
    ],
    "city": "Puunene",
    "street": "1350 Mehameha Loop",
    "zip": "96784",
-   "phone": "808-877-3680",
+   "phone": "(808) 877-3680",
    "website": "https://www.mauihumanesociety.org/",
    "service_area": "Island of Maui (shelter sits between Kahului and Kihei)",
    "run_by": "nonprofit humane society",
    "about": "Maui Humane Society offers community spay and neuter surgery for owned cats and dogs at its Puunene shelter, between Kahului and Kihei, performed by veterinarians trained in high-volume surgery. Prices were updated on April 1, 2026, and owned dog appointments were listed as full when the page was read, so owners are told to check back. The society also runs community cat trap, neuter and return help and notes that Hawaii requires all cats and dogs to be microchipped.",
    "services": [
     "owned cat and dog spay/neuter",
-    "community cat trap-neuter-return support",
-    "microchipping",
-    "dog licensing"
+    "free spay/neuter and microchip for healthy community cats",
+    "free trap loans with refundable deposit",
+    "pet cremation (individual, communal, expedited private)"
    ],
-   "eligibility": "Healthy dogs and cats can generally be fixed from 8 weeks old and over 2 lbs. Extra charges apply for cryptorchid, high-risk, brachycephalic and previous pregnancy or C-section surgeries.",
+   "eligibility": "Owned pets: healthy dogs and cats can generally be fixed from 8 weeks old and over 2 lbs. Community cat program: healthy un-owned feral and community cats only; 5 or more cats require an email to arrange. The page says no new owned-dog appointments were available when read, and recommends private vets when possible.",
    "prices": [
     {
      "item": "owned cat spay/neuter (effective April 1, 2026)",
@@ -281,19 +282,36 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "extra charge for high-risk, brachycephalic or previous pregnancy/C-section surgery",
+     "item": "extra charge for high-risk, brachycephalic or previous pregnancy/C-section surgery (each)",
      "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation 0-20 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation 0-20 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "colony cat communal cremation, per cat",
+     "price": "$25",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call 808-877-3680 (ext. 3 was used for spay/neuter appointments on past event pages) or see the community spay/neuter page; owned dog appointments were full when checked.",
-   "hours": "Shelter: Mon, Tue, Thu, Fri, Sat 11am-5pm; closed Wed and Sun",
+   "booking": "Schedule online through the spay/neuter page; slots open on the 15th of each month. Community cat caretakers with 5 or more cats email the shelter. Cremation: call 808-877-3680, no appointment needed.",
+   "hours": "Mon-Tue 11am-5pm; Wed closed; Thu-Sat 11am-5pm; Sun closed",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.mauihumanesociety.org/services/veterinary-services/community-spay-neuter/",
-    "https://www.mauihumanesociety.org/about-us/faqs/"
+    "https://www.mauihumanesociety.org/about-us/faqs/",
+    "https://www.mauihumanesociety.org/services/end-of-life-services/",
+    "https://www.mauihumanesociety.org/"
    ],
    "checked": "December 2026"
   },
@@ -358,6 +376,86 @@
    "src": [
     "https://goodkarmaspay.com/",
     "https://goodkarmaspay.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Maui Humane Society Mobile Veterinary Clinic and Chip and Chill Events",
+   "kinds": [
+    "mobile_clinic",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Puunene",
+   "street": "1350 Mehameha Loop",
+   "zip": "96784",
+   "phone": "(808) 877-3680",
+   "website": "https://www.mauihumanesociety.org/events/",
+   "service_area": "Maui; past event stops included the Puunene shelter lot, Lahaina and Hana",
+   "run_by": "nonprofit humane society",
+   "about": "Maui Humane Society runs a mobile veterinary clinic that visits sites around Maui and holds Chip and Chill pop-up events at its Puunene shelter lot. Event pages describe wellness exams, vaccines, microchips and flea and tick prevention at low cost on a sliding scale, with core cat and dog vaccines sponsored by Petco Love. The next listed event was Wednesday, December 16, 2026, 10:00 am to 1:30 pm, in the shelter parking lot.",
+   "services": [
+    "wellness exams",
+    "core vaccines for dogs and cats (sponsored by Petco Love)",
+    "microchipping",
+    "flea and tick prevention",
+    "Maui County dog licenses at events",
+    "fireworks sedatives (December 2026 event)"
+   ],
+   "eligibility": "Event pages say every animal receiving care must be microchipped. Bring a valid driver's license; dogs leashed with a well-fitted collar; cats in carriers.",
+   "prices": [
+    {
+     "item": "wellness exam (August 2026 mobile clinic events)",
+     "price": "$45",
+     "as_shown": "August 2026 event pages"
+    },
+    {
+     "item": "microchip (August 2026 mobile clinic events)",
+     "price": "$25",
+     "as_shown": "August 2026 event pages"
+    },
+    {
+     "item": "flea and tick prevention (August 2026 events)",
+     "price": "$20",
+     "as_shown": "August 2026 event pages"
+    },
+    {
+     "item": "microchip (December 16, 2026 Chip and Chill)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lepto or bordetella vaccine for dogs (December 16, 2026 event)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fireworks sedative per pet (December 16, 2026 event)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Maui County dog license, spayed or neutered (December 16, 2026 event)",
+     "price": "$11",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Maui County dog license, intact (December 16, 2026 event)",
+     "price": "$76",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reservations recommended via online links on each event page; walk-ins welcome at the December event. Events listed on the society's events page.",
+   "hours": "Dec 16, 2026 event: 10:00 am-1:30 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash or Venmo at the December 2026 event.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mauihumanesociety.org/event/chip-chill-7/",
+    "https://www.mauihumanesociety.org/event/mobile-veterinary-clinic-microchip-wellness-services-99/",
+    "https://www.mauihumanesociety.org/event/mobile-veterinary-clinic-4everpets-in-hana-11/"
    ],
    "checked": "December 2026"
   }
