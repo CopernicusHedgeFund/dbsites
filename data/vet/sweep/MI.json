@@ -2186,6 +2186,80 @@
     "https://acpaw.org/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Oakland County Animal Shelter and Pet Adoption Center Vaccine and Pet Wellness Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pontiac",
+   "street": "1200 N. Telegraph Road",
+   "zip": "48341",
+   "phone": "248-858-1070",
+   "website": "https://www.oakgov.com/community/pet-adoption",
+   "service_area": "Oakland County, including Clarkston, Independence Township, Waterford, Orion and Pontiac; county park clinic sites rotate",
+   "run_by": "county government animal shelter",
+   "about": "The Oakland County Animal Shelter in Pontiac offers a free rabies vaccine to dog owners who buy a dog license, at a Friday morning clinic its site lists as running every Friday 9am to noon starting April 10, 2026. The county has also held walk-in Pet Wellness Clinics in county parks, including Independence Oaks County Park near Clarkston, offering vaccinations, heartworm tests, flea prevention, dewormer, microchipping and dog licenses with no appointment needed. The shelter also runs a pet assistance map of pet food and low-cost clinic sites and takes appointments for end-of-life help.",
+   "services": [
+    "free rabies vaccine with purchase of a dog license (Friday clinic)",
+    "walk-in pet wellness clinics in county parks",
+    "vaccinations",
+    "heartworm tests",
+    "flea prevention and dewormer",
+    "microchipping",
+    "dog licenses",
+    "pet assistance resource map for pet food and low-cost clinics"
+   ],
+   "eligibility": "Free rabies vaccine is tied to buying an Oakland County dog license; the shelter says residents of some listed cities, townships and villages license through their local treasurer instead. Wellness clinics: no appointment needed; dogs on a short leash with a snug collar, cats in carriers.",
+   "prices": [],
+   "booking": "Friday rabies clinic: see the shelter's pet adoption page for the current schedule. Pet wellness clinics are walk-in; the county posts dates on its calendar (the 2026 clinic at Independence Oaks County Park was May 16, 10am-2pm). Vaccine questions: 586-879-1745.",
+   "hours": "Shelter: Tuesday and Thursday 10am-7pm; Wednesday and Friday 10am-5pm; Saturday 10am-4pm; closed Sunday and Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.oakgov.com/community/pet-adoption",
+    "https://www.oakgov.com/Home/Components/Calendar/Event/10125/16",
+    "https://oakgovprod.enqbator.com/events/2025/05/03/default-calendar/pet-wellness-clinic-7245",
+    "https://www.oakgov.com/community/pet-adoption/dog-license"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MI",
+   "name": "Genesee County Animal Care Free Pet Vaccine Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Flint",
+   "street": "4351 Pasadena Ave.",
+   "phone": "",
+   "website": "https://1836-place.com/category/animal-care/",
+   "service_area": "Genesee County residents (includes Davison and Flint)",
+   "run_by": "county government animal care department",
+   "about": "Genesee County Animal Care, the county animal shelter and control agency, holds free pet vaccine clinics for county residents, usually funded by animal welfare grants. In fall 2026 it announced two free clinics, the first on Saturday September 19 from 9am to noon at its Flint site. Vaccines offered were rabies, DHPP, DHLPP, Bordetella and FVRCP for dogs and cats. A free clinic in October 2025 gave more than 900 vaccinations to over 400 cats and dogs in three hours.",
+   "services": [
+    "free rabies vaccine",
+    "free DHPP and DHLPP vaccines for dogs",
+    "free Bordetella vaccine",
+    "free FVRCP vaccine for cats"
+   ],
+   "eligibility": "Genesee County residents. Bring proof of previous vaccinations and spay/neuter records if available; dogs on secure leashes and cats in carriers. Licensing fees at the clinic are cash only.",
+   "prices": [],
+   "booking": "Walk-in event; watch the county's Animal Care news posts for the next clinic date (a second fall 2026 clinic was announced; its date was not read).",
+   "hours": "September 19, 2026 clinic: 9am-noon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://1836-place.com/2026/08/20/september-19-free-pet-vaccine-clinic-for-genesee-county-residents/",
+    "https://1836-place.com/2025/10/15/more-than-400-pets-served-at-free-vaccine-clinic-at-gcac/",
+    "https://1836-place.com/category/animal-care/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3132,6 +3206,82 @@
     [
      "VEG East Grand Rapids",
      "https://www.veg.com/locations/michigan/east-grand-rapids",
+     "already have"
+    ]
+   ]
+  },
+  "Clarkston": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Oakland County Animal Shelter and Pet Adoption Center Vaccine and Pet Wellness C",
+     "https://www.oakgov.com/community/pet-adoption",
+     "recorded"
+    ],
+    [
+     "All About Animals Rescue",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-oakland/",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
+     "already have"
+    ],
+    [
+     "North Oakland Animal Help",
+     "https://lakeorionreview.com/",
+     "page would not load"
+    ],
+    [
+     "Advanced PetCare of Oakland",
+     "https://www.petsbest.com/veterinarians/MI/Clarkston/advanced-petcare-of-oakland-13182",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Huron Valley Veterinary Clinic",
+     "https://www.hshv.org/clinic/",
+     "already have"
+    ]
+   ]
+  },
+  "Davison": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Genesee County Animal Care Free Pet Vaccine Clinics",
+     "https://1836-place.com/category/animal-care/",
+     "recorded"
+    ],
+    [
+     "All About Animals Rescue - Flint Spay/Neuter Clinic",
+     "https://allaboutanimalsrescue.org/spay-michigan/spay-neuter-map/spay-genesee/",
+     "already have"
+    ],
+    [
+     "Genesee County Animal Care website",
+     "https://www.geneseecountymi.gov/departments/animal_control/",
+     "page would not load"
+    ],
+    [
+     "VCA Swartz Creek Animal Hospital",
+     "https://vcahospitals.com/swartz-creek/hospital",
+     "not low-cost"
+    ],
+    [
+     "Michigan Community Street Clinic (MSU College of Veterinary Medicine student cli",
+     "https://cvm.msu.edu/hospital/services/community-medicine",
+     "already have"
+    ],
+    [
+     "Michigan Humane Veterinary Clinics and One Health Vaccination Clinics",
+     "https://www.michiganhumane.org/services",
      "already have"
     ]
    ]
