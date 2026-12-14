@@ -1021,6 +1021,117 @@
     "https://stores.petco.com/ct/waterbury/vaccinations-waterbury-ct-3757.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "Vetco Vaccination Clinic at Petco Windsor",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Windsor",
+   "street": "1065 Kennedy Rd",
+   "zip": "06095",
+   "phone": "(860) 687-1134",
+   "website": "https://stores.petco.com/ct/windsor/vaccinations-windsor-ct-1869.html",
+   "service_area": "Windsor and nearby towns; open to anyone",
+   "run_by": "Vetco clinic inside a Petco store",
+   "about": "A vaccination clinic inside the Petco store on Kennedy Road in Windsor that advertises low-cost pet vaccines. It lists single vaccines, puppy visit packages, adult dog packages, tests and microchips. The page says clinic availability varies, so booking an appointment is the way to be sure a team is on site, and that these clinics give only routine vaccines and preventive tests, not emergency care.",
+   "services": [
+    "rabies vaccine",
+    "distemper and parvo vaccines",
+    "leptospirosis, bordetella, Lyme and canine influenza vaccines",
+    "heartworm and tick-borne disease test",
+    "microchip",
+    "dewormers",
+    "puppy vaccine packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$43",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 (dog)",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis (dog)",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$54",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1 package",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$289",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the store page; appointment recommended because clinic availability varies. Rabies license fees and local tax are extra.",
+   "hours": "Store hours: Sun 9:00 AM-7:00 PM, Mon-Sat 9:00 AM-8:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/ct/windsor/vaccinations-windsor-ct-1869.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CT",
+   "name": "VCA Veterinary Specialists of CT",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "West Hartford",
+   "street": "993 North Main Street",
+   "zip": "06117",
+   "phone": "860-236-3273",
+   "website": "https://vcahospitals.com/veterinary-specialists-ct/specialty/hospital",
+   "service_area": "West Hartford and the Hartford area",
+   "run_by": "VCA Animal Hospitals",
+   "about": "A West Hartford animal hospital that combines general practice, emergency care and board-certified specialty services under one roof. Its hospital page lists it as open 24 hours, Monday through Sunday, and describes a team available day or night. Services include emergency surgery, neurology, surgery, dentistry, in-house laboratory and imaging, and euthanasia. Primary care visits are by appointment on weekdays, evenings and Saturdays; emergencies are seen without one. It is a full-price hospital, not a reduced-fee clinic.",
+   "services": [
+    "24-hour emergency care",
+    "emergency surgery",
+    "neurology and surgery specialty care",
+    "in-house laboratory and imaging",
+    "dentistry"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies are seen without an appointment; call 860-236-3273. Other visits are by appointment.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://vcahospitals.com/veterinary-specialists-ct/specialty/hospital",
+    "https://vcahospitals.com/veterinary-specialists-ct/primary/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1626,6 +1737,92 @@
      "City of Waterbury rabies vaccine clinic notice",
      "https://waterburyct.org/filestorage/103431/106404/106443/10.23.24_Waterbury_Rabies_Vaccine_Clinic.pdf",
      "page would not load"
+    ]
+   ]
+  },
+  "West Hartford": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA Veterinary Specialists of CT",
+     "https://vcahospitals.com/veterinary-specialists-ct/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "Town of West Hartford",
+     "https://www.westhartfordct.gov/",
+     "page would not load"
+    ],
+    [
+     "No Animal Left Unfed",
+     "https://www.noanimalleftunfed.org/",
+     "page would not load"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/pet-food-pantry-program/",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Veterinary Clinics",
+     "https://cthumane.org/financial-aid-resources/",
+     "already have"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "already have"
+    ],
+    [
+     "Connecticut Department of Agriculture Animal Population Control Program (APCP)",
+     "https://portal.ct.gov/doag",
+     "already have"
+    ]
+   ]
+  },
+  "Windsor": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Windsor",
+     "https://stores.petco.com/ct/windsor/vaccinations-windsor-ct-1869.html",
+     "recorded"
+    ],
+    [
+     "Friends of Windsor Animal Care and Control",
+     "https://friendsofthewindsordogpound.blogspot.com",
+     "no prices or services published"
+    ],
+    [
+     "Town of Windsor",
+     "https://www.windsorct.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Aid A Pet",
+     "https://www.aidapet.org/",
+     "page would not load"
+    ],
+    [
+     "POA SPAY! (Protectors of Animals)",
+     "https://www.alleycat.org/listing/poa-spay/",
+     "already have"
+    ],
+    [
+     "Veterinary Care Everywhere",
+     "https://www.vetcareeverywhere.org/",
+     "already have"
+    ],
+    [
+     "Connecticut Humane Society Pet Food Pantry Program",
+     "https://cthumane.org/pet-food-pantry-program/",
+     "already have"
     ]
    ]
   }
