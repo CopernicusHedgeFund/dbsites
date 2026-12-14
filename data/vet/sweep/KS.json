@@ -1329,6 +1329,51 @@
     "https://spayneuterkansas.com/contact-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KS",
+   "name": "Kansas Humane Society Feral Cat Spay/Neuter and Trap Rental",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Wichita",
+   "street": "3313 N Hillside",
+   "zip": "67219",
+   "phone": "(316) 524-9196",
+   "website": "https://kshumane.org/services/feral-tnr/",
+   "service_area": "Wichita area, including Derby and El Dorado residents who can travel to Wichita; the site does not state a county limit",
+   "run_by": "nonprofit humane society",
+   "about": "The Kansas Humane Society in Wichita offers reduced-price spay and neuter surgery for feral and community cats as part of trap-neuter-return work, supported by a foundation grant. People bring in a cat that is already trapped, in its own secure live trap, at a morning check-in. The flat fee covers surgery, pain medication, rabies and FVRCP vaccines and an ear tip. The shelter also rents humane traps by the day for a refundable deposit. Appointments are limited and must be booked online with a card.",
+   "services": [
+    "feral cat spay and neuter",
+    "rabies vaccine for feral cats",
+    "FVRCP vaccine for feral cats",
+    "ear tipping",
+    "humane trap rental"
+   ],
+   "eligibility": "Feral and community cats only; TNR appointments for owned cats are temporarily unavailable because of limited appointments. Each cat must arrive already trapped in its own secure live trap.",
+   "prices": [
+    {
+     "item": "feral cat spay or neuter (includes pain medication, rabies, FVRCP, ear tip)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap rental",
+     "price": "$2 per day plus $90 refundable deposit",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online; only 3 TNR appointments per day on Tuesdays, Thursdays, Saturdays and Sundays; appointments are non-refundable; check-in 7:30 AM. Trap rental by calling (316) 524-9196 or at the Admissions department.",
+   "hours": "Shelter Mon-Sat 11:00AM-6:00PM, Sun 1:00PM-5:00PM",
+   "open_24h_confirmed": false,
+   "payment": "Credit or debit cards only; no cash or checks for TNR appointments.",
+   "species": "cats",
+   "src": [
+    "https://kshumane.org/services/feral-tnr/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1854,6 +1899,97 @@
     [
      "Cowley County Public Health",
      "https://www.cowleycountyks.gov/departments/PublicHealth",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Derby": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kansas Humane Society Community Pet Health Clinic and Spay/Neuter",
+     "https://kshumane.org/services/community-clinic/",
+     "already have"
+    ],
+    [
+     "Kansas Humane Society End of Life Care",
+     "https://kshumane.org/end-of-life/",
+     "already have"
+    ],
+    [
+     "Kansas Humane Society Feral Cat Spay/Neuter and Trap Rental",
+     "https://kshumane.org/services/feral-tnr/",
+     "recorded"
+    ],
+    [
+     "Sedgwick County Animal Control",
+     "https://www.sedgwickcounty.org/animal-control/licensing-and-vaccinations/",
+     "no prices or services published"
+    ],
+    [
+     "Great Plains SPCA Pet Food Pantry",
+     "https://www.greatplainsspca.org/programs/pet-food-pantry",
+     "closed"
+    ],
+    [
+     "Sedgwick County Oaklawn Pet-acular",
+     "https://www.sedgwickcounty.org/health/pet-acular",
+     "closed"
+    ],
+    [
+     "City of Maize Animal Control",
+     "https://www.maizeks.gov/departments/police/animal_control.php",
+     "no prices or services published"
+    ],
+    [
+     "Spay & Neuter Kansas Inc",
+     "https://www.spayneuterkansas.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "El Dorado": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kansas Humane Society Community Pet Health Clinic and Spay/Neuter",
+     "https://kshumane.org/services/community-clinic/",
+     "already have"
+    ],
+    [
+     "Kansas Humane Society End of Life Care",
+     "https://kshumane.org/end-of-life/",
+     "already have"
+    ],
+    [
+     "Kansas Humane Society Feral Cat Spay/Neuter and Trap Rental",
+     "https://kshumane.org/services/feral-tnr/",
+     "recorded"
+    ],
+    [
+     "Kansas Department of Agriculture Spay/Neuter Cost Share Program",
+     "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/spay-neuter-cost-share-program",
+     "page would not load"
+    ],
+    [
+     "Spay & Neuter Kansas Inc",
+     "https://www.spayneuterkansas.org/",
+     "page would not load"
+    ],
+    [
+     "Great Plains SPCA Pet Food Pantry",
+     "https://www.greatplainsspca.org/programs/pet-food-pantry",
+     "closed"
+    ],
+    [
+     "Sedgwick County Animal Control",
+     "https://www.sedgwickcounty.org/animal-control/licensing-and-vaccinations/",
      "no prices or services published"
     ]
    ]
