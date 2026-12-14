@@ -994,6 +994,141 @@
     "https://medvet.com/?p=39246"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Snake River Animal Shelter Community Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Idaho Falls",
+   "street": "3000 Lindsay Blvd",
+   "zip": "83402",
+   "phone": "208-523-4219",
+   "website": "https://www.snakeriveranimalshelter.org/home/community-veterinary-services/",
+   "service_area": "Idaho Falls and eastern Idaho; the page does not state a residency requirement",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "Snake River Animal Shelter is a no-kill nonprofit in Idaho Falls whose shelter veterinarian also serves owned pets through a community program. The program performs spay and neuter surgery for dogs and cats, gives core vaccines at set prices, places a free microchip on every pet altered, and offers walk-in free microchips. It also provides humane euthanasia for owners who cannot afford a traditional vet. Spay/neuter and vaccines are by appointment, booked and paid for through the shelter's online portal.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies, DHPP, Bordetella and FVRCP vaccines",
+    "free microchip with spay/neuter and walk-in free microchips",
+    "humane euthanasia for owners who cannot afford a traditional vet"
+   ],
+   "eligibility": "Spay/neuter pets must be healthy, at least 2 months old and at least 2 lbs; the pet must get a free microchip if it has none; no spay/neuter of French or English Bulldogs; pets 8 years or older need a call for approval; dogs over 75 lbs, cryptorchid or in heat cost extra. Euthanasia requests are approved only by the veterinarian and are done without the owner present.",
+   "prices": [
+    {
+     "item": "rabies vaccine, 1 year (dogs and cats 3 months or older)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter and vaccine appointments are booked on the shelter's online portal; spay/neuter is paid in advance with no refunds; free microchip is walk-in; call about litter discounts.",
+   "hours": "Tue-Fri 10:30am-5:30pm, Sat 10:30am-5pm, Sun 12-3pm (adoptions only), Mon closed; no vaccines on Sundays or Mondays",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter paid in advance when booking.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snakeriveranimalshelter.org/home/community-veterinary-services/",
+    "https://www.snakeriveranimalshelter.org/home/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho Falls Animal Shelter",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Idaho Falls",
+   "street": "2450 Hemmert Avenue",
+   "zip": "",
+   "phone": "(208) 612-8670",
+   "website": "https://www.idahofallsidaho.gov/1011/Animal-Services",
+   "service_area": "City of Idaho Falls; euthanasia, cremation and microchips are also offered to non-city residents",
+   "run_by": "City of Idaho Falls Police Department Animal Services",
+   "about": "The Idaho Falls Animal Shelter is run by the city's police department animal services unit. Besides sheltering strays and adoptions, it sells city pet licenses, microchips pets for walk-ins and offers owner-present euthanasia by appointment for cats and dogs, with a lower fee for city residents than for non-residents. Cremation is available with or without the ashes returned, priced by pet weight. Animals adopted from the shelter go home already spayed or neutered, microchipped and vaccinated.",
+   "services": [
+    "walk-in microchip with lifetime registration",
+    "owner-present euthanasia for cats and dogs by appointment",
+    "cremation with or without ashes returned",
+    "city pet licenses"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, city residents",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, non-city residents",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, no ashes returned, city residents",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation with ashes returned, up to 25 lbs, city residents",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license, spayed or neutered animal",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "license, unaltered animal",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Microchips are walk-in; euthanasia requires an appointment made in advance.",
+   "hours": "Mon-Wed 10am-5pm, Thu closed, Fri-Sat 10am-5pm, Sun closed; kennels closed 12:30-1:30pm daily",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.idahofallsidaho.gov/1011/Animal-Services",
+    "https://www.idahofallsidaho.gov/297/Animal-Shelter-Services-Fees",
+    "https://www.idahofallsidaho.gov/2047/General-Information---Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
