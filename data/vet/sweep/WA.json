@@ -4807,6 +4807,146 @@
     "https://yakimahumane.org/locations/clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Blue Mountain Humane Society Winston's Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Walla Walla",
+   "street": "7 East George Street",
+   "zip": "99362",
+   "phone": "(509) 525-2452",
+   "website": "https://www.bluemountainhumane.org/",
+   "service_area": "Walla Walla Valley: Walla Walla and Columbia counties and northern Umatilla County including Milton-Freewater, Weston and Athena",
+   "run_by": "nonprofit humane society",
+   "about": "Winston's Fund is an emergency veterinary care fund run by Blue Mountain Humane Society, created in 1994 and paid for by a local donor. It helps with lifesaving treatment for ill or injured animals, both owned and unowned, when a good recovery is likely. Money goes straight to the treating veterinarian rather than to the owner, and it never covers the whole bill. Applicants must first apply for CareCredit and show proof of denial, and must be willing to pay part of the cost.",
+   "services": [
+    "emergency veterinary care funding for lifesaving procedures",
+    "payment sent directly to the veterinary provider",
+    "help for owned and unowned animals"
+   ],
+   "eligibility": "Owner lives in the Walla Walla Valley (Walla Walla or Columbia County, or northern Umatilla County including Milton-Freewater, Weston and Athena); has applied for and been denied CareCredit (a denial is valid for 3 months); and will pay part of the cost. Covers cats, dogs, ferrets, guinea pigs and rabbits needing a lifesaving procedure with a good prognosis; unaltered pets must be spayed or neutered as part of treatment. Applicants should meet at least six of the listed conditions. Does not cover routine visits, vaccines, feline leukemia testing or past-due balances.",
+   "prices": [],
+   "booking": "Contact Blue Mountain Humane Society at (509) 525-2452 to be guided through the application.",
+   "hours": "Tuesday-Friday noon-6 p.m.; Saturday noon-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "The fund pays part of the cost directly to the veterinarian; owners must contribute, and the site says owners committing at least 50% of the expense meet one of the listed conditions.",
+   "species": "cats, dogs, ferrets, guinea pigs and rabbits",
+   "src": [
+    "https://www.bluemountainhumane.org/winstons-fund",
+    "https://www.bluemountainhumane.org/financial-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Blue Mountain Humane Society Community Cats Program (TNR)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Walla Walla",
+   "street": "7 East George Street",
+   "zip": "99362",
+   "phone": "(509) 525-2452",
+   "website": "https://www.bluemountainhumane.org/",
+   "service_area": "Walla Walla Valley",
+   "run_by": "nonprofit humane society",
+   "about": "Blue Mountain Humane Society runs a trap-neuter-return program for feral cats. Colony caretakers borrow society live traps, bring trapped cats in on scheduled monthly TNR days, and collect them at 3:30 p.m. the same day to return them to the colony. Each cat is spayed or neutered, ear-tipped and given a rabies vaccine. The program began as an independent volunteer group in 2008 and joined the society in 2014. It relies on donations and is only for unfriendly feral cats, not pets or barn cats.",
+   "services": [
+    "trap-neuter-return for feral cats",
+    "loan of humane live traps",
+    "spay/neuter surgery with ear tip",
+    "rabies vaccine",
+    "feral cat package by appointment (spay/neuter, rabies, FVRCP)"
+   ],
+   "eligibility": "Monthly TNR events: groups of five or more feral cats in the Walla Walla Valley; cats must arrive in live traps. Feral Cat Package by appointment: groups of fewer than five cats from any location. Friendly pet cats and barn cats are not accepted.",
+   "prices": [
+    {
+     "item": "TNR program, per cat (minimum five cats), plus mandatory rabies vaccine of $10 per cat",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Feral Cat Package per cat (spay/neuter, rabies, FVRCP)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "unreturned BMHS trap fee",
+     "price": "$80",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or email vetservices@bluemountainhumane.org; no walk-ins. Donations are requested to support the program.",
+   "hours": "Shelter hours Tuesday-Friday noon-6 p.m.; Saturday noon-4 p.m.; TNR on scheduled monthly days",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://www.bluemountainhumane.org/trap-neuter-return"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "WA",
+   "name": "Blue Mountain Humane Society Mama's Last Litter",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Walla Walla",
+   "street": "7 East George Street",
+   "zip": "99362",
+   "phone": "(509) 525-2452",
+   "website": "https://www.bluemountainhumane.org/",
+   "service_area": "Walla Walla Valley; may extend to nearby regions if space allows",
+   "run_by": "nonprofit humane society",
+   "about": "Mama's Last Litter is a Blue Mountain Humane Society program for low-income owners whose pet has just had a litter. The society spays or neuters the mother and, if possible, the father, with rabies vaccination, and takes the surrendered offspring to find them homes. The owner pays a flat fee, a microchip is included, and a dog license must be shown before release. Space is limited and the program is not a substitute for the regular low-cost spay/neuter clinic.",
+   "services": [
+    "spay/neuter for the mother and, if possible, the father",
+    "rabies vaccination if no current proof",
+    "microchip included",
+    "rehoming of surrendered offspring"
+   ],
+   "eligibility": "Low-income pet owners only, as Washington law requires (Walla Walla County limits: $47,800 for 1 person up to $90,100 for 8; Columbia and Umatilla County limits are also posted). Litter of at least two offspring, aged 2-4 months, at least 8 weeks old and 2 lbs, all surrendered at the appointment; animals must be healthy, friendly and manageable.",
+   "prices": [
+    {
+     "item": "cat spay/neuter program fee",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter program fee",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "optional dog Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea treatment (at surgery)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming, oral pyrantel (at surgery)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply early through the society's website; fee due one week before the appointment. Call (509) 525-2452.",
+   "hours": "Tuesday-Friday noon-6 p.m.; Saturday noon-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bluemountainhumane.org/mamas-last-litter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6711,6 +6851,67 @@
     [
      "Spokane SNiP",
      "https://sites.google.com/spokanesnip.com/spokanesnip/aboutfaqs",
+     "page would not load"
+    ]
+   ]
+  },
+  "Walla Walla": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 11,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Blue Mountain Humane Society Spay/Neuter and Preventative Care Clinic",
+     "https://www.bluemountainhumane.org/spay-and-neuter",
+     "already have"
+    ],
+    [
+     "Blue Mountain Humane Society Winston's Fund",
+     "https://www.bluemountainhumane.org/winstons-fund",
+     "recorded"
+    ],
+    [
+     "Blue Mountain Humane Society Community Cats Program (TNR)",
+     "https://www.bluemountainhumane.org/trap-neuter-return",
+     "recorded"
+    ],
+    [
+     "Blue Mountain Humane Society Mama's Last Litter",
+     "https://www.bluemountainhumane.org/mamas-last-litter",
+     "recorded"
+    ],
+    [
+     "Blue Mountain Humane Society Microchipping",
+     "https://www.bluemountainhumane.org/microchipping",
+     "no prices or services published"
+    ],
+    [
+     "City of Walla Walla animal control",
+     "https://www.wallawallawa.gov/government/police/animal-control",
+     "page would not load"
+    ]
+   ]
+  },
+  "Newport": {
+   "date": "2026-12-14",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Pawsitive Outreach Spay/Neuter Advocates",
+     "https://www.pawsitiveoutreach.org/",
+     "already have"
+    ],
+    [
+     "Pawsitive Outreach Spay/Neuter Advocates about page",
+     "https://www.pawsitiveoutreach.org/about",
+     "already have"
+    ],
+    [
+     "WSU Extension Pend Oreille resources page",
+     "https://extension.wsu.edu/pendoreille/economic-development/resources",
      "page would not load"
     ]
    ]
