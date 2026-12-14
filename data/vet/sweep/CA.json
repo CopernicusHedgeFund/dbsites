@@ -1396,38 +1396,121 @@
   },
   {
    "state": "CA",
-   "street": "",
-   "zip": "",
-   "phone": "(909) 623-9777 ext. 669",
-   "prices": [],
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "eligibility": "After the initial visit, pets must be spayed or neutered to remain eligible; one pet per appointment.",
-   "checked": "December 2026",
-   "service_area": "Inland Valley and San Gabriel Valley; appointments open to residents in and out of its service area",
-   "booking": "Call (909) 623-9777 ext. 669 or submit the online spay/neuter request form.",
-   "city": "",
    "name": "Inland Valley Humane Society & SPCA Low-Cost Veterinary Care",
    "kinds": [
+    "dental",
     "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
     "spay_neuter",
-    "vaccines",
-    "mobile_clinic"
+    "vaccines"
    ],
+   "city": "",
+   "street": "500 Humane Way",
+   "zip": "91766",
+   "phone": "(909) 623-9777 ext. 669",
    "website": "https://www.ivhsspca.org/low-cost-vet",
+   "service_area": "Inland Valley and San Gabriel Valley (Pomona area, including Diamond Bar); appointments open to residents in and out of its service area",
    "run_by": "nonprofit humane society and SPCA",
-   "about": "Inland Valley Humane Society and SPCA runs a community clinic with low-cost veterinary care, spay and neuter, and vaccine clinics. Appointments for all residents, in and out of its service area, are made by calling its main number, extension 669. After the first visit, pets must be spayed or neutered to remain eligible for services. Vaccine appointments may not be bookable at times, so it posts on-site and off-site vaccine clinics on a calendar. Its Good Mobile is a fully equipped mobile spay and neuter clinic.",
+   "about": "Inland Valley Humane Society and SPCA runs the Alex and Elisabeth Lewyt Medical Center at its Pomona campus, a community clinic offering low-cost exams, vaccines, microchips, dental evaluation and cleanings, x-rays, lab work, sick care and spay/neuter surgery. Appointments are open to residents in and out of its service area. After the first visit, pets must be spayed or neutered to stay eligible. Its Good Mobile is a mobile spay/neuter clinic that visits communities on a posted calendar, and a walk-in vaccine and microchip clinic is held on the second Saturday of each month.",
    "services": [
-    "community clinic low-cost veterinary care",
-    "spay and neuter by online request",
-    "low-cost vaccine clinics",
-    "Good Mobile spay/neuter clinic"
+    "low-cost exams",
+    "vaccinations",
+    "microchips",
+    "dental evaluation, cleanings, x-rays and extractions",
+    "spay/neuter for dogs and cats",
+    "blood and urine analysis",
+    "Good Mobile spay/neuter clinic",
+    "The Big Meow low-cost cat spay/neuter",
+    "basic sick care"
    ],
+   "eligibility": "After the initial visit, pets must be spayed or neutered to be eligible for services; one pet per appointment. Breed-specific programs (Chihuahua Challenge, Pit Stop, Shepherd Shuffle, Husky Hustle) are only open to residents of its service cities. No emergency care is provided.",
+   "prices": [
+    {
+     "item": "dog spay/neuter (4 months+)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter surcharge for dogs 60 lbs or more",
+     "price": "$50 extra",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter (4 months+, includes vaccines and flea treatment)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP/Bordetella/Rabies combo",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP/Bordetella/Rabies/Microchip combo",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP/Rabies combo",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP/Rabies/Microchip combo",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (909) 623-9777 ext. 669 for exam appointments; spay/neuter by online request form (payment required when booking on the Good Mobile). Vaccine appointments may be unavailable, in which case the monthly walk-in clinic (second Saturday, 7-8 am) applies.",
+   "hours": "Exam appointments Mon-Thu 8:00am-5:30pm; closed Fri-Sun. Vaccine walk-in clinic 2nd Saturday of each month 7-8am.",
+   "open_24h_confirmed": false,
+   "payment": "Payment required at time of booking for mobile-clinic spay/neuter.",
    "species": "dogs and cats",
    "src": [
-    "https://www.ivhsspca.org/low-cost-vet"
-   ]
+    "https://www.ivhsspca.org/low-cost-vet",
+    "https://ivhsspca.org/low-cost-vet/",
+    "https://ivhsspca.org/spay-neuter/",
+    "https://ivhsspca.org/vaccinations/",
+    "https://ivhsspca.org/microchips/",
+    "https://ivhsspca.org/hours/"
+   ],
+   "checked": "December 2026"
   },
   {
    "state": "CA",
@@ -8007,6 +8090,114 @@
     "https://ohlonehumanesociety.org/tnr/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Mercer Veterinary Clinic",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Sacramento",
+   "street": "1351 N C St",
+   "zip": "95811",
+   "phone": "530-424-8277 (text only)",
+   "website": "https://www.mercerclinic.com/",
+   "service_area": "Sacramento and Yolo counties (satellite clinic in Davis)",
+   "run_by": "volunteer-run 501(c)(3) nonprofit staffed by UC Davis veterinary students and local veterinarians",
+   "about": "Mercer Veterinary Clinic has provided free veterinary care since 1992 to the pets of people experiencing homelessness or housing insecurity in Sacramento and Yolo counties. The Sacramento clinic meets on the Loaves and Fishes campus once a month. Services include wellness exams and vaccinations, problem-based medical exams with diagnostics and treatment, flea, tick and heartworm preventatives, pet food including prescription diets, and referral for spay/neuter. A satellite clinic called Davis Pet Advocacy and Wellness serves Davis. It is funded by donations and grants and run entirely by volunteers.",
+   "services": [
+    "wellness exams and vaccinations",
+    "problem-based medical exams with diagnostics and treatment",
+    "flea, tick and heartworm preventatives",
+    "pet food including prescription diets",
+    "spay/neuter referral"
+   ],
+   "eligibility": "For individuals experiencing homelessness or housing insecurity; new clients complete a form that includes an eligibility statement. Up to 3 pets per household; dogs and cats only.",
+   "prices": [],
+   "booking": "Sign up in advance with the online Appointment Request Form (no replies to texts or emails requesting appointments); sign-ups close when the clinic is full. No set appointment times; check-in starts at 7am.",
+   "hours": "Second Saturday of each month, check-in from 7am",
+   "open_24h_confirmed": false,
+   "payment": "Free of charge",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mercerclinic.com/",
+    "https://www.mercerclinic.com/locations-appointments"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CA",
+   "name": "Mercy Pet Hospital Citrus Heights Low Cost Spay and Neuter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Citrus Heights",
+   "street": "6418 Tupelo Dr",
+   "zip": "95621",
+   "phone": "916-723-3456",
+   "website": "https://mercypethospital.com/lp-spayneuter/",
+   "service_area": "Citrus Heights and greater Sacramento area",
+   "run_by": "full-service private veterinary hospital offering a low-cost spay/neuter program",
+   "about": "Mercy Pet Hospital, a full-service veterinary hospital in Citrus Heights, advertises low-cost spay and neuter for dogs and cats. Every pet needs a presurgical exam first. The listed price range covers required services and depends on the pet's weight and the choice of pain medication. Surgery includes an IV catheter, fluids, a pain injection, local pain block, anesthesia and an e-collar. Take-home pain medication is required, and extras such as lab work may be recommended after the exam. The page says pets must be under 5 years old and under 80 pounds, with routine surgeries only.",
+   "services": [
+    "low-cost dog and cat spay/neuter",
+    "presurgical exam",
+    "optional microchip, tattoo and nail trim"
+   ],
+   "eligibility": "Pets must be under 5 years old and under 80 pounds; routine surgeries only (no pregnancies, dogs in heat, cryptorchidism or pyometra). Dogs that have had one or more litters do not qualify for the reduced-cost spay.",
+   "prices": [
+    {
+     "item": "presurgical exam, new client",
+     "price": "$37 ($35.89 cash or Zelle)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "presurgical exam, existing client",
+     "price": "$74",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$98.63 - $137.41",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$207.90 - $246.68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-30 lbs",
+     "price": "$237.28 - $273.80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-80 lbs",
+     "price": "$245.43 - $280.01",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-30 lbs",
+     "price": "$269.8 - $306.32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-80 lbs",
+     "price": "$286.53 - $323.05",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book a presurgical exam online or call 916-723-3456; surgery is usually available within 1-2 weeks of the exam.",
+   "hours": "Mon-Fri 8am-12pm and 1pm-5pm; 2nd and last Saturday each month 8am-12pm and 1pm-4pm; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://mercypethospital.com/lp-spayneuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10664,6 +10855,97 @@
      "East Bay SPCA Humane Advocacy Pet Care Financial Assistance",
      "https://eastbayspca.org/resources/pet-care-financial-assistance",
      "already have"
+    ]
+   ]
+  },
+  "Diamond Bar": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Inland Valley Humane Society & SPCA",
+     "https://ivhsspca.org/",
+     "updated"
+    ],
+    [
+     "LA County Animal Care and Control",
+     "https://animalcare.lacounty.gov/",
+     "already have"
+    ],
+    [
+     "LA County Public Health Veterinary Public Health vaccination page",
+     "https://admin.publichealth.lacounty.gov/vet/vaccination.htm",
+     "no prices or services published"
+    ],
+    [
+     "ASPCA Los Angeles mobile spay/neuter",
+     "https://www.aspca.org/los-angeles-initiative/aspca-spay-neuter-services-la/los-angeles-county-mobile-spayneuter-services",
+     "not low-cost"
+    ],
+    [
+     "Pets of the Homeless pet food bank locator",
+     "https://petsofthehomeless.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Diamond Bar",
+     "https://www.diamondbarca.gov/",
+     "no prices or services published"
+    ],
+    [
+     "All Pets Medical and Surgical Center",
+     "https://www.thrivepetcare.com/locations/california/pomona/all-pets-medical-and-surgical",
+     "page would not load"
+    ]
+   ]
+  },
+  "Foothill Farms": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mercer Veterinary Clinic",
+     "https://www.mercerclinic.com/",
+     "recorded"
+    ],
+    [
+     "Mercy Pet Hospital",
+     "https://mercypethospital.com/",
+     "recorded"
+    ],
+    [
+     "Community Spay Neuter Clinic",
+     "https://communityspayneuter.com/",
+     "already have"
+    ],
+    [
+     "Sacramento County Animal Care Services",
+     "https://animalcare.saccounty.gov/",
+     "already have"
+    ],
+    [
+     "Sacramento SPCA",
+     "https://www.sspca.org/",
+     "already have"
+    ],
+    [
+     "Coalition for Community Cats",
+     "http://www.coalition4cats.org/",
+     "closed"
+    ],
+    [
+     "Elica Health Centers",
+     "https://www.elicahealth.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Sacramento Front Street Animal Shelter",
+     "https://www.cityofsacramento.gov/community-development/animal-care",
+     "page would not load"
     ]
    ]
   }
