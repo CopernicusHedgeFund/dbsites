@@ -1410,6 +1410,126 @@
     "https://shadowcatstnr.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Washington County SNAP Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Hagerstown",
+   "street": "13011 Maugansville Road",
+   "zip": "21740",
+   "phone": "(301) 733-2060",
+   "service_area": "Washington County, MD residents; redeemable at participating Washington County veterinarians",
+   "run_by": "nonprofit humane society (funded by Washington County dog license fees and donations)",
+   "about": "The Humane Society of Washington County's SNAP (Spay Neuter Assistance Program) gives county residents a discount voucher to use at a participating local veterinary hospital for spaying or neutering a dog or cat. The voucher covers a fixed part of the surgery and up to $10 for pain medication; the owner pays the rest to the vet, who may add charges. The society charges no co-pay. Owners call first to check that funds are available, book a surgery date with a participating vet within 30 days, then collect the voucher at the shelter with photo ID and proof of address.",
+   "services": [
+    "spay/neuter voucher for dogs and cats",
+    "post-operative pain medication allowance"
+   ],
+   "eligibility": "Washington County, MD residents. Photo ID and proof of address. Proof of a current dog license and rabies vaccination (or pay for them at drop-off). Limit of one voucher per month per household, and 3 cats and 2 dogs per fiscal year (July-June). Funding is limited.",
+   "prices": [
+    {
+     "item": "voucher value, dog spay/neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher value, female cat spay",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "voucher value, male cat neuter",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pain medication allowance per animal",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 301-733-2060 to ask whether voucher funds are available, make an appointment at a participating veterinarian no more than 30 days ahead, then pick up the voucher at the shelter during business hours.",
+   "hours": "Mon, Tue, Thu, Fri, Sat 10am-6pm; Wed 1pm-6pm; closed Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.hswcmd.org/public-assistance",
+   "src": [
+    "https://www.hswcmd.org/public-assistance",
+    "https://www.hswcmd.org/public-assistance-1",
+    "https://www.hswcmd.org/licenses",
+    "https://www.hswcmd.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Washington County Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Hagerstown",
+   "street": "13011 Maugansville Road",
+   "zip": "21740",
+   "phone": "(301) 733-2060",
+   "service_area": "Washington County, MD residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Washington County runs a free temporary pet food bank so families can keep their pets in hard times. It is meant as short-term help, not a permanent source, and is paid for by donations with no state or local funding. Wet and dry dog and cat food and cat litter are handed out when in stock. The page lists distribution every other Tuesday; an older post gave a different schedule and pointed to the public assistance page for current hours.",
+   "services": [
+    "free dog and cat food",
+    "cat litter when available"
+   ],
+   "eligibility": "Washington County residents with a valid state-issued ID; 3 months of assistance. All cats and dogs need current rabies vaccination and dogs need valid county licenses. Households receiving assistance cannot adopt more animals until 3 months after assistance ends.",
+   "prices": [],
+   "booking": "Walk in during distribution with ID; questions on 301-733-2060 (Pet Food Bank, ext. 209).",
+   "hours": "Every other Tuesday 11am-6pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "website": "https://www.hswcmd.org/public-assistance",
+   "src": [
+    "https://www.hswcmd.org/public-assistance",
+    "https://www.hswcmd.org/post/pet-food-bank",
+    "https://www.hswcmd.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MD",
+   "name": "Humane Society of Washington County Wellness Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Hagerstown",
+   "street": "13011 Maugansville Road",
+   "zip": "21740",
+   "phone": "(301) 733-2060",
+   "service_area": "Washington County, MD residents (one listed clinic was open to out-of-county owners)",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Washington County holds drive-up, curbside wellness clinics for owned pets, offering low-cost vaccines, microchips and other services. Owners wait in their cars in line; staff take the pet inside and bring it back. Dogs are seen 9am to 12:30pm and cats 2pm to 5pm, and the number of animals seen can change with staffing. A registration form must be printed and filled in for each pet. Only cash and cards are accepted, no checks, and households are limited to 3 animals. Prices are shown as an image on the page and could not be read.",
+   "services": [
+    "low-cost vaccinations",
+    "microchips",
+    "other wellness services"
+   ],
+   "eligibility": "Owned pets of Washington County residents; limit of 3 animals per household; dogs on a leash and cats in carriers. At least one posted clinic in the page text was open to all including out-of-county residents with a reserved time slot.",
+   "prices": [],
+   "booking": "Print and complete the Wellness Clinic Registration Form for each pet and arrive during dog or cat hours; one posted clinic required reserving a time slot.",
+   "hours": "Dogs 9:00am-12:30pm; cats 2:00pm-5:00pm on clinic days",
+   "open_24h_confirmed": false,
+   "payment": "Cash and cards only; no checks.",
+   "species": "dogs and cats",
+   "website": "https://www.hswcmd.org/wellness-clinic",
+   "src": [
+    "https://www.hswcmd.org/wellness-clinic",
+    "https://www.hswcmd.org/public-assistance"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1856,6 +1976,97 @@
     [
      "Montgomery County Animal Services free vets list",
      "https://www.montgomerycountymd.gov/animalservices/Resources/Files/freevets.pdf",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hagerstown": {
+   "date": "2026-12-14",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Humane Society of Washington County SNAP Spay/Neuter Voucher Program",
+     "https://www.hswcmd.org/public-assistance",
+     "recorded"
+    ],
+    [
+     "Humane Society of Washington County H.E.L.P. Emergency Assistance",
+     "https://www.hswcmd.org/public-assistance",
+     "recorded"
+    ],
+    [
+     "Humane Society of Washington County Pet Food Bank",
+     "https://www.hswcmd.org/public-assistance",
+     "recorded"
+    ],
+    [
+     "Humane Society of Washington County Wellness Clinics",
+     "https://www.hswcmd.org/wellness-clinic",
+     "recorded"
+    ],
+    [
+     "Humane Society of Washington County End-of-Life Services",
+     "https://www.hswcmd.org/end-of-life-services",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Washington County TNR",
+     "https://www.hswcmd.org/tnr",
+     "no prices or services published"
+    ],
+    [
+     "Maryland Department of Agriculture Spay and Neuter Grants Program",
+     "https://mda.maryland.gov/spay_neuter_program/Pages/Active-Feral-Cat-Projects.aspx",
+     "already have"
+    ],
+    [
+     "Mountain View Animal Emergency",
+     "https://nvaprod1087-stage.azurewebsites.net/emergencies",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hunt Valley": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Baltimore Humane Society Spay/Neuter and Wellness Clinic",
+     "https://bmorehumane.org/veterinary-clinic/",
+     "already have"
+    ],
+    [
+     "Bmore Kind Pet Food Bank (Baltimore Humane Society)",
+     "https://bmorehumane.org/resources/bmore-kind-pet-food-bank/",
+     "already have"
+    ],
+    [
+     "Maryland SPCA Spay/Neuter Clinic",
+     "https://mdspca.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "B-More Dog Wellness Clinics",
+     "https://www.bmoredog.org/",
+     "already have"
+    ],
+    [
+     "Best Friends Fur Ever Pet Food Pantry",
+     "https://www.bestfriendsfurever.com/pet-food-pantry/",
+     "not low-cost"
+    ],
+    [
+     "Baltimore County Animal Services",
+     "https://www.baltimorecountymd.gov/departments/animal-services/spay-neuter",
+     "page would not load"
+    ],
+    [
+     "Hunt Valley Animal Hospital",
+     "https://www.hunt-valley-animal-hospital.com/",
      "page would not load"
     ]
    ]
