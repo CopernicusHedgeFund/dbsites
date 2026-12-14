@@ -9169,6 +9169,38 @@
     "https://marinhumane.org/get-help/veterinary-services/low-cost-services/"
    ],
    "open_24h_confirmed": false
+  },
+  {
+   "state": "CA",
+   "name": "VCA TLC Pasadena Veterinary Specialty and Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "South Pasadena",
+   "street": "1412 Huntington Drive",
+   "zip": "91030",
+   "phone": "626-441-8555",
+   "website": "https://vcahospitals.com/tlc-pasadena/specialty/hospital",
+   "service_area": "South Pasadena, Pasadena and the western San Gabriel Valley",
+   "run_by": "VCA specialty and emergency veterinary hospital",
+   "about": "VCA TLC Pasadena Veterinary Specialty and Emergency is a hospital on Huntington Drive in South Pasadena. Its own page lists hours as open 24 hours every day of the week and says emergency and critical care is available around the clock all year. The hospital pairs emergency care with critical care and surgery. It is a full-price hospital, recorded here only as a confirmed round-the-clock emergency option for South Pasadena and nearby pet owners.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "specialty care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 626-441-8555; emergencies are seen around the clock.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/tlc-pasadena/specialty/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12801,6 +12833,44 @@
     [
      "Humane Society Silicon Valley Neighborhood Spay/Neuter Clinics",
      "https://www.hssv.org/mobile-sn/",
+     "already have"
+    ]
+   ]
+  },
+  "South Pasadena": {
+   "date": "2026-12-14",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VCA TLC Pasadena Veterinary Specialty and Emergency",
+     "https://vcahospitals.com/tlc-pasadena/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "City of South Pasadena free pet vaccination clinic with Pasadena Humane",
+     "https://www.southpasadenaca.gov/News-articles/3-16-2026-Free-Pet-Vaccination-Clinic",
+     "closed"
+    ],
+    [
+     "Pasadena Humane Vaccine and Microchip Clinic",
+     "https://pasadenahumane.org/services/health-wellness/vaccine-microchip-clinic/",
+     "already have"
+    ],
+    [
+     "Pasadena Humane Low-Cost Clinic",
+     "https://pasadenahumane.org/",
+     "already have"
+    ],
+    [
+     "Pasadena Humane Pet Food Pantry (Helping Paws)",
+     "https://pasadenahumane.org/pet-food-pantry-at-pasadena-humane-helps-to-keep-pets-in-their-home/",
+     "already have"
+    ],
+    [
+     "Pasadena Humane Low-Cost Spay and Neuter Clinic",
+     "https://pasadenahumane.org/",
      "already have"
     ]
    ]
