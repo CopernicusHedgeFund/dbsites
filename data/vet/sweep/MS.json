@@ -116,36 +116,54 @@
    "name": "Mississippi Spay & Neuter (MS SPAN) Big Fix Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Richland",
    "street": "657 Hwy 49 South",
-   "zip": "",
+   "zip": "39218",
    "phone": "601-420-2438",
    "website": "https://www.msspan.org/",
-   "service_area": "Central Mississippi; also lists spay/neuter resources for every Mississippi county",
+   "service_area": "Central Mississippi; the site lists the clinic for Hinds, Rankin, Scott and many other counties",
    "run_by": "501(c)(3) nonprofit",
    "about": "Mississippi Spay & Neuter, known as MS SPAN, operates the Big Fix Clinic in Richland, offering affordable spay and neuter surgery for cats and dogs three to four days a week. A second location, Elaine's Basic Care & Wellness Center, gives wellness care to pets that are already fixed. Vaccines, microchips, dewormer and nail trims can be added at surgery. A $10 deposit holds an appointment, and the site publishes a county-by-county Locate Services list of other low-cost programs across Mississippi.",
    "services": [
-    "low-cost spay and neuter for cats and dogs",
-    "vaccinations",
+    "spay and neuter surgery for cats and dogs",
+    "vaccinations at surgery",
     "microchipping",
-    "wellness care for fixed pets at Elaine's Basic Care & Wellness Center",
-    "county-by-county directory of low-cost spay/neuter options"
+    "dewormer",
+    "nail trims",
+    "take-home pain medication",
+    "heartworm and flea/tick prevention",
+    "wellness care for already-fixed pets at Elaine's Basic Care and Wellness Center"
    ],
-   "eligibility": "Pets must be at least 3 months old and weigh at least 3 pounds; pets 6 years or older need pre-surgical bloodwork ($100 here or at your own vet).",
-   "prices": [],
-   "booking": "Request an appointment on the site with a $10 deposit; if none are open online, text 601-420-2438. Allow up to 3 business days for a response.",
-   "hours": "Typically Tue-Fri; surgery drop-off 7:30-8:15 am, pick-up 4:30-5:15 pm, closes 5:30 pm; by appointment only",
+   "eligibility": "Pets must be at least 3 months old and weigh at least 3 pounds for surgery. Pets 6 years or older need pre-surgical bloodwork. Wellness clinic services are only for pets already spayed or neutered.",
+   "prices": [
+    {
+     "item": "pre-surgical bloodwork for pets 6 years and older",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the clinic website with a $10 deposit; allow up to 3 business days for a reply, or text 601-420-2438. Surgery drop-off 7:30am-8:15am, pickup 4:30pm-5:15pm.",
+   "hours": "Tue-Fri 9:00am-4:00pm open to the public; surgery intake 7:30am-8:30am, release 4:30pm-5:30pm",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Payment required at check-in; limited assistance funds for families who cannot afford the regular surgery fee.",
    "species": "dogs and cats",
    "src": [
     "https://www.msspan.org/faq",
     "https://www.msspan.org/",
-    "https://www.msspan.org/locate-services"
+    "https://www.msspan.org/locate-services",
+    "https://www.msspan.org/contact-us",
+    "https://www.msspan.org/big-fix-clinic",
+    "https://www.msspan.org/big-fix-clinic-price-list",
+    "https://www.msspan.org/elaines-basic-care-wellness-center"
    ],
    "checked": "December 2026"
   },
@@ -183,5 +201,50 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Jackson": {
+   "date": "2026-12-14",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Mississippi Animal Rescue League Low Cost Spay/Neuter Program",
+     "https://www.msarl.org/",
+     "recorded"
+    ],
+    [
+     "Mississippi Spay & Neuter (MS SPAN) Big Fix Clinic",
+     "https://www.msspan.org/",
+     "updated"
+    ],
+    [
+     "Animal Emergency & Referral Center (MSU College of Veterinary Medicine)",
+     "https://www.vethospitals.msstate.edu/aerc",
+     "already have"
+    ],
+    [
+     "Humane Society of South Mississippi Community Pet Clinic",
+     "https://www.hssm.org/",
+     "already have"
+    ],
+    [
+     "Community Animal Rescue and Adoption (CARA)",
+     "https://www.caramississippi.org/",
+     "page would not load"
+    ],
+    [
+     "Pink Pawz Spay & Neuter",
+     "https://www.pinkpawz.org/",
+     "page would not load"
+    ],
+    [
+     "City of Jackson free pet resource clinic page",
+     "https://jacksonms.gov/nonprofit-to-host-free-pet-resource-clinic",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
