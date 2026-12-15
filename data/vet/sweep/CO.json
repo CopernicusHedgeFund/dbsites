@@ -2838,6 +2838,87 @@
     "https://veterinaryemergencygroup.com/locations/denver-tech-center-co"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Denver Animal Shelter Reduced-Cost Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Denver",
+   "street": "1241 W. Bayaud Ave.",
+   "zip": "80223",
+   "phone": "",
+   "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations",
+   "service_area": "Open to the public; the city says you do not have to live in the City and County of Denver to use it (reaches Centennial, Castle Pines and the south metro by car)",
+   "run_by": "city animal shelter (Denver Animal Protection)",
+   "about": "The city of Denver's animal shelter runs a reduced-cost vaccination clinic twice a week. Dogs and cats can get rabies and combination distemper vaccines, ferrets can get rabies and a microchip, and a Denver pet license can be bought at the same visit. Service is first come, first served and service numbers are often handed out before the clinic opens, so arriving early is advised. Sick, pregnant or nursing pets are not vaccinated.",
+   "services": [
+    "rabies vaccine for dogs, cats and ferrets",
+    "distemper/parvo vaccine for dogs",
+    "FVRCP vaccine for cats",
+    "microchips for dogs, cats and ferrets",
+    "Denver pet licenses"
+   ],
+   "eligibility": "Open to the public, no residency required for vaccines. The $25 senior discount (over 65) and free Denver license are limited to Denver County residents, one dog and one cat per household. Puppies and kittens under 3 months get only the distemper vaccine; rabies at 4 months or older. A 3-year rabies vaccine needs proof of a previous rabies vaccine; a rabies tag alone is not proof.",
+   "prices": [
+    {
+     "item": "rabies + distemper/parvo or FVRCP + 1-year Denver license",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies + distemper/parvo or FVRCP + 3-year Denver license",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dogs, cats, ferrets)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies and DA2PPV/FVRCP combo",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV/FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "senior (over 65) rabies and DA2PPV/FVRCP combo with free Denver license",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year Denver pet license",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year Denver pet license",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in, first come first served; arrive before the start time to get a service number. Cancellations or schedule changes are posted on the page.",
+   "hours": "Tuesdays and Thursdays 10:30 a.m.-12:30 p.m.; closed on city holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check, Visa, Discover or Mastercard",
+   "species": "dogs, cats and ferrets (ferrets rabies and microchip only)",
+   "src": [
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3513,6 +3594,87 @@
      "Hamlett Spay & Neuter Clinic",
      "https://hamlettsn.wixsite.com/clinic",
      "recorded"
+    ]
+   ]
+  },
+  "Castle Pines": {
+   "date": "2026-12-15",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Veterinary Specialists of the Rockies",
+     "https://vetsoftherockies.com/emergency-vet-services/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Veterinary Hospital at CSU Spur",
+     "https://humanecolorado.org/services/end-of-life/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Community Cat Spay/Neuter",
+     "https://humanecolorado.org/services/community-cats/",
+     "already have"
+    ],
+    [
+     "CVMA Foundation Care Grants",
+     "https://colovma.org/care-grants/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://www.coloradogives.org/pet/overview",
+     "already have"
+    ],
+    [
+     "Denver Animal Shelter Reduced-Cost Vaccination Clinic",
+     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/",
+     "recorded"
+    ]
+   ]
+  },
+  "Centennial": {
+   "date": "2026-12-15",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Colorado Community Vaccine Clinics",
+     "https://humanecolorado.org/services/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Veterinary Hospital at CSU Spur",
+     "https://humanecolorado.org/pet-dental-care/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Spay/Neuter Clinic",
+     "https://humanecolorado.org/services/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Colorado Healthy Pets Plus",
+     "https://humanecolorado.org/services/community-veterinary-services/healthy-pets-plus/",
+     "already have"
+    ],
+    [
+     "Denver Animal Shelter Reduced-Cost Vaccination Clinic",
+     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/",
+     "recorded"
+    ],
+    [
+     "City of Centennial Animal Services resources page",
+     "https://www.centennialco.gov/Government/Departments/Animal-Services/Animal-Resources",
+     "no prices or services published"
+    ],
+    [
+     "PetAid Colorado",
+     "https://www.coloradogives.org/petaidcolorado/overview",
+     "no prices or services published"
     ]
    ]
   }
