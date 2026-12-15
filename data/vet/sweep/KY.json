@@ -1062,6 +1062,74 @@
     "https://marioncounty.ky.gov/Services/Pages/Animal-Shelter.aspx"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Jefferson Animal Hospital and Regional Emergency Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Louisville",
+   "street": "4504 Outer Loop",
+   "zip": "40219",
+   "phone": "(502) 900-7387",
+   "website": "https://jeffersonanimalhospitals.com/",
+   "service_area": "Louisville and southern Indiana",
+   "run_by": "private animal hospital",
+   "about": "A full-service animal hospital on the Outer Loop in south Louisville that describes itself as always open and fully staffed around the clock. Its site lists 24-hour emergency and critical care, an oxygen ICU, 24-hour hospitalization and pet visitation, on-site diagnostics, and wellness care by appointment. It also runs a blood bank for pets and takes CareCredit.",
+   "services": [
+    "24-hour emergency and critical care",
+    "oxygen ICU",
+    "24-hour hospitalization",
+    "digital X-ray and ultrasound",
+    "on-site lab testing",
+    "wellness and preventive care by appointment",
+    "dental care and oral surgery",
+    "end of life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care is open to all; call (502) 900-PETS. Wellness visits are by appointment.",
+   "hours": "Open 24 hours, every day",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit medical credit card listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.jeffersonanimalhospital.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "BluePearl Pet Hospital Louisville",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Louisville",
+   "street": "13160 Magisterial Dr.",
+   "zip": "40223",
+   "phone": "502.244.3036",
+   "website": "https://bluepearlvet.com/louisville-ky/",
+   "service_area": "Greater Louisville including Clarksville, Jeffersonville and New Albany",
+   "run_by": "private emergency and specialty hospital",
+   "about": "A 13,500 square-foot emergency and specialty animal hospital in east Louisville serving the greater Louisville region, including Clarksville, Jeffersonville and New Albany. Emergency care runs around the clock and no appointment is needed, though owners are asked to call ahead so staff can prepare. Specialty care is mainly by referral from a primary vet and by appointment on weekdays. The hospital has a 64-slice CT scanner and offers interventional radiology.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by referral",
+    "CT imaging",
+    "interventional radiology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 502.244.3036; no appointment needed for emergencies. Specialty visits by appointment.",
+   "hours": "Emergency: 24/7. Specialty: Mon-Fri 9 am-6 pm",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit is listed on the site.",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/louisville-ky/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1361,6 +1429,54 @@
      "Bowling Green Veterinary Emergency Clinic",
      "https://www.petinsurancereview.com/find-a-vet/ky/bowling-green/bowling-green-veterinary-emergency-clinic",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Louisville": {
+   "date": "2026-12-15",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Jefferson Animal Hospital and Regional Emergency Center",
+     "https://www.jeffersonanimalhospital.com/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Louisville",
+     "https://bluepearlvet.com/louisville-ky/",
+     "recorded"
+    ],
+    [
+     "Kentucky Humane Society",
+     "https://www.kyhumane.org/",
+     "already have"
+    ],
+    [
+     "UrgentVet Louisville",
+     "https://urgentvet.com/location/louisville-ky/",
+     "not low-cost"
+    ],
+    [
+     "VEG Louisville",
+     "https://www.veg.com/locations/kentucky/louisville",
+     "no prices or services published"
+    ],
+    [
+     "Pets4Life",
+     "https://www.pets4life.org/",
+     "page would not load"
+    ],
+    [
+     "Shamrock Pet Foundation",
+     "https://www.shamrockpetfoundation.org/",
+     "page would not load"
+    ],
+    [
+     "Louisville Metro Animal Services",
+     "https://louisvilleky.gov/government/animal-services",
+     "page would not load"
     ]
    ]
   }
