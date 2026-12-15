@@ -1640,6 +1640,41 @@
     "https://www.multcopets.org/pet-food-assistance-resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Fort Kennedy Veterans Day Center Pet Food and Supplies",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Portland",
+   "street": "7600 SE Johnson Creek Blvd",
+   "zip": "97206",
+   "phone": "503-765-2661",
+   "website": "https://www.fortkennedy.org/",
+   "service_area": "Portland metro area, including Milwaukie and Clackamas County; veterans only",
+   "run_by": "veteran-focused 501(c)(3) nonprofit",
+   "about": "Fort Kennedy runs a day center in southeast Portland for unhoused and low-income veterans. Among its services, listed as pet food and supplies, it provides emergency pet food to veterans who use the center; its 2025 year in review counts 285 occasions of emergency pet food provided. Clackamas County's food resources page also lists it for dog and cat food and pet supplies for veterans, by phone request. Veterans sign up for services by calling or visiting.",
+   "services": [
+    "emergency pet food and supplies for veterans",
+    "emergency food supplies and hot meals",
+    "clothing closet and laundry",
+    "help with veteran benefits and housing"
+   ],
+   "eligibility": "Veterans only, any discharge status or length of service; bring any proof of military service (VA health card, discharge papers) the first time. Staff help veterans obtain proof if they have none.",
+   "prices": [],
+   "booking": "Call (503) 765-2661 or visit during open hours; all veterans must sign up for services. First-time visitors should arrive by 2:00 PM.",
+   "hours": "Mon-Fri 9am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fortkennedy.org/",
+    "https://www.fortkennedy.org/what-we-do",
+    "https://www.fortkennedy.org/schedule",
+    "https://www.clackamas.us/food-resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2232,6 +2267,122 @@
      "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
      "https://www.multcopets.org/spayneuter",
      "already have"
+    ]
+   ]
+  },
+  "Milwaukie": {
+   "date": "2026-12-15",
+   "examined": 10,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "no prices or services published"
+    ],
+    [
+     "Washington County Animal Services spay/neuter resources",
+     "https://washingtoncountyor.gov/animal-services/spay-neuter-and-veterinary-resources",
+     "no prices or services published"
+    ],
+    [
+     "Oregon Humane Community Veterinary Hospital (Portland)",
+     "https://www.oregonhumane.org/services/spay-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+     "https://www.asapmetro.org/spay-save/",
+     "updated"
+    ],
+    [
+     "VCA Northwest Veterinary Specialists Emergency & Critical Care",
+     "https://vcahospitals.com/northwest-veterinary-specialists/departments/emergency-critical-care",
+     "already have"
+    ],
+    [
+     "Multnomah County Animal Services low cost resources",
+     "https://multcopets.org/spayneuter",
+     "no prices or services published"
+    ],
+    [
+     "Fort Kennedy Veterans Day Center",
+     "https://www.fortkennedy.org/",
+     "recorded"
+    ],
+    [
+     "The Pongo Fund Pet Food Bank",
+     "https://www.thepongofund.org",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Wilsonville Old Town",
+     "https://banfield.com/locations/veterinarians/or/wilsonville/wlv",
+     "not low-cost"
+    ],
+    [
+     "Vetco Clinics",
+     "https://www.vetcoclinics.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Wilsonville": {
+   "date": "2026-12-15",
+   "examined": 10,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Clackamas County Dog Services",
+     "https://www.clackamas.us/dogs",
+     "no prices or services published"
+    ],
+    [
+     "Washington County Animal Services spay/neuter resources",
+     "https://washingtoncountyor.gov/animal-services/spay-neuter-and-veterinary-resources",
+     "no prices or services published"
+    ],
+    [
+     "Oregon Humane Community Veterinary Hospital (Portland)",
+     "https://www.oregonhumane.org/services/spay-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "Spay & Save for Cats (Animal Shelter Alliance of Portland)",
+     "https://www.asapmetro.org/spay-save/",
+     "updated"
+    ],
+    [
+     "VCA Northwest Veterinary Specialists Emergency & Critical Care",
+     "https://vcahospitals.com/northwest-veterinary-specialists/departments/emergency-critical-care",
+     "already have"
+    ],
+    [
+     "Multnomah County Animal Services low cost resources",
+     "https://multcopets.org/spayneuter",
+     "no prices or services published"
+    ],
+    [
+     "Fort Kennedy Veterans Day Center",
+     "https://www.fortkennedy.org/",
+     "recorded"
+    ],
+    [
+     "The Pongo Fund Pet Food Bank",
+     "https://www.thepongofund.org",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Wilsonville Old Town",
+     "https://banfield.com/locations/veterinarians/or/wilsonville/wlv",
+     "not low-cost"
+    ],
+    [
+     "Vetco Clinics",
+     "https://www.vetcoclinics.com/",
+     "page would not load"
     ]
    ]
   }
