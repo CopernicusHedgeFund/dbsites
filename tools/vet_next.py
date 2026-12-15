@@ -6,6 +6,18 @@ from pathlib import Path
 D = Path(__file__).resolve().parent.parent / "data" / "vet"
 lane, n = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 6
 states = json.loads((D / "lanes.json").read_text())[lane]
+
+# Pace (Dec 15 2026, Ward: "slow the lanes down"): the second pass used the weekly credits up. Each lane now works
+# one hour in every PACE hours and rests the others, and does ONE piece per working run. To change the pace edit
+# data/vet/pace.json ({"every_hours": 3}); 1 = every hour. Pass --status to see what is left without the pace check.
+import datetime as _dt
+try:
+    PACE = max(1, int(json.loads((D / "pace.json").read_text()).get("every_hours", 1)))
+except Exception:
+    PACE = 1
+if "--status" not in sys.argv and PACE > 1 and (_dt.datetime.now(_dt.timezone.utc).hour + int(lane)) % PACE != 0:
+    print(f"ALL DONE for lane {lane} THIS HOUR (resting to save credits: this lane works one hour in every {PACE}). End the run now. Do no research, make no commits.")
+    sys.exit(0)
 cities = json.loads((D / "cities.json").read_text())
 left = 0
 todo = None
