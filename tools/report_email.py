@@ -158,7 +158,7 @@ live_pages = sum(pages_built(ds) for _, _, ds, _ in ALL if ds in LIVE)
 cheer = []
 if TOT["pu15"]: cheer.append(f"<b>{TOT['pu15']:,}</b> real people used your sites in the last 15 days, and <b>{TOT['s15']:,}</b> of their visits came from a search engine.")
 else: cheer.append("No real visitors were recorded in the last 15 days. That is normal for brand-new sites: search engines take weeks to start sending people.")
-if TOT["paid15"] or TOT["forms15"]: cheer.append(f"Visitors clicked an income link <b>{TOT['paid15']:,}</b> times and sent <b>{TOT['forms15']:,}</b> income forms. Each one is a person who wanted a quote or a service and found it through a page you built.")
+if TOT["paid15"] or TOT["forms15"]: cheer.append(f"Visitors clicked an income link <b>{TOT['paid15']:,}</b> times and sent <b>{TOT['forms15']:,}</b> income forms. Clicks before December 4, 2026 include our own testing of the buttons, so treat those as a check that tracking works, not as shoppers.")
 else: cheer.append("Nobody has clicked an income link in the last 15 days. Every click will be counted in the money section below the moment it happens.")
 if best: cheer.append(f"Your busiest day so far was <b>{dt.date.fromisoformat(best[0]).strftime('%B %-d')}</b> on {best[2]}, with <b>{best[1]:,}</b> real visitors.")
 cheer.append(f"Right now <b>{live_pages:,}</b> pages are live across the three sites, every fact tied to a public record, kept fresh twice a month without you lifting a finger.")
