@@ -670,6 +670,73 @@
     "https://spayneuternm.org/tnr"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Farmington Regional Animal Shelter Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "euthanasia"
+   ],
+   "city": "Farmington",
+   "street": "133 Browning Parkway",
+   "zip": "87401",
+   "phone": "505-599-1098",
+   "website": "https://www.farmingtonnm.gov/173/Animal-Shelter",
+   "service_area": "San Juan County, NM",
+   "run_by": "City of Farmington animal shelter",
+   "about": "The city-run Farmington Regional Animal Shelter periodically offers an income-based low-cost or no-cost spay and neuter program for residents of San Juan County. Households apply with proof of income and residency, then surgery is scheduled. Vaccines can be added at the time of surgery. The shelter vet only treats shelter animals and program surgeries, not privately owned pets for exams. The shelter also offers donation-based owner-requested euthanasia and a Community Cat (trap-neuter-vaccinate-return) program.",
+   "services": [
+    "income-based spay and neuter",
+    "vaccines at time of surgery",
+    "owner-requested euthanasia (donation-based)",
+    "community cat TNVR program"
+   ],
+   "eligibility": "San Juan County residents; households with incomes over $60,000/year do not qualify. Proof of income (filed tax return or Medicaid/Medicare card) and proof of residency (e.g., an electric bill) required. Animals over 7 years of age need documentation from their primary veterinarian stating they are in good health for surgery.",
+   "prices": [
+    {
+     "item": "spay/neuter, household income less than $20,000",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, household income $20,001 - $30,000",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, household income $30,001 - $50,000",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, household income $50,001 - $60,000",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine at time of surgery",
+     "price": "$10 per vaccine",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia",
+     "price": "suggested donation $30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the online spay and neuter application on the city site; after documents and paperwork are reviewed, surgery is scheduled. The program is offered periodically; the page said applications were being accepted. Call 505-599-1098.",
+   "hours": "Daily 11:30 a.m. - 5:30 p.m. (reduced to 11:30 a.m. - 4:30 p.m. until further notice after flooding)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.farmingtonnm.gov/591/Spay-and-Neuter",
+    "https://www.farmingtonnm.gov/748/Other-Services",
+    "https://www.farmingtonnm.gov/173/Animal-Shelter"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
