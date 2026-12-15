@@ -4,7 +4,8 @@ Prints the lane's next piece of work: a state's statewide step, or its next citi
 import json, sys
 from pathlib import Path
 D = Path(__file__).resolve().parent.parent / "data" / "vet"
-lane, n = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 6
+_a = [a for a in sys.argv[1:] if not a.startswith("--")]
+lane, n = _a[0], int(_a[1]) if len(_a) > 1 else 6
 states = json.loads((D / "lanes.json").read_text())[lane]
 
 # Pace (Dec 15 2026, Ward: "slow the lanes down"): the second pass used the weekly credits up. Each lane now works
