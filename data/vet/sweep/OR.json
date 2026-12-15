@@ -886,31 +886,46 @@
     "spay_neuter"
    ],
    "city": "Portland",
-   "street": "",
-   "zip": "",
-   "phone": "1-800-345-SPAY",
+   "service_area": "Portland metro area including Multnomah, Washington, Clackamas (Milwaukie, Wilsonville) and Clark counties; surgeries done at partner clinics",
    "website": "https://www.asapmetro.org/spay-save/",
-   "service_area": "Portland, Salem and Vancouver metro area, including Washington County (Beaverton, Hillsboro); surgeries done at partner clinics",
-   "run_by": "Animal Shelter Alliance of Portland (shelter coalition) with partner clinics",
-   "about": "Spay & Save is a metro-wide program organized by the Animal Shelter Alliance of Portland to give low-income families affordable cat spay and neuter surgery. The site does not set prices itself: families see qualification rules, pricing and appointment availability on the partner clinics' pages, which include Oregon Humane (Portland and Salem), Cat Adoption Team, and the Humane Society for Southwest Washington. Cats must be at least 2 months old and weigh at least 2 pounds, and may be spayed while in heat at no extra charge. Surgery drop-off is early morning and pick-up late afternoon, with no overnight stays.",
-   "services": [
-    "low-cost cat spay and neuter at partner clinics",
-    "pain medication after surgery",
-    "vaccines, microchips, nail trims, flea treatment and deworming at most locations (vary by clinic)"
+   "eligibility": "Per Multnomah County Animal Services: residents of Multnomah, Washington, Clackamas and Clark counties who receive government assistance (Medicaid, WIC, SSI, etc) qualify for the lowest fee; reduced fees also apply to low-income residents who do not receive assistance. Cats must be at least 2 months old and at least 2 pounds.",
+   "prices": [
+    {
+     "item": "cat spay or neuter (government assistance)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "limited dog spay/neuter (government assistance)",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reduced-fee spay (low income, no assistance)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reduced-fee neuter (low income, no assistance)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
    ],
-   "eligibility": "Aimed at cat owners who cannot afford surgery at a private veterinarian; qualification rules, prices and availability vary by partner clinic. Cats must be at least 2 months old and at least 2 pounds. Feral cat caregivers do not need to qualify and are referred to the Feral Cat Coalition of Oregon.",
-   "prices": [],
-   "booking": "Choose a partner clinic from the website's list and apply or book through that clinic's own page.",
-   "hours": "",
-   "open_24h_confirmed": false,
-   "payment": "",
-   "species": "cats",
+   "booking": "Call (503) 802-6755 to sign up, or choose a partner clinic on the Spay & Save site.",
    "src": [
     "https://www.asapmetro.org/spay-save",
     "https://www.asapmetro.org/contact",
-    "https://washingtoncountyor.gov/hhs/news/local-organizations-work-together-spay-and-neuter-cats-and-kittens"
+    "https://washingtoncountyor.gov/hhs/news/local-organizations-work-together-spay-and-neuter-cats-and-kittens",
+    "https://www.asapmetro.org/spay-save/",
+    "https://www.multcopets.org/low-cost-services"
    ],
-   "checked": "December 2026"
+   "checked": "December 2026",
+   "about": "Spay & Save is a metro-wide program organized by the Animal Shelter Alliance of Portland to give low-income families affordable cat spay and neuter surgery. The site does not set prices itself: families see qualification rules, pricing and appointment availability on the partner clinics' pages, which include Oregon Humane (Portland and Salem), Cat Adoption Team, and the Humane Society for Southwest Washington. Cats must be at least 2 months old and weigh at least 2 pounds, and may be spayed while in heat at no extra charge. Surgery drop-off is early morning and pick-up late afternoon, with no overnight stays.",
+   "services": [
+    "low-cost cat spay and neuter at partner clinics",
+    "limited low-cost dog spay and neuter",
+    "vaccines and microchips at extra cost"
+   ]
   },
   {
    "state": "OR",
