@@ -458,6 +458,74 @@
     "https://www.mauihumanesociety.org/event/mobile-veterinary-clinic-4everpets-in-hana-11/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Emergency Animal Care & Help (E.A.C.H.)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Kahului",
+   "street": "",
+   "zip": "",
+   "phone": "(808) 281-3500",
+   "website": "https://each808.com/",
+   "service_area": "Maui residents (island-wide)",
+   "run_by": "501(c)(3) volunteer nonprofit",
+   "about": "A volunteer-run Maui nonprofit founded in early 2023 that helps low-income Maui residents who cannot afford emergency veterinary care for their pets. It works with the owner and their chosen vet to decide how to help, and it also assisted pet owners affected by the August 2023 fires. It is not a clinic or rescue. Its site says funding is limited, so it may not be able to help every new case, and it will share approved crowdfunding links for people who do not qualify.",
+   "services": [
+    "financial help with emergency vet bills for low-income Maui residents",
+    "resource directory of Maui vets and animal groups",
+    "sharing of approved crowdfunding campaigns"
+   ],
+   "eligibility": "Maui residents who cannot afford or lack the resources to help their pet in a medical emergency; the site points to a client intake policy for exact parameters. Funding is limited.",
+   "prices": [],
+   "booking": "Call or text (808) 281-3500; for emergencies text starting with the word Emergency. Client intake forms are on the site and many vets carry them.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://each808.com/",
+    "https://each808.com/need-help%3F",
+    "https://each808.com/faqs",
+    "https://each808.com/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Veterinary Emergency and Referral Center (VERC) of Hawaii",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Honolulu",
+   "street": "345 N. Nimitz Hwy, Unit C",
+   "zip": "96817",
+   "phone": "(808) 735-7735",
+   "website": "https://www.verchawaii.com/",
+   "service_area": "Oahu; neighbor island patients also accepted",
+   "run_by": "Ethos Veterinary Health hospital",
+   "about": "Honolulu's 24-hour emergency and specialty animal hospital, operated as part of the Ethos Veterinary Health group. The hospital's own website states that it is open around the clock, every day of the week, for emergencies, and that it serves neighborhoods such as Kaimuki, Hawaii Kai, Manoa and Liliha. Beyond emergency and critical care it lists specialty services including surgery, internal medicine, oncology, neurology and diagnostic imaging. The site also has pages on payment options and a hospital-run CARES fund. It is not a low-cost clinic; it is listed here for round-the-clock emergency care.",
+   "services": [
+    "24/7 emergency and critical care",
+    "surgery",
+    "internal medicine",
+    "oncology",
+    "neurology",
+    "diagnostic imaging"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (808) 735-7735 for emergencies or book online.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.verchawaii.com/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
