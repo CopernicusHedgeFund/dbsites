@@ -134,15 +134,16 @@ def xt(ax, legend=True):
 money_imgs = ""
 if dates:
     # money daily volume: what visitors did that can earn money (the shelter report's "impact daily volume")
-    fig, ax = plt.subplots(figsize=(8, 3.2)); x = range(len(dates)); w = .27
+    # Both money charts go in ONE image: Gmail refuses a message with more than 10 attached files, and the email
+    # carries every chart plus the PDF (11 files made the Dec 15, 2026 report fail to send). Keep the total at 10 or fewer.
+    fig, (ax, ax2) = plt.subplots(2, 1, figsize=(8, 6.0), gridspec_kw={"height_ratios": [3.2, 2.6]}); x = range(len(dates)); w = .27
     series = [("paid", "Clicks on income links", GREEN), ("forms", "Income forms sent", PINK), ("out", "All clicks out to other sites", GRAY)]
     for j, (k, lab, col) in enumerate(series): ax.bar([i - w + j * w for i in x], [combined[q][k] for q in dates], w, color=col, label=lab)
     ax.set_ylim(0, max(1, max(max(combined[q][k] for q in dates) for k, _, _ in series)) * 1.2); ax.set_title("Money watch daily volume: clicks and forms that can earn"); xt(ax)
-    money_imgs += img_tag(save(fig, "money.png"))
-    fig, ax = plt.subplots(figsize=(8, 2.6)); live = [n for _, n, ds, _ in ALL if ds in LIVE]; w = .8 / max(1, len(live))
+    ax = ax2; live = [n for _, n, ds, _ in ALL if ds in LIVE]; w = .8 / max(1, len(live))
     for j, (n, col) in enumerate(zip(live, (BLUE, GREEN, PURPLE))): ax.bar([i - .4 + w / 2 + j * w for i in x], [paid_daily.get(q, {}).get(n, 0) for q in dates], w, color=col, label=n)
     ax.set_ylim(0, max(1, max(max(paid_daily.get(q, {}).values() or [0]) for q in dates)) * 1.2); ax.set_title("Income-link clicks, by site"); xt(ax)
-    money_imgs += img_tag(save(fig, "money_sites.png"))
+    fig.tight_layout(); money_imgs += img_tag(save(fig, "money.png"))
     fig, ax = plt.subplots(figsize=(8, 2.6)); w = .4
     ga = [gb_daily.get(q, {}).get("google", 0) for q in dates]; ba = [gb_daily.get(q, {}).get("bing", 0) for q in dates]
     ax.bar([i - w / 2 for i in x], ga, w, color="#4285f4", label="Google"); ax.bar([i + w / 2 for i in x], ba, w, color="#008373", label="Bing")
@@ -227,4 +228,5 @@ json.dump({"subject": subject, "text": "Database sites report, " + period_label 
            + f"Real visitors: {TOT['pu15']} (15 days), {TOT['pu']} since launch. Incl. bots: {TOT['u15']} / {TOT['u']}. From Google {TOT['g15']}, from Bing {TOT['b15']} (15 days).\n" + "\n".join(text) + src_text
            + ("\nNot launched yet: " + "; ".join(re.sub('<[^>]+>', '', x) for x in notlive) if notlive else ""),
            "images": imgs, "pdf": pdf if os.path.exists(pdf) else None}, open(os.path.join(OUT, "manifest.json"), "w"), indent=1, ensure_ascii=False)
+assert len(imgs) + 1 <= 10, f"{len(imgs)} images + PDF is more than the 10 files one email can carry"
 print(subject); print("images:", len(imgs), "pdf:", os.path.exists(pdf))
