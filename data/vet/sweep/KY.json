@@ -122,9 +122,9 @@
    "name": "Hotaling Spay/Neuter Clinic at Bowling Green/Warren County Humane Society",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Bowling Green",
    "street": "1924 Louisville Road",
@@ -140,12 +140,14 @@
     "heartworm, lyme and FeLV/FIV tests",
     "microchipping",
     "walk-in wellness exams",
-    "nail trims and ear cleaning"
+    "nail trims and ear cleaning",
+    "flea, tick and heartworm preventatives",
+    "Community Cat Program trap-neuter-return (hotline 270-715-0937)"
    ],
    "eligibility": "Not limited to Warren County residents; surrounding counties are served as openings are available. Grant-funded pricing lasts only while funds last.",
    "prices": [
     {
-     "item": "cat spay or neuter",
+     "item": "cat spay or neuter (includes free microchip if needed)",
      "price": "$25",
      "as_shown": "December 2026"
     },
@@ -160,6 +162,31 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "pain medication with surgery, cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pain medication with surgery, dogs 50 lbs and under",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pain medication with surgery, dogs over 50 lbs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at time of surgery",
+     "price": "$8",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "yearly booster vaccine at time of surgery",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "walk-in rabies vaccine",
      "price": "$15",
      "as_shown": "December 2026"
@@ -170,13 +197,58 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip (walk-in)",
+     "item": "walk-in FVRCP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in bordetella vaccine",
      "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in canine 4Dx test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in feline triple test",
+     "price": "$30",
      "as_shown": "December 2026"
     },
     {
      "item": "walk-in wellness exam",
      "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in exam for preventative prescriptions",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with free 24PetWatch registration (walk-in)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim (walk-in)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning (walk-in)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "city license for spayed or neutered pet",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "city license for unaltered pet",
+     "price": "$40",
      "as_shown": "December 2026"
     }
    ],
@@ -189,7 +261,10 @@
     "https://www.bgshelterpets.com/clinic.html",
     "https://www.bgshelterpets.com/25.html",
     "https://www.bgshelterpets.com/walk-in-vaccines.html",
-    "https://www.bgshelterpets.com/microchip.html"
+    "https://www.bgshelterpets.com/microchip.html",
+    "https://www.bgshelterpets.com/flea-tick--heart-worm-prevention.html",
+    "https://www.bgshelterpets.com/pet-licensing.html",
+    "https://www.bgshelterpets.com/ccp.html"
    ],
    "checked": "December 2026"
   },
@@ -910,6 +985,83 @@
     "https://www.catcrusadersoffranklincounty.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "City of Bowling Green Animal Protection Free Rabies Vaccination and Microchip Clinics",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Bowling Green",
+   "street": "",
+   "zip": "",
+   "phone": "270-393-3444",
+   "website": "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection",
+   "service_area": "City of Bowling Green residents",
+   "run_by": "city Animal Protection Division, with the Bowling Green/Warren County Humane Society and All Creatures Animal Hospital",
+   "about": "The city's Animal Protection Division holds drive-up community clinics that give rabies vaccines and microchips at no cost to people who live in Bowling Green. Recent clinics ran on Saturday mornings in a school parking lot or at the high school, and a March 28, 2026 clinic was held at Jennings Creek Elementary. The city partners with the humane society and a local animal hospital. Dates and places change from clinic to clinic, so check the city events calendar.",
+   "services": [
+    "free rabies vaccination for dogs and cats",
+    "free microchip and microchip scanning"
+   ],
+   "eligibility": "Free for Bowling Green residents. Pets must be at least 4 months old; cats must be in carriers and dogs on leashes.",
+   "prices": [
+    {
+     "item": "rabies vaccine at city clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at city clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment; first come, first served until supplies run out, at the clinic date posted on the city events calendar.",
+   "hours": "Clinics have run 10:00am-1:00pm on posted Saturdays (March 28, 2026; September 13, 2025)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bgky.org/events/event/21450",
+    "https://www.wnky.com/?p=2483544",
+    "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "KY",
+   "name": "Marion County Animal Shelter Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Lebanon",
+   "street": "1105 Highway 208",
+   "zip": "40033",
+   "phone": "(270) 692-0464",
+   "website": "https://marioncounty.ky.gov/Services/Pages/Animal-Shelter.aspx",
+   "service_area": "Marion County, Kentucky",
+   "run_by": "county government animal shelter",
+   "about": "The Marion County Animal Shelter is the county's animal control and shelter department. Besides stray intake, adoptions, bite investigations and humane euthanasia, it says it promotes a spay/neuter program and will help owners with the cost when funds are available. No prices, income rules or application steps are posted on the county page, so call the shelter to ask whether money is available.",
+   "services": [
+    "spay/neuter assistance when funds are available",
+    "pet adoption program",
+    "lost and found log",
+    "humane euthanasia by certified technicians"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the shelter office at (270) 692-0464 or email animal.shelter@marioncountyky.gov.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://marioncounty.ky.gov/Services/Pages/Animal-Shelter.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1163,6 +1315,52 @@
      "All Pets Veterinary Clinic",
      "https://www.allpetsky.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Lebanon": {
+   "date": "2026-12-15",
+   "examined": 2,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Marion County Animal Shelter",
+     "https://marioncounty.ky.gov/Services/Pages/Animal-Shelter.aspx",
+     "recorded"
+    ],
+    [
+     "Marion County Animal Shelter own site",
+     "https://www.marioncountyanimalshelterky.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bowling Green": {
+   "date": "2026-12-15",
+   "examined": 4,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bowling Green/Warren County Humane Society and Hotaling Clinic",
+     "https://www.bgshelterpets.com/",
+     "updated"
+    ],
+    [
+     "City of Bowling Green Animal Protection",
+     "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection",
+     "recorded"
+    ],
+    [
+     "Warren County Sheriff Animal Control",
+     "https://warrencountykysheriff.com/animal-control/",
+     "not low-cost"
+    ],
+    [
+     "Bowling Green Veterinary Emergency Clinic",
+     "https://www.petinsurancereview.com/find-a-vet/ky/bowling-green/bowling-green-veterinary-emergency-clinic",
+     "no prices or services published"
     ]
    ]
   }
