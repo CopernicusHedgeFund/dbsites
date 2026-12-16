@@ -374,6 +374,413 @@
     "https://www.parl.org/pet-food-pantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Rhode Island Community Pet Project",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental"
+   ],
+   "city": "Riverside",
+   "street": "186 Amaral Street",
+   "zip": "02915",
+   "phone": "(401) 270-3832",
+   "website": "https://www.ricpp.org/",
+   "service_area": "Rhode Island residents who qualify; clients come from across the state",
+   "run_by": "nonprofit clinic (formerly the Pets In Need Clinic)",
+   "about": "Nonprofit full-service small-animal clinic serving pets of low-income Rhode Island residents since 2016, formerly called the Pets In Need Clinic. It charges fees well below those of for-profit practices and goes beyond vaccines and spay/neuter to include sick visits, dental cleanings, soft-tissue surgery, x-rays and ultrasound. Pets that are not yet fixed must be spayed or neutered within 6 months of the first visit and before further care. The clinic recently moved to a new building in Riverside.",
+   "services": [
+    "wellness checks and vaccines",
+    "rabies vaccines",
+    "sick appointments",
+    "dental cleanings and procedures",
+    "spay and neuter",
+    "soft-tissue surgery",
+    "x-rays and ultrasound"
+   ],
+   "eligibility": "All clients must show documentation that they are currently enrolled in a federal or state assistance program, such as SNAP, WIC, Medicaid, RIte Care, SSI, SSDI, child care assistance, subsidized housing, veteran housing assistance or heating assistance. Bring photo identification and your current awards letter to the first visit.",
+   "prices": [],
+   "booking": "Call to schedule a visit; check the clinic's Facebook page for urgent updates.",
+   "hours": "Mon-Thu 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "small animals (dogs and cats)",
+   "src": [
+    "https://www.ricpp.org/",
+    "https://www.ricpp.org/eligibility",
+    "https://www.ricpp.org/services",
+    "https://www.ricpp.org/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "RIVMA Companion Animal Foundation Veterinary Care Voucher Program",
+   "kinds": [
+    "bill_help",
+    "vaccines"
+   ],
+   "city": "Providence",
+   "phone": "",
+   "website": "https://ripets.org/",
+   "service_area": "Rhode Island; vouchers are used at participating veterinary practices statewide",
+   "run_by": "nonprofit foundation of the Rhode Island Veterinary Medical Association",
+   "about": "The Companion Animal Foundation, started in 2004 by the state veterinary association, helps qualified low-income owners cut the cost of wellness visits and treatment for illness and injury. Owners apply online or by mail for a voucher, which is mailed with a list of participating veterinary practices and applied to the practice's bill. Applications are limited to one voucher per pet per year, and a separate application is needed for each pet. Applications are reviewed weekly.",
+   "services": [
+    "veterinary care vouchers",
+    "help with wellness visits",
+    "help with illness and injury treatment"
+   ],
+   "eligibility": "Must live in Rhode Island and either receive financial assistance or benefits (for example Medicare, RIte Care, SNAP, CCAP, LIHEAP, WIC, RI Works, SSI/SSDI, TDI or Section 8) or have an income at or below 150% of the federal poverty guidelines. Proof of assistance or income must be uploaded with the application.",
+   "prices": [
+    {
+     "item": "approved veterinary care voucher",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply on the website or by paper application; approved vouchers are typically mailed with a practice list within 5-10 business days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://ripets.org/",
+    "https://ripets.org/pet-owners/",
+    "https://ripets.org/about/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Rhode Island Pet Network",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "euthanasia"
+   ],
+   "city": "Warwick",
+   "phone": "",
+   "website": "https://www.ripetnetwork.org/",
+   "service_area": "Rhode Island",
+   "run_by": "all-volunteer nonprofit",
+   "about": "All-volunteer Rhode Island nonprofit that keeps funds for owners in financial crisis. Its Emergency Medical Fund pays urgent veterinary costs, prioritising cases with a good chance of recovery. A Hospice Care and Humane Euthanasia Fund helps families who cannot afford end-of-life care, and a Low Cost Spay/Neuter Fund helps low-income families, seniors on fixed incomes and people with disabilities. Requests are judged case by case as money allows. The site also lists pet food pantries across the state.",
+   "services": [
+    "emergency medical fund",
+    "hospice care and humane euthanasia fund",
+    "low cost spay/neuter fund",
+    "list of Rhode Island pet food pantries"
+   ],
+   "eligibility": "Aimed at low-income Rhode Islanders, the elderly and disabled, and people facing hardship; each request is assessed case by case on available funds.",
+   "prices": [],
+   "booking": "Submit the online financial assistance application on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.ripetnetwork.org/",
+    "https://www.ripetnetwork.org/aboutus",
+    "https://www.ripetnetwork.org/funding-initiatives",
+    "https://www.ripetnetwork.org/pet-pantries"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Animal Rescue Rhode Island Community Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Peace Dale",
+   "street": "506B Curtis Corner Road",
+   "zip": "02879",
+   "phone": "(401) 208-9161",
+   "website": "https://www.animalrescueri.org/programs-services/community-pet-food",
+   "service_area": "Rhode Island residents; pickup in Peace Dale or delivery",
+   "run_by": "nonprofit animal shelter",
+   "about": "Volunteer-run, donor-stocked pet food pantry run by Animal Rescue Rhode Island, offering dry and wet food as supplies allow. It is temporary help: households may place up to twelve pick-up orders a year, no more than one in any thirty days, and up to six delivery orders a year, no more than one in any thirty days. Pick-ups usually take 2-7 days and deliveries can take up to 60 days, though they are often faster. Deliveries cover food and treats only and are reserved for people who cannot come to the shelter.",
+   "services": [
+    "free dry and wet pet food",
+    "pick-up orders",
+    "delivery for clients without transportation"
+   ],
+   "eligibility": "Must live in Rhode Island and be struggling to afford pet food. The program is for temporary assistance.",
+   "prices": [],
+   "booking": "Place an order through the pantry (pantry phone (401) 208-9161) and collect at the shelter or request delivery.",
+   "hours": "Shelter hours: Mon-Thu 11am-6pm, Fri-Sat 11am-5pm, Sun 12pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalrescueri.org/programs-services/community-pet-food",
+    "https://www.animalrescueri.org/programs-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Family Pet Advocates",
+   "kinds": [
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Tiverton",
+   "phone": "",
+   "website": "https://minnow-shallot-7nha.squarespace.com/",
+   "service_area": "Tiverton and Little Compton, Rhode Island",
+   "run_by": "all-volunteer nonprofit",
+   "about": "All-volunteer nonprofit with no building that helps low-income, elderly and disabled households in Tiverton and Little Compton keep their pets. It supplies pet food and other supplies, rides to vet and groomer appointments, temporary care during an owner's illness or hospitalization, and money toward basic vet care such as vaccinations and minor illness. Funds are paid directly to the vet and cannot cover services already provided, major surgery or chronic conditions.",
+   "services": [
+    "pet food and supplies",
+    "vetting assistance for vaccinations, illness or injury",
+    "transportation to vets and groomers",
+    "temporary pet care",
+    "delivery of supplies"
+   ],
+   "eligibility": "Low-income, elderly or disabled households receiving aid such as WIC, Medicaid, unemployment or disability benefits; people who lost a home or job or face a medical crisis are also considered. Currently serves Tiverton and Little Compton.",
+   "prices": [],
+   "booking": "Print and complete the pet assistance application, then email it to the organization or mail it to its Tiverton post office box.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://minnow-shallot-7nha.squarespace.com/what-we-do",
+    "https://minnow-shallot-7nha.squarespace.com/faq",
+    "https://minnow-shallot-7nha.squarespace.com/vetting-assistance",
+    "https://minnow-shallot-7nha.squarespace.com/pet-supplies"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "PawsWatch Community Cat Center",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Warwick",
+   "phone": "(401) 285-9800",
+   "website": "https://pawswatch.org/",
+   "service_area": "Rhode Island (covers about 75% of the state's 38 cities and towns)",
+   "run_by": "volunteer nonprofit",
+   "about": "Volunteer nonprofit that helps Rhode Islanders get spay/neuter and vaccinations for feral, free-roaming, stranded and abandoned cats using trap-neuter-return-monitor. Because volunteers are few, requests join a queue and are handled mostly monthly, and callers are expected to take part, with training, equipment loans or direct volunteer help. It does not help owned pets, accept surrenders or take injured animals, and its resources page points to options for owned cats.",
+   "services": [
+    "trap-neuter-return-monitor for feral cats",
+    "spay/neuter and vaccination of community cats",
+    "TNR classes and equipment loans",
+    "working barn cat program"
+   ],
+   "eligibility": "Free-roaming community cats only; it cannot help with owned animals.",
+   "prices": [],
+   "booking": "Fill out the community cat help request form on the TNRM Help page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.pawswatch.org/",
+    "https://pawswatch.org/tnrm-help/",
+    "https://pawswatch.org/resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Friends of Animals in Need",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "dental"
+   ],
+   "city": "North Kingstown",
+   "phone": "(401) 489-3645",
+   "website": "https://animalsinneedri.com/",
+   "service_area": "Rhode Island; has helped owners from Westerly to Woonsocket",
+   "run_by": "all-volunteer nonprofit founded 2014",
+   "about": "All-volunteer Rhode Island nonprofit based in North Kingstown, founded in 2014, that provides pet food and money toward veterinary care for owners facing financial hardship, with the aim of preventing surrender, abandonment or euthanasia. Care it has helped owners obtain includes x-rays, IV fluids, cancer treatment, dental work, vaccinations, injury emergencies and medical exams. It has no paid staff or overhead, and says it has assisted owners from Westerly to Woonsocket. Applications are taken by phone.",
+   "services": [
+    "financial help with veterinary bills",
+    "pet food",
+    "help with x-rays, IV fluids, cancer treatment, dental, vaccinations, injury emergencies and exams"
+   ],
+   "eligibility": "Rhode Island resident using a Rhode Island veterinarian; for a financially challenged pet owner.",
+   "prices": [],
+   "booking": "Call (401) 489-3645 to complete an application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "http://www.animalsinneedri.com",
+    "https://animalsinneedri.com/about-us/",
+    "https://animalsinneedri.com/apply/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "Volunteer Services for Animals",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "Providence",
+   "phone": "(401) 273-0358",
+   "website": "https://volunteerservicesforanimals.org/",
+   "service_area": "Rhode Island",
+   "run_by": "nonprofit humane organization (est. 1979)",
+   "about": "Rhode Island humane nonprofit, established in 1979, that helps people who cannot afford the full cost of spay/neuter surgery or emergency veterinary care. It also helps rescue homeless animals, trap feral cats, and supplies food and medicine to animals in need. Owners seeking spay/neuter help can call its 24/7 helpline, which refers callers to participating veterinarians, or email the organization. Its mailing address is a Providence post office box, so no street address is listed.",
+   "services": [
+    "help with spay/neuter costs",
+    "help with emergency veterinary care costs",
+    "feral cat trapping and rescue",
+    "food and medicine for animals in need"
+   ],
+   "eligibility": "For people who cannot afford the full cost of spay/neuter or emergency veterinary care.",
+   "prices": [],
+   "booking": "Call the 24/7 helpline at 401-273-0358 or email vsaheadquarters@yahoo.com.",
+   "hours": "24/7 helpline",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://volunteerservicesforanimals.org/",
+    "https://volunteerservicesforanimals.org/spay-neuter",
+    "https://volunteerservicesforanimals.org/contact"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "East Greenwich": {
+   "date": "2026-12-16",
+   "examined": 11,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Rhode Island Community Pet Project",
+     "https://www.ricpp.org/",
+     "recorded"
+    ],
+    [
+     "RIVMA Companion Animal Foundation",
+     "https://ripets.org/",
+     "recorded"
+    ],
+    [
+     "Friends of Animals in Need",
+     "https://animalsinneedri.com/",
+     "recorded"
+    ],
+    [
+     "Rhode Island Pet Network",
+     "https://www.ripetnetwork.org/",
+     "recorded"
+    ],
+    [
+     "Animal Rescue Rhode Island Community Pet Food Pantry",
+     "https://www.animalrescueri.org/",
+     "recorded"
+    ],
+    [
+     "PawsWatch Community Cat Center",
+     "https://pawswatch.org/",
+     "recorded"
+    ],
+    [
+     "Volunteer Services for Animals",
+     "https://volunteerservicesforanimals.org/",
+     "recorded"
+    ],
+    [
+     "RISPCA Animal Health Center and Pet Food Pantry",
+     "https://www.rispca.org/",
+     "already have"
+    ],
+    [
+     "Potter League for Animals",
+     "https://potterleague.org/",
+     "already have"
+    ],
+    [
+     "Ocean State Animal Coalition",
+     "https://www.oceanstateanimalcoalition.org/",
+     "page would not load"
+    ],
+    [
+     "VEG Warwick emergency hospital",
+     "https://www.veg.com/locations/rhode-island/warwick",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Cumberland": {
+   "date": "2026-12-16",
+   "examined": 11,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Rhode Island Community Pet Project",
+     "https://www.ricpp.org/",
+     "recorded"
+    ],
+    [
+     "RIVMA Companion Animal Foundation",
+     "https://ripets.org/",
+     "recorded"
+    ],
+    [
+     "Friends of Animals in Need",
+     "https://animalsinneedri.com/",
+     "recorded"
+    ],
+    [
+     "Rhode Island Pet Network",
+     "https://www.ripetnetwork.org/",
+     "recorded"
+    ],
+    [
+     "Animal Rescue Rhode Island Community Pet Food Pantry",
+     "https://www.animalrescueri.org/",
+     "recorded"
+    ],
+    [
+     "PawsWatch Community Cat Center",
+     "https://pawswatch.org/",
+     "recorded"
+    ],
+    [
+     "Volunteer Services for Animals",
+     "https://volunteerservicesforanimals.org/",
+     "recorded"
+    ],
+    [
+     "Family Pet Advocates",
+     "https://minnow-shallot-7nha.squarespace.com/",
+     "recorded"
+    ],
+    [
+     "Cumberland Animal Control",
+     "https://www.cumberlandri.gov/directory.aspx?did=10",
+     "no prices or services published"
+    ],
+    [
+     "Potter League for Animals",
+     "https://potterleague.org/",
+     "already have"
+    ],
+    [
+     "Rhode Island SPCA",
+     "https://www.rispca.org/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
