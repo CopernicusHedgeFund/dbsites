@@ -1723,6 +1723,220 @@
     "https://www.hsco.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Vetco Vaccination Clinic at Petco Albany",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Albany",
+   "street": "717 Geary St SE",
+   "zip": "97321",
+   "phone": "(541) 926-0286",
+   "website": "https://stores.petco.com/or/albany/vaccinations-albany-or-1243.html",
+   "service_area": "Albany and surrounding Linn and Benton County area; open to any pet owner",
+   "run_by": "Vetco Vaccination Clinic inside a Petco store (retail chain)",
+   "about": "A vaccination clinic located inside the Petco store in Albany. The store's page presents it as a source of low-cost pet vaccinations, with posted prices for single vaccines, puppy series visits and dog bundles, plus heartworm and tick-borne disease tests, dewormers and microchips. It offers routine vaccines and preventive tests only, so emergencies must go to an emergency vet hospital. A veterinarian is not always on site, so owners are told to book ahead.",
+   "services": [
+    "dog vaccines (rabies, distemper/parvo, leptospirosis, bordetella, Lyme, canine influenza, rattlesnake)",
+    "puppy vaccine series",
+    "heartworm and tick-borne disease test",
+    "dewormers",
+    "microchip"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 vaccine (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine (dog)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rattlesnake vaccine",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "roundworm/hookworm dewormer",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tapeworm dewormer",
+     "price": "$47",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 2",
+     "price": "$99",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 3",
+     "price": "$109",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$269",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package (due for distemper and rabies)",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call; clinic availability varies, so book an appointment to be sure a clinic is on site.",
+   "hours": "Store hours: Mon-Thu 9am-9pm, Fri-Sat 8:30am-9pm, Sun 10am-7pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/or/albany/vaccinations-albany-or-1243.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Oregon Mobile Veterinary Services Vaccine Clinics",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "euthanasia"
+   ],
+   "city": "Sublimity",
+   "street": "",
+   "zip": "",
+   "phone": "503-389-8987",
+   "website": "https://oregonmobilevet.com/",
+   "service_area": "Mobile vaccine clinics at locations throughout Oregon and Washington, including the Linn County Animal Control building in Albany (2nd and 4th Thursdays, 8:30-11:30am per the county)",
+   "run_by": "private mobile veterinary practice",
+   "about": "A mobile veterinary practice that runs vaccine clinics out of a van at sites around Oregon and Washington, including a recurring clinic at Linn County Animal Control in Albany. During clinics the exam is free as long as a purchase is made for each pet; otherwise a $35 exam fee applies. Dogs and cats get a brief exam before vaccines, and sick, pregnant or nursing animals cannot be vaccinated. It also offers home euthanasia and house calls.",
+   "services": [
+    "dog and cat vaccines",
+    "brief exam before vaccination",
+    "home euthanasia",
+    "house calls",
+    "puppy and kitten packages"
+   ],
+   "eligibility": "Pets must be well-behaved on a leash or in a carrier; sick, pregnant or nursing animals may not be vaccinated; minimum ages apply by vaccine (rabies 12 weeks).",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella oral",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog influenza H3N2/H3N8",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lyme",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rattlesnake",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCCP",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee without a purchase",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Check the clinic calendar on the practice site or the county page; new clients are asked to submit forms at least 24 hours before.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at the time of service; debit and credit cards and cash accepted; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://oregonmobilevet.com/services---prices/vaccines.html",
+    "https://www.oregonmobilevet.com/vaccine-clinic/vaccine-clinic-information.html",
+    "https://oregonmobilevet.com/payment-options.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2507,6 +2721,54 @@
      "Southern Oregon Veterinary Specialty Center",
      "https://sovsc.com/",
      "already have"
+    ]
+   ]
+  },
+  "Albany": {
+   "date": "2026-12-16",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Linn County Animal Control Mobile Low-Cost Vet Clinic",
+     "https://www.linnsheriff.org/animal-control/low-cost-vet-clinic/",
+     "already have"
+    ],
+    [
+     "SafeHaven Humane Society Low-Cost Clinics and Pet Food Pantry",
+     "https://safehavenhumane.org/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Albany",
+     "https://stores.petco.com/or/albany/vaccinations-albany-or-1243.html",
+     "recorded"
+    ],
+    [
+     "Oregon Mobile Veterinary Services",
+     "https://oregonmobilevet.com/",
+     "recorded"
+    ],
+    [
+     "Good Neighbor Vet",
+     "https://www.goodneighborvet.com/",
+     "not low-cost"
+    ],
+    [
+     "River's Edge Pet Medical Center",
+     "https://www.riversedgepetmedical.com/",
+     "page would not load"
+    ],
+    [
+     "Albany Animal Hospital",
+     "https://www.albanyanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Linn Veterinary Hospital",
+     "https://www.linnveterinaryhospital.com/",
+     "page would not load"
     ]
    ]
   }
