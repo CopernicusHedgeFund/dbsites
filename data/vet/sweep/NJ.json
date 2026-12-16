@@ -1940,6 +1940,44 @@
     "https://www.bellevillenj.org/News/View/7337/essex-county-community-cats-tnvr-program"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Trenton Humane Law Enforcement and Animal Services Free Rabies Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "Trenton",
+   "street": "72 Escher St",
+   "zip": "08608",
+   "phone": "609-989-3254",
+   "website": "https://trentonnj.org/189",
+   "service_area": "City of Trenton residents",
+   "run_by": "municipal animal services unit (City of Trenton Department of Health and Human Services)",
+   "about": "The city's animal services office, which also runs the Trenton Animal Shelter, holds free rabies vaccination clinics for dogs and cats owned by city residents. The yearly series is held in January, and pet owners show identification proving they live in the city or bring the license notice mailed by the Vital Statistics office. The city also points owners to the state low-cost spay and neuter program.",
+   "services": [
+    "free rabies vaccination for dogs and cats",
+    "referral to the state low-cost spay and neuter program",
+    "dog licensing information"
+   ],
+   "eligibility": "Open to Trenton residents who own dogs or cats; pets must be at least 6 months old; bring valid ID as proof of residence and/or the yellow license notice from Vital Statistics. Owners who show proof of last year's rabies shot may be eligible for a 3 year vaccine.",
+   "prices": [
+    {
+     "item": "rabies vaccine at city clinic",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during the clinic day; call the office for dates.",
+   "hours": "Clinics 10 a.m. to 2 p.m. in January",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://trentonnj.org/189"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2777,6 +2815,92 @@
      "People for Animals",
      "https://pfaonline.org/",
      "already have"
+    ]
+   ]
+  },
+  "Morristown": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Morris County Free Rabies Vaccine Clinics",
+     "https://www.morriscountynj.gov/Residents/Public-Safety/Rabies-Clinics",
+     "already have"
+    ],
+    [
+     "New Jersey Animal Population Control Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ],
+    [
+     "GSVS Veterinary Emergency Care Morristown",
+     "https://gsvs.org/morristown-nj/emergency-vet",
+     "page would not load"
+    ],
+    [
+     "Mt. Pleasant Animal Shelter",
+     "https://www.mtpleasantanimalshelter.com/",
+     "page would not load"
+    ],
+    [
+     "VEG Millburn Emergency Vet",
+     "https://www.veg.com/locations/new-jersey/millburn",
+     "no prices or services published"
+    ],
+    [
+     "Morris Animal Refuge",
+     "https://morrisanimalrefuge.org/",
+     "not low-cost"
+    ],
+    [
+     "Red Bank Veterinary Hospital",
+     "https://www.redbankvet.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Trenton": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Trenton Humane Law Enforcement and Animal Services",
+     "https://trentonnj.org/189",
+     "recorded"
+    ],
+    [
+     "Lawrence Township Health Department",
+     "https://www.lawrencetwp.com/departments/Health/animal-control-and-rabies-clinic",
+     "recorded"
+    ],
+    [
+     "Crossings Animal Society",
+     "https://www.crossingsanimalsociety.org/",
+     "page would not load"
+    ],
+    [
+     "VEG Princeton Emergency Vet",
+     "https://www.veg.com/locations/new-jersey/princeton",
+     "no prices or services published"
+    ],
+    [
+     "Hamilton Township rabies clinics",
+     "https://hamiltonnj.com/RabiesClinics",
+     "page would not load"
+    ],
+    [
+     "Ewing Township rabies clinic",
+     "https://ewingnj.org/",
+     "page would not load"
+    ],
+    [
+     "Hopewell Township Animal Control",
+     "https://hopewelltwp.org/animalcontrol",
+     "not low-cost"
     ]
    ]
   }
