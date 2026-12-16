@@ -554,27 +554,26 @@
     "spay_neuter"
    ],
    "city": "Jersey City",
-   "street": "235 Jersey City Blvd.",
+   "street": "235 Jersey City Blvd",
    "zip": "07305",
    "phone": "201-547-4888",
    "website": "https://www.jerseycitynj.gov/animals",
    "service_area": "Jersey City, Hoboken and Guttenberg",
-   "run_by": "city government (Health and Human Services)",
-   "about": "Since January 2024 Jersey City has run its own animal control and shelter through the Health and Human Services department, serving Jersey City, Hoboken and Guttenberg. Besides sheltering, adoption, fostering and lost-pet services, the city says it offers low cost spay and neuter programs for stray and owned animals, a targeted trap-neuter-return program for community cats, on-site dog licensing and wellness checks, and free and low-cost veterinary care. No price list is published on these pages, so owners need to call to learn what the programs cost. Animal control is staffed around the clock.",
+   "run_by": "city health department division",
+   "about": "The Jersey City Division of Animal Care and Control is the city-run shelter and animal control service for Jersey City, Hoboken and Guttenberg. Its page says it offers low-cost spay and neuter programs for both stray and owned animals, and the city says its shelter also provides free and low-cost veterinary care and a community cat trap-neuter-return program. The shelter is across from Liberty Science Center. Animal control is staffed around the clock, though from 10pm to 7am and on city holidays only emergency calls are dispatched. Dogs can be licensed on site or online.",
    "services": [
-    "low cost spay and neuter programs for stray and owned animals",
-    "trap-neuter-return program for community cats",
-    "wellness checks at the shelter",
-    "dog licensing at the shelter",
-    "adoption and fostering",
+    "low-cost spay and neuter programs",
+    "community cat trap-neuter-return program",
+    "dog licensing",
+    "adoption, fostering and lost-pet services",
     "24/7 animal control response"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call the shelter at 201-547-4888 to ask about the spay/neuter program; appointments are strongly encouraged.",
-   "hours": "Public hours Tuesday-Sunday 12PM-5PM (closed Monday); open seven days a week 8AM-5PM by appointment only. Animal control staffed 24x7; 10pm-7am and city holidays emergency calls only.",
+   "booking": "Call the shelter; appointments are strongly encouraged.",
+   "hours": "Public hours Tue-Sun 12PM-5PM, closed Monday; open 7 days 8AM-5PM by appointment only; closed on city holidays",
    "open_24h_confirmed": false,
-   "payment": "Adoption fees accepted by check or cash only.",
+   "payment": "Shelter fees: cash or check only.",
    "species": "dogs and cats",
    "src": [
     "https://www.jerseycitynj.gov/animals",
@@ -1569,6 +1568,116 @@
     "https://www.thedoghealthfund.org/programs",
     "https://www.thedoghealthfund.org/about",
     "https://www.thedoghealthfund.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "Liberty Humane Society Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Lyndhurst",
+   "street": "555 Valley Brook Ave",
+   "zip": "07071",
+   "phone": "(973) 878-4185",
+   "website": "https://www.libertyhumane.org/",
+   "service_area": "Hudson and Bergen county area; the clinic page does not state a residency requirement",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Liberty Humane Society runs an appointment-only veterinary clinic in Lyndhurst that describes its care for dogs and cats as affordable. It offers spay and neuter surgery sold as a package with rabies and distemper vaccines, a microchip and a nail trim, and it has added wellness appointments covering exams, vaccinations and diagnostic tests. Add-on services can be bought at discounted prices when booked for the surgery date. It does not provide emergency care. Appointments are booked online and paid in advance, and they cannot be refunded or moved. The clinic announced a winter closure from December 24 to January 3, reopening January 4, 2027.",
+   "services": [
+    "dog spay and neuter by weight",
+    "cat spay and neuter",
+    "rabies and distemper vaccines in the surgery package",
+    "microchip in the surgery package",
+    "wellness exams and vaccinations",
+    "FeLV/FIV and heartworm testing",
+    "community cat TNR (call for pricing)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog neuter 3-25 lb",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 3-25 lb",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 26-60 lb",
+     "price": "$260",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 26-60 lb",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 61-90 lb",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 61-90 lb",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 91+ lb",
+     "price": "$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 91+ lb",
+     "price": "$310",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic surcharge",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyometra surgery surcharge",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test with surgery",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test with surgery",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning with surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online booking portal; staff call to confirm. If no slots show, all are booked, so check back. Upload vaccination records when booking. By appointment only.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment is taken at booking; appointments are non-refundable and cannot be rescheduled.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.libertyhumane.org/",
+    "https://www.libertyhumane.org/clinic/"
    ],
    "checked": "December 2026"
   }
