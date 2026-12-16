@@ -4304,6 +4304,115 @@
     "https://www.spayneutervets.com/faqs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Furkids Low-Cost Vaccine and Microchip Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Cumming",
+   "street": "5235 Union Hill Rd",
+   "zip": "30040",
+   "phone": "",
+   "website": "https://furkids.org/",
+   "service_area": "Atlanta metro, including Marietta, Roswell, Alpharetta, Johns Creek and surrounding suburbs; held at Furkids headquarters in Cumming",
+   "run_by": "nonprofit no-kill animal shelter",
+   "about": "Furkids, a cage-free no-kill shelter, runs a low-cost pet clinic once a month at its Cumming headquarters, with proceeds going to the shelter's animals. It offers rabies and bordetella vaccines, heartworm tests, exams and microchipping for dogs and cats, bundled into set packages. Through a Petco Love vaccine program, the site says dogs receive a free DHPP and cats a free FVRCP. Appointments are made online, and 2027 clinic dates are listed on the page.",
+   "services": [
+    "rabies vaccine",
+    "bordetella vaccine",
+    "DHPP and FVRCP vaccines (listed as free)",
+    "heartworm testing",
+    "microchipping",
+    "FeLV vaccine for cats",
+    "nail trims"
+   ],
+   "eligibility": "3-year rabies requires proof of prior vaccination. Pets must be leashed or in a carrier. The shelter may refuse any animal based on temperament.",
+   "prices": [
+    {
+     "item": "dog package 1 (rabies, distemper, bordetella), 1-year rabies",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog package 1, 3-year rabies",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog package 2 (adds microchip), 1-year rabies",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog package 2, 3-year rabies",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat distemper (DHPP/FVRCP)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog flu vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat combo snap test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim add-on",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve an appointment online through the clinic page; held once a month on listed Saturdays (December 19, 2026, then January 30, 2027 and later dates).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit cards (American Express, Mastercard, Visa, Discover).",
+   "species": "dogs and cats",
+   "src": [
+    "https://furkids.org/vaccination-microchip-clinic",
+    "https://furkids.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
