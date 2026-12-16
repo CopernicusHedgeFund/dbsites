@@ -2015,6 +2015,40 @@
     "https://www.lawrencetwp.com/departments/Health/animal-control-and-rabies-clinic"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "People for Animals Pet Food and Supply Pantries",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Hillside",
+   "street": "401 Hillside Avenue",
+   "zip": "07205",
+   "phone": "(973) 282-0890",
+   "website": "https://pfaonline.org/program/pet-pantries/",
+   "service_area": "Clients of the three People for Animals clinics: Hillside (north Jersey, near Newark), Robbinsville (central) and Millville (south)",
+   "run_by": "nonprofit spay/neuter and wellness clinic organization",
+   "about": "People for Animals keeps a pet food and supply pantry at each of its three New Jersey clinics, including the Hillside clinic that serves the Newark area. Shelves hold food for dogs and cats of all ages plus collars, leashes, carriers and kitty litter. The pantries are meant for clients enrolled in the group's Whole Families Program, which supports pet owners facing emotional and financial hardship so they can keep their animals. The pantries are stocked by community donations of food and supplies, which can be dropped off at the clinics during regular business hours.",
+   "services": [
+    "dog and cat food",
+    "collars and leashes",
+    "pet carriers",
+    "kitty litter",
+    "Whole Families Program support for owners in hardship"
+   ],
+   "eligibility": "Open to clients enrolled in the Whole Families Program.",
+   "prices": [],
+   "booking": "Contact the Hillside clinic at (973) 282-0890 or hillside@pfaonline.org to ask about Whole Families Program enrollment and pantry access.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pfaonline.org/program/pet-pantries/",
+    "https://pfaonline.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2938,6 +2972,82 @@
      "Hopewell Township Animal Control",
      "https://hopewelltwp.org/animalcontrol",
      "not low-cost"
+    ]
+   ]
+  },
+  "Woodbridge": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Woodbridge Township Animal Control Office and Animal Shelter",
+     "https://www.twp.woodbridge.nj.us/495/Animal-Control-Office",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Woodbridge",
+     "https://www.banfield.com/veterinarians/nj/woodbridge/wdb",
+     "not low-cost"
+    ],
+    [
+     "Garden State Veterinary Services Woodbridge",
+     "https://gsvs.org/woodbridge-nj",
+     "already have"
+    ],
+    [
+     "People for Animals",
+     "https://pfaonline.org/",
+     "already have"
+    ],
+    [
+     "Woodbridge Township Health and Human Services",
+     "https://www.twp.woodbridge.nj.us/198/Health-Human-Services",
+     "not low-cost"
+    ],
+    [
+     "Middlesex County rabies clinic calendar",
+     "https://www.middlesexcountynj.gov/Home/Components/Calendar/Event/4403/149",
+     "page would not load"
+    ]
+   ]
+  },
+  "Newark": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Associated Humane Societies Newark Community Pet Clinic",
+     "https://ahscares.org/newark-wellness/",
+     "already have"
+    ],
+    [
+     "Newark Community Healthy Pet Clinic",
+     "https://newarkcommunity.wixsite.com/hpclinic",
+     "closed"
+    ],
+    [
+     "People for Animals Hillside Clinic",
+     "https://pfaonline.org/location/hillside/",
+     "already have"
+    ],
+    [
+     "People for Animals Pet Food and Supply Pantries",
+     "https://pfaonline.org/program/pet-pantries/",
+     "recorded"
+    ],
+    [
+     "VEG Veterinary Emergency Group Millburn",
+     "https://www.veg.com/locations/new-jersey/millburn",
+     "not low-cost"
+    ],
+    [
+     "Liberty Humane Society Clinic",
+     "https://www.libertyhumane.org/clinic",
+     "page would not load"
     ]
    ]
   }
