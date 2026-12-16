@@ -1973,6 +1973,33 @@
     "https://www.wilvet.com/patient-resources/insurance-payment-options"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Rogue Valley Humane Society Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Grants Pass",
+   "website": "https://roguevalleyhumanesociety.org/",
+   "service_area": "Grants Pass and Josephine County area",
+   "run_by": "nonprofit no-kill humane society",
+   "about": "Rogue Valley Humane Society in Grants Pass runs a pet food pantry meant to help owners get by when they need a hand. The society's 2025 year-in-review on its site reports a 93% increase in pet food requests and says the pantry fed an average of 999 cats and 738 dogs each month. The same site also describes a voucher program and a low-cost spay and neuter clinic open to the public. Hours, pickup rules and eligibility for the pantry are not stated on the pages read for this entry.",
+   "services": [
+    "pet food pantry",
+    "pet food for cats and dogs (food bank requests)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the society through the contact page on its website for pantry details.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://roguevalleyhumanesociety.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2850,7 +2877,7 @@
    "date": "2026-12-16",
    "examined": 6,
    "searches": 12,
-   "records_now": 1,
+   "records_now": 2,
    "outcomes": [
     [
      "Rogue Valley Humane Society Spay/Neuter Clinic",
