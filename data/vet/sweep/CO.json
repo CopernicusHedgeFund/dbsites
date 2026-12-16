@@ -3004,6 +3004,104 @@
     "https://www.lpchumanesociety.org/licensing"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "True Companions Animal Shelter & Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Denver",
+   "street": "1000 Inca St.",
+   "zip": "80204",
+   "phone": "303-595-0532",
+   "website": "https://truecompanions.org/",
+   "service_area": "Denver metro; the clinic says you do not need to qualify or live in the area, everyone is welcome",
+   "run_by": "nonprofit no-kill animal shelter (formerly MaxFund)",
+   "about": "True Companions is a Denver nonprofit no-kill shelter that also runs an affordable veterinary clinic for pets with owners. The clinic sells exams, dog and cat spay and neuter surgery, core vaccines, microchips and outpatient parvo treatment at published prices, and income does not have to be proven. Clinic income helps pay for medical care of shelter animals. All clinic services are by appointment only, by phone, and pets must be spayed or neutered to keep receiving care. Urgent care is offered by appointment two afternoons a week.",
+   "services": [
+    "exams",
+    "dog spay and neuter",
+    "cat spay and neuter",
+    "core vaccines for dogs and cats",
+    "microchips",
+    "outpatient parvo treatment",
+    "laser therapy",
+    "urgent and emergency care by appointment on Wednesdays and Thursdays"
+   ],
+   "eligibility": "Everyone is welcome; you do not need to qualify or live in the area. Some 3-year vaccines require qualifying. Surgery needs a $50 presurgical exam and proof of vaccinations. Pets must be spayed or neutered to continue care.",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (by weight)",
+     "price": "$196 - $258",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay (by weight)",
+     "price": "$222 - $318",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$166",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1 year rabies vaccine",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog 1 year DHPP",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat 1 year FVRCP",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TPLO surgery, animals up to 80 lbs",
+     "price": "$4,000 - $4,200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 303-595-0532 or email the clinic; no online appointments. Arriving over 10 minutes late brings a $19.00 fee; missed appointments not canceled 24 hours ahead cost $39.",
+   "hours": "Mon-Fri 8:00 AM - 8:00 PM; urgent and emergency care Wed-Thu 11:00 AM - 5:00 PM by appointment; Sat-Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through CareCredit with approved credit.",
+   "species": "dogs and cats",
+   "src": [
+    "https://truecompanions.org/Clinic-Services",
+    "https://truecompanions.org/Contact-Clinic",
+    "https://maxfund.org/about-the-clinic",
+    "https://maxfund.org/FAQ"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
