@@ -1937,6 +1937,42 @@
     "https://oregonmobilevet.com/payment-options.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Willamette Veterinary Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Corvallis",
+   "street": "1562 SW 3rd Street",
+   "zip": "97333",
+   "phone": "(541) 753-2223",
+   "website": "https://www.wilvet.com/",
+   "service_area": "Corvallis and surrounding Benton County area",
+   "run_by": "private AAHA-accredited veterinary hospital",
+   "about": "Willamette Veterinary Hospital is a general practice in Corvallis that also runs emergency care on site. Its website says the hospital is open 24/7/365 for emergencies, with regular appointment hours of 8:00 AM to 7:00 PM every day of the week. Emergency patients can get blood analysis, X-rays, surgery, fracture repair and medication, and hospitalized patients are kept in a monitored treatment area. The hospital lists CareCredit and Scratch Pay as ways to spread out the cost of care.",
+   "services": [
+    "24-hour emergency care",
+    "blood analysis and diagnostics",
+    "X-rays",
+    "surgery",
+    "fracture repair",
+    "wellness exams"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (541) 753-2223 for emergencies or to book an appointment online.",
+   "hours": "Open 24/7/365 for emergencies; regular hours Mon-Sun 8:00 AM-7:00 PM",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit and Scratch Pay financing accepted (per site).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.wilvet.com/",
+    "https://www.wilvet.com/services/urgent-care/index",
+    "https://www.wilvet.com/patient-resources/insurance-payment-options"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2768,6 +2804,82 @@
     [
      "Linn Veterinary Hospital",
      "https://www.linnveterinaryhospital.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Corvallis": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Willamette Veterinary Hospital",
+     "https://www.wilvet.com/",
+     "recorded"
+    ],
+    [
+     "Heartland Humane Pawsitive Care Clinic",
+     "https://www.heartlandhumane.org/pawsitive-care-clinic",
+     "already have"
+    ],
+    [
+     "OSU Lois Bates Acheson Veterinary Teaching Hospital",
+     "https://vetmed.oregonstate.edu/hospital/small-animal-services",
+     "not low-cost"
+    ],
+    [
+     "Heartland Humane Pet Food Pantry",
+     "https://www.heartlandhumane.org/pet-food-pantry",
+     "page would not load"
+    ],
+    [
+     "Benton County Dog Licensing",
+     "https://re.bentoncountyor.gov/dog-licensing/",
+     "not low-cost"
+    ],
+    [
+     "Heartland Humane Society",
+     "https://heartlandhumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Grants Pass": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Rogue Valley Humane Society Spay/Neuter Clinic",
+     "https://roguevalleyhumanesociety.org/spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Rogue Valley Humane Society Pet Food Pantry",
+     "https://roguevalleyhumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Josephine County Animal Shelter",
+     "https://www.josephinecounty.gov/departments/public_health/animal_shelter/index.php",
+     "not low-cost"
+    ],
+    [
+     "SPCA of Josephine County",
+     "https://www.spcajosephine.org/",
+     "page would not load"
+    ],
+    [
+     "Jo Co Spay & Neuter Fund",
+     "https://bestfriends.org/partners/jo-co-spay-neuter-fund",
+     "page would not load"
+    ],
+    [
+     "Rogue Community College pet resources list",
+     "https://www.roguecc.edu/resourceCenter/petResources.asp",
      "page would not load"
     ]
    ]
