@@ -3279,6 +3279,80 @@
     "https://www.jeffcosheriffco.gov/services/animal-control/resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "NoCo Spay & Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Berthoud",
+   "street": "602 N 2nd St",
+   "zip": "80513",
+   "phone": "970-825-9604",
+   "website": "https://www.nocospayneuter.org/",
+   "service_area": "Northern Colorado; open to the general public and to rescues",
+   "run_by": "private low-cost spay and neuter clinic (NoCo Spay & Neuter LLC)",
+   "about": "A Berthoud clinic that keeps overhead low by focusing on spay and neuter surgery for cats and dogs. It serves the general public at affordable prices and charges rescues and shelters a reduced rate. Surgeries are by advance appointment only, with no walk-ins, on Monday through Wednesday and most Thursdays. Surgery includes an exam, pain medication and a nail trim. Other care is referred to full-service clinics.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "vaccines with surgery only",
+    "microchips",
+    "pre-anesthetic bloodwork",
+    "FeLV/FIV and heartworm tests",
+    "deworming",
+    "online pharmacy for existing patients"
+   ],
+   "eligibility": "Open to the general public; rescues and shelters get reduced rates. Proof of current rabies vaccination required at the appointment or the pet is vaccinated for $26 (under 12 weeks exempt). Dogs spayed at 9 months or older: 30 pounds maximum; dog neuters: 120 pounds maximum; no cryptorchid dog surgeries.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$120",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$105",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "dog neuter under 30 pounds",
+     "price": "$255",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "dog spay under 9 months, under 30 pounds",
+     "price": "$285",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "rabies vaccine 1-year (with surgery)",
+     "price": "$26",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "rabies vaccine 3-year (with surgery)",
+     "price": "$32",
+     "as_shown": "July 2026"
+    },
+    {
+     "item": "pre-anesthetic bloodwork",
+     "price": "$80",
+     "as_shown": "July 2026"
+    }
+   ],
+   "booking": "Call or text 970-825-9604 or email to book an appointment in advance; fill in the new client form by noon the day before. Curbside drop-off 8 to 8:30am.",
+   "hours": "Mon-Wed 8:00am-5:00pm and most Thursdays 8:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "Visa, MasterCard, American Express, cash and checks; CareCredit not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nocospayneuter.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
