@@ -6967,6 +6967,188 @@
     "https://www.russellfeed.com/pages/cleburne"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Animal Emergency Clinic of Conroe",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Conroe",
+   "street": "920 West Dallas Street",
+   "zip": "77301",
+   "phone": "(936) 539-3800",
+   "website": "https://animalhospitalofconroe.com/",
+   "service_area": "Conroe and Montgomery County",
+   "run_by": "private emergency hospital, part of Lakefield Veterinary Group",
+   "about": "Emergency clinic in Conroe that says it is staffed and open around the clock, every day of the year including weekends and holidays, for pets whose regular veterinarian is not available. Appointments are not required, but the clinic asks owners to phone ahead when possible so the team can prepare. It shares a website with the daytime Animal Hospital and Emergency Clinic of Conroe, which keeps weekday hours only.",
+   "services": [
+    "emergency care for pets",
+    "after-hours care when a regular vet is closed"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk-ins accepted any time; phone ahead if possible, (936) 539-3800 or metro line (936) 441-4631.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://animalhospitalofconroe.com/hours-directions/",
+    "https://animalhospitalofconroe.com/emergency-pet-hospital/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texavet Low-Cost Pet Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "vaccines"
+   ],
+   "city": "Houston",
+   "street": "",
+   "zip": "",
+   "phone": "(844) 483-9283",
+   "website": "https://texavet.com/",
+   "service_area": "Greater Houston area, with pop-up clinics in Houston, Spring, Cypress and New Caney",
+   "run_by": "private company running mobile pop-up vaccine clinics",
+   "about": "Texas-owned mobile veterinary service that sets up weekend vaccine clinics in partner store parking lots across the Greater Houston area. A licensed veterinarian is on site at each clinic. No pre-registration: first come, first served. Owners wait in their vehicle after check-in and are called to a table. Clinics offer vaccines, heartworm tests, deworming and flea, tick and heartworm preventives for dogs and cats. Spanish-speaking staff are at every clinic.",
+   "services": [
+    "dog and cat vaccines",
+    "wellness exam included in packages",
+    "heartworm testing",
+    "deworming",
+    "microchips",
+    "flea, tick and heartworm prevention"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog annual package (exam, 1-year rabies, DHPP, leptospirosis, bordetella, heartworm test)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat annual package (exam, 1-year rabies, FVRCP, FeLV)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 2",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 3",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten visit 1",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten visit 2",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten visit 3",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies vaccine (1 year)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment needed; check the posted clinic schedule on the website, bring pets in a climate-controlled vehicle (cats in carriers) and bring prior records if you have them.",
+   "hours": "Weekend clinics at posted locations, for example Saturday 10 AM - 3 PM and Sunday 12 PM - 5 PM; schedule changes weekly",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://texavet.com/",
+    "https://texavet.com/our-packages/",
+    "https://texavet.com/new-clients/",
+    "https://texavet.com/effective-microchipping/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SPCA PETS SNAP of Montgomery County Last Litter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Conroe",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://spcaofmc.rescuegroups.org/info/",
+   "service_area": "Montgomery County, Texas",
+   "run_by": "all-volunteer nonprofit rescue (501(c)(3))",
+   "about": "All-volunteer no-kill rescue serving Montgomery County. Besides rescuing and adopting out animals, its stated mission includes offering a limited number of low-cost spay and neuter surgeries for people who could not otherwise afford to fix their pets, through a program it calls Last Litter. It is not an open-admission shelter. The site does not publish prices, eligibility rules or booking steps for the program.",
+   "services": [
+    "limited low-cost spay/neuter through the Last Litter program",
+    "humane education on spaying and neutering"
+   ],
+   "eligibility": "For people unable to afford spay or neuter otherwise; the number of surgeries is limited.",
+   "prices": [],
+   "booking": "Not stated on the site's main information page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://spcaofmc.rescuegroups.org/info/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8621,6 +8803,92 @@
      "Harris County Public Health",
      "https://publichealth.harriscountytx.gov/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Cedar Hill": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Cedar Hill Animal Care Resources",
+     "https://cedarhilltx.com/2095/Animal-Care-Resources",
+     "page would not load"
+    ],
+    [
+     "Tri-City Animal Shelter (DeSoto)",
+     "https://desototexas.gov/departments/police/animal_control/tri_city_animal_shelter.php",
+     "page would not load"
+    ],
+    [
+     "CityVet Cedar Hill",
+     "https://www.cityvet.com/location/cedar-hill/",
+     "not low-cost"
+    ],
+    [
+     "Dallas Pets Alive",
+     "https://dallaspetsalive.org/pet-support/low-cost-vet-care-resources/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of Dallas County",
+     "https://hsdallascounty.org/",
+     "already have"
+    ],
+    [
+     "Vetsavers Pet Hospital",
+     "https://vetsaverspethospital.com/",
+     "no prices or services published"
+    ],
+    [
+     "Low Cost Pet Vet",
+     "https://www.lowcostpetvet.net/",
+     "already have"
+    ]
+   ]
+  },
+  "Conroe": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Animal Emergency Clinic of Conroe",
+     "https://animalhospitalofconroe.com/",
+     "recorded"
+    ],
+    [
+     "Montgomery County Animal Services Wellness Center",
+     "https://www.mcaspets.org/",
+     "recorded"
+    ],
+    [
+     "Texavet Low-Cost Pet Vaccine Clinics",
+     "https://texavet.com/",
+     "recorded"
+    ],
+    [
+     "SPCA PETS SNAP of Montgomery County",
+     "https://spcaofmc.rescuegroups.org/info/",
+     "recorded"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Texas Litter Control",
+     "https://texaslittercontrol.org/humane-resources",
+     "already have"
+    ],
+    [
+     "Interfaith of The Woodlands",
+     "https://www.interfaithwoodlands.org/",
+     "page would not load"
     ]
    ]
   }
