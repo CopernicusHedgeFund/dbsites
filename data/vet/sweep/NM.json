@@ -85,6 +85,7 @@
    "state": "NM",
    "name": "Santa Fe Animal Shelter Spay/Neuter & Wellness Clinic and CASA Program",
    "kinds": [
+    "bill_help",
     "low_cost_vet",
     "microchip",
     "pet_food",
@@ -93,31 +94,32 @@
    ],
    "city": "Santa Fe",
    "street": "2570-B Camino Entrada",
-   "zip": "",
+   "zip": "87507",
    "phone": "505.474.6422",
-   "website": "https://sfhumanesociety.org/",
-   "service_area": "Santa Fe city and county for CASA assistance; spay/neuter also offered to people outside Santa Fe County",
-   "run_by": "nonprofit animal shelter",
-   "about": "The Santa Fe Animal Shelter runs a low-cost spay and neuter and wellness clinic by appointment with curbside check-in; surgeries are done Tuesday to Thursday and vaccines on Fridays. Its Community Assistance for Santa Fe's Animals (CASA) program is a safety net for guardians in the city or county, offering help with low or no-cost vaccines and spay/neuter, pet food, kennels and more. A CASA food bank provides free food and supplies to qualifying dog and cat guardians.",
+   "website": "https://sfhumanesociety.org/services/veterinary-resources/spay-neuter-wellness-clinic/",
+   "service_area": "Santa Fe city and county (surgery also offered to people outside Santa Fe County; CASA assistance and low-cost vaccine events are for city or county residents)",
+   "run_by": "Santa Fe Animal Shelter (humane society)",
+   "about": "The Santa Fe Animal Shelter runs a low-cost spay/neuter and wellness clinic by appointment only, with curb-side check-in. Surgeries happen Tuesday through Thursday and vaccines on Fridays. Surgery packages include a rabies vaccine and microchip. The shelter also offers free spay/neuter for trapped community cats, and its CASA safety-net program can help city and county guardians with low or no-cost vaccines, spay/neuter, pet food and veterinary financial assistance. A free pet food bank for qualifying dog and cat guardians is run through CASA.",
    "services": [
-    "low-cost spay and neuter for dogs and cats",
-    "vaccines by appointment on Fridays",
-    "microchips at time of surgery",
-    "CASA free pet food bank",
-    "help with vet costs and other pet needs for city and county guardians",
-    "free trap-neuter-return for community cats (up to 4 cats per person per day, Tuesday-Thursday drop-off before 10am)",
-    "heartworm testing",
-    "feline leukemia/FIV testing"
+    "dog and cat spay and neuter",
+    "rabies and distemper vaccines",
+    "bordetella vaccine",
+    "FeLV vaccine and FeLV/FIV test",
+    "heartworm test",
+    "microchips",
+    "free trap-neuter-return for community cats",
+    "CASA pet food bank",
+    "CASA financial assistance for veterinary care"
    ],
-   "eligibility": "CASA help and the food bank are for qualifying guardians living in the City or County of Santa Fe. The clinic also serves people outside Santa Fe County.",
+   "eligibility": "CASA help, the pet food bank and low-cost vaccine events require living in Santa Fe city or county. Surgery is offered to residents outside Santa Fe County as well. Community cat TNR is for Santa Fe city and county residents, limited to 4 cats per person per day.",
    "prices": [
     {
-     "item": "dog neuter (includes rabies, distemper/parvo vaccines, microchip)",
+     "item": "dog neuter surgery (includes rabies, distemper/parvo vaccines, microchip)",
      "price": "$200",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay (includes rabies, distemper/parvo vaccines, microchip)",
+     "item": "dog spay surgery (includes rabies, distemper/parvo vaccines, microchip)",
      "price": "$250",
      "as_shown": "December 2026"
     },
@@ -127,63 +129,63 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "deposit for spay/neuter booking (non-refundable, may be required)",
-     "price": "$50",
+     "item": "rabies vaccine, 1 year",
+     "price": "$15",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog rabies vaccine",
-     "price": "$15 (1 year) / $20 (3 year)",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog DA2PPV (distemper, parvo) vaccine",
-     "price": "$15 (1 year) / $20 (3 year)",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog oral bordetella vaccine",
+     "item": "rabies vaccine, 3 year",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog heartworm test and consultation",
+     "item": "DA2PPV distemper/parvo, 1 year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV distemper/parvo, 3 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP for cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "oral bordetella",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test and consultation",
      "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat rabies vaccine",
-     "price": "$15 (1 year) / $20 (3 year)",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat FVRCP vaccine",
+     "item": "microchip with registration",
      "price": "$15",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat FeLV vaccine",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat feline leukemia/FIV test",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip with registration (stand-alone)",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "community cat trap-neuter-return (Santa Fe city and county residents)",
-     "price": "Free",
+     "item": "community cat spay/neuter with vaccines and microchip (TNR)",
+     "price": "free",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Clinic: by appointment only, text 505.474.6422 Tue-Fri 7am-5pm. CASA: call 505.983.4309 ext. 1606 or text 505.528.0429 (texts only); food bank questions by email.",
-   "hours": "Clinic appointments Tue-Fri 7am-5pm",
+   "booking": "Text 505.474.6422 Tuesday-Friday 7am-5pm to book. A $50 cancellation deposit may be required for surgery. Community cats are dropped off before 10am Tuesday-Thursday. For CASA call 505.983.4309 ext. 1606 or text 505.528.0429.",
+   "hours": "Clinic phone/text Tue-Fri 7am-5pm; surgeries Tue-Thu; vaccines Fri",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -465,49 +467,43 @@
    "state": "NM",
    "name": "Thaw Animal Hospital (Santa Fe Animal Shelter)",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "dental",
     "euthanasia",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Santa Fe",
    "street": "100 Caja del Rio Road",
    "zip": "87507",
    "phone": "505.983.2755",
    "website": "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/",
-   "service_area": "Santa Fe area; open to the public",
-   "run_by": "nonprofit animal shelter (Santa Fe Animal Shelter)",
-   "about": "Thaw Animal Hospital is the full-service veterinary hospital run by the Santa Fe Animal Shelter, and all of its proceeds go to support the shelter's homeless animals. It treats the public's pets by appointment on weekdays and offers a sliding scale for clients who qualify by income. It does not stay open around the clock and refers after-hours emergencies to Turquoise Trail Urgent Care.",
+   "service_area": "Santa Fe",
+   "run_by": "Santa Fe Animal Shelter (humane society)",
+   "about": "Full-service veterinary hospital on the Santa Fe Animal Shelter campus that describes its care as affordable; all proceeds support homeless animals. It offers wellness care, vaccines, microchips, dental care, in-house diagnostics, soft tissue surgery and spay/neuter. As of the page date it is not scheduling new clients, only recent shelter adoptions and new pets of current clients. It is not open around the clock and refers after-hours emergencies to Turquoise Trail Veterinary Urgent Care.",
    "services": [
-    "routine wellness care",
+    "wellness exams",
     "vaccines",
     "microchips",
-    "heartworm prevention and treatment",
-    "flea and tick prevention",
     "dental care",
-    "in-house diagnostics",
-    "pharmacy",
+    "in-house lab and digital x-ray",
     "soft tissue surgery",
-    "spaying and neutering",
-    "acupuncture",
-    "chiropractic",
-    "humane euthanasia and cremation",
-    "nutritional counseling"
+    "spay and neuter",
+    "pharmacy"
    ],
-   "eligibility": "Sliding scale is for income-qualified clients; proof of need is required.",
+   "eligibility": "Currently open only to recent Santa Fe Animal Shelter adopters and new pets of existing clients; no new clients. Sliding scale for income-qualified clients with proof of need.",
    "prices": [
     {
-     "item": "scheduled office visit (starting price)",
+     "item": "scheduled office visit (starting at)",
      "price": "$75",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "By appointment only: call 505.983.2755. A deposit is required to secure the appointment; cancellations under 24 hours forfeit it.",
-   "hours": "Mon-Fri 8am-6pm, by appointment only",
+   "booking": "Call 505.983.2755 or email the hospital; appointment required and a deposit secures it (forfeited if cancelled under 24 hours).",
+   "hours": "Mon-Fri 8am-6pm, by appointment",
    "open_24h_confirmed": false,
-   "payment": "Payment due at time of service; cash and major credit and debit cards (photo ID required for cards), no checks; CareCredit accepted; sliding scale for income-qualified clients; pet insurance reimbursement invoices available.",
+   "payment": "Cash and major credit/debit cards (photo ID required for cards), no checks; CareCredit accepted; sliding scale for income-qualified clients; pet insurance reimbursement possible.",
    "species": "",
    "src": [
     "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/"
@@ -737,6 +733,108 @@
     "https://www.farmingtonnm.gov/173/Animal-Shelter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Mosaic Animal Emergency & Specialty Hospital",
+   "kinds": [
+    "emergency_24h",
+    "bill_help"
+   ],
+   "city": "Santa Fe",
+   "street": "2001 Vivigen Way",
+   "zip": "87505",
+   "phone": "505.416.5840",
+   "website": "https://www.mosaicanimalemergency.com/",
+   "service_area": "Santa Fe and Northern New Mexico",
+   "run_by": "independent veterinary emergency hospital with a nonprofit assistance fund (Mosaic SAVES)",
+   "about": "Independent emergency and specialty animal hospital in Santa Fe that says it is the city's only hospital open 24 hours a day, 365 days a year. No appointment is needed for emergency care, though the team asks owners to call ahead if there is time. Staff discuss the cost of care with the owner up front and payment is due when services are provided. The hospital also runs Mosaic SAVES, a nonprofit fund that gives financial relief to local pet owners facing hardship because of a life-threatening pet emergency.",
+   "services": [
+    "24/7 emergency and critical care",
+    "emergency and specialty veterinary care",
+    "Mosaic SAVES financial assistance fund for emergency bills"
+   ],
+   "eligibility": "Mosaic SAVES applicants must bring the pet in for an exam and complete an application at the hospital; the fund is for pet owners in financial hardship facing a life-threatening emergency.",
+   "prices": [],
+   "booking": "Walk in any time; no appointment needed for emergencies. Calling 505.416.5840 ahead is encouraged. New client registration form can be filled in online beforehand. To apply for Mosaic SAVES, call or visit the hospital.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "Cash, debit, Visa, MasterCard, American Express, Cherry, CareCredit, VetBilling, Scratch Pay; Mosaic SAVES fund for hardship cases.",
+   "species": "",
+   "src": [
+    "https://www.mosaicanimalemergency.com/",
+    "https://www.mosaicanimalemergency.com/pet-parents",
+    "https://www.mosaicanimalemergency.com/mosaic-saves"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Belen": {
+   "date": "2026-12-16",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Belen low-cost spay/neuter and vaccine pages",
+     "https://www.belen-nm.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Valencia County Animal Services",
+     "https://www.valencianm.gov/animal-services/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Coalition of New Mexico",
+     "https://bestfriends.org/partners/spay-neuter-coalition-new-mexico",
+     "already have"
+    ],
+    [
+     "Los Lunas Animal Control",
+     "https://www.loslunasnm.gov/1034/Animal-Control",
+     "page would not load"
+    ]
+   ]
+  },
+  "Santa Fe": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Santa Fe Animal Shelter Spay/Neuter & Wellness Clinic and CASA",
+     "https://sfhumanesociety.org/",
+     "updated"
+    ],
+    [
+     "Thaw Animal Hospital",
+     "https://sfhumanesociety.org/services/veterinary-resources/thaw-animal-hospital/",
+     "updated"
+    ],
+    [
+     "Mosaic Animal Emergency & Specialty Hospital",
+     "https://www.mosaicanimalemergency.com/",
+     "recorded"
+    ],
+    [
+     "The Food Depot",
+     "https://www.thefooddepot.org/",
+     "no prices or services published"
+    ],
+    [
+     "Turquoise Trail Veterinary Urgent Care",
+     "https://www.turquoisetrailvet.com/",
+     "not low-cost"
+    ],
+    [
+     "RezDawg Rescue",
+     "https://www.rezdawgrescue.org/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
