@@ -420,12 +420,12 @@
    "state": "ID",
    "name": "Companions Animal Center",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
     "euthanasia",
-    "pet_food"
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Hayden",
    "street": "10275 N Atlas Rd",
@@ -434,10 +434,11 @@
    "website": "https://www.companionsanimalcenter.org/",
    "service_area": "Kootenai County, Idaho (Hayden, Coeur d'Alene, Dalton Gardens, Post Falls); the food pantry requires Kootenai County residency",
    "run_by": "nonprofit animal shelter (501(c)(3), formerly Kootenai Humane Society)",
-   "about": "Companions Animal Center is a nonprofit shelter in Hayden that also runs public clinics by appointment. It offers a low-cost spay and neuter clinic for healthy dogs and cats, a weekly vaccine and microchip clinic, appointment-only euthanasia for owners who cannot afford a private practice, and a monthly pet food pantry for Kootenai County households facing financial hardship. Pre-payment by card is required when an appointment is booked.",
+   "about": "Companions Animal Center is a nonprofit shelter in Hayden that also runs public clinics by appointment. It offers a low-cost spay and neuter clinic for healthy dogs and cats, an extremely low-cost feral cat spay and neuter day on Tuesdays and Thursdays, a weekly vaccine and microchip clinic, appointment-only euthanasia for owners who cannot afford a private practice, and a monthly pet food pantry for Kootenai County households facing financial hardship. Card pre-payment is required at booking.",
    "services": [
     "spay and neuter for healthy dogs and cats",
-    "feral cat spay and neuter",
+    "feral cat spay and neuter with ear-tip and rabies vaccine",
+    "live trap rental for feral cat trapping",
     "vaccines (rabies, DA2PP, bordetella, FVRCP)",
     "microchipping",
     "flea prevention and deworming",
@@ -445,56 +446,16 @@
     "euthanasia by appointment",
     "pet food pantry"
    ],
-   "eligibility": "Spay/neuter and vaccine clinics are for healthy dogs and cats only; pets must be at least 16 weeks old for surgery, and spay is not offered for female dogs 7 years and older or female cats 10 years and older. Food pantry: live in Kootenai County and receive federal or state assistance or meet federal poverty income guidelines; photo ID, proof of residency and benefits documentation required; applications reviewed every six months.",
+   "eligibility": "Spay/neuter and vaccine clinics are for healthy dogs and cats only; pets must be at least 16 weeks old for surgery, and spay is not offered for female dogs 7 years and older or female cats 10 years and older. Feral cats: two appointments per person per day, one cat per trap or hard carrier. Food pantry: live in Kootenai County and receive federal or state assistance or meet federal poverty income guidelines; photo ID, proof of residency and benefits documentation required; applications reviewed every six months.",
    "prices": [
     {
-     "item": "dog spay, under 25 lb",
-     "price": "$145",
+     "item": "feral cat spay or neuter (includes rabies vaccine)",
+     "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay, 26-50 lb",
-     "price": "$165",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 51-80 lb",
-     "price": "$200",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 81-100 lb",
-     "price": "$225",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay, 101+ lb",
-     "price": "$275",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, under 25 lb",
-     "price": "$135",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 26-50 lb",
-     "price": "$155",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 51-80 lb",
-     "price": "$190",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 81-100 lb",
-     "price": "$215",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter, 101+ lb",
-     "price": "$275",
+     "item": "live trap rental, 10 days (refundable deposit)",
+     "price": "$75",
      "as_shown": "December 2026"
     },
     {
@@ -508,37 +469,47 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
-     "price": "$30",
+     "item": "dog spay, under 25 lb",
+     "price": "$145",
      "as_shown": "December 2026"
     },
     {
-     "item": "DA2PP or FVRCP vaccine",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "bordetella vaccine (dogs)",
-     "price": "$30",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "flea prevention",
-     "price": "$10",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip",
-     "price": "$30",
+     "item": "dog neuter, under 25 lb",
+     "price": "$135",
      "as_shown": "December 2026"
     },
     {
      "item": "euthanasia",
      "price": "$65",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "remains disposition without euthanasia, dog or cat under 25 lb",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "remains disposition without euthanasia, dog or cat 26-50 lb",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "remains disposition without euthanasia, dog or cat 51+ lb",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter, vaccines and microchips are by appointment only, booked online or by phone at 208.772.4019. Vaccine clinic runs every Wednesday 12-5 pm in five-minute slots. Spay/neuter drop-off is 8:00-8:45 AM. Euthanasia is by appointment on Tuesdays and Thursdays.",
+   "booking": "Spay/neuter, vaccines and microchips are by appointment only, booked online or by phone at 208.772.4019. Vaccine clinic runs every Wednesday 12-5 pm in five-minute slots. Spay/neuter drop-off is 8:00-8:45 AM; feral check-in is 8:45-9:00 AM with same-day pick-up at 5:30 pm. Feral surgery and euthanasia are by appointment on Tuesdays and Thursdays.",
    "hours": "Tue-Sat 12-6 pm, Sun 12-4 pm, closed Mondays",
    "open_24h_confirmed": false,
    "payment": "Payment in full by credit card is charged when the appointment is booked.",
@@ -548,7 +519,9 @@
     "https://www.companionsanimalcenter.org/vaccination-microchip",
     "https://www.companionsanimalcenter.org/food-pantry",
     "https://www.companionsanimalcenter.org/euthanasia",
-    "https://www.companionsanimalcenter.org/contact-us"
+    "https://www.companionsanimalcenter.org/contact-us",
+    "https://www.companionsanimalcenter.org/spay-neuter-clinic",
+    "https://www.companionsanimalcenter.org/feral-spay/neuter"
    ],
    "checked": "December 2026"
   },
@@ -1252,6 +1225,92 @@
     [
      "Mountain View Veterinary Hospital",
      "https://clinics.thepets.net/idaho/pocatello/mountain-view-veterinary-hospital",
+     "page would not load"
+    ]
+   ]
+  },
+  "Coeur d'Alene": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Companions Animal Center",
+     "https://companionsanimalcenter.org/",
+     "updated"
+    ],
+    [
+     "Help Every Little Paw",
+     "https://www.helpeverylittlepaw.org/",
+     "closed"
+    ],
+    [
+     "Alpine Animal Hospital",
+     "https://www.alpineanimalhospitalcda.com/",
+     "not low-cost"
+    ],
+    [
+     "Emergency Veterinary Hospital of Coeur d'Alene",
+     "https://www.ervetcda.com/",
+     "not low-cost"
+    ],
+    [
+     "Aspen Veterinary Service",
+     "https://www.emergencypetcare.org/",
+     "not low-cost"
+    ],
+    [
+     "Kootenai County government",
+     "https://www.kcgov.us/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Nampa": {
+   "date": "2026-12-16",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Canyon County Animal Services FAQ",
+     "https://www.canyoncounty.id.gov/animal-services-faq/",
+     "no prices or services published"
+    ],
+    [
+     "West Valley Humane Society",
+     "https://westvalleyhumanesociety.org/",
+     "page would not load"
+    ],
+    [
+     "Idaho Domestic Animal Welfare Group",
+     "https://idawg.org/",
+     "page would not load"
+    ],
+    [
+     "Lake Lowell Animal Rescue",
+     "https://www.lakelowellanimalrescue.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Nampa Animal Control",
+     "https://www.cityofnampa.us/665/Animal-Control",
+     "page would not load"
+    ],
+    [
+     "Idaho Veterinary Hospital",
+     "https://www.idahoveterinaryhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Lake Shore Animal Hospital",
+     "https://www.lakeshoreanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Pet Haven",
+     "https://pethaven.org/",
      "page would not load"
     ]
    ]
