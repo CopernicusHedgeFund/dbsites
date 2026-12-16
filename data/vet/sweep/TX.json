@@ -7149,6 +7149,38 @@
     "https://spcaofmc.rescuegroups.org/info/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Montgomery County Animal Services Wellness Center",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Conroe",
+   "street": "8535 Hwy 242",
+   "zip": "77385",
+   "phone": "(936) 442-7738",
+   "website": "https://www.mcaspets.org/wellness-center",
+   "service_area": "Montgomery County, Texas; for owned pets",
+   "run_by": "county animal shelter (Montgomery County Animal Services)",
+   "about": "The county animal shelter, located on Highway 242 in Conroe near The Woodlands, now runs a low-cost wellness service for pets that have owners. Visits are preventive only and happen by appointment on set weekly days. The shelter states that it does not see sick or injured animals, that this is not the sick clinic for fosters or adopters, and that spay and neuter is not available through the service at this time. Days and hours are subject to change, so confirm on the page before booking.",
+   "services": [
+    "preventive wellness services for owned pets",
+    "appointment-based wellness visits (Wednesdays and Saturdays)"
+   ],
+   "eligibility": "Owned pets only. Not a sick clinic: sick or injured animals must see a regular veterinarian. No spay/neuter offered at this time.",
+   "prices": [],
+   "booking": "Appointments are required and are booked online through the shelter's wellness booking page; questions by email to shelter.counter@mctx.org.",
+   "hours": "Wednesdays 9am-1pm and Saturdays 8am-12pm, by appointment only",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "owned pets",
+   "src": [
+    "https://www.mcaspets.org/wellness-center",
+    "https://www.mcaspets.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -8853,7 +8885,7 @@
    "date": "2026-12-16",
    "examined": 7,
    "searches": 12,
-   "records_now": 2,
+   "records_now": 3,
    "outcomes": [
     [
      "Animal Emergency Clinic of Conroe",
