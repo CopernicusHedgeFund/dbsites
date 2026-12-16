@@ -1107,6 +1107,309 @@
     "https://veterinaryemergencygroup.com/locations/greenville-sc"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "PETSinc Low-Cost Veterinary Hospital and Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "West Columbia",
+   "street": "300 Orchard Drive",
+   "zip": "29170",
+   "phone": "803-739-9333",
+   "website": "https://petsinc.org/",
+   "service_area": "Lexington and Richland counties and the wider Midlands; open to the public",
+   "run_by": "nonprofit no-kill shelter (PETS Inc of the Midlands)",
+   "about": "PETSinc is a nonprofit no-kill shelter in West Columbia that also runs a low-cost veterinary hospital and clinic open to the public. The clinic handles wellness and sick exams, vaccines, spay and neuter surgery, dental work, heartworm treatment and microchips for dogs and cats, and a pharmacy on the same grounds sells flea and heartworm preventives. New patients must have an exam before other services. Appointments are requested online or by phone, and walk-ins are welcome though scheduled visits are served faster. Payment plans are offered through Cherry.",
+   "services": [
+    "wellness exams",
+    "sick and emergency walk-in exams",
+    "spay and neuter for dogs and cats",
+    "core vaccines",
+    "dental cleanings and extractions",
+    "heartworm testing and treatment",
+    "microchips",
+    "on-site pharmacy",
+    "mobile veterinary unit",
+    "holistic and alternative medicine clinic"
+   ],
+   "eligibility": "Open to the public. New patients or pets without prior PETSinc paperwork must receive an exam before other services. Dogs and cats.",
+   "prices": [
+    {
+     "item": "dog wellness exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat wellness exam",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "comprehensive or sick exam",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "emergency or walk-in exam",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 40 lbs",
+     "price": "$335",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40-80 lbs",
+     "price": "$435",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 80 lbs",
+     "price": "$535",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 40 lbs",
+     "price": "$255",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 40-80 lbs",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 80 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-dental exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning (starts at)",
+     "price": "$525",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm treatment consultation",
+     "price": "$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the website or call 803-739-9333; walk-ins welcome. A $25 deposit is required for routine and surgery appointments and $105 for emergency or sick appointments, applied to the bill; rescheduling once needs 24 hours notice.",
+   "hours": "Mon-Fri 9am-6pm (closed 1-2pm for lunch); closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through Cherry (application, no hard credit check; may include 0% APR).",
+   "species": "dogs and cats",
+   "src": [
+    "https://petsinc.org/",
+    "https://petsinc.org/low-cost-veterinary-hospital/",
+    "https://petsinc.org/vaccinations-wellness/",
+    "https://petsinc.org/surgical-services/",
+    "https://petsinc.org/pet-dental-services/",
+    "https://petsinc.org/veterinary-payment-plans/",
+    "https://petsinc.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Humane Society of South Carolina Spay/Neuter/Vaccine Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Columbia",
+   "street": "405 Greenlawn Drive",
+   "zip": "29209",
+   "phone": "803-783-1267",
+   "website": "https://humanesc.org/",
+   "service_area": "Columbia and the Midlands; open to the public",
+   "run_by": "nonprofit humane society (501c3)",
+   "about": "The Humane Society of South Carolina is a Columbia nonprofit whose stated mission is ending cruelty, neglect and overpopulation through lower-cost spay and neuter surgery. Its clinic on Greenlawn Drive does spay and neuter for dogs and cats and offers vaccines, heartworm tests and microchips during weekday morning hours. It also supports feral cat colony management, with a reduced feral cat price and humane traps and carriers available for the public. A second clinic operates in Florence. Surgery has weight and age limits listed on the fee page.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral cat spay and neuter",
+    "rabies and core vaccines",
+    "heartworm testing",
+    "microchips",
+    "trap-neuter-vaccinate-return support",
+    "humane trap and carrier loans"
+   ],
+   "eligibility": "Surgery not accepted for male dogs over 100 lbs, female dogs over 59 lbs, or any pet older than 7 years.",
+   "prices": [
+    {
+     "item": "dog spay under 39.9 lbs",
+     "price": "$160.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40 lbs and over",
+     "price": "$210.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 39.9 lbs",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat surgery",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 year)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "AKC microchip with registration",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or call 803-783-1267. A deposit is required for surgery ($50 dogs, $30 cats) and $15 for vaccine visits, refundable with 48 hours notice (feral cats excluded). Surgery drop-off daily 7:00-8:00am.",
+   "hours": "Office Mon-Thu 8:30am-5:00pm; vaccines Mon-Thu 8:30-11:30am; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesc.org/",
+    "https://humanesc.org/fee-list/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Animal Mission Spay/Neuter Voucher Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Columbia",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://animalmission.org/",
+   "service_area": "Richland County residents (Lexington County voucher distribution is paused); vouchers accepted at 30+ Midlands veterinary practices",
+   "run_by": "nonprofit (501c3)",
+   "about": "Animal Mission is a Columbia nonprofit that pays part of the cost of spay and neuter surgery through vouchers for Richland County pet owners rather than operating a clinic. Owners book surgery at a participating veterinarian or high-volume clinic, then collect a voucher in person at Columbia Animal Services with proof of residency, or request one online. Separate vouchers help with trap-neuter-return of community cats. The program is funded by donations, and people who can pay in full are asked to do so. The Lexington County voucher program is currently paused.",
+   "services": [
+    "spay and neuter vouchers for dogs and cats",
+    "trap-neuter-return vouchers for community cats",
+    "limited monthly vouchers for rescues"
+   ],
+   "eligibility": "Richland County residents; proof of residency required (driver's license, government ID, current utility bill or lease). Vouchers are for pet owners, not rescues, unless authorized. Lexington County distribution paused.",
+   "prices": [
+    {
+     "item": "cat spay voucher discount",
+     "price": "$55 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter voucher discount",
+     "price": "$30 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay voucher discount",
+     "price": "$75 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter voucher discount",
+     "price": "$50 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR voucher discount",
+     "price": "$32 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve the surgery date first, then pick up a voucher at Columbia Animal Services, 127 Humane Lane (Mon-Fri noon-5pm, Sat 9am-4pm) or request online; present it at the time of service. Richland County residents can also call 803-929-6000.",
+   "hours": "Voucher pickup Mon-Fri noon-5pm, Sat 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalmission.org/",
+    "https://animalmission.org/spay-neuter/",
+    "https://animalmission.org/trap-neuter-return/",
+    "https://www.richlandcountysc.gov/Utilities-Services/Animals/Pet-Laws-and-Help/SpayNeuter-Voucher"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1249,6 +1552,82 @@
      "Meals on Wheels of Greenville pet food program",
      "https://mealsonwheelsamerica.org/take-action/senior-pet-support",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Lexington": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "PETSinc Low-Cost Veterinary Hospital and Clinic",
+     "https://petsinc.org/",
+     "recorded"
+    ],
+    [
+     "Animal Mission",
+     "https://animalmission.org/",
+     "recorded"
+    ],
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/",
+     "already have"
+    ],
+    [
+     "Lexington County Animal Services",
+     "https://www.lex-co.sc.gov/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Lexington Square",
+     "https://urgentvet.com/location/lexington-square-sc/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Lexington",
+     "https://www.banfield.com/locations/veterinarians/sc/lexington/lxn",
+     "not low-cost"
+    ]
+   ]
+  },
+  "West Columbia": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "PETSinc Low-Cost Veterinary Hospital and Clinic",
+     "https://petsinc.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of South Carolina",
+     "https://humanesc.org/",
+     "recorded"
+    ],
+    [
+     "Animal Mission",
+     "https://animalmission.org/",
+     "recorded"
+    ],
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/",
+     "already have"
+    ],
+    [
+     "Columbia Animal Services",
+     "https://animalservices.columbiasc.gov/",
+     "no prices or services published"
+    ],
+    [
+     "South Carolina Veterinary Specialists and Emergency Care",
+     "https://scvsec.com/",
+     "page would not load"
     ]
    ]
   }
