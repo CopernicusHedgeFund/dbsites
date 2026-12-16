@@ -257,11 +257,11 @@
    "state": "NJ",
    "name": "Associated Humane Societies Newark Community Pet Clinic",
    "kinds": [
-    "low_cost_vet",
-    "vaccines",
-    "microchip",
     "euthanasia",
-    "spay_neuter"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Newark",
    "street": "124 Evergreen Ave",
@@ -315,6 +315,101 @@
     {
      "item": "euthanasia with group cremation",
      "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "technician visit",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper DAPP vaccine (dog)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX canine SNAP test",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm canine SNAP test",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV/heartworm SNAP test",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urinalysis",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "young wellness standard bloodwork",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "senior (7+ years) wellness standard bloodwork",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim (proof of rabies vaccine required)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear testing and cleaning",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia with private cremation",
+     "price": "$350.00",
      "as_shown": "December 2026"
     }
    ],
