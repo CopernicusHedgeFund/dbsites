@@ -1073,6 +1073,40 @@
     "https://spartanburghumane.org/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "VEG Greenville (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Greenville",
+   "street": "1025 Woodruff Road",
+   "zip": "29607",
+   "phone": "(864) 671-4392",
+   "website": "https://veterinaryemergencygroup.com/locations/greenville-sc",
+   "service_area": "Greenville, Taylors and the surrounding Upstate",
+   "run_by": "private emergency hospital group",
+   "about": "VEG Greenville is an emergency room and urgent care clinic for pets on Woodruff Road in Greenville, about a short drive from Taylors. The hospital's own page says it is open 24/7 and tells owners to call and speak with a veterinarian. It says it treats everything from accident wounds and vomiting to complex surgeries, and sees exotic pets as well as dogs and cats. It is a full-price emergency hospital, so no fee schedule is published on the page; owners should ask about costs and payment when they call.",
+   "services": [
+    "24/7 emergency room care",
+    "urgent care",
+    "emergency surgery",
+    "care for exotic pets",
+    "phone consult with a veterinarian"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (864) 671-4392 and speak with a veterinarian before or on the way in.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://veterinaryemergencygroup.com/lp/greenville",
+    "https://veterinaryemergencygroup.com/locations/greenville-sc"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1144,6 +1178,77 @@
      "Hewitt Animal Hospital",
      "https://www.thrivepetcare.com/locations/south-carolina/florence/hewitt-animal-hospital",
      "page would not load"
+    ]
+   ]
+  },
+  "Goose Creek": {
+   "date": "2026-12-16",
+   "examined": 5,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Berkeley Animal Center",
+     "https://animalcenter.berkeleycountysc.gov/",
+     "page would not load"
+    ],
+    [
+     "Berkeley County Trap Neuter Vaccinate Return program",
+     "https://sites.google.com/view/berkeleytnvr",
+     "page would not load"
+    ],
+    [
+     "Charleston Animal Society Toby's Fund",
+     "https://charlestonanimalsociety.org/Tobys-Fund/",
+     "no prices or services published"
+    ],
+    [
+     "Charleston Animal Society Berkeley Campus TVAR Program",
+     "https://charlestonanimalsociety.org/",
+     "already have"
+    ],
+    [
+     "SC Department of Public Health rabies vaccination clinics",
+     "https://dph.sc.gov/diseases-conditions/infectious-diseases/animal-borne-diseases/rabies/rabies-vaccination",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Taylors": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Greenville County Animal Care Clinic",
+     "https://greenvillecountysc.gov/ACS/VeterinaryCare.aspx",
+     "already have"
+    ],
+    [
+     "No Empty Bowls Pet Food Pantry",
+     "https://greenvillecountysc.gov/ACS/foodpantry.aspx",
+     "already have"
+    ],
+    [
+     "Greenville Humane Society",
+     "https://www.greenvillehumane.com/vaccine-clinic/",
+     "already have"
+    ],
+    [
+     "VEG Greenville",
+     "https://veterinaryemergencygroup.com/lp/greenville",
+     "recorded"
+    ],
+    [
+     "ReadyVets Veterinary Urgent Care",
+     "https://www.petinsurancereview.com/find-a-vet/sc/taylors/readyvets-veterinary-urgent-care",
+     "not low-cost"
+    ],
+    [
+     "Meals on Wheels of Greenville pet food program",
+     "https://mealsonwheelsamerica.org/take-action/senior-pet-support",
+     "no prices or services published"
     ]
    ]
   }
