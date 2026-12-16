@@ -532,6 +532,100 @@
     "https://www.florencecountysc.gov/offices/environmental-services/commcatpro/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Humane Society of North Myrtle Beach Pet Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "North Myrtle Beach",
+   "street": "409 Bay Street",
+   "zip": "29582",
+   "phone": "(843) 249-4948",
+   "website": "https://humanesocietynmb.org/",
+   "service_area": "North Myrtle Beach and the Grand Strand; public can book",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of North Myrtle Beach runs a low-cost pet wellness clinic open to the public by appointment only. It offers vaccines, heartworm and feline leukemia/FIV testing, preventatives and microchips, each with a $20 exam fee and a nonrefundable $20 deposit. As of its December 2026 page, spay and neuter surgery is not being offered at this time. The society also offers discounted clinic services to registered 501(c)(3) rescues.",
+   "services": [
+    "canine and feline vaccines",
+    "rabies vaccine",
+    "heartworm testing",
+    "feline leukemia/FIV/heartworm testing",
+    "flea and heartworm preventatives",
+    "microchipping with registration"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "canine DHPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine leptospirosis vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DHLPP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia/FIV/heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee required for all services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nonrefundable deposit required for all services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only, no walk-ins; book online through the clinic page. Cats must be in a carrier and dogs on a leash.",
+   "hours": "Shelter office: 11 am-5 pm Monday-Wednesday, Friday, Saturday; closed Thursday and Sunday",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit at time of service",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietynmb.org/clinic/",
+    "https://humanesocietynmb.org/microchip/",
+    "https://humanesocietynmb.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
