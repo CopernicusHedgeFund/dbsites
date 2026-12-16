@@ -526,6 +526,161 @@
     "https://www.verchawaii.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "HI",
+   "name": "Finley Fort Foundation",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Honolulu",
+   "street": "600 Queen St",
+   "zip": "96813",
+   "phone": "",
+   "website": "https://finleyfortfoundation.org/",
+   "service_area": "Hawaii pet owners statewide",
+   "run_by": "nonprofit foundation",
+   "about": "Honolulu-based foundation set up in memory of a dog named Finley. It gives financial help to Hawaii families whose pets face medical emergencies and cannot afford treatment, and it also funds scholarships for Hawaii veterinary students. The site says it is currently reviewing applications and funding emergency requests. The foundation's stated vision is that every family in Hawaii and their pets can reach quality care and qualified veterinarians. It also describes partnering with local businesses to help Hawaii practices bring in advanced treatment technology, and it accepts donations through its website.",
+   "services": [
+    "emergency veterinary financial assistance",
+    "memorial assistance",
+    "veterinary student scholarships"
+   ],
+   "eligibility": "For families in financial hardship during their pet's treatment. The online application asks about household income, insurance and other assistance, and says it is for upcoming or in-progress treatment only, not reimbursement of completed or paid bills; the pet's owner must apply, not a third party.",
+   "prices": [],
+   "booking": "Apply online through the Emergency Assistance application form; the clinic must be able to take online payments from the foundation. Responses can take up to 5 business days.",
+   "hours": "Mon-Fri 9AM-6PM; Sat 9AM-12PM; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (dogs and cats shown in examples)",
+   "src": [
+    "https://finleyfortfoundation.org/",
+    "https://www.finleyfortfoundation.org/emergency-assistance",
+    "https://www.finleyfortfoundation.org/contact",
+    "https://form.jotform.com/212336583276055"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "US",
+   "name": "FACE Foundation (Foundation for Animal Care and Education)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "San Diego",
+   "street": "10505 Sorrento Valley Road #175",
+   "zip": "92121",
+   "phone": "858-450-FACE (3223)",
+   "website": "https://face4pets.org/",
+   "service_area": "nationwide",
+   "run_by": "501(c)(3) charity",
+   "about": "San Diego charity that pays for critical veterinary care when a family cannot afford it, with the goal of ending euthanasia caused by financial hardship. It says it has granted over $12.2M since 2006 and helped 5,163 pets through partner veterinarians. It works through a network of partner veterinary hospitals and says its mission is to end pet loss due to financial hardship. Families apply through the foundation's online application, and the office lists an emergency-only protocol for after-hours coverage around holidays.",
+   "services": [
+    "financial grants for critical veterinary care",
+    "partner veterinary hospital network",
+    "after-hours emergency assistance protocol"
+   ],
+   "eligibility": "Supports low-income families, seniors, veterans, military families, people experiencing homelessness, students, disabled individuals and working families who have exhausted other options and risk losing their pet.",
+   "prices": [],
+   "booking": "Apply for assistance online through the Get Help page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://face4pets.org/",
+    "https://face4pets.org/?p=17953",
+    "https://face4pets.org/apply"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Kaneohe": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hawaiian Humane Society Spay/Neuter and Pet Kokua",
+     "https://hawaiianhumane.org/",
+     "already have"
+    ],
+    [
+     "Hawaiian Humane Society Pet Food Bank",
+     "https://hawaiianhumane.org/pet-food-bank/",
+     "already have"
+    ],
+    [
+     "VCA Kaneohe Animal Hospital",
+     "https://vcahospitals.com/kaneohe/hospital",
+     "not low-cost"
+    ],
+    [
+     "Oahu SPCA",
+     "https://oahuspca.org/",
+     "page would not load"
+    ],
+    [
+     "Finley Fort Foundation",
+     "https://finleyfortfoundation.org/",
+     "recorded"
+    ],
+    [
+     "FACE Foundation",
+     "https://face4pets.org/",
+     "recorded"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Kihei": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Maui Humane Society Community Spay/Neuter",
+     "https://www.mauihumanesociety.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Maui Humane Society Mobile Clinic and Chip and Chill",
+     "https://www.mauihumanesociety.org/pet-microchipping/",
+     "already have"
+    ],
+    [
+     "South Maui Animal Clinic",
+     "https://www.thrivepetcare.com/locations/hawaii/kihei/south-maui-animal-clinic",
+     "page would not load"
+    ],
+    [
+     "Central Maui Animal Clinic",
+     "https://thrivepetcare.com/locations/hawaii/kahului/central-maui-animal-clinic",
+     "page would not load"
+    ],
+    [
+     "Maui Food Bank",
+     "https://mauifoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Finley Fort Foundation",
+     "https://finleyfortfoundation.org/",
+     "recorded"
+    ],
+    [
+     "FACE Foundation",
+     "https://face4pets.org/",
+     "recorded"
+    ]
+   ]
+  }
+ }
 }
