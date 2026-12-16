@@ -2919,6 +2919,91 @@
     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Denkai Veterinary Clinic & Animal Sanctuary",
+   "kinds": [
+    "low_cost_vet",
+    "mobile_clinic",
+    "pet_food"
+   ],
+   "city": "Durango",
+   "street": "1401 Main Avenue",
+   "zip": "81301",
+   "phone": "(970) 217-1457",
+   "website": "https://denkaisanctuary.org/",
+   "service_area": "Four Corners area, including La Plata and Montezuma counties; off-site clinics in nearby communities",
+   "run_by": "nonprofit animal sanctuary",
+   "about": "Denkai Animal Sanctuary runs an affordable-care veterinary clinic on Main Avenue in Durango alongside its rescue work in Hesperus. The site describes the clinic as full-service and low-cost, and says the group also holds off-site wellness clinics in rural communities, offers a pet food bank and runs a Pawsitive Care Fund and a financial assistance form for pet medical care. Payment plans are available through Cherry.",
+   "services": [
+    "affordable veterinary care",
+    "off-site pet wellness clinics",
+    "pet food bank",
+    "payment plans through Cherry",
+    "financial assistance application",
+    "online appointment scheduling"
+   ],
+   "eligibility": "Pet food bank gives priority to people on reservations and to people with fixed or low income; nonprofits asking for food must send proof of nonprofit status and good standing.",
+   "prices": [
+    {
+     "item": "4DX heartworm and tick-borne disease test at the October 24, 2026 off-site clinic in Farmington, NM",
+     "price": "$47",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule through the online appointment portal linked from the site, or contact the clinic by email at the address on the site; food bank requests that get no reply within 24 hours can call 970-516-1738.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Payment plans through Cherry (fast approval, per the site).",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://denkaisanctuary.org/",
+    "https://denkaisanctuary.org/payment-plans",
+    "https://denkaisanctuary.org/mobile-clinics-low-cost",
+    "https://denkaisanctuary.org/pet-food-bank",
+    "https://denkaisanctuary.org/contact-us",
+    "https://denkaisanctuary.org/about-us-1"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "La Plata County Humane Society",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Durango",
+   "street": "1111 South Camino del Rio",
+   "zip": "81303",
+   "phone": "(970) 259-2847",
+   "website": "https://www.lpchumanesociety.org/",
+   "service_area": "La Plata County",
+   "run_by": "nonprofit humane society",
+   "about": "The La Plata County Humane Society is an open-admission shelter in Durango that has served the county since 1971. Besides adoptions, its pet services include affordable spay and neuter clinics held several days a week, low-cost vaccinations, microchips and ID tags, and a Trap-Neuter-Return program that the site says offers free spay and neuter to the caretakers of feral cats. Rabies vaccination and pet licensing are handled through the shelter as well.",
+   "services": [
+    "spay and neuter clinics",
+    "low-cost vaccinations",
+    "microchips and ID tags",
+    "free trap-neuter-return for feral cat caretakers",
+    "rabies vaccination and licensing"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Reserve a spay/neuter spot through the shelter; call or visit during shelter hours. For feral cats, call 970-259-2847 before bringing them in.",
+   "hours": "Shelter services Mon-Sat 12 p.m.-5 p.m., Sun 12 p.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lpchumanesociety.org/",
+    "https://www.lpchumanesociety.org/shelterservices",
+    "https://www.lpchumanesociety.org/licensing"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
