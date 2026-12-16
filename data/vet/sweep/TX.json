@@ -7285,6 +7285,81 @@
     "https://www.bastropcounty.gov/page/as.animal_services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Bastrop County Animal Services Low-Cost Vaccine Clinic Directory",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet",
+    "microchip"
+   ],
+   "city": "Bastrop",
+   "street": "589 Cool Water Drive",
+   "zip": "78602",
+   "phone": "(512) 549-5160",
+   "website": "https://www.bastropcounty.gov/page/as.resource",
+   "service_area": "Bastrop County, including Elgin; the listed vaccine sites are in Bastrop, Elgin, Austin and Pflugerville",
+   "run_by": "county animal services department",
+   "about": "Bastrop County Animal Services keeps a resource page that lists the low-cost vaccine and microchip options open to county residents. It names a nonprofit clinic on the shelter campus (Save An Angel) for low-cost wellness and spay/neuter, store-based vaccine clinics run by outside veterinary companies, and two Emancipet clinics near Austin. The county says services and prices are not complete and can change, so owners should confirm with each provider.",
+   "services": [
+    "rabies vaccines at partner sites",
+    "microchips at partner sites",
+    "referral to low-cost spay/neuter and wellness clinic on the shelter campus"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine at H-E-B Bastrop or Elgin (1080 US-290 E) clinic",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at H-E-B Bastrop or Elgin clinic",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine for dogs at Tractor Supply Bastrop clinic",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine for cats at Tractor Supply Bastrop clinic",
+     "price": "$31",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at Tractor Supply Bastrop clinic",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at Petco Bastrop clinic",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at Emancipet Levander Loop or Windermere Drive clinic",
+     "price": "$13",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at Emancipet Levander Loop or Windermere Drive clinic",
+     "price": "$19",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact each provider directly for dates, times and a full price list; the county page only gives sample prices.",
+   "hours": "Shelter adoption hours Tuesday-Saturday 10:30am-4:30pm; animal control on duty Monday-Friday 8am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bastropcounty.gov/page/as.resource",
+    "https://www.bastropcounty.gov/page/as.animal_services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9024,6 +9099,87 @@
     [
      "Interfaith of The Woodlands",
      "https://www.interfaithwoodlands.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Dalworthington Gardens": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Texas Coalition for Animal Protection Arlington (via Arlington Animal Services p",
+     "https://www.arlingtontx.gov/City-Services/Animals-Pets/Pet-Information/Low-Cost-Vet-Services",
+     "already have"
+    ],
+    [
+     "Arlington Animal Services Free Feral Cat TNR Clinics",
+     "https://www.arlingtontx.gov/tnr",
+     "already have"
+    ],
+    [
+     "Grand Prairie Animal Services",
+     "https://www.gptx.org/Departments/Animal-Services/Animal-Services-Resources/Spay-Neuter",
+     "no prices or services published"
+    ],
+    [
+     "Dallas Pets Alive Low Cost Vet Care list",
+     "https://dallaspetsalive.org/pet-support/low-cost-vet-care-resources/",
+     "no prices or services published"
+    ],
+    [
+     "SPCA of Texas",
+     "https://www.spca.org/",
+     "already have"
+    ],
+    [
+     "Operation Kindness Pet Food Pantry",
+     "https://www.operationkindness.org/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Grand Prairie",
+     "https://veterinaryemergencygroup.com/locations/grand-prairie-tx",
+     "page would not load"
+    ]
+   ]
+  },
+  "Elgin": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Bastrop County Animal Services",
+     "https://www.bastropcounty.gov/page/as.resource",
+     "recorded"
+    ],
+    [
+     "Save An Angel Pet Wellness and Spay/Neuter Clinic",
+     "https://www.saveanangel.org/",
+     "already have"
+    ],
+    [
+     "Emancipet",
+     "https://emancipet.org/",
+     "already have"
+    ],
+    [
+     "VCA Elgin Family Pet Center",
+     "https://vcahospitals.com/elgin",
+     "not low-cost"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://www.dshs.texas.gov/spay-neuter",
+     "already have"
+    ],
+    [
+     "Central Texas Food Bank Elgin Community Cupboard",
+     "https://centraltexasfoodbank.org/location/community-cupboard",
      "page would not load"
     ]
    ]
