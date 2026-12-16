@@ -749,6 +749,130 @@
     "https://www.grandstrandhumanesociety.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "SnipWell Spay Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Fort Mill",
+   "street": "3463 Hwy 21, Suite 110",
+   "zip": "29715",
+   "phone": "803-228-4208",
+   "website": "https://www.snipwell.org/",
+   "service_area": "York County SC and surrounding areas, including Rock Hill",
+   "run_by": "nonprofit (501(c)(3)) clinic",
+   "about": "Nonprofit clinic in Fort Mill founded to bring reduced-cost spay, neuter and routine veterinary care to York County residents and nearby communities. It also offers wellness and minor medical-concern visits, microchipping, a pharmacy and a trap-neuter-return program for community cats. It does not handle emergencies or hospitalize sick pets and has no X-ray or ultrasound equipment. Surgery bookings were running about 8 weeks out and wellness visits 4 to 6 weeks out.",
+   "services": [
+    "spay and neuter for dogs, cats and rabbits",
+    "wellness appointments",
+    "medical concern visits for minor illness",
+    "vaccines on the day of surgery or by appointment",
+    "microchips",
+    "pharmacy",
+    "trap-neuter-return for stray and feral cats"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "spay or neuter for stray or feral cats (ear tip required)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit per pet (nonrefundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "outside prescription fee",
+     "price": "$8",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and wellness appointments through the clinic site or by phone; a $50 nonrefundable deposit per pet is required for surgery. Feral cats must come in a humane trap.",
+   "hours": "Mon-Thu 8:00 am-4:00 pm; closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash, CareCredit, Visa, Mastercard, Discover and American Express; a 2.57% surcharge applies to credit cards but not to debit, cash or CareCredit.",
+   "species": "dogs, cats and rabbits",
+   "src": [
+    "https://snipwell.squarespace.com",
+    "https://snipwell.squarespace.com/faqs",
+    "https://snipwell.squarespace.com/about-1"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Humane Society of York County",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Fort Mill",
+   "street": "8177 Regent Parkway",
+   "zip": "29715",
+   "phone": "803-802-0902",
+   "website": "https://humanesocietyofyorkcounty.org/",
+   "service_area": "York County, SC, including Rock Hill",
+   "run_by": "no-kill independent nonprofit humane society",
+   "about": "No-kill nonprofit rescue in Fort Mill that runs a subsidized low-cost spay and neuter program for community pets. Owners call 803-547-7297 to arrange surgery at partner veterinary clinics, and a nonrefundable reservation fee secures the appointment. Partner clinics named on the site are Healthy Pets Spay Neuter and Wellness Clinic and SnipWell, with Stand For Animals listed for cat spay/neuter and TNR. The society also lists a Kit Kat's Cupboard community program among its community support services.",
+   "services": [
+    "subsidized low-cost spay/neuter through partner clinics",
+    "referrals for feline spay/neuter and trap-neuter-return",
+    "community support programs including Kit Kat's Cupboard"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 803-547-7297 (PAWS) to discuss and reserve a surgery appointment; a nonrefundable reservation fee is required. Partner clinic numbers: SnipWell 803-228-4208, Healthy Pets (803) 327-7387, Stand For Animals 704-970-2711.",
+   "hours": "Rescue adoption visits by appointment only (see site)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietyofyorkcounty.org/what-we-do-hsyc/spay-neuter.html",
+    "https://humanesocietyofyorkcounty.org/what-we-do-hsyc/community-support.html",
+    "https://www.humanesocietyofyorkcounty.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Carolina Veterinary Specialists Rock Hill",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Rock Hill",
+   "street": "760 Addison Ave",
+   "zip": "29730",
+   "phone": "(803) 909-8300",
+   "website": "https://www.rock-hill.carolinavet.com/",
+   "service_area": "Rock Hill and the York County, SC area",
+   "run_by": "private specialty and emergency hospital",
+   "about": "Specialty and emergency animal hospital on Addison Avenue in Rock Hill, part of the Carolina Veterinary Specialists group. Its own site says emergency veterinarians are on staff around the clock, seven days a week including Saturdays and Sundays, and that urgent care appointments are offered Monday through Saturday, bookable online. Board-certified specialists see referral cases during weekday hours, and the hospital has an in-house lab, diagnostics and an online pharmacy. A financing options page is provided for owners who need help spreading out costs. This is a full-price hospital, recorded for its confirmed 24-hour emergency service.",
+   "services": [
+    "24/7 emergency veterinary care",
+    "urgent care appointments Monday through Saturday",
+    "specialist referral care",
+    "in-house lab and diagnostics",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call for emergencies; urgent care appointments can be booked online on the hospital site.",
+   "hours": "Emergency care 24 hours a day, 7 days a week; urgent care appointments Monday-Saturday",
+   "open_24h_confirmed": true,
+   "payment": "Financing options page on the hospital site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://rock-hill.carolinavet.com/",
+    "https://www.rock-hill.carolinavet.com/site/emergency-care-vet"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
