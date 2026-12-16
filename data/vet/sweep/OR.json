@@ -2000,6 +2000,160 @@
     "https://roguevalleyhumanesociety.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FOCCAS Spay Neuter Voucher Program (Friends of Coos County Animals)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Coos Bay",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://friendsofcooscountyanimals.org/",
+   "service_area": "Coos County, Oregon",
+   "run_by": "nonprofit foster-based animal rescue",
+   "about": "Friends of Coos County Animals (FOCCAS) is a foster-based rescue in Coos County that works to reduce pet overpopulation. Thanks to a charitable foundation grant it issues spay and neuter vouchers that help low-income families pay for surgery at a partnering spay/neuter clinic. A separate grant-funded voucher covers stray and feral neighborhood cats in a trap, fix and release effort. Applications are made through online forms linked from its voucher page. Vouchers are for the household's own pets only and cannot be passed on if a pet is rehomed.",
+   "services": [
+    "spay and neuter vouchers for pets of low-income families",
+    "spay and neuter vouchers for feral and stray community cats (trap, fix, release)"
+   ],
+   "eligibility": "Low-income families. Limit of five vouchers per household per year. Personal pets only; you cannot apply on behalf of someone else or for a pet that is not your own. Unused vouchers are not transferable if the pet is rehomed.",
+   "prices": [],
+   "booking": "Apply with the online voucher form (separate form for feral and stray cats) linked on the Spay Neuter Voucher page, then use the voucher at a partnering spay/neuter clinic.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendsofcooscountyanimals.org/spay-neuter-voucher",
+    "https://www.foccas.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "FIXbend Mobile In-Home Wellness (The Rawley Project)",
+   "kinds": [
+    "mobile_clinic",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Bend",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.therawleyproject.org/fixbend",
+   "service_area": "Bend, Sunriver, Redmond, La Pine, Madras and Prineville",
+   "run_by": "nonprofit (The Rawley Project)",
+   "about": "FIXbend Mobile is the in-home arm of The Rawley Project's FIXbend program in Central Oregon. Veterinary assistants, not veterinarians, visit the home for core dog and cat vaccines, nail trims and flea, tick and heartworm preventive or dewormer. Core dog (DAPP) and cat (FVRCP) vaccines are free thanks to a Petco Love grant, with other vaccines priced per pet. A home-visit fee depends on the town and is added to the services chosen. Rabies vaccines are not given at home and are done at the walk-in vaccine clinics in Bend.",
+   "services": [
+    "in-home DAPP and FVRCP vaccines",
+    "in-home leptospirosis, bordetella, canine influenza and FeLV vaccines",
+    "nail trims",
+    "flea, tick and heartworm prevention and dewormer"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "DAPP (dogs) or FVRCP (cats) vaccine",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis or bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza or FeLV vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea/tick/heartworm prevention or dewormer",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "home visit fee, Bend",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "home visit fee, Sunriver",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "home visit fee, Redmond or La Pine",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "home visit fee, Madras or Prineville",
+     "price": "$55",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule an in-home appointment through the FIXbend Mobile page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "All major credit cards, tap, Apple Pay and cash; CareCredit is not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://gerbil-soybean-crw7.squarespace.com/fixbendmobile"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OR",
+   "name": "Vetco Vaccination Clinic at Petco Bend",
+   "kinds": [
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Bend",
+   "street": "3197 N Hwy 97",
+   "zip": "97703",
+   "phone": "(541) 382-0510",
+   "website": "https://stores.petco.com/or/bend/vaccinations-bend-or-205.html",
+   "service_area": "Bend",
+   "run_by": "Petco (Vetco Vaccination Clinic)",
+   "about": "A Vetco vaccination clinic inside the Petco store on North Highway 97 in Bend. It offers routine vaccines and preventive tests only, sold as puppy and other vaccine packages, and it is not for emergencies. Clinic availability varies by day, so the store tells owners to book an appointment to be sure a clinic is on site. The store page markets the service as low-cost pet vaccinations.",
+   "services": [
+    "dog and cat vaccines",
+    "puppy vaccine series packages",
+    "preventive tests"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "puppy series visit 1 (vitals check, 5-in-1, dewormer, fecal test)",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy series visit 2 (5-in-1, lepto, bordetella)",
+     "price": "$99",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online or call the store; availability of the clinic varies.",
+   "hours": "Store hours: Sun 9:00 AM - 8:00 PM; Mon-Sat 9:00 AM - 9:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/or/bend/vaccinations-bend-or-205.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2907,6 +3061,54 @@
     [
      "Rogue Community College pet resources list",
      "https://www.roguecc.edu/resourceCenter/petResources.asp",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bend": {
+   "date": "2026-12-16",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "FIXbend by The Rawley Project",
+     "https://www.therawleyproject.org/fixbend",
+     "already have"
+    ],
+    [
+     "FIXbend Mobile In-Home Wellness",
+     "https://gerbil-soybean-crw7.squarespace.com/fixbendmobile",
+     "recorded"
+    ],
+    [
+     "Humane Society of Central Oregon",
+     "https://www.hsco.org/",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Bend",
+     "https://stores.petco.com/or/bend/vaccinations-bend-or-205.html",
+     "recorded"
+    ],
+    [
+     "BrightSide Animal Center",
+     "https://www.brightsideanimals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Deschutes County spay and neuter grant program",
+     "https://www.deschutes.org/bcc/page/deschutes-county-spay-and-neuter-grant-program",
+     "no prices or services published"
+    ],
+    [
+     "Veterinary Referral Center of Central Oregon",
+     "https://www.vrcco.com/",
+     "page would not load"
+    ],
+    [
+     "Bend Spay and Neuter Project",
+     "https://www.bendspayneuter.org/",
      "page would not load"
     ]
    ]
