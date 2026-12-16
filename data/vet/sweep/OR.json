@@ -103,9 +103,9 @@
    "name": "Oregon Humane Salem Spay & Neuter Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Salem",
    "street": "4246 Turner Rd SE",
@@ -132,7 +132,7 @@
     },
     {
      "item": "feline spay or neuter, Spay & Save rate",
-     "price": "$70",
+     "price": "$80",
      "as_shown": "December 2026"
     },
     {
@@ -141,28 +141,28 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "parasite package",
-     "price": "$15",
+     "item": "parasite package (deworming, ear mite and flea treatment)",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "beginner wellness package",
-     "price": "$30",
+     "item": "beginner wellness package (FVRCP vaccine plus parasite package)",
+     "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "standard wellness package",
-     "price": "$40",
+     "item": "standard wellness package (beginner plus rabies vaccine)",
+     "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "ultimate wellness package",
-     "price": "$55",
+     "item": "ultimate wellness package (standard plus microchip with registration)",
+     "price": "$60",
      "as_shown": "December 2026"
     },
     {
      "item": "FVRCP vaccine",
-     "price": "$15",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
@@ -177,7 +177,8 @@
    "payment": "Payment due when booking.",
    "species": "cats",
    "src": [
-    "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/"
+    "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/",
+    "https://www.oregonhumane.org/programs"
    ],
    "checked": "December 2026"
   },
@@ -2430,6 +2431,82 @@
      "Vetco Clinics",
      "https://www.vetcoclinics.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Salem": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 0,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Oregon Humane Salem Spay & Neuter Clinic",
+     "https://www.oregonhumane.org/services/salem-spay-neuter-assistance/",
+     "updated"
+    ],
+    [
+     "Oregon Humane Community Programs (Spay & Save, financial assistance)",
+     "https://www.oregonhumane.org/programs",
+     "already have"
+    ],
+    [
+     "Marion County Dog Services",
+     "https://co.marion.or.us/CS/DogServices/Pages/doglinks.aspx",
+     "not low-cost"
+    ],
+    [
+     "Willamette Humane Society",
+     "https://www.willamettehumane.org/",
+     "page would not load"
+    ],
+    [
+     "Homeward Bound Pets",
+     "https://www.homewardboundpets.org/",
+     "page would not load"
+    ],
+    [
+     "Friends of Felines Spay & Neuter and Wellness Clinic",
+     "https://friendsoffelines.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Medford": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 0,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "FOTAS Community Spay & Neuter Clinic",
+     "https://fotasclinic.org/",
+     "already have"
+    ],
+    [
+     "FOTAS Low-Cost Vaccination and Microchip Clinic",
+     "https://www.fotas.org/event/low-cost-vaccination-and-microchip-clinic-10/",
+     "already have"
+    ],
+    [
+     "Jackson County Animal Services",
+     "https://www.jacksoncountyor.gov/departments/health___human_services/programs_and_services/animal_services/index.php",
+     "not low-cost"
+    ],
+    [
+     "Rogue Valley Humane Society",
+     "https://www.rvhumane.org/",
+     "page would not load"
+    ],
+    [
+     "SNYP Spay/Neuter Your Pet",
+     "https://www.snyp.org/",
+     "page would not load"
+    ],
+    [
+     "Southern Oregon Veterinary Specialty Center",
+     "https://sovsc.com/",
+     "already have"
     ]
    ]
   }
