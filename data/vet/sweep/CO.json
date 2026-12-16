@@ -2843,26 +2843,26 @@
    "state": "CO",
    "name": "Denver Animal Shelter Reduced-Cost Vaccination Clinic",
    "kinds": [
-    "vaccines",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "vaccines"
    ],
    "city": "Denver",
    "street": "1241 W. Bayaud Ave.",
    "zip": "80223",
-   "phone": "",
-   "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations",
-   "service_area": "Open to the public; the city says you do not have to live in the City and County of Denver to use it (reaches Centennial, Castle Pines and the south metro by car)",
+   "phone": "720-913-1311",
+   "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
+   "service_area": "Open to the public; the city says you do not have to live in Denver to get your pet vaccinated. Serves Glendale, Greenwood Village and the rest of the south and east Denver metro.",
    "run_by": "city animal shelter (Denver Animal Protection)",
-   "about": "The city of Denver's animal shelter runs a reduced-cost vaccination clinic twice a week. Dogs and cats can get rabies and combination distemper vaccines, ferrets can get rabies and a microchip, and a Denver pet license can be bought at the same visit. Service is first come, first served and service numbers are often handed out before the clinic opens, so arriving early is advised. Sick, pregnant or nursing pets are not vaccinated.",
+   "about": "Denver Animal Protection runs this reduced-cost vaccination clinic at the city animal shelter twice a week. It covers rabies for dogs, cats and ferrets, the distemper/parvo combination for dogs and the FVRCP combination for cats, plus microchips and Denver pet licenses. Service is first come, first served, and numbers for the day are often handed out before the clinic opens, so people are told to arrive early. Puppies and kittens under three months get only the distemper-type shot, and pets that are sick, pregnant or nursing are not vaccinated.",
    "services": [
-    "rabies vaccine for dogs, cats and ferrets",
-    "distemper/parvo vaccine for dogs",
-    "FVRCP vaccine for cats",
+    "rabies vaccination for dogs, cats and ferrets",
+    "distemper/parvo combination for dogs",
+    "FVRCP combination for cats",
     "microchips for dogs, cats and ferrets",
     "Denver pet licenses"
    ],
-   "eligibility": "Open to the public, no residency required for vaccines. The $25 senior discount (over 65) and free Denver license are limited to Denver County residents, one dog and one cat per household. Puppies and kittens under 3 months get only the distemper vaccine; rabies at 4 months or older. A 3-year rabies vaccine needs proof of a previous rabies vaccine; a rabies tag alone is not proof.",
+   "eligibility": "Open to the public; no Denver residency needed for vaccines. Senior discount applies to people over 65 who are Denver County residents (limit one dog and one cat per household). Pets that are sick, pregnant or nursing are not vaccinated.",
    "prices": [
     {
      "item": "rabies + distemper/parvo or FVRCP + 1-year Denver license",
@@ -2885,38 +2885,29 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
+     "item": "rabies vaccine alone",
      "price": "$15",
      "as_shown": "December 2026"
     },
     {
-     "item": "DA2PPV/FVRCP vaccine",
+     "item": "DA2PPV/FVRCP vaccine alone",
      "price": "$15",
      "as_shown": "December 2026"
     },
     {
-     "item": "senior (over 65) rabies and DA2PPV/FVRCP combo with free Denver license",
+     "item": "senior (over 65) rabies and combo plus free Denver license",
      "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "1-year Denver pet license",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "3-year Denver pet license",
-     "price": "$40",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Walk-in, first come first served; arrive before the start time to get a service number. Cancellations or schedule changes are posted on the page.",
-   "hours": "Tuesdays and Thursdays 10:30 a.m.-12:30 p.m.; closed on city holidays",
+   "booking": "Walk-in, first come first served; arrive before 10:30 a.m. to get a service number. Check the page for cancellations.",
+   "hours": "Tuesdays and Thursdays 10:30am-12:30pm (closed on holidays)",
    "open_24h_confirmed": false,
-   "payment": "Cash, check, Visa, Discover or Mastercard",
+   "payment": "Cash, check, Visa, Discover and Mastercard.",
    "species": "dogs, cats and ferrets (ferrets rabies and microchip only)",
    "src": [
-    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations"
+    "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations",
+    "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Vaccinations"
    ],
    "checked": "December 2026"
   },
@@ -3858,6 +3849,87 @@
      "PetAid Colorado",
      "https://www.coloradogives.org/petaidcolorado/overview",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Glendale": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "True Companions Animal Shelter & Clinic (MaxFund)",
+     "https://maxfund.org/",
+     "already have"
+    ],
+    [
+     "Denver Animal Shelter vaccination clinic",
+     "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
+     "updated"
+    ],
+    [
+     "Denver Animal Protection Shelter-Neuter-Return",
+     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
+     "no prices or services published"
+    ],
+    [
+     "Humane Colorado community cats",
+     "https://humanecolorado.org/",
+     "already have"
+    ],
+    [
+     "Denver Pet Assistance guide",
+     "https://www.denvergov.org/Community/Support/Housing-Homelessness-Guide/Pet-Assistance",
+     "no prices or services published"
+    ],
+    [
+     "Denver Animal Shelter spay and neuter page",
+     "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Greenwood Village": {
+   "date": "2026-12-16",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VEG Denver Tech Center",
+     "https://www.veg.com/",
+     "already have"
+    ],
+    [
+     "Centennial Animal Services resources",
+     "https://www.centennialco.gov/Government/Departments/Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "Aurora Animal Services vaccinations",
+     "https://www.auroragov.org/",
+     "no prices or services published"
+    ],
+    [
+     "Humane Society of the Pikes Peak Region mobile clinic",
+     "https://www.hsppr.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://petsofthehomeless.org/",
+     "already have"
+    ],
+    [
+     "Metro Denver CAT",
+     "https://www.alleycat.org/listing/metro-denver-cat/",
+     "page would not load"
+    ],
+    [
+     "Sploot Veterinary Care Greenwood Village",
+     "https://www.splootvets.com/",
+     "not low-cost"
     ]
    ]
   }
