@@ -767,6 +767,92 @@
     "https://www.mosaicanimalemergency.com/mosaic-saves"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NM",
+   "name": "Angels Among Us Veterinary Services",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Bloomfield",
+   "street": "664 E. Broadway",
+   "zip": "87413",
+   "phone": "505-258-2148",
+   "website": "https://www.angelsamongusvet.com/",
+   "service_area": "San Juan County, NM; takes spay/neuter bookings made through San Juan Animal League",
+   "run_by": "private veterinary clinic partnering with a nonprofit",
+   "about": "Angels Among Us is a small veterinary clinic in Bloomfield that describes its mission as basic veterinary care at an affordable price. It offers low-cost spay and neuter surgery, dental care, routine wellness exams, vaccinations, heartworm prevention and deworming, plus day care and small dog and cat boarding. It is the partner clinic where San Juan Animal League sends owners for discounted dog and cat surgery, and appointments for that program are booked through the League's page. Surgery drop-off is between 11am and 1pm, and booking was running about one to two months out.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "vaccines",
+    "microchips",
+    "routine wellness exams",
+    "heartworm prevention and deworming",
+    "dental care",
+    "day care and small dog and cat boarding"
+   ],
+   "eligibility": "Spay/neuter program rates apply to dogs up to 70 pounds (heavier dogs forfeit the deposit). Pets with fleas or ticks are turned away and the deposit is forfeited. Proof of current vaccinations is required at check-in or the vaccines are charged that day.",
+   "prices": [
+    {
+     "item": "dog spay (up to 70 pounds)",
+     "price": "$230.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter (up to 70 pounds)",
+     "price": "$200.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$160.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines FVRCP, DA2PPv, 1 year rabies (at surgery)",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (at surgery)",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge: in heat",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge: pregnant",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surcharge: cryptorchid",
+     "price": "$50.00 to $100.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register a spay/neuter appointment through the Angels Among Us page on the San Juan Animal League site; slots are limited. Clinic phone 505-258-2148.",
+   "hours": "Surgery drop-off 11am-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.angelsamongusvet.com/",
+    "https://sanjuananimalleague.org/spay-and-neuter/angels-among-us-clinic/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -833,6 +919,54 @@
      "RezDawg Rescue",
      "https://www.rezdawgrescue.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Farmington": {
+   "date": "2026-12-16",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "San Juan Animal League",
+     "https://sanjuananimalleague.org/",
+     "already have"
+    ],
+    [
+     "Farmington Regional Animal Shelter Spay and Neuter Program",
+     "https://www.fmtn.org/",
+     "already have"
+    ],
+    [
+     "Angels Among Us Veterinary Services",
+     "https://www.angelsamongusvet.com/",
+     "recorded"
+    ],
+    [
+     "RezDawg Rescue",
+     "https://www.rezdawgrescue.org/",
+     "already have"
+    ],
+    [
+     "Animal Haven Clinic",
+     "https://www.animalhavenclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "San Juan County NM",
+     "https://www.sjcounty.net/",
+     "page would not load"
+    ],
+    [
+     "Southwest Cat Initiative",
+     "https://www.swcatinitiative.org/",
+     "page would not load"
+    ],
+    [
+     "Valley Veterinary Clinic Farmington",
+     "https://www.valleyvetfarmington.com/",
+     "page would not load"
     ]
    ]
   }
