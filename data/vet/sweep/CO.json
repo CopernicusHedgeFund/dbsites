@@ -3174,6 +3174,111 @@
     "https://www.tcrascolorado.org/spay-and-neuter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "NOCO Humane Larimer Campus Euthanasia and Microchip Services",
+   "kinds": [
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Loveland",
+   "street": "3501 E 71st Street",
+   "zip": "80538",
+   "phone": "970.226.3647",
+   "website": "https://www.nocohumane.org/",
+   "service_area": "Larimer County and northern Colorado, including Berthoud",
+   "run_by": "independent nonprofit humane society",
+   "about": "NOCO Humane is a nonprofit shelter with campuses in Loveland, Evans and Greeley. Its Larimer Campus in Loveland offers appointment-based pet euthanasia at a published flat fee schedule, plus dog and cat microchipping with registration during intake hours. It also rents humane cat traps. Owners cannot be present during euthanasia at the shelter and are pointed to other providers if they want to be.",
+   "services": [
+    "pet euthanasia for cats, dogs and small mammals",
+    "after-service viewing at the Larimer Campus",
+    "48-hour animal hold for private cremation",
+    "paw print",
+    "microchip insertion and registration for dogs and cats",
+    "cat trap rental"
+   ],
+   "eligibility": "Euthanasia requires valid proof of ownership at the appointment, such as microchip identification, veterinary records or county licensure.",
+   "prices": [
+    {
+     "item": "cat euthanasia",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small mammal or other euthanasia",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "after-service viewing (Larimer Campus only)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "hold animal for 48 hours (needed for private cremation)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat trap rental per day (7 day maximum, $60 refundable deposit)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Euthanasia is by appointment, booked online through the shelter's end-of-life page; arrive 15 minutes early. Microchipping is available during intake hours.",
+   "hours": "Intake Mon-Fri 9am-6pm, Sat-Sun 9am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small mammals",
+   "src": [
+    "https://www.nocohumane.org/services/end-of-life-services-2/",
+    "https://www.nocohumane.org/additional-services/",
+    "https://www.nocohumane.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "VCA Deer Creek Animal Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Littleton",
+   "street": "10148 W. Chatfield Avenue",
+   "zip": "80127",
+   "phone": "303-973-4200",
+   "website": "https://vcahospitals.com/deer-creek-littleton/specialty/hospital",
+   "service_area": "Littleton, Ken Caryl and southwest Denver metro",
+   "run_by": "VCA Animal Hospitals",
+   "about": "VCA Deer Creek Animal Hospital sits on West Chatfield Avenue in Littleton, Colorado, and its own hospital page lists it as open 24 hours on every day of the week. The site shows an emergency section next to primary care, specialty care and a pet resort, and the specialty departments include anesthesiology, dentistry and oncology. The Jefferson County Sheriff's pet resources page also names it among the emergency veterinary hospitals for the south county area, which covers Littleton and Lakewood. Prices are not published online, so owners should phone ahead.",
+   "services": [
+    "24-hour emergency care",
+    "primary care",
+    "specialty care including anesthesiology, dentistry and oncology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the hospital; emergency care is open every day around the clock.",
+   "hours": "Open 24 hours, Mon-Sun",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/deer-creek-littleton/specialty/hospital",
+    "https://www.jeffcosheriffco.gov/services/animal-control/resources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4011,6 +4116,82 @@
      "Sploot Veterinary Care Greenwood Village",
      "https://www.splootvets.com/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Ken Caryl": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VCA Deer Creek Animal Hospital",
+     "https://vcahospitals.com/deer-creek-littleton/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "Jefferson County Sheriff Animal Control",
+     "https://www.jeffcosheriffco.gov/services/animal-control/resources",
+     "not low-cost"
+    ],
+    [
+     "Spay Today Healthy Pet Center Lakewood vaccination clinic",
+     "https://www.lakewoodco.gov/Local-Government/Departments/Police/PD-Meetings-and-Events/Pet-vaccination-dog-license-clinic",
+     "already have"
+    ],
+    [
+     "Humane Colorado",
+     "https://ddfl.org/?p=2233",
+     "already have"
+    ],
+    [
+     "Jefferson County Public Health Rabies",
+     "https://www.jeffco.us/rabies",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Lakewood",
+     "https://www.veg.com/locations/colorado/lakewood",
+     "page would not load"
+    ]
+   ]
+  },
+  "Berthoud": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "NOCO Humane",
+     "https://www.nocohumane.org/",
+     "recorded"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://www.coloradogives.org/story/cpp-noco",
+     "already have"
+    ],
+    [
+     "CSU Veterinary Teaching Hospital Emergency and Critical Care",
+     "https://vetmedbiosci.colostate.edu/vth/services/emergency/",
+     "already have"
+    ],
+    [
+     "CSU Pets Forever",
+     "https://cvmbs.source.colostate.edu/pets",
+     "no prices or services published"
+    ],
+    [
+     "Larimer County Code Compliance Pet Licensing Assistance",
+     "https://www.larimer.gov/codecompliance/enforcement-county-animal-control-and-dogcat-licensing-0",
+     "page would not load"
+    ],
+    [
+     "NOCO Humane Spay/Neuter Resources",
+     "https://www.nocohumane.org/spay-neuter/",
+     "page would not load"
     ]
    ]
   }
