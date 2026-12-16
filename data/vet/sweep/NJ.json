@@ -1680,6 +1680,137 @@
     "https://www.libertyhumane.org/clinic/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "People for Animals Hillside Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Hillside",
+   "street": "401 Hillside Avenue",
+   "zip": "07205",
+   "phone": "(973) 282-0890",
+   "website": "https://pfaonline.org/",
+   "service_area": "North Jersey clinic in Union County, near Union Township, Newark and Elizabeth; the nonprofit also runs clinics in Robbinsville and Millville",
+   "run_by": "nonprofit spay/neuter and wellness clinic organization",
+   "about": "The Hillside site is the North Jersey clinic of People for Animals, a nonprofit built around reducing pet overpopulation. It does spay and neuter surgery for dogs and cats, takes community cats for trap-neuter-vaccinate-return without appointments, and runs same-day preventive care such as vaccines, microchips, tests and deworming. It does not treat illness or injury and gives no emergency care. Euthanasia for suffering animals is available by appointment, and the group lists financial aid resources and a state spay/neuter program that can bring surgery to $10 to $20 for those who qualify.",
+   "services": [
+    "spay and neuter surgery for dogs and cats by appointment",
+    "trap-neuter-vaccinate-return for community cats, no appointment needed",
+    "same-day vaccines",
+    "same-day microchips",
+    "heartworm, fecal and FeLV/FIV tests",
+    "deworming and flea, tick and heartworm preventives",
+    "nail clipping",
+    "compassionate euthanasia by appointment",
+    "financial aid resources"
+   ],
+   "eligibility": "Routine spay/neuter for dogs over 25 lbs up to age 7 and dogs under 25 lbs up to age 10 (bloodwork $135 required for dogs 7 and older). Not offered for English Bulldogs, Bengal cats or any animal with a history of seizures. Same-day services cannot treat illness, injury or emergencies.",
+   "prices": [
+    {
+     "item": "wellness visit fee, per animal per visit",
+     "price": "$30",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "DAPP distemper vaccine (dog)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "FVRCP distemper vaccine (cat)",
+     "price": "$27",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "4DX heartworm and tick-disease test (dog)",
+     "price": "$42",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$52",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "nail clipping",
+     "price": "$18",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "TNVR community cat surgery package",
+     "price": "$90",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "post-surgery recheck",
+     "price": "$20",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "surcharge for unaltered pets over 6 months at same-day wellness visits",
+     "price": "$25",
+     "as_shown": "January 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment through the clinic's online calendar or by phone or email hillside@pfaonline.org. Same-day services need no appointment; reserve a place in line on the morning of the visit.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash and Visa, Mastercard or Discover credit/debit cards; no checks or American Express.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pfaonline.org/",
+    "https://pfaonline.org/all-services-and-prices/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NJ",
+   "name": "VEG Hoboken Emergency Vet",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Hoboken",
+   "street": "1327 Willow Avenue",
+   "zip": "07030",
+   "phone": "(201) 806-6907",
+   "website": "https://www.veg.com/lp/hoboken",
+   "service_area": "Hoboken and nearby Hudson County, including Jersey City",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "VEG Hoboken is an emergency room and urgent care clinic for pets that says it is open 24/7. It treats a wide range of problems, from accident wounds and vomiting to complex surgery, and sees exotic pets as well as dogs and cats. Pet owners can call and speak with a veterinarian before coming in. It is a full-price emergency hospital, so the site publishes no discounts.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies",
+    "phone consultation with a veterinarian"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (201) 806-6907 to speak with a veterinarian; walk-in emergencies.",
+   "hours": "24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/hoboken"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2441,6 +2572,82 @@
      "Rowan Shreiber School of Veterinary Medicine Urgent Care",
      "https://svm.rowan.edu/small-animal-teaching-hospital/services/urgent-care.html",
      "not low-cost"
+    ]
+   ]
+  },
+  "Union": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "People for Animals Hillside Clinic",
+     "https://pfaonline.org/",
+     "recorded"
+    ],
+    [
+     "Veterinary Emergency Group Millburn/Short Hills",
+     "https://veterinaryemergencygroup.com/locations/union-nj/",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Union",
+     "https://www.banfield.com/veterinarians/nj/union/uni",
+     "not low-cost"
+    ],
+    [
+     "NJ Department of Health Low-Cost Spay/Neuter Program",
+     "https://www.nj.gov/health/vph/pop-control/index.shtml",
+     "already have"
+    ],
+    [
+     "Union County CART",
+     "https://nj.gov/agriculture/animalemergency/cart/union.shtml",
+     "not low-cost"
+    ],
+    [
+     "Animal Protective League NJ",
+     "https://aplnj.org/?p=108",
+     "page would not load"
+    ]
+   ]
+  },
+  "Jersey City": {
+   "date": "2026-12-16",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "VEG Hoboken",
+     "https://www.veg.com/lp/hoboken",
+     "recorded"
+    ],
+    [
+     "Jersey City Division of Animal Care and Control",
+     "https://www.jerseycitynj.gov/animals",
+     "already have"
+    ],
+    [
+     "Bond Vet Jersey City",
+     "https://bondvet.com/c/jersey-city-animal-hospital",
+     "not low-cost"
+    ],
+    [
+     "Liberty Humane Society",
+     "https://www.libertyhumane.org/clinic/",
+     "page would not load"
+    ],
+    [
+     "The Dog Health Fund",
+     "https://www.thedoghealthfund.org/programs",
+     "already have"
+    ],
+    [
+     "People for Animals",
+     "https://pfaonline.org/",
+     "already have"
     ]
    ]
   }
