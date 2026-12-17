@@ -7663,6 +7663,74 @@
     "https://www.hernandosheriff.org/AnimalServices/FAQ.aspx"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "PetLuv NonProfit Spay & Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Brooksville",
+   "street": "7348 Broad Street",
+   "zip": "34601",
+   "phone": "(352) 799-9990",
+   "website": "https://petluv.org/",
+   "service_area": "Hernando County, including Spring Hill, and nearby areas; no residency rule stated",
+   "run_by": "nonprofit corporation (operating since 1996)",
+   "about": "PetLuv is a nonprofit clinic in Brooksville whose stated mission is cutting animal suffering through low-cost spay and neuter surgery. Surgeries for dogs and cats are by appointment only and need a deposit that is credited to the bill when the appointment is kept. Separate walk-in vaccination hours run most days. The clinic also sells discounted flea, tick and heartworm products. It says it is not a full-service clinic and cannot examine, diagnose or treat sick pets.",
+   "services": [
+    "spay and neuter surgery for dogs and cats (appointment only)",
+    "walk-in vaccinations",
+    "dog vaccines: rabies, DA2PP/DA2PPL, bordetella, canine flu",
+    "cat vaccines: rabies, FVRCP/FeLV",
+    "heartworm testing",
+    "deworming",
+    "FeLV/FIV combination blood test for cats",
+    "discounted flea, tick and heartworm preventives"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "surgery deposit, cat (credited to the bill)",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit, dog up to 59 lbs (credited to the bill)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery deposit, dog 60 lbs and over (credited to the bill)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pain medication, required for every dog going home after surgery",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar, required for dogs only",
+     "price": "$5 to $10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgeries: call (352) 799-9990, Mon-Sat 8 AM-4 PM (phone only, not email). A deposit is due at booking and is forfeited if the appointment is cancelled with less than 3 working days' notice. Vaccines: walk in during vaccine clinic hours. A full service price list is published on the site as a PDF.",
+   "hours": "Office Mon-Sat 8:00 AM-5:00 PM, closed Sun. Walk-in vaccine clinic Mon 8:00 AM-3:00 PM (express service available), Tue-Sat 12:00 PM-2:00 PM.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://petluv.org/",
+    "https://petluv.org/our-services/",
+    "https://petluv.org/about-us/",
+    "https://petluv.org/pre-post-op-info/",
+    "https://petluv.org/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
