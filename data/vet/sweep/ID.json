@@ -201,31 +201,112 @@
    "name": "Spay Neuter Idaho Pets (SNIP Clinic)",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Meridian",
+   "street": "1785 W. Cherry Lane",
+   "zip": "83642",
+   "phone": "(208) 576-7660",
+   "website": "https://snipidaho.org/",
    "service_area": "Idaho; Treasure Valley and Southeast Idaho rescues",
    "run_by": "nonprofit (501c3, founded 2008)",
-   "website": "https://www.snipidaho.org",
-   "about": "Spay Neuter Idaho Pets runs a high-quality, high-volume, low-cost spay and neuter clinic in Meridian following the ASPCA Humane Alliance gold standard model. It serves owners with limited resources, nonprofit rescues and people with feral cats, each through its own online scheduling page. Besides surgery it offers vaccines and microchips. The group began in 2008 as a voucher program with local veterinarians, and it reported 2,323 spay or neuter procedures in 2020. All appointments are booked online.",
+   "about": "Spay Neuter Idaho Pets operates a high-volume, low-cost spay and neuter clinic in Meridian built on the ASPCA Humane Alliance model. Pet owners, partner rescues and community cat groups each book through their own channel. Surgery prices include the pre-surgical exam, anesthesia, tattoo, pain medication and an e-collar. The clinic also sells wellness packages for kittens, puppies and adult pets, plus vaccines and microchips. Dogs must weigh 4 to 99 lbs and cats at least 2 lbs; pets with certain illnesses, infections, heart conditions or aggression cannot be accepted.",
    "services": [
-    "spay and neuter for cats and dogs",
-    "feral cat spay/neuter",
-    "rescue partner surgeries",
+    "spay and neuter for dogs and cats",
+    "kitten and puppy wellness packages",
+    "annual adult wellness packages",
     "vaccines",
-    "microchips"
+    "microchips",
+    "feral cat spay/neuter through Operation Community Cats",
+    "rescue partner surgeries"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Schedule online through the clinic's scheduling portal.",
+   "eligibility": "Cats must weigh 2 lbs or more; dogs 4 to 99 lbs. Surgery is refused for aggression, clotting disorders, chronic illness, active infection, vomiting or diarrhea, and heart murmurs or cardiac conditions. Pets 7 and older need pre-op bloodwork. Feral cat appointments are made through Operation Community Cats.",
+   "prices": [
+    {
+     "item": "female cat spay",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small female dog spay (2-14 lbs)",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medium female dog spay (15-49 lbs)",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large female dog spay (50-99 lbs)",
+     "price": "$330",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small male dog neuter (2-14 lbs)",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medium male dog neuter (15-49 lbs)",
+     "price": "$215",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large male dog neuter (50-99 lbs)",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-op bloodwork (pets 7+)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten 8-week package",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy 8-week package",
+     "price": "$95",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "All appointments are booked online through the clinic's scheduling portal. Intake is at 8:00 AM on surgery day; remove food and water at midnight the night before. Feral cats: email clinic@snipidaho.org or go through Operation Community Cats.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.snipidaho.org"
+    "https://www.snipidaho.org",
+    "https://snipidaho.org/",
+    "https://snipidaho.org/pet-pricing/",
+    "https://snipidaho.org/contact-us/",
+    "https://snipidaho.org/appointment-exclusions/",
+    "https://snipidaho.org/what-you-need-to-know/"
    ],
    "checked": "December 2026"
   },
