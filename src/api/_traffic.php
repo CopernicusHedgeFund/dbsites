@@ -20,14 +20,17 @@ function db_traffic_summary(): array {
                 $seen = [];
                 foreach (file($f, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
                     $x = explode("\t", $line); if (count($x) < 5) continue;
-                    $p = $sub === 'hits' ? '' : 'p';
-                    $days[$d][$p . 'v'] = ($days[$d][$p . 'v'] ?? 0) + 1; $days[$d][$p . 'u'][$x[1]] = 1;
-                    if ($x[3] !== '' && preg_match($SE, $x[3])) $days[$d][$p . 's'] = ($days[$d][$p . 's'] ?? 0) + 1;
-                    if ($sub === 'hits' && $d >= $d7) { $pages[$x[2]] = ($pages[$x[2]] ?? 0) + 1; if ($x[3] !== '') $refs[$x[3]] = ($refs[$x[3]] ?? 0) + 1; }
                     if ($sub === 'hits_people' && $d >= $d7) {   // counts only: which browsers and hours, to spot programs that pass as people
                         $bk = ($x[5] ?? 'other') . ' ' . ($x[4] === 'm' ? 'phone' : 'desktop'); $mix[$d]['browsers'][$bk] = ($mix[$d]['browsers'][$bk] ?? 0) + 1;
                         $hk = substr($x[0], 0, 2); $mix[$d]['hours'][$hk] = ($mix[$d]['hours'][$hk] ?? 0) + 1;
                     }
+                    // A desktop Chrome on Linux that "scrolls" is, on these sites, almost always a program (seen Dec 15-17, 2026: 171 of 173 such visits,
+                    // at all hours, one page each). Counted separately, not as people. Chromebooks are logged as ChromeOS from Dec 17, 2026 and still count as people.
+                    if ($sub === 'hits_people' && ($x[5] ?? '') === 'Chrome Linux' && $x[4] === 'd') { $days[$d]['lx'] = ($days[$d]['lx'] ?? 0) + 1; continue; }
+                    $p = $sub === 'hits' ? '' : 'p';
+                    $days[$d][$p . 'v'] = ($days[$d][$p . 'v'] ?? 0) + 1; $days[$d][$p . 'u'][$x[1]] = 1;
+                    if ($x[3] !== '' && preg_match($SE, $x[3])) $days[$d][$p . 's'] = ($days[$d][$p . 's'] ?? 0) + 1;
+                    if ($sub === 'hits' && $d >= $d7) { $pages[$x[2]] = ($pages[$x[2]] ?? 0) + 1; if ($x[3] !== '') $refs[$x[3]] = ($refs[$x[3]] ?? 0) + 1; }
                     if ($sub === 'hits_people' && !isset($seen[$x[1]])) {
                         $seen[$x[1]] = 1; $s = db_source_name($x[3]); $src[$d][$s] = ($src[$d][$s] ?? 0) + 1;
                         if ($s === 'other sites') $others[$x[3]] = ($others[$x[3]] ?? 0) + 1;
@@ -59,7 +62,7 @@ function db_traffic_summary(): array {
             $u = count($x['u'] ?? []); $pu = count($x['pu'] ?? []);
             $tv += $x['v'] ?? 0; $tu += $u; $tpv += $x['pv'] ?? 0; $tpu += $pu;
             $daily[] = ['date' => $d, 'views' => $x['v'] ?? 0, 'visitors' => $u, 'search_visits' => $x['s'] ?? 0,
-                'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0,
+                'people_views' => $x['pv'] ?? 0, 'people_visitors' => $pu, 'people_search_visits' => $x['ps'] ?? 0, 'people_linux_programs' => $x['lx'] ?? 0,
                 'clicks_out' => $clicks[$d]['all'] ?? 0, 'clicks_paid' => $clicks[$d]['paid'] ?? 0, 'forms' => $clicks[$d]['forms'] ?? 0];
         }
         arsort($pages); arsort($refs); arsort($others); arsort($chosts); arsort($ckeys); arsort($cpages); arsort($lkeys); arsort($lpages); $tot = [];

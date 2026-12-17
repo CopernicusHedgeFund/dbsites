@@ -209,3 +209,5 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Checked: `python3 build.py` failed before the fix and finishes after it: petinsurancedatabase.com 42 pages,
   petinsuranceforcats.com 16, movingcompanylookup.com 1224, lowcostvetnearme.com 3068 (ND and WY state pages held back as
   thin). The rebuilt dist folders were not committed (date stamps only on the live sites; the vet site is not launched).
+
+- Dec 17, 7:50am: Confirmed the moving-site jump is a program. Browser counts: Dec 15, 22 of 24 "people" visits were Chrome on a Linux desktop; Dec 16, 118 of 119; Dec 17 so far, 31 of 31; spread over all hours including 1am-4am, one page each. Fix: `_traffic.php` no longer counts desktop Chrome-on-Linux visits as people (all dates); they are reported separately as `people_linux_programs` and still sit in the with-bots totals. `hit.php` now logs Chromebooks as ChromeOS so they keep counting as people from today. Known cost: a real person on desktop Linux Chrome (or a Chromebook before Dec 17) is now counted as a program.
