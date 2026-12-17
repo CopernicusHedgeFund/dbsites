@@ -311,6 +311,609 @@
     "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Hearts Alive Village Decatur Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Las Vegas",
+   "street": "3250 N Decatur Blvd",
+   "zip": "89130",
+   "phone": "702-780-0002",
+   "website": "https://heartsalivevillage.org/decatur-full-service-clinic/",
+   "service_area": "North Las Vegas, Henderson and the rest of the Las Vegas valley; no residency limit is stated",
+   "run_by": "nonprofit (Hearts Alive Village)",
+   "about": "Full-service clinic run by the Las Vegas nonprofit Hearts Alive Village, which says its fees are well below commercial veterinary clinics. It offers wellness exams, spay and neuter surgery, vaccines, microchips and minor services such as ear cleaning, nail trims and anal gland expression. Weekend vaccine clinics are run by appointment and waive the exam fee for vaccine-only visits. The site lists a full fee schedule for surgery add-ons such as pyometra and brachycephalic fees. Located on the north side of the valley, near the North Las Vegas line.",
+   "services": [
+    "wellness exams",
+    "spay and neuter for dogs and cats",
+    "core vaccines",
+    "weekend vaccine clinics",
+    "microchips",
+    "FeLV/FIV testing",
+    "ear cleaning, nail trims and anal gland service"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, up to 25 lb",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 26-40 lb",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 41-60 lb",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 61-80 lb",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 81-100 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 101+ lb",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, up to 25 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 26-40 lb",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 41-60 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 61-80 lb",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 81-100 lb",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 101+ lb",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV snap test",
+     "price": "$30-35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25-30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee for vaccine visits (waived at weekend vaccine-only clinics)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or text 702-780-0002. Wellness exams and spay/neuter can be booked online with a deposit. Weekend vaccine clinics need a call or text; a $10 deposit is applied to the vaccine cost. For same-day Sunday vaccine visits, text, because phones are off.",
+   "hours": "Monday-Friday 8am-6pm, Saturday and Sunday 8am-5pm, by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards and three types of financing (as stated on the site).",
+   "species": "dogs and cats",
+   "src": [
+    "https://heartsalivevillage.org/decatur-full-service-clinic/",
+    "https://heartsalivevillage.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Hearts Alive Village Nellis Preventative Care Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Las Vegas",
+   "street": "2255 S Nellis Blvd",
+   "zip": "89104",
+   "phone": "702-297-7303",
+   "website": "https://heartsalivevillage.org/nellis-preventative-care-clinic/",
+   "service_area": "Las Vegas valley including Henderson and North Las Vegas; $5 microchip programs apply to City of Las Vegas and unincorporated Clark County residents",
+   "run_by": "nonprofit (Hearts Alive Village)",
+   "about": "Preventative care clinic of the nonprofit Hearts Alive Village offering spay and neuter, vaccines and microchips at fees it says are well below commercial clinics. Sunday vaccine clinics waive the exam fee and need a $10 deposit that counts toward vaccines. Surgery and wellness visits can be booked online with a deposit. The clinic also takes part in the City of Las Vegas and Clark County $5 microchip programs.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "core vaccines",
+    "Sunday vaccine clinics",
+    "microchips",
+    "FeLV/FIV testing",
+    "ear cleaning, nail trims and anal gland service"
+   ],
+   "eligibility": "The $5 microchip is offered under the City of Las Vegas and Clark County programs; the site does not spell out who qualifies.",
+   "prices": [
+    {
+     "item": "cat neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, up to 25 lb",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 26-40 lb",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 41-60 lb",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 61-80 lb",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 81-100 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 101+ lb",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, up to 25 lb",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 26-40 lb",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 41-60 lb",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 61-80 lb",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 81-100 lb",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 101+ lb",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee (required with vaccine visits)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV snap test",
+     "price": "$30-35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, City of Las Vegas program",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, Clark County program",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or text 702-297-7303. Surgery and wellness exams can be booked online with a deposit; vaccine clinics need a call or text and a $10 deposit.",
+   "hours": "Sunday-Thursday 8am-5pm, by appointment",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards and three types of financing (as stated on the site).",
+   "species": "dogs and cats",
+   "src": [
+    "https://heartsalivevillage.org/nellis-preventative-care-clinic/",
+    "https://heartsalivevillage.org/contact/",
+    "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/microchips"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Hearts Alive Village Pet Food and Medical Assistance and Spay/Neuter Grants",
+   "kinds": [
+    "pet_food",
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "Las Vegas",
+   "street": "",
+   "zip": "",
+   "phone": "(702) 496-0705",
+   "website": "https://heartsalivevillage.org/access-to-care/",
+   "service_area": "Las Vegas valley; the site does not state a residency rule",
+   "run_by": "nonprofit (Hearts Alive Village)",
+   "about": "Assistance programs of the Las Vegas nonprofit Hearts Alive Village. It gives temporary supplemental pet food and other items depending on availability, offers medical assistance for families in significant financial hardship who cannot qualify for credit (including an ASPCA Access to Care grant), and runs spay/neuter grants usable at either of its two clinics. A veterans program called Charlie Mike works with VA case managers on veterinary care access, pet food and supplies, and waived adoption fees. A pet resource helpline answers questions.",
+   "services": [
+    "temporary pet food assistance",
+    "veterinary medical assistance applications",
+    "spay/neuter grants for dogs and cats",
+    "veteran support (Charlie Mike program)",
+    "pet resource helpline"
+   ],
+   "eligibility": "Medical assistance: families with substantial financial need who cannot qualify for credit. Christine Hohman Spay & Neuter Fund: up to $150 for dogs, applicants must be enrolled in a means-tested program such as Medicaid, WIC or EBT/SNAP (SSI/SSD may be considered), current proof required, limit of three dogs per household, rabies vaccine required for dogs over 3 months, microchip required. Mug-Z-Moo grant covers spay/neuter only for families in need. The Alexis Project gives pit bull families reduced-price spay/neuter. Charlie Mike is for veterans referred through VA case managers.",
+   "prices": [],
+   "booking": "Apply online through the pages on heartsalivevillage.org. Helpline: call or text (702) 496-0705 or email helpline@heartsalivevillage.org, 8am-4:30pm, 7 days a week.",
+   "hours": "Helpline 8am-4:30pm, 7 days a week",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://heartsalivevillage.org/access-to-care/",
+    "https://heartsalivevillage.org/resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Heaven Can Wait Animal Society Spay and Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Las Vegas",
+   "street": "546 N Eastern Ave #175",
+   "zip": "89101",
+   "phone": "702-655-4800",
+   "website": "https://heavencanwaitlv.org/spay-neuter-clinic/",
+   "service_area": "Southern Nevada, including Henderson and North Las Vegas",
+   "run_by": "nonprofit (Heaven Can Wait Animal Society)",
+   "about": "Nonprofit spay and neuter clinic founded in 2000, serving Southern Nevada. Surgery prices are all-inclusive: exam, IV catheter, anesthetic monitoring, pain medication and a nail trim. SNAP or Medicaid recipients qualify for extra subsidies, and military members get a 15% discount on surgery. A weekday walk-in clinic spays or neuters and vaccinates community cats for a flat fee. It does not offer stand-alone vaccines or microchips except at community clinics; vaccines and microchips are added at the time of surgery. Appointments are released up to a month ahead and fill fast.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "community cat walk-in clinic",
+    "vaccines and microchips at time of surgery",
+    "FeLV/FIV testing",
+    "ear mite treatment",
+    "humane trap lending"
+   ],
+   "eligibility": "Extra subsidies for SNAP or Medicaid recipients with a current awards letter. Military photo ID for 15% surgery discount. $5 microchip for Clark County residents. No female dogs over 70 lbs.",
+   "prices": [
+    {
+     "item": "dog neuter under 25 lb",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 25-40 lb",
+     "price": "$130.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 41-60 lb",
+     "price": "$150.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 61-100 lb",
+     "price": "$170.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 100 lb",
+     "price": "$20+ for every 10 lb over 100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 25 lb",
+     "price": "$140.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 25-40 lb",
+     "price": "$165.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 41-70 lb",
+     "price": "$190.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter and vaccination, walk-in",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at time of surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV or FVRCP vaccine at time of surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for Clark County residents",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear mite treatment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call 702-655-4800. Community cat walk-in clinic Monday drop-off 7:45am-10:00am, Tuesday-Thursday 9:30am-10:30am, cats in TruCatch traps, daily intake limits apply. Trap loan: 702-622-9176, $75 refundable deposit.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://heavencanwaitlv.org/spay-neuter-clinic/",
+    "https://heavencanwaitlv.org/community-cat-clinic",
+    "https://heavencanwaitlv.org/faqs",
+    "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/microchips"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Clark County Animal Protection Services $5 Microchip Program and Fix-It Ticket Vouchers",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Las Vegas",
+   "street": "4701 W Russell Rd",
+   "zip": "89118",
+   "phone": "702-455-7710",
+   "website": "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/microchips",
+   "service_area": "Unincorporated Clark County residents (microchip program); Clark County also covers areas around Henderson and North Las Vegas",
+   "run_by": "county government",
+   "about": "Clark County Animal Protection Services funds a $5 microchip program for residents of unincorporated Clark County, delivered through three partner organizations: Hearts Alive Village, Heaven Can Wait and Nevada SPCA. The county also gives vouchers for Heaven Can Wait Animal Society to people who receive fix-it tickets, to help with the cost of rabies vaccination or sterilization. The county office does not house animals.",
+   "services": [
+    "$5 microchips through partner clinics",
+    "fix-it ticket vouchers for rabies vaccine and sterilization",
+    "free 24/7 microchip scanning stations"
+   ],
+   "eligibility": "$5 microchip: unincorporated Clark County residents. Vouchers: people issued a fix-it ticket for sterilization or rabies vaccination.",
+   "prices": [
+    {
+     "item": "microchip through partner clinics",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact a partner to schedule: Hearts Alive Village 702-297-7303, Heaven Can Wait 702-655-4800, Nevada SPCA 702-873-7722. Fix-it tickets: call 702-455-7710.",
+   "hours": "Dispatch 6:30am-4:45pm daily; office Monday-Thursday 7:30am-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/microchips",
+    "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/fix-it_tickets.php"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Henderson": {
+   "date": "2026-12-17",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hearts Alive Village Decatur Clinic",
+     "https://heartsalivevillage.org/",
+     "recorded"
+    ],
+    [
+     "Hearts Alive Village Nellis Clinic",
+     "https://heartsalivevillage.org/",
+     "recorded"
+    ],
+    [
+     "Heaven Can Wait Animal Society",
+     "https://heavencanwaitlv.org/",
+     "recorded"
+    ],
+    [
+     "The Animal Foundation",
+     "https://animalfoundation.com/",
+     "already have"
+    ],
+    [
+     "Clark County Animal Protection Services",
+     "https://www.clarkcountynv.gov/",
+     "recorded"
+    ],
+    [
+     "City of Henderson Animal Protection Services",
+     "https://www.cityofhenderson.com/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Henderson",
+     "https://www.veg.com/",
+     "page would not load"
+    ],
+    [
+     "Nevada SPCA",
+     "https://nevadaspca.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "North Las Vegas": {
+   "date": "2026-12-17",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Hearts Alive Village Decatur Clinic",
+     "https://heartsalivevillage.org/",
+     "recorded"
+    ],
+    [
+     "Hearts Alive Village Nellis Clinic",
+     "https://heartsalivevillage.org/",
+     "recorded"
+    ],
+    [
+     "Heaven Can Wait Animal Society",
+     "https://heavencanwaitlv.org/",
+     "recorded"
+    ],
+    [
+     "The Animal Foundation",
+     "https://animalfoundation.com/",
+     "already have"
+    ],
+    [
+     "Clark County Animal Protection Services",
+     "https://www.clarkcountynv.gov/",
+     "recorded"
+    ],
+    [
+     "City of North Las Vegas Animal Protection",
+     "https://www.cityofnorthlasvegas.com/",
+     "page would not load"
+    ],
+    [
+     "Nevada SPCA",
+     "https://nevadaspca.org/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
