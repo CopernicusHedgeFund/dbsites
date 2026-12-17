@@ -341,43 +341,43 @@
    "state": "SD",
    "name": "Brookings Regional Humane Society",
    "kinds": [
-    "pet_food",
-    "microchip"
+    "microchip",
+    "pet_food"
    ],
    "city": "Brookings",
-   "street": "120 W 2nd St S",
+   "street": "120 W. 2nd Street S.",
    "zip": "57006",
    "phone": "(605) 697-7387",
-   "website": "https://www.brookingshumane.org/",
-   "service_area": "Brookings County, SD",
-   "run_by": "nonprofit humane society (501c3)",
+   "website": "https://brookingshumane.org",
+   "service_area": "Brookings County",
+   "run_by": "nonprofit humane society",
    "about": "Small, community-supported nonprofit shelter in Brookings, operating since 1998 and seeing roughly 500 to 600 animals a year. It is a limited-admission shelter, so owner surrenders must be arranged by phone or email first. Its state resource listing says it runs a pet food and litter bank and offers microchips for the public. Every adoptable dog, cat and rabbit is spayed or neutered, vaccinated, dewormed and microchipped before going home. Brookings County's animal control page also lists the society for spay and neuter information and adoption.",
    "services": [
-    "pet food and litter bank (listed by the state resource directory)",
-    "public microchipping",
-    "adoption of spayed or neutered, vaccinated and microchipped pets",
-    "owner surrender by advance appointment"
+    "pet food and litter bank (per state resource listing)",
+    "microchip services",
+    "animal adoption"
    ],
-   "eligibility": "State directory lists the shelter as open to all; service area Brookings County.",
+   "eligibility": "",
    "prices": [
     {
      "item": "microchip",
      "price": "$25.00 plus tax",
-     "as_shown": "state directory listing last assured January 2026"
+     "as_shown": "January 2026 (state listing)"
     }
    ],
-   "booking": "Call 605-697-7387 or email ahead for adoptions, surrenders and services; adoptions are best by appointment.",
-   "hours": "Mon-Fri 12pm-6pm, Sat 11am-4pm, Sun closed",
+   "booking": "Call or email ahead for adoptions and services.",
+   "hours": "Lobby: Mon-Fri 12pm-6pm, Sat 11am-4pm, closed Sunday",
    "open_24h_confirmed": false,
-   "payment": "Adoption fees by cash or credit/debit card; checks not accepted for adoptions.",
-   "species": "dogs, cats and other small companion animals",
+   "payment": "",
+   "species": "dogs, cats and small companion animals",
    "src": [
     "https://www.brookingshumane.org/",
     "https://www.brookingshumane.org/about-1",
     "https://www.brookingshumane.org/contact-us",
     "https://www.brookingshumane.org/adoptions",
     "https://dakotaathome.sd.gov/search/12bf239e-4406-5df0-8719-1016f8d1c6b0",
-    "https://brookingscountysd.gov/113/Animal-Control"
+    "https://brookingscountysd.gov/113/Animal-Control",
+    "https://brookingshumane.org"
    ],
    "checked": "December 2026"
   },
