@@ -13,7 +13,7 @@ function db_traffic_summary(): array {
     $out = ['generated' => gmdate('c'), 'timezone' => 'America/Denver', 'sites' => []];
     $d7 = (new DateTime('now', new DateTimeZone('America/Denver')))->modify('-6 days')->format('Y-m-d');
     foreach (['move' => 'movingcompanylookup.com', 'pet' => 'petinsurancedatabase.com', 'cat' => 'petinsuranceforcats.com'] as $key => $host) {
-        $days = []; $pages = []; $refs = []; $src = []; $others = [];
+        $days = []; $pages = []; $refs = []; $src = []; $others = []; $mix = [];
         foreach (['hits', 'hits_people'] as $sub) {
             foreach (glob(db_private() . "/$sub/$key/*.log") ?: [] as $f) {
                 $d = basename($f, '.log'); if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $d)) continue;
@@ -24,6 +24,10 @@ function db_traffic_summary(): array {
                     $days[$d][$p . 'v'] = ($days[$d][$p . 'v'] ?? 0) + 1; $days[$d][$p . 'u'][$x[1]] = 1;
                     if ($x[3] !== '' && preg_match($SE, $x[3])) $days[$d][$p . 's'] = ($days[$d][$p . 's'] ?? 0) + 1;
                     if ($sub === 'hits' && $d >= $d7) { $pages[$x[2]] = ($pages[$x[2]] ?? 0) + 1; if ($x[3] !== '') $refs[$x[3]] = ($refs[$x[3]] ?? 0) + 1; }
+                    if ($sub === 'hits_people' && $d >= $d7) {   // counts only: which browsers and hours, to spot programs that pass as people
+                        $bk = ($x[5] ?? 'other') . ' ' . ($x[4] === 'm' ? 'phone' : 'desktop'); $mix[$d]['browsers'][$bk] = ($mix[$d]['browsers'][$bk] ?? 0) + 1;
+                        $hk = substr($x[0], 0, 2); $mix[$d]['hours'][$hk] = ($mix[$d]['hours'][$hk] ?? 0) + 1;
+                    }
                     if ($sub === 'hits_people' && !isset($seen[$x[1]])) {
                         $seen[$x[1]] = 1; $s = db_source_name($x[3]); $src[$d][$s] = ($src[$d][$s] ?? 0) + 1;
                         if ($s === 'other sites') $others[$x[3]] = ($others[$x[3]] ?? 0) + 1;
@@ -62,6 +66,7 @@ function db_traffic_summary(): array {
         foreach ($src as $x) foreach ($x as $k => $v) $tot[$k] = ($tot[$k] ?? 0) + $v;
         arsort($tot);
         $out['sites'][$host] = ['daily' => $daily, 'top_pages_7d' => array_slice($pages, 0, 25, true), 'top_referrers_7d' => array_slice($refs, 0, 25, true),
+            'people_mix_7d' => $mix,
             'people_sources' => ['since_launch' => $tot, 'daily' => $src, 'other_sites' => array_slice($others, 0, 20, true)],
             'clicks' => ['by_day' => $clicks, 'top_hosts' => array_slice($chosts, 0, 15, true), 'paid_by_partner' => $ckeys, 'paid_by_page' => array_slice($cpages, 0, 15, true), 'forms_by_partner' => $lkeys, 'forms_by_page' => array_slice($lpages, 0, 15, true)]];
     }
