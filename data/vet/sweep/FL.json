@@ -7583,6 +7583,86 @@
     "https://www.brevardsnc.com/about-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Hernando County Sheriff's Office Animal Services (Rabies, Microchip and Owner-Requested Euthanasia)",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "euthanasia"
+   ],
+   "city": "Brooksville",
+   "street": "19450 Oliver Street",
+   "zip": "34601",
+   "phone": "352-796-5062",
+   "website": "https://www.hernandosheriff.org/AnimalServices/",
+   "service_area": "Hernando County, including Spring Hill (county office at 7499 Forest Oaks Blvd, Spring Hill)",
+   "run_by": "county sheriff's office animal services",
+   "about": "The animal services division of the Hernando County Sheriff's Office runs the county shelter in Brooksville and publishes a fee schedule for owners. Residents can pay for a one-year rabies vaccination, a microchip, owner-requested euthanasia and cremation. Euthanasia is offered only when a pet is severely injured, very sick or at the end of life, and a veterinary staff member confirms this first. The shelter does not take owner-surrendered pets.",
+   "services": [
+    "one-year rabies vaccination",
+    "microchip",
+    "owner-requested euthanasia",
+    "communal cremation",
+    "pet licensing",
+    "trap-neuter-vaccinate-return program for unowned community cats"
+   ],
+   "eligibility": "Owner-requested euthanasia is for Hernando County residents; bring a valid ID and proof of ownership (photos, county license or microchip registration). The pet must be severely injured, extremely sick or at end of life, confirmed by veterinary staff. Cats must be in a carrier and dogs on a leash. Owners cannot go into the medical area. Service may be denied if the microchip is registered to someone other than the person bringing the pet.",
+   "prices": [
+    {
+     "item": "rabies vaccination, one year, spayed or neutered pet",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination, one year, unaltered pet",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, up to 99 pounds",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, 100 pounds and over",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year license, spayed or neutered dog or cat",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year license, unaltered pet",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Owner-requested euthanasia is by appointment Tuesday, Wednesday and Thursday at 1:00 p.m., 1:20 p.m. and 1:40 p.m.; arrive 20 minutes early for paperwork. Call 352-754-6830 for other services.",
+   "hours": "Shelter: Mon 11am-5pm, Tue-Thu 11am-7pm, Fri-Sat 11am-5pm, Sun closed. Phone customer service Mon-Sat 8am-5pm. Spring Hill office (7499 Forest Oaks Blvd): Mon-Fri 8am-4pm.",
+   "open_24h_confirmed": false,
+   "payment": "Payment is required at the time of service for euthanasia and after-care.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hernandosheriff.org/AnimalServices/fee-schedule.aspx",
+    "https://www.hernandosheriff.org/AnimalServices/euthanasia.aspx",
+    "https://www.hernandosheriff.org/AnimalServices/",
+    "https://www.hernandosheriff.org/AnimalServices/FAQ.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
