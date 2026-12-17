@@ -1471,6 +1471,146 @@
     "https://www.andersoncountysc.org/work-live/for-residents/adopt-a-pet/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Hilton Head Humane Association Spay/Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Okatie",
+   "street": "10 Pritcher Point Road",
+   "zip": "29909",
+   "phone": "(843) 645-8500",
+   "website": "https://hhhumane.org/",
+   "service_area": "Beaufort and Jasper Counties, SC (includes Beaufort, Hilton Head Island, Bluffton, Shell Point area)",
+   "run_by": "nonprofit humane association",
+   "about": "High-volume, low-cost spay and neuter clinic run by the Hilton Head Humane Association at its Okatie campus. It opened in 2007 and serves individuals, shelters, rescue groups and feral cat colony keepers in Beaufort and Jasper Counties. Pets are checked in on weekday mornings, examined, operated on, kept overnight for observation and released after a checkup. Rabies vaccine is given at surgery and a few optional vaccines, tests and a microchip are sold as add-ons.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay and neuter packages",
+    "rabies vaccination at time of surgery",
+    "canine kennel cough and 5-way vaccines",
+    "feline booster",
+    "heartworm and FeLV/FIV tests",
+    "microchip"
+   ],
+   "eligibility": "No financial qualification is required; the clinic asks for a minimum payment if the client is able, and helps locate vouchers and resources if aid is needed. Serves Beaufort and Jasper Counties. Pets must be at least two pounds and two months old.",
+   "prices": [
+    {
+     "item": "male cat spay/neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female feral cat package",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male feral cat package",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination",
+     "price": "$7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine kennel cough vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine 5-way vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline booster",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia/FIV test",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (843) 645-8500 for an appointment; the surgery fee is collected when the appointment is made and a missed or cancelled appointment loses the deposit unless rescheduled at least 48 hours ahead. Drop-off Monday-Friday 8am; pick-up Tuesday-Friday 7:30am (Friday drop-offs are picked up at 3pm the same day).",
+   "hours": "Monday-Friday 8:00 AM - 4:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hhhumane.org/about-snac/",
+    "https://hhhumane.org/snac-what-we-do/",
+    "https://hhhumane.org/snac-rates/",
+    "https://hhhumane.org/snac-frequently-asked-questions/",
+    "https://hhhumane.org/contact-snac/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Beaufort County Animal Services",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Okatie",
+   "street": "10 Pritcher Point Road",
+   "zip": "29909",
+   "phone": "(843) 255-5010",
+   "website": "https://beaufortcountysc.gov/animal-services",
+   "service_area": "Beaufort County, SC",
+   "run_by": "county government animal services department",
+   "about": "The county animal shelter and animal control department for all of Beaufort County. It takes in stray and homeless domestic animals and sends adopted pets out health-screened, vaccinated and spayed or neutered. Its FAQ says the shelter cannot give rabies vaccine itself but offers low-cost rabies clinics each weekend in April, and points owners of feral cats to Hilton Head Humane for free trap-neuter-release.",
+   "services": [
+    "low-cost rabies vaccine clinics on weekends in April",
+    "referral to free feral cat trap-neuter-release",
+    "shelter and adoption"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (843) 255-5010 or email the shelter for clinic dates; for emergencies call 911.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://beaufortcountysc.gov/animal-services",
+    "https://beaufortcountysc.gov/animal-services/faq.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
