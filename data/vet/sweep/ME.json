@@ -54,30 +54,30 @@
    "state": "ME",
    "name": "Animal Refuge League of Greater Portland Community Clinic at Baxter",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "vaccines",
-    "spay_neuter",
     "microchip",
-    "euthanasia"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Westbrook",
-   "street": "449 Stroudwater St",
+   "street": "449 Stroudwater Street",
    "zip": "04092",
    "phone": "207-887-1280",
    "website": "https://arlgp.org/community-clinic-at-baxter/",
-   "service_area": "Greater Portland area; open to the public",
+   "service_area": "Greater Portland; open to the public",
    "run_by": "nonprofit animal shelter",
    "about": "The Animal Refuge League of Greater Portland opened this clinic on its Westbrook campus to give pet owners affordable options as vet costs rise. It handles wellness exams, vaccines, microchips, dog and cat neuters, minor injuries and illnesses, and end-of-life care, but it is not an emergency clinic. Low-cost spay and neuter clinics run up to twice a month. Visits are by appointment only and the clinic is open to everyone, with discounts for veterans and people on certain benefits.",
    "services": [
     "wellness exams",
     "dog and cat vaccines",
     "microchipping",
-    "dog and cat neuters",
-    "low-cost spay and neuter clinics",
-    "minor injuries and illnesses",
-    "euthanasia, hospice and cremation aftercare"
+    "male dog and cat neuters",
+    "low-cost spay and neuter clinics up to twice a month",
+    "palliative and hospice care, euthanasia, aftercare",
+    "minor injuries and illnesses"
    ],
-   "eligibility": "Open to the public. Discounts for veterans, Medicare/MaineCare recipients, Social Security/SSDI recipients and students.",
+   "eligibility": "Open to all members of the public. Discounts for veterans, Medicare/MaineCare recipients, Social Security/SSDI recipients and students.",
    "prices": [
     {
      "item": "wellness exam",
@@ -85,7 +85,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "dog or cat rabies vaccine",
+     "item": "dog rabies vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
@@ -110,25 +110,30 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "dog Bordetella vaccine",
+     "item": "dog bordetella vaccine",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat distemper (FVRCP) vaccine",
+     "item": "cat rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat feline leukemia vaccine",
+     "item": "feline leukemia vaccine",
      "price": "$30",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Appointment only: call 207-887-1280 or email the clinic.",
+   "booking": "By appointment only: call 207-887-1280 or email the clinic through the site.",
    "hours": "Tue-Fri 8am-6pm",
    "open_24h_confirmed": false,
-   "payment": "Accepts CareCredit; personal and business checks not accepted.",
+   "payment": "Accepts CareCredit; does not accept personal or business checks.",
    "species": "dogs and cats",
    "src": [
     "https://arlgp.org/community-clinic-at-baxter/"
@@ -139,71 +144,73 @@
    "state": "ME",
    "name": "Animal Refuge League of Greater Portland Spay/Neuter Clinic",
    "kinds": [
+    "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "low_cost_vet"
+    "vaccines"
    ],
    "city": "Westbrook",
    "street": "217 Landing Road",
    "zip": "04092",
    "phone": "207-854-9771",
    "website": "https://arlgp.org/resources/animal-health-and-wellness/",
-   "service_area": "Greater Portland area including Portland, Scarborough and Cumberland County",
+   "service_area": "Greater Portland",
    "run_by": "nonprofit animal shelter",
    "about": "The Animal Refuge League of Greater Portland runs a low-cost spay and neuter program for income-qualifying pet owners, with surgeries done at its main shelter in Westbrook. People sign up through an online form and staff contact them when a surgery date opens, collecting a deposit or payment then. Prices depend on the animal's size, and vaccines or a microchip can be added at the time of surgery. Owners who do not qualify can ask about a separate program called Spay It Forward.",
    "services": [
-    "cat spay and neuter",
-    "dog spay and neuter by weight",
-    "add-on rabies, distemper and Bordetella vaccines",
-    "microchip",
+    "cat spay/neuter",
+    "dog spay/neuter",
+    "add-on rabies, distemper and bordetella vaccines at surgery",
+    "microchip at surgery",
     "nail trim included"
    ],
-   "eligibility": "Qualify as a full-time college student, or use one form of public assistance (disability, unemployment, Medicare/Medicaid, MaineCare, Social Security, SSDI), or have household income at or below the limits the shelter publishes by household size. Pets must be at least 8 weeks old and weigh at least 2 pounds.",
+   "eligibility": "Full-time college student, or using public assistance (disability, unemployment, Medicare/Medicaid, MaineCare, Social Security, SSDI), or household income at or below the limits for household size shown on the site. Animals must be at least 8 weeks old and 2 pounds.",
    "prices": [
     {
-     "item": "cat spay or neuter",
+     "item": "cat spay/neuter",
      "price": "$132",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay or neuter, under 50 lbs",
+     "item": "dog spay/neuter under 50 lbs",
      "price": "$292",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay or neuter, 51-89 lbs",
+     "item": "dog spay/neuter 51-89 lbs",
      "price": "$325",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay or neuter, 90-124 lbs",
+     "item": "dog spay/neuter 90-124 lbs",
      "price": "$358",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine add-on",
+     "item": "rabies vaccine at surgery",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "distemper vaccine add-on",
+     "item": "distemper vaccine at surgery",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "Bordetella vaccine add-on (dogs)",
+     "item": "bordetella vaccine at surgery (dogs)",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip add-on",
+     "item": "microchip at surgery",
      "price": "$25",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Fill out the shelter's online spay/neuter signup form; a guest services team member reaches out when a slot is available and collects the deposit.",
+   "booking": "Submit the online spay/neuter signup form; staff contact you when availability opens.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "CareCredit is not accepted for this program.",
+   "payment": "Does not accept CareCredit.",
    "species": "dogs and cats",
    "src": [
     "https://arlgp.org/resources/animal-health-and-wellness/"
@@ -275,31 +282,87 @@
    "name": "Midcoast Humane",
    "kinds": [
     "low_cost_vet",
-    "pet_food"
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Brunswick",
    "street": "5 Industrial Parkway",
    "zip": "04011",
    "phone": "207-449-1366",
    "website": "https://midcoasthumane.org/",
-   "service_area": "Midcoast Maine; also has a campus in Edgecomb",
+   "service_area": "39 Midcoast Maine communities served by its clinics and voucher program; also has a campus in Edgecomb",
    "run_by": "nonprofit humane society",
-   "about": "Nonprofit animal shelter with a Brunswick campus and an Edgecomb campus. Besides adoption it hosts regular public Low-Cost Wellness Clinics that offer an expanded menu of veterinary services, and it lists its Brunswick site as a pet food pantry location in a statewide pet food resource list. It also publishes spay/neuter help, community cat and financial resources pages for pet owners.",
+   "about": "Nonprofit shelter in Brunswick that holds public low-cost wellness and vaccine clinics for dogs and cats several times a year, in different towns it serves. Each wellness clinic includes a vet exam with the purchase of any listed service. Its Community Cats program is a grant-funded voucher program for spay and neuter of cats in low-income homes and feral colonies in its contracted towns, and a Last Litter program spays a mother cat at no cost when her litter is surrendered. The Brunswick and Edgecomb sites also serve as pet food pantry contacts.",
    "services": [
-    "low-cost wellness clinics",
-    "pet food pantry",
-    "spay/neuter help and community cat resources"
+    "low-cost wellness clinics with vet exam",
+    "rabies, distemper, bordetella, lepto and Lyme vaccines",
+    "microchips",
+    "heartworm and feline triple tests",
+    "spay/neuter vouchers for cats (Community Cats program)",
+    "Last Litter program: free spay and vaccines for mother cat",
+    "pet food pantry"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "For the pet pantry, call 207-449-1366 x206; the shelter recommends calling ahead about qualifying details and supply levels.",
+   "eligibility": "Wellness clinics: first-come, first-served, limit of four pets per household per clinic; dogs on leash, cats in carriers. Community Cats vouchers: cats of low-income households or feral colonies in its contracted towns; call to find out if you qualify.",
+   "prices": [
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "lepto vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lyme vaccine",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline triple test",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewormer",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Watch the events calendar for the next wellness clinic (walk-in, first-come first-served). Community Cats vouchers: call 207-449-1366 x504. Pet pantry: call 207-449-1366 x206 and ask about qualifying and supply levels.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://midcoasthumane.org/",
-    "https://midcoasthumane.org/pet-food-pantries"
+    "https://midcoasthumane.org/pet-food-pantries",
+    "https://midcoasthumane.org/services/clinics/",
+    "https://midcoasthumane.org/low-cost-wellness-clinic/",
+    "https://midcoasthumane.org/services/community-cats/"
    ],
    "checked": "December 2026"
   },
@@ -443,6 +506,37 @@
     "https://www.finallyhomemaine.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Angel Fund of Maine",
+   "kinds": [
+    "bill_help",
+    "euthanasia"
+   ],
+   "city": "Biddeford",
+   "street": "6 Pomerleau St Ste 102",
+   "zip": "04005",
+   "phone": "",
+   "website": "https://www.angelfundmaine.com/",
+   "service_area": "Maine",
+   "run_by": "nonprofit (501(c)(3))",
+   "about": "Maine nonprofit that provides financial assistance for end-of-life veterinary care and aftercare for pets whose owners face financial hardship. Its stated mission is that a pet's comfort in its final days should not be a luxury. Owners request help through an aid application on its website. The organization is registered as a 501(c)(3) charity, lists a Biddeford, Maine mailing address, publishes a GuideStar profile for transparency, and accepts donations online. Its site does not publish grant amounts or income limits, so those are not recorded here.",
+   "services": [
+    "financial aid for end-of-life veterinary services",
+    "financial aid for aftercare"
+   ],
+   "eligibility": "Pet owners facing financial hardship who need end-of-life care for their pet; see the site's aid application.",
+   "prices": [],
+   "booking": "Use the Aid Application on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.angelfundmaine.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -496,6 +590,112 @@
      "Animal Welfare Society Community Veterinary Clinic",
      "https://animalwelfaresociety.org/",
      "recorded"
+    ]
+   ]
+  },
+  "Cumberland Center": {
+   "date": "2026-12-17",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Midcoast Humane",
+     "https://midcoasthumane.org/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Community Clinic at Baxter",
+     "https://arlgp.org/community-clinic-at-baxter/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Spay/Neuter Clinic",
+     "https://arlgp.org/resources/animal-health-and-wellness/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Pet Food Pantry",
+     "https://arlgp.org/resources/pet-food-assistance/",
+     "already have"
+    ],
+    [
+     "Angel Fund of Maine",
+     "https://www.angelfundmaine.com/",
+     "recorded"
+    ],
+    [
+     "Pet Assistance, Inc.",
+     "https://www.petassistanceinc.org/financialaid",
+     "already have"
+    ],
+    [
+     "The Pet Fund",
+     "https://www.thepetfund.com/",
+     "already have"
+    ],
+    [
+     "Magic Bullet Fund",
+     "https://themagicbulletfund.org/",
+     "closed"
+    ],
+    [
+     "HART of Maine",
+     "https://www.hartofmaine.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Brunswick": {
+   "date": "2026-12-17",
+   "examined": 9,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Midcoast Humane",
+     "https://midcoasthumane.org/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Community Clinic at Baxter",
+     "https://arlgp.org/community-clinic-at-baxter/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Spay/Neuter Clinic",
+     "https://arlgp.org/resources/animal-health-and-wellness/",
+     "updated"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Pet Food Pantry",
+     "https://arlgp.org/resources/pet-food-assistance/",
+     "already have"
+    ],
+    [
+     "Angel Fund of Maine",
+     "https://www.angelfundmaine.com/",
+     "recorded"
+    ],
+    [
+     "Pet Assistance, Inc.",
+     "https://www.petassistanceinc.org/financialaid",
+     "already have"
+    ],
+    [
+     "The Pet Fund",
+     "https://www.thepetfund.com/",
+     "already have"
+    ],
+    [
+     "Magic Bullet Fund",
+     "https://themagicbulletfund.org/",
+     "closed"
+    ],
+    [
+     "HART of Maine",
+     "https://www.hartofmaine.org/",
+     "no prices or services published"
     ]
    ]
   }
