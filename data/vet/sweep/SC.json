@@ -878,22 +878,21 @@
    "state": "SC",
    "name": "Charleston Animal Society Sam Greer Spay-Neuter Clinic",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "North Charleston",
    "street": "2455 Remount Road",
    "zip": "29406",
    "phone": "(843) 556-7729",
    "website": "https://charlestonanimalsociety.org/spay-neuter/",
-   "service_area": "Charleston area including Goose Creek; open to everyone regardless of income or place of residence",
+   "service_area": "Open to everyone regardless of income or place of residence",
    "run_by": "nonprofit animal society",
    "about": "The spay-neuter clinic of Charleston Animal Society, a nonprofit animal welfare organization in North Charleston, is accredited by the American Animal Hospital Association and performs more than 15,000 surgeries every year. It is open to everyone regardless of income or place of residence, so Goose Creek and other Berkeley County residents can book. The clinic also gives vaccines and microchips at posted prices, and offers heartworm and flea prevention to surgery patients at the time of surgery. Appointments are booked online or in person, with a deposit taken at booking.",
    "services": [
-    "dog spay and neuter",
-    "cat spay and neuter",
+    "dog and cat spay/neuter",
     "vaccines",
     "microchips",
     "heartworm test",
@@ -901,7 +900,7 @@
     "deworming",
     "ear mite treatment"
    ],
-   "eligibility": "Open to everyone regardless of income or place of residence. Dogs and cats must be at least 12 weeks old; cats must weigh at least 2 lbs; 80 lb weight limit for surgery; every animal must pass a vet exam before surgery and animals 7 years or older have further restrictions. Hybrid cats (Bengals, Savannahs, Toygers, Pixie Bobs) and wolf-dog hybrids are not accepted.",
+   "eligibility": "Open to everyone regardless of income or residence. Dogs and cats must be at least 12 weeks old; cats at least 2 lbs; dog weight limit 80 lbs; extra $100 for brachycephalic dog breeds and some cat breeds; animals 7 or older face extra restrictions.",
    "prices": [
     {
      "item": "dog spay under 40 lbs",
@@ -924,52 +923,32 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "cat spay (special pricing)",
+     "item": "cat spay",
      "price": "$200",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat neuter (special pricing)",
+     "item": "cat neuter",
      "price": "$150",
      "as_shown": "December 2026"
     },
     {
-     "item": "brachycephalic breed surcharge",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog Bordetella vaccine",
+     "item": "rabies vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog DA2PP vaccine",
+     "item": "DA2PP or FVRCP vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog rabies vaccine",
+     "item": "Bordetella vaccine (dogs)",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog package (DA2PP, rabies, microchip)",
-     "price": "$60",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat FVRCP vaccine",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat rabies vaccine",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat package (FVRCP, rabies, microchip)",
+     "item": "dog or cat vaccine and microchip package",
      "price": "$60",
      "as_shown": "December 2026"
     },
@@ -994,7 +973,7 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online through the clinic page or in person; a non-refundable $75 deposit is charged the day the appointment is made. Questions by phone or by email to the spay and neuter team.",
+   "booking": "Book online or in person; email sneuterclinic@charlestonanimalsociety.org or call 843-556-SPAY.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
@@ -1611,6 +1590,111 @@
     "https://beaufortcountysc.gov/animal-services/faq.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Pet Helpers Levi's Legacy Emergency Vet Grant",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Charleston",
+   "street": "1447 Folly Road",
+   "zip": "29412",
+   "phone": "(843) 795-1110",
+   "website": "https://pethelpers.org/levis-legacy/",
+   "service_area": "South Carolina Lowcountry residents using a Lowcountry veterinarian",
+   "run_by": "nonprofit no-kill shelter (Pet Helpers)",
+   "about": "Levi's Legacy is a Pet Helpers fund that helps owners who cannot afford emergency diagnostics or treatment for a sick or injured pet. Grants go straight to the veterinarian, are decided case by case, and are limited by available money. Applications are reviewed in 24 to 48 hours, and the program says it is not set up for life-or-death emergencies needing immediate care.",
+   "services": [
+    "emergency veterinary care grants",
+    "emergency diagnostics grants"
+   ],
+   "eligibility": "Applicant must be 18 or older, live in the South Carolina Lowcountry, use a veterinarian in the Lowcountry and be unable to afford care. Pets in foster care with another rescue do not qualify. Pets over 1 year old must be spayed or neutered unless a vet documents a medical reason. One grant per person. Pre-approval only: no payment of bills already incurred. Not for routine care such as vaccines, dental cleanings, heartworm treatment or spay/neuter.",
+   "prices": [
+    {
+     "item": "grant amount",
+     "price": "$250 or more, case by case",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online through the application on the Levi's Legacy page before treatment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grant paid directly to the veterinarian; owner may owe any remaining balance.",
+   "species": "pets of Lowcountry owners",
+   "src": [
+    "https://pethelpers.org/levis-legacy/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Pet Helpers Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Charleston",
+   "street": "1447 Folly Road",
+   "zip": "29412",
+   "phone": "(843) 795-1110",
+   "website": "https://pethelpers.org/food-bank/",
+   "service_area": "Charleston area households in need, including Hanahan",
+   "run_by": "nonprofit no-kill shelter (Pet Helpers)",
+   "about": "Pet Helpers is a no-kill shelter and spay/neuter clinic on Folly Road in Charleston. Its Food Bank is a free service meant to keep companion animals in loving homes and out of the shelter system by giving families dog and cat food during hard times. The supply comes from donations by individuals and businesses, and the program receives no state or local government funding. Households in need can collect food once a month. To learn more, call the shelter or stop by the adoption center during open hours.",
+   "services": [
+    "free dog food",
+    "free cat food",
+    "monthly pick-up"
+   ],
+   "eligibility": "Households in need; the site gives no income limit.",
+   "prices": [],
+   "booking": "Call the shelter at 843-795-1110 and choose option 2, or visit the adoption center during open hours.",
+   "hours": "Shelter open daily 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pethelpers.org/food-bank/",
+    "https://pethelpers.org/spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Pet Helpers Michael Auger Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Charleston",
+   "street": "1447 Folly Road",
+   "zip": "29412",
+   "phone": "(843) 795-1110",
+   "website": "https://pethelpers.org/michael-auger-fund/",
+   "service_area": "Charleston, Dorchester, Colleton and Berkeley Counties",
+   "run_by": "nonprofit no-kill shelter (Pet Helpers)",
+   "about": "The Michael Auger Fund is a grant program run by Pet Helpers, a Charleston no-kill shelter, to help low-income pet owners reach veterinary care. It serves Charleston, Dorchester, Colleton and Berkeley Counties, which includes Hanahan. Money can go toward spay/neuter surgery and preventive care such as vaccinations, microchipping, heartworm testing and wellness exams. Qualified applicants may receive up to $500.00 for care from an outside veterinarian. Owners apply online, and eligibility rests on income guidelines or enrollment in assistance programs.",
+   "services": [
+    "grants for outside veterinary care",
+    "spay/neuter assistance",
+    "preventive care assistance"
+   ],
+   "eligibility": "Based on income guidelines or participation in assistance programs; owners must live in Charleston, Dorchester, Colleton or Berkeley County.",
+   "prices": [
+    {
+     "item": "maximum grant for outside veterinary care",
+     "price": "up to $500.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online with the Michael Auger Fund application form linked on the page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets of eligible owners",
+   "src": [
+    "https://pethelpers.org/michael-auger-fund/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1829,6 +1913,59 @@
      "South Carolina Veterinary Specialists and Emergency Care",
      "https://scvsec.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Hanahan": {
+   "date": "2026-12-17",
+   "examined": 9,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Charleston Animal Society Sam Greer Spay-Neuter Clinic",
+     "https://charlestonanimalsociety.org/spay-neuter/",
+     "updated"
+    ],
+    [
+     "Pet Helpers Food Bank",
+     "https://pethelpers.org/food-bank/",
+     "recorded"
+    ],
+    [
+     "Pet Helpers Levi's Legacy Emergency Vet Grant",
+     "https://pethelpers.org/levis-legacy/",
+     "recorded"
+    ],
+    [
+     "Pet Helpers Michael Auger Fund",
+     "https://pethelpers.org/michael-auger-fund/",
+     "recorded"
+    ],
+    [
+     "Pet Helpers Adoption Center and Spay/Neuter Clinic",
+     "https://pethelpers.org/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Pet Helpers Vaccine Clinic, SNAP and TNR programs",
+     "https://pethelpers.org/vaccine-clinic/",
+     "closed"
+    ],
+    [
+     "Berkeley Animal Center",
+     "https://animalcenter.berkeleycountysc.gov/",
+     "page would not load"
+    ],
+    [
+     "Lowcountry Pet Wellness Clinic",
+     "https://www.lowcountrypetwellness.com/",
+     "page would not load"
+    ],
+    [
+     "Charleston Animal Society Toby's Medical Fund",
+     "https://charlestonanimalsociety.org/Tobys-Fund/",
+     "no prices or services published"
     ]
    ]
   }
