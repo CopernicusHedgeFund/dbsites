@@ -3794,6 +3794,296 @@
     "https://www.deltacountyhumanesociety.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Friends Alliance Community Veterinary Clinic",
+   "kinds": [
+    "dental",
+    "low_cost_vet"
+   ],
+   "city": "Fort Collins",
+   "street": "2321 E Mulberry St Unit 2",
+   "zip": "80524",
+   "phone": "970-484-8516 ext. 3",
+   "website": "https://www.savinganimalstoday.org/",
+   "service_area": "Northern Colorado, including Larimer and Weld county residents",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Animal Friends Alliance runs a subsidized community veterinary clinic in Fort Collins for sick-pet visits, surgery and dental work at lower cost than traditional private practices. Sick care runs two days a week with a limited number of same-day slots, and surgical and dental procedures run three days a week. It does not offer walk-in emergency care. A non-refundable deposit secures each appointment and is applied to the final bill.",
+   "services": [
+    "sick pet exams",
+    "ear problems",
+    "limping",
+    "vomiting",
+    "wounds",
+    "eye issues",
+    "upper respiratory infections",
+    "diarrhea",
+    "dental cleaning and extractions",
+    "surgical consultations"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam fee",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental or surgical consultation fee",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental Level 0 (cleaning, X-rays, bloodwork, no extractions)",
+     "price": "$480",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental Level 1",
+     "price": "$580",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental Level 2",
+     "price": "$880",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental Level 3",
+     "price": "$1080",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-refundable appointment deposit",
+     "price": "$30 ($50 if procedure expected under $500, $100 if over $500)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 970-484-8516 ext. 3. Same-day sick appointments are limited and only booked by calling at 9 AM on Tuesday or Thursday, first call first booked.",
+   "hours": "Sick care Tue and Thu 9:00 AM-5:00 PM; surgery and dental Wed, Fri and Sat 8:00 AM-4:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Accepts Cherry payment plans, CareCredit and Scratchpay.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.savinganimalstoday.org/community-clinic"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Friends Alliance Spay/Neuter and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Fort Collins",
+   "street": "2321 E Mulberry St Unit 3",
+   "zip": "80524",
+   "phone": "970-484-1861",
+   "website": "https://www.savinganimalstoday.org/",
+   "service_area": "Northern Colorado; vaccine clinic also held monthly in Loveland",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "A nonprofit, donor- and grant-supported clinic in Fort Collins that performs spay and neuter surgery for dogs, cats and feral or barn cats, plus vaccines, blood tests, heartworm testing and prevention, deworming and microchipping. It reports more than 6,000 surgeries a year. Vaccine-only visits are by appointment about once a week at the clinic and on the first Saturday of each month at a pet food store in Loveland. Rabies vaccination is required for surgery.",
+   "services": [
+    "spay and neuter surgery",
+    "vaccines",
+    "blood testing",
+    "heartworm testing and prevention",
+    "dewormer",
+    "microchipping",
+    "baby tooth extraction during surgery",
+    "hernia and eyelid repair during surgery",
+    "ear cleaning"
+   ],
+   "eligibility": "Open to the public; income-qualified clients can apply for the separate PAL+ assistance program.",
+   "prices": [
+    {
+     "item": "rabies vaccine given at surgery if no proof of current rabies",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine-clinic exam fee per pet (non-refundable)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deep ear cleaning",
+     "price": "$25 per ear",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear infection treatment, dogs",
+     "price": "$85 one ear, $110 both",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "baby tooth extraction during surgery",
+     "price": "$50 per canine, $10 per incisor",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only. Schedule online or call 970-484-1861. Vaccine clinics are by appointment, no walk-ins; up to three pets per household for wellness visits.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Credit and debit cards including CareCredit and Scratchpay, and cash; no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.savinganimalstoday.org/info-and-pricing"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Friends Alliance Prevent A Litter Plus (PAL+) Program",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Fort Collins",
+   "street": "2321 E Mulberry St Unit 3",
+   "zip": "80524",
+   "phone": "970-484-8516 ext. 5133",
+   "website": "https://www.savinganimalstoday.org/",
+   "service_area": "Northern Colorado, including Larimer and Weld counties",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "PAL+ is a one-time, six-month subsidy that lowers the cost of spay or neuter surgery, vaccines and microchipping for qualifying low-income pet owners. Applications must be approved before an appointment can be booked, and the program reports an average wait of 1 to 2 months. All animals listed on the application must be altered. It may also help with rare emergency pyometra surgery and overnight care.",
+   "services": [
+    "subsidized spay and neuter",
+    "discounted vaccines",
+    "microchipping",
+    "help with emergency pyometra surgery"
+   ],
+   "eligibility": "Must meet low-income qualifications through acceptance into government assistance programs (such as SNAP or Medicaid) or household income requirements. All listed pets must be spayed or neutered; new pets are not automatically added.",
+   "prices": [
+    {
+     "item": "spay or neuter copay, cat (average)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay or neuter copay, dog (average)",
+     "price": "$60, plus $50 for dogs over 80 pounds",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines",
+     "price": "$10 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15 per animal",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online and wait for approval before scheduling; email petresources at savinganimalstoday.org preferred, or call ext. 5133. No-shows without two business days notice can lose eligibility.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit and Scratchpay accepted for other costs.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.savinganimalstoday.org/community-pet-resources/spay-neuter-assistance",
+    "https://www.savinganimalstoday.org/community-pet-resources/pet-food-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Friends Alliance Kibble Supply Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fort Collins",
+   "street": "2321 E Mulberry St Unit 12A",
+   "zip": "80524",
+   "phone": "970-484-8516 ext. 5133",
+   "website": "https://www.savinganimalstoday.org/",
+   "service_area": "Northern Colorado, including feral cat colony caretakers",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "A pet food pantry for owners facing hard times and caretakers of feral cat colonies. Qualifying clients receive about half of one month of food for their dogs and cats through drive-thru distributions twice a month. First-time visitors in urgent need may attend a distribution day before finishing the application. It is not available to rescues or shelters.",
+   "services": [
+    "dog food",
+    "cat food",
+    "drive-thru distribution"
+   ],
+   "eligibility": "Must qualify through the program application (photo ID, proof of need, proof of spay/neuter for pets listed as fixed). Pets must be spayed or neutered or working toward it. One pickup per month.",
+   "prices": [],
+   "booking": "Complete the online Kibble application, or call to arrange an in-person meeting; first-come, first-served on distribution days.",
+   "hours": "First Sunday and third Monday of each month, 9am-12pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.savinganimalstoday.org/community-pet-resources/pet-food-assistance"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "NOCO Humane Weld Campus Euthanasia and Microchip Services",
+   "kinds": [
+    "euthanasia",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Evans",
+   "street": "1620 42nd Street",
+   "zip": "80620",
+   "phone": "970.506.9550",
+   "website": "https://www.nocohumane.org/",
+   "service_area": "Weld County and Northern Colorado",
+   "run_by": "independent nonprofit humane society",
+   "about": "NOCO Humane is an independent nonprofit humane society whose Weld Campus in Evans offers owner-requested euthanasia by appointment at published flat fees for cats, dogs and small mammals, though owners cannot be present during the procedure. Microchip insertion with registration is available during intake hours at the Weld and Larimer campuses. A walk-in low-cost vaccine clinic also runs monthly at the Weld Campus. Valid proof of ownership is required for euthanasia.",
+   "services": [
+    "owner-requested euthanasia",
+    "microchipping with registration",
+    "low-cost vaccines",
+    "private cremation hold",
+    "paw print"
+   ],
+   "eligibility": "Proof of ownership required for euthanasia (microchip ID, vet records or county license).",
+   "prices": [
+    {
+     "item": "cat euthanasia",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog euthanasia",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small mammal or other euthanasia",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "48 hour hold for private cremation",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Euthanasia by appointment only; call 970.506.9550 ext. 0 or use the online scheduler. Microchips during intake hours.",
+   "hours": "Intake M-F 12pm-6pm, Sat/Sun 10am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small mammals",
+   "src": [
+    "https://www.nocohumane.org/services/end-of-life-services-2/",
+    "https://www.nocohumane.org/additional-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
