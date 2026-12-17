@@ -4723,6 +4723,106 @@
     "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Bartow County Animal Control Income-Based Pet Assistance",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "pet_food"
+   ],
+   "city": "Cartersville",
+   "street": "50 Ladds Mountain Rd",
+   "zip": "30120",
+   "phone": "(770) 387-5153",
+   "website": "https://www.bartowcountyga.gov/departments/animal_control/index.php",
+   "service_area": "Bartow County",
+   "run_by": "county government animal control",
+   "about": "Bartow County Animal Control runs an income-based assistance program for county residents. Approved applicants get services at no charge: spay or neuter for cats and dogs, rabies shot, DHLPP shot (parvo, distemper, flu), parasite exam and treatment, treatment of minor problems such as skin trouble, fleas and ticks, shelter for outside pets, and pet food. Some services depend on what the program has available at the time of the appointment.",
+   "services": [
+    "spay and neuter for cats and dogs",
+    "rabies vaccination",
+    "DHLPP vaccination",
+    "parasite exam and treatment",
+    "treatment for minor skin, flea and tick problems",
+    "pet food"
+   ],
+   "eligibility": "Income-based; an application must be approved first. Program is for Bartow County residents.",
+   "prices": [],
+   "booking": "Apply for the income-based assistance; once approved, an appointment is made at Bartow County Animal Control. Call 770-387-5153.",
+   "hours": "Mon, Wed, Thu, Fri 10:00 a.m. - 4:45 p.m.; Tue 1:00 p.m. - 4:45 p.m.; closed holidays",
+   "open_24h_confirmed": false,
+   "payment": "Free of charge to approved applicants.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bartowcountyga.gov/departments/animal_control/index.php",
+    "https://etowahvalleyhumane.org/low-cost-spay-and-neuter-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Whitfield County Animal Shelter Spay/Neuter Assistance and Microchipping",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Dalton",
+   "street": "156 Gillespie Dr",
+   "zip": "30721",
+   "phone": "(706) 278-2018",
+   "website": "https://www.whitfieldcountyga.com/government/departments/animal_shelter.php",
+   "service_area": "Whitfield County",
+   "run_by": "county government animal shelter",
+   "about": "The Whitfield County Animal Shelter is run by county government at 156 Gillespie Drive in Dalton and is separate from Animal Control. Its page says it promotes spay and neuter across the community and invites residents to contact it about assistance with spay and neuter, and about microchipping so lost pets can be scanned and returned to owners. No prices or income rules are posted on the page, so owners should call or email the shelter to learn current costs, who qualifies and how to book.",
+   "services": [
+    "spay/neuter assistance (contact the shelter)",
+    "microchipping (contact the shelter)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 706-278-2018 option 2 or email the shelter through its page to ask about assistance.",
+   "hours": "Mon-Fri 8:00am-5:00pm; closed 12:00pm-1:00pm daily; closed Sat and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.whitfieldcountyga.com/government/departments/animal_shelter.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Northwest Georgia Spay/Neuter Assistance Fund",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Dalton",
+   "street": "1210 Veterans Dr",
+   "zip": "30721",
+   "phone": "(762) 201-4938",
+   "website": "https://hsnwga.org/",
+   "service_area": "Dalton and Whitfield County area",
+   "run_by": "volunteer-based nonprofit humane society",
+   "about": "The Humane Society of Northwest Georgia is a volunteer-based nonprofit shelter at 1210 Veterans Drive in Dalton, serving dogs and cats. Its spay and neuter page says donors can designate gifts to a spay/neuter assistance fund that helps people who cannot afford surgery, on a limited basis. The page also lists nearby providers for surgery, including My Kids Have Paws Veterinary Services and several Dalton animal hospitals. No prices or income rules are posted, so owners should text or call the shelter.",
+   "services": [
+    "spay/neuter assistance fund (limited basis)",
+    "referrals to local spay/neuter providers"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Text or call 762-201-4938, or email the shelter, to ask about assistance.",
+   "hours": "Shelter tours Fri 3-5 pm and Sat 11 am-2 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://hsnwga.org/",
+    "https://hsnwga.org/resources/spay-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
