@@ -646,32 +646,41 @@
    "state": "CO",
    "name": "NOCO Humane Weld Campus Low-Cost Vaccine Clinic",
    "kinds": [
-    "vaccines",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "vaccines"
    ],
    "city": "Evans",
    "street": "1620 42nd Street",
    "zip": "80620",
    "phone": "970.506.9550",
    "website": "https://www.nocohumane.org/",
-   "service_area": "Weld County (Greeley and Evans area)",
+   "service_area": "Weld County",
    "run_by": "nonprofit humane society (NOCO Humane)",
-   "about": "NOCO Humane, the humane society serving Northern Colorado, holds a low-cost vaccine clinic for dogs and cats in Weld County at its Weld Campus in Evans, near Greeley. The clinic runs on the first Thursday of every month from 8:30 to 10:30 am on a walk-in basis, with pets needing to be checked in by 10:30 am. Vaccines cost $20 each, with bundles for dogs and cats, and microchipping with registration is also offered. Owners are asked to bring vaccination records if they can.",
+   "about": "NOCO Humane holds a monthly walk-in clinic at its Weld Campus offering low-cost dog and cat vaccines and microchips for Weld County pets. No appointment is needed but pets must be checked in by 10:30am. Owners are asked to bring vaccination records. NOCO Humane took over animal welfare services in Weld County in October 2023 after the Humane Society of Weld County dissolved. The Weld Campus is in Evans, and the same organization runs a Larimer Campus in Loveland and an adoption campus in Greeley. The shelter says it does not run a spay/neuter clinic of its own and points owners to reduced-cost provider lists.",
    "services": [
-    "low-cost rabies, DA2PP, FVRCP and Bordetella vaccines",
-    "dog and cat vaccine bundles",
-    "microchip implantation and registration",
-    "walk-in monthly clinic"
+    "rabies, DA2PP, FVRCP and bordetella vaccines",
+    "microchip implantation and registration"
    ],
    "eligibility": "",
    "prices": [
     {
-     "item": "rabies vaccine",
+     "item": "rabies",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "DA2PP, FVRCP or Bordetella vaccine (each)",
+     "item": "DA2PP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
      "price": "$20",
      "as_shown": "December 2026"
     },
@@ -681,18 +690,18 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "dog bundle: rabies, DAPP, Bordetella",
+     "item": "dog bundle (rabies, DAPP, bordetella)",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat bundle: rabies and FVRCP",
+     "item": "cat bundle (rabies and FVRCP)",
      "price": "$25",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Walk in; no appointment. Check the site to confirm a month's clinic has not been cancelled.",
-   "hours": "First Thursday of every month, 8:30-10:30 am",
+   "booking": "Walk-in only, first Thursday of every month 8:30-10:30am; check the site in case a month is cancelled.",
+   "hours": "First Thursday of each month 8:30-10:30am",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -3353,6 +3362,200 @@
     "https://www.nocospayneuter.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "C.A.R.E. Community Vet Services (Colorado Animal Rescue)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Glenwood Springs",
+   "street": "2801 County Road 114",
+   "zip": "81601",
+   "phone": "970-947-9173",
+   "website": "https://www.coloradoanimalrescue.org/",
+   "service_area": "Garfield County and neighboring communities",
+   "run_by": "nonprofit animal shelter (Colorado Animal Rescue)",
+   "about": "The Glenwood Springs shelter runs a medical program that gives lower-cost basic care to pet owners who would otherwise not be able to get it. It covers vaccines, heartworm and feline tests, microchips and nail trims. Exams are not included, so it does not replace a regular vet. Owners request services online, the team phones to schedule, and up to five pets can go on one request.",
+   "services": [
+    "dog and cat vaccinations",
+    "heartworm and feline triple snap testing",
+    "microchip implant",
+    "toe nail trim"
+   ],
+   "eligibility": "Offered to pet-owning community members who would otherwise be unable to access basic care for their pets.",
+   "prices": [
+    {
+     "item": "canine DHPP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine DHPP plus leptospirosis",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine leptospirosis",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies, 1-year",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or cat rabies, 3-year",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline FVRCP",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine 4DX heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline triple snap test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip implant",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "toe nail trim",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the Request Medical Services form on the website; staff call back to schedule. Appointments are typically Thursdays 10:00 to 11:00. Cats arrive in a carrier; dogs wait in the car until check-in.",
+   "hours": "Shelter: Tue-Sun 11:00am-5:00pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "Payment due at appointment; cash and credit cards accepted, no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.coloradoanimalrescue.org/services/medical-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "C.A.R.E. Community Pet Pantry (Colorado Animal Rescue)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Glenwood Springs",
+   "street": "2801 County Road 114",
+   "zip": "81601",
+   "phone": "970-947-9173",
+   "website": "https://www.coloradoanimalrescue.org/",
+   "service_area": "Garfield County and neighboring communities",
+   "run_by": "nonprofit animal shelter (Colorado Animal Rescue)",
+   "about": "A supplemental pet food pantry on site at the Glenwood Springs shelter for families who struggle to feed their dogs and cats. Free pet supplies such as leashes, collars, dishes, crates and beds are also given out from the shelter entryway when in stock. The pantry also takes part in pet food distributions with Food Bank of the Rockies, LIFT-UP and Meals on Wheels.",
+   "services": [
+    "free dog and cat food",
+    "free donated pet supplies"
+   ],
+   "eligibility": "Open to anyone in the community and neighboring communities.",
+   "prices": [],
+   "booking": "Visit the shelter during open hours; calling ahead is asked so the supply can meet your pet's needs.",
+   "hours": "Tue-Sun 11:00am-5:00pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.coloradoanimalrescue.org/services/pet-food-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "C.A.R.E. Community Cat TNR Program (Colorado Animal Rescue)",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Glenwood Springs",
+   "street": "2801 County Road 114",
+   "zip": "81601",
+   "phone": "970-947-9173",
+   "website": "https://www.coloradoanimalrescue.org/",
+   "service_area": "Garfield County",
+   "run_by": "nonprofit animal shelter (Colorado Animal Rescue)",
+   "about": "Colorado Animal Rescue offers free spay and neuter surgery for feral and community cats in Garfield County. Surgeries happen on Thursdays at the shelter. Every cat is dewormed, vaccinated, microchipped and ear-tipped. Trapped cats are accepted on Tuesdays and Wednesdays with a prior appointment, and traps can be rented at the shelter. The shelter does not recommend or assist with relocating feral cats and asks that colonies be kept in place with food, water and shelter provided. The cat carrier used for transport can be returned at the owner's convenience, and the trap deposit is refunded when the cat is picked up.",
+   "services": [
+    "free spay/neuter for feral and community cats",
+    "deworming, vaccination, microchip and ear-tip",
+    "trap rental"
+   ],
+   "eligibility": "Feral and community cats of Garfield County.",
+   "prices": [
+    {
+     "item": "trap rental deposit (refunded)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call ahead to register; staff phone to schedule a Thursday surgery slot. Trapped cats are dropped off Tue or Wed by appointment; pickup is 3 pm on surgery day.",
+   "hours": "Shelter: Tue-Sun 11:00am-5:00pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral and community cats",
+   "src": [
+    "https://www.coloradoanimalrescue.org/services/community-cat-tnr-program/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "C.A.R.E. Spay/Neuter Vouchers (Colorado Animal Rescue)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Glenwood Springs",
+   "street": "2801 County Road 114",
+   "zip": "81601",
+   "phone": "970-947-9173",
+   "website": "https://www.coloradoanimalrescue.org/",
+   "service_area": "Garfield County",
+   "run_by": "nonprofit animal shelter (Colorado Animal Rescue)",
+   "about": "Colorado Animal Rescue gives vouchers that go toward spay or neuter surgery at the owner's own regular veterinarian. The owner books the surgery first, then calls the shelter, which collects the details and sends the voucher straight to the clinic. The voucher lowers the cost of the surgery but does not set the clinic's own price, so owners should confirm the remaining balance with their vet. The program is run by the Glenwood Springs shelter, which also offers lower-cost vaccines, microchips, a pet food pantry and a free community cat program for Garfield County.",
+   "services": [
+    "spay/neuter voucher for dogs and cats",
+    "voucher sent directly to the participating vet clinic"
+   ],
+   "eligibility": "Vouchers are available to residents and vet clinics in Garfield County.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher value",
+     "price": "$75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule the surgery with your vet, then call 970-947-9173 or use the Request a Voucher form.",
+   "hours": "Shelter: Tue-Sun 11:00am-5:00pm, closed Monday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.coloradoanimalrescue.org/services/medical-assistance/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4362,6 +4565,19 @@
      "Fort Collins Cat Rescue Spay/Neuter Clinic",
      "https://fcspayneuter.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Glenwood Springs": {
+   "date": "2026-12-17",
+   "examined": 1,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Colorado Animal Rescue (C.A.R.E.)",
+     "https://www.coloradoanimalrescue.org/",
+     "recorded"
     ]
    ]
   }
