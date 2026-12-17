@@ -302,6 +302,202 @@
     "https://midcoasthumane.org/pet-food-pantries"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Portland Veterinary Emergency and Specialty Care (PVESC) Falmouth ER",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Falmouth",
+   "street": "422 US Route 1",
+   "zip": "04105",
+   "phone": "207-878-3121",
+   "website": "https://pvesc.com/",
+   "service_area": "Greater Portland and southern Maine",
+   "run_by": "private emergency and specialty hospital",
+   "about": "Emergency and specialty animal hospital that moved its 24/7 emergency room, ICU and specialty services to a new Falmouth hospital on November 2, 2026. Patients are triaged on arrival and the most urgent cases are seen first, not in order of arrival. Specialists are on site for cardiology, neurology, oncology, surgery and more. The same group runs a Warren Avenue urgent care site in Portland that is not a 24-hour facility. Not a low-cost clinic: fees are estimated before treatment, so the entry is here for the emergency listing and for the payment options it publishes.",
+   "services": [
+    "24/7 emergency and critical care",
+    "ICU",
+    "specialty care",
+    "urgent care at Warren Avenue, Portland (separate site)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 207-878-3121 (option 1 for emergencies); walk-ins are triaged on arrival.",
+   "hours": "Emergency care 24/7/365 including holidays; specialty appointments 8am-5pm Monday-Friday",
+   "open_24h_confirmed": true,
+   "payment": "Cash, AmEx, MasterCard, Visa, Discover, CareCredit and Scratch Pay; a deposit is required in most cases and 50% for surgeries and procedures; the site asks owners with financial constraints to say so right away.",
+   "species": "dogs and cats",
+   "src": [
+    "https://pvesc.com/locations/",
+    "https://pvesc.com/emergency-care/",
+    "https://pvesc.com/fees-payment/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Maine Veterinary Medical Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Scarborough",
+   "street": "1500 Technology Way",
+   "zip": "04074",
+   "phone": "207-885-1290",
+   "website": "https://www.mvmc.vet/",
+   "service_area": "Greater Portland and southern Maine",
+   "run_by": "private specialty and emergency hospital",
+   "about": "Specialty and emergency veterinary hospital in Scarborough whose own site says it is open 24/7. It staffs four criticalists and runs an intensive care unit, with digital radiography, ultrasound, CT and MRI available. Emergency patients are triaged like a human emergency room, with the most critical seen first. It is a full-price hospital rather than a low-cost clinic; it is listed for round-the-clock emergency access and publishes the payment options it accepts. A consultation fee may apply.",
+   "services": [
+    "emergency and critical care",
+    "ICU",
+    "specialty referrals",
+    "urgent care booking with a partner clinic in Portland"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 207-885-1290 for emergencies; specialty appointments by form or phone.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "Cash, credit cards, CareCredit, Scratch Pay, Affirm and Trupanion Direct Pay.",
+   "species": "",
+   "src": [
+    "https://www.mvmc.vet/",
+    "https://mvmc.vet/pet-emergency-critical-care-scarborough-me",
+    "https://mvmc.vet/payment-options"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Animal Welfare Society Community Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "euthanasia"
+   ],
+   "city": "Kennebunk",
+   "street": "46 Holland Road",
+   "zip": "04043",
+   "phone": "(207) 292-2424",
+   "website": "https://animalwelfaresociety.org/veterinary-care/scheduling-pricing/",
+   "service_area": "Southern Maine; community members of any town",
+   "run_by": "nonprofit animal shelter",
+   "about": "Community veterinary clinic run by the Animal Welfare Society in Kennebunk, serving shelter animals and pets of community members. It uses two-tier pricing: standard Community Pricing and a discounted Companion Program, which is 25% off standard pricing for clients who receive certain public benefits. Companion pricing is not available on every service. All visits are by appointment; no walk-ins. The clinic offers spay and neuter, wellness care and end-of-life care, and lists financial aid resources.",
+   "services": [
+    "general practice veterinary care",
+    "spay and neuter",
+    "wellness and preventive care",
+    "end-of-life care"
+   ],
+   "eligibility": "Companion Program pricing is for clients receiving SSI, SSDI, SNAP/EBT, TANF, WIC, Medicaid, MaineCare, VA disability, Section 8 housing and others (ask when booking). No application; discuss at the appointment. Additional discounts for veterans and older people may be available as grant funding allows.",
+   "prices": [
+    {
+     "item": "Companion Program discount",
+     "price": "25% off standard Community pricing",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointments only, by phone (207) 292-2424 or email; new general-practice patients may wait several months; spay/neuter booked through its spay/neuter page.",
+   "hours": "Mon-Fri 9am-5pm, last appointment 4:30pm; closed weekends and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "Credit and debit cards, CareCredit, Scratch Pay and cash; no payment plans; does not accept EBT/MaineCare cards or personal checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalwelfaresociety.org/veterinary-care/scheduling-pricing/",
+    "https://animalwelfaresociety.org/helpful-resources/veterinary-financial-aid/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "ME",
+   "name": "Finally Home Senior Dog Rescue and Retirement Home (Sierra Fund and Teddy's Friends)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "North Yarmouth",
+   "street": "616 New Gloucester Road",
+   "zip": "04097",
+   "phone": "207-829-3943",
+   "website": "https://www.finallyhomemaine.org/",
+   "service_area": "Maine residents; Greater Portland area",
+   "run_by": "nonprofit senior dog rescue",
+   "about": "Finally Home is a nonprofit senior dog rescue and retirement home in North Yarmouth, Maine, where the dogs it takes in stay for life. Alongside the rescue it runs two funds open to the public for Maine owners facing financial hardship. The Sierra Fund helps qualified owners of older dogs pay for medical needs, and Teddy's Friends helps with medical needs of senior dogs near the end of life. Each fund requires a written application, proof of Maine residency and income verification.",
+   "services": [
+    "Sierra Fund: help with medical costs for senior dogs",
+    "Teddy's Friends: help for end-of-life stage senior dogs"
+   ],
+   "eligibility": "Proof of State of Maine residency; proof of income at or below 150% of current Poverty Guidelines; dog must be a senior (generally 7+). Application and income verification must arrive at least 48 hours before the appointment.",
+   "prices": [],
+   "booking": "Download the application from the Sierra Fund or Teddy's Friends page and submit it with income verification.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://www.finallyhomemaine.org/sierrafund",
+    "https://www.finallyhomemaine.org/teddysfriends",
+    "https://www.finallyhomemaine.org/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Portland": {
+   "date": "2026-12-17",
+   "examined": 9,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Refuge League of Greater Portland Community Clinic at Baxter",
+     "https://arlgp.org/community-clinic-at-baxter/",
+     "already have"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Spay/Neuter Clinic",
+     "https://arlgp.org/resources/animal-health-and-wellness/",
+     "already have"
+    ],
+    [
+     "Animal Refuge League of Greater Portland Pet Food Pantry",
+     "https://arlgp.org/resources/pet-food-assistance/",
+     "already have"
+    ],
+    [
+     "Mainely Pets Foundation",
+     "https://falmouthvet.com/mainely-pets-foundation",
+     "already have"
+    ],
+    [
+     "Portland Veterinary Emergency and Specialty Care",
+     "https://pvesc.com/",
+     "recorded"
+    ],
+    [
+     "Maine Veterinary Medical Center",
+     "https://www.mvmc.vet/",
+     "recorded"
+    ],
+    [
+     "Finally Home Senior Dog Rescue",
+     "https://www.finallyhomemaine.org/",
+     "recorded"
+    ],
+    [
+     "Animal Emergency Clinic of Mid-Maine",
+     "https://www.aec-midmaine.com/",
+     "not low-cost"
+    ],
+    [
+     "Animal Welfare Society Community Veterinary Clinic",
+     "https://animalwelfaresociety.org/",
+     "recorded"
+    ]
+   ]
+  }
+ }
 }
