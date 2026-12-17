@@ -4675,6 +4675,54 @@
     "https://www.floydfelines.org/our-partners"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Carroll County Animal Shelter Microchipping and Community Cat Spay/Neuter",
+   "kinds": [
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Carrollton",
+   "phone": "770-214-3590",
+   "website": "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
+   "service_area": "Carroll County",
+   "run_by": "Carroll County government animal services",
+   "about": "The county-run Carroll County Animal Shelter microchips pets at the shelter for a flat fee and runs a trap-neuter-return service for feral cats by appointment on Tuesdays and Thursdays. Cats are dropped off between 8:00 and 8:30 and picked up the same day between 4:00 and 4:30; they are spayed or neutered, vaccinated and ear-tipped. Cats must arrive in carriers or live traps. The shelter also waives impound and boarding fees for owners reclaiming a pet who choose to have it spayed or neutered at the shelter.",
+   "services": [
+    "microchipping",
+    "feral cat trap-neuter-return",
+    "spay/neuter for reclaimed pets"
+   ],
+   "eligibility": "Feral cat service is for feral cats in Carroll County; appointment required.",
+   "prices": [
+    {
+     "item": "microchip at the shelter",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reclaim fee",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "impound fee",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter during business hours to schedule a feral cat appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
+    "https://carrollcountyga.gov/624/FAQ",
+    "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
