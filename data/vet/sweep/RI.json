@@ -170,12 +170,12 @@
   {
    "state": "RI",
    "name": "RISPCA Animal Health Center WESNP Spay/Neuter Program",
+   "city": "Warwick",
    "kinds": [
     "low_cost_vet",
     "spay_neuter",
     "vaccines"
    ],
-   "city": "Warwick",
    "street": "155 Plan Way",
    "zip": "02886",
    "phone": "401-383-9300",
@@ -191,14 +191,15 @@
    ],
    "eligibility": "Open to all owners with no financial test. Pets must be healthy; those over 5 years need an exam and bloodwork first. Pets with heart murmurs and brachycephalic pets cannot use the WESNP price.",
    "prices": [],
-   "booking": "Call the Animal Health Center at 401-383-9300 to schedule a surgical intake appointment between 8:15 and 9:00am; late drop-off or pick-up costs extra. A full price list is linked from the program page.",
-   "hours": "Animal Health Center Mon-Fri 8:30am-5:30pm (closed daily 12-1pm); closed weekends and holidays",
+   "booking": "Call 401-383-9300 to book. A deposit secures the slot: $25 for feline spay/neuter and $50 for canine spay/neuter, applied to the final bill; cancel at least 24 hours ahead to keep the deposit. Surgical intake is 8:15 to 9:00am and discharge 3:45 to 5:15pm.",
+   "hours": "Mon-Fri 8:30am-5:30pm (closed daily 12-1pm); closed weekends and holidays",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Cash, Visa, Mastercard and American Express; no CareCredit or personal checks; no in-house payment plans but partnered with Scratchpay.",
    "species": "cats, dogs and rabbits",
    "src": [
     "https://www.rispca.org/spay-neuter",
-    "https://www.rispca.org/ahc"
+    "https://www.rispca.org/ahc",
+    "https://www.rispca.org/ahc-policies"
    ],
    "checked": "December 2026"
   },
@@ -653,6 +654,39 @@
     "https://volunteerservicesforanimals.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "RI",
+   "name": "VEG Warwick (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Warwick",
+   "street": "989 Centerville Road",
+   "zip": "02886",
+   "phone": "(401) 900-5419",
+   "website": "https://www.veg.com/lp/warwick-ri",
+   "service_area": "Warwick, West Warwick, Kent County and the rest of central Rhode Island",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "Emergency room and urgent care clinic for pets in Warwick. Its own page describes it as a 24/7 emergency clinic for any kind of pet, exotics included, and invites owners to call and speak with a veterinarian. It treats cases from accident wounds and vomiting to complex surgeries. This is a full-price emergency hospital rather than a low-cost clinic; it is listed so owners can find an after-hours option near West Warwick.",
+   "services": [
+    "24/7 emergency room",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (401) 900-5419 to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/warwick-ri",
+    "https://veterinaryemergencygroup.com/locations/warwick-ri"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -779,6 +813,82 @@
      "Rhode Island SPCA",
      "https://www.rispca.org/",
      "already have"
+    ]
+   ]
+  },
+  "East Providence": {
+   "date": "2026-12-17",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "East Providence Animal Control Center",
+     "https://eastprovidenceri.qscend.com/animalcontrol",
+     "no prices or services published"
+    ],
+    [
+     "City of East Providence rabies clinic page",
+     "https://eastprovidenceri.gov/node/3200",
+     "no prices or services published"
+    ],
+    [
+     "Pets in Need Veterinary Clinic (Riverside)",
+     "https://www.idealist.org/en/nonprofit/d5cb5943ca4d49be849cfdf38c50da1e-pets-in-need-veterinary-clinic-east-providence",
+     "closed"
+    ],
+    [
+     "Potter League for Animals",
+     "https://potterleague.org/",
+     "already have"
+    ],
+    [
+     "Rhode Island SPCA",
+     "https://rispca.org/",
+     "updated"
+    ],
+    [
+     "VCA Povar Animal Hospital",
+     "https://vcahospitals.com/povar/hospital/hours-information",
+     "not low-cost"
+    ]
+   ]
+  },
+  "West Warwick": {
+   "date": "2026-12-17",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "VEG Warwick",
+     "https://www.veg.com/lp/warwick-ri",
+     "recorded"
+    ],
+    [
+     "RISPCA Animal Health Center",
+     "https://www.rispca.org/ahc",
+     "updated"
+    ],
+    [
+     "RISPCA Pet Food Pantry",
+     "https://www.rispca.org/pet-food-pantry",
+     "already have"
+    ],
+    [
+     "Potter League for Animals Pet Food Pantry",
+     "https://potterleague.org/programs/potter-pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Companion Animal Welfare Society (CAWS)",
+     "https://www.cawsri.org/",
+     "page would not load"
+    ],
+    [
+     "Ocean State Animal Coalition",
+     "https://www.oceanstateanimalcoalition.org/",
+     "page would not load"
     ]
    ]
   }
