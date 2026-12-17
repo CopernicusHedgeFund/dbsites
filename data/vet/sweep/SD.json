@@ -336,6 +336,94 @@
     "https://siouxempiretnr.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Brookings Regional Humane Society",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Brookings",
+   "street": "120 W 2nd St S",
+   "zip": "57006",
+   "phone": "(605) 697-7387",
+   "website": "https://www.brookingshumane.org/",
+   "service_area": "Brookings County, SD",
+   "run_by": "nonprofit humane society (501c3)",
+   "about": "Small, community-supported nonprofit shelter in Brookings, operating since 1998 and seeing roughly 500 to 600 animals a year. It is a limited-admission shelter, so owner surrenders must be arranged by phone or email first. Its state resource listing says it runs a pet food and litter bank and offers microchips for the public. Every adoptable dog, cat and rabbit is spayed or neutered, vaccinated, dewormed and microchipped before going home. Brookings County's animal control page also lists the society for spay and neuter information and adoption.",
+   "services": [
+    "pet food and litter bank (listed by the state resource directory)",
+    "public microchipping",
+    "adoption of spayed or neutered, vaccinated and microchipped pets",
+    "owner surrender by advance appointment"
+   ],
+   "eligibility": "State directory lists the shelter as open to all; service area Brookings County.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$25.00 plus tax",
+     "as_shown": "state directory listing last assured January 2026"
+    }
+   ],
+   "booking": "Call 605-697-7387 or email ahead for adoptions, surrenders and services; adoptions are best by appointment.",
+   "hours": "Mon-Fri 12pm-6pm, Sat 11am-4pm, Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Adoption fees by cash or credit/debit card; checks not accepted for adoptions.",
+   "species": "dogs, cats and other small companion animals",
+   "src": [
+    "https://www.brookingshumane.org/",
+    "https://www.brookingshumane.org/about-1",
+    "https://www.brookingshumane.org/contact-us",
+    "https://www.brookingshumane.org/adoptions",
+    "https://dakotaathome.sd.gov/search/12bf239e-4406-5df0-8719-1016f8d1c6b0",
+    "https://brookingscountysd.gov/113/Animal-Control"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Aberdeen Area Humane Society",
+   "kinds": [
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Aberdeen",
+   "street": "2511 385th Ave S",
+   "zip": "57401",
+   "phone": "(605) 226-1200",
+   "website": "https://www.anewleashonlife.net",
+   "service_area": "Northern South Dakota; state directory lists Brown, Brookings, Beadle, Clark, Codington, Day, Deuel, Grant, Hamlin, Kingsbury, Marshall, Roberts and Spink counties",
+   "run_by": "nonprofit humane society (501c3)",
+   "about": "Nonprofit shelter just southwest of Aberdeen serving northern South Dakota. It takes in strays and owner surrenders, places animals for adoption and investigates reports of animal cruelty. The public can book a microchip appointment at the shelter, and a gift certificate for one can be bought. The site's menu also lists a food bank and a Spay Neuter Assistance Program; those two pages blocked the page reader in this run, so no prices or rules are recorded for them.",
+   "services": [
+    "microchipping by appointment",
+    "food bank (listed on the site menu and by the state directory)",
+    "Spay Neuter Assistance Program (listed on the site menu; details not read)",
+    "adoption",
+    "owner surrender",
+    "cruelty investigation"
+   ],
+   "eligibility": "State directory lists the shelter as open to all.",
+   "prices": [
+    {
+     "item": "microchip (by appointment only)",
+     "price": "$50 plus tax",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 605-226-1200 or visit during shelter hours; microchips are by appointment only.",
+   "hours": "Mon closed, Tue-Sat 1:00pm-5:00pm, Sun 1:00pm-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other animals",
+   "src": [
+    "https://www.anewleashonlife.net",
+    "https://www.anewleashonlife.net/microchip",
+    "https://www.anewleashonlife.net/contact",
+    "https://dakotaathome.sd.gov/search/2e2a0f7f-b731-52b7-992b-6d944fa1dcf2"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
