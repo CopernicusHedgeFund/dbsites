@@ -4862,6 +4862,43 @@
     "https://lifelineanimal.org/community-cats/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "AARF Community Pet Food Pantry and Assistance Programs",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Stone Mountain",
+   "street": "951 Main Street",
+   "zip": "30083",
+   "phone": "(678) 534-3483",
+   "website": "https://www.aarfatlanta.org/",
+   "service_area": "Residents of ZIP codes 30021, 30058, 30083, 30084, 30087 and 30088 (Stone Mountain, Clarkston and east DeKalb area) for the pet food pantry; 30083, 30087 and 30088 for spay/neuter help",
+   "run_by": "nonprofit (Atlanta Animal Rescue Friends)",
+   "about": "Atlanta Animal Rescue Friends is a nonprofit cat rescue in Stone Mountain that also runs outreach for low-income pet owners nearby. Its household pet food pantry gives approved families donated dog and cat food once a month for six months, and a separate pantry supplies food to community cat caretakers. The group also says it hosts low-cost and free vaccine clinics during the year, and keeps limited spay/neuter funds for low-income owners in three ZIP codes, with funding at present open for community cats only. Its community cat trapping help is paused until early 2027.",
+   "services": [
+    "household pet food pantry for dogs and cats",
+    "cat food for community cat caretakers",
+    "low-cost and free vaccine clinics on dates posted on its events page",
+    "limited spay/neuter assistance for low-income owners in ZIP codes 30083, 30087 and 30088 (community cats only for now)"
+   ],
+   "eligibility": "Household pantry: live in one of the listed ZIP codes with proof of residency; show proof of unemployment, social security, disability or EBT; total annual household income under $25,000; proof of rabies vaccination for all pets; proof of spay/neuter for each pet or have them altered within 3 months; applicant must be 18 or older. Approved households get 6 pickups and may reapply.",
+   "prices": [],
+   "booking": "Apply online on the pantry application page, or email or call. Household food pickup is the first Tuesday of each month, 12:00pm-6:00pm; community cat caretaker pickup is Thursdays and Fridays, 12:00pm-7:00pm.",
+   "hours": "Tue-Fri 10:30am-7pm; Sat 10:30am-5pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aarfatlanta.org/community-outreach/pet-food-pantry-information/",
+    "https://www.aarfatlanta.org/community-outreach/",
+    "https://www.aarfatlanta.org/community-outreach/pet-food-pantry-application/",
+    "https://www.aarfatlanta.org/contact-us/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5819,6 +5856,92 @@
      "Fix Georgia Pets",
      "https://fixgeorgiapets.org/spay-neuter-events-temp/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Decatur": {
+   "date": "2026-12-17",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "DeKalb County Animal Services Free Pet Services for Residents",
+     "https://dekalbanimalservices.com/",
+     "already have"
+    ],
+    [
+     "DeKalb County Animal Services Free Monthly Pet Food Bank",
+     "https://dekalbanimalservices.com/resources/",
+     "already have"
+    ],
+    [
+     "Pet Buddies Atlanta Pet Food Assistance and Spay/Neuter Sponsorship",
+     "https://www.petbuddiesfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Atlanta Humane Society",
+     "https://atlantahumane.org/",
+     "already have"
+    ],
+    [
+     "AARF Community Pet Food Pantry and Assistance Programs",
+     "https://www.aarfatlanta.org/",
+     "recorded"
+    ],
+    [
+     "Stay Together Furever",
+     "https://www.staytogetherfurever.org/",
+     "not low-cost"
+    ],
+    [
+     "Saint Francis Veterinary Specialists and Emergency",
+     "https://www.thrivepetcare.com/locations/georgia/decatur/saint-francis-veterinary-specialists-emergency",
+     "page would not load"
+    ]
+   ]
+  },
+  "Sandy Springs": {
+   "date": "2026-12-17",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Fulton County Animal Services $30 Rabies Vaccine Clinic",
+     "https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/animal-services/vaccinations-and-spaying-or-ne",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Sandy Springs",
+     "https://bluepearlvet.com/hospital/sandy-springs-ga/specialties-services/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Atlanta Humane Society",
+     "https://atlantahumane.org/",
+     "already have"
+    ],
+    [
+     "Pet Buddies Atlanta Pet Food Assistance and Spay/Neuter Sponsorship",
+     "https://www.petbuddiesfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "DeKalb County Animal Services Free Pet Services for Residents",
+     "https://dekalbanimalservices.com/",
+     "already have"
+    ],
+    [
+     "LifeLine Animal Project",
+     "https://lifelineanimal.org/pet-care/",
+     "page would not load"
+    ],
+    [
+     "Georgia Pet Food Pantry",
+     "https://www.georgiapetfoodpantry.org/",
+     "page would not load"
     ]
    ]
   }
