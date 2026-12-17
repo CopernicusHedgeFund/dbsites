@@ -15,7 +15,43 @@ def words(s):
     return len(re.findall(r"[A-Za-z0-9$']+", s or ""))
 
 
+TEXT = ("name", "run_by", "city", "address", "zip", "service_area", "species", "eligibility", "booking", "hours", "payment", "phone",
+        "website", "about", "checked", "email", "notes")
+
+
+def and_join(xs):
+    xs = [str(x).strip() for x in xs if str(x).strip()]
+    return xs[0] if len(xs) == 1 else (", ".join(xs[:-1]) + " and " + xs[-1] if xs else "")
+
+
+def fix_types(r):
+    """The site builder expects plain text in the fact fields. A list of short words (species: ["dogs", "cats"]) is turned
+    into text; anything else of the wrong type is refused, so one odd record can never stop the build (Dec 16, 2026)."""
+    for k in TEXT:
+        v = r.get(k)
+        if v is None or isinstance(v, str): continue
+        if isinstance(v, list) and all(isinstance(x, str) for x in v) and k in ("species", "service_area", "hours", "payment", "eligibility", "booking"):
+            r[k] = and_join(v) if k in ("species", "service_area") else "; ".join(x.strip() for x in v if x.strip())
+            continue
+        return f"{k} must be plain text, not a {type(v).__name__}"
+    if isinstance(r.get("src"), str):  # one address given as text instead of a list
+        r["src"] = [u for u in re.split(r"[\s,;]+", r["src"]) if u.startswith("http")]
+    for k in ("kinds", "src", "services"):
+        v = r.get(k)
+        if v is not None and not (isinstance(v, list) and all(isinstance(x, str) for x in v)): return f"{k} must be a list of text items"
+    v = r.get("prices")
+    if v is not None:
+        if not (isinstance(v, list) and all(isinstance(x, dict) for x in v)): return "prices must be a list of {item, price, as_shown}"
+        for x in v:
+            for kk, vv in x.items():
+                if not isinstance(vv, (str, int, float, bool, type(None))): return f"price field {kk} must be plain text or a number"
+    return ""
+
+
 def why_not(r, st):
+    if not isinstance(r, dict): return "a record must be an object"
+    t = fix_types(r)
+    if t: return t
     if r.get("state") not in (st, "US"): return "state must be " + st
     if not (r.get("name") or "").strip(): return "no name"
     k = r.get("kinds") or []

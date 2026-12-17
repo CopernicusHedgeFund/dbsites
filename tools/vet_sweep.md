@@ -140,3 +140,11 @@ All the rules above (exact, own words, never guess, no people, sources) apply un
 
 ## End of run
 Reply with exact counts: pieces done, records added by kind, cities finished, what is left (`python3 tools/vet_next.py N`).
+
+## Value types (added Dec 16, 2026)
+
+Every fact field in a record is plain text: name, run_by, city, address, service_area, species, eligibility, booking, hours,
+payment, phone, website, about, checked. Write species as text ("dogs and cats"), never as a list. Only kinds, src and
+services are lists (of text), and prices is a list of {item, price, as_shown}. `tools/vet_add.py` refuses a record with any
+other shape and says which field; fix it and run the batch again. (Five records with species as a list stopped the whole
+shared build on Dec 16.)

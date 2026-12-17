@@ -1827,11 +1827,10 @@
    "hours": "Office: Tue-Fri 9:30am-5pm, Sat 11am-4pm; closed Sun and Mon",
    "open_24h_confirmed": false,
    "payment": "Cash, credit or debit card only, due at pickup. No checks.",
-   "species": [
-    "cats",
-    "dogs"
-   ],
-   "src": "https://wicomicohumane.org/services/spay-and-neuter/"
+   "species": "cats and dogs",
+   "src": [
+    "https://wicomicohumane.org/services/spay-and-neuter/"
+   ]
   },
   {
    "state": "MD",
@@ -1986,12 +1985,10 @@
    "hours": "Office: Tue-Fri 9:30am-5pm, Sat 11am-4pm; closed Sun and Mon",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": [
-    "dogs",
-    "cats",
-    "other pets"
-   ],
-   "src": "https://wicomicohumane.org/services/euthanasia-cremation/"
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://wicomicohumane.org/services/euthanasia-cremation/"
+   ]
   },
   {
    "state": "MD",
@@ -2027,12 +2024,10 @@
    "hours": "Animal visiting: Tue-Fri 11am-5pm, Sat 11am-4pm; closed Sun and Mon",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": [
-    "dogs",
-    "cats",
-    "small animals"
-   ],
-   "src": "https://wicomicohumane.org/services/food-bank-vaccines-and-trap-rental/"
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://wicomicohumane.org/services/food-bank-vaccines-and-trap-rental/"
+   ]
   },
   {
    "state": "MD",
@@ -2083,11 +2078,10 @@
    "hours": "Lobby: Mon, Tue, Wed, Fri 8:30am-4:30pm; Thu 8:30am-7pm; Sat 9am-2pm. Surgery drop-off 7:30-8:00am.",
    "open_24h_confirmed": false,
    "payment": "Paid in full online by credit card at booking",
-   "species": [
-    "cats",
-    "dogs"
+   "species": "cats and dogs",
+   "src": [
+    "https://humanesocietycarrollcounty.org/spay-neuter/"
    ],
-   "src": "https://humanesocietycarrollcounty.org/spay-neuter/",
    "checked": "2026-12-14"
   },
   {

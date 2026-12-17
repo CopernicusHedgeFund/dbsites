@@ -198,3 +198,14 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Sent the Dec 15 report by hand at about 4:45pm (9 images + PDF). Next automatic one: Jan 1, 2027.
 
 - Dec 16, 6:15pm: Traffic check. Moving site shows 78 "real" visitors today and 24 on Dec 15, all with no source, one page each, on many different deep pages. That pattern looks like a program that scrolls, not people; not confirmed. Added 7-day browser and hour counts (counts only, no visitor details) to the traffic summary (`people_mix_7d`) so the next check can tell. Also seen: `build.py` stops in `vet.py` line 325 (a vet record has a list where text is expected); the three database sites build before that point and are fine. Vet files belong to the other session, so not touched here.
+
+## Dec 16 2026, 6:25pm Denver: shared build was failing in vet.py (fixed)
+
+- Cause: 5 sweep records had `species` as a list (MD: 3 Humane Society of Wicomico County records and Humane Society of
+  Carroll County Spay/Neuter Clinic; WA: SpokAnimal Dorothy Clark Animal Center Low-Cost Clinic). vet.py's facts table called
+  esc() on the list. Four of the MD records also had `src` as one text address instead of a list. Not the 8053933 commit.
+- Fix: data corrected; `tools/vet_add.py` now turns a list of words into text for the fields where that is safe and refuses
+  any other wrong type (fix_types); vet.py shows a list as text instead of stopping. tools/vet_sweep.md says so.
+- Checked: `python3 build.py` failed before the fix and finishes after it: petinsurancedatabase.com 42 pages,
+  petinsuranceforcats.com 16, movingcompanylookup.com 1224, lowcostvetnearme.com 3068 (ND and WY state pages held back as
+  thin). The rebuilt dist folders were not committed (date stamps only on the live sites; the vet site is not launched).

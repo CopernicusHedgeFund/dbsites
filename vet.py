@@ -321,14 +321,15 @@ def build(site):
         facts = [("What it is", ", ".join(CAT[k]["label"].lower() for k in r["kinds"])), ("Run by", r.get("run_by")), ("Location", where(r)), ("Area served", r.get("service_area")),
                  ("Animals", r.get("species")), ("Who qualifies", r.get("eligibility")), ("How to get care", r.get("booking")), ("Hours", r.get("hours")),
                  ("Open 24 hours", "Yes, every day, according to its own website" if r.get("open_24h_confirmed") else ""), ("Payment help", r.get("payment")), ("Phone", t)]
-        facts = [(a, b) for a, b in facts if b]
+        # a fact must be text; if a list ever slips through the sweep's checks, show it as text instead of stopping the build
+        facts = [(a, ", ".join(str(x) for x in b) if isinstance(b, (list, tuple)) else str(b)) for a, b in facts if b]
         rows = "".join(f'<tr><th scope="row">{esc(a)}</th><td>' + (f'<a href="tel:{t2}">{esc(b)}</a>' if a == "Phone" and t2 else esc(b)) + "</td></tr>" for a, b in facts)
         svc = "".join(f"<li>{esc(s)}</li>" for s in r.get("services") or [])
         same = [x for x in (city_recs.get((st, (r.get("city") or "").strip().lower()), []) if st != "US" else national) if x is not r][:8]
         if st != "US" and len(same) < 4:
             same += [x for x in st_recs[st] if x is not r and x not in same and set(x["kinds"]) & set(r["kinds"])][:8 - len(same)]
         near = "".join(f'<li><a href="/clinic/{x["slug"]}/">{esc(x["name"])}</a>' + (f', {esc(x["city"])}' if x.get("city") else "") + f' <span class="src">({esc(", ".join(CAT[k]["label"].lower() for k in x["kinds"][:3]))})</span></li>' for x in same)
-        srcs = "".join(f'<li><a href="{esc(u)}" rel="noopener nofollow">{esc(u)}</a></li>' for u in r.get("src") or [])
+        srcs = "".join(f'<li><a href="{esc(u)}" rel="noopener nofollow">{esc(u)}</a></li>' for u in ([r["src"]] if isinstance(r.get("src"), str) else r.get("src") or []))
         crumbs = [("/help-with-vet-bills/", "Help with vet bills")] if st == "US" else [(f"/{sslug[st]}/", STATES[st])]
         k0 = (st, (r.get("city") or "").strip().lower())
         if k0 in cities: crumbs.append((city_url(*k0), cities[k0]["name"]))
