@@ -1138,6 +1138,76 @@
     "https://www.veterinaryemergencygroup.com/lp/las-vegas"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada Humane Society Carson City Cat Spay and Neuter",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Carson City",
+   "street": "549 Airport Road",
+   "zip": "89701",
+   "phone": "775-887-2171",
+   "website": "https://nevadahumanesociety.org/who-we-are/carson-city/",
+   "service_area": "Carson City and nearby",
+   "run_by": "nonprofit humane society",
+   "about": "The Carson City campus of Nevada Humane Society, which also runs the city's animal control services, offers spay and neuter surgery for owned cats every Thursday by appointment. Each surgery includes a microchip and the core vaccines. The society describes its community spay/neuter program as low-cost and also says it is not a full-service clinic, so it does not provide general or emergency care.",
+   "services": [
+    "spay and neuter for owned cats",
+    "microchip included with surgery",
+    "core vaccines included with surgery"
+   ],
+   "eligibility": "Owned cats only on the Carson City Thursday clinic day; the society's program page says owners are asked to verify residency before an appointment is confirmed.",
+   "prices": [],
+   "booking": "Appointment only; schedule through the Carson City campus at 775-887-2171 or through the society's online scheduler.",
+   "hours": "Spay/neuter Thursdays by appointment; adoption center Tue-Sat 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://nevadahumanesociety.org/who-we-are/carson-city/",
+    "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Nevada Humane Society Carson City Community Cat (TNR) Appointments",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Carson City",
+   "street": "549 Airport Road",
+   "zip": "89701",
+   "phone": "775-887-2171",
+   "website": "https://nevadahumanesociety.org/get-help/community-cats/",
+   "service_area": "Carson City and Washoe County",
+   "run_by": "nonprofit humane society",
+   "about": "Nevada Humane Society's Trap-Neuter-Return program for community cats offers spay/neuter and vaccine appointments for trapped cats on Tuesdays in Carson City, and on Wednesdays in Reno. The program also lends traps, gives trapping guidance and supports colony caretakers with cat food. A colony must be registered with the community cats team, and a cat should not be trapped until an appointment has been booked.",
+   "services": [
+    "spay and neuter for community cats",
+    "vaccines for community cats",
+    "trap rental and trapping guidance",
+    "pet food support for colony caretakers"
+   ],
+   "eligibility": "Community cat caretakers and community members; the colony is registered first through the Community Cats team at 775-856-2000 ext. 337. Healthy ear-tipped cats have already been through TNR and should not be trapped again.",
+   "prices": [],
+   "booking": "Call 775-887-2171 to schedule a Carson City Tuesday TNR appointment before trapping; Reno appointments are booked at 775-856-2000 ext. 312.",
+   "hours": "Carson City TNR appointments on Tuesdays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://nevadahumanesociety.org/get-help/community-cats/",
+    "https://nevadahumanesociety.org/get-help/veterinary-services-assistance/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1272,6 +1342,87 @@
      "Pet Network Community Hospital",
      "https://www.petnetwork.org/community-hospital",
      "not low-cost"
+    ]
+   ]
+  },
+  "Spring Valley": {
+   "date": "2026-12-17",
+   "examined": 7,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Nevada SPCA",
+     "https://nevadaspca.org/",
+     "page would not load"
+    ],
+    [
+     "The Animal Foundation Low-Cost Vet Clinic",
+     "https://animalfoundation.com/low-cost-vet-clinic/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Las Vegas",
+     "https://www.veterinaryemergencygroup.com/locations/las-vegas-nv",
+     "already have"
+    ],
+    [
+     "Clark County Animal Protection Services",
+     "https://clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/helpful_links.php",
+     "already have"
+    ],
+    [
+     "Hearts Alive Village",
+     "https://heartsalivevillage.org/access-to-care/",
+     "already have"
+    ],
+    [
+     "Heaven Can Wait Animal Society",
+     "https://heavencanwaitlv.org/community-cat-clinic",
+     "already have"
+    ],
+    [
+     "VANVETS Mobile Veterinary Clinic",
+     "https://vanvets.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Carson City": {
+   "date": "2026-12-17",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Nevada Humane Society Carson City",
+     "https://nevadahumanesociety.org/who-we-are/carson-city/",
+     "recorded"
+    ],
+    [
+     "Nevada Humane Society Community Cats",
+     "https://nevadahumanesociety.org/get-help/community-cats/",
+     "recorded"
+    ],
+    [
+     "Nevada Humane Society Pet Pantry",
+     "https://nevadahumanesociety.org/get-help/pet-pantry/",
+     "already have"
+    ],
+    [
+     "Options Veterinary Care",
+     "https://www.optionsveterinarycare.org/",
+     "already have"
+    ],
+    [
+     "SPCA of Northern Nevada",
+     "https://spcanevada.org/",
+     "already have"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "page would not load"
     ]
    ]
   }
