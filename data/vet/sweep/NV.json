@@ -821,6 +821,323 @@
     "https://www.clarkcountynv.gov/government/departments/administrative_services/animal_protection_services/fix-it_tickets.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Options Veterinary Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Reno",
+   "street": "4690 Longley Lane, Suite 1",
+   "zip": "89502",
+   "phone": "775-499-3700",
+   "website": "https://www.optionsveterinarycare.org/",
+   "service_area": "Reno and Sparks (Washoe County) and the rest of Northern Nevada; community cat spay/neuter is affordable for Washoe County residents and low-cost for others",
+   "run_by": "nonprofit clinic, a program of the Humane Network",
+   "about": "Options is a nonprofit full-service veterinary clinic in Reno that aims to make care affordable for dogs and cats whose owners cannot pay regular prices, including seniors, people with disabilities and low-income families. It does exams, vaccines, spay and neuter, surgery, dental work, radiographs, in-house diagnostics, microchips, feral cat trap-neuter-return and end-of-life care. It does not offer chemotherapy, CT scans or emergency and overnight care. A separate fund gives seniors aged 65 or older help of up to $500 for needed treatment.",
+   "services": [
+    "exams",
+    "vaccinations",
+    "spay and neuter for dogs and cats",
+    "general and limited orthopedic surgery",
+    "digital radiographs",
+    "dental care and oral surgery",
+    "microchipping",
+    "in-house diagnostics",
+    "senior care",
+    "trap-neuter-return for feral cats",
+    "end of life care",
+    "in-house pharmacy"
+   ],
+   "eligibility": "Open to the public; the clinic is aimed at people who cannot afford veterinary care. Financial help for spay/neuter and care is discussed by phone. Feral cat spay/neuter is done on Tuesdays only, up to 2 feral cats per person. The Joey and Rose Fund is for seniors aged 65 or older.",
+   "prices": [
+    {
+     "item": "office exam",
+     "price": "$62",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent/emergency exam",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tech exam",
+     "price": "$34",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 50 lbs",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 50-80 lbs",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 80-100 lbs",
+     "price": "$415",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 50 lbs",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 50-80 lbs",
+     "price": "$380",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 80-100 lbs",
+     "price": "$440",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine booster and 1 year",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine 3 year",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine booster and 1 year",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine 3 year",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$38",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella oral vaccine",
+     "price": "$29",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine leptospirosis vaccine",
+     "price": "$44",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay/neuter, includes rabies and FVRCP vaccines",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 775-499-3700 for appointments (extension 3 for spay/neuter), or use the online spay/neuter request form; staff then call to arrange scheduling and any financial needs. A non-refundable deposit is due when booking exams and surgeries and is applied to the bill; cats must come in a carrier.",
+   "hours": "Mon-Fri 8am-3:30pm; closed weekends and major holidays",
+   "open_24h_confirmed": false,
+   "payment": "Credit and debit cards and checks accepted; deposit applied to balance; financial assistance discussed by phone.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.optionsveterinarycare.org/",
+    "https://www.optionsveterinarycare.org/services",
+    "https://www.optionsveterinarycare.org/appointments",
+    "https://www.optionsveterinarycare.org/about",
+    "https://www.optionsveterinarycare.org/sn2025"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "SPCA of Northern Nevada Vaccine and Microchip Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Reno",
+   "street": "75 E Moana Lane",
+   "zip": "89502",
+   "phone": "775-324-7776",
+   "website": "https://spcanevada.org/services/vaccination-microchip-clinic/",
+   "service_area": "Reno and Sparks area; open to individual pet owners",
+   "run_by": "nonprofit SPCA",
+   "about": "The SPCA of Northern Nevada runs an affordable vaccine and microchip clinic every weekend at its thrift store on Moana Lane in Reno. Dogs can get rabies, distemper/parvo combo, bordetella, leptospirosis and canine influenza vaccines, plus deworming and microchips. Cats can get rabies and FVRCP shots, deworming and microchips, and cats that test negative for feline leukemia can get that vaccine. Appointments are strongly recommended and a limited number of walk-in slots are given out daily.",
+   "services": [
+    "rabies vaccine for dogs and cats",
+    "distemper/parvo combo for dogs",
+    "bordetella",
+    "leptospirosis",
+    "canine influenza vaccine",
+    "FVRCP for cats",
+    "feline leukemia vaccine with a negative test",
+    "deworming",
+    "microchips"
+   ],
+   "eligibility": "Individual pet owners only, not breeders or rescues. Feral cats cannot be vaccinated. The 3-year DAPP vaccine needs proof of a previous DAPP vaccination. Feline leukemia vaccine needs a cat aged at least 1 year with a negative test from a full-service clinic.",
+   "prices": [
+    {
+     "item": "dog rabies 1 or 3 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper/parvo combo",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies 1 or 3 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP 1 or 3 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworm",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (additional registration fee may apply)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the scheduling portal (strongly recommended); arrive within 10 to 15 minutes of the appointment time. Walk-in sign-in sheet 11:00 AM to 3:00 PM with 15 walk-in slots a day; limit of 3 pets per owner.",
+   "hours": "Every weekend 10:30am-3:30pm (lunch break 1pm-1:45pm); dates and hours can change",
+   "open_24h_confirmed": false,
+   "payment": "A 3.99% fee applies to credit card transactions.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spcanevada.org/services/vaccination-microchip-clinic/",
+    "https://spcanevada.org/services-affordable-veterinarians/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "BluePearl Pet Hospital Reno",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Reno",
+   "street": "555 Morrill Ave",
+   "zip": "89512",
+   "phone": "775-358-8555",
+   "website": "https://bluepearlvet.com/hospital/reno-nv/",
+   "service_area": "Reno, Sparks, Carson City and Lake Tahoe area",
+   "run_by": "private specialty and emergency hospital",
+   "about": "BluePearl Reno is a specialty and emergency hospital in central Reno whose own site lists emergency care as available 24/7, with no appointment needed; owners are asked to call ahead. It treats trauma, bleeding, breathing trouble, seizures, poisonings and other emergencies. Specialty care is by referral on weekdays. It lists CareCredit as a payment option. This is a full-price hospital recorded for its 24-hour emergency hours.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 775-358-8555; no appointment needed for emergencies.",
+   "hours": "Emergency 24/7; specialty Mon-Fri by appointment",
+   "open_24h_confirmed": true,
+   "payment": "Pay with CareCredit listed on the BluePearl site.",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://bluepearlvet.com/hospital/reno-nv/",
+    "https://bluepearlvet.com/hospital/reno-nv/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "NV",
+   "name": "Veterinary Emergency Group Las Vegas",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Las Vegas",
+   "street": "800 South Rampart Boulevard",
+   "zip": "89145",
+   "phone": "(702) 728-5268",
+   "website": "https://www.veterinaryemergencygroup.com/lp/las-vegas",
+   "service_area": "Las Vegas valley including Spring Valley and Summerlin",
+   "run_by": "private emergency hospital group",
+   "about": "VEG Las Vegas is an emergency room and urgent care clinic for pets located at 800 South Rampart Boulevard in the Las Vegas valley, close to Spring Valley and Summerlin. Its own page describes it as a 24/7 emergency clinic and says it treats any kind of pet, including exotics, with experienced veterinarians available by phone at any hour. It is a full-price emergency hospital rather than a low-cost clinic, and it is recorded here for its round-the-clock hours. The page lists no prices or payment plans.",
+   "services": [
+    "24/7 emergency room",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (702) 728-5268 to speak with a veterinarian.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.veterinaryemergencygroup.com/lp/las-vegas"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -912,6 +1229,49 @@
      "Nevada SPCA",
      "https://nevadaspca.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Sparks": {
+   "date": "2026-12-17",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Options Veterinary Care",
+     "https://www.optionsveterinarycare.org/",
+     "recorded"
+    ],
+    [
+     "SPCA of Northern Nevada",
+     "https://spcanevada.org/",
+     "recorded"
+    ],
+    [
+     "Nevada Humane Society",
+     "https://nevadahumanesociety.org/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Reno",
+     "https://bluepearlvet.com/hospital/reno-nv/",
+     "recorded"
+    ],
+    [
+     "Washoe County Regional Animal Services",
+     "https://www.washoecounty.gov/animal/faq/spay_neuter.php",
+     "no prices or services published"
+    ],
+    [
+     "Todd's Medical Fund (SPCA of Northern Nevada)",
+     "https://spcanevada.org/services/todds-medical-fund/",
+     "closed"
+    ],
+    [
+     "Pet Network Community Hospital",
+     "https://www.petnetwork.org/community-hospital",
+     "not low-cost"
     ]
    ]
   }
