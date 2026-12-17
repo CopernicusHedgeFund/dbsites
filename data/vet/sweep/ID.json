@@ -215,90 +215,32 @@
    "about": "Spay Neuter Idaho Pets operates a high-volume, low-cost spay and neuter clinic in Meridian built on the ASPCA Humane Alliance model. Pet owners, partner rescues and community cat groups each book through their own channel. Surgery prices include the pre-surgical exam, anesthesia, tattoo, pain medication and an e-collar. The clinic also sells wellness packages for kittens, puppies and adult pets, plus vaccines and microchips. Dogs must weigh 4 to 99 lbs and cats at least 2 lbs; pets with certain illnesses, infections, heart conditions or aggression cannot be accepted.",
    "services": [
     "spay and neuter for dogs and cats",
-    "kitten and puppy wellness packages",
-    "annual adult wellness packages",
+    "feral cat spay/neuter (Feral Friday)",
     "vaccines",
-    "microchips",
-    "feral cat spay/neuter through Operation Community Cats",
-    "rescue partner surgeries"
+    "microchips"
    ],
-   "eligibility": "Cats must weigh 2 lbs or more; dogs 4 to 99 lbs. Surgery is refused for aggression, clotting disorders, chronic illness, active infection, vomiting or diarrhea, and heart murmurs or cardiac conditions. Pets 7 and older need pre-op bloodwork. Feral cat appointments are made through Operation Community Cats.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "female cat spay",
-     "price": "$80",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "male cat neuter",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "small female dog spay (2-14 lbs)",
-     "price": "$215",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "medium female dog spay (15-49 lbs)",
-     "price": "$275",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "large female dog spay (50-99 lbs)",
-     "price": "$330",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "small male dog neuter (2-14 lbs)",
-     "price": "$180",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "medium male dog neuter (15-49 lbs)",
-     "price": "$215",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "large male dog neuter (50-99 lbs)",
-     "price": "$230",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine (dog)",
+     "item": "feral cat add-on FVRCP vaccine",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "FVRCP vaccine (cat)",
+     "item": "feral cat add-on FeLV vaccine or FeLV/FIV test",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
-     "price": "$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "pre-op bloodwork (pets 7+)",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "kitten 8-week package",
-     "price": "$130",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "puppy 8-week package",
-     "price": "$95",
+     "item": "feral cat add-on Revolution parasite treatment",
+     "price": "$10",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "All appointments are booked online through the clinic's scheduling portal. Intake is at 8:00 AM on surgery day; remove food and water at midnight the night before. Feral cats: email clinic@snipidaho.org or go through Operation Community Cats.",
+   "booking": "Pet appointments are booked online through the clinic's scheduling portal. Feral cat appointments go through Operation Community Cats, phone (208) 477-1550.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Credit or debit card at time of service",
    "species": "dogs and cats",
    "src": [
     "https://www.snipidaho.org",
@@ -306,7 +248,9 @@
     "https://snipidaho.org/pet-pricing/",
     "https://snipidaho.org/contact-us/",
     "https://snipidaho.org/appointment-exclusions/",
-    "https://snipidaho.org/what-you-need-to-know/"
+    "https://snipidaho.org/what-you-need-to-know/",
+    "https://www.snipidaho.org/",
+    "https://www.snipidaho.org/feral-community-cat-program/"
    ],
    "checked": "December 2026"
   },
@@ -1183,6 +1127,48 @@
     "https://www.idahofallsidaho.gov/2047/General-Information---Animal-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho Humane Society Feral Cat Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Boise",
+   "phone": "208-331-3985",
+   "website": "https://idahohumanesociety.org/feral-cat-clinic/",
+   "service_area": "Ada County (cats from outside the county are charged a higher fee)",
+   "run_by": "nonprofit humane society",
+   "about": "The Idaho Humane Society runs a same-day, extremely low-cost spay and neuter service for unowned feral and community cats. It is meant to reduce the number of kittens born homeless and entering the shelter. Cats arrive in the morning in a humane trap and go home in the afternoon, ear-tipped. Traps can be borrowed. It is not for owned cats or for sick or injured cats, which are sent to the society's veterinary hospital instead.",
+   "services": [
+    "feral cat spay and neuter",
+    "ear-tipping",
+    "humane trap loan"
+   ],
+   "eligibility": "Feral cats without owners only. Service is for Ada County community members; people outside Ada County are directed to the veterinary medical center or another provider. Cats must be healthy, arrive in a humane trap, and be ear-tipped at surgery.",
+   "prices": [
+    {
+     "item": "feral cat spay or neuter, Ada County",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter, out of county",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact the cat coordinator by phone at 208-331-3985 or by email, and fill in the online booking form to help scheduling in advance.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://idahohumanesociety.org/feral-cat-clinic/",
+    "https://idahohumanesociety.org/veterinary/spay-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1468,6 +1454,59 @@
     [
      "Pacific Northwest Animal Welfare Project",
      "https://pnwanimalwelfareproject.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Meridian": {
+   "date": "2026-12-17",
+   "examined": 9,
+   "searches": 8,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Idaho Humane Society Veterinary Medical Center",
+     "https://idahohumanesociety.org/veterinary/hospital-price-list/",
+     "already have"
+    ],
+    [
+     "Idaho Humane Society Feral Cat Clinic",
+     "https://idahohumanesociety.org/feral-cat-clinic/",
+     "recorded"
+    ],
+    [
+     "Idaho Humane Society Pet Food Pantry",
+     "https://idahohumanesociety.org/programs/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Idaho Pets (SNIP Clinic)",
+     "https://www.snipidaho.org/",
+     "updated"
+    ],
+    [
+     "Hand & Paw",
+     "https://www.handandpaw.org/",
+     "already have"
+    ],
+    [
+     "Meridian Food Bank",
+     "https://www.meridianfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Meridian",
+     "https://www.banfield.com/locations/veterinarians/id/meridian/mer",
+     "not low-cost"
+    ],
+    [
+     "Operation Community Cats",
+     "https://www.operationcommunitycats.org/",
+     "page would not load"
+    ],
+    [
+     "Simply Cats",
+     "https://simplycats.org/",
      "page would not load"
     ]
    ]
