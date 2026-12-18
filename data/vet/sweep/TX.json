@@ -7397,6 +7397,35 @@
     "https://www.dfwanimalemergency.com/services/emergency-care"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "US",
+   "name": "The Bobo Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "",
+   "service_area": "nationwide; the fund describes itself as a national organization and is based in the Dallas-Fort Worth area",
+   "run_by": "501(c)(3) nonprofit",
+   "website": "https://www.thebobofund.org/",
+   "about": "The Bobo Fund is a small nonprofit that gives one-time grants toward prescription medication or prescription food for pets with a chronic medical condition, such as diabetes, Cushing's disease, thyroid disease, heart disease, epilepsy or kidney disease, when the owner is in financial hardship. Money is paid straight to the pet's prescribing veterinarian or an approved pharmacy, never to the owner, and never as a refund for past purchases. Help is meant to be temporary, for a minimum of 30 days and a maximum of 90 days, and funding is not guaranteed.",
+   "services": [
+    "one-time grant toward prescription medication for a chronic condition",
+    "one-time grant toward prescription food for kidney, liver or urinary disease"
+   ],
+   "eligibility": "Owner must show hardship: loss of employment or unemployment benefits; income at or below 175% of the Federal Poverty Line; eviction notice, Section 8 approval or being unhoused; government assistance such as disability, SSI, SNAP, Medicaid or EBT; or being a victim of a natural disaster or house fire. Credit card statements, bank statements, medical bills and personal doctor letters are not accepted as proof. The owner must contribute to the bill, and the pet (dog, cat or other domestic household pet) needs a diagnosed chronic condition needing lifelong or long-term prescription medication or food. It does not fund cancer treatment, dental work, heartworm care, controlled substances (except for epilepsy), or over-the-counter food or supplements.",
+   "prices": [],
+   "booking": "Fill in the Financial Aid Interest Form on the website; when funds are available the fund emails a pre-screen survey and then the full application, with only 48 to 72 hours to finish it. Urgent requests cannot be handled; email replies take about 48 hours on weekdays.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Grants go to the vet or pharmacy: up to $150 for one pet and up to $250 for two or more pets, one time per household.",
+   "species": "dogs, cats and other domestic household pets",
+   "src": [
+    "https://www.thebobofund.org/post/frequently-asked-questions",
+    "https://www.thebobofund.org/post/navigating-pet-care-faqs-with-the-bobo-fund",
+    "https://www.thebobofund.org/contact-8"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9218,6 +9247,107 @@
      "Central Texas Food Bank Elgin Community Cupboard",
      "https://centraltexasfoodbank.org/location/community-cupboard",
      "page would not load"
+    ]
+   ]
+  },
+  "Hurst": {
+   "date": "2026-12-18",
+   "examined": 8,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Texas Coalition for Animal Protection Hurst",
+     "https://texasforthem.org/hurst/",
+     "page would not load"
+    ],
+    [
+     "City of Hurst Animal Services and Adoption Center",
+     "https://www.hursttx.gov/",
+     "page would not load"
+    ],
+    [
+     "Banfield Pet Hospital Hurst",
+     "https://www.banfield.com/veterinarians/tx/hurst/hur",
+     "not low-cost"
+    ],
+    [
+     "The Bobo Fund",
+     "https://www.thebobofund.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of North Texas",
+     "https://www.hsnt.org/clinic",
+     "already have"
+    ],
+    [
+     "Texas Foundation for Animal Care",
+     "https://www.northtexasgivingday.org/organization/texasfoundationac",
+     "already have"
+    ],
+    [
+     "Denton Animal Support Foundation",
+     "https://dasf.squarespace.com/financial-assistance",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Fort Worth",
+     "https://veterinaryemergencygroup.com/locations/fort-worth-tx",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Hutto": {
+   "date": "2026-12-18",
+   "examined": 9,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Hutto",
+     "https://www.huttotx.gov/",
+     "page would not load"
+    ],
+    [
+     "Williamson County Regional Animal Shelter",
+     "https://pets.wilco.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Williamson County",
+     "https://www.humanesocietywc.org/",
+     "page would not load"
+    ],
+    [
+     "Fans of Williamson County Regional Animal Shelter",
+     "https://fansofwcras.ejoinme.org/spay_neuter_0225",
+     "page would not load"
+    ],
+    [
+     "Georgetown Animal Services",
+     "https://pets.georgetown.org/",
+     "page would not load"
+    ],
+    [
+     "Emancipet Central Texas Mobile Clinic",
+     "https://www.emancipet.org/central-texas-low-cost-mobile-clinic/",
+     "already have"
+    ],
+    [
+     "Emancipet Windermere Drive Clinic",
+     "https://emancipet.org/clinics/windermere-drive/",
+     "already have"
+    ],
+    [
+     "Central Texas Veterinary Specialty & Emergency Hospital",
+     "https://ctvsh.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Hutto",
+     "https://www.banfield.com/veterinarians/tx/hutto/hto",
+     "not low-cost"
     ]
    ]
   }
