@@ -1859,6 +1859,63 @@
     "https://horrycountysc.gov/news/articles/reclaim-fees-to-change-at-the-animal-care-center/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Clemson Paw Partners Low-Cost Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Central",
+   "street": "115-B Commons Way",
+   "zip": "29630",
+   "phone": "(864) 986-4884",
+   "website": "https://clemsonpawpartners.org/",
+   "service_area": "Pickens County and surrounding areas, including Easley",
+   "run_by": "nonprofit animal welfare organization (501(c)(3))",
+   "about": "Clemson Paw Partners is a volunteer-supported nonprofit that runs a low-cost spay and neuter clinic in a county-provided building in Central, which opened in March 2022. Donations fund surgeries for homeless animals and for pets in low-income households. The clinic also offers low-cost vaccines, heartworm and FIV/FeLV testing, deworming, microchips and flea, tick and heartworm prevention. A separate feral cat program takes trapped community cats without an appointment. Appointments for owned pets are booked online. Deposits became non-refundable on October 1, 2025.",
+   "services": [
+    "spay and neuter surgery",
+    "low-cost vaccines",
+    "heartworm testing",
+    "FIV/FeLV testing",
+    "deworming",
+    "microchips",
+    "flea and tick prevention",
+    "heartworm prevention",
+    "feral cat spay/neuter program"
+   ],
+   "eligibility": "Funds are directed to homeless animals and low-income households; the site does not publish an income limit. Feral cats must arrive in a standard humane trap (about 32 x 10 x 12 inches or larger), one cat per trap; cats in crates or boxes are turned away.",
+   "prices": [
+    {
+     "item": "feral cat spay/neuter package (spay or neuter, rabies, FVRCP, ear tip, deworming) brought by an individual",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat voucher, purchased online, reduces the feral package cost",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package brought by a rescue organization (no vouchers)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book owned-pet appointments online through the clinic's online booking page. Feral cats: no appointment; drop off Monday to Thursday 8-9am in a humane trap, with a voucher if one was bought (vouchers are valid 60 days from issue).",
+   "hours": "Feral cat drop-off Mon-Thu 8am-9am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs; feral cats",
+   "src": [
+    "https://clemsonpawpartners.org/",
+    "https://clemsonpawpartners.org/clemson-paw-partners-feral-cat-application/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2168,6 +2225,82 @@
      "HELP of Beaufort",
      "https://www.helpofbeaufort.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Easley": {
+   "date": "2026-12-18",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Clemson Paw Partners Low-Cost Spay and Neuter Clinic",
+     "https://clemsonpawpartners.org/",
+     "recorded"
+    ],
+    [
+     "Pickens County Animal Shelter",
+     "https://www.co.pickens.sc.us/departments/animal_shelter/index.php",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Easley",
+     "https://www.banfield.com/locations/veterinarians/sc/easley/esy",
+     "not low-cost"
+    ],
+    [
+     "Tractor Supply PetVet Easley",
+     "https://www.tractorsupply.com/tsc/cms/petvet.html",
+     "page would not load"
+    ],
+    [
+     "Be Paws We Care SNIP Spay/Neuter Initiative Pickens",
+     "https://bepawswecare.org/",
+     "page would not load"
+    ],
+    [
+     "Anderson County PAWS Animal Shelter Pet Food Bank",
+     "https://www.andersoncountysc.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Shell Point": {
+   "date": "2026-12-18",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Beaufort County Animal Services",
+     "https://beaufortcountysc.gov/animal-services",
+     "already have"
+    ],
+    [
+     "Hilton Head Humane Association Spay/Neuter Clinic",
+     "https://www.hhhumane.org/",
+     "already have"
+    ],
+    [
+     "Affordable Pet Day Clinic",
+     "https://www.affordablepetdayclinic.com/",
+     "page would not load"
+    ],
+    [
+     "SC Department of Public Health rabies vaccination clinics",
+     "https://scdhec.gov/health/diseases-conditions/insect-or-animal-borne-disease/rabies/rabies-vaccination-clinics",
+     "page would not load"
+    ],
+    [
+     "Humane Association of the Lowcountry",
+     "https://www.petfinder.com/member/us/sc/okatie/humane-association-of-the-lowcountry-sc196/",
+     "page would not load"
+    ],
+    [
+     "Pet Helpers Adoption Center and Spay/Neuter Clinic",
+     "https://www.bestfriends.org/our-work/supporting-network-partners/pet-helpers",
+     "already have"
     ]
    ]
   }
