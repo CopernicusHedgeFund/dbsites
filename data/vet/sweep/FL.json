@@ -1716,38 +1716,33 @@
   },
   {
    "state": "FL",
-   "name": "Humane Society of the Naturecoast Pet Pantry",
+   "name": "Humane Society of the Nature Coast Pet Pantry",
    "kinds": [
     "pet_food"
    ],
    "city": "Brooksville",
-   "street": "",
-   "zip": "",
+   "street": "7200 Mobley Rd",
+   "zip": "34601",
    "phone": "(352) 796-2711",
-   "website": "https://humanerescue.org/what-we-do/",
-   "service_area": "Hernando County, including Spring Hill and Brooksville",
+   "website": "https://humanerescue.org/",
+   "service_area": "Hernando County residents (Spring Hill, Brooksville and the rest of the county)",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of the Naturecoast, a limited-intake shelter serving Hernando County, runs a Pet Pantry that gives free food to county residents who are struggling to feed their pets. Supplies are limited and handed out first come, first served. The Little Pet Pantry sits just outside the main gate on the Mobley Road side of the property, and if it is empty during business hours, visitors can ask inside for more supplies. The society also accepts donations of pet food to keep the pantry stocked.",
    "services": [
     "free pet food for Hernando County residents",
-    "outdoor Little Pet Pantry open outside the main gate",
-    "pet food donation drop-off"
+    "outdoor self-serve pantry stocked with donated food"
    ],
    "eligibility": "Residents of Hernando County who are struggling to feed their pets.",
-   "prices": [
-    {
-     "item": "pet food from the Pet Pantry",
-     "price": "Free",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "No appointment: take food from the Little Pet Pantry outside the main gate on the Mobley Road side; if empty during business hours, ask inside. Call (352) 796-2711 with questions.",
-   "hours": "",
+   "prices": [],
+   "booking": "No appointment described; take food from the Little Pet Pantry outside the main gate on the Mobley Road side, or ask inside during business hours if it is empty. Call (352) 796-2711.",
+   "hours": "Shelter hours Mon-Tue and Thu-Sun 11 AM-5 PM, closed Wednesday",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://humanerescue.org/what-we-do/"
+    "https://humanerescue.org/what-we-do/",
+    "https://humanerescue.org/who-we-are/",
+    "https://humanerescue.org/"
    ],
    "checked": "December 2026"
   },
