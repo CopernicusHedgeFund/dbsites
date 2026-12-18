@@ -1809,6 +1809,56 @@
     "https://www.palmettoanimalleague.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Horry County Animal Care Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Conway",
+   "street": "1923 Industrial Park Road",
+   "zip": "29526",
+   "phone": "(843) 915-5172",
+   "website": "https://horrycountysc.gov/departments/animal-care-center/",
+   "service_area": "Horry County; clinic services offered to community members",
+   "run_by": "Horry County government animal shelter",
+   "about": "The county-run animal shelter in Conway also operates a clinic that the county describes as offering spay/neuter surgery, basic vaccines and microchipping at low cost to community members as a community service. The county also offers free spay or neuter before reclaiming a stray pet, and free spay/neuter for certain large hound and bully-type dog breeds. Veterinary staff may refuse services at their discretion.",
+   "services": [
+    "spay and neuter surgery",
+    "basic vaccines",
+    "microchipping",
+    "1-year rabies vaccine at reclaim",
+    "free spay/neuter for large hound and bully-type dogs (non-brachycephalic breeds listed by the county)"
+   ],
+   "eligibility": "Community members; services can be refused at the veterinary staff's discretion. Free spay/neuter applies to hounds, foxhounds, coonhounds, American Pit Bull Terriers, American Staffordshire Terriers, American Bulldogs, Cane Corsos and Staffordshire Bull Terriers that are non-brachycephalic.",
+   "prices": [
+    {
+     "item": "1 year rabies vaccine (at reclaim)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "reclaim of microchipped and spayed or neutered pet (first offense)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 843-915-5172. Clinic price list is published by the county as a PDF titled 2026 ACC Clinic Price List.",
+   "hours": "Monday-Friday 10:30 am-12:30 pm and 1:30-4:30 pm; Saturday 10:30 am-12:30 pm",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa and Mastercard; no checks; full payment due when services are given.",
+   "species": "dogs and cats",
+   "src": [
+    "https://horrycountysc.gov/departments/animal-care-center/",
+    "https://horrycountysc.gov/departments/animal-care-center/fees/",
+    "https://horrycountysc.gov/departments/animal-care-center/policies/",
+    "https://horrycountysc.gov/news/articles/reclaim-fees-to-change-at-the-animal-care-center/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
