@@ -170,9 +170,9 @@
    "name": "Greenville Humane Society",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Greenville",
    "street": "307 Airport Rd",
@@ -183,16 +183,14 @@
    "run_by": "nonprofit humane society",
    "about": "Greenville Humane Society runs two public clinics on Airport Road. The Vaccine Clinic offers low-cost vaccines, tests, deworming and microchipping, with some vaccines starting at $10, and takes walk-ins on weekdays or appointments. The Public Spay & Neuter Clinic next door performs high-volume surgeries by appointment, with next month's appointments opening in the last week of the prior month. The society says it receives no government funding and runs on donations. Seniors 65 and older, active military and veterans get 10% off spay and neuter.",
    "services": [
-    "spay and neuter surgery for dogs and cats",
-    "rabies and core vaccines",
-    "deworming",
-    "microchipping",
-    "heartworm antigen test",
-    "feline leukemia and FIV testing",
-    "flea, tick and heartworm preventives",
-    "feral cat spay/neuter without appointment"
+    "spay and neuter",
+    "rabies and distemper vaccines",
+    "bordetella, lepto, flu and Lyme vaccines",
+    "FeLV/FIV and heartworm testing",
+    "microchips",
+    "heartworm prevention"
    ],
-   "eligibility": "Spay/neuter requires proof of current vaccinations (rabies for animals 12 weeks and older, and distemper); if not current, vaccines can be given at the surgery appointment. 10% discount for ages 65+, active military and veterans. Walk-ins limited to 2 animals and not open to rescue groups.",
+   "eligibility": "Open to the public. Surgery pets must be current on rabies and distemper or get them at the visit.",
    "prices": [
     {
      "item": "1-year rabies vaccine",
@@ -205,39 +203,19 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "1-year DHPP distemper/parvo vaccine (dog)",
+     "item": "1-year DHPP or feline distemper vaccine",
      "price": "$10",
      "as_shown": "December 2026"
     },
     {
-     "item": "feline distemper vaccine",
-     "price": "$10",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Bordetella vaccine",
+     "item": "bordetella vaccine",
      "price": "$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip",
-     "price": "$20 + tax",
      "as_shown": "December 2026"
     },
     {
      "item": "heartworm antigen test",
      "price": "$40",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay (over 2 lbs)",
-     "price": "$90",
-     "as_shown": "prices effective April 1, 2025"
-    },
-    {
-     "item": "cat neuter (over 2 lbs)",
-     "price": "$70",
-     "as_shown": "prices effective April 1, 2025"
     },
     {
      "item": "dog spay under 40 lbs",
@@ -258,10 +236,25 @@
      "item": "dog neuter over 40 lbs",
      "price": "$160",
      "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "cat spay",
+     "price": "$90",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$70",
+     "as_shown": "prices effective April 1, 2025"
+    },
+    {
+     "item": "microchip with surgery",
+     "price": "$20",
+     "as_shown": "prices effective April 1, 2025"
     }
    ],
-   "booking": "Vaccine clinic: walk-ins Monday to Friday 10am to 3pm with a $10 walk-in convenience fee, or schedule an appointment online. Spay/neuter clinic at 300 Airport Rd (864-263-5612): appointments required, request online; surgery drop-off 7:30 am to 9:00 am; trapped feral cats need no appointment.",
-   "hours": "Vaccine clinic appointments Mon-Fri 8am-5pm and 1st Saturday of each month 9am-12pm; spay/neuter drop-off Mon-Fri 7:30-9:00am, pick-up 4:00-5:00pm",
+   "booking": "Vaccine clinic: appointments Mon-Fri 8am-5pm and first Saturday of the month 9am-12pm, walk-ins Mon-Fri 10am-3pm with a $10 walk-in fee. Spay/neuter: request an appointment online; drop-off Mon-Fri 7:30-9:00 am, pick-up 4:00-5:00 pm.",
+   "hours": "Vaccine clinic Mon-Fri 8am-5pm; first Saturday 9am-12pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -285,25 +278,42 @@
    "city": "Greenville",
    "street": "",
    "zip": "",
-   "phone": "(864) 467-3988",
-   "website": "https://greenvillecountysc.gov/ACS/VeterinaryCare.aspx",
-   "service_area": "Greenville County, SC residents (includes Greer, Mauldin, Simpsonville and Fountain Inn)",
+   "phone": "864-467-7729",
+   "website": "https://greenvillecountysc.gov/ACS/SpayNeuter.aspx",
+   "service_area": "Greenville County, SC residents only (includes Mauldin, Greer, Simpsonville and Fountain Inn)",
    "run_by": "county animal care department",
    "about": "Greenville County Animal Care runs a clinic that gives affordable veterinary care to qualified low-income pet owners who live in the county. Services are limited and include exams, vaccinations, microchips, dewormer, heartworm and FeLV/FIV testing and heartworm prevention. Every pet using the clinic must be spayed or neutered, and if a pet is not yet fixed the clinic books a free surgery as part of qualifying. The clinic does not take major surgery or emergency cases. Owners call to confirm eligibility and book, then bring proof of income, any current medicines and rabies records.",
    "services": [
-    "pet exams",
-    "vaccinations",
-    "microchip implant",
-    "dewormer",
-    "heartworm testing",
-    "FeLV/FIV testing",
-    "heartworm prevention",
-    "free spay/neuter for clinic clients"
+    "spay and neuter for dogs and cats",
+    "free core vaccines with free surgeries",
+    "community cat trap-neuter-return",
+    "low-income exams, vaccinations and microchips"
    ],
-   "eligibility": "Low-income Greenville County residents; bring proof of low-income eligibility. All pets using the clinic must be spayed or neutered. Pets 3 months or older need a current rabies vaccination (printed records, or vaccinated at the visit). No major surgery or emergency care.",
-   "prices": [],
-   "booking": "Call (864) 467-3988 to confirm eligibility and schedule; leave a message and a call back comes within 48 hours. Dogs on a leash, cats in an individual carrier. 24 hours notice for prescription refills.",
-   "hours": "Limited services; call to schedule",
+   "eligibility": "Must live in Greenville County. Free surgery for residents who meet low-income standards, for current county veterans (valid veteran ID, DoD card or driver's license with veteran designation needed at drop-off), for owners of pit bull and pit bull mix dogs (no income limit), and for outdoor community cats (no income limit). Other residents pay the low-cost fee.",
+   "prices": [
+    {
+     "item": "cat or kitten spay/neuter (not in a free program)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter up to 80 pounds",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter over 80 pounds",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "public assistance, veteran, pit bull and community cat spay/neuter",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request a spay/neuter appointment online or call 864-467-7729 (messages returned within 24-48 hours). Cats check in 7:45-8:15 AM and dogs 8:15-8:45 AM; check-out 3:00-4:00 PM, with a $200 overnight boarding fee if not picked up by 4:00 PM. Low-income vet care visits: call 864-467-3988.",
+   "hours": "Monday-Friday (spay/neuter drop-off mornings, pick-up 3:00-4:00 PM)",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -1959,6 +1969,84 @@
     "https://animalservices.columbiasc.gov/community-solutions/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Greenville County Community Cat TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Greenville",
+   "street": "",
+   "zip": "",
+   "phone": "864-467-7729",
+   "website": "https://greenvillecountysc.gov/ACS/communitycats.aspx",
+   "service_area": "Greenville County, SC; cat must live in the county",
+   "run_by": "county animal care department",
+   "about": "Greenville County Animal Care sterilizes, vaccinates and ear-tips outdoor community cats at no cost to county residents, with no income limit. Cats come in humane traps on a first-come, first-served basis, Monday to Thursday, and are returned to where they were trapped. The county can take only a limited number of cats a day and rents or advises on humane traps.",
+   "services": [
+    "free spay/neuter for community cats",
+    "core vaccines",
+    "ear-tipping",
+    "humane trap rental information"
+   ],
+   "eligibility": "Greenville County residents only, and the outdoor cat must live in Greenville County. No income restrictions. Limit of 2 cats per household per day; one cat per humane trap.",
+   "prices": [
+    {
+     "item": "community cat TNR",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointments. Check-in begins 7:45 AM Monday-Thursday, first-come, first-served, usually 8-10 cats a day. Call or text 864-467-3951 about traps; info line 864-467-3981.",
+   "hours": "Monday-Thursday, check-in from 7:45 AM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "outdoor community cats",
+   "src": [
+    "https://greenvillecountysc.gov/ACS/communitycats.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Greenville Humane Society Fix Your Feral Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Greenville",
+   "street": "300 Airport Rd",
+   "zip": "29607",
+   "phone": "864-263-5612",
+   "website": "https://greenvillehumane.com/fix-your-feral",
+   "service_area": "Greenville and the Upstate",
+   "run_by": "nonprofit humane society",
+   "about": "Greenville Humane Society's Fix Your Feral program provides free surgery for feral cats that arrive in humane traps. The package covers rabies and distemper vaccines, flea and tick treatment, fluids and an ear tip. No appointment is needed, but drop-offs are capped each day and handled first-come, first-served. The society also lends humane traps at no charge for seven days, and says trapped cats must be ear-tipped to qualify for the free price.",
+   "services": [
+    "free feral cat spay/neuter",
+    "rabies and distemper vaccines",
+    "ear tipping",
+    "free trap rental"
+   ],
+   "eligibility": "Cats over 2 lbs and over 8 weeks, in a humane trap, ear tip required. Limit two feral cats per person per day and 15 drop-offs per day, first-come, first-served.",
+   "prices": [
+    {
+     "item": "feral cat spay or neuter",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment. Drop off Mon-Fri 7:30-9:00 am; pick up same day 3:00-4:00 pm. Bring a plastic carrier.",
+   "hours": "Drop-off Mon-Fri 7:30-9:00 am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://greenvillehumane.com/fix-your-feral"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2344,6 +2432,82 @@
      "Pet Helpers Adoption Center and Spay/Neuter Clinic",
      "https://www.bestfriends.org/our-work/supporting-network-partners/pet-helpers",
      "already have"
+    ]
+   ]
+  },
+  "Mauldin": {
+   "date": "2026-12-18",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Greenville County Animal Care Clinic",
+     "https://greenvillecountysc.gov/ACS/Clinic.aspx",
+     "updated"
+    ],
+    [
+     "No Empty Bowls Pet Food Pantry",
+     "https://greenvillecountysc.gov/ACS/FoodPantry.aspx",
+     "already have"
+    ],
+    [
+     "Greenville County Community Cat TNR Program",
+     "https://greenvillecountysc.gov/ACS/communitycats.aspx",
+     "recorded"
+    ],
+    [
+     "Greenville Humane Society",
+     "https://greenvillehumane.com/",
+     "updated"
+    ],
+    [
+     "Greenville Humane Society Fix Your Feral",
+     "https://greenvillehumane.com/fix-your-feral",
+     "recorded"
+    ],
+    [
+     "VEG Greenville",
+     "https://veterinaryemergencygroup.com/locations/greenville-sc",
+     "already have"
+    ]
+   ]
+  },
+  "Seven Oaks": {
+   "date": "2026-12-18",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lexington County Animal Services",
+     "https://www.lex-co.sc.gov/animal-services",
+     "not low-cost"
+    ],
+    [
+     "Columbia Animal Services",
+     "https://animalservices.columbiasc.gov/spay-neuter/",
+     "already have"
+    ],
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/resources/pet-food-pantry/",
+     "already have"
+    ],
+    [
+     "UrgentVet Lexington Square",
+     "https://urgentvet.com/location/lexington-square-sc/",
+     "not low-cost"
+    ],
+    [
+     "Patter Pets",
+     "https://patterpets.org/",
+     "no prices or services published"
+    ],
+    [
+     "South Carolina Veterinary Specialists and Emergency Care",
+     "https://www.thrivepetcare.com/locations/south-carolina/columbia/south-carolina-veterinary-specialists-and-emergency/scvs",
+     "page would not load"
     ]
    ]
   }
