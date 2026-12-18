@@ -4657,6 +4657,96 @@
     "https://happypawshappyhomes.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "The Spayed Club Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Collingdale",
+   "street": "930 MacDade Blvd.",
+   "zip": "19023",
+   "phone": "484-540-8436",
+   "website": "https://www.thespayedclubclinic.org/",
+   "service_area": "Philadelphia area including Delaware County and beyond",
+   "run_by": "nonprofit veterinary clinic",
+   "about": "Nonprofit clinic founded in 1990 whose stated goal is to cut dog and cat overpopulation and give low-cost care to animals who would otherwise go without. It does high-volume spay/neuter, trap-neuter-return packages for community cats, and a primary care clinic for wellness visits, vaccinations, minor illnesses and euthanasia. Dental cleanings are now offered. Every visit is by appointment only; the clinic does not take walk-ins, emergencies or urgent cases.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "trap-neuter-return for community cats",
+    "wellness exams",
+    "vaccinations",
+    "minor illness treatment (skin, ears, eyes, urinary)",
+    "dental cleanings",
+    "euthanasia",
+    "puppy and kitten wellness packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "comprehensive exam per animal",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam for animals used for breeding or sale",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "intact animal fee",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, owned cat",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, owned dog under 40 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, owned dog 40-79 lbs",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, owned dog 80-119 lbs",
+     "price": "$525",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter, owned dog 120 lbs and over",
+     "price": "$625",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNR package (cat in trap)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment only, by phone at 484-540-8436. A deposit (credited to the bill) is due when scheduling: $50 per pet for spay/neuter, $55 per pet for primary care; it is non-refundable without 24 hours notice of cancellation. TNR needs a reservation; traps should be covered. Spay/neuter drop-off is 8-8:30am for dogs and 8-9am for cats and TNR; pick-up is 5-5:30pm same day (TNR 9-10am next day).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.thespayedclubclinic.org/",
+    "https://www.thespayedclubclinic.org/spay-neuter",
+    "https://www.thespayedclubclinic.org/primary-care",
+    "https://www.thespayedclubclinic.org/tnr-for-community-cats",
+    "https://www.thespayedclubclinic.org/services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
