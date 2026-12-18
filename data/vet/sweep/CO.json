@@ -4338,6 +4338,44 @@
     "https://tellercounty.gov/1011/Drop-Off-Locations"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Animal Urgent Care North East",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Commerce City",
+   "street": "15401 E 120th Ave",
+   "zip": "80603",
+   "phone": "(303) 381-1488",
+   "website": "https://www.aucvet.com/",
+   "service_area": "Commerce City, Brighton, Thornton and Northglenn area",
+   "run_by": "private emergency animal hospital",
+   "about": "Animal Urgent Care North East is the Commerce City location of a Colorado emergency animal hospital group. Its own site says emergency care is offered 24 hours a day, 365 days a year, for medical and surgical emergencies in dogs and cats. The hospital lists diagnostic ultrasound, endoscopy, radiography, on-site laboratory, oxygen and fluid therapy, rattlesnake antivenom, emergency surgery and end-of-life care. It states it will always provide pain relief or humane euthanasia for any animal in need regardless of the owner's finances, and it points owners to financing and grant options.",
+   "services": [
+    "24-hour emergency exams",
+    "emergency surgery",
+    "digital X-ray and ultrasound",
+    "on-site laboratory",
+    "oxygen and fluid therapy",
+    "rattlesnake antivenom",
+    "euthanasia and cremation"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call for emergencies; online check-in form available on the site.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "Accepts CareCredit (six-month financing option) and points owners to Scratch Pay. States it cannot offer in-house payment plans.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aucvet.com/services/emergency",
+    "https://www.aucvet.com/financial-assistance",
+    "https://www.aucvet.com/services/additional",
+    "https://www.aucvet.com/about-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5607,6 +5645,102 @@
     [
      "PetAid Colorado",
      "https://www.petaidcolorado.org",
+     "page would not load"
+    ]
+   ]
+  },
+  "Brighton": {
+   "date": "2026-12-18",
+   "examined": 8,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Urgent Care North East",
+     "https://www.aucvet.com/",
+     "recorded"
+    ],
+    [
+     "The Feline Fix",
+     "https://www.thefelinefix.org/",
+     "already have"
+    ],
+    [
+     "Humane Colorado",
+     "https://humanecolorado.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Brighton",
+     "https://www.banfield.com/",
+     "not low-cost"
+    ],
+    [
+     "Commerce City Shot Spot Vaccination Clinic",
+     "https://www.c3gov.com/",
+     "no prices or services published"
+    ],
+    [
+     "Adams County Animal Management",
+     "https://adamscountyco.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Adams County Animal Shelter / Riverdale",
+     "https://animalshelter.adcogov.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Commerce City": {
+   "date": "2026-12-18",
+   "examined": 8,
+   "searches": 16,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Animal Urgent Care North East",
+     "https://www.aucvet.com/",
+     "recorded"
+    ],
+    [
+     "The Feline Fix",
+     "https://www.thefelinefix.org/",
+     "already have"
+    ],
+    [
+     "Humane Colorado",
+     "https://humanecolorado.org/",
+     "already have"
+    ],
+    [
+     "Colorado Pet Pantry",
+     "https://coloradogives.org/pet",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Brighton",
+     "https://www.banfield.com/",
+     "not low-cost"
+    ],
+    [
+     "Commerce City Shot Spot Vaccination Clinic",
+     "https://www.c3gov.com/",
+     "no prices or services published"
+    ],
+    [
+     "Adams County Animal Management",
+     "https://adamscountyco.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Adams County Animal Shelter / Riverdale",
+     "https://animalshelter.adcogov.org/",
      "page would not load"
     ]
    ]
