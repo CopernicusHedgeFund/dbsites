@@ -349,24 +349,24 @@
    "zip": "57006",
    "phone": "(605) 697-7387",
    "website": "https://brookingshumane.org",
-   "service_area": "Brookings County",
-   "run_by": "nonprofit humane society",
-   "about": "Small, community-supported nonprofit shelter in Brookings, operating since 1998 and seeing roughly 500 to 600 animals a year. It is a limited-admission shelter, so owner surrenders must be arranged by phone or email first. Its state resource listing says it runs a pet food and litter bank and offers microchips for the public. Every adoptable dog, cat and rabbit is spayed or neutered, vaccinated, dewormed and microchipped before going home. Brookings County's animal control page also lists the society for spay and neuter information and adoption.",
+   "service_area": "Brookings County, SD",
+   "run_by": "nonprofit 501(c)(3) humane society",
+   "about": "Limited-admission shelter in Brookings, serving the community since 1998. Every dog, cat and rabbit is spayed or neutered before adoption, and owner surrenders must be arranged by phone or email in advance. The state's Dakota At Home directory lists a pet food and litter bank and a microchip service for local residents, with a posted microchip fee. The shelter's own pages do not spell out food bank rules, so call before visiting. The county animal control page also points residents to the shelter for spay and neuter information.",
    "services": [
-    "pet food and litter bank (per state resource listing)",
-    "microchip services",
-    "animal adoption"
+    "microchipping",
+    "pet food and litter bank (per state directory)",
+    "spayed or neutered, vaccinated adoptable pets"
    ],
    "eligibility": "",
    "prices": [
     {
      "item": "microchip",
      "price": "$25.00 plus tax",
-     "as_shown": "January 2026 (state listing)"
+     "as_shown": "Dakota At Home listing, last assured January 2026"
     }
    ],
-   "booking": "Call or email ahead for adoptions and services.",
-   "hours": "Lobby: Mon-Fri 12pm-6pm, Sat 11am-4pm, closed Sunday",
+   "booking": "Call 605-697-7387 or email ahead for adoptions and services.",
+   "hours": "Mon-Fri 12pm-6pm; Sat 11am-4pm; Sun closed",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs, cats and small companion animals",
@@ -422,6 +422,40 @@
     "https://www.anewleashonlife.net/microchip",
     "https://www.anewleashonlife.net/contact",
     "https://dakotaathome.sd.gov/search/2e2a0f7f-b731-52b7-992b-6d944fa1dcf2"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Pet Rescue League",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Aberdeen",
+   "street": "",
+   "zip": "57401",
+   "phone": "(605) 228-2984",
+   "website": "https://browncoprl.wixsite.com/bcprl",
+   "service_area": "Brown County, SD (Aberdeen; drop-offs also arranged for Ipswich and Groton residents)",
+   "run_by": "nonprofit 501(c)(3) pet rescue (formerly Brown County Pet Rescue League)",
+   "about": "Foster-based dog and cat rescue in Aberdeen with no shelter building. It runs a grant-funded monthly pet food bank so that people who are struggling can keep feeding their pets instead of surrendering them. The state's Dakota At Home directory also says the group has a spay and neuter program for veterans, disabled people and low-income owners; the group's own pages did not give details of that program.",
+   "services": [
+    "monthly pet food bank (Purina dog and cat chow unless otherwise agreed)",
+    "food delivered by drop-off or pick-up arranged by a volunteer",
+    "spay and neuter program for veterans, disabled and low-income owners (per state directory)"
+   ],
+   "eligibility": "Food bank: applicant must be 18 or older and show proof of unemployment, income status, SNAP or TANF, or disability, plus a valid ID. Pets must be spayed or neutered unless a vet documents a medical reason, must live indoors as family pets, and must not be used for breeding or selling. About one month of food for up to 4 pets per household; temporary help only, and each request is reviewed case by case.",
+   "prices": [],
+   "booking": "Download the pet food bank application from the website and email it to the group or mail it to the Aberdeen address; a representative then arranges drop-off or pick-up. Ipswich and Groton drop-offs must be scheduled a few days ahead.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://browncoprl.wixsite.com/bcprl",
+    "https://browncoprl.wixsite.com/bcprl/pet-food-bank",
+    "https://dakotaathome.sd.gov/search/1298970d-d196-5cc9-8249-7425eb4b08ef"
    ],
    "checked": "December 2026"
   }
