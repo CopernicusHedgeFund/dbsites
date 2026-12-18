@@ -568,27 +568,28 @@
    "name": "Longmont Humane Society Veterinary Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Longmont",
    "street": "9595 Nelson Road",
    "zip": "80501",
    "phone": "(303) 651-0610",
-   "website": "https://www.longmonthumane.org/",
-   "service_area": "Longmont and Boulder County area",
+   "website": "https://longmonthumane.org/services/well-pet-clinic/",
+   "service_area": "Longmont and surrounding community",
    "run_by": "nonprofit humane society",
    "about": "The Longmont Humane Society runs a veterinary clinic at its Nelson Road campus that advertises low-cost spay and neuter surgery, wellness exams, vaccines and microchips for dogs and cats. Surgery fees are a flat rate, except for dogs 75 lbs or over, and include pain medication. Clients with low incomes can ask about discounts through the society's Partnering for Animal Care (PAC) program by submitting an application. Appointments are required, and payment is due at service, with CareCredit payment plans suggested.",
    "services": [
-    "low-cost spay and neuter surgery",
+    "spay and neuter",
     "wellness exams",
-    "vaccine-only appointments",
-    "microchips for dogs and cats",
+    "vaccines",
+    "microchips",
+    "heartworm test",
     "dental and other surgery by exam",
-    "Partnering for Animal Care (PAC) discount program"
+    "Partnering for Animal Care discount program for low-income clients"
    ],
-   "eligibility": "PAC discounts are for low-income clients who submit an application. Dogs and cats must be current on rabies and DA2PP (dogs) or FVRCP (cats) at surgery, or vaccines are given and billed.",
+   "eligibility": "Ongoing veterinary care only for households where all pets over 6 months are spayed or neutered (unless a veterinarian gives a medical exemption). Low-cost spay/neuter is open to all community members. Dogs must be current on rabies and DA2PP and cats on rabies and FVRCP for surgery.",
    "prices": [
     {
      "item": "feline neuter",
@@ -616,29 +617,70 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "vaccine only appointment",
+     "item": "vaccine-only appointment",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "1 year rabies, dogs and cats",
+     "item": "DA2PP dog vaccine",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella dog vaccine",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis dog vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$28",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies (dogs and cats)",
      "price": "$33",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip, dogs and cats",
+     "item": "3-year rabies (dogs and cats)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat vaccine",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (dogs and cats)",
      "price": "$44",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "By appointment; call (303) 651-0610 or email vetservices@longmonthumane.org. A $50 deposit is required for spay/neuter.",
-   "hours": "Clinic by appointment, Mon-Fri 9:00 a.m. to noon and 1:30 p.m. to 5:00 p.m.",
+   "booking": "By appointment; call (303) 651-0610 or email the clinic. A deposit is required for surgery ($50 for spay/neuter, $200 for dental and other surgery). Cancel at least 24 hours ahead or a $32.50 fee applies.",
+   "hours": "By appointment Mon-Fri 9:00am-noon and 1:30pm-5:00pm",
    "open_24h_confirmed": false,
-   "payment": "Payment at time of service; CareCredit payment plans suggested; PAC discount application for low-income clients.",
+   "payment": "Cherry payment plans; CareCredit mentioned; discounts for low-income clients through the Partnering for Animal Care (PAC) program. Payment expected at time of service.",
    "species": "dogs and cats",
    "src": [
     "https://www.longmonthumane.org/?p=875",
-    "https://www.longmonthumane.org/?p=196"
+    "https://www.longmonthumane.org/?p=196",
+    "https://longmonthumane.org/services/well-pet-clinic/"
    ],
    "checked": "December 2026"
   },
@@ -4082,6 +4124,155 @@
    "src": [
     "https://www.nocohumane.org/services/end-of-life-services-2/",
     "https://www.nocohumane.org/additional-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Roice-Hurst Humane Society Low-Cost Vaccination Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "vaccines"
+   ],
+   "city": "Grand Junction",
+   "street": "362 28 Road",
+   "zip": "81501",
+   "phone": "970-434-7337",
+   "website": "https://rhhumanesociety.org/",
+   "service_area": "Grand Junction and Mesa County; a mobile veterinary clinic also visits high-need areas of the community",
+   "run_by": "nonprofit humane society",
+   "about": "Roice-Hurst Humane Society holds a low-cost vaccination clinic several times a month at its shelter in Grand Junction, by appointment, and says its prices are lower than most veterinary offices. Dogs and cats can get core vaccines, rabies shots, microchips with registration and deworming. A mobile veterinary clinic is also sent into high-need parts of the community, and the group has run $20 pop-up vaccine days at a local farm store and free DAPP/FVRCP days sponsored by a pet charity.",
+   "services": [
+    "dog vaccines (DA2PP, rabies, leptospirosis, bordetella)",
+    "cat vaccines (FVRCP, rabies)",
+    "microchip with registration",
+    "deworming (pyrantel)",
+    "required pet exam",
+    "pop-up vaccine clinics"
+   ],
+   "eligibility": "A $16 non-refundable appointment fee is charged per pet when booking and covers the required exam. For a 3-year dog rabies vaccine you must show a previous rabies certificate or vet records; rabies tags are not accepted as proof.",
+   "prices": [
+    {
+     "item": "required pet examination (dog or cat)",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP (distemper/parvo) dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies 1-year or 3-year (dog or cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis dog",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella dog",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP cat",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (pyrantel)",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment through the online scheduling calendar on the clinic page. If no slots show, all are filled; new dates are added through the month.",
+   "hours": "Several clinic dates each month by appointment; shelter open Tuesday-Sunday 12pm-4pm, closed Mondays",
+   "open_24h_confirmed": false,
+   "payment": "CareCredit is not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://rhhumanesociety.org/programs/low-cost-vaccination-clinic/",
+    "https://rhhumanesociety.org/",
+    "https://rhhumanesociety.org/event/20-pet-vaccination-clinic/",
+    "https://rhhumanesociety.org/event/free-pet-vaccines/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Mesa County Animal Services Owner-Requested Euthanasia",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Whitewater",
+   "street": "971A Coffman Rd",
+   "zip": "81527",
+   "phone": "970-242-4646",
+   "website": "https://www.mesacounty.us/departments-and-services/animal-services/shelter-services/owner-requested-euthanasia",
+   "service_area": "Mesa County, including Grand Junction",
+   "run_by": "county government animal services",
+   "about": "Mesa County Animal Services, the county government's animal shelter and enforcement department, offers owner-requested euthanasia for the pets of Mesa County residents at its shelter on Coffman Road in Whitewater. The county lists a $50.00 euthanasia fee on its fee schedule. Staff are certified in euthanasia, owners are not allowed in the room during the procedure, and remains can be held so the owner can arrange cremation or burial. Owners who want to be present are told to use a local veterinary clinic instead.",
+   "services": [
+    "owner-requested euthanasia",
+    "remains held on request"
+   ],
+   "eligibility": "Offered to Mesa County citizens and their pets.",
+   "prices": [
+    {
+     "item": "euthanasia fee",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or visit the shelter during opening hours.",
+   "hours": "Mon-Fri 11:00am-4:00pm; Sat and Sun 11:00am-1:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.mesacounty.us/departments-and-services/animal-services/shelter-services/owner-requested-euthanasia",
+    "https://www.mesacounty.us/departments-and-services/animal-services/fee-schedule"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Longmont Humane Society Public Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Longmont",
+   "street": "9595 Nelson Road",
+   "zip": "80501",
+   "phone": "(303) 772-1232",
+   "website": "https://longmonthumane.org/services/emergency-resources/",
+   "service_area": "Longmont and surrounding community",
+   "run_by": "nonprofit humane society",
+   "about": "Longmont Humane Society operates a public pet pantry at its Nelson Road shelter for community members who need help feeding and caring for their animals. Visitors can take free supplies from the inventory, including pet food, bedding, leashes and collars, during regular business hours without a stated application. The entrance is through the intake lobby on the east side of the building. The society also lists limited short-term emergency boarding, for a fee, for pets whose owners are displaced by an emergency.",
+   "services": [
+    "free pet food",
+    "free bedding, leashes and collars",
+    "emergency boarding for displaced pets (fee, application required)"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in during opening hours; enter through the Intake Lobby/East Entrance.",
+   "hours": "Mon-Thu 12:00pm-6:00pm; Fri-Sun 11:00am-6:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats and other pets (supplies)",
+   "src": [
+    "https://www.longmonthumane.org/?p=3504"
    ],
    "checked": "December 2026"
   }
