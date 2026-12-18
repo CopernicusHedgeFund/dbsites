@@ -742,26 +742,27 @@
    "name": "Humane Society of Northeast Georgia Healthy Pet Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Gainesville",
-   "phone": "",
-   "website": "https://humanesocietyofnortheastgeorgia.org/",
-   "service_area": "Gainesville and the surrounding northeast Georgia region",
+   "street": "845 West Ridge Road",
+   "zip": "30501",
+   "phone": "(770) 532-6617",
+   "website": "https://humanesocietyofnortheastgeorgia.org/healthy-pet-clinic/",
+   "service_area": "Hall County and the surrounding northeast Georgia region",
    "run_by": "nonprofit humane society",
-   "about": "The humane society runs a veterinary center called the Christian-David Healthy Pet Clinic, which it describes as affordable care for animals and owners across the region. Ongoing services include annual vaccinations, heartworm testing and discounted preventive medication, plus a separate spay and neuter center. It is not a full-service clinic and sends emergencies to the owner's regular vet. The clinic also holds community vaccination outreach clinics that its site describes as free. A December 9, 2026 notice said its phone and internet were down that day.",
+   "about": "The Healthy Pet Clinic is the affordable-care veterinary center of the Humane Society of Northeast Georgia, open since 2018. It offers annual vaccinations, heartworm testing, discounted preventive medication and spay and neuter surgery for dogs and cats. It is not a full-service clinic, so owners are asked to review the available packages first, and emergencies go to the pet's regular vet. The clinic keeps the right to decline unhealthy, aggressive or high-risk animals, will not vaccinate animals that are vomiting or have bloody diarrhea, and does not operate on brachycephalic dog breeds or exotic and purebred cats. The society also runs free community vaccination clinics, including a free dog clinic with rabies, DHPP and microchips on June 13, 2026.",
    "services": [
     "spay and neuter for dogs and cats",
-    "annual dog and cat wellness packages",
-    "annual vaccinations",
+    "annual wellness and vaccinations",
     "heartworm testing",
     "discounted preventive medication",
-    "free community vaccination clinics with exam, parasite treatment and microchip",
-    "pre-surgical bloodwork"
+    "free community vaccine clinics with microchips",
+    "online pharmacy"
    ],
-   "eligibility": "No income requirement stated. Rabies vaccination within the past year required for surgery. Surgery not offered for brachycephalic dog breeds (such as bulldogs, pugs, boxers, shih tzus) or exotic and purebred cats. Surgery for animals at least 8 weeks old; kittens at least 2 lb, puppies at least 3 lb. Bloodwork required for animals 7 years or older.",
+   "eligibility": "Dogs and cats; surgery needs a current rabies vaccination within the past year; pre-surgical bloodwork required for animals aged 7 or older; surgery from 8 weeks old (kittens at least 2 lb, puppies at least 3 lb); no surgery on brachycephalic dog breeds or exotic and purebred cats.",
    "prices": [
     {
      "item": "dog spay under 50 lb",
@@ -809,14 +810,18 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Online booking for clinic visits and spay/neuter surgery; the clinic is by appointment only. Surgery drop-off at 8:00 am (no later than 8:30 am), pickup from 3 PM. Community vaccination clinics are listed on the events calendar.",
-   "hours": "Healthy Pet Clinic Tue-Sat 9 a.m.-4:30 p.m. (closed 12:30-1:30 p.m. daily), by appointment; spay/neuter surgeries Tue-Fri",
+   "booking": "Online booking on the clinic page; appointments only. Surgery drop-off 8:00 am to 8:30 am at the Spay/Neuter Center, pick-up from 3 PM; a $50.00 late fee applies after 4 PM.",
+   "hours": "Clinic Tue-Sat 9am-4:30pm (closed 12:30pm-1:30pm daily); spay/neuter surgeries Tue-Fri",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "3% surcharge on credit cards (effective 11/01/2025); cash or debit encouraged; CareCredit is not accepted.",
    "species": "dogs and cats",
    "src": [
     "https://humanesocietyofnortheastgeorgia.org/healthy-pet-clinic",
-    "https://humanesocietyofnortheastgeorgia.org/spay-neuter-services/"
+    "https://humanesocietyofnortheastgeorgia.org/spay-neuter-services/",
+    "https://humanesocietyofnortheastgeorgia.org/healthy-pet-clinic/",
+    "https://humanesocietyofnortheastgeorgia.org/spay-neuter-services",
+    "https://humanesocietyofnortheastgeorgia.org/event/free-dog-vaccine-clinic/",
+    "https://humanesocietyofnortheastgeorgia.org/resources"
    ],
    "checked": "December 2026"
   },
@@ -2775,29 +2780,39 @@
     "vaccines"
    ],
    "city": "Conyers",
-   "street": "1506 Rockbridge Rd NW",
+   "street": "1506 Rockbridge Road",
    "zip": "30012",
    "phone": "770-278-8403",
-   "website": "https://rockdalecountyanimalservices.org/",
+   "website": "https://www.rockdalecountyanimalservices.org/",
    "service_area": "Rockdale County",
-   "run_by": "county government animal services",
+   "run_by": "county government animal services department",
    "about": "Rockdale County Animal Services, based in Conyers, publishes a county fee schedule that lists a rabies voucher at a flat fee. The shelter also lists adoption fees for dogs, puppies, cats and kittens that bundle spay or neuter, a rabies voucher, vaccines and a microchip into one price. Its resource page lists local veterinary clinics, a mobile veterinarian and an after-hours emergency clinic in Covington. Fees shown were approved by the county commissioners in December 2022.",
    "services": [
     "rabies voucher",
-    "adoptions including spay or neuter, rabies voucher, vaccines and microchip",
-    "local veterinarian and after-hours emergency referral list"
+    "adoption with spay/neuter, vaccines and microchip included",
+    "microchip at reclaim"
    ],
    "eligibility": "",
    "prices": [
     {
      "item": "rabies voucher",
      "price": "$15",
-     "as_shown": "fees effective December 2022, page read December 2026"
+     "as_shown": "fees effective 12/2022, page read December 2026"
     },
     {
-     "item": "dog or cat adoption (includes spay or neuter, rabies voucher, vaccines, microchip)",
+     "item": "microchip implant (at time of reclaim only)",
+     "price": "$20",
+     "as_shown": "fees effective 12/2022, page read December 2026"
+    },
+    {
+     "item": "adoption of dog, puppy, cat or kitten (includes spay/neuter, rabies voucher, vaccines, microchip)",
      "price": "$60",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "owner-requested euthanasia (needs deputy director approval)",
+     "price": "$300 flat fee",
+     "as_shown": "fees effective 12/2022, page read December 2026"
     }
    ],
    "booking": "Call 770-278-8403 or visit the shelter.",
@@ -2808,7 +2823,8 @@
    "src": [
     "https://www.rockdalecountyanimalservices.org/service-and-fees/",
     "https://rockdalecountyanimalservices.org/",
-    "https://www.rockdalecountyanimalservices.org/resources/"
+    "https://www.rockdalecountyanimalservices.org/resources/",
+    "https://www.rockdalecountyanimalservices.org/"
    ],
    "checked": "December 2026"
   },
@@ -4899,6 +4915,39 @@
     "https://www.aarfatlanta.org/contact-us/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Hall County Animal Services Community Cat Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Gainesville",
+   "street": "1688 Barber Road",
+   "zip": "30507",
+   "phone": "678-450-1587",
+   "website": "https://www.hallcounty.org/1023/Community-Cat-Program",
+   "service_area": "Hall County",
+   "run_by": "county government animal services department",
+   "about": "Hall County Animal Services runs the Community Cat Program with Best Friends Animal Society and other local groups. Feral cats are trapped in humane traps, spayed or neutered through free or low-cost surgery, then returned to where they were found. The county lends humane traps to residents at no charge on a first-come basis. The shelter also offers rabies vaccines by appointment only; no price is published on the page.",
+   "services": [
+    "free or low-cost spay/neuter for community cats",
+    "free humane trap loan",
+    "community cat colony registration",
+    "rabies vaccines by appointment"
+   ],
+   "eligibility": "Trap loans require a driver's license or other current photo ID with a current Hall County address.",
+   "prices": [],
+   "booking": "Reserve a trap by appointment, Tuesday-Saturday 9 am-4 pm, by calling 678-450-1587; register a colony with the online Community Cat Program form.",
+   "hours": "Shelter adoptions Tue-Sat 9am-4pm; intake appointments Tue-Fri 9am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://www.hallcounty.org/1023/Community-Cat-Program",
+    "https://www.hallcounty.org/276/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5942,6 +5991,52 @@
      "Georgia Pet Food Pantry",
      "https://www.georgiapetfoodpantry.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Conyers": {
+   "date": "2026-12-18",
+   "examined": 3,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Rockdale County Animal Services",
+     "https://www.rockdalecountyanimalservices.org/",
+     "recorded"
+    ],
+    [
+     "Banfield Pet Hospital Conyers",
+     "https://www.banfield.com/veterinarians/ga/conyers/cyr",
+     "not low-cost"
+    ],
+    [
+     "East Metro Animal Emergency Clinic",
+     "https://www.eastmetroanimalemergency.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Gainesville": {
+   "date": "2026-12-18",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Society of Northeast Georgia Healthy Pet Clinic",
+     "https://humanesocietyofnortheastgeorgia.org/",
+     "updated"
+    ],
+    [
+     "Hall County Animal Services",
+     "https://www.hallcounty.org/276/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Animal Emergency of Gainesville",
+     "https://www.animalergainesville.com/",
+     "not low-cost"
     ]
    ]
   }
