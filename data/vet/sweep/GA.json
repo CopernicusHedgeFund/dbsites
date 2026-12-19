@@ -1193,28 +1193,119 @@
    "state": "GA",
    "name": "Fixing the Boro",
    "kinds": [
-    "spay_neuter"
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Statesboro",
-   "phone": "",
-   "website": "https://www.fixingtheboro.com/",
+   "street": "915 East Inman St",
+   "zip": "30458",
+   "phone": "(912) 259-9889",
+   "website": "https://fixingtheboro.com/",
    "service_area": "Bulloch County and surrounding counties",
    "run_by": "501(c)(3) nonprofit funded by private donations and grants",
-   "about": "A Statesboro nonprofit whose site describes it as a low-cost spay/neuter clinic and animal rescue working to reduce the overpopulation of dogs, cats and other small animals in Bulloch and surrounding counties. It runs a SNIP Clinic and an assistance program and also rescues animals pulled from community owners and the county shelter. It also distributes pet food. Prices were not on the page that was read.",
+   "about": "Statesboro nonprofit that runs the SNIP Clinic for low-cost spay/neuter, plus walk-in wellness hours for vaccines, microchips and parasite prevention. It also keeps a community pet pantry stocked from donations for owners who cannot afford pet food or supplies, and a Spay It Forward fund that sponsors surgeries for stray pets and owners who cannot afford them. Surgery is by appointment with dogs and cats dropped off in the morning and picked up the same day.",
    "services": [
-    "spay and neuter through its SNIP Clinic",
-    "pet food distribution",
-    "rescue and adoption"
+    "spay and neuter for dogs and cats",
+    "feral cat trap-neuter-return package",
+    "rabies, DAPP, Bordetella, FVRCP and FeLV vaccines",
+    "microchips",
+    "heartworm tests and flea/tick/heartworm prevention",
+    "nail trims",
+    "community pet food pantry",
+    "Spay It Forward sponsored surgeries"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "See the SNIP Clinic and schedule links on the website.",
-   "hours": "",
+   "eligibility": "Spay/neuter and wellness open to the public. Dogs and cats over 4 months need a rabies vaccine (proof or given at the clinic). Feral cats must arrive in a live trap and are ear-tipped. Kittens 8+ weeks must weigh at least 2 pounds. The pet pantry is for owners who cannot afford food or supplies.",
+   "prices": [
+    {
+     "item": "female cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (trapped cats)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "one-year rabies vaccine with surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "three-year rabies vaccine with surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "biohazard disposal fee on vaccine and surgery visits",
+     "price": "$3",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Spay It Forward sponsorship to fix a dog",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Spay It Forward sponsorship to fix a cat",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule surgery appointments through the online scheduling link on the site or email the clinic; walk-in wellness visits need no appointment. Feral cat availability is by email.",
+   "hours": "Clinic Sun-Wed 8am-6pm; walk-in wellness Sun-Wed 10am-2pm (some Thursdays and Fridays added); pet pantry pickup Sun-Wed 10am-3pm, Thu-Fri 11am-5pm",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs, cats and other small animals",
+   "species": "dogs and cats",
    "src": [
-    "https://www.fixingtheboro.com"
+    "https://www.fixingtheboro.com",
+    "https://fixingtheboro.com/",
+    "https://fixingtheboro.com/clinic/",
+    "https://fixingtheboro.com/initiatives/",
+    "https://fixingtheboro.com/contact-us/"
    ],
    "checked": "December 2026"
   },
@@ -5241,6 +5332,38 @@
    "src": [
     "https://www.oldpeachtreeanimalclinic.com/services",
     "https://www.oldpeachtreeanimalclinic.com/about"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Statesboro and Bulloch County",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Statesboro",
+   "phone": "(912) 681-9393",
+   "website": "http://www.statesborohumane.org/",
+   "service_area": "Bulloch County",
+   "run_by": "volunteer-based 501(c)(3) nonprofit humane society",
+   "about": "Volunteer-run humane society that keeps adoptable pets in foster homes and runs a spay/neuter assistance program for Bulloch County residents who cannot afford to fix their pets. It also assists with trap-neuter-return for community cats and lends drop traps. Its site lists nearby low-cost spay/neuter clinics. The society says it receives no county, state or national society funding. Mailing address is a PO box; the phone is a message line.",
+   "services": [
+    "spay/neuter financial assistance for county residents",
+    "community cat trap-neuter-return help",
+    "drop trap loans",
+    "foster-based adoption"
+   ],
+   "eligibility": "Spay/neuter help is for Bulloch County residents who cannot afford to sterilize their pets.",
+   "prices": [],
+   "booking": "Call 912-681-9393 and leave a message or email the society.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "http://www.statesborohumane.org/",
+    "http://www.statesborohumane.org/where-to-spay-neuter",
+    "https://www.gagives.org/organization/Humane-Society-Of-Statesboro-And-Bulloch-County"
    ],
    "checked": "December 2026"
   }
