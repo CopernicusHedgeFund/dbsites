@@ -7646,6 +7646,149 @@
     "https://www.mansfieldtexas.gov/160/Adoptable-Animals"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Pasadena Animal Shelter Free Vaccine and Microchip Day",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Pasadena",
+   "street": "5150 Burke Road",
+   "zip": "77504",
+   "phone": "713-848-5340",
+   "website": "https://pasadenatx.gov/498/Vaccinations-Licensing",
+   "service_area": "City of Pasadena animal shelter; the page does not state a residency requirement",
+   "run_by": "City of Pasadena (Public Health Department animal shelter)",
+   "about": "The City of Pasadena's animal shelter and adoption center gives pets free vaccines and free microchips on the first Friday of every month, except when that Friday is a holiday. The shelter is part of the city's public health department and also handles animal control, adoptions and dog licensing. The city page notes that local pet stores and other businesses often hold their own vaccine clinics with no appointment and no office fee.",
+   "services": [
+    "free pet vaccines on the first Friday of each month",
+    "free microchips on the first Friday of each month",
+    "dog licensing",
+    "adoptions",
+    "animal control"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "vaccines and microchips at the first-Friday event",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog license, spayed or neutered dog",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog license, unaltered dog",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Held at the shelter on the first Friday of each month; the city page lists no appointment process. Call 713-848-5340 for details.",
+   "hours": "Shelter office and intakes 9am to 5pm; animal control officers by phone 8am to 5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://pasadenatx.gov/498/Vaccinations-Licensing",
+    "https://pasadenatx.gov/505/About-Our-Department"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "SNAP Spay-Neuter and Animal Wellness Clinic Pasadena",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Pasadena",
+   "street": "913 Shaw Avenue",
+   "zip": "77506",
+   "phone": "713-343-1700",
+   "website": "https://www.snapus.org/pasadena",
+   "service_area": "Houston area; no residency requirement stated",
+   "run_by": "nonprofit (Spay-Neuter Assistance Program, SNAP)",
+   "about": "The Pasadena clinic of the Spay-Neuter Assistance Program does high-volume, affordable spay and neuter surgery for healthy dogs and cats from 3 months old and 3 to 120 pounds, plus a vaccine and prevention clinic. It limits its work to these services to keep prices low and sends sick or injured pets to full-service vets. Surgery is by appointment on two to three weekdays (Monday through Wednesday), with a few same-day walk-in spots mostly for feral cats. A deposit is required to book.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccine and prevention packages",
+    "rabies and distemper vaccines",
+    "microchipping with registration",
+    "heartworm and feline FeLV/FIV testing",
+    "dewormers",
+    "feral and community cat surgeries"
+   ],
+   "eligibility": "Healthy dogs and cats at least 3 months old and between 3 and 120 lbs for surgery. Proof of current rabies vaccination is required (certificate or vet record, not a tag), or a vaccine is added. Pets over six months old need to be spayed or neutered to receive vaccine and prevention services. Some breeds, weights and health conditions are declined; seizures, diabetes and heart disease signs are among them.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$100",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$85",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "dog spay under 30 lbs",
+     "price": "$158",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "dog neuter under 30 lbs",
+     "price": "$135",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$175",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$150",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$28",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "distemper and parvo vaccine for dogs",
+     "price": "$20",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$27",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    },
+    {
+     "item": "vaccine clinic office visit",
+     "price": "$20",
+     "as_shown": "price list effective December 9, 2024; read December 2026"
+    }
+   ],
+   "booking": "Surgery by appointment only, booked online or by calling 713-343-1700; a $25 deposit is required. Vaccine and prevention care by appointment with a few walk-in spots. Feral cats must arrive in humane traps and be ear-tipped.",
+   "hours": "Surgery Monday through Wednesday (2 to 3 days a week); vaccine and prevention clinic on the 2nd and 4th Wednesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "Visa, MasterCard, Discover, American Express, CareCredit and cash",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.snapus.org/pasadena",
+    "https://snapus.org/price-list-pasadena/",
+    "https://snapus.org/vaccine-prevention/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9970,6 +10113,87 @@
      "Humane Tomorrow Flower's Fund",
      "https://humanetomorrow.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Pampa": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Pampa Animal Control",
+     "https://cityofpampa.org/",
+     "page would not load"
+    ],
+    [
+     "Pampa Animal Welfare Society",
+     "https://www.pampaanimalwelfaresociety.com/",
+     "page would not load"
+    ],
+    [
+     "PETS Clinic of Amarillo",
+     "https://www.petsclinic.org/",
+     "already have"
+    ],
+    [
+     "Amarillo Animal Management and Welfare",
+     "https://www.amarillo.gov/animal-management-welfare/",
+     "already have"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://www.dshs.texas.gov/news-alerts/dshs-launches-low-cost-spay-and-neuter-program-dogs-and-cats",
+     "already have"
+    ],
+    [
+     "Panhandle Companions Fund (Amarillo Area Foundation)",
+     "https://amarilloareafoundation.org/companions-fund/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Pasadena": {
+   "date": "2026-12-19",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Pasadena Animal Shelter",
+     "https://pasadenatx.gov/498/Vaccinations-Licensing",
+     "recorded"
+    ],
+    [
+     "SNAP Spay-Neuter and Animal Wellness Clinic Pasadena",
+     "https://www.snapus.org/pasadena",
+     "recorded"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://houstonhumane.org/clinic/about-our-clinic",
+     "already have"
+    ],
+    [
+     "BARC Houston Low-Cost Wellness Center",
+     "https://www.houstontx.gov/barc/wellnesscenter.html",
+     "already have"
+    ],
+    [
+     "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+     "https://www.pct3.com/petservices",
+     "already have"
+    ],
+    [
+     "VCA Animal Emergency Hospital Southeast",
+     "https://vcahospitals.com/animal-emergency-southeast",
+     "not low-cost"
     ]
    ]
   }
