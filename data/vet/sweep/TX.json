@@ -7840,6 +7840,302 @@
     "https://www.leaguecitytx.gov/3926/Contact-Us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Legacy Humane Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "McKinney",
+   "street": "5121 Collin McKinney Parkway, Ste 1200",
+   "zip": "75070",
+   "phone": "(214) 494-0045",
+   "website": "https://lhvc.co/",
+   "service_area": "McKinney and the greater Dallas-Fort Worth area",
+   "run_by": "nonprofit clinic opened by Legacy Humane Society",
+   "about": "Nonprofit veterinary clinic in McKinney that opened in January 2024 as the first phase of Legacy Humane Society's plan for an adoption center and clinic. It aims to keep spay/neuter and preventive care affordable for families in the DFW area. It treats dogs, cats, rabbits, ferrets and other small domestic animals. It is a preventive-care clinic, not a full-service hospital: it has no x-ray equipment and does limited diagnostics. It also runs a low-cost feral cat trap-neuter-return program and two assistance programs for owners who cannot pay.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines and puppy and kitten packages",
+    "heartworm tests and prevention",
+    "microchips",
+    "dental cleanings and extractions (Mon-Wed)",
+    "soft tissue surgeries such as hernia repair and mass removal",
+    "walk-in exams and wellness visits",
+    "feral cat trap-neuter-return"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay, 2-25 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-25 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 26-50 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 26-50 lbs",
+     "price": "$135",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 51-75 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 51-75 lbs",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 76-100 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 76-100 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "complete physical exam by veterinarian",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental cleaning, 0-25 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat dental cleaning",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat trap-neuter-return (spay or neuter, ear tip, rabies)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the clinic website, or call or text (214) 494-0045; staff reply during business hours. Surgery needs an appointment. Exams, vaccines and wellness visits are walk-in only, Monday-Friday 9am-12pm, first come first served. Dental appointments need a $200 deposit. Feral cats are dropped off in a trap or carrier on Thursdays and Fridays between 8 and 8:30am, with pick-up the same day 2-5pm.",
+   "hours": "Mon-Fri 8am-5pm; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Pay by credit card or cash for assistance-program visits; the clinic's financial help programs are listed separately.",
+   "species": "dogs, cats, rabbits, ferrets and other small domestic animals",
+   "src": [
+    "https://lhvc.co/",
+    "https://lhvc.co/services/",
+    "https://lhvc.co/about/",
+    "https://lhvc.co/feral-cat-program/",
+    "https://lhvc.co/request-an-appointment/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Legacy Humane Veterinary Clinic Veterinary Assistance Program and Angel Care Fund",
+   "kinds": [
+    "bill_help",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "McKinney",
+   "street": "5121 Collin McKinney Parkway, Ste 1200",
+   "zip": "75070",
+   "phone": "(214) 494-0045",
+   "website": "https://lhvc.co/veterinary-assistance-program/",
+   "service_area": "Open to pet owners who qualify; all approved care must be done at the McKinney clinic",
+   "run_by": "nonprofit clinic opened by Legacy Humane Society",
+   "about": "Two donor-funded programs of the Legacy Humane Veterinary Clinic in McKinney. The Veterinary Assistance Program lowers the price of routine care, spay/neuter and vaccines for qualifying owners who cannot afford even the clinic's regular discounted rates. The Angel Care Fund pays toward treatable conditions that are life-saving or greatly improve a pet's quality of life. Applicants do not have to be existing clients, but all work must be done at this clinic. Meeting the requirements does not guarantee money; the clinic may approve, partly fund or deny.",
+   "services": [
+    "reduced-price spay and neuter",
+    "reduced-price vaccines, heartworm prevention and microchips",
+    "financial help for amputations, obstructions, eye surgery, heartworm treatment, pyometra, emergency c-section and mass removal"
+   ],
+   "eligibility": "Veterinary Assistance Program: proof of denial from Cherry or another veterinary financing provider; a government photo ID; and at least one of proof of Disability, Social Security, Workers Comp, Medicaid or Medicare, other government assistance, a caretaker letter, or three months of bank statements or pay stubs (or an employer letter) showing income within the poverty guideline levels, for example $15,650 for 1 person, $21,150 for 2, $26,650 for 3 and $32,150 for 4 (add $5,500 per person over 8). Angel Care Fund: routine care and spay/neuter are excluded; no age or breed limits.",
+   "prices": [
+    {
+     "item": "program dog spay, under 20 lbs",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program dog neuter, under 20 lbs",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program dog spay, 51-80 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program dog neuter, 51-80 lbs",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program feral cat TNR",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program DAPPV/L4 vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "program microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Complete the online Veterinary Assistance application (or the Angel Care Fund application) on the clinic site and wait for approval. Staff then ask for documents and schedule the visit; a $20 non-refundable deposit (credited to the bill) holds a Veterinary Assistance appointment.",
+   "hours": "Mon-Fri 8am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "Credit card or cash; balance due at drop-off.",
+   "species": "dogs and cats (other small domestic animals by clinic approval)",
+   "src": [
+    "https://lhvc.co/veterinary-assistance-program/",
+    "https://lhvc.co/the-angel-care-fund/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "McKinney Emergency Veterinary Clinic",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "McKinney",
+   "street": "9245 Virginia Pkwy, Ste 400",
+   "zip": "75071",
+   "phone": "469-820-0233",
+   "website": "https://www.mevc.net/",
+   "service_area": "McKinney and Prosper",
+   "run_by": "locally owned emergency hospital",
+   "about": "Locally owned emergency and critical care hospital in McKinney, open 24 hours a day, 365 days a year. It handles emergencies only and does not give routine vaccines or preventive care. Services listed on its site include digital x-rays, ultrasound, endoscopy, oxygen cages, hospitalization, transfusions, emergency surgery, pain control and end-of-life care. Owners are asked to complete an online referral form for referred patients.",
+   "services": [
+    "emergency and critical care",
+    "emergency surgery",
+    "digital x-rays and ultrasound",
+    "hospitalization",
+    "end of life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 469-820-0233 or walk in; emergency hospital.",
+   "hours": "Open 24 hours, Sunday-Saturday",
+   "open_24h_confirmed": true,
+   "payment": "Offers payment plans through Cherry and accepts CareCredit.",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.mevc.net/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "VEG Veterinary Emergency Group Allen",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Allen",
+   "street": "1975 Central Expressway North",
+   "zip": "75013",
+   "phone": "(214) 764-1423",
+   "website": "https://veterinaryemergencygroup.com/lp/allen-tx",
+   "service_area": "Allen, McKinney and nearby Collin County",
+   "run_by": "private emergency hospital group",
+   "about": "Emergency room and urgent care clinic for pets on Central Expressway North in Allen, advertised on its own site as open 24/7. It says it treats any kind of pet, including exotics, and handles problems ranging from accident wounds and vomiting to complex surgeries. The clinic is part of the Veterinary Emergency Group network. It is a full-price emergency hospital, listed here as a round-the-clock option for owners in Allen, McKinney and nearby Collin County towns.",
+   "services": [
+    "24/7 emergency room",
+    "urgent care",
+    "emergency surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (214) 764-1423.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://veterinaryemergencygroup.com/lp/allen-tx",
+    "https://www.veg.com/locations/texas/allen"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10292,6 +10588,64 @@
     [
      "Galveston County Animal Resource Center",
      "https://www.gchd.org/animal-services/galveston-county-animal-resource-center",
+     "page would not load"
+    ]
+   ]
+  },
+  "McKinney": {
+   "date": "2026-12-19",
+   "examined": 10,
+   "searches": 13,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Legacy Humane Veterinary Clinic",
+     "https://lhvc.co/",
+     "recorded"
+    ],
+    [
+     "Legacy Humane Veterinary Clinic Veterinary Assistance Program and Angel Care Fun",
+     "https://lhvc.co/veterinary-assistance-program/",
+     "recorded"
+    ],
+    [
+     "McKinney Emergency Veterinary Clinic",
+     "https://www.mevc.net/",
+     "recorded"
+    ],
+    [
+     "VEG Veterinary Emergency Group Allen",
+     "https://veterinaryemergencygroup.com/lp/allen-tx",
+     "recorded"
+    ],
+    [
+     "Collin County Animal Services Low Cost Vaccination Clinics",
+     "https://www.collincountytx.gov/services/animal-services/clinics",
+     "already have"
+    ],
+    [
+     "UrgentVet McKinney",
+     "https://urgentvet.com/?p=4786",
+     "not low-cost"
+    ],
+    [
+     "Livewell Animal Hospital of McKinney",
+     "https://www.livewellanimal.com/our-locations/dallas-tx/mckinney/contact/",
+     "not low-cost"
+    ],
+    [
+     "CityVet McKinney",
+     "https://www.cityvet.com/mckinney/",
+     "not low-cost"
+    ],
+    [
+     "easyvet McKinney",
+     "https://mckinney.easyvet.com/?p=5530",
+     "no prices or services published"
+    ],
+    [
+     "City of McKinney Animal Services",
+     "https://www.mckinneytexas.org/216/Animal-Services",
      "page would not load"
     ]
    ]
