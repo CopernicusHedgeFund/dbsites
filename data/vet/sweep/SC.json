@@ -2047,6 +2047,128 @@
     "https://greenvillehumane.com/fix-your-feral"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Saint Frances Animal Center Cotton Memorial Veterinary Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Georgetown",
+   "street": "125 North Ridge Street",
+   "zip": "29440",
+   "phone": "(843) 546-0780",
+   "website": "https://www.sfanimals.org/",
+   "service_area": "Georgetown County and nearby communities; public services as clinic capacity allows",
+   "run_by": "nonprofit animal shelter",
+   "about": "Saint Frances Animal Center runs the Cotton Memorial Veterinary Clinic, opened in 2014 mainly to care for the shelter's own animals. When capacity allows, it also offers affordable spay and neuter surgery and basic wellness care to community pets. Public services centre on surgery, vaccines, heartworm testing and treatment, and flea, tick and heartworm preventives. The shelter also does low-cost trap-neuter-return for feral cats when funding and scheduling allow, and has held free cat microchip events.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "heartworm testing and treatment",
+    "microchipping with registration",
+    "flea, tick and heartworm preventives",
+    "feral cat trap-neuter-return",
+    "wellness exams"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay",
+     "price": "$131",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter",
+     "price": "$111",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brachycephalic surgery add-on",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm antigen test",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$21",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat flea and tick preventive, 3 month supply",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm and intestinal parasite preventive, 3 month supply",
+     "price": "$20-$40 by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog flea, tick and mosquito preventive, 3 month supply",
+     "price": "$45-51",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 843-546-0780 or email the clinic to schedule an appointment. Flea and tick preventive can be bought without an appointment; heartworm preventive requires a heartworm test and brief exam. Call for feral cat TNR scheduling.",
+   "hours": "Clinic page: Monday-Friday 9 a.m.-5 p.m. Shelter hours differ and are posted on the site.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.sfanimals.org/vet-services-2/",
+    "https://www.sfanimals.org/vet-services/wellness-clinic/",
+    "https://www.sfanimals.org/vet-services/preventative-products/",
+    "https://www.sfanimals.org/vet-services/tnr-trap-neuter-release/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2507,6 +2629,67 @@
     [
      "South Carolina Veterinary Specialists and Emergency Care",
      "https://www.thrivepetcare.com/locations/south-carolina/columbia/south-carolina-veterinary-specialists-and-emergency/scvs",
+     "page would not load"
+    ]
+   ]
+  },
+  "Sumter": {
+   "date": "2026-12-19",
+   "examined": 3,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sumter County Animal Control",
+     "https://www.sumtercountysc.gov/departments/a_-_d/animal_control/index.php",
+     "no prices or services published"
+    ],
+    [
+     "Sumter SPCA and Humane Education Center",
+     "",
+     "page would not load"
+    ],
+    [
+     "Saving Sumter's Strays",
+     "",
+     "page would not load"
+    ]
+   ]
+  },
+  "Surfside Beach": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Animal Emergency Hospital of the Strand",
+     "https://www.animalemergencymyrtlebeach.com/",
+     "not low-cost"
+    ],
+    [
+     "Horry County Animal Care Center",
+     "https://www.horrycountysc.gov/departments/animal-care-center/",
+     "already have"
+    ],
+    [
+     "Humane Society of North Myrtle Beach",
+     "https://humanesocietynmb.org/",
+     "already have"
+    ],
+    [
+     "Grand Strand Humane Society",
+     "https://www.grandstrandhumanesociety.com/",
+     "already have"
+    ],
+    [
+     "Saint Frances Animal Center",
+     "https://www.sfanimals.org/",
+     "recorded"
+    ],
+    [
+     "Keep Our Pets Food Bank",
+     "",
      "page would not load"
     ]
    ]
