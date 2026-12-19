@@ -887,12 +887,12 @@
    "state": "CO",
    "name": "Routt County Humane Society Community Wellness Clinic",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "dental",
     "euthanasia",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Steamboat Springs",
    "street": "2645 Jacob Circle",
@@ -905,67 +905,102 @@
    "services": [
     "wellness exams",
     "vaccinations",
-    "grant-funded spay and neuter",
+    "spay and neuter",
     "microchips",
     "dentistry",
     "digital X-rays and bloodwork",
     "minor illness and injury care",
     "euthanasia and cremation"
    ],
-   "eligibility": "Grant-funded spay/neuter requires verification of annual income under $60,000 before the appointment. Limited financial assistance requires a completed application and proof of income approved before the appointment; funding is limited and not guaranteed. Monthly vaccination clinic has no stated qualification.",
+   "eligibility": "Full fee list is open to all pet owners. Limited financial assistance needs an application and proof of income approved before the appointment; funding is limited. Pets must be current on core vaccines (dogs rabies and DA2PP, cats rabies and FVRCP) at surgery or vaccines are given at the owner's cost.",
    "prices": [
     {
-     "item": "cat neuter (grant-funded co-pay)",
+     "item": "office appointment fee",
      "price": "$50",
      "as_shown": "December 2026"
     },
     {
-     "item": "cat spay (grant-funded co-pay)",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay/neuter 1-25 lbs (grant-funded co-pay)",
-     "price": "$75",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay/neuter 26-50 lbs (grant-funded co-pay)",
-     "price": "$100",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay/neuter 50-75 lbs (grant-funded co-pay)",
-     "price": "$125",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay/neuter 75+ lbs (grant-funded co-pay)",
-     "price": "$150",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "cat neuter (regular fee)",
-     "price": "$115",
+     "price": "$115.00",
      "as_shown": "December 2026"
     },
     {
      "item": "cat spay (regular fee)",
-     "price": "$160",
+     "price": "$160.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "monthly clinic vaccines",
-     "price": "$20-$30 per vaccination",
+     "item": "dog neuter 20 lbs or less (regular fee)",
+     "price": "$250.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
+     "item": "dog spay 20 lbs or less (regular fee)",
+     "price": "$275.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 100+ lbs (regular fee)",
+     "price": "$425.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 100+ lbs (regular fee)",
+     "price": "$500.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "1-year rabies vaccine (cat or dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "3-year rabies vaccine with proof of prior vaccination",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "office appointment fee",
+     "item": "DA2PP vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine (dog)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with 24 Hour Pet Watch registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urinalysis",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "X-rays",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental consultation and estimate",
      "price": "$50",
      "as_shown": "December 2026"
     },
@@ -975,17 +1010,18 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call 970-457-8002 for appointments and spay/neuter scheduling. Doctor visits are by appointment on Monday and Wednesday afternoons and Friday mornings; surgeries and dentistry are on Thursdays. Vaccination clinic is first-come, first-served on the second Saturday of each month, 12pm-2pm, at 760 Critter Court (no appointment).",
-   "hours": "Wellness clinic Mon-Fri 8am-5pm (closed 12-1pm)",
+   "booking": "Call 970-457-8002 to book an appointment.",
+   "hours": "Wellness clinic Monday-Friday 8am-5pm (closed for lunch 12-1pm)",
    "open_24h_confirmed": false,
-   "payment": "Payment in full at time of service; cash, major credit cards and CareCredit accepted. Limited financial assistance for qualifying low-income clients.",
-   "species": "dogs and cats (shelter also treats rabbits and ferrets)",
+   "payment": "Payment in full at the time of service; cash, major credit cards and CareCredit accepted.",
+   "species": "dogs and cats (occasionally rabbits and ferrets)",
    "src": [
     "https://routthumane.org/",
     "https://routthumane.org/wellness-clinic/",
     "https://routthumane.org/spay-neuter-clinics/",
     "https://routthumane.org/vaccination-clinics/",
-    "https://routthumane.org/veterinary-services/"
+    "https://routthumane.org/veterinary-services/",
+    "https://routthumane.org/wellness-clinic"
    ],
    "checked": "December 2026"
   },
@@ -4374,6 +4410,127 @@
     "https://www.aucvet.com/financial-assistance",
     "https://www.aucvet.com/services/additional",
     "https://www.aucvet.com/about-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Routt County Humane Society Monthly $20 Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Steamboat Springs",
+   "street": "760 Critter Court",
+   "zip": "80487",
+   "phone": "970-457-8002",
+   "website": "https://routthumane.org/vaccination-clinics/",
+   "service_area": "Routt County",
+   "run_by": "nonprofit humane society, with the Colorado Pet Overpopulation Fund",
+   "about": "A walk-in vaccination clinic held at the humane society shelter on the second Saturday of each month. It is run in collaboration with the Colorado Pet Overpopulation Fund, needs no appointment and is first come, first served. Microchips are also offered. The shelter site is at 760 Critter Court in Steamboat Springs. The clinic runs from noon to 2pm, so owners can bring dogs and cats for routine shots without booking ahead. Vaccines cost between $20 and $30 each, and a microchip costs $25. The clinic page lists no income requirement.",
+   "services": [
+    "core pet vaccinations",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "vaccination",
+     "price": "$20-$30 per vaccination",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in, no appointment needed, first come first served.",
+   "hours": "2nd Saturday each month, 12pm-2pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://routthumane.org/vaccination-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Routt County Humane Society Pet Cremation and Euthanasia",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Steamboat Springs",
+   "street": "2645 Jacob Circle",
+   "zip": "80487",
+   "phone": "970-457-8002",
+   "website": "https://routthumane.org/pet-cremation-services/",
+   "service_area": "Routt County",
+   "run_by": "nonprofit humane society",
+   "about": "The wellness clinic offers euthanasia by appointment only, and the humane society provides communal or individual cremation afterwards or when a pet dies at home. Cremation prices depend on weight and type. No appointment is needed to bring a pet that has died at home to the shelter. Pricing for euthanasia is quoted by phone, and the clinic's price list also shows a $125 euthanasia fee. Cremation above 100 pounds adds $1.25 per pound. Choices are communal cremation, communal cremation with ashes returned, or individual cremation.",
+   "services": [
+    "euthanasia by appointment",
+    "communal cremation",
+    "communal cremation with ashes returned",
+    "individual cremation"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "euthanasia",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation under 10 lbs",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation with ashes under 10 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation under 10 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation 11-25 lbs",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation 11-25 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation 26-50 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation 26-50 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual cremation 100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 970-457-8002 for euthanasia appointments.",
+   "hours": "Wellness clinic Monday-Friday 8am-5pm (closed 12-1pm)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://routthumane.org/pet-cremation-services/",
+    "https://routthumane.org/veterinary-services/"
    ],
    "checked": "December 2026"
   }
