@@ -459,5 +459,53 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Watertown": {
+   "date": "2026-12-19",
+   "examined": 2,
+   "searches": 17,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Watertown Animal Control Board",
+     "https://watertownsd.us/Directory.aspx?did=85",
+     "no prices or services published"
+    ],
+    [
+     "Salvation Army Watertown food programs",
+     "https://www.salvationarmyusa.org/sd/watertown/4th-st-se-corps/food-programs/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Brookings": {
+   "date": "2026-12-19",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Brookings Regional Humane Society",
+     "https://brookingshumane.org",
+     "already have"
+    ],
+    [
+     "Brookings County Animal Control",
+     "https://brookingscountysd.gov/113/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "Feeding Brookings",
+     "https://www.feedingbrookings.org",
+     "not low-cost"
+    ],
+    [
+     "Pet Rescue League",
+     "https://browncoprl.wixsite.com/bcprl",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
