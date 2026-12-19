@@ -4926,6 +4926,133 @@
     "https://emancipet.org/clinics/adams-avenue/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Bucks County SPCA Cat Spay/Neuter Clinic and End-of-Life Services (Quakertown Shelter)",
+   "kinds": [
+    "spay_neuter",
+    "euthanasia",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Quakertown",
+   "street": "60 Reservoir Road",
+   "zip": "18951",
+   "phone": "267-347-4674",
+   "website": "https://buckscountyspca.org/",
+   "service_area": "Bucks County residents for cat spay/neuter; end-of-life services prioritize Bucks County residents, non-residents as schedules permit",
+   "run_by": "nonprofit SPCA",
+   "about": "The Bucks County SPCA runs shelters in Quakertown and Lahaska. Its cat spay/neuter clinic offers a subsidized flat rate for Bucks County residents, with surgery by appointment at the Quakertown shelter and drop-off in the morning and pick-up the same afternoon. The SPCA also offers euthanasia and cremation by appointment at set prices by weight, and supports trap-neuter-return, lending a humane trap once a clinic appointment exists.",
+   "services": [
+    "cat spay/neuter surgery",
+    "rabies and distemper vaccine with cat surgery",
+    "microchip with cat surgery",
+    "FeLV/FIV testing at time of surgery",
+    "flea and ear mite prevention at time of surgery",
+    "trap-neuter-return surgery with ear tip",
+    "live trap loan with clinic appointment",
+    "euthanasia",
+    "general and private cremation"
+   ],
+   "eligibility": "Cat spay/neuter is for Bucks County residents only; the clinic does not have capacity for non-Bucks County residents. Financial assistance may be available in some cases (call the clinic).",
+   "prices": [
+    {
+     "item": "cat spay/neuter (includes surgery, tattoo, rabies vaccine, distemper vaccine, pain medication, microchip)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV testing at time of surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "flea/ear mite prevention at time of surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, cats of any size",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, dogs 5-30 lbs",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, dogs 31-70 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, dogs 71-100 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia only, avian/exotic",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "general cremation, cats of any size",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation, cats of any size",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cat spay/neuter is by appointment only: call the clinic at 267-824-7041. End-of-life services are by appointment: call either shelter (Quakertown 267-347-4674, Lahaska 215-794-7425). Owners cannot stay with the pet during euthanasia.",
+   "hours": "Shelter hours Mon-Fri noon-6:00 p.m.; Sat and Sun noon-3:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats (spay/neuter); dogs, cats, birds and exotics (end-of-life)",
+   "src": [
+    "https://buckscountyspca.org/get-help/spay-neuter-a-cat/",
+    "https://buckscountyspca.org/get-help/end-of-life-services/",
+    "https://buckscountyspca.org/locations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Quakertown Veterinary Clinic",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Quakertown",
+   "street": "2250 N. Old Bethlehem Pike",
+   "zip": "18951",
+   "phone": "(215) 536-6245",
+   "website": "https://www.quakertownvetclinic.com/",
+   "service_area": "Quakertown and the surrounding Bucks County area",
+   "run_by": "private AAHA-accredited animal hospital",
+   "about": "Quakertown Veterinary Clinic is a full-service, AAHA-accredited animal hospital on North Old Bethlehem Pike in Quakertown. Its own website says it is open 24 hours every day of the year, providing both emergency care and routine treatment. It sees dogs, cats, horses, farm animals and exotic pets, with separate phone lines for small animals and for equine or large animals. Services listed include vaccinations, dentistry, imaging, surgery and senior pet care. The hospital says it partners with Scratchpay for payment plans, and offers online appointment booking.",
+   "services": [
+    "24-hour emergency and urgent care",
+    "routine and preventive care",
+    "vaccinations",
+    "dentistry",
+    "imaging",
+    "surgery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (215) 536-6245 for small animals or (215) 536-2726 for equine and large animals; online appointment booking is available.",
+   "hours": "Open 24 hours everyday",
+   "open_24h_confirmed": true,
+   "payment": "Scratchpay financing is offered (site says plans as low as 0% APR with instant approval).",
+   "species": "dogs, cats, horses, farm animals and exotic pets",
+   "src": [
+    "https://www.quakertownvetclinic.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
