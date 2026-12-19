@@ -37,37 +37,36 @@
    "state": "SC",
    "name": "Pawmetto Lifeline",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "mobile_clinic",
-    "pet_food",
     "dental",
     "euthanasia",
+    "free_vet",
+    "low_cost_vet",
     "microchip",
-    "free_vet"
+    "mobile_clinic",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Columbia",
    "street": "1275 Bower Parkway",
    "zip": "29212",
    "phone": "(803) 465-9150",
    "website": "https://pawmettolifeline.org/",
-   "service_area": "Midlands of South Carolina (Columbia, Richland and Lexington counties); Care-A-Van mobile vaccine clinic travels across South Carolina",
+   "service_area": "Midlands of South Carolina (Columbia, Richland and Lexington counties)",
    "run_by": "nonprofit animal shelter",
    "about": "Pawmetto Lifeline is a nonprofit shelter in the Harbison area of Columbia that also runs several low-cost animal health programs. It has a high-volume spay and neuter clinic for public pets and community cats (by appointment, Monday to Thursday), a wellness clinic with a licensed veterinarian, and the Care-A-Van, a mobile vaccine clinic that sets up in Columbia on Fridays and around the state on weekends. A food pantry called Pet Soup gives emergency pet food to approved families, and a veterans program covers boarding and basic care for pets while a veteran is in treatment.",
    "services": [
-    "spay and neuter surgery for public pets and community cats",
+    "spay and neuter for dogs and cats",
+    "community cat TNR surgeries",
     "wellness exams",
     "vaccinations",
-    "Care-A-Van mobile vaccine clinic",
     "heartworm testing and treatment",
     "microchipping",
-    "dental cleanings and extractions",
+    "dental care",
     "hospice and euthanasia services",
-    "emergency pet food pantry (Pet Soup)",
-    "Boots in Service program for veterans' pets"
+    "Pet Soup food pantry"
    ],
-   "eligibility": "Pet Soup food pantry: applicants must be pre-approved, currently receive public assistance (Medicaid, disability, food stamps, TANF or unemployment) and have proof their pets are spayed or neutered; discounted spay/neuter for Pet Soup clients living in Lexington and Richland counties. Boots in Service: veterans referred through Veterans Affairs who have no other option for their pets. Care-A-Van cannot treat tipped-ear or feral cats.",
+   "eligibility": "Spay/neuter: proof of valid rabies certificate required, otherwise a rabies vaccine is given at surgery; no surgeries on sight hounds, Persian or Himalayan cats; dogs over 7 years (giant breeds over 5) need pre-surgical bloodwork. Pet Soup pantry: pre-approved applicants who receive public assistance (Medicaid, disability, food stamps, TANF or unemployment) with proof pets are spayed or neutered; Richland and Lexington county residents.",
    "prices": [
     {
      "item": "wellness clinic office visit",
@@ -75,12 +74,12 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 1 year",
+     "item": "rabies vaccine 1 year",
      "price": "$32",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 3 year (wellness clinic)",
+     "item": "rabies vaccine 3 year",
      "price": "$42",
      "as_shown": "December 2026"
     },
@@ -95,30 +94,50 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "Bordetella vaccine",
-     "price": "$37",
+     "item": "heartworm 4DX test",
+     "price": "$60",
      "as_shown": "December 2026"
     },
     {
-     "item": "Care-A-Van heartworm test",
-     "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "microchip (Care-A-Van)",
+     "item": "microchip insertion",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "nail trim at wellness clinic",
-     "price": "$20 and up",
+     "item": "dog spay up to 50 pounds",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 50 pounds",
+     "price": "$230",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat spay or neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental (starting at)",
+     "price": "$800",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter: appointment only, with a rabies certificate required at drop-off at 8:00 am; phone (803) 465-9100 or clinic@pawmettolifeline.org. Wellness clinic: appointment only, (803) 465-9196. Care-A-Van: check the posted schedule; on-site clinic Wednesdays and Fridays. Pet Soup: contact the volunteer office for pre-approval.",
-   "hours": "Spay/neuter clinic Mon-Thu 9:00 AM-5:00 PM; wellness clinic appointments Mon, Wed, Thu and Sat 8:00 AM-5:00 PM; Care-A-Van Wed, Fri, Sat and Sun (locations vary)",
+   "booking": "Spay/neuter: book online or call (803) 465-9100; drop-off 8am Monday-Thursday; feral cat walk-ins limited to 5 per day (paused on some dates, see site). Wellness clinic: appointment only, call (803) 465-9196 or use the chckvet app. Pet Soup: contact the shelter for pre-approval and application.",
+   "hours": "Spay/neuter clinic Monday-Thursday 8am-5pm; wellness clinic Monday, Wednesday, Thursday and Saturday 8am-5pm by appointment",
    "open_24h_confirmed": false,
-   "payment": "Cherry payment plans accepted at the wellness clinic.",
+   "payment": "Payment plans through Cherry",
    "species": "dogs and cats",
    "src": [
     "https://pawmettolifeline.org/medical-services/spay-neuter-clinic/",
@@ -126,7 +145,8 @@
     "https://pawmettolifeline.org/medical-services/care-a-van-mobile-vaccine-clinic/",
     "https://pawmettolifeline.org/resources/pet-food-pantry/",
     "https://pawmettolifeline.org/boots-in-service/",
-    "https://pawmettolifeline.org/about/directions-and-hours/"
+    "https://pawmettolifeline.org/about/directions-and-hours/",
+    "https://pawmettolifeline.org/resources/community-cat-tnr-program/"
    ],
    "checked": "December 2026"
   },
@@ -2169,6 +2189,112 @@
     "https://www.sfanimals.org/vet-services/tnr-trap-neuter-release/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Dorchester Paws",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Summerville",
+   "street": "136 Four Paws Lane",
+   "zip": "29483",
+   "phone": "843-871-3820",
+   "website": "https://dorchesterpaws.org/",
+   "service_area": "Dorchester County, SC (cat clinics and pet food pantry limited to Dorchester County residents)",
+   "run_by": "nonprofit animal shelter (501c3)",
+   "about": "Dorchester Paws, the open-admission shelter for Dorchester County (formerly the Frances R. Willis SPCA), runs community support programs alongside adoption. Its Community Cat Clinics spay or neuter, vaccinate (rabies and FVRCP), microchip and ear-tip outdoor cats brought in traps for a flat fee. A donation-based pet food pantry gives dog and cat food to county residents who apply online. The shelter has no public veterinary clinic and points owners to other local clinics. A free core-vaccine and microchip event for county residents was held in September 2026.",
+   "services": [
+    "community cat trap-neuter-return clinics with rabies and FVRCP vaccines, microchip and ear tip",
+    "pet food pantry for dog and cat food",
+    "trap rental",
+    "pet owner rehoming help"
+   ],
+   "eligibility": "Community cat clinic: cats must be from Dorchester County, must arrive in a trap, no personal pets; first come first served, 2 cats per car until 30 cats. Pet food pantry: applicant at least 18 with valid ID, one person per household, no pending animal neglect or cruelty charges, no additional animals taken on while receiving help; food once per month for up to 6 months, then a 6 month wait before reapplying; open to anyone in need within Dorchester County.",
+   "prices": [
+    {
+     "item": "community cat spay or neuter with vaccines, ear tip and microchip (per cat)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Cat clinics: no appointment; check-in begins at 8am on clinic days posted on the website calendar; pick up the same day 4pm to 5pm and release the cat the next day at the capture site. Pet food pantry: fill out the online application and wait for an email with pickup instructions.",
+   "hours": "Pet support: Sunday-Thursday 12-4 p.m., Friday-Saturday 10 a.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://dorchesterpaws.org/",
+    "https://dorchesterpaws.org/contact/",
+    "https://dorchesterpaws.org/community-support/",
+    "https://dorchesterpaws.org/community-cat-clinic/",
+    "https://dorchesterpaws.org/pet-community-day/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Richland County Animal Care Spay/Neuter and TNR Vouchers",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Columbia",
+   "street": "",
+   "zip": "",
+   "phone": "803-929-6000",
+   "website": "https://www.richlandcountysc.gov/Utilities-Services/Animals/Pet-Laws-and-Help/SpayNeuter-Voucher",
+   "service_area": "Richland County residents",
+   "run_by": "county animal care department with Animal Mission",
+   "about": "Richland County Animal Care partners with the nonprofit Animal Mission to offer discount vouchers for spay and neuter surgery for pets and for trap-neuter-return of stray and feral cats. Vouchers reduce the surgery bill and residents pay the rest. TNR vouchers can be redeemed at Pawmetto Lifeline or the Humane Society in Columbia, and the Animal Mission site lists other participating veterinary practices.",
+   "services": [
+    "spay and neuter vouchers for pets",
+    "trap-neuter-return vouchers for stray and feral cats"
+   ],
+   "eligibility": "Richland County residents; residents pay any cost beyond the voucher discount.",
+   "prices": [
+    {
+     "item": "cat spay voucher discount",
+     "price": "$55 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter voucher discount",
+     "price": "$30 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay voucher discount",
+     "price": "$75 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter voucher discount",
+     "price": "$50 off",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR voucher discount",
+     "price": "$32 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 803-929-6000 to request a voucher, or pick one up in person at Columbia Animal Services, 127 Humane Lane, with proof of residency, then book surgery at a participating clinic.",
+   "hours": "Animal Care office Monday-Friday 8:30 a.m.-5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.richlandcountysc.gov/Utilities-Services/Animals/Pet-Laws-and-Help/SpayNeuter-Voucher",
+    "https://www.richlandcountysc.gov/Utilities-Services/Animals/Pet-Laws-and-Help/Stray-Cats",
+    "https://animalmission.org/spay-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2691,6 +2817,77 @@
      "Keep Our Pets Food Bank",
      "",
      "page would not load"
+    ]
+   ]
+  },
+  "Woodfield": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/",
+     "updated"
+    ],
+    [
+     "Animal Mission Spay/Neuter Voucher Program",
+     "https://animalmission.org/",
+     "already have"
+    ],
+    [
+     "Richland County Animal Care Spay/Neuter and TNR Vouchers",
+     "https://www.richlandcountysc.gov/",
+     "recorded"
+    ],
+    [
+     "Columbia Animal Services",
+     "https://animalservices.columbiasc.gov/",
+     "already have"
+    ],
+    [
+     "South Carolina Veterinary Specialists and Emergency Care",
+     "https://www.thrivepetcare.com/locations/south-carolina/columbia/south-carolina-veterinary-specialists-and-emergency",
+     "page would not load"
+    ],
+    [
+     "Four Paws Animal Clinic",
+     "https://www.thrivepetcare.com/locations/south-carolina/columbia/four-paws-animal-clinic",
+     "page would not load"
+    ]
+   ]
+  },
+  "Summerville": {
+   "date": "2026-12-19",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Dorchester Paws",
+     "https://dorchesterpaws.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Summerville",
+     "https://bluepearlvet.com/hospital/summerville-sc/",
+     "already have"
+    ],
+    [
+     "Dorchester County Animal Control",
+     "https://www.dorchestercountysc.gov/government/neighborhood-services/animal-control",
+     "page would not load"
+    ],
+    [
+     "Charleston Animal Society",
+     "https://charlestonanimalsociety.org/",
+     "already have"
+    ],
+    [
+     "VCA Westbury Animal Hospital",
+     "https://vcahospitals.com/westbury-summerville/hospital",
+     "not low-cost"
     ]
    ]
   }
