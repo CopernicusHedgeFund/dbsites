@@ -7789,6 +7789,57 @@
     "https://snapus.org/vaccine-prevention/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "League City Animal Care Community Pet Pantry and Microchips",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "League City",
+   "street": "755 W. Walker St.",
+   "zip": "77573",
+   "phone": "281-554-1377",
+   "website": "https://www.leaguecitytx.gov/4420",
+   "service_area": "Open to anyone, whether or not they live in League City (Bay Area Houston: Webster, Clear Lake, Friendswood, Kemah and nearby)",
+   "run_by": "City of League City animal shelter (League City Animal Care)",
+   "about": "The city animal shelter runs a Community Pet Pantry that hands out free pet food and, when stock allows, collars, leashes, flea prevention and kennels or carriers. People do not have to live in League City or show income. The program is funded by donations rather than tax money. Pets must already have a home; no supplies are given for community cats, feral colonies or stray dogs. The same Pet Resource Center chips pets daily for a small fee.",
+   "services": [
+    "free pet food",
+    "free pet supplies when available (collars, leashes, flea prevention, kennels or carriers)",
+    "daily microchipping",
+    "pet ID tags and registration help"
+   ],
+   "eligibility": "Pet must already have a home. No income proof and no League City residency required. No supplies for community cats, feral cat colonies or stray dogs. Supplies are limited.",
+   "prices": [
+    {
+     "item": "microchip, League City residents",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, non-residents",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet pantry food and supplies",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Fill out the Pet Pantry Request Form on the city site, then visit the Pet Resource Center in person to pick up food or supplies. Microchips are done during Pet Resource Center hours.",
+   "hours": "Pet Resource Center open daily 11:00 AM - 5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.leaguecitytx.gov/4048/Community-Pet-Pantry",
+    "https://www.leaguecitytx.gov/3912/Resources-Support-for-Pet-Owners",
+    "https://www.leaguecitytx.gov/3926/Contact-Us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10194,6 +10245,54 @@
      "VCA Animal Emergency Hospital Southeast",
      "https://vcahospitals.com/animal-emergency-southeast",
      "not low-cost"
+    ]
+   ]
+  },
+  "Webster": {
+   "date": "2026-12-19",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "League City Animal Care Community Pet Pantry and Microchips",
+     "https://www.leaguecitytx.gov/4420",
+     "recorded"
+    ],
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://www.houstonhumane.org/clinic",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Harris County Precinct 3 Low-Cost Spay and Neuter Events",
+     "https://www.pct3.com/petservices",
+     "already have"
+    ],
+    [
+     "UrgentVet Clear Lake",
+     "https://urgentvet.com/?p=5756",
+     "not low-cost"
+    ],
+    [
+     "VCA Animal Emergency Hospital Southeast Calder Road",
+     "https://vcahospitals.com/animal-emergency-southeast-calder-road",
+     "not low-cost"
+    ],
+    [
+     "Houston SPCA Veterinary Clinic",
+     "https://houstonspca.org/clinic/",
+     "page would not load"
+    ],
+    [
+     "Galveston County Animal Resource Center",
+     "https://www.gchd.org/animal-services/galveston-county-animal-resource-center",
+     "page would not load"
     ]
    ]
   }
