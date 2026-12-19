@@ -215,11 +215,11 @@
    "state": "SD",
    "name": "Humane Society of the Black Hills",
    "kinds": [
-    "pet_food",
-    "microchip"
+    "microchip",
+    "pet_food"
    ],
    "city": "Rapid City",
-   "street": "1820 East St. Patrick Street",
+   "street": "1820 E. St. Patrick Street",
    "zip": "57703",
    "phone": "(605) 394-4170",
    "website": "https://www.hsbh.org/",
@@ -227,15 +227,15 @@
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of the Black Hills is an open-admission shelter in Rapid City that handles about 4,000 animals a year and serves western South Dakota with adoptions, surrender and reclaim, licensing and animal control. For owners who are struggling, it runs a community pet food bank that may supply cat and dog food depending on what is on hand, and it offers pet microchipping that it describes as affordable. Its resources page also points owners to Operation Pets and the West River Spay/Neuter Coalition for local low-cost spay and neuter.",
    "services": [
-    "community pet food bank (cat and dog food, subject to availability)",
-    "pet microchipping",
+    "community pet food bank (cat and dog food, depending on supply)",
+    "affordable microchipping",
     "pet licensing",
     "animal control services"
    ],
-   "eligibility": "Food assistance depends on availability of donated food; the site asks people who cannot afford pet food to call. Microchipping requires a current rabies vaccination certificate and valid owner ID.",
+   "eligibility": "Food assistance: for owners having trouble affording pet food; availability depends on stock. Microchipping requires a current rabies vaccination certificate and valid owner ID.",
    "prices": [],
-   "booking": "Call (605) 394-4170 about food assistance or microchipping, or stop in during shelter hours.",
-   "hours": "Mon, Tue, Thu, Fri 11 a.m. to 5 p.m.; closed Wednesday; Sat and Sun 11 a.m. to 4 p.m.",
+   "booking": "Call (605) 394-4170 or stop in for food assistance and microchipping.",
+   "hours": "Animal control: Mon-Fri 8am-5pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -244,7 +244,8 @@
     "https://www.hsbh.org/food-assistance/",
     "https://www.hsbh.org/microchipping/",
     "https://www.hsbh.org/contact-us/",
-    "https://www.hsbh.org/resources-and-faqs/"
+    "https://www.hsbh.org/resources-and-faqs/",
+    "https://www.hsbh.org/licensing/"
    ],
    "checked": "December 2026"
   },
@@ -542,6 +543,41 @@
     "https://www.sfadopt.com/petfoodbank",
     "https://www.sfadopt.com/ContactUs",
     "https://www.sfadopt.com/Resources/Community-Cats-TNR-"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Animal Clinic of Rapid City - Emergency Veterinary Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Rapid City",
+   "street": "3713 East Anamosa St.",
+   "zip": "57703",
+   "phone": "(605) 342-1368",
+   "website": "https://www.animalclinicrc.com/",
+   "service_area": "Rapid City and western South Dakota; site says it is the only emergency veterinary hospital within 250 miles",
+   "run_by": "private veterinary hospital",
+   "about": "Animal Clinic of Rapid City has operated since 1958 and houses an emergency veterinary hospital in the same building. The emergency side is open around the clock every day of the week, with its own emergency phone line. General practice appointments run on separate, shorter hours. It is a full-price practice, listed here for its 24-hour emergency service.",
+   "services": [
+    "24-hour emergency care",
+    "general wellness exams",
+    "vaccinations",
+    "dentistry",
+    "microchipping",
+    "diagnostic imaging and lab work"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "For emergencies call (605) 721-0789; for regular visits call (605) 342-1368, text (605) 499-7862 or book online.",
+   "hours": "Emergency: open 24 hours, Mon-Sun. General practice: Mon-Fri 7am-5:30pm, Sat 7am-12pm",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.animalclinicrc.com/emergency",
+    "https://www.animalclinicrc.com/contact-us"
    ],
    "checked": "December 2026"
   }
