@@ -4782,6 +4782,150 @@
     "https://providenceac.org/vet-services/pacprogram/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Lawrence County Animal Relief Fund (LC-ARF) Cat Spay/Neuter Clinics",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "New Castle",
+   "street": "",
+   "zip": "",
+   "phone": "724-510-4952",
+   "website": "https://www.lcarf.com/",
+   "service_area": "Lawrence County, PA; clinics held in New Castle and, by separate arrangement, Ellwood City",
+   "run_by": "nonprofit animal relief fund working with local veterinarians",
+   "about": "Lawrence County Animal Relief Fund pays for and organizes low-cost cat spay and neuter in Lawrence County, working with local veterinarians and the Fix'N Wag'N mobile clinic. It reports having altered over 500 cats in 2025 and also supports trap-neuter-return for feral colonies. The 2026 clinics run in New Castle at the Lawrence County Cares building. Slots are limited, advance online scheduling and prepayment are required, and walk-ins are not accepted. Dogs are not currently offered low-cost surgery through this program.",
+   "services": [
+    "low-cost cat spay and neuter",
+    "trap-neuter-return for feral cats",
+    "rabies and FVRCP vaccine included with surgery",
+    "flea and ear mite treatment included"
+   ],
+   "eligibility": "Lawrence County residents; cats and kittens only, not dogs.",
+   "prices": [
+    {
+     "item": "cat or kitten spay/neuter package (rabies, FVRCP, flea and ear mite treatment)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Register online for the Fix'N Wag'N clinic (link on the LC-ARF site); prepayment required, no refunds for no-shows. Text or call (724) 201-9413 if unable to register online. For Ellwood City clinics call 724 674 8297. Clinic location: Lawrence County Cares building, 708 W. Washington St., New Castle.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Checks or money orders accepted; payment required in advance.",
+   "species": "cats",
+   "src": [
+    "https://www.lcarf.com/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Delco Loves Animals Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://delcolovesanimals.blogspot.com/",
+   "service_area": "Delaware County, PA",
+   "run_by": "volunteer group working toward nonprofit status",
+   "about": "Delco Loves Animals runs a donation-supported pet food pantry that gives supplemental food to Delaware County residents in financial hardship who care for pets, rescued animals or community cats. Enrollment is required before attending and the group contacts approved participants by email with pantry dates; pop-up pantries were tested starting in August 2025. Its blog also keeps a resource list of free and low-cost vet care in the county.",
+   "services": [
+    "supplemental pet food for households in hardship",
+    "food for independent rescuers and community cat caregivers",
+    "help finding affordable spay/neuter"
+   ],
+   "eligibility": "Age 18 or older; Delaware County, PA residency with proof; demonstrated financial need; one enrollment per household; photo ID at each pickup; animals must be spayed or neutered or have a scheduled appointment (records or appointment confirmation required); approval before attending. Rescues apply separately.",
+   "prices": [],
+   "booking": "Fill out the online enrollment form and email spay/neuter records to the group; enrollment deadline is the 15th of each month. Approved participants are emailed pantry dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other household or rescued animals",
+   "src": [
+    "https://form.jotform.com/250255129379057",
+    "https://delcolovesanimals.blogspot.com/2025/08/the-pet-food-pantry-is-evolvingheres.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Emancipet Adams Avenue Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Philadelphia",
+   "street": "575 Adams Ave Unit 2",
+   "zip": "19120",
+   "phone": "267-774-4901",
+   "website": "https://emancipet.org/clinics/adams-avenue/",
+   "service_area": "Philadelphia area; Lawncrest neighborhood of north Philadelphia",
+   "run_by": "nonprofit low-cost clinic network",
+   "about": "Emancipet's Adams Avenue clinic in Philadelphia's Lawncrest neighborhood offers low-cost spay and neuter surgery by appointment plus walk-in or appointment Healthy Pet Services such as vaccines, microchips, parasite prevention, tests and nail trims. It is not a full-service hospital and does not treat sick or injured pets. Occasional same or next-day urgent surgery for pyometra and dystocia is available by calling first. The organization also lists dental services.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines",
+    "microchips",
+    "flea, tick and heartworm prevention",
+    "heartworm and FeLV/FIV tests",
+    "urgent pyometra and dystocia surgery (call first)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay or neuter surgery",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter surgery",
+     "price": "$89",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit fee for Healthy Pet Services",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies, DAP, Bordetella or Leptospirosis vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies, FVRCP or FeLV vaccine",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urgent care surgery for dogs (call first)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment (book online or call). Healthy Pet Services by walk-in as availability allows; appointments weekday afternoons only, Saturdays walk-in only.",
+   "hours": "Mon-Sat 10:00am-6:00pm; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://emancipet.org/clinics/adams-avenue/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -5701,6 +5845,77 @@
      "Erie Animal Network",
      "",
      "no prices or services published"
+    ]
+   ]
+  },
+  "New Castle": {
+   "date": "2026-12-19",
+   "examined": 5,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Lawrence County Animal Relief Fund",
+     "https://www.lcarf.com/",
+     "recorded"
+    ],
+    [
+     "Lawrence County Humane Society",
+     "https://lawrencecountyhumane.com/",
+     "not low-cost"
+    ],
+    [
+     "Tails of Hope Spay/Neuter Clinic",
+     "https://tailsofhopewpa.org/",
+     "already have"
+    ],
+    [
+     "Fix'N Wag'N Mobile Spay/Neuter Clinic",
+     "https://www.lcarf.com/",
+     "already have"
+    ],
+    [
+     "Twinbrook Animal Clinic",
+     "https://twinbrookanimalclinic.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Newtown Square": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Delco Loves Animals Pet Food Pantry",
+     "https://delcolovesanimals.blogspot.com/",
+     "recorded"
+    ],
+    [
+     "Providence Animal Center",
+     "https://providenceac.org/",
+     "already have"
+    ],
+    [
+     "The Spayed Club Veterinary Clinic",
+     "https://www.thespayedclubclinic.org/",
+     "already have"
+    ],
+    [
+     "Emancipet Adams Avenue Clinic",
+     "https://emancipet.org/clinics/adams-avenue/",
+     "recorded"
+    ],
+    [
+     "Pennsylvania SPCA",
+     "https://www.pspca.org/",
+     "already have"
+    ],
+    [
+     "Brandywine Valley SPCA",
+     "https://bvspca.org/",
+     "already have"
     ]
    ]
   }
