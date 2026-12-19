@@ -97,26 +97,26 @@
    "state": "SD",
    "name": "Operation Pets, Inc.",
    "kinds": [
+    "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "microchip"
+    "vaccines"
    ],
    "city": "Rapid City",
    "street": "2380 Deadwood Ave. N. Unit 2340-K",
-   "zip": "",
    "phone": "605-858-2871",
    "website": "https://operationpetsinc.org/",
    "service_area": "Rapid City and the Black Hills",
-   "run_by": "nonprofit",
+   "run_by": "nonprofit spay/neuter clinic",
    "about": "Operation Pets, Inc. is a nonprofit low-cost spay and neuter clinic in Rapid City. Its stated mission is to help communities stabilize unwanted pet populations by offering surgery for companion and feral dogs and cats at reduced prices. The clinic runs on Saturdays with set drop-off times for dogs and cats, and every animal goes home with a pain management routine. A scheduling fee is added once an appointment is confirmed. Heavily discounted pricing is aimed at low-income owners who can show public assistance, and feral colony caretakers qualify without it.",
    "services": [
-    "spay and neuter for cats",
-    "spay and neuter for dogs",
-    "feral cat spay and neuter",
-    "rabies vaccination for animals not up to date",
+    "spay and neuter for dogs and cats",
+    "feral and barn cat spay and neuter",
+    "rabies vaccination",
     "microchips",
-    "take-home pain medication"
+    "pain management take-home routine"
    ],
-   "eligibility": "Low-income pet owners qualify with proof of public assistance such as welfare, Medicaid, Medicare, SSI, disability, food stamps, TANF or public housing. Caretakers of barn cats or feral colonies do not need to be on assistance. Hardship cases are decided one by one by the Board of Directors. Does not spay or neuter brachycephalic (short-nosed) dogs and does not spay dogs in heat over 50 pounds.",
+   "eligibility": "Low-income pet owners qualify with proof of public assistance such as welfare, Medicaid, Medicare, SSI, disability, food stamps, TANF or public housing. Caretakers of barn cats or feral colonies need no public assistance. Hardship cases are decided case by case by the board. Clinic does not spay dogs in heat over 50 pounds and does not spay or neuter short-nosed (brachycephalic) dogs.",
    "prices": [
     {
      "item": "cat neuter",
@@ -154,12 +154,12 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "scheduling fee (per appointment, added to surgery)",
+     "item": "scheduling fee (added to surgery)",
      "price": "$10.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
+     "item": "rabies shot",
      "price": "$15.00",
      "as_shown": "December 2026"
     },
@@ -169,12 +169,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "cat in heat, pregnant or overweight surcharge",
-     "price": "$10.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog in heat, pregnant or overweight surcharge",
+     "item": "umbilical hernia repair",
      "price": "$25.00",
      "as_shown": "December 2026"
     },
@@ -194,12 +189,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "umbilical hernia repair",
+     "item": "extra charge, cat pregnant, in heat or overweight",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "extra charge, dog pregnant, in heat or overweight",
      "price": "$25.00",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Submit the online new patient application on the clinic website. Drop-off is at the Saturday clinic: dogs at 7:30 am MST (leashed or crated) and cats at 8:30 am MST (hard-sided crate or humane trap labeled with the cat's name and owner's last name).",
+   "booking": "Fill in the online new patient application; a $10 scheduling fee is due when the appointment is confirmed. Dogs must arrive leashed or crated; cats in a hard-sided crate or humane trap.",
    "hours": "Saturday clinic: dog drop-off 7:30 am MST, cat drop-off 8:30 am MST",
    "open_24h_confirmed": false,
    "payment": "",
@@ -433,25 +433,21 @@
     "spay_neuter"
    ],
    "city": "Aberdeen",
-   "street": "",
-   "zip": "57401",
-   "phone": "(605) 228-2984",
    "website": "https://browncoprl.wixsite.com/bcprl",
-   "service_area": "Brown County, SD (Aberdeen; drop-offs also arranged for Ipswich and Groton residents)",
-   "run_by": "nonprofit 501(c)(3) pet rescue (formerly Brown County Pet Rescue League)",
+   "service_area": "Aberdeen and Brown County",
+   "run_by": "nonprofit rescue (501(c)(3))",
    "about": "Foster-based dog and cat rescue in Aberdeen with no shelter building. It runs a grant-funded monthly pet food bank so that people who are struggling can keep feeding their pets instead of surrendering them. The state's Dakota At Home directory also says the group has a spay and neuter program for veterans, disabled people and low-income owners; the group's own pages did not give details of that program.",
    "services": [
-    "monthly pet food bank (Purina dog and cat chow unless otherwise agreed)",
-    "food delivered by drop-off or pick-up arranged by a volunteer",
-    "spay and neuter program for veterans, disabled and low-income owners (per state directory)"
+    "pet food bank",
+    "adoption and foster"
    ],
-   "eligibility": "Food bank: applicant must be 18 or older and show proof of unemployment, income status, SNAP or TANF, or disability, plus a valid ID. Pets must be spayed or neutered unless a vet documents a medical reason, must live indoors as family pets, and must not be used for breeding or selling. About one month of food for up to 4 pets per household; temporary help only, and each request is reviewed case by case.",
+   "eligibility": "Proof of unemployment, income status, SNAP or TANF, or disability, plus valid ID; recipients 18 or older; pets must be companions, not for breeding or sale; pets must be spayed or neutered unless a vet documents a medical reason; pets must be part of the family with inside shelter. Reviewed case by case.",
    "prices": [],
-   "booking": "Download the pet food bank application from the website and email it to the group or mail it to the Aberdeen address; a representative then arranges drop-off or pick-up. Ipswich and Groton drop-offs must be scheduled a few days ahead.",
+   "booking": "Request food through the Pet Food Bank page; a representative contacts you to arrange drop-off or pick-up. Food is distributed as needed. Food donations are not accepted.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs and cats",
+   "species": "dogs and cats and other household pets",
    "src": [
     "https://browncoprl.wixsite.com/bcprl",
     "https://browncoprl.wixsite.com/bcprl/pet-food-bank",
