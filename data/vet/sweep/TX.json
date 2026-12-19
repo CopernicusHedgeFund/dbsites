@@ -7588,6 +7588,64 @@
     "https://www.emergencypetcareoftexas.com/services/emergency-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Mansfield Animal Care & Control Pet Food Pantry and Microchips",
+   "kinds": [
+    "pet_food",
+    "microchip"
+   ],
+   "city": "Mansfield",
+   "street": "612 S. Wisteria St.",
+   "zip": "76063",
+   "phone": "(817) 276-4799",
+   "website": "https://www.mansfieldtexas.gov/159/Animal-Care-Control",
+   "service_area": "City of Mansfield residents (pet food pantry is for Mansfield residents only)",
+   "run_by": "City of Mansfield animal care and control department (municipal shelter)",
+   "about": "The City of Mansfield runs its animal shelter and animal control from a facility on South Wisteria Street. Its Pet Food Pantry gives free dog and cat food to Mansfield residents who are struggling, paid for by community donations. The city fee schedule lists a microchip with registration at a set price per animal, and a first impoundment includes a free microchip. Adopted animals go home with a $25 spay or neuter voucher and a $10 rabies vaccination voucher when they are not already done.",
+   "services": [
+    "free dog and cat food through the Pet Food Pantry",
+    "microchip with registration",
+    "free microchip with a first impoundment",
+    "$25 spay/neuter voucher for adopted animals not yet sterilized",
+    "$10 rabies vaccination voucher for adopted animals not yet vaccinated"
+   ],
+   "eligibility": "Pet Food Pantry is for Mansfield residents only; the page asks people who need extra support to stop by.",
+   "prices": [
+    {
+     "item": "microchip with registration",
+     "price": "$20 per animal",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter voucher given with an adoption when the animal is not yet sterilized",
+     "price": "$25 per animal",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination voucher given with an adoption when the animal is not yet vaccinated",
+     "price": "$10 per animal",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adoption fee (includes first vaccinations, 30-day flea and tick treatment, heartworm test, microchip)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet Food Pantry: stop by the shelter or call (817) 276-4799. Microchips and vouchers: ask at the shelter during business hours.",
+   "hours": "Mon-Fri 8am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mansfieldtexas.gov/2214/Pet-Pantry",
+    "https://www.mansfieldtexas.gov/2136/Animal-Control-Fee-Schedule",
+    "https://www.mansfieldtexas.gov/159/Animal-Care-Control",
+    "https://www.mansfieldtexas.gov/160/Adoptable-Animals"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9810,6 +9868,107 @@
     [
      "Abandoned Animal Rescue",
      "https://www.abandonedanimalrescue.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Mansfield": {
+   "date": "2026-12-19",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Mansfield Animal Care & Control",
+     "https://www.mansfieldtexas.gov/159/Animal-Care-Control",
+     "recorded"
+    ],
+    [
+     "Thrive Pet Healthcare Specialists Mansfield Emergency",
+     "https://www.thrivepetcare.com/locations/texas/mansfield/animal-emergency-hospital-of-mansfield/tphs-mansfield-emergency-",
+     "page would not load"
+    ],
+    [
+     "Cedar Hill Animal Care Resources",
+     "https://cedarhilltx.com/2095/Animal-Care-Resources",
+     "page would not load"
+    ],
+    [
+     "Petfolk Veterinary and Urgent Care Mansfield",
+     "https://petfolk.com/locations/dallas-tx/vet-clinics/mansfield",
+     "not low-cost"
+    ],
+    [
+     "CityVet Mansfield",
+     "https://www.cityvet.com/mansfield/",
+     "not low-cost"
+    ],
+    [
+     "Petco Vetco Mansfield",
+     "https://stores.petco.com/tx/mansfield/vet-hospital-mansfield-tx-1458.html",
+     "not low-cost"
+    ],
+    [
+     "Texas Coalition for Animal Protection (TCAP) Arlington",
+     "https://www.arlingtontx.gov/City-Services/Animals-Pets/Pet-Information/Low-Cost-Vet-Services",
+     "already have"
+    ],
+    [
+     "Second Chance Dog Rescue Mansfield",
+     "https://www.northtexasgivingday.org/story/s1rlcf",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Oak Cliff Place": {
+   "date": "2026-12-19",
+   "examined": 9,
+   "searches": 9,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Dallas Animal Services",
+     "https://www.dallasanimalservices.org/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Network Dallas Clinic",
+     "https://spayneuternet.org/dallas-clinic",
+     "already have"
+    ],
+    [
+     "Operation Kindness Humane Society",
+     "https://www.operationkindness.org/community-initiatives/",
+     "already have"
+    ],
+    [
+     "Spay Neuter Society",
+     "https://www.spayneutersociety.com/services",
+     "already have"
+    ],
+    [
+     "Dallas Pets Alive Low Cost Vet Care",
+     "https://dallaspetsalive.org/pet-support/low-cost-vet-care-resources/",
+     "no prices or services published"
+    ],
+    [
+     "Vetsavers Pet Hospital",
+     "https://www.vetsavers.com/",
+     "page would not load"
+    ],
+    [
+     "Metro Paws Animal Hospital Oak Cliff",
+     "https://www.metropawsvet.com",
+     "page would not load"
+    ],
+    [
+     "VEG Veterinary Emergency Group Dallas",
+     "https://www.veg.com/locations/dallas-tx/",
+     "page would not load"
+    ],
+    [
+     "Humane Tomorrow Flower's Fund",
+     "https://humanetomorrow.org/",
      "page would not load"
     ]
    ]
