@@ -7520,6 +7520,39 @@
     "https://www.fortworthtexas.gov/departments/code-compliance/animals/pet-resources/low-cost-help-for-pet-owners"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "VEG Veterinary Emergency Group Cedar Park",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Cedar Park",
+   "street": "1915 East Whitestone Boulevard",
+   "zip": "78613",
+   "phone": "(512) 351-7486",
+   "website": "https://www.veg.com/lp/cedar-park",
+   "service_area": "Cedar Park, Leander, Liberty Hill and the northwest Austin area",
+   "run_by": "Veterinary Emergency Group (private emergency hospital chain)",
+   "about": "Emergency room and urgent care clinic for pets in Cedar Park. The hospital describes itself as a 24/7 emergency clinic that sees any kind of pet, including exotics, for problems from accident wounds and vomiting to complex surgeries, with a veterinarian reachable by phone. It is the nearest 24-hour option named in this sweep for Liberty Hill residents. Prices are not published on the page read.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call to speak with a veterinarian or come in; no appointment needed for emergencies.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/cedar-park",
+    "https://veg.com/locations/texas/cedar-park"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9591,6 +9624,82 @@
      "Affordable Pet Clinic Kingwood",
      "https://my.vetmatrix.com/0097611/about",
      "page would not load"
+    ]
+   ]
+  },
+  "Laredo": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 18,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "City of Laredo Animal Care Services",
+     "https://www.cityoflaredo.com/departments/animal-care-services",
+     "page would not load"
+    ],
+    [
+     "Laredo Animal Protective Society",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "Best Friends For Life (Laredo)",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "Clear Choice ER",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://dshs.texas.gov/spay-neuter",
+     "already have"
+    ],
+    [
+     "Emancipet",
+     "https://emancipet.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Liberty Hill": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Texas Humane Heroes Low-Cost Clinic",
+     "https://humaneheroes.org/low-cost-clinics/",
+     "already have"
+    ],
+    [
+     "VEG Cedar Park",
+     "https://www.veg.com/lp/cedar-park",
+     "recorded"
+    ],
+    [
+     "Operation Liberty Hill",
+     "https://operationlibertyhill.org/",
+     "not low-cost"
+    ],
+    [
+     "Little Acorn Animal Refuge",
+     "",
+     "no prices or services published"
+    ],
+    [
+     "Williamson County Regional Animal Shelter",
+     "",
+     "already have"
+    ],
+    [
+     "Furrbaby Food Pantry",
+     "",
+     "already have"
     ]
    ]
   }
