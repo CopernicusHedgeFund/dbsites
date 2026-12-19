@@ -5258,6 +5258,114 @@
     "https://ycspca.org/resources/low-cost-vet-care-carma/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Sit and Stay Pet Support Fund and Community Support Fund (Scranton Area Community Foundation)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Scranton",
+   "street": "612 Jefferson Avenue",
+   "zip": "18510",
+   "phone": "(570) 347-6203",
+   "website": "https://safdn.org/",
+   "service_area": "Northeastern Pennsylvania residents",
+   "run_by": "community foundation (Scranton Area Community Foundation)",
+   "about": "The Scranton Area Community Foundation runs two grant options under one application for pet owners in Northeastern Pennsylvania. The Pet Support Fund helps with unexpected, urgent veterinary care such as emergency surgery, acute illness, traumatic injury, critical medications or hospitalization. The Community Support Fund helps owners hit by hardship such as a natural disaster, serious illness or injury, a death in the family, fire or crime, or job loss, and can cover vet bills, pet food, medications and pet-related home modifications.",
+   "services": [
+    "emergency veterinary bill grants (Pet Support Fund)",
+    "hardship grants for vet bills, pet food, medications and home modifications (Community Support Fund)"
+   ],
+   "eligibility": "Applicants must be Northeastern Pennsylvania residents with demonstrated financial need. Routine, preventative or elective care is not eligible for the Pet Support Fund.",
+   "prices": [],
+   "booking": "Apply online through the foundation's grant portal: create an account, then enter the access code shown on the foundation's animal welfare news page to start the application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://safdn.org/news/fund-news-animal-welfare-%f0%9f%90%be/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Brutus Animal Aid Pet Food and Supply Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "York",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.brutusanimalaid.org/",
+   "service_area": "York County, Pennsylvania (includes Shrewsbury)",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "Brutus Animal Aid gives pet food and basic supplies to York County households facing financial hardship so pets can stay in their homes. Items include dog and cat food, treats, toys, collars, litter and litter boxes, leashes, harnesses, bedding and bowls. Help is one-time or recurring depending on need and supply, and families on fixed or limited incomes or with a sudden loss of income are prioritized. The group says it has given out more than 20,000 pounds of food since September 2025.",
+   "services": [
+    "dog and cat food",
+    "litter and supplies",
+    "leashes, collars and harnesses",
+    "bedding and bowls"
+   ],
+   "eligibility": "Must live in York County, Pennsylvania, be in financial hardship or a temporary crisis, and want help keeping the pet at home (not to rehome or surrender). One applicant per household per month.",
+   "prices": [],
+   "booking": "Submit the online request form on the Get Help page; after review, pick up items once a month at the mobile pantry (date, time and place are on the form and the group's Facebook page).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.brutusanimalaid.org/",
+    "https://www.brutusanimalaid.org/gethelp",
+    "https://www.brutusanimalaid.org/programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "VREC Angel Fund (Veterinary Referral and Emergency Center)",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Clarks Summit",
+   "street": "318 Northern Blvd.",
+   "zip": "18411",
+   "phone": "570-587-7777",
+   "website": "https://www.vrecpa.com/angel-fund/",
+   "service_area": "Scranton and the Clarks Summit area",
+   "run_by": "private emergency and referral hospital, donations-based fund",
+   "about": "The Angel Fund at the Veterinary Referral and Emergency Center was set up after the hospital opened in 2010 to help when money keeps an owner from getting vet care. For pets that qualify, the doctors donate their work and the hospital waives hospitalization and procedure fees; only supplies and medications are charged to the fund. It is funded entirely by donations, so availability may be limited.",
+   "services": [
+    "donated emergency and referral care for qualifying pets",
+    "fees for hospitalization and procedures waived for approved cases",
+    "owner pays only supplies and medications charged to the fund"
+   ],
+   "eligibility": "Pet and owner must be recommended by a VREC clinician and the primary care veterinarian; proof of an established relationship with a primary care vet with regular routine care; good prognosis; no history of neglect or abuse; vaccinations up to date; spayed or neutered if of proper age; owner has exhausted other payment options such as credit cards, CareCredit, savings, friends and family.",
+   "prices": [
+    {
+     "item": "emergency exam fee",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "referral consultation",
+     "price": "$200",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Ask the VREC clinician or call 570-587-7777; the owner signs a release to qualify.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, in-state checks, major credit cards and CareCredit; hospitalized patients pay a 50% deposit against the high-end estimate.",
+   "species": "pets",
+   "src": [
+    "https://www.vrecpa.com/angel-fund/",
+    "https://www.vrecpa.com/pet-parents/cost-of-care/",
+    "https://www.vrecpa.com/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6318,6 +6426,82 @@
     [
      "Animal Emergency and Referral Center of York",
      "https://animalerofyork.azurewebsites.net/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Scranton": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 17,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Scranton Area Community Foundation",
+     "https://safdn.org/",
+     "recorded"
+    ],
+    [
+     "Veterinary Referral and Emergency Center",
+     "https://www.vrecpa.com/",
+     "recorded"
+    ],
+    [
+     "NEPA Rescue Veterinary Clinic (Indraloka Animal Sanctuary)",
+     "https://indraloka.org/nepa-rescue-vet-clinic/",
+     "already have"
+    ],
+    [
+     "NEPA Animal Welfare Collaborative",
+     "https://nepaawc.org/",
+     "no prices or services published"
+    ],
+    [
+     "Griffin Pond Animal Shelter",
+     "https://griffinpond.org/",
+     "page would not load"
+    ],
+    [
+     "NEPA Pet Fund and Rescue",
+     "https://www.nepapetfund.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Shrewsbury": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 15,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brutus Animal Aid",
+     "https://www.brutusanimalaid.org/",
+     "recorded"
+    ],
+    [
+     "York County SPCA",
+     "https://ycspca.org/programs-services",
+     "already have"
+    ],
+    [
+     "Animal Emergency and Referral Center of York",
+     "https://www.animalerofyork.com/",
+     "page would not load"
+    ],
+    [
+     "Mason Dixon Animal Emergency Hospital",
+     "https://www.masondixonanimalemergency.com",
+     "page would not load"
+    ],
+    [
+     "Local Whiskers",
+     "https://www.localwhiskers.org/",
+     "page would not load"
+    ],
+    [
+     "Thrive Animal Emergency and Referral Center of York",
+     "https://thrivepetcare.com/locations/pennsylvania/york/animal-emergency-and-referral-center-of-york",
      "page would not load"
     ]
    ]
