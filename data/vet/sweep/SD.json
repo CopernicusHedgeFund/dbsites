@@ -458,6 +458,96 @@
     "https://dakotaathome.sd.gov/search/1298970d-d196-5cc9-8249-7425eb4b08ef"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SD",
+   "name": "Sioux Falls Area Humane Society",
+   "kinds": [
+    "microchip",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "Sioux Falls",
+   "street": "3720 E Benson Rd",
+   "zip": "57104",
+   "phone": "605.338.4441",
+   "website": "https://www.sfadopt.com/",
+   "service_area": "Sioux Falls area",
+   "run_by": "nonprofit humane society",
+   "about": "The Sioux Falls Area Humane Society is the shelter for the Sioux Falls area and also runs owner-assistance programs. It offers walk-in microchipping with no appointment, reduced-fee euthanasia by appointment for owners who cannot afford private care, and a community pet food bank for households facing financial hardship. It also issues community cat caregiver permits and points trappers to the Sioux Empire TNR Coalition for financial help.",
+   "services": [
+    "microchipping",
+    "reduced-fee euthanasia",
+    "cremation through Forever Friends",
+    "community pet food bank",
+    "community cat caregiver permits"
+   ],
+   "eligibility": "Pet food bank: any pet owner in the Sioux Falls area facing economic hardship; bring a photo ID; once every 30 days; food for up to 4 pets per household.",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, rodents and other small animals",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, cats, dogs, lizards, birds and other animals 0-74 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia, animals 75 lbs and over",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 0-30 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 31-70 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 71-100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 101-150 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation 151+ lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat caregiver application (yearly, plus tax)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Microchips: walk in, no appointment (call ahead for multiple animals; no chips under 6 weeks of age). End-of-life services: by appointment, call (605) 338-4441. Pet food bank: no appointment, bring photo ID.",
+   "hours": "Mon-Wed 11am-6pm; Thu closed; Fri-Sat 11am-6pm; Sun 11am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and small animals",
+   "src": [
+    "https://www.sfadopt.com/Microchip",
+    "https://www.sfadopt.com/Services/End-of-Life-Services",
+    "https://www.sfadopt.com/petfoodbank",
+    "https://www.sfadopt.com/ContactUs",
+    "https://www.sfadopt.com/Resources/Community-Cats-TNR-"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
