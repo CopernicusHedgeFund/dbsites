@@ -3002,39 +3002,43 @@
    "state": "CO",
    "name": "Denkai Veterinary Clinic & Animal Sanctuary",
    "kinds": [
+    "bill_help",
     "low_cost_vet",
     "mobile_clinic",
     "pet_food"
    ],
    "city": "Durango",
-   "street": "1401 Main Avenue",
-   "zip": "81301",
-   "phone": "(970) 217-1457",
+   "street": "",
+   "zip": "",
+   "phone": "970-508-9008",
    "website": "https://denkaisanctuary.org/",
-   "service_area": "Four Corners area, including La Plata and Montezuma counties; off-site clinics in nearby communities",
+   "service_area": "Four Corners area",
    "run_by": "nonprofit animal sanctuary",
-   "about": "Denkai Animal Sanctuary runs an affordable-care veterinary clinic on Main Avenue in Durango alongside its rescue work in Hesperus. The site describes the clinic as full-service and low-cost, and says the group also holds off-site wellness clinics in rural communities, offers a pet food bank and runs a Pawsitive Care Fund and a financial assistance form for pet medical care. Payment plans are available through Cherry.",
+   "about": "Denkai Animal Sanctuary is a nonprofit rescue that also runs an affordable-care veterinary clinic for pets in need across the Four Corners area. Its website offers an online appointment portal, a financial assistance form, a Pawsitive Care Fund page, a pet medical care help page and payment plans through Cherry. The sanctuary also holds off-site wellness clinics in nearby communities; an October 2026 event in Farmington, New Mexico listed vaccinations at $20 and microchipping at $25.",
    "services": [
     "affordable veterinary care",
-    "off-site pet wellness clinics",
-    "pet food bank",
-    "payment plans through Cherry",
     "financial assistance application",
-    "online appointment scheduling"
+    "payment plans",
+    "off-site wellness clinics"
    ],
-   "eligibility": "Pet food bank gives priority to people on reservations and to people with fixed or low income; nonprofits asking for food must send proof of nonprofit status and good standing.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "4DX heartworm and tick-borne disease test at the October 24, 2026 off-site clinic in Farmington, NM",
-     "price": "$47",
-     "as_shown": "December 2026"
+     "item": "vaccinations at off-site wellness clinic",
+     "price": "$20",
+     "as_shown": "October 2026 event"
+    },
+    {
+     "item": "microchipping at off-site wellness clinic",
+     "price": "$25",
+     "as_shown": "October 2026 event"
     }
    ],
-   "booking": "Schedule through the online appointment portal linked from the site, or contact the clinic by email at the address on the site; food bank requests that get no reply within 24 hours can call 970-516-1738.",
+   "booking": "Schedule through the online appointment portal linked from the site.",
    "hours": "",
    "open_24h_confirmed": false,
-   "payment": "Payment plans through Cherry (fast approval, per the site).",
-   "species": "dogs, cats and other pets",
+   "payment": "Payment plans through Cherry",
+   "species": "dogs and cats",
    "src": [
     "https://denkaisanctuary.org/",
     "https://denkaisanctuary.org/payment-plans",
@@ -4735,6 +4739,70 @@
     "https://www.longmonthumane.org/?p=196"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "CO",
+   "name": "Humane Society of the Pikes Peak Region Pueblo Spay and Neuter Surgeries",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Pueblo",
+   "street": "4230 N Fwy Rd",
+   "zip": "81008",
+   "phone": "719.404.5415",
+   "website": "https://www.hsppr.org/services/veterinary-services/pueblo-spay-neuter-services/",
+   "service_area": "Pueblo County",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of the Pikes Peak Region runs scheduled spay and neuter surgeries for cats and dogs at its Pueblo Veterinary Wellness Clinic. Pets are dropped off in the morning and picked up the same afternoon. Package prices include a nail trim and a Pueblo County license, and dogs of 50 pounds or more can be booked on limited Monday and Friday slots at the Pueblo shelter.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter under 50 pounds",
+    "limited spay and neuter for dogs 50 pounds and over",
+    "nail trim and Pueblo County license included in packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "Feline Fine package, male cat neuter",
+     "price": "$62",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Feline Fine package, female cat spay",
+     "price": "$72",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Careful Canine package, male dog under 50 lbs, includes E-collar and pain medication",
+     "price": "$92",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Careful Canine package, female dog under 50 lbs, includes E-collar and pain medication",
+     "price": "$102",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "missed appointment fee",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat carrier if you do not bring one",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the Pueblo Wellness Clinic page (cats and dogs under 50 lbs) or through the Pueblo shelter (dogs over 50 lbs). Drop-off 8-8:30 a.m., pick-up 4-5 p.m. Extra fees apply for pets that are pregnant, in heat or cryptorchid.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, Visa, Discover, MasterCard and CareCredit; checks and American Express not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.hsppr.org/services/veterinary-services/pueblo-spay-neuter-services/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6196,6 +6264,44 @@
     [
      "City of Longmont Community Resources",
      "https://longmontcolorado.gov/human-services/community-resources/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Pueblo": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "HSPPR Pueblo Veterinary Wellness Clinic",
+     "https://www.hsppr.org/services/veterinary-services/pueblo-wellness-clinic/",
+     "already have"
+    ],
+    [
+     "HSPPR Pueblo Spay and Neuter Surgeries",
+     "https://www.hsppr.org/services/veterinary-services/pueblo-spay-neuter-services/",
+     "recorded"
+    ],
+    [
+     "HSPPR Wellness Waggin' Mobile Clinic",
+     "https://www.hsppr.org/?p=191",
+     "already have"
+    ],
+    [
+     "Southern Colorado Spay & Neuter Association",
+     "https://socospay.com/",
+     "already have"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "page would not load"
+    ],
+    [
+     "City of Pueblo",
+     "https://www.pueblo.us/",
      "no prices or services published"
     ]
    ]
