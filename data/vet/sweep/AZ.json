@@ -1638,6 +1638,159 @@
     "https://www.maricopa.gov/6345"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Tempe Pet Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Tempe",
+   "street": "1425 W Southern Ave #13",
+   "zip": "85282",
+   "phone": "(480) 829-1002",
+   "website": "https://tempepet.com/",
+   "service_area": "Tempe and the East Valley; no residency rule stated",
+   "run_by": "family-owned veterinary clinic",
+   "about": "Family-owned clinic in Tempe that describes itself as a low-cost vaccine, spay and neuter clinic for cats and dogs. It runs walk-in clinics on set mornings for vaccines, microchips and parasite prevention, plus a Tuesday walk-in medical clinic for non-urgent problems. Surgeries such as spay and neuter are by appointment only. Dental cleanings under anesthesia are also offered. It is not an emergency or critical care facility. Price sheets for dogs and cats are posted on its pricing page.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in vaccine clinic",
+    "microchipping",
+    "parasite prevention",
+    "dental cleaning under anesthesia",
+    "walk-in medical clinic for non-urgent problems"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "walk-in vaccine clinic exam fee",
+     "price": "$0 (no exam fee)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in medical clinic exam fee per pet",
+     "price": "$58",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in vaccine clinic Mon, Wed and Fri 8:00am-11:00am; walk-in medical clinic Tue 8:00am-11:00am with online check-in; surgeries by appointment, call (480) 829-1002.",
+   "hours": "Mon, Tue, Thu, Fri 7:00am-5:30pm; Wed 8:00am-5:30pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://tempepet.com/",
+    "https://tempepet.com/pricing/",
+    "https://www.maricopa.gov/6345"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Lost Our Home Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Tempe",
+   "street": "2323 South Hardy Drive",
+   "zip": "85282",
+   "phone": "602-445-7387",
+   "website": "https://www.lostourhome.org/get-help/pet-food-bank-program",
+   "service_area": "Tempe and the Phoenix area; delivery is by volunteers and not guaranteed",
+   "run_by": "nonprofit pet rescue",
+   "about": "Pet food bank run by the Tempe nonprofit Lost Our Home for families who are struggling to feed their pets. It can provide pet food and, depending on availability, other items needed for a pet's health. People apply with a signed application; staff reply about eligibility within 72 hours, sometimes longer, since the program relies on volunteers. After approval, food is picked up during the shelter's regular business hours, or delivery can be requested on the application.",
+   "services": [
+    "pet food",
+    "other pet supplies when available",
+    "volunteer delivery on request, not guaranteed"
+   ],
+   "eligibility": "Families who cannot afford pet food; a completed and signed application is required and incomplete applications are not considered.",
+   "prices": [],
+   "booking": "Complete the application on the program page; staff contact the applicant within 72 hours or longer. Pick up after approval during business hours, or request delivery on the application.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lostourhome.org/get-help/pet-food-bank-program",
+    "https://www.maricopa.gov/6341"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "AAWL Mobile Vet Clinic",
+   "kinds": [
+    "mobile_clinic",
+    "low_cost_vet",
+    "vaccines"
+   ],
+   "city": "Phoenix",
+   "phone": "(602) 358-7267",
+   "website": "https://aawl.org/vet-services/mobile-vet-clinic/",
+   "service_area": "Pop-up clinics in Valley neighborhoods such as East Maryvale; dates posted as confirmed",
+   "run_by": "nonprofit animal welfare league",
+   "about": "Mobile veterinary clinic of the Arizona Animal Welfare League that brings low-cost preventive care to neighborhoods where veterinary care is hard to reach. It runs as pop-up events on select dates, often hosted with schools and community organizations. Services are first come, first served and availability varies with demand, so arriving early is advised. The league's page says upcoming dates and locations are posted as they are confirmed.",
+   "services": [
+    "core vaccines including rabies",
+    "wellness exams and basic health checks",
+    "flea, tick and heartworm prevention",
+    "basic health guidance"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "First come, first served at pop-up events; check posted dates, or call the clinic team at (602) 358-7267. The clinic team works limited hours and email replies can take several business days.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://aawl.org/vet-services/mobile-vet-clinic/",
+    "https://aawl.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "St. Vincent de Paul Companion Animal Program",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Phoenix",
+   "street": "310 W. Watkins Rd.",
+   "zip": "85003",
+   "phone": "602-329-5034",
+   "website": "https://100days.stvincentdepaul.net/our-work/companion-animal-program",
+   "service_area": "Phoenix and the Valley; serves pets of people experiencing or at risk of homelessness",
+   "run_by": "nonprofit charity (Society of St. Vincent de Paul Phoenix)",
+   "about": "Program of the Society of St. Vincent de Paul that helps people who are homeless or at risk of homelessness keep their pets. Its Marion and Bob Auray Companion Animal Clinic, opened in phases from July 2025 on the main Phoenix campus, gives free wellness care run by volunteer veterinarians, including vaccinations and microchips. The program also runs pet pantries at its dining rooms and shelters with food and supplies, and hosts wellness clinics with partner organizations. The site says free spay and neuter is planned for the clinic in future.",
+   "services": [
+    "free wellness checkups",
+    "vaccinations",
+    "microchipping",
+    "pet licensing help",
+    "pet pantries with food, leashes, crates and supplies"
+   ],
+   "eligibility": "Pets of residents in SVdP shelters and transitional housing, and of people experiencing or at risk of homelessness. Appointments are required at the clinic.",
+   "prices": [],
+   "booking": "Appointment required for the clinic; call 602-329-5034 for an evaluation of your pet's needs.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://100days.stvincentdepaul.net/our-work/companion-animal-program",
+    "https://www.maricopa.gov/6341"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1825,6 +1978,102 @@
      "Maricopa County Animal Care and Control low-cost list",
      "https://www.maricopa.gov/6345",
      "already have"
+    ]
+   ]
+  },
+  "Tempe": {
+   "date": "2026-12-19",
+   "examined": 10,
+   "searches": 11,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Tempe Pet Clinic",
+     "https://tempepet.com/",
+     "recorded"
+    ],
+    [
+     "Lost Our Home Pet Food Bank",
+     "https://www.lostourhome.org/",
+     "recorded"
+    ],
+    [
+     "AAWL Mobile Vet Clinic",
+     "https://aawl.org/",
+     "recorded"
+    ],
+    [
+     "St. Vincent de Paul Companion Animal Program",
+     "https://100days.stvincentdepaul.net/",
+     "recorded"
+    ],
+    [
+     "Arizona Pet Project",
+     "https://azpetproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "SNiP Vet",
+     "https://www.snip.vet/",
+     "page would not load"
+    ],
+    [
+     "Low Cost Veterinary Surgery Clinic of Mesa",
+     "https://www.lowcostvetmesa.com/",
+     "already have"
+    ],
+    [
+     "Maricopa County Animal Care and Control Care on the Go",
+     "https://www.maricopa.gov/7983",
+     "already have"
+    ],
+    [
+     "City of Tempe Office of Animal Welfare",
+     "https://www.tempe.gov/government/community-health-and-human-services/animal-welfare",
+     "page would not load"
+    ],
+    [
+     "Arizona Humane Society",
+     "https://azhumane.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Guadalupe": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Tempe Pet Clinic",
+     "https://tempepet.com/",
+     "recorded"
+    ],
+    [
+     "Lost Our Home Pet Food Bank",
+     "https://www.lostourhome.org/",
+     "recorded"
+    ],
+    [
+     "AAWL Mobile Vet Clinic",
+     "https://aawl.org/",
+     "recorded"
+    ],
+    [
+     "St. Vincent de Paul Companion Animal Program",
+     "https://100days.stvincentdepaul.net/",
+     "recorded"
+    ],
+    [
+     "Maricopa County Animal Care and Control Care on the Go",
+     "https://www.maricopa.gov/7983",
+     "already have"
+    ],
+    [
+     "Arizona Pet Project",
+     "https://azpetproject.org/",
+     "no prices or services published"
     ]
    ]
   }
