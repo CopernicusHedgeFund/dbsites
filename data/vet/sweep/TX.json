@@ -7553,6 +7553,41 @@
     "https://veg.com/locations/texas/cedar-park"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Emergency Pet Care of Texas",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Magnolia",
+   "street": "7850 FM 1488",
+   "zip": "77354",
+   "phone": "(832) 376-3728",
+   "website": "https://www.emergencypetcareoftexas.com/",
+   "service_area": "Magnolia and surrounding areas including Conroe, Tomball, The Woodlands, Spring, Pinehurst, Montgomery and Cypress",
+   "run_by": "private AAHA-accredited emergency animal hospital",
+   "about": "Full-service emergency animal hospital in Magnolia that has served the area since 2015. The site says it is open 24 hours a day, 7 days a week, with no appointment needed. It handles minor illness, critical care with fluids and oxygen, toxin and venom treatment, around-the-clock monitoring, in-house digital x-rays and ultrasound, and on-site lab testing, then coordinates follow-up with the pet's regular vet. It is a full-price hospital but lists payment plan options for owners.",
+   "services": [
+    "emergency care",
+    "critical care",
+    "around-the-clock monitoring",
+    "digital x-rays and ultrasound",
+    "on-site laboratory testing"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in any time; appointments are not required. Call (832) 376-3728.",
+   "hours": "Open 24 hours, Monday through Sunday",
+   "open_24h_confirmed": true,
+   "payment": "Payment plans through Scratchpay and CareCredit (subject to credit approval); Trupanion pet insurance can pay the hospital directly.",
+   "species": "",
+   "src": [
+    "https://www.emergencypetcareoftexas.com/",
+    "https://www.emergencypetcareoftexas.com/financing",
+    "https://www.emergencypetcareoftexas.com/services/emergency-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -9700,6 +9735,82 @@
      "Furrbaby Food Pantry",
      "",
      "already have"
+    ]
+   ]
+  },
+  "Lindale": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 11,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Lindale Veterinary Clinic",
+     "https://www.lindalevetclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Smith County",
+     "https://www.smith-county.com/",
+     "no prices or services published"
+    ],
+    [
+     "City of Tyler Animal Services",
+     "https://www.cityoftyler.org/Resident-Services/Animal-Services",
+     "no prices or services published"
+    ],
+    [
+     "SPCA of East Texas",
+     "https://www.spcaeasttexas.org/",
+     "page would not load"
+    ],
+    [
+     "Tyler Animal Emergency Clinic",
+     "https://tyleranimalemergency.com/",
+     "page would not load"
+    ],
+    [
+     "Animal Protection League Low Cost Clinics",
+     "https://aplspayneuter.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Magnolia": {
+   "date": "2026-12-19",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Emergency Pet Care of Texas",
+     "https://www.emergencypetcareoftexas.com/",
+     "recorded"
+    ],
+    [
+     "Texavet Low-Cost Pet Vaccine Clinics",
+     "https://www.texavet.com/",
+     "already have"
+    ],
+    [
+     "Texas Litter Control Tomball Clinic",
+     "https://www.texaslittercontrol.org/",
+     "already have"
+    ],
+    [
+     "Lone Star Animal Welfare League (LSAWL)",
+     "https://www.lonestaranimalwelfareleague.org/",
+     "already have"
+    ],
+    [
+     "Montgomery County Animal Services Wellness Center",
+     "https://www.mcanimalservices.com/",
+     "page would not load"
+    ],
+    [
+     "Abandoned Animal Rescue",
+     "https://www.abandonedanimalrescue.org/",
+     "page would not load"
     ]
    ]
   }
