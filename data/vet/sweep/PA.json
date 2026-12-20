@@ -5803,6 +5803,142 @@
     "https://www.lvpeaceablekingdom.info/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Animal Rescue League of Berks County Spay/Neuter and Wellness Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "mobile_clinic"
+   ],
+   "city": "Reading",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.berksarl.org/spay-neuter/",
+   "service_area": "Berks County; spay/neuter and wellness clinics for owned pets, plus mobile vaccine and microchip clinics",
+   "run_by": "nonprofit animal rescue league",
+   "about": "The Animal Rescue League of Berks County, a nonprofit, offers affordable surgery for owned dogs and cats on Tuesdays and Thursdays, a low-cost wellness clinic every Friday, and mobile vaccine and microchip clinics with posted dates that are booked online. Surgery is open to healthy kittens and puppies from 4 months old at an approved weight, and dogs over 75 pounds are not accepted. Wellness visits are for healthy, handleable pets only; sick, injured or emergency animals are referred to their regular vet or an emergency hospital.",
+   "services": [
+    "spay and neuter for owned cats and dogs",
+    "low-cost wellness clinic with exam",
+    "vaccines",
+    "microchip identification and registration",
+    "flea and tick preventative",
+    "nail trims",
+    "mobile vaccine and microchip clinics",
+    "end-of-life services"
+   ],
+   "eligibility": "Spay/neuter: healthy kittens and puppies from 4 months at an approved weight; dogs over 75 lbs not accepted; cats must be in hard-sided carriers. Wellness clinic: pets must be handleable and not need calming medication. Mobile clinics: no pets with a history of vaccine reactions or aggression; cats must be in a carrier.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 35 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 35-75 lbs",
+     "price": "$360",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 35 lbs",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 35-75 lbs",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness clinic exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (dog or cat)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine distemper/parvo vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline distemper vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine Bordetella vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip and registration",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter and Friday wellness appointments online through the links on the clinic page; vaccine clinic dates are booked online. Deposits are non-refundable if changed within 24 hours.",
+   "hours": "Spay/neuter drop-off 7am-8am Tuesdays and Thursdays; wellness clinic Fridays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.berksarl.org/spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "BluePearl Pet Hospital Pittsburgh North Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Pittsburgh",
+   "street": "807 Camp Horne Rd.",
+   "zip": "15237",
+   "phone": "412.366.3400",
+   "website": "https://bluepearlvet.com/hospital/pittsburgh-north-pa/specialties-services/emergency-medicine/",
+   "service_area": "North Hills of Pittsburgh and surrounding area, including Cranberry Township and Butler County residents seeking emergency care",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl Pet Hospital Pittsburgh North is an emergency and specialty animal hospital on Camp Horne Road in the north suburbs of Pittsburgh. Its own site lists emergency care as available 24/7, while specialty services are by appointment. The emergency team treats trauma, bleeding, bloat, difficulty breathing, poisoning, seizures and collapse, and the site links to CareCredit for payment. It is the nearest listed 24-hour option for many Cranberry Township and Butler County owners.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency: call or walk in; specialty by appointment request.",
+   "hours": "Emergency 24/7",
+   "open_24h_confirmed": true,
+   "payment": "Pay with CareCredit link on site",
+   "species": "",
+   "src": [
+    "https://bluepearlvet.com/hospital/pittsburgh-north-pa/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
