@@ -2708,6 +2708,160 @@
     "https://www.speakforanimals.com/about"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "SPCA Albrecht Center Veterinary Care Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "bill_help"
+   ],
+   "city": "Aiken",
+   "street": "199 Willow Run Road",
+   "zip": "29801",
+   "phone": "(803) 648-6864",
+   "website": "https://www.spcavetcare.org/",
+   "service_area": "Aiken area; city of Aiken, Aiken County and Edgefield County voucher programs; open to the public",
+   "run_by": "nonprofit animal shelter (SPCA Albrecht Center for Animal Welfare)",
+   "about": "A non-profit veterinary clinic attached to the SPCA Albrecht Center shelter in Aiken. It provides wellness exams, vaccines, heartworm and flea and tick prevention, microchips and spay and neuter surgery for privately owned dogs and cats. All revenue goes to the shelter's work. Residents can lower spay and neuter costs through city and county voucher programs, and there is a walk-in clinic for exams and vaccines. Seniors and veterans can apply for help with vet bills. It is not an emergency facility.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "walk-in wellness exams and vaccines",
+    "microchipping",
+    "heartworm testing and prevention",
+    "flea and tick prevention",
+    "trap-neuter-return for feral cats within Aiken city limits",
+    "dental cleaning by appointment"
+   ],
+   "eligibility": "Privately owned dogs and cats. City of Aiken voucher: Aiken city residents only. Aiken County No More Homeless Pets voucher: county residents, application from the Aiken County Code Enforcement Office. Edgefield County voucher: Edgefield County residents who meet income requirements. Pets for the Elderly assistance: owners aged 60 or older. Vets for Vets Fund: veterans. Puppies at least 16 weeks and kittens at least 2 lbs for surgery.",
+   "prices": [
+    {
+     "item": "cat spay (2 lbs and up)",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (2 lbs and up)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 4-25 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 4-25 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 26-50 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 26-50 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-75 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-75 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay over 75 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter over 75 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat TNR (includes rabies and ear tip)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "City of Aiken spay/neuter voucher copay",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Aiken County or Edgefield County spay/neuter voucher copay",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "sick or concern exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper (DHPP)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper (FVRCP)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$22",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay and neuter: call (803) 648-6864 or use the online sign-up form; a nonrefundable deposit is due when scheduling ($15 for Aiken and Edgefield County vouchers, $20 for City of Aiken vouchers, $50 without a voucher). Vouchers are scheduled in person. Walk-in clinic for exams and vaccines on posted dates; cats in hard-sided carriers and dogs on non-retractable leashes.",
+   "hours": "Phone line 9am-11:30am Tuesday-Friday; walk-in clinic dates and hours vary and are posted on the clinic home page",
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spcavetcare.org/",
+    "https://www.spcavetcare.org/services",
+    "https://www.spcavetcare.org/spayneuter",
+    "https://www.spcavetcare.org/tnr",
+    "https://www.spcavetcare.org/contact",
+    "https://www.letlovelive.org/news/expanded-clinic-hours/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
