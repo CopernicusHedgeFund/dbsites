@@ -2269,6 +2269,127 @@
     "https://www.maricopa.gov/6319"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Valley Pet Surgery +",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "Tempe",
+   "street": "5100 S McClintock Drive, Suite 108",
+   "zip": "85282",
+   "phone": "(480) 851-2065",
+   "website": "https://valleypetsurgery.com/",
+   "service_area": "Tempe, Mesa, Chandler, Gilbert, Scottsdale and Phoenix; the site also says it is worth the drive from Maricopa, Casa Grande and San Tan Valley",
+   "run_by": "family-owned veterinarian-operated surgical clinic",
+   "about": "A surgery-focused clinic in Tempe that says it keeps prices lower than full-service practices by doing surgeries all day. It lists low-cost spay and neuter for dogs and cats, dog dental cleanings, other surgeries and preventive vaccines, with no exam fees and a published price list. Free consults are offered for dental work and other surgeries so the cost is known beforehand.",
+   "services": [
+    "dog and cat spay and neuter",
+    "dog dental cleaning",
+    "mass removal and other surgeries",
+    "rabies and core vaccines",
+    "microchip",
+    "heartworm test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog spay, 2-40 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 2-40 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, 40-60 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, 40-60 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (domestic or feral)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (domestic or feral)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, dog or cat",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog teeth cleaning (includes IV catheter, bloodwork, cerenia injection)",
+     "price": "$410+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or text (480) 851-2065 or book online through the clinic site.",
+   "hours": "6:15am-4:00pm; days alternate by week (Tuesday-Saturday with Thursday closed, or Tuesday-Friday); call or text for details",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.valleypetsurgery.com/",
+    "https://www.valleypetsurgery.com/pricing"
+   ],
+   "checked": "December 2026",
+   "notes": "Dog surgery also requires an e-collar ($20) or recovery suit ($30) unless owner-provided and post-op pain meds ($20)."
+  },
+  {
+   "state": "AZ",
+   "name": "Once Upon A Paw Mobile Pet Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "",
+   "phone": "(312) 619-9020",
+   "website": "https://onceuponapaw.org/",
+   "service_area": "Maricopa County and Pinal County, Arizona",
+   "run_by": "nonprofit (Once Upon A Paw, NFP)",
+   "about": "A nonprofit that delivers pet food and supplies to the homes of pet owners in Maricopa and Pinal counties once a month, about three weeks of supplies depending on inventory. It runs as a subscription program for owners and says funds support its mission of helping people keep their pets. The site says new Paw Subscriptions are currently unavailable because of high demand and low inventory, while people already enrolled continue to receive monthly food. Its separate Vet Help program is marked as not open for lack of funding.",
+   "services": [
+    "monthly home delivery of pet food and supplies",
+    "vet tech services such as nail trims and anal gland expression"
+   ],
+   "eligibility": "Owners in Maricopa or Pinal County; each person signs up for their own pet; senior sign-up is for ages 60 and older by phone.",
+   "prices": [],
+   "booking": "Subscription sign-up through the site; currently paused for new subscribers. Drop-offs happen on the third Sunday of the month. Phone (312) 619-9020.",
+   "hours": "Arizona location: closed Monday and Tuesday, Wednesday-Sunday 8am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Paid subscriptions; no refunds per the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://onceuponapaw.org/mobile-pet-pantry-support",
+    "https://onceuponapaw.org/f-a-q",
+    "https://onceuponapaw.org/vet-help"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2648,6 +2769,87 @@
      "Chuck Waggin Pet Food Pantry",
      "https://petsofthehomeless.org/",
      "already have"
+    ]
+   ]
+  },
+  "Apache Junction": {
+   "date": "2026-12-20",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Valley Pet Surgery +",
+     "https://valleypetsurgery.com/",
+     "recorded"
+    ],
+    [
+     "Once Upon A Paw Mobile Pet Pantry",
+     "https://onceuponapaw.org/",
+     "recorded"
+    ],
+    [
+     "AAWL Saturday Community Vet Clinic",
+     "https://aawl.org/cvc-services",
+     "already have"
+    ],
+    [
+     "easyvet San Tan Valley",
+     "https://santanvalley.easyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "VCA Apache Junction Animal Hospital",
+     "https://vcahospitals.com/apache-junction/hospital",
+     "not low-cost"
+    ],
+    [
+     "Pinal County Animal Care and Control",
+     "https://www.pinalcountyaz.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Buckeye": {
+   "date": "2026-12-20",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Valley Pet Surgery +",
+     "https://valleypetsurgery.com/",
+     "already have"
+    ],
+    [
+     "Once Upon A Paw Mobile Pet Pantry",
+     "https://onceuponapaw.org/",
+     "already have"
+    ],
+    [
+     "AAWL Saturday Community Vet Clinic",
+     "https://aawl.org/cvc-services",
+     "already have"
+    ],
+    [
+     "easyvet Goodyear",
+     "https://goodyear.easyvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Urgent Petcare Surprise",
+     "https://www.urgentpetcareaz.com/",
+     "not low-cost"
+    ],
+    [
+     "Paw Partners Veterinary Clinic",
+     "https://pawpartners.vet/",
+     "no prices or services published"
+    ],
+    [
+     "Desert Ark Veterinary Care",
+     "https://www.desertarkvet.com/",
+     "no prices or services published"
     ]
    ]
   }
