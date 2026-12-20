@@ -1147,52 +1147,139 @@
    "state": "TX",
    "name": "Operation Kindness Humane Society Community Initiatives",
    "kinds": [
+    "free_vet",
+    "low_cost_vet",
+    "microchip",
     "pet_food",
     "spay_neuter",
-    "vaccines",
-    "microchip",
-    "free_vet",
-    "low_cost_vet"
+    "vaccines"
    ],
    "city": "Carrollton",
    "street": "3201 Earhart Drive",
    "zip": "75006",
    "phone": "(972) 418-7297",
+   "website": "https://www.operationkindness.org/spay-neuter/",
    "service_area": "Carrollton, Dallas and North Texas; free dog spay/neuter in ZIP codes 75208, 75211, 75212, 75216, 75217, 75224, 75227, 75228, 75232, 75241",
    "run_by": "501(c)(3) nonprofit humane society",
-   "website": "https://www.operationkindness.org/community-initiatives/",
    "about": "Operation Kindness is a Carrollton humane society whose community team offers affordable veterinary services across North Texas. Its pet food pantry hands out free dog and cat food based on availability: drive-thru at the Carrollton shelter every Thursday and Sunday from 11am to 1pm, and at a Dallas site on the third Wednesday of each month. Dogs living in ten listed Dallas ZIP codes qualify for free spay or neuter with microchip and core vaccines, with free transport offered. Low-cost spay and neuter for dogs and cats is available by online booking, and free or low-cost vaccine and microchip clinics move to new areas each week.",
    "services": [
-    "free dog and cat food pantry",
     "free dog spay/neuter in eligible ZIP codes with microchip, rabies and parvo/distemper vaccines",
     "low-cost dog and cat spay/neuter",
+    "$15 vaccines and low-cost heartworm, FeLV/FIV tests",
+    "flea, tick and heartworm preventatives at posted prices",
+    "free pet food pantry",
     "free or low-cost vaccine and microchip pop-up clinics"
    ],
-   "eligibility": "Free dog spay/neuter is for dogs living in ZIP codes 75208, 75211, 75212, 75216, 75217, 75224, 75227, 75228, 75232 and 75241. Pantry food is free based on availability. Low-cost surgeries are open to the public.",
+   "eligibility": "Free dog spay/neuter is for dogs living in ZIP codes 75208, 75211, 75212, 75216, 75217, 75224, 75227, 75228, 75232 and 75241. Low-cost spay/neuter is listed for dogs and cats; the pantry gives temporary food help to families in need.",
    "prices": [
     {
-     "item": "canine spay, 3-29 lbs",
+     "item": "canine spay 3-29 lbs",
      "price": "$90.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "canine spay, 30-49 lbs",
+     "item": "canine spay 30-49 lbs",
      "price": "$100.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "canine neuter, 3-29 lbs",
+     "item": "canine spay 50-69 lbs",
+     "price": "$105.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 70-99 lbs",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 100+ lbs",
+     "price": "$135.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 3-29 lbs",
      "price": "$75.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "canine neuter, 30-49 lbs",
+     "item": "canine neuter 30-49 lbs",
      "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 50-69 lbs",
+     "price": "$85.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 70-99 lbs",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 100+ lbs",
+     "price": "$120.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$75.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$55.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPv vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Lepto 4 vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX SNAP heartworm test",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$10.00",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Free dog surgery: call 972-418-7297, email spayneuter@operationkindness.org or book online through the clinic's ezyVet link. Low-cost surgeries are booked online. Pantry is walk-up; an assistance application is linked on the pantry page.",
-   "hours": "Pet food pantry: Thu and Sun 11am-1pm at Carrollton; third Wednesday monthly 11am-1pm at 1771 Terre Colony Ct, Dallas",
+   "booking": "Spay/neuter: call (972) 418-7297 and press option 5, email spayneuter@operationkindness.org, or book online. Pantry: drive-thru at the Carrollton shelter, Thursdays and Sundays 11am-1pm.",
+   "hours": "Pet food pantry Thu and Sun 11am-1pm; shelter daily 11am-7pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -8388,6 +8475,141 @@
     "https://www.roundrocktexas.gov/departments/police/animal-control/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Sugar Land Trap-Neuter-Vaccinate-Return (TNVR) Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Sugar Land",
+   "phone": "281-275-2364",
+   "website": "https://sugarlandtx.gov/3056/Trap-Neuter-Vaccinate-Return-TNVR",
+   "service_area": "Sugar Land city limits",
+   "run_by": "City of Sugar Land Animal Services (city government)",
+   "about": "A city program for people who care for outdoor cat colonies in Sugar Land. Enrolled caretakers trap the cats and take them to a designated veterinary clinic, where the city provides spay or neuter surgery, the first rabies vaccination and a microchip. The cats are then returned to their colony. The city does not pay for ongoing food, medical care, rabies boosters, transportation or other colony costs. Caretakers sign up online or by calling the Animal Services officers.",
+   "services": [
+    "spay/neuter for outdoor cats",
+    "initial rabies vaccination",
+    "microchip"
+   ],
+   "eligibility": "Caretaker must be 18 or older and live within Sugar Land city limits, register the colony location with Animal Services, follow humane trapping and care guidelines, and transport the cats to and from the designated veterinarian.",
+   "prices": [],
+   "booking": "Sign up through the online form on the city page or call 281-275-2364.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "outdoor cats",
+   "src": [
+    "https://sugarlandtx.gov/3056/Trap-Neuter-Vaccinate-Return-TNVR"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Sugar Land Veterinary Specialists & 24 Hour Emergency Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Sugar Land",
+   "street": "1515 Lake Pointe Pkwy",
+   "zip": "77478",
+   "phone": "281-491-7800",
+   "website": "https://slvetspecialists.com/",
+   "service_area": "Sugar Land and Fort Bend County",
+   "run_by": "private veterinary specialty and emergency hospital",
+   "about": "A private specialty and emergency animal hospital in Sugar Land whose site says emergency services are open 24/7 every day of the week, with specialty teams seen Monday to Friday 8am-6pm. It is a full-price hospital, listed for round-the-clock emergency care. The site describes payment options including cards, a payment plan with smaller monthly payments and CareCredit financing for purchases of $200 or more, subject to credit approval.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "specialty care by appointment or referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergencies: walk-ins welcome, or call 281-491-7800; specialty visits by appointment.",
+   "hours": "Emergency services open 24/7 every day; specialty teams Mon-Fri 8am-6pm",
+   "open_24h_confirmed": true,
+   "payment": "Accepts major credit and debit cards and cash; offers a payment plan and CareCredit financing for purchases of $200 or more, subject to credit approval.",
+   "species": "dogs and cats",
+   "src": [
+    "https://slvetspecialists.com/",
+    "https://slvetspecialists.com/payment-options/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "VEG Veterinary Emergency Group Sugar Land",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Sugar Land",
+   "street": "13607 University Boulevard",
+   "zip": "77479",
+   "phone": "(346) 788-1029",
+   "website": "https://www.veg.com/lp/sugar-land",
+   "service_area": "Sugar Land and Fort Bend County",
+   "run_by": "Veterinary Emergency Group (private emergency hospital)",
+   "about": "Private emergency and urgent care hospital on University Boulevard in Sugar Land. The site describes it as a 24/7 emergency room and urgent care clinic for pets, including exotics, handling problems from accident wounds and vomiting to complex surgeries, and invites owners to call and speak with a veterinarian. This is a full-price hospital, listed for its round-the-clock emergency care.",
+   "services": [
+    "24/7 emergency room",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (346) 788-1029 to speak with a veterinarian before or on the way in.",
+   "hours": "Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotics",
+   "src": [
+    "https://www.veg.com/lp/sugar-land"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Sugar Land Animal Services Microchipping Program",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Sugar Land",
+   "phone": "281-275-2900",
+   "website": "https://sugarlandtx.gov/2531/Microchipping-Program",
+   "service_area": "Open to everyone regardless of residency",
+   "run_by": "City of Sugar Land Animal Services (city government)",
+   "about": "Sugar Land Animal Services offers pet microchipping to the public for a small fee that the city says is well below what a veterinary office charges. The service is open to everyone, whether or not they live in Sugar Land, and appointments are required. Residents pay a lower fee than non-residents. The city's program page also explains what a microchip is, how it is implanted without surgery or anesthesia, and that the chip stores only an identification number and does not track location.",
+   "services": [
+    "pet microchipping by appointment",
+    "open to residents and non-residents"
+   ],
+   "eligibility": "Available to everyone regardless of residency; appointment required.",
+   "prices": [
+    {
+     "item": "microchip, Sugar Land resident",
+     "price": "$15.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, non-resident",
+     "price": "$20.75",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment required; contact Sugar Land Animal Services through the city.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://sugarlandtx.gov/2531/Microchipping-Program",
+    "https://sugarlandtx.gov/2665/Programs-Events"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11081,6 +11303,102 @@
      "Emergency Animal Hospital of Crystal Falls",
      "https://www.emergencyvetcrystalfalls.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Carrollton": {
+   "date": "2026-12-20",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Operation Kindness Humane Society Community Initiatives",
+     "https://www.operationkindness.org/",
+     "updated"
+    ],
+    [
+     "North Texas Emergency Pet Clinic",
+     "https://ntepc.com/",
+     "page would not load"
+    ],
+    [
+     "City of Carrollton Animal Services",
+     "https://www.cityofcarrollton.com/departments/departments-a-f/animal-services/about-5353",
+     "page would not load"
+    ],
+    [
+     "Texas Coalition for Animal Protection (TCAP)",
+     "https://texasforthem.org/",
+     "page would not load"
+    ],
+    [
+     "Mazie's Mission Veterinary Hospital",
+     "https://www.mazies-mission.org/",
+     "page would not load"
+    ],
+    [
+     "SPCA of Texas Russell H. Perry Pet Pantry",
+     "https://www.spca.org/resources/pet-needs/support-to-keep-your-pet/faqs-for-spca-of-texas-pet-pantry/",
+     "already have"
+    ],
+    [
+     "Denton Animal Support Foundation",
+     "https://dasf.squarespace.com/financial-assistance",
+     "already have"
+    ],
+    [
+     "Dallas Dog (Dallas Dog Request Support)",
+     "https://www.dallasdog.org/request-support",
+     "page would not load"
+    ]
+   ]
+  },
+  "Sugar Land": {
+   "date": "2026-12-20",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "Sugar Paws Pet Pantry (City of Sugar Land)",
+     "https://sugarlandtx.gov/2906/Sugar-Paws-Pet-Pantry",
+     "already have"
+    ],
+    [
+     "Sugar Land Animal Services Microchipping Program",
+     "https://sugarlandtx.gov/2531/Microchipping-Program",
+     "recorded"
+    ],
+    [
+     "Sugar Land Trap-Neuter-Vaccinate-Return (TNVR) Program",
+     "https://sugarlandtx.gov/3056/Trap-Neuter-Vaccinate-Return-TNVR",
+     "recorded"
+    ],
+    [
+     "Fort Bend County Animal Services Free Vaccine and Microchip Clinics",
+     "https://www.fortbendcountytx.gov/government/departments/health-and-human-services/animal-services",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://www.houstonhumane.org/clinic",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Sugar Land Veterinary Specialists & 24 Hour Emergency Care",
+     "https://slvetspecialists.com/",
+     "recorded"
+    ],
+    [
+     "VEG Veterinary Emergency Group Sugar Land",
+     "https://www.veg.com/lp/sugar-land",
+     "recorded"
     ]
    ]
   }
