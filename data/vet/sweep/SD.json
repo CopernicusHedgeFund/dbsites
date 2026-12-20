@@ -387,42 +387,55 @@
    "name": "Aberdeen Area Humane Society",
    "kinds": [
     "microchip",
-    "pet_food"
+    "pet_food",
+    "spay_neuter"
    ],
    "city": "Aberdeen",
    "street": "2511 385th Ave S",
    "zip": "57401",
    "phone": "(605) 226-1200",
    "website": "https://www.anewleashonlife.net",
-   "service_area": "Northern South Dakota; state directory lists Brown, Brookings, Beadle, Clark, Codington, Day, Deuel, Grant, Hamlin, Kingsbury, Marshall, Roberts and Spink counties",
+   "service_area": "Northern South Dakota",
    "run_by": "nonprofit humane society (501c3)",
    "about": "Nonprofit shelter just southwest of Aberdeen serving northern South Dakota. It takes in strays and owner surrenders, places animals for adoption and investigates reports of animal cruelty. The public can book a microchip appointment at the shelter, and a gift certificate for one can be bought. The site's menu also lists a food bank and a Spay Neuter Assistance Program; those two pages blocked the page reader in this run, so no prices or rules are recorded for them.",
    "services": [
+    "Spay Neuter Assistance Program (SNAP) discount certificates",
     "microchipping by appointment",
-    "food bank (listed on the site menu and by the state directory)",
-    "Spay Neuter Assistance Program (listed on the site menu; details not read)",
+    "pet food assistance",
     "adoption",
     "owner surrender",
     "cruelty investigation"
    ],
-   "eligibility": "State directory lists the shelter as open to all.",
+   "eligibility": "SNAP: one spay or neuter per household per year; pet must have current vaccinations as required by the veterinary clinic. Pet food: contact the shelter if you cannot provide food for your pets.",
    "prices": [
+    {
+     "item": "SNAP certificate toward a neuter (cat or dog)",
+     "price": "$80 discount",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "SNAP certificate toward a spay (cat or dog)",
+     "price": "$100 discount",
+     "as_shown": "December 2026"
+    },
     {
      "item": "microchip (by appointment only)",
      "price": "$50 plus tax",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call 605-226-1200 or visit during shelter hours; microchips are by appointment only.",
+   "booking": "SNAP: book the surgery with your own veterinarian, call the shelter during business hours to request a certificate, and hand it to the vet the morning of surgery. 20 certificates are available each month. Pet food: call, email or message the shelter; it supplies one week of food and continues while the need lasts. Microchips are by appointment.",
    "hours": "Mon closed, Tue-Sat 1:00pm-5:00pm, Sun 1:00pm-4:00pm",
    "open_24h_confirmed": false,
-   "payment": "",
-   "species": "dogs, cats and other animals",
+   "payment": "The owner pays the rest of the surgery cost after the certificate discount.",
+   "species": "dogs and cats",
    "src": [
     "https://www.anewleashonlife.net",
     "https://www.anewleashonlife.net/microchip",
     "https://www.anewleashonlife.net/contact",
-    "https://dakotaathome.sd.gov/search/2e2a0f7f-b731-52b7-992b-6d944fa1dcf2"
+    "https://dakotaathome.sd.gov/search/2e2a0f7f-b731-52b7-992b-6d944fa1dcf2",
+    "https://www.anewleashonlife.net/snap",
+    "https://www.anewleashonlife.net/foodbank"
    ],
    "checked": "December 2026"
   },
@@ -435,16 +448,16 @@
    ],
    "city": "Aberdeen",
    "website": "https://browncoprl.wixsite.com/bcprl",
-   "service_area": "Aberdeen and Brown County",
+   "service_area": "Aberdeen and Brown County; Ipswich and Groton drop-offs must be scheduled a few days ahead",
    "run_by": "nonprofit rescue (501(c)(3))",
-   "about": "Foster-based dog and cat rescue in Aberdeen with no shelter building. It runs a grant-funded monthly pet food bank so that people who are struggling can keep feeding their pets instead of surrendering them. The state's Dakota At Home directory also says the group has a spay and neuter program for veterans, disabled people and low-income owners; the group's own pages did not give details of that program.",
+   "about": "Foster-based dog and cat rescue in Aberdeen with no shelter building. Its grant-funded pet food bank gives temporary help to veterans, elderly and disabled people and low-income families so pets can stay in their homes. It provides about one month of food for up to 4 pets per household and typically supplies Purina dog or cat chow. Food goes out as needed, by drop-off or pick-up.",
    "services": [
     "pet food bank",
     "adoption and foster"
    ],
-   "eligibility": "Proof of unemployment, income status, SNAP or TANF, or disability, plus valid ID; recipients 18 or older; pets must be companions, not for breeding or sale; pets must be spayed or neutered unless a vet documents a medical reason; pets must be part of the family with inside shelter. Reviewed case by case.",
+   "eligibility": "Proof of unemployment, income status, SNAP or TANF, or disability, with valid ID; recipients 18 or older; pets must be companions, not for breeding or sale; pets must be spayed or neutered unless a vet documents a medical reason; no additional animals taken on while receiving help. Each request is reviewed case by case.",
    "prices": [],
-   "booking": "Request food through the Pet Food Bank page; a representative contacts you to arrange drop-off or pick-up. Food is distributed as needed. Food donations are not accepted.",
+   "booking": "Fill in the application from the Pet Food Bank page and email it to the group or mail it to its Aberdeen address; a representative then arranges drop-off or pick-up. Food donations are not accepted.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
@@ -626,6 +639,24 @@
      "Pet Rescue League",
      "https://browncoprl.wixsite.com/bcprl",
      "already have"
+    ]
+   ]
+  },
+  "Aberdeen": {
+   "date": "2026-12-20",
+   "examined": 2,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Aberdeen Area Humane Society",
+     "https://www.anewleashonlife.net",
+     "updated"
+    ],
+    [
+     "Pet Rescue League",
+     "https://browncoprl.wixsite.com/bcprl",
+     "updated"
     ]
    ]
   }
