@@ -661,11 +661,11 @@
    "state": "TX",
    "name": "Texas Humane Heroes Low-Cost Clinic",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "euthanasia"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Leander",
    "street": "10930 E. Crystal Falls Parkway",
@@ -729,6 +729,91 @@
     {
      "item": "spay/neuter appointment deposit",
      "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 3-year (with current certification)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP plus lepto vaccine, annual (dog)",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine, annual (dog)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine (dog)",
+     "price": "$68",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test (dog)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rattlesnake vaccine (dog, plus vet tech fees)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine, annual (cat)",
+     "price": "$19",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$23",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV/heartworm test (cat)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "tick and flea preventative, 3-month supply",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dewclaw removal, detached (per claw)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "gastropexy",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cherry eye repair (per eye)",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pyometra surgery (includes spay)",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "in-house bloodwork, starting rate",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "urinalysis",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "domestic health or travel certificate, first",
+     "price": "$125",
      "as_shown": "December 2026"
     }
    ],
