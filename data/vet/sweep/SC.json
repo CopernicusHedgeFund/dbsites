@@ -2339,6 +2339,172 @@
     "https://www.kindkeeper.org/faq"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Healthy Pets Spay, Neuter, and Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "dental"
+   ],
+   "city": "Rock Hill",
+   "street": "858 Riverview Road",
+   "zip": "29730",
+   "phone": "(803) 327-7387",
+   "website": "https://healthypetsspayneuter.com/",
+   "service_area": "Rock Hill, Fort Mill and surrounding York County area",
+   "run_by": "independent veterinary clinic that describes itself as a low-cost spay/neuter and wellness clinic",
+   "about": "A Rock Hill veterinary clinic that calls itself a low-cost spay/neuter and wellness clinic. It performs spay and neuter surgery for dogs and cats on a drop-off basis and also gives wellness exams, vaccines, heartworm and fecal testing, microchips, nail trims and dental services. Surgery prices are posted by weight for dogs and as flat packages for cats, and the clinic sells puppy and kitten wellness packages that include a discount on later spay or neuter surgery. It also lists a feral cat package.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "feral cat spay/neuter package",
+    "wellness exams",
+    "rabies and core vaccines",
+    "heartworm and feline combo testing",
+    "fecal exams",
+    "microchipping with registration",
+    "dental services",
+    "puppy and kitten packages"
+   ],
+   "eligibility": "Patients 12 weeks and older must be current on rabies, or get the vaccine at the appointment. Pre-operative bloodwork is required for patients 7 years and older. Every patient needs an office visit with a clinic doctor at least once a year to receive wellness services or prescriptions.",
+   "prices": [
+    {
+     "item": "cat spay package",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (surgery, rabies, ear tip)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-25 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 26-50 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 51-75 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 76-100 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 101+ lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-25 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 26-50 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 51-75 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 76-100 lbs",
+     "price": "$170",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 101+ lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-operative bloodwork (patients 7 years and older)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "non-well exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine, 1 year or 3 year",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test with blood draw fee",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package",
+     "price": "$225",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book by phone, by email at the clinic address on its site, or through its online pet portal. Surgery drop-off is 7:30-8 am Monday to Wednesday (occasionally Thursday), pick-up 3-3:45 pm. Deposits are required for surgery and dental appointments; 2 business days' notice is required to cancel or reschedule. Wellness visits are often booked 1-2 weeks ahead.",
+   "hours": "Mon-Thu 7:30am-4:30pm; Fri 8am-1pm; closed Dec 24-25 and Dec 31-Jan 1 for the holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://healthypetsspayneuter.com/",
+    "https://healthypetsspayneuter.com/surgery-prices/",
+    "https://healthypetsspayneuter.com/wellness-services-pricing/",
+    "https://healthypetsspayneuter.com/contact-us/",
+    "https://healthypetsspayneuter.com/puppy-kitten-packages/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
