@@ -2497,6 +2497,66 @@
     "https://www.fixadoptsave.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Arizona Humane Society Bridge the Gap and Pet Owner Assistance",
+   "kinds": [
+    "bill_help",
+    "euthanasia"
+   ],
+   "city": "Phoenix",
+   "phone": "602-997-7585",
+   "website": "https://www.azhumane.org/resources-to-keep-your-pet/",
+   "service_area": "Maricopa County, including Peoria and Anthem",
+   "run_by": "nonprofit humane society",
+   "about": "The Arizona Humane Society runs a Bridge the Gap program for pet owners in crisis. A community support coordinator helps owners find Maricopa County resources so pets can stay in their homes, and the county's financial-assistance list says the society also awards funding to connect owners with care; the application is online. Separately, the county's end-of-life list says the society offers low-cost euthanasia and cremation at its South Mountain, Sunnyslope and Papago Park campuses, with pricing on its website.",
+   "services": [
+    "Bridge the Gap help for owners in crisis",
+    "funding awards to connect owners with pet care",
+    "low-cost euthanasia and cremation"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 602-997-7585; funding application is online at the society's resources page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.maricopa.gov/6324",
+    "https://www.maricopa.gov/6341",
+    "https://www.maricopa.gov/6549"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Arizona Animal Welfare League Medical Miracle Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Phoenix",
+   "phone": "602-273-6852",
+   "website": "https://aawl.org/medicalmiraclefund",
+   "service_area": "Maricopa County",
+   "run_by": "nonprofit animal welfare league (AAWL)",
+   "about": "The Arizona Animal Welfare League's Medical Miracle Fund helps offset the cost of specialized medical cases that go beyond routine spay and neuter surgeries and vaccinations. Maricopa County Animal Care and Control lists the fund among its vet-care financial assistance resources. The league's own site page for the fund did not describe application steps when read, so contact the league directly for how to apply.",
+   "services": [
+    "help with costs of specialized medical cases beyond routine spay/neuter and vaccines",
+    "financial assistance for pet owners"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the league at 602-273-6852.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.maricopa.gov/6324"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3053,6 +3113,112 @@
      "Southern Arizona Animal Food Bank",
      "https://southernarizonaanimalfoodbank.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Anthem": {
+   "date": "2026-12-20",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Maricopa County Animal Care and Control resource lists",
+     "https://www.maricopa.gov/6345",
+     "already have"
+    ],
+    [
+     "AAWL Saturday Community Vet Clinic",
+     "https://aawl.org/cvc-services",
+     "already have"
+    ],
+    [
+     "Metro Pet Spay & Neuter",
+     "https://metropetaz.com/",
+     "closed"
+    ],
+    [
+     "Lovet Pet Healthcare",
+     "https://www.lovet.com/markets/phoenix-az/",
+     "not low-cost"
+    ],
+    [
+     "Arizona Humane Society",
+     "https://www.azhumane.org/",
+     "page would not load"
+    ],
+    [
+     "AAWL Medical Miracle Fund",
+     "https://aawl.org/medicalmiraclefund",
+     "recorded"
+    ],
+    [
+     "Arizona Humane Society Bridge the Gap",
+     "https://www.azhumane.org/resources-to-keep-your-pet/",
+     "recorded"
+    ],
+    [
+     "Easy Vet",
+     "https://www.easyvet.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Peoria": {
+   "date": "2026-12-20",
+   "examined": 10,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Maricopa County Animal Care and Control resource lists",
+     "https://www.maricopa.gov/6345",
+     "already have"
+    ],
+    [
+     "AAWL Saturday Community Vet Clinic",
+     "https://aawl.org/cvc-services",
+     "already have"
+    ],
+    [
+     "Metro Pet Spay & Neuter",
+     "https://metropetaz.com/",
+     "closed"
+    ],
+    [
+     "Lovet Pet Healthcare",
+     "https://www.lovet.com/markets/phoenix-az/",
+     "not low-cost"
+    ],
+    [
+     "Arizona Humane Society",
+     "https://www.azhumane.org/",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Peoria",
+     "https://bluepearlvet.com/hospital/peoria-az/",
+     "already have"
+    ],
+    [
+     "Dr. Kelly's Surgical Unit Peoria",
+     "https://www.drkellysvet.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital West Peoria",
+     "https://www.banfield.com/veterinarians/az/peoria/wpe",
+     "not low-cost"
+    ],
+    [
+     "AAWL Medical Miracle Fund",
+     "https://aawl.org/medicalmiraclefund",
+     "recorded"
+    ],
+    [
+     "Arizona Humane Society Bridge the Gap",
+     "https://www.azhumane.org/resources-to-keep-your-pet/",
+     "recorded"
     ]
    ]
   }
