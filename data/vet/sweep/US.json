@@ -431,6 +431,58 @@
     "https://help-a-pet.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "US",
+   "name": "Friends of Animals Spay/Neuter Certificate Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "1-800-321-7387",
+   "website": "https://friendsofanimals.org/spay-neuter/",
+   "service_area": "nationwide; certificates used at participating veterinarians",
+   "run_by": "national nonprofit",
+   "about": "Friends of Animals sells low-cost spay and neuter certificates for cats and dogs that are redeemed at participating private veterinarians across the country. A certificate covers a routine surgery with a basic pre-exam, anesthesia, pain relief, hospitalization if needed and stitch removal. Owners get the certificate by mail first, then book with a participating vet found by zip code. Vets set their own prices for extras, and certificates expire after 12 months.",
+   "services": [
+    "spay and neuter certificates for dogs",
+    "spay and neuter certificates for cats"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male cat certificate",
+     "price": "$132",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat certificate",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog certificate",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog certificate",
+     "price": "$330",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Order the certificate online or call 1-800-321-PETS (7387), M-F 9-5 EST; it is mailed. Do not book with a vet until it arrives.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://friendsofanimals.org/get-a-certificate-spay-neuter-certificate/",
+    "https://friendsofanimals.org/spay-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
