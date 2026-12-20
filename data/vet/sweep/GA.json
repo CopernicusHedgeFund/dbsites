@@ -4822,17 +4822,23 @@
      "item": "impound fee",
      "price": "$20",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "owner surrender, per dog or cat",
+     "price": "$25",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Call the shelter during business hours to schedule a feral cat appointment.",
-   "hours": "",
+   "hours": "Microchipping for the public Mon-Fri 12:30pm-4:30pm and Sat 9am-4pm; feral cat drop-off Tue and Thu 8:00-8:30am, pick-up 4:00-4:30pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://carrollcountyga.gov/574/Community-Cat-Release-Program",
     "https://carrollcountyga.gov/624/FAQ",
-    "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees"
+    "https://carrollcountyga.gov/601/SHELTER-FEES-Resourcesfees",
+    "https://carrollcountyga.gov/189/Animal-Services"
    ],
    "checked": "December 2026"
   },
