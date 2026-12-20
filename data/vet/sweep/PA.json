@@ -5623,6 +5623,186 @@
     "https://www.poconopetpantry.org/about"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Scranton Spay/Neuter Division (Wilkes-Barre Clinic)",
+   "kinds": [
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Wilkes-Barre",
+   "street": "588 Hazle St",
+   "zip": "",
+   "phone": "",
+   "website": "https://scrantonspayneuter.org/",
+   "service_area": "Wilkes-Barre and Scranton area; clinic days at Wilkes-Barre and Nay Aug Park in Scranton",
+   "run_by": "subsidy of St. Cats & Dogs Inc., a 501(c)3 animal welfare nonprofit",
+   "about": "A cats-only spay and neuter clinic that took over from Eastern PA Animal Alliance on June 1, 2026, at the same locations. It holds surgery days at 588 Hazle St in Wilkes-Barre (appointment required for every cat, pet or community cat) and at Nay Aug Park in Scranton. Vaccines are given only at the time of surgery. Community cats come in humane traps and are ear-tipped; one trapped cat per colony may walk in on designated TNR days at the Scranton site.",
+   "services": [
+    "spay and neuter for pet cats",
+    "trap-neuter-return for community cats",
+    "rabies and FVRCP vaccines at time of surgery",
+    "microchip with lifetime registration",
+    "FIV/FeLV testing",
+    "flea treatment",
+    "nail trim"
+   ],
+   "eligibility": "Cats only; pet cats must be at least 3 lbs or 3 months old. Open to pet owners and trappers of community cats.",
+   "prices": [
+    {
+     "item": "TNR for community cats (spay/neuter, rabies, FVRCP, ear tip)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet cat spay/neuter with rabies and FVRCP vaccines",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (lifetime registration)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "IDEXX SNAP FIV/FeLV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Effipro flea treatment (1.5 lbs+)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Provecta flea treatment (5 lbs+)",
+     "price": "$8",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's appointment link on its Schedule page; new openings are released as they become available. Drop-off 8:30-9:30 AM on clinic days, pickup later the same day. Email scrantonspayneuter@gmail.com with questions.",
+   "hours": "Wilkes-Barre clinic Mondays by appointment (December 2026 dates: 7, 14, 21, 28); drop-off 8:30-9:30 AM",
+   "open_24h_confirmed": false,
+   "payment": "Cash only, due at morning check-in.",
+   "species": "cats",
+   "src": [
+    "https://scrantonspayneuter.org/",
+    "https://scrantonspayneuter.org/services-and-pricing/",
+    "https://scrantonspayneuter.org/schedule/",
+    "https://scrantonspayneuter.org/tnr/",
+    "https://www.epaaonline.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Peaceable Kingdom Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "dental",
+    "microchip"
+   ],
+   "city": "Whitehall",
+   "street": "1049 MacArthur Rd",
+   "zip": "18052",
+   "phone": "610-432-2532",
+   "website": "https://www.lvpeaceablekingdom.info/vet-clinic",
+   "service_area": "Lehigh Valley; also serves people who trap feral cats",
+   "run_by": "Peaceable Kingdom animal shelter, Whitehall PA",
+   "about": "The Peaceable Kingdom animal shelter in Whitehall runs a low-cost spay and neuter clinic for dogs and cats, working with animal welfare groups and veterinarians. It does over 300 surgeries a year and also takes feral cats in traps for TNR. Schedules fill quickly, a deposit is required, and animals with respiratory infections are not accepted. Basic dental work is offered by appointment.",
+   "services": [
+    "dog and cat spay/neuter",
+    "trap-neuter-return for feral cats",
+    "dental cleaning and extractions",
+    "microchips",
+    "FeLV/FIV and 4DX tests",
+    "nail trim, ear cleaning and worming meds"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "TNR (rabies and FVRCP vaccines, fluids, ear tip)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (male)",
+     "price": "$150-$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$180-$280",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, male under 60 lbs",
+     "price": "$210-$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, male over 60 lbs",
+     "price": "$260-$335",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, female under 60 lbs",
+     "price": "$255-$335",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, female over 60 lbs",
+     "price": "$280-$380",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "basic dental",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental extraction",
+     "price": "$25 per extraction",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "full extraction dental",
+     "price": "$800-$900",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter at 610-432-2532 extension 1 for information, pricing and appointments. Deposit required: $50 dog, $25 cat, $100 dental; 48 hours notice needed for a refund. Pets over 5 years old need a $40 dental exam and $65 bloodwork before dental.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash and credit card accepted; CareCredit not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lvpeaceablekingdom.info/vet-clinic",
+    "https://www.lvpeaceablekingdom.info/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6798,6 +6978,87 @@
      "Pocono Animal Welfare Society",
      "https://www.poconoanimalwelfare.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Tamaqua": {
+   "date": "2026-12-20",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Carbon County Friends of Animals",
+     "https://ccfoa.info/",
+     "not low-cost"
+    ],
+    [
+     "Carbon County Animal Shelter",
+     "https://www.carboncountypa.gov/services/animal_shelter_k9.php",
+     "no prices or services published"
+    ],
+    [
+     "Hillside SPCA",
+     "https://www.hillsidespca.com/",
+     "already have"
+    ],
+    [
+     "No Nonsense Neutering",
+     "https://www.nnnlv.org/",
+     "already have"
+    ],
+    [
+     "The Pet Care Clinic",
+     "https://www.thepetcareclinic.org/",
+     "already have"
+    ],
+    [
+     "Peaceable Kingdom Low-Cost Spay/Neuter Clinic",
+     "https://www.lvpeaceablekingdom.info/",
+     "recorded"
+    ]
+   ]
+  },
+  "Wilkes Barre": {
+   "date": "2026-12-20",
+   "examined": 7,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SPCA of Luzerne County",
+     "https://www.spcaluzernecounty.org/",
+     "already have"
+    ],
+    [
+     "Scranton Spay/Neuter Division (formerly Eastern PA Animal Alliance)",
+     "https://scrantonspayneuter.org/",
+     "recorded"
+    ],
+    [
+     "Eastern PA Animal Alliance",
+     "https://www.epaaonline.org/",
+     "closed"
+    ],
+    [
+     "PetVet Wellness Center",
+     "https://petvet.vippetcare.com/",
+     "page would not load"
+    ],
+    [
+     "The Pet Care Clinic",
+     "https://www.thepetcareclinic.org/",
+     "already have"
+    ],
+    [
+     "No Nonsense Neutering",
+     "https://www.nnnlv.org/",
+     "already have"
+    ],
+    [
+     "Peaceable Kingdom Low-Cost Spay/Neuter Clinic",
+     "https://www.lvpeaceablekingdom.info/",
+     "recorded"
     ]
    ]
   }
