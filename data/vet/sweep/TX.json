@@ -8168,6 +8168,72 @@
     "https://bluepearlvet.com/hospital/spring-tx/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Bryan Animal Center Free Microchip and Rabies Events and Spay/Neuter Vouchers",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Bryan",
+   "street": "2207 Finfeather Rd.",
+   "zip": "77801",
+   "phone": "979-209-5260",
+   "website": "https://www.bryantx.gov/animal-services/animal-center/",
+   "service_area": "City of Bryan residents (Bryan-College Station area)",
+   "run_by": "City of Bryan animal services",
+   "about": "The City of Bryan's animal center holds free microchip and one-year rabies vaccination events four times a year, in March, May, August and November, at different city parks, for pets owned by Bryan residents. It also issues a limited number of spay/neuter vouchers each fiscal year, first come first served, redeemable only through the Aggieland Humane Society mobile unit. The center sells HomeAgain microchips at other times and helps owners who must surrender a pet.",
+   "services": [
+    "free microchips at quarterly events",
+    "free rabies vaccinations at quarterly events",
+    "spay/neuter vouchers",
+    "HomeAgain microchips",
+    "owner surrender assistance"
+   ],
+   "eligibility": "Events are for animals owned by Bryan residents. Vouchers: owned household dog or cat (not a community or feral cat, not brought in a humane trap), owner and pet inside Bryan city limits (not the extraterritorial jurisdiction), government-issued ID plus a BTU bill as proof, maximum four vouchers per household and one issued at a time, pet at least 4 months old and at least 2 pounds.",
+   "prices": [],
+   "booking": "Check the Animal Center webpage for event details and registration; the next listed free microchip and rabies vaccination events are March 13, 2027 and May 8, 2027, both 8 a.m. to noon. Voucher application is on the city's Services We Provide page; call 979-209-5260.",
+   "hours": "Mon noon-4pm (reclaiming animals or looking for lost pets only); Tue-Fri noon-6pm; Sat noon-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bryantx.gov/animal-services/animal-center/",
+    "https://www.bryantx.gov/animal-services/animal-center/services/",
+    "https://www.bryantx.gov/news/posts/bryan-animal-center-serves-the-community-with-free-microchips-rabies-vaccinations/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "BCS Spay Neuter Project",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "College Station",
+   "phone": "(979) 393-0043",
+   "website": "https://bcsspay.org/",
+   "service_area": "Brazos County (Bryan-College Station)",
+   "run_by": "nonprofit spay/neuter and cat rescue group",
+   "about": "BCS Spay Neuter Project is a Bryan-College Station nonprofit that helps people in Brazos County locate low-cost spay and neuter assistance for pets. It also runs a trap-neuter-return program for feral and community cats and fosters and adopts out socialized cats and kittens from those colonies. Its site reports more than 4,200 animals spayed or neutered and more than 800 cats adopted.",
+   "services": [
+    "spay and neuter assistance referrals",
+    "trap-neuter-return for community cats",
+    "cat foster and adoption"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact by phone at (979) 393-0043 or through the contact page on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and dogs",
+   "src": [
+    "https://bcsspay.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
