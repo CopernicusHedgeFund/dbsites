@@ -8319,6 +8319,39 @@
     "https://bcsspay.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "North Dallas Veterinary Emergency & Specialty Hospital",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Frisco",
+   "street": "9560 Legacy Drive, Suite 200",
+   "zip": "75033",
+   "phone": "(469) 598-1944",
+   "website": "https://www.ndvesh.com/",
+   "service_area": "Frisco, Prosper, McKinney, Little Elm and the greater North Dallas area",
+   "run_by": "private emergency and specialty hospital",
+   "about": "A newly built emergency and specialty veterinary hospital of more than 13,000 square feet in Frisco. Its own site lists emergency care, critical care, surgery, nephrology and urology, and dialysis therapies, and shows every day of the week as open 24 hours. It is a full-price hospital, recorded here as a round-the-clock option for Prosper-area owners facing an emergency; its site lists a separate payment options page. Outpatient kidney and urinary appointments are offered on Wednesdays.",
+   "services": [
+    "24-hour emergency care",
+    "critical care",
+    "surgery",
+    "nephrology and urology",
+    "dialysis and extracorporeal therapies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (469) 598-1944 or arrive for emergency care; the site says emergency and critical care are available 24/7.",
+   "hours": "Open 24 hours, Monday to Sunday",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.ndvesh.com/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10930,6 +10963,87 @@
     [
      "Animal Emergency Clinic North East",
      "https://animalemergencyclinicne.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Prosper": {
+   "date": "2026-12-20",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Collin County Animal Services Low Cost Vaccination Clinics",
+     "https://www.collincountytx.gov/services/animal-services/clinics",
+     "already have"
+    ],
+    [
+     "Emergency Animal Hospital of Collin County",
+     "https://www.eahcc.com/",
+     "already have"
+    ],
+    [
+     "North Dallas Veterinary Emergency & Specialty Hospital",
+     "https://www.ndvesh.com/",
+     "recorded"
+    ],
+    [
+     "REVIVE Veterinary Emergency & Specialty Hospital of Prosper & Frisco",
+     "https://www.revivevet.com/",
+     "already have"
+    ],
+    [
+     "Frisco PAWS",
+     "https://www.friscopaws.org/",
+     "not low-cost"
+    ],
+    [
+     "Habitat 4 Paws",
+     "https://www.habitat4paws.org/",
+     "no prices or services published"
+    ],
+    [
+     "Frisco Family Services",
+     "https://friscofamilyservices.org/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Leander": {
+   "date": "2026-12-20",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Texas Humane Heroes Low-Cost Clinic",
+     "https://humaneheroes.org/low-cost-clinics/",
+     "already have"
+    ],
+    [
+     "PetVet365 Leander",
+     "https://www.petvet365.com/leander",
+     "not low-cost"
+    ],
+    [
+     "Central Texas SPCA",
+     "https://www.centraltexasspca.org/",
+     "not low-cost"
+    ],
+    [
+     "VEG Veterinary Emergency Group Cedar Park",
+     "https://veg.com/locations/texas/cedar-park",
+     "already have"
+    ],
+    [
+     "Williamson County Regional Animal Shelter",
+     "https://www.wilcotx.gov/163/Animal-Shelter",
+     "page would not load"
+    ],
+    [
+     "Emergency Animal Hospital of Crystal Falls",
+     "https://www.emergencyvetcrystalfalls.com/",
      "page would not load"
     ]
    ]
