@@ -30,8 +30,8 @@
    "name": "AAWL Saturday Community Vet Clinic",
    "kinds": [
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "Phoenix",
    "street": "30 N 40th Pl",
@@ -39,32 +39,31 @@
    "phone": "(602) 358-7267",
    "website": "https://aawl.org/cvc-services",
    "service_area": "Phoenix metro",
-   "run_by": "nonprofit no-kill shelter (Arizona Animal Welfare League)",
+   "run_by": "Arizona Animal Welfare League and SPCA",
    "about": "The Arizona Animal Welfare League runs a preventive-care community clinic on Saturdays. Mornings are for low-cost vaccine appointments and afternoons are for wellness exams and quick technician services such as nail trims. It focuses on routine care and is not a full-service hospital; complex needs, advanced diagnostics and surgery are referred to other providers. Appointments are booked online or with help by phone or email.",
    "services": [
-    "dog and cat vaccine packages",
+    "vaccine clinic",
     "wellness exams",
     "microchips",
     "flea, tick and heartworm prevention",
-    "heartworm and FeLV/FIV testing",
     "nail trims",
     "anal gland expression"
    ],
-   "eligibility": "No income requirement stated. Stray or community cats cannot be accommodated; aggressive pets are handled only if the veterinarian is willing.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "dog core package (rabies, DA2PP, bordetella, oral dewormer)",
+     "item": "dog core vaccine package (rabies, DA2PP, bordetella, oral dewormer)",
      "price": "$55",
      "as_shown": "December 2026"
     },
     {
-     "item": "individual dog vaccine (rabies, DA2PP, bordetella, lepto)",
+     "item": "cat core vaccine package (rabies, FVRCP, FeLV, oral dewormer)",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "individual vaccine, dog (rabies, DA2PP, bordetella, lepto)",
      "price": "$22 each",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat core package (rabies, FVRCP, FeLV, oral dewormer)",
-     "price": "$55",
      "as_shown": "December 2026"
     },
     {
@@ -98,13 +97,23 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "FeLV/FIV test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "nail trim",
      "price": "$15",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression",
+     "price": "$20",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online for vaccines, wellness exams or technician services, or ask the clinic team by phone or email. Vaccine appointments are in five-minute slots; arrive 10 minutes early.",
-   "hours": "Saturdays 8am-6pm (closed 12-1pm); vaccines 8am-12pm, wellness 1pm-6pm",
+   "booking": "Book online; limited walk-ins each week.",
+   "hours": "Saturday 8am-6pm, closed 12-1pm (vaccines 8am-12pm, wellness 1pm-6pm)",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -2390,6 +2399,104 @@
     "https://onceuponapaw.org/vet-help"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "BluePearl Pet Hospital Avondale",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Avondale",
+   "street": "13034 W Rancho Santa Fe Blvd. Ste. 101",
+   "zip": "85392",
+   "phone": "623.385.4555",
+   "website": "https://bluepearlvet.com/hospital/avondale-az/",
+   "service_area": "Avondale, Litchfield Park, Tolleson, Buckeye and the surrounding southwest Phoenix metro area",
+   "run_by": "BluePearl Pet Hospital (private hospital network)",
+   "about": "Full-service animal hospital in Avondale that lists emergency care as available 24/7 with no appointment needed; owners are asked to call ahead so the team can prepare. Specialty care is by appointment and usually by referral from the pet's regular vet. The hospital opened in 2009 and has an oxygen kennel, two ultrasound machines, surgical suites and an in-house laboratory. The site links to CareCredit for paying bills.",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment",
+    "surgery",
+    "in-house laboratory"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency: call ahead and walk in, no appointment needed. Specialty: request an appointment, usually by referral.",
+   "hours": "Emergency 24/7",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit link on site",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/hospital/avondale-az/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "VCA Valley Animal Hospital and Emergency Center",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Tucson",
+   "street": "",
+   "zip": "",
+   "phone": "520-748-0331",
+   "website": "https://vcahospitals.com/valley-tucson/specialty/hospital",
+   "service_area": "Tucson and southern Arizona, including Marana, Oro Valley and Vail",
+   "run_by": "VCA Animal Hospitals (private hospital network)",
+   "about": "Full-service hospital in Tucson whose own page lists every day of the week as open 24 hours and calls itself a 24/7 emergency care facility, with nights, weekends and holidays included. It serves Tucson and nearby communities such as Marana, Oro Valley, Vail and Benson. Services listed include emergency and urgent care, surgery, advanced imaging, hospitalization, routine dentistry and primary care. It also sells a CareClub monthly wellness plan that includes unlimited exams and free emergency exams.",
+   "services": [
+    "24/7 emergency and urgent care",
+    "surgery",
+    "diagnostic imaging",
+    "hospitalization",
+    "dentistry",
+    "primary care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or walk in for emergencies.",
+   "hours": "Open 24 hours, Monday to Sunday",
+   "open_24h_confirmed": true,
+   "payment": "CareClub monthly wellness plan",
+   "species": "",
+   "src": [
+    "https://vcahospitals.com/valley-tucson/specialty/hospital"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AZ",
+   "name": "Fix.Adopt.Save. Spay Neuter Assistance Maricopa County",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Phoenix",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.fixadoptsave.org/",
+   "service_area": "Maricopa County",
+   "run_by": "Alliance for Companion Animals, a collaboration of seven local animal welfare organizations",
+   "about": "Initiative begun in 2012 that brings together seven Maricopa County animal welfare organizations, called the Alliance for Companion Animals, to expand adoptions, fostering and access to spay/neuter. Its site says it and its partners offer affordable and accessible spay/neuter services, resources and programs for pet owners facing financial hardship. The site also has pages for member locations, community events and specials, and vaccination and microchip events. Funding comes from grants and collaborating charitable trusts.",
+   "services": [
+    "affordable spay/neuter referrals",
+    "community vaccination and microchip events"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See member locations and events pages on the site.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fixadoptsave.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -2850,6 +2957,102 @@
      "Desert Ark Veterinary Care",
      "https://www.desertarkvet.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Avondale": {
+   "date": "2026-12-20",
+   "examined": 8,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "BluePearl Pet Hospital Avondale",
+     "https://bluepearlvet.com/hospital/avondale-az/",
+     "recorded"
+    ],
+    [
+     "Petz Place",
+     "https://petzplace.com/pages/low-cost-vet-services",
+     "page would not load"
+    ],
+    [
+     "Dr. Kelly's Surgical Unit",
+     "https://www.drkellysvet.com/",
+     "already have"
+    ],
+    [
+     "PAWS The Modern Spay Neuter Clinic",
+     "https://www.azpaws.org/",
+     "already have"
+    ],
+    [
+     "Metro Pet Spay and Neuter",
+     "https://www.metropetaz.com/",
+     "closed"
+    ],
+    [
+     "AAWL Saturday Community Vet Clinic",
+     "https://aawl.org/cvc-services",
+     "updated"
+    ],
+    [
+     "Fix.Adopt.Save.",
+     "https://www.fixadoptsave.org/",
+     "recorded"
+    ],
+    [
+     "City of Avondale Animal Control",
+     "https://www.avondaleaz.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Tortolita": {
+   "date": "2026-12-20",
+   "examined": 8,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "UrgentVet Oro Valley",
+     "https://urgentvet.com/location/oro-valley-az/",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Oro Valley",
+     "https://www.veg.com/locations/arizona/oro-valley-tucson",
+     "no prices or services published"
+    ],
+    [
+     "VCA Valley Animal Hospital and Emergency Center",
+     "https://vcahospitals.com/valley-tucson/specialty/hospital",
+     "recorded"
+    ],
+    [
+     "Humane Society of Southern Arizona",
+     "https://hssaz.org/resources/pet-food-assistance/",
+     "already have"
+    ],
+    [
+     "Marana Animal Services",
+     "https://maranaaz.gov/news/2020/3/2/marana-animal-services-provides-spay-amp-neuter-clinic",
+     "page would not load"
+    ],
+    [
+     "Community Food Bank of Southern Arizona",
+     "https://www.communityfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Pima Animal Care Center",
+     "https://www.pima.gov/2147/Pima-Animal-Care-Center",
+     "page would not load"
+    ],
+    [
+     "Southern Arizona Animal Food Bank",
+     "https://southernarizonaanimalfoodbank.org/",
+     "page would not load"
     ]
    ]
   }
