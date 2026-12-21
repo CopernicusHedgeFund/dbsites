@@ -301,6 +301,101 @@
     "https://www.gbhs.org/resources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Monte's Wellness Clinic (Greater Huntsville Humane Society)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Huntsville",
+   "street": "2812 Johnson Rd SW",
+   "zip": "35805",
+   "phone": "256-881-8081",
+   "website": "https://ghhs.org/pet-wellness-clinic/",
+   "service_area": "Huntsville and Madison County; pop-up clinics in Madison County",
+   "run_by": "nonprofit humane society, with South Huntsville Veterinary Hospital",
+   "about": "A monthly reduced-rate wellness clinic run by the Greater Huntsville Humane Society together with a partner veterinary hospital for low-income pet owners. It covers routine care only: exams, vaccines, microchips and parasite preventives. Sick animals are sent to an outside vet. Spay and neuter vouchers are also offered. Service is first come, first served, and not every animal may be seen before the cutoff.",
+   "services": [
+    "wellness exams",
+    "rabies vaccine",
+    "FVRCP, FeLV, DHLPP and bordetella vaccines",
+    "heartworm test",
+    "microchips",
+    "Revolution preventative",
+    "spay and neuter vouchers"
+   ],
+   "eligibility": "Photo ID, proof of need (such as a letter from Medicare, Food Stamps or WIC) and household income below $40,000. Limit of 3 pets per client per clinic. All pets must get a rabies vaccine unless documentation from another vet is shown.",
+   "prices": [
+    {
+     "item": "wellness exam",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline bundle (exam and vaccines)",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bundle (exam and vaccines)",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHLPP vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Revolution preventative",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-in, first come first served. Sign-up with a volunteer starts at 8:55 AM (the page also says sign-ups run 9:00 AM to 11:30 AM). Call 256-881-8081 with questions.",
+   "hours": "2nd Saturday of each month, 9:00 AM-11:30 AM",
+   "open_24h_confirmed": false,
+   "payment": "Payment due before leaving; cash and credit only, no checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ghhs.org/pet-wellness-clinic/",
+    "https://ghhs.org/hours-contact-2/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
