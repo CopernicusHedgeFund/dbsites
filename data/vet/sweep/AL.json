@@ -489,6 +489,46 @@
     "https://ghhs.org/kings-community-kitchen/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Mobile SPCA Spay/Neuter Voucher and Coupon Program",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Mobile",
+   "street": "620 Zeigler Circle West",
+   "zip": "36608",
+   "phone": "(251) 633-3531",
+   "website": "https://www.mobilespca.org/",
+   "service_area": "Mobile County; dog vouchers limited to zip codes 36541, 36544 and 36587",
+   "run_by": "nonprofit humane society (Mobile SPCA, 501(c)(3))",
+   "about": "The Mobile SPCA is a no-kill nonprofit humane society in Mobile. Besides adoptions, it helps owners afford spay and neuter surgery. Income-qualified dog owners in three listed zip codes can get a DogsTrust spay/neuter voucher by appointment. Anyone else can request a $10 off coupon that works at a list of partner veterinary hospitals in the Mobile area, and an online spay/neuter assistance application is offered for people who still need help.",
+   "services": [
+    "DogsTrust spay/neuter vouchers for dogs",
+    "$10 off spay/neuter coupon honored by partner veterinary hospitals",
+    "online spay/neuter assistance application",
+    "preferred veterinarian list for spay/neuter"
+   ],
+   "eligibility": "Dog voucher: must live in zip code 36541, 36544 or 36587 (proof: current driver's license or utility bill) and be on Medicaid, WIC, SNAP or disability, or at or under 250% of the federal poverty level (proof: prior-year tax return, pay stubs, or Medicaid or disability award letter). Vouchers are for dogs only.",
+   "prices": [
+    {
+     "item": "spay/neuter coupon discount",
+     "price": "$10 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (251) 633-3531 to make an appointment for a voucher; call the office to have the $10 coupon emailed; online spay/neuter assistance application available on the site.",
+   "hours": "Office: Tue, Wed, Fri 9-5:30; Thu 9-noon; Sat 9-3; closed Mon and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mobilespca.org/spay-and-neuter/",
+    "https://www.mobilespca.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
