@@ -948,31 +948,91 @@
    "state": "GA",
    "name": "West Georgia Spay Neuter Clinic",
    "kinds": [
+    "low_cost_vet",
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
    "city": "Douglasville",
-   "street": "5971 Sutton Drive",
+   "street": "5971 Sutton Dr",
+   "zip": "30135",
    "phone": "678-840-8072",
-   "website": "https://www.westgeorgiaspayneuter.com/",
-   "service_area": "Douglasville and west Georgia",
-   "run_by": "nonprofit spay/neuter clinic",
+   "website": "http://www.westgeorgiaspayneuter.com/",
+   "service_area": "Douglasville and west Georgia; feral cats accepted Tuesdays and Wednesdays",
+   "run_by": "501(c)(3) nonprofit spay/neuter clinic",
    "about": "A stand-alone, high-volume spay and neuter clinic in Douglasville operating since 2007, off Hwy 5. It performs spay and neuter surgery and offers affordable vaccines and periodic vaccine clinics. It does not see sick or injured animals or offer euthanasia and is not affiliated with other clinics or shelters. Appointments are booked by phone only. Its site lists a financial help page and a feral cat package, and notes a 3% surcharge on credit cards.",
    "services": [
-    "spay and neuter",
-    "affordable vaccines",
+    "dog and cat spay and neuter",
+    "feral cat package",
     "vaccine clinics",
-    "feral cat package"
+    "microchip with lifetime registration",
+    "heartworm and flea prevention",
+    "heartworm and FeLV/FIV tests"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Phone only: 678-840-8072.",
-   "hours": "",
+   "eligibility": "Public pricing for everyone; some assistance programs it lists have their own rules (for example a Carroll County program for people on government assistance).",
+   "prices": [
+    {
+     "item": "male dog under 50 lbs, surgery package",
+     "price": "$172.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog under 50 lbs, surgery package",
+     "price": "$187.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat surgery package",
+     "price": "$100.00/$115.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat surgery package",
+     "price": "$110.00/$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (in trap, ear tip and rabies included)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine (12 weeks or older)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPv vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery appointments by phone or in person with a $25.00 deposit applied to the exam. Vaccine clinics by appointment only with a $15.00 deposit per pet that covers the exam; dates on the clinic's Facebook events.",
+   "hours": "Business hours 7:00 AM to 3:00 PM; phone hours 9:00 AM to 2:00 PM; closed one Friday per month.",
    "open_24h_confirmed": false,
-   "payment": "3% surcharge when paying by credit card; cash or debit encouraged.",
-   "species": "",
+   "payment": "3% surcharge on credit cards; does not accept CareCredit.",
+   "species": "dogs and cats",
    "src": [
-    "https://www.westgeorgiaspayneuter.com/"
+    "https://www.westgeorgiaspayneuter.com/",
+    "http://www.westgeorgiaspayneuter.com/spay-neuter-services-pricing.php",
+    "http://www.westgeorgiaspayneuter.com/vaccine-clinics.php",
+    "http://www.westgeorgiaspayneuter.com/contact-west-georgia.php",
+    "http://www.westgeorgiaspayneuter.com/spay-neuter-financial-resources.php"
    ],
    "checked": "December 2026"
   },
@@ -5544,6 +5604,105 @@
     "https://www.humanesocietyofvaldosta.org/faq/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "West Mobile Vet (West Georgia Mobile Spay Neuter Clinic)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "mobile_clinic",
+    "microchip",
+    "dental"
+   ],
+   "city": "Douglasville",
+   "phone": "770-942-4984",
+   "website": "http://www.westmobilevet.com/",
+   "service_area": "Douglas County, Carroll County, Newnan and Peachtree City, on a posted weekly stop schedule",
+   "run_by": "private mobile veterinary clinic",
+   "about": "A mobile clinic that calls itself a low-cost spay and neuter service and visits four west Georgia stops each week: Peachtree City on Tuesdays, Douglasville on Wednesdays, Newnan on Thursdays and Carrollton on Fridays. Surgery drop-off is in the early morning by appointment, while vaccines, check-ups and sick visits are taken without an appointment at midday. It also lists low-cost vaccines, blood work, heartworm testing and treatment, dental cleaning, microchips and house calls. Scheduling is fastest by text message.",
+   "services": [
+    "cat spay and neuter",
+    "dog neuter",
+    "low-cost vaccines",
+    "microchips",
+    "heartworm testing and treatment",
+    "dental cleaning",
+    "blood work",
+    "house calls (fee starts at $200, services charged extra)"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$100, plus $10 required oral pain meds",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$130, plus $10 required oral pain meds",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, male under 30 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, male 31-50 lbs",
+     "price": "$250+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine with spay or neuter",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine without surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "exam fee when no surgery that day",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Scheduling is required for surgery and dental work, preferably by text to 770-942-4984. Walk-ins for vaccines, check-ups and sick visits at the posted stops. Dogs over 50 lbs do not fit the mobile unit and the site says it no longer performs dog spays.",
+   "hours": "Walk-ins 11am-3pm at each stop; surgery drop-off 8-8:15am. Douglasville stop: Wednesdays, 2105 Mack Rd (park/ball fields). Closed Thanksgiving and Christmas weeks.",
+   "open_24h_confirmed": false,
+   "payment": "Major debit and credit cards and cash; $5 processing fee on credit cards.",
+   "species": "dogs and cats",
+   "src": [
+    "http://www.westmobilevet.com/",
+    "http://www.westmobilevet.com/id27.html",
+    "http://www.westmobilevet.com/id29.html",
+    "http://www.westmobilevet.com/id6.html",
+    "http://www.westmobilevet.com/id4.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6762,6 +6921,82 @@
      "Humane Society of Cobb County",
      "https://www.humanesocietyofcobbcounty.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Cartersville": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bartow Rescue & Resources",
+     "https://bestfriends.org/es/partners/bartow-rescue-resources",
+     "already have"
+    ],
+    [
+     "Bartow County Animal Control Income-Based Pet Assistance",
+     "https://www.petfinder.com/member/us/ga/cartersville/bartow-county-animal-control-ga953/",
+     "already have"
+    ],
+    [
+     "SpayGeorgia",
+     "https://www.petinsurancereview.com/amp/find-a-vet/ga/cartersville/spay-georgia-inc",
+     "already have"
+    ],
+    [
+     "Etowah Valley Humane Society",
+     "https://www.petfinder.com/shelters/GA191.html",
+     "no prices or services published"
+    ],
+    [
+     "City of Cartersville Animal Control",
+     "https://www.cityofcartersville.org/node/7033",
+     "page would not load"
+    ],
+    [
+     "Animal Medical Center",
+     "https://www.petsbest.com/veterinarians/GA/Cartersville/animal-medical-center-7225",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Douglasville": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Douglas County Humane Society",
+     "https://triceratops-ruby-82n3.squarespace.com",
+     "already have"
+    ],
+    [
+     "West Georgia Spay Neuter Clinic",
+     "http://www.westgeorgiaspayneuter.com/",
+     "updated"
+    ],
+    [
+     "West Mobile Vet",
+     "http://www.westmobilevet.com/",
+     "recorded"
+    ],
+    [
+     "Douglas County Animal Services",
+     "https://douglascountyga.gov/979/Community-Cats",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Douglasville",
+     "https://www.banfield.com/veterinarians/ga/douglasville/dgl",
+     "not low-cost"
+    ],
+    [
+     "PetVet Vaccination Clinic",
+     "https://www.petinsurancereview.com/find-a-vet/ga/douglasville/petvet-vaccination-clinic",
+     "no prices or services published"
     ]
    ]
   }
