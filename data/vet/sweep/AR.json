@@ -343,10 +343,10 @@
    "name": "Kitties and Kanines Veterinary Clinic (Pet Resource Center)",
    "kinds": [
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "pet_food"
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Fort Smith",
    "street": "4300 Phoenix Avenue",
@@ -365,7 +365,7 @@
     "trap-neuter-release for community cats",
     "free pet food for owners in need"
    ],
-   "eligibility": "Spay/neuter surgery is not done on flat-faced breeds (Bulldog, French Bulldog, Pug, Pekingese, Persian) or Great Danes; those pets need a full-service vet. Proof of a current rabies vaccine from a vet is required or the clinic vaccinates during surgery for $20.",
+   "eligibility": "Spay/neuter surgery is not done on flat-faced breeds (Bulldog, French Bulldog, Pug, Pekingese, Persian) or Great Danes; those pets need a full-service vet. Proof of a current rabies vaccine from a vet is required or the clinic vaccinates during surgery for $20. Fort Smith residents who need financial help can request a $100 city voucher covering rabies, microchip and spay/neuter surgery when booking; a government ID or Fort Smith utility bill proves residency. A grant-funded voucher for residents outside Fort Smith takes $20 off cat surgery and $40 off dog surgery.",
    "prices": [
     {
      "item": "dog spay/neuter under 25 lbs",
