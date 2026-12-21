@@ -5943,6 +5943,242 @@
     "https://bluepearlvet.com/hospital/pittsburgh-north-pa/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Spay It Forward Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Greensburg",
+   "street": "545 Rugh St, Suite 5000",
+   "zip": "15601",
+   "phone": "724-572-7174",
+   "website": "https://www.spayitforwardclinic.com/",
+   "service_area": "Southwestern Pennsylvania",
+   "run_by": "nonprofit animal welfare organization",
+   "about": "Spay It Forward is a nonprofit clinic in Greensburg that offers high-volume, low-cost spay and neuter surgery plus vaccinations and walk-in wellness care for dogs and cats. It also works with rescues on trap-neuter-vaccinate-return for community cats. Surgery is by advance appointment with a deposit, and appointment slots for the next month are added at the end of each month. Vaccines are given on scheduled clinic days, mostly walk-in.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter (dogs up to 60 lbs)",
+    "vaccination clinics for dogs and cats",
+    "walk-in wellness exams",
+    "microchips",
+    "flea, ear mite and worm treatment",
+    "fecal, heartworm and tick-disease testing",
+    "trap-neuter-vaccinate-return for community cats"
+   ],
+   "eligibility": "No income requirement stated. Dogs over 60 lbs are not currently accepted for spay/neuter. Proof of prior vaccination (a certificate, not just a tag) is needed for 3-year vaccines.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 0-30 lbs",
+     "price": "$220 - $250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$270 - $300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 0-30 lbs",
+     "price": "$175 - $225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$240 - $300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year (vaccine clinic)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year (vaccine clinic)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic service fee per animal",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterinary exam, one animal (walk-in wellness)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (walk-in wellness)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (with spay/neuter or vaccine clinic)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book spay/neuter appointments online in advance; a non-refundable deposit ($150 for dogs) reserves the slot. Vaccine clinics are mostly walk-in on scheduled dates posted on the clinic schedule page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card (4% card fee); Venmo or CashApp for vaccine clinics (2% Venmo fee). No checks.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spayitforwardclinic.com/",
+    "https://www.spayitforwardclinic.com/feline-spay-neuter",
+    "https://www.spayitforwardclinic.com/copy-of-new-page",
+    "https://www.spayitforwardclinic.com/general-7",
+    "https://www.spayitforwardclinic.com/services-3",
+    "https://www.spayitforwardclinic.com/what-we-do"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Erie Animal Network Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Erie",
+   "street": "1158 W 26th St",
+   "zip": "16508",
+   "phone": "",
+   "website": "https://www.erieanimalnetwork.com/",
+   "service_area": "Erie County, PA",
+   "run_by": "volunteer-run nonprofit cat shelter",
+   "about": "Erie Animal Network, a volunteer-run free-roam cat shelter founded in 2011, operates a community pet food bank to help owners keep their pets and reduce surrenders. Distribution is on Saturday mornings every other week at the shelter. Owners sign up through the contact form on the website. The group also lends feral-cat caretaker support, including free straw bedding for outdoor cats.",
+   "services": [
+    "community pet food bank",
+    "free straw bedding for feral and outdoor community cats",
+    "feral cat caretaker support and TNVR assistance"
+   ],
+   "eligibility": "Sign up through the contact page; no income rules stated.",
+   "prices": [],
+   "booking": "Contact Erie Animal Network through the website to sign up for the food bank.",
+   "hours": "Pet food bank every other Saturday at 9am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets (cat and dog food as available)",
+   "src": [
+    "https://www.erieanimalnetwork.com/",
+    "https://www.erieanimalnetwork.com/resources",
+    "https://www.erieanimalnetwork.com/contact"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Companion Animal Coalition Veterinary Assistance Grants",
+   "kinds": [
+    "bill_help",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Erie",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.companionanimalcoalition.org/",
+   "service_area": "Erie, PA area",
+   "run_by": "nonprofit animal rescue (founded 2023)",
+   "about": "Companion Animal Coalition, an Erie-area nonprofit begun in 2023, gives grants to eligible pet-owning families toward veterinary costs, including spay/neuter, vaccinations, microchipping, prescription medications and emergency care. Its site reports more than $30,000 in grants to pet owners. It also runs community cat trap-neuter-return help and a resource navigator for people who need affordable vet care or pet food.",
+   "services": [
+    "veterinary assistance grants",
+    "spay/neuter, vaccine and microchip help for eligible families",
+    "emergency veterinary care assistance",
+    "community cat trap-neuter-return support",
+    "resource navigator for affordable care and pet food"
+   ],
+   "eligibility": "Eligible families only; apply through the online grant request form. Specific income rules are not stated on the pages read.",
+   "prices": [],
+   "booking": "Submit the Grant Request Form linked on the website; contact by email at the address on the contact page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.companionanimalcoalition.org/",
+    "https://www.companionanimalcoalition.org/resources/",
+    "https://www.companionanimalcoalition.org/about/",
+    "https://www.companionanimalcoalition.org/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Action For Animals Humane Society Low Cost Spay and Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Latrobe",
+   "street": "386 Route 217",
+   "zip": "15650",
+   "phone": "724-539-2544",
+   "website": "https://www.afashelter.org/low-cost-spay-neuter/",
+   "service_area": "In-house clinic at the shelter in Latrobe, Westmoreland County",
+   "run_by": "nonprofit humane society",
+   "about": "Action For Animals Humane Society, a no-kill shelter in Latrobe that has operated since 1983, runs an in-house spay and neuter clinic staffed by its own veterinarians for owned dogs and cats. Surgery is available by appointment only, and appointments are booked by phone rather than by email or online. Cat prices are published, while dog surgery is priced by weight and quoted over the phone. Vaccinations, leukemia and heartworm tests and microchips can be added for extra fees on the day of surgery.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter priced by weight",
+    "add-on vaccinations",
+    "leukemia and heartworm tests",
+    "microchips"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male cat neuter",
+     "price": "$60",
+     "as_shown": "prices effective 07/24/24, site read December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$90",
+     "as_shown": "prices effective 07/24/24, site read December 2026"
+    },
+    {
+     "item": "female cat spay, if pregnant (additional)",
+     "price": "$40",
+     "as_shown": "prices effective 07/24/24, site read December 2026"
+    },
+    {
+     "item": "soiled cat carrier cleaning fee",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 724-539-2544 to schedule; no email or online booking. Leave a voicemail if no answer; calls are returned within 48 hours.",
+   "hours": "Spay/neuter clinic by appointment only; lobby Mon-Sat 9am-4pm; closed Sunday and holidays",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card (extra fee, 3% from January 1, 2026). No checks or debit cards.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.afashelter.org/low-cost-spay-neuter/",
+    "https://www.afashelter.org/about-us/",
+    "https://afashelter.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7280,6 +7516,92 @@
      "Township of Cranberry",
      "https://www.cranberryco.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Greensburg": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Spay It Forward Clinic",
+     "https://www.spayitforwardclinic.com/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Westmoreland County",
+     "https://westmorelandhumanesociety.com/",
+     "already have"
+    ],
+    [
+     "Action For Animals Humane Society",
+     "https://afashelter.org/",
+     "recorded"
+    ],
+    [
+     "Fix'N Wag'N Westmoreland County",
+     "https://www.fixnwagn.com/westmoreland-county",
+     "already have"
+    ],
+    [
+     "Pennsylvania Animal Wellness and Surgery",
+     "https://www.pennsylvaniaanimalwellnessandsurgery.com/",
+     "not low-cost"
+    ],
+    [
+     "Westmoreland Food Bank",
+     "https://www.westmorelandfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Hannastown Veterinary Center",
+     "https://heartandpaw.com/locations/hannastown-veterinary-center",
+     "page would not load"
+    ]
+   ]
+  },
+  "Erie": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Erie Humane Society Pet Wellness Clinic",
+     "https://eriehumanesociety.org/clinic/",
+     "already have"
+    ],
+    [
+     "Erie Animal Network",
+     "https://www.erieanimalnetwork.com/",
+     "recorded"
+    ],
+    [
+     "Companion Animal Coalition",
+     "https://www.companionanimalcoalition.org/",
+     "recorded"
+    ],
+    [
+     "The ANNA Shelter Wellness Centers",
+     "https://www.theannashelter.com/anna-wellness-centers",
+     "no prices or services published"
+    ],
+    [
+     "ANNA CARES Pet Food Pantry",
+     "https://www.theannashelter.com/anna-cares-program",
+     "already have"
+    ],
+    [
+     "Because You Care",
+     "https://www.becauseyoucare.org/",
+     "already have"
+    ],
+    [
+     "Fix'N Wag'N Erie County",
+     "https://www.fixnwagn.com/erie-county",
+     "already have"
     ]
    ]
   }
