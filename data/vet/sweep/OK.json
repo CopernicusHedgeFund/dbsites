@@ -205,34 +205,34 @@
    "state": "OK",
    "name": "Tulsa SPCA Clinic",
    "kinds": [
+    "dental",
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
     "pet_food",
-    "euthanasia",
-    "dental"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Tulsa",
    "street": "2910 Mohawk Blvd",
    "zip": "74110",
    "phone": "918-428-7722",
    "website": "https://tulsaspca.org/",
-   "service_area": "Tulsa and surrounding areas; pet food pantry limited to City of Tulsa residents",
-   "run_by": "nonprofit SPCA, funded by donors with no government funding",
-   "about": "Tulsa SPCA runs a public low-cost clinic on Mohawk Boulevard with three parts: a walk-in vaccine clinic, an appointment-only preventative care clinic for exams and minor problems, and weekly spay and neuter surgery. It does not treat emergencies. Cats must arrive in carriers and dogs on a leash or in a carrier. The shelter also runs a pet food pantry for City of Tulsa households facing financial hardship.",
+   "service_area": "Tulsa and surrounding areas",
+   "run_by": "nonprofit SPCA",
+   "about": "The Tulsa SPCA runs a low-cost veterinary clinic with three parts: a walk-in vaccine clinic, a preventative care clinic by appointment (exam, minor illness, diagnostics, dental cleaning, euthanasia) and weekly spay and neuter surgery. It does not treat emergencies. Spay and neuter requests are submitted online and approved or denied by email; appointments are released one month at a time. Surgery is not offered for pets six years or older.",
    "services": [
     "spay and neuter for dogs and cats",
-    "walk-in low-cost vaccine clinic",
-    "preventative care exams and minor treatment",
+    "walk-in low-cost vaccines",
     "microchips",
     "heartworm and FeLV/FIV testing",
-    "flea, tick and heartworm preventatives",
+    "wellness exams",
     "basic dental cleaning",
+    "x-rays",
     "euthanasia with exam",
-    "pet food pantry"
+    "flea, tick and heartworm preventives"
    ],
-   "eligibility": "Open to the public. Spay/neuter: appointment requests are approved or denied by email; no surgery on animals six years old or older; dogs at least 5 pounds and cats at least 2 pounds per the spay/neuter page; current rabies vaccination required. Pet food pantry: City of Tulsa residents with proof of residency, one pickup per household every 30 days.",
+   "eligibility": "Open to the public. All animals must have a current rabies vaccination (proof from a veterinarian, or one is given for $10). Surgery: dogs at least 5 pounds (clinic FAQ says dogs 8 weeks old), cats at least 2 pounds, no pets six years of age or older. Cats must be in carriers (one per carrier for surgery); dogs on leashes or in carriers.",
    "prices": [
     {
      "item": "dog neuter",
@@ -255,6 +255,11 @@
      "as_shown": "October 2026"
     },
     {
+     "item": "pregnant spay extra fee",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "rabies vaccine 1 year (dog or cat)",
      "price": "$10",
      "as_shown": "October 2026"
@@ -265,8 +270,23 @@
      "as_shown": "October 2026"
     },
     {
-     "item": "DA2PPV 1 year (dog)",
+     "item": "DA2PPV distemper/parvo 1 year (dog)",
      "price": "$14",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "DA2PPV distemper/parvo 3 year (dog)",
+     "price": "$35",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "DAPPV/Lepto (dog)",
+     "price": "$18",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "Bordetella intranasal (dog)",
+     "price": "$18",
      "as_shown": "October 2026"
     },
     {
@@ -275,8 +295,23 @@
      "as_shown": "October 2026"
     },
     {
+     "item": "FeLV vaccine (cat)",
+     "price": "$22",
+     "as_shown": "October 2026"
+    },
+    {
      "item": "microchip",
      "price": "$12",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$18",
+     "as_shown": "October 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$26",
      "as_shown": "October 2026"
     },
     {
@@ -293,12 +328,17 @@
      "item": "euthanasia (exam included)",
      "price": "$60",
      "as_shown": "October 2026"
+    },
+    {
+     "item": "x-ray (two views)",
+     "price": "$60",
+     "as_shown": "October 2026"
     }
    ],
-   "booking": "Vaccine clinic is walk-in only. Preventative care and spay/neuter are by appointment booked online; spay/neuter appointments are released one month at a time. Pet food pantry: complete the online application before arriving.",
-   "hours": "Vaccine clinic Tue & Fri 9:30am-3:30pm and second Saturday 9:30am-3:30pm; preventative care Mon & Thu by appointment; closed 12:30-1:30pm for lunch",
+   "booking": "Vaccine clinic is walk-in only. Preventative care and spay/neuter are booked online through the clinic's scheduling page; spay/neuter requests are approved by email. Spay/neuter check-in is 7:30-8:00 a.m. for dogs and 8:00-8:30 a.m. for cats.",
+   "hours": "Vaccine clinic: Tue and Fri 9:30am-3:30pm and second Saturday 9:30am-3:30pm; preventative care: Mon and Thu 9am-4pm by appointment; closed 12:30-1:30pm for lunch",
    "open_24h_confirmed": false,
-   "payment": "Vaccine clinic accepts cash or credit card, no checks.",
+   "payment": "Cash or credit card; no checks.",
    "species": "dogs and cats",
    "src": [
     "https://tulsaspca.org/",
@@ -307,7 +347,9 @@
     "https://tulsaspca.org/low-cost-vaccine-clinic/",
     "https://tulsaspca.org/spayneuter/",
     "https://tulsaspca.org/request-for-assistance/",
-    "https://tulsaspca.org/preventative-care/"
+    "https://tulsaspca.org/preventative-care/",
+    "https://tulsaspca.org/clinic/services-pricing/",
+    "https://tulsaspca.org/clinic-faqs/"
    ],
    "checked": "December 2026"
   },
@@ -851,6 +893,100 @@
    "src": [
     "https://stillwaterok.gov/187/Get-Involved",
     "https://stillwaterok.gov/591/Animal-Welfare"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Tulsa SPCA Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Tulsa",
+   "street": "2910 Mohawk Blvd",
+   "zip": "74110",
+   "phone": "918-428-7722",
+   "website": "https://tulsaspca.org/request-for-assistance/",
+   "service_area": "City of Tulsa residents",
+   "run_by": "nonprofit SPCA",
+   "about": "The Tulsa SPCA gives donated pet food to households facing financial hardship through its Request for Assistance program. The program also offers crates and essential supplies, and access to low-cost veterinary care while funding lasts. Households fill out an online application before arriving, or a paper one at pickup, and can collect food once every 30 days. Pickup is at the SPCA's Mohawk Boulevard location in Tulsa on four weekdays.",
+   "services": [
+    "pet food pantry",
+    "crates and essential supplies",
+    "referral to low-cost veterinary care"
+   ],
+   "eligibility": "Serves residents of the City of Tulsa; proof of Tulsa residency is required at pickup. One pickup per household every 30 days. Online application should be completed before arriving.",
+   "prices": [],
+   "booking": "Complete the online assistance application, then pick up during pantry hours.",
+   "hours": "Pet food pickup Mon, Tue, Thu, Fri 10am-12pm and 2pm-4pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://tulsaspca.org/request-for-assistance/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Lawton Animal Welfare Pet Food Assistance",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lawton",
+   "street": "2104 SW 6th Street",
+   "zip": "73501",
+   "phone": "580-581-3219",
+   "website": "https://lawtonanimalwelfare.com/",
+   "service_area": "Lawton residents",
+   "run_by": "City of Lawton animal shelter",
+   "about": "Lawton Animal Welfare, the city animal shelter, keeps donated dog and cat food and hands it out to residents who need help feeding their pets, as long as stock lasts. Its resources page also lists a Humane Society spay and neuter assistance program and the Comanche County Pet Resource Foundation, and it is the place to ask about lost pets and strays.",
+   "services": [
+    "dog and cat food assistance when in stock",
+    "referrals to local spay and neuter assistance and pet resource groups"
+   ],
+   "eligibility": "Residents may receive pet food once every 6 months while supply lasts; a valid ID and proof of residency (utility bill) are required.",
+   "prices": [],
+   "booking": "Visit the shelter in person during open hours.",
+   "hours": "Tue-Fri 11am-1pm and 2pm-5pm; Sat 10am-1pm; closed 1-2pm for lunch",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://lawtonanimalwelfare.com/faqs-1",
+    "https://www.lawtonok.gov/262"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma Veterinary Specialists",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Tulsa",
+   "street": "1501 West 78th Street South",
+   "zip": "74132",
+   "phone": "918-299-4900",
+   "website": "https://www.oklahomaveterinaryspecialists.com/",
+   "service_area": "Tulsa metro including Jenks",
+   "run_by": "private specialty and emergency hospital",
+   "about": "Oklahoma Veterinary Specialists is a Tulsa referral and specialty animal hospital. Its own site says emergency veterinarians provide care 24 hours a day, 365 days a year, and see emergencies without an appointment. The hospital also offers pet surgery, internal medicine and ophthalmology with board-certified specialists. It is a full-service specialty and emergency practice, not a low-cost clinic, so it is listed here only as a round-the-clock emergency option serving Tulsa and nearby Jenks.",
+   "services": [
+    "24-hour emergency care",
+    "pet surgery",
+    "internal medicine",
+    "ophthalmology"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency care without an appointment; call 918-299-4900.",
+   "hours": "Open 24 hours, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.oklahomaveterinaryspecialists.com/"
    ],
    "checked": "December 2026"
   }
