@@ -5743,6 +5743,67 @@
     "https://www.glynncounty.org/government/departments/animal-services/resources-pet-owners"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Gwinnett County Free Pet Food (Animal Welfare Center and Mobile Food Distributions)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Lawrenceville",
+   "street": "884 Winder Highway",
+   "zip": "30046",
+   "phone": "770.339.3200",
+   "website": "https://www.gwinnettcounty.gov/government/departments/community-services/animal-welfare",
+   "service_area": "Gwinnett County, including Duluth, Norcross, Lilburn and Snellville; pet food is handed out at the shelter and at select county mobile food distributions",
+   "run_by": "county government (Gwinnett County Animal Welfare and Enforcement)",
+   "about": "Gwinnett County lists free pet food among its food security resources. Owners can collect it at the Bill Atkinson Animal Welfare Center in Lawrenceville or look for it at selected county mobile food distributions. The county posts a quarterly schedule of those distributions at parks around the county, with a Duluth stop at Shorty Howell Park. The page does not say whether pet food is handed out at every distribution, so owners should call the shelter before going.",
+   "services": [
+    "free pet food at the animal welfare center",
+    "free pet food at select mobile food distributions"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Pick up at the shelter or ask about pet food at a mobile food distribution; call 770.339.3200 for details.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.gwinnettcounty.gov/government/departments/community-services/food-security-resources"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "VCA Dahlonega Animal Hospital Preventive Care Clinic",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Dahlonega",
+   "street": "16 Westbrook Road",
+   "zip": "30533",
+   "phone": "706-864-1005",
+   "website": "https://vcahospitals.com/dahlonega/services/preventive-care-clinic",
+   "service_area": "Dahlonega and Lumpkin County",
+   "run_by": "private veterinary hospital (VCA)",
+   "about": "A full-price hospital that describes a temporary Preventive Care Clinic on Tuesdays by appointment. During these clinic days a pet with a paid exam gets all due vaccines at half the regular price. Only the vaccines are discounted; exams, lab work, prevention products and other medications and services are charged at regular price. Space is limited and filled first come, first served. The page calls the offer temporary, so confirm with the hospital that it is still running.",
+   "services": [
+    "vaccines at 50% off with a paid exam on clinic days",
+    "discounted lifestyle vaccines"
+   ],
+   "eligibility": "Pets must receive all core vaccines; a paid examination is required.",
+   "prices": [],
+   "booking": "By appointment only, first come first served; call the hospital (online booking not available when read).",
+   "hours": "Preventive Care Clinic: Tuesdays 8:00 am-4:00 pm; hospital Mon-Fri 7:30 am-5:30 pm, alternating Saturdays 8:00 am-1:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets seen by the hospital",
+   "src": [
+    "https://vcahospitals.com/dahlonega/services/preventive-care-clinic",
+    "https://vcahospitals.com/dahlonega/hospital"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7169,6 +7230,87 @@
      "Posey Shelter Pet Promoters",
      "",
      "page would not load"
+    ]
+   ]
+  },
+  "Dahlonega": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "TLC Humane Society (Dahlonega Lumpkin County Humane Society)",
+     "https://tlchs.org/",
+     "no prices or services published"
+    ],
+    [
+     "Lumpkin County Government",
+     "https://www.lumpkincounty.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Community Helping Place",
+     "https://communityhelpingplace.org/",
+     "not low-cost"
+    ],
+    [
+     "Humane Society of Northeast Georgia",
+     "https://humanesocietyofnortheastgeorgia.org/",
+     "already have"
+    ],
+    [
+     "VCA Dahlonega Animal Hospital",
+     "https://vcahospitals.com/dahlonega/hospital",
+     "recorded"
+    ],
+    [
+     "Red Barn Veterinary Hospital",
+     "https://www.redbarnvet.com/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Duluth": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Gwinnett County Animal Welfare and Enforcement",
+     "https://www.gwinnettcounty.gov/government/departments/community-services/animal-welfare",
+     "recorded"
+    ],
+    [
+     "Planned PEThood of Georgia",
+     "https://plannedpethood.org/",
+     "already have"
+    ],
+    [
+     "Paw Project of Georgia",
+     "https://www.pawprojectofgeorgia.org/",
+     "already have"
+    ],
+    [
+     "Pet-Fixer Mobile Veterinary",
+     "https://www.pet-fixer.com/",
+     "not low-cost"
+    ],
+    [
+     "Old Peachtree Animal Clinic",
+     "https://www.oldpeachtreeanimalclinic.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Duluth",
+     "https://www.banfield.com/veterinarians/ga/duluth/dul",
+     "not low-cost"
+    ],
+    [
+     "Furkids",
+     "https://furkids.org/resources/",
+     "already have"
     ]
    ]
   }
