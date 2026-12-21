@@ -2994,6 +2994,97 @@
     "https://www.oconeehumane.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Anderson County Humane Society Low-Cost Spay Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Anderson",
+   "street": "407 Pearman Dairy Rd",
+   "zip": "29625",
+   "phone": "(864) 367-7220",
+   "website": "https://www.achsonline.com/",
+   "service_area": "Anderson County, SC; the discounted rate is for county residents",
+   "run_by": "nonprofit humane society (all-volunteer board, not part of county government or the county shelter)",
+   "about": "The Anderson County Humane Society operates a low-cost spay and neuter clinic for dogs and cats in Anderson. It reports about 100 surgeries a week and roughly 40,000 surgeries to date. Prices on its site took effect June 1, 2025. Anderson County residents with household income under $30,000 a year may qualify for discounted fees. Pets must be healthy, current on shots and at least 3 pounds. Rabies, heartworm test, DHPP and FVRCP can be added on surgery day only. No spay or neuter is offered for dogs over 100 pounds.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "rabies vaccine on surgery day",
+    "DHPP and FVRCP vaccines on surgery day",
+    "heartworm test on surgery day"
+   ],
+   "eligibility": "Discounted fees for Anderson County residents with family income under $30,000 per year; proof of income is needed for every person working in the household. Pet must be in good health, up to date on shots (bring proof) and at least 3 lbs. No dogs over 100 lbs; dogs 80 to 100 lbs may be asked for more information.",
+   "prices": [
+    {
+     "item": "dog neuter up to 50 lbs",
+     "price": "$140",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "dog neuter 51-100 lbs",
+     "price": "$180",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "dog spay up to 50 lbs",
+     "price": "$150",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "dog spay 51-75 lbs",
+     "price": "$160",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "dog spay 76-100 lbs",
+     "price": "$200",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$80",
+     "as_shown": "effective June 1, 2025; site checked December 2026"
+    },
+    {
+     "item": "rabies vaccine (if no proof)",
+     "price": "$10",
+     "as_shown": "surgery day only"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "surgery day only"
+    },
+    {
+     "item": "DHPP",
+     "price": "$10",
+     "as_shown": "surgery day only"
+    },
+    {
+     "item": "FVRCP",
+     "price": "$10",
+     "as_shown": "surgery day only"
+    }
+   ],
+   "booking": "Message the society's Facebook page for the first available date, or leave a voicemail at (864) 367-7220 (the line is not monitored live). There is also a request-an-appointment link on the site.",
+   "hours": "Tue-Thu 10:00am-2:00pm; closed Mon, Fri, Sat, Sun",
+   "open_24h_confirmed": false,
+   "payment": "Cash or debit/credit card on the day of surgery; card purchases carry a 3% fee. Surcharges may apply for overweight, pregnant, in-heat or cryptorchid pets.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.achsonline.com/",
+    "https://www.achsonline.com/services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
