@@ -396,6 +396,69 @@
     "https://ghhs.org/hours-contact-2/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Shelby Spay Neuter (Shelby Humane Society)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Columbiana",
+   "street": "381 McDow Road",
+   "zip": "35051",
+   "phone": "(205) 669-3916",
+   "website": "https://www.shelbyhumane.org/shelby-spay-neuter",
+   "service_area": "Shelby County, Alabama (includes the Hoover area within Shelby County)",
+   "run_by": "nonprofit humane society",
+   "about": "A low-cost spay and neuter program of the Shelby Humane Society, active since 2008. Surgeries are arranged through partner veterinarians and clinics and paid for in part by donations and grants, so pet owners in Shelby County pay a lower rate. The site lists other low-cost vaccine resources in the county and says its own vaccine clinic dates will be posted when scheduled.",
+   "services": [
+    "low-cost spay surgery",
+    "low-cost neuter surgery",
+    "links to other low-cost vaccine resources in Shelby County"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Contact the Shelby Humane Society at (205) 669-3916 or info@shelbyhumane.org; the site also has an appointments page.",
+   "hours": "Intake Monday-Saturday 9am-3pm, closed 11am-12pm, closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.shelbyhumane.org/shelby-spay-neuter",
+    "https://www.shelbyhumane.org/lowcost-vaccine-clinics",
+    "https://www.shelbyhumane.org/hours-of-operation"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Steel City Emergency Vets",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Hoover",
+   "phone": "(205) 413-8989",
+   "website": "https://www.steelcityemergencyvets.com/",
+   "service_area": "Birmingham metro area",
+   "run_by": "locally owned emergency animal hospital",
+   "about": "An emergency and critical care animal hospital serving the Birmingham metro area from a Hoover location. Its own site says it provides emergency and critical care 24 hours a day, 7 days a week, including all holidays. The hospital describes itself as locally owned and operated, with electronic check-in and monitoring, and says its technology helps keep emergency prices down. It lists end-of-life care among its services and accepts CareCredit and Scratch Pay financing. Owners call the clinic directly in an emergency.",
+   "services": [
+    "emergency care",
+    "critical care",
+    "end of life care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (205) 413-8989; electronic check-in is described.",
+   "hours": "24 hours a day, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit and Scratch Pay financing listed.",
+   "species": "",
+   "src": [
+    "https://www.steelcityemergencyvets.com/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
