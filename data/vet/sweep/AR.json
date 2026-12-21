@@ -18,76 +18,65 @@
    "name": "Spay Arkansas",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Springdale",
    "street": "1909 W. Huntsville Ave",
    "zip": "72762",
    "phone": "(479) 756-1100",
    "website": "https://www.spayarkansas.org/",
-   "service_area": "Northwest Arkansas; serves pet owners in need",
-   "run_by": "501(c)(3) nonprofit charity",
-   "about": "Spay Arkansas is a nonprofit clinic in Springdale, founded in 2007 and open as a clinic since 2011, that reports more than 85,000 surgeries. It offers affordable spay and neuter surgery by appointment, a monthly Saturday vaccine and microchip clinic, and donor-funded subsidy funds for veterans, bully breeds, stray cats and Chihuahuas. It does not provide full-service veterinary care.",
+   "service_area": "Northwest Arkansas, including Fayetteville",
+   "run_by": "501(c)(3) nonprofit",
+   "about": "Spay Arkansas is a nonprofit charity founded in 2007 that opened its clinic in 2011 and reports more than 85,000 surgeries. It offers affordable spay/neuter surgery by appointment, a monthly Saturday vaccine and microchip clinic, and subsidy funds for veterans, bully breeds, stray cats and chihuahuas. It does not provide full-service veterinary care, so pets with medical problems must see a regular veterinarian. The clinic sits in Springdale and is used by many Fayetteville residents, and it also sells flea and tick preventives and worming medication.",
    "services": [
     "spay and neuter for dogs and cats",
-    "feral cat spay and neuter with ear tip, no appointment needed",
-    "monthly vaccine clinic (rabies, DHPPL, kennel cough, feline RCCP)",
+    "monthly vaccine and microchip clinic",
     "microchips",
-    "heartworm and FeLV/FIV tests at surgery",
-    "flea and tick preventatives",
-    "subsidy funds (veterans, bully breeds, stray cats, Chihuahuas)"
+    "flea and tick prevention",
+    "feline FeLV/FIV/heartworm snap test",
+    "canine 4DX heartworm test"
    ],
-   "eligibility": "Surgery appointments are for pet owners in need. No income restrictions for feral cat services. Cats must weigh at least 3 lbs and dogs must be at least 4 months old; no surgery on pets older than 7 years. All adult pets must be spayed or neutered to use the vaccine clinic. Pets must pass a physical exam before surgery.",
+   "eligibility": "Spay/neuter is by appointment only (trapped feral cats need no appointment and have no income restriction). Cats must weigh at least 3 pounds and dogs be 4 months old; no surgery on pets older than 7 years. Vaccine clinic requires all adult pets to be spayed or neutered. Pets must be in good health.",
    "prices": [
     {
-     "item": "friendly cat spay or neuter",
+     "item": "friendly cat spay/neuter",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "feral cat spay or neuter",
+     "item": "feral cat spay/neuter (trapped)",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog spay or neuter",
-     "price": "$65, plus $1 per pound over 40 lbs",
+     "item": "dog spay/neuter (plus $1 per pound over 40 lbs)",
+     "price": "$65",
      "as_shown": "December 2026"
     },
     {
-     "item": "veterans fund: cat",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "veterans fund: dog",
+     "item": "bully breed spay/neuter (Payton's Bully Fund)",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "bully breed dog spay or neuter (Payton's Bully Fund)",
+     "item": "veterans' fund: cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "veterans' fund: dog",
      "price": "$35",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 1 year (dogs and cats)",
+     "item": "rabies vaccine (1 year, dogs and cats), vaccine clinic",
      "price": "$15",
      "as_shown": "December 2026"
     },
     {
-     "item": "DHPPL vaccine (dogs)",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "canine kennel cough vaccine",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "feline RCCP vaccine",
+     "item": "DHPPL, canine kennel cough or feline RCCP vaccine, each",
      "price": "$15",
      "as_shown": "December 2026"
     },
@@ -97,7 +86,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "cat snap test (heartworm, FeLV, FIV)",
+     "item": "snap test for cats (heartworm, FeLV, FIV)",
      "price": "$30",
      "as_shown": "December 2026"
     },
@@ -107,8 +96,8 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay and neuter by appointment only (trapped feral cats need none). Vaccine clinic appointments are booked online and usually open about 10 days before each monthly Saturday clinic; a non-refundable deposit is applied to services.",
-   "hours": "Surgery most Tuesdays, Wednesdays and Thursdays 7:30am-4:30pm; vaccine clinic once monthly on a Saturday",
+   "booking": "Surgery by appointment; vaccine clinic appointments (with non-refundable reservation fee applied to services) open about 10 days before each clinic date. 2026 dates listed: 9/26, 10/24, 11/14 and 12/9; 2027 schedule to be announced.",
+   "hours": "Surgery days most Tuesdays, Wednesdays and Thursdays 7:30am-4:30pm; vaccine clinic once monthly on a Saturday",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -204,6 +193,148 @@
    "src": [
     "https://www.teamfurr.org/clinic.html",
     "https://www.teamfurr.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Fayetteville Animal Services Low Cost Spay/Neuter Program",
+   "kinds": [
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Fayetteville",
+   "street": "1640 S. Armstrong Avenue",
+   "zip": "72701",
+   "phone": "479-444-3456",
+   "website": "https://www.fayetteville-ar.gov/525/Animal-Services",
+   "service_area": "City of Fayetteville residents",
+   "run_by": "City of Fayetteville Animal Services (municipal shelter)",
+   "about": "The city animal shelter in Fayetteville runs an income-based spay and neuter program with its full-time shelter veterinarian. Qualifying Fayetteville households pay $25 per pet, and a rabies vaccination is included in that fee for pets without proof of current vaccination. The shelter also microchips pets during business hours, with a reduced fee for people in the income-based program.",
+   "services": [
+    "low-cost spay and neuter surgery",
+    "rabies vaccination included for pets lacking proof of vaccination",
+    "microchipping"
+   ],
+   "eligibility": "Fayetteville residents with low-to-moderate income under the HUD federal income guidelines. Applicants complete a Spay/Neuter Application online or in person and provide proof of income (W-2, income tax statement, Social Security statement, disability statement or pay stub) and a photo ID. Dogs over 80 pounds cannot be accommodated. Limit of 3 animals per citizen in a 12-month period, with exceptions for litters if the parents are also altered. Missing more than two scheduled appointments or misrepresenting residence or income results in disqualification.",
+   "prices": [
+    {
+     "item": "spay or neuter for qualifying households (rabies vaccine included if needed)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for households in the income-based low cost program",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply online or in person at the shelter. After the application is processed, shelter staff call within 3 business days to schedule the surgery. Microchipping is available any time during business hours; call 479-444-3456.",
+   "hours": "Mon-Fri 10 a.m.-5:30 p.m.; Sat 10 a.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fayetteville-ar.gov/632/Spay-or-Neuter-Program",
+    "https://www.fayetteville-ar.gov/628/Microchipping-Clinic",
+    "https://www.fayetteville-ar.gov/525/Animal-Services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Ranger's Pantry Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fayetteville",
+   "street": "1640 S. Armstrong Avenue",
+   "zip": "72701",
+   "phone": "479-444-3456",
+   "website": "https://www.fayetteville-ar.gov/686/Rangers-Pantry-Pet-Food-Bank",
+   "service_area": "City of Fayetteville residents",
+   "run_by": "City of Fayetteville Animal Services (donation-funded)",
+   "about": "Ranger's Pantry is a donation-based pet food bank run by Fayetteville Animal Services. It started in May 2010 to keep families and pets together during financial hardship and reports helping more than 6,000 dogs and cats with over 220,000 pounds of pet food. Food is donated by businesses and residents, and every dollar of monetary gifts goes toward buying pet food. Families apply online or in person at the shelter, and the program is limited to people living inside the city limits who meet the published income guidelines.",
+   "services": [
+    "free pet food for households in financial hardship",
+    "food donation bin open 24 hours at 818 N Sang Ave"
+   ],
+   "eligibility": "Applicants must live within Fayetteville city limits and have combined household income that meets HUD low-to-moderate income guidelines. Each application needs current ID and proof of Fayetteville residency; later applications also need proof of spay/neuter for each pet.",
+   "prices": [],
+   "booking": "Apply with the online application, or in person at Animal Services, 1640 S. Armstrong Avenue.",
+   "hours": "Animal Services office: Mon-Fri 10 a.m.-5:30 p.m.; Sat 10 a.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fayetteville-ar.gov/686/Rangers-Pantry-Pet-Food-Bank"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "AniMeals (Ranger's Pantry) Pet Food for Meals on Wheels Clients",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fayetteville",
+   "street": "1640 S. Armstrong Avenue",
+   "zip": "72701",
+   "phone": "479-444-3456",
+   "website": "https://www.fayetteville-ar.gov/3884/AniMeals",
+   "service_area": "Fayetteville Meals on Wheels participants",
+   "run_by": "City of Fayetteville Animal Services",
+   "about": "AniMeals is a Ranger's Pantry program that delivers pet food each month to participants of the Fayetteville Meals on Wheels program, so home-bound people can keep feeding their pets. The food comes from community donations, and donors can adopt a family or the whole program for a month. The program covers only people already enrolled in Meals on Wheels in Fayetteville, and it is run by the same city animal services team that operates the Ranger's Pantry pet food bank and the municipal shelter on South Armstrong Avenue.",
+   "services": [
+    "monthly pet food delivery to Meals on Wheels participants",
+    "donation program where supporters can sponsor a family or the program"
+   ],
+   "eligibility": "Participants of the Fayetteville Meals on Wheels program.",
+   "prices": [],
+   "booking": "Call Animal Services at 479-444-3456 or email through the city page for details.",
+   "hours": "Mon-Fri 10 a.m.-5:30 p.m.; Sat 10 a.m.-4 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.fayetteville-ar.gov/3884/AniMeals"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Full Circle Food Pantry Pet Food (University of Arkansas)",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Fayetteville",
+   "street": "324 Stadium Dr.",
+   "zip": "72701",
+   "phone": "",
+   "website": "https://service.uark.edu/services/pantry/",
+   "service_area": "University of Arkansas and UAMS students, faculty, staff and households",
+   "run_by": "University of Arkansas Center for Community Engagement (student-led)",
+   "about": "The Jane B. Gearhart Full Circle Food Pantry is a student-led emergency food pantry at the University of Arkansas. The university announced in March 2023 that it would hand out canned, shelf-stable dog and cat food on a first-come, first-served basis to households asking for pet items. Pantry hours are posted each week during the school year, and the pantry closes for university holidays and breaks. Use is limited to people connected to the university, and questions go to a pantry email address listed on the university news page.",
+   "services": [
+    "canned and shelf-stable dog and cat food, first come first served",
+    "student-led emergency grocery pantry for the same households"
+   ],
+   "eligibility": "Anyone with a U of A or UAMS ID and their household, including students, staff, faculty, retirees and some university employees. Must be affiliated with the U of A.",
+   "prices": [],
+   "booking": "Walk in during pantry hours; questions to pantry2@uark.edu. Closed for university holidays and breaks.",
+   "hours": "Mondays 11am-3pm; Wednesdays 3pm-6pm; Thursdays 10am-2pm (closed Dec 14 - Jan 19)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://service.uark.edu/services/pantry/",
+    "https://news.uark.edu/articles/63702/attention-free-pet-food-for-university-affiliates-at-full-circle-food-pantry"
    ],
    "checked": "December 2026"
   }
