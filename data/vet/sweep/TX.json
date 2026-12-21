@@ -8930,6 +8930,100 @@
     "https://www.humanesocietyofwichitacounty.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Brenham Animal Services Trap-Neuter-Release Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Brenham",
+   "street": "1804 Longwood Drive",
+   "zip": "77833",
+   "phone": "979-337-7351",
+   "website": "https://docs.cityofbrenham.org/city_government/departments/animal_services/trap-neuter-release.php",
+   "service_area": "Washington County residents trapping on their own personal or business property within county limits",
+   "run_by": "City of Brenham Animal Services (municipal)",
+   "about": "The city animal shelter runs scheduled TNR days from October to April for community cats in Washington County. Residents trap a cat and drop it off in the morning; the cat is spayed or neutered, given a rabies vaccine and ear-tipped, then collected the same afternoon. The program itself has no charge and donations are welcome. Reservations are made online and each event is capped at 20 cats.",
+   "services": [
+    "spay or neuter of community cats",
+    "rabies vaccine for community cats",
+    "ear tip"
+   ],
+   "eligibility": "Washington County citizens trapping on their own personal or business property within county limits (other property only with written consent of the owner). Trap must be large enough for an adult cat (minimum 30-36 by 9-10 inches); squirrel traps not accepted. Limit of 2 cats per citizen per event.",
+   "prices": [
+    {
+     "item": "TNR spay/neuter, rabies vaccine and ear tip",
+     "price": "No charge (donations encouraged)",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "live trap rental",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reservations required at least 3 days before the event through the shelter's online TNR form; the form closes at 6:00 p.m. on the Monday before the event or when the 20-cat limit is reached. Cats dropped off 7:30 AM-9:30 AM and picked up 4 PM-5:15 PM on event day. Liability waiver required. 2026-27 event dates run October 23, 2026 through April 21, 2027.",
+   "hours": "Shelter: Mon, Tue, Thu, Fri 12 P-6 P; Sat 10 A-2 P; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://docs.cityofbrenham.org/city_government/departments/animal_services/trap-neuter-release.php",
+    "https://docs.cityofbrenham.org/city_government/departments/pet_adoption/index.php"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Brenham Animal Services Microchips and Community Pet Clinics",
+   "kinds": [
+    "microchip",
+    "vaccines"
+   ],
+   "city": "Brenham",
+   "street": "1804 Longwood Drive",
+   "zip": "77833",
+   "phone": "979-337-7351",
+   "website": "https://docs.cityofbrenham.org/city_government/departments/pet_adoption/index.php",
+   "service_area": "Washington County residents (for free clinics)",
+   "run_by": "City of Brenham Animal Services (municipal)",
+   "about": "The city animal shelter in Brenham microchips pets for a flat fee and has hosted free pet clinics for county residents. On October 21, 2026 it held a drive-thru clinic offering free rabies shots, free microchips and spay/neuter assistance vouchers, limited to 100 pets with pre-registration. The shelter also sells annual city pet licenses and ties the license to a current rabies vaccination.",
+   "services": [
+    "microchipping",
+    "free rabies vaccine and microchip drive-thru clinic (held October 21, 2026)",
+    "spay/neuter assistance vouchers (see the SNAP program)",
+    "pet licensing"
+   ],
+   "eligibility": "The October 21, 2026 clinic was open to Washington County residents only, domestic pets only (no feral cats), up to 3 pets per household, rabies shots for pets at least 12 weeks old.",
+   "prices": [
+    {
+     "item": "microchip at the shelter",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual city license, altered pet (initial fee)",
+     "price": "$18.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual city license, unaltered pet",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Shelter phone or walk-in during open hours; clinics required online pre-registration (opened October 12, closed October 19, 2026 or when 100 spots filled). No later clinic dates were shown.",
+   "hours": "Mon, Tue, Thu, Fri 12 P-6 P; Sat 10 A-2 P; closed Wed and Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://docs.cityofbrenham.org/city_government/departments/pet_adoption/index.php",
+    "https://docs.cityofbrenham.org/news_detail_T5_R609.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11828,6 +11922,62 @@
      "Grandview Veterinary Clinic",
      "https://www.grandviewvets.com/",
      "closed"
+    ]
+   ]
+  },
+  "Brenham": {
+   "date": "2026-12-21",
+   "examined": 4,
+   "searches": 13,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Brenham Animal Services SNAP",
+     "https://docs.cityofbrenham.org/city_government/departments/animal_services/spay_neuter_assistance_program.php",
+     "already have"
+    ],
+    [
+     "Brenham Animal Services Trap-Neuter-Release Program",
+     "https://docs.cityofbrenham.org/city_government/departments/animal_services/trap-neuter-release.php",
+     "recorded"
+    ],
+    [
+     "Brenham Animal Services Microchips and Community Pet Clinics",
+     "https://docs.cityofbrenham.org/city_government/departments/pet_adoption/index.php",
+     "recorded"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://www.dshs.texas.gov/disease-surveillance-epidemiology-section/zoonosis-control/texas-spay-neuter-program",
+     "already have"
+    ]
+   ]
+  },
+  "Burleson": {
+   "date": "2026-12-21",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Texas Coalition for Animal Protection Burleson",
+     "https://texasforthem.org/",
+     "page would not load"
+    ],
+    [
+     "Burleson Animal Services",
+     "https://burlesontx.com/503/Adoptions",
+     "page would not load"
+    ],
+    [
+     "Burleson Animal Emergency Hospital",
+     "",
+     "already have"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://www.dshs.texas.gov/disease-surveillance-epidemiology-section/zoonosis-control/texas-spay-neuter-program",
+     "already have"
     ]
    ]
   }
