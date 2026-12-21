@@ -8646,6 +8646,76 @@
     "https://allkindabilene.squarespace.com/pets-for-life"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Kerrville Pets Alive! S.A.F.E. Campus Low-Cost Pet Services",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter"
+   ],
+   "city": "Kerrville",
+   "street": "2926 Memorial Blvd",
+   "zip": "78028",
+   "phone": "844-572-7387",
+   "website": "https://kerrvillepetsalive.org/safecampus/",
+   "service_area": "Kerr County",
+   "run_by": "volunteer-run nonprofit",
+   "about": "Kerrville Pets Alive! describes its S.A.F.E. Campus as a place to offer low-cost pet services and resources, such as vaccines and spay/neuter surgeries, for low-income Kerr County residents. The campus also hosts weekend adoptions for county shelter pets and humane education. The site lists no price sheet or schedule, so call or email to ask what is currently offered.",
+   "services": [
+    "low-cost vaccines for low-income Kerr County residents",
+    "low-cost spay and neuter surgeries for low-income Kerr County residents"
+   ],
+   "eligibility": "Low-income Kerr County residents.",
+   "prices": [],
+   "booking": "Call 844-572-7387 or email info@kerrvillepetsalive.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://kerrvillepetsalive.org/safecampus/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Kerr County Animal Control Free Microchips",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Kerrville",
+   "street": "199 Spur 100",
+   "zip": "78028",
+   "phone": "830-257-3100",
+   "website": "https://kerrcountytx.gov/kerr-county-all-departments/kerr-county-animal-services",
+   "service_area": "Kerr County residents",
+   "run_by": "county animal control department",
+   "about": "Kerr County Animal Control is the county's rabies control authority and runs the county shelter in Kerrville. Besides sheltering and adoptions, it handles pet registration, bite and cruelty investigations, and animal quarantines. For county residents it also offers microchips for pets at no charge: owners bring the pet's current rabies certificate and staff set up the chip. The office keeps weekday hours only and is closed on weekends, so plan a weekday visit.",
+   "services": [
+    "free microchip for pets of Kerr County residents",
+    "pet registration",
+    "rabies control and quarantine",
+    "adoptions"
+   ],
+   "eligibility": "Kerr County residents; bring the pet's current rabies certificate.",
+   "prices": [
+    {
+     "item": "microchip for Kerr County residents",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Bring the current rabies certificate to the office during open hours, or call 830-257-3100.",
+   "hours": "Mon-Fri 8 a.m.-noon and 1-5 p.m.; closed Sat-Sun",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://kerrcountytx.gov/kerr-county-all-departments/kerr-county-animal-services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11468,6 +11538,39 @@
      "Texas Spay and Neuter Program (TXSNP)",
      "https://www.dshs.texas.gov/spay-neuter",
      "already have"
+    ]
+   ]
+  },
+  "Kerrville": {
+   "date": "2026-12-21",
+   "examined": 5,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Kerr County Animal Control",
+     "https://kerrcountytx.gov/kerr-county-all-departments/kerr-county-animal-services",
+     "recorded"
+    ],
+    [
+     "Kerrville Pets Alive!",
+     "https://kerrvillepetsalive.org/",
+     "recorded"
+    ],
+    [
+     "Kerrville Pets Alive! Emergency Medical Assistance",
+     "https://kerrvillepetsalive.org/pet-resources/",
+     "already have"
+    ],
+    [
+     "City of Kerrville Animal Services",
+     "https://kerrvilletx.gov/1764/Animal-Services",
+     "not low-cost"
+    ],
+    [
+     "Freeman-Fritts Low Cost Veterinary Clinic",
+     "https://www.freemanfritts.org/",
+     "page would not load"
     ]
    ]
   }
