@@ -8716,6 +8716,111 @@
     "https://kerrcountytx.gov/kerr-county-all-departments/kerr-county-animal-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Odessa Animal Services Shelter Vaccines, Microchips and Spay/Neuter Program",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Odessa",
+   "street": "910 W. 42nd Street",
+   "zip": "79764",
+   "phone": "432-368-3527",
+   "website": "https://odessa-tx.gov/animalservices",
+   "service_area": "City of Odessa; spay/neuter applications are taken from residents",
+   "run_by": "city animal services department",
+   "about": "The City of Odessa runs the Odessa Animal Shelter and Animal Control. Besides sheltering strays, the shelter sells low-priced pet vaccines and microchips during a weekly Thursday window and runs spay/neuter clinics a few times a year. Owners apply through an online form and are called if their pet is picked. Rabies shots are given at special clinics in April and September rather than weekly.",
+   "services": [
+    "DAPP and Bordetella vaccines for dogs",
+    "FeLV and FVRCP vaccines for cats",
+    "microchips",
+    "spay and neuter clinics by application",
+    "rabies vaccine clinics in April and September"
+   ],
+   "eligibility": "Spay/neuter: apply online, space is limited and first-come first-served; two animals (dog or cat) per household; feral or wild cats not accepted.",
+   "prices": [
+    {
+     "item": "vaccine (each: DAPP, Bordetella, FeLV or FVRCP)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter (rabies vaccine included)",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter (rabies vaccine included)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines and microchip required before surgery, bought at the shelter",
+     "price": "$5 each",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines and microchips: walk in Thursdays 11:00 a.m. to 2:00 p.m. Spay/neuter: submit the online application; selected owners get a call with a surgery date. Surgery is cash only. Questions: oaclostfound@odessa-tx.gov.",
+   "hours": "Shelter Tue-Sat 10:00 a.m.-4:00 p.m.; vaccines and microchips Thu 11:00 a.m.-2:00 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Spay/neuter surgery is cash only.",
+   "species": "dogs and cats",
+   "src": [
+    "https://odessa-tx.gov/animalservices",
+    "https://www.odessa-tx.gov/FormCenter/Animal-Shelter-23/SpayNeuter-Application-183"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "West Texas Emergency Veterinary Clinic",
+   "kinds": [
+    "emergency_24h",
+    "euthanasia"
+   ],
+   "city": "Odessa",
+   "street": "601 N. Grandview Ave",
+   "zip": "79761",
+   "phone": "(432) 614-9204",
+   "website": "https://wtxvet.com/",
+   "service_area": "Odessa and the Permian Basin",
+   "run_by": "private emergency veterinary clinic",
+   "about": "A full-service emergency veterinary clinic in Odessa that says it is open 24 hours a day, 7 days a week, 365 days a year. It treats accidents, injuries and illnesses when regular vets are closed, with in-house bloodwork, ultrasound, emergency surgery and ICU, oxygen therapy, parvo care, transfusions, wound care and foreign-body removal. It also offers euthanasia and refers cases to specialists when needed. The clinic describes its care as affordably priced but publishes no price list.",
+   "services": [
+    "24-hour emergency care",
+    "bloodwork and ultrasound",
+    "emergency surgery and ICU",
+    "oxygen and ventilation therapy",
+    "parvo treatment",
+    "transfusions",
+    "wound care",
+    "foreign body retrieval",
+    "euthanasia",
+    "specialist referrals"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call or walk in; open every day around the clock.",
+   "hours": "Open 24/7/365",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other small animals",
+   "src": [
+    "https://wtxvet.com/",
+    "https://wtxvet.com/contact-us/",
+    "https://wtxvet.com/west-texas-emergency-veterinary-clinic-odessa-location/",
+    "https://wtxvet.com/emergency-veterinary-services-odessa-tx/pet-euthanasia/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11571,6 +11676,49 @@
      "Freeman-Fritts Low Cost Veterinary Clinic",
      "https://www.freemanfritts.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Odessa": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 15,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Odessa Animal Services",
+     "https://odessa-tx.gov/animalservices",
+     "recorded"
+    ],
+    [
+     "West Texas Emergency Veterinary Clinic",
+     "https://wtxvet.com/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Odessa",
+     "https://www.odessahumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Fix West Texas",
+     "https://www.fixwesttexas.org/",
+     "already have"
+    ],
+    [
+     "CareVet University Animal Clinic",
+     "https://www.carevet.com/university/",
+     "not low-cost"
+    ],
+    [
+     "Encore Veterinary Hospital",
+     "https://encorevethospital.us/",
+     "not low-cost"
+    ],
+    [
+     "Grandview Veterinary Clinic",
+     "https://www.grandviewvets.com/",
+     "closed"
     ]
    ]
   }
