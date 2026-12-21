@@ -5703,6 +5703,46 @@
     "http://www.westmobilevet.com/id4.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Glynn County Animal Services Microchipping and Pet Food Pantry",
+   "kinds": [
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Brunswick",
+   "street": "190 Carl Alexander Way",
+   "zip": "31525",
+   "phone": "912-554-7500",
+   "website": "https://www.glynncounty.org/government/departments/animal-services",
+   "service_area": "Glynn County and the City of Brunswick",
+   "run_by": "county animal services department",
+   "about": "Glynn County Animal Services is the county shelter and animal control agency for Glynn County and Brunswick. Besides sheltering strays, it implants microchips for the public with no appointment needed, and the price includes lifetime registration. It also keeps a pet food pantry that is open during normal shelter hours, and its owner resources page points people to the Humane Society of South Coastal Georgia for spay and neuter because the county shelter does not offer those surgeries.",
+   "services": [
+    "microchip implantation with lifetime registration, no appointment needed",
+    "pet food pantry open during shelter hours",
+    "referrals to low-cost spay and neuter and vet-bill grant programs"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip implantation with lifetime registration",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk in during shelter hours; no appointment needed for microchipping. Call 912-554-7500 with questions.",
+   "hours": "Sunday 12:00 PM-4:00 PM; Tuesday-Saturday 12:00 PM-5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit cards, debit cards and local checks accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.glynncounty.org/government/departments/animal-services",
+    "https://www.glynncounty.org/government/departments/animal-services/animal-services-fees",
+    "https://www.glynncounty.org/government/departments/animal-services/resources-pet-owners"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -6997,6 +7037,82 @@
      "PetVet Vaccination Clinic",
      "https://www.petinsurancereview.com/find-a-vet/ga/douglasville/petvet-vaccination-clinic",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Albany": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Albany Humane Society",
+     "https://www.albanyhumane.org/",
+     "already have"
+    ],
+    [
+     "East Albany Animal Clinic",
+     "https://www.eastalbanyanimalclinic.com/",
+     "page would not load"
+    ],
+    [
+     "City of Albany Animal Control",
+     "https://albanyga.gov/about-us/city-departments/albany-police-department/animal-control",
+     "page would not load"
+    ],
+    [
+     "Georgia Department of Agriculture low-cost spay/neuter program",
+     "https://agr.georgia.gov/",
+     "already have"
+    ],
+    [
+     "FURever Friends of Albany Spay and Neuter Clinic",
+     "https://form.jotform.com/260526323140041",
+     "already have"
+    ],
+    [
+     "South Georgia Low Cost Spay and Neuter Clinic",
+     "https://southgeorgialowcostspayneuter.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Brunswick": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Humane Society of South Coastal Georgia",
+     "https://hsscg.org/",
+     "already have"
+    ],
+    [
+     "Glynn County Animal Services",
+     "https://www.glynncounty.org/government/departments/animal-services",
+     "recorded"
+    ],
+    [
+     "No Kill Glynn County",
+     "https://www.nokillglynn.org/",
+     "page would not load"
+    ],
+    [
+     "VIP Petcare Vaccination Clinic",
+     "https://www.vippetcare.com/",
+     "page would not load"
+    ],
+    [
+     "Islands Feral Cat Project",
+     "https://www.islandsferalcatproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "SpayGeorgia",
+     "https://www.fixgeorgiapets.org/",
+     "already have"
     ]
    ]
   }
