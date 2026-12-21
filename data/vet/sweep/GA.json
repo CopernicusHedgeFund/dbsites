@@ -5458,6 +5458,92 @@
     "https://www.gagives.org/organization/Carroll-County-Humane-Society"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "GA",
+   "name": "Humane Society of Valdosta/Lowndes County Spay/Neuter, TNR and Vaccine Clinics",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Valdosta",
+   "street": "1740 W Gordon St",
+   "zip": "31601",
+   "phone": "229-247-3266",
+   "website": "https://www.humanesocietyofvaldosta.org/",
+   "service_area": "Valdosta and Lowndes County; the vaccine clinic welcomes residents of any county",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "Local animal welfare nonprofit founded in 1989 that runs an affordable spay/neuter program, a monthly low-cost vaccine clinic with Petco Love, and a trap-neuter-return program for community cats. Surgeries are done locally by board-certified veterinarians under a program modeled on ASPCA Humane Alliance standards, in partnership with the BISSELL Pet Foundation Fix the Future initiative. The society says it is not the county shelter and cannot take in strays.",
+   "services": [
+    "spay and neuter for dogs and cats (package includes rabies vaccine, microchip and core vaccine)",
+    "trap-neuter-return for feral and community cats with ear tip",
+    "monthly vaccine clinic",
+    "microchip insertion",
+    "optional add-ons at spay/neuter visit such as flea treatment, deworming and ear cleaning"
+   ],
+   "eligibility": "Vaccine clinic: appointment only, maximum 3 pets per household, dogs leashed and cats in carriers, residents of any county welcome. TNR: kittens must weigh 3 pounds or more.",
+   "prices": [
+    {
+     "item": "cat spay/neuter package (with rabies vaccine, microchip, HCP vaccine)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter package (with rabies vaccine, microchip, DHPP vaccine)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat TNR with ear tip (rabies, FVRCP, microchip)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: dog distemper/parvo vaccine",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: cat HCP vaccine",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: rabies vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: microchip insertion",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: dog Bordetella vaccine",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine clinic: cat leukemia vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online booking through ClinicHQ; for spay/neuter choose Add Package to get the $25 cat or $35 dog price. Vaccine clinic is held the first Saturday of each month, 9:00 AM to 12:00 PM at 1740 W. Gordon St, by appointment only.",
+   "hours": "Tue-Fri 12-6pm, Sat 11-3, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietyofvaldosta.org/",
+    "https://www.humanesocietyofvaldosta.org/low-cost-spay-and-neuter-program/",
+    "https://www.humanesocietyofvaldosta.org/petco-love-vaccine-clinic/",
+    "https://www.humanesocietyofvaldosta.org/trap-neuter-return-of-community-cats/",
+    "https://www.humanesocietyofvaldosta.org/faq/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
