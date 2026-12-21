@@ -6213,6 +6213,164 @@
     "https://lehighvalleyhumanesociety.org/contact"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Women's Animal Center Veterinary Hospital",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "microchip",
+    "dental",
+    "euthanasia"
+   ],
+   "city": "Bensalem",
+   "street": "3839 Richlieu Road",
+   "zip": "19020",
+   "phone": "215-750-5252",
+   "website": "https://womensanimalcenter.org/",
+   "service_area": "Lower Bucks County and surrounding area; family-owned pets and newly adopted shelter animals",
+   "run_by": "independent nonprofit animal shelter",
+   "about": "Women's Animal Center is an independent 501(c)3 shelter in Bensalem that runs a full-service veterinary hospital for pets in its community and animals adopted from its shelter. The site says it aims to provide affordable veterinary services, and fees paid at the hospital help fund shelter animals. Care is by appointment only, with a limited number of same-day sick visits. It is not an emergency hospital. Services include wellness exams, vaccines, spay and neuter, microchips, x-rays, bloodwork, dentistry, surgery and end-of-life care.",
+   "services": [
+    "wellness exams",
+    "vaccinations",
+    "spay and neuter",
+    "microchips",
+    "x-rays and bloodwork",
+    "dentistry",
+    "surgical services",
+    "end of life services",
+    "online pharmacy"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "wellness visit/exam",
+     "price": "$67.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$41.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "canine distemper + lepto vaccine",
+     "price": "$41.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "canine Lyme vaccine",
+     "price": "$58.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "canine influenza (dual strain) vaccine",
+     "price": "$45.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "Bordetella intra-nasal vaccine",
+     "price": "$41.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "heartworm blood test",
+     "price": "$50.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "feline leukemia/FIV test",
+     "price": "$55.80",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$48.00",
+     "as_shown": "prices effective 1/1/2024"
+    },
+    {
+     "item": "feline distemper vaccine",
+     "price": "$41.00",
+     "as_shown": "prices effective 1/1/2024"
+    }
+   ],
+   "booking": "Appointment by phone at 215-750-5252; no walk-ins. A limited number of same-day sick visits are held each day and are not guaranteed. Cancel at least 24 hours ahead; arrivals 15 minutes late may be asked to reschedule.",
+   "hours": "Mon 8:00am-3:30pm; Tue-Thu 8:00am-7:30pm; Fri 8:00am-3:00pm; Sat 7:30am-3:00pm; Sun closed. Closed December 24 to January 2.",
+   "open_24h_confirmed": false,
+   "payment": "Cash, all major credit cards, CareCredit (valid photo ID matching the card) and Apple Pay; checks are no longer accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://womensanimalcenter.org/our-veterinary-hospital/services-fees-0",
+    "https://womensanimalcenter.org/our-veterinary-hospital/visitor-information",
+    "https://womensanimalcenter.org/our-veterinary-hospital/how-request-appointment"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Stray Cat Project Nancy Pazdera Memorial TNR Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Yardley",
+   "phone": "",
+   "website": "https://www.straycatproject.org/",
+   "service_area": "Lower Makefield Township and Yardley Borough, Bucks County only",
+   "run_by": "volunteer-run nonprofit (501(c)(3))",
+   "about": "Stray Cat Project is a volunteer-run nonprofit that traps, neuters, vaccinates and returns stray and feral community cats in Lower Makefield Township and Yardley Borough. Its Nancy Pazdera Memorial TNR Program offers low-cost and no-cost service, covering spay or neuter, rabies and FVRCP vaccines and an ear tip. Service is first-come, first-served as funding allows. The group does not run a shelter and works only in its home area.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "rabies and FVRCP vaccination",
+    "ear tip"
+   ],
+   "eligibility": "Requester must be the cat or colony caregiver; cats must be unowned feral, stray or barn cats; only Lower Makefield Township and Yardley Borough; space is limited and acceptance is not guaranteed.",
+   "prices": [],
+   "booking": "Fill in the assistance request form on the program page; a volunteer follows up. Extra services are charged at full clinic cost to the caretaker.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats",
+   "src": [
+    "https://www.straycatproject.org/",
+    "https://www.straycatproject.org/2020-free-spay-neuter"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "PA",
+   "name": "Women's Animal Center Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bristol",
+   "street": "2501 Bath Road",
+   "zip": "19007",
+   "phone": "215-750-5252",
+   "website": "https://womensanimalcenter.org/our-community-programs/pet-food-pantry",
+   "service_area": "Bristol Township and the Bucks County Opportunity Council Fresh Connect Food Pantry clients",
+   "run_by": "nonprofit animal shelter with the Bucks County Opportunity Council",
+   "about": "Women's Animal Center, an independent nonprofit shelter in Bensalem, runs a pet food pantry in partnership with the Bucks County Opportunity Council. Once a month it hands out bags of dry dog and cat food, treats and cat litter at the Bristol Fresh Connect Food Pantry, held in the Bristol Township Municipal Building. The pantry is stocked by community donations, so specific brands, diets or specialty foods are not guaranteed. Food goes out first-come, first-served and is limited by household. The shelter posts any schedule changes on its social media.",
+   "services": [
+    "dry dog food",
+    "dry cat food",
+    "treats",
+    "cat litter"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk up during distribution at the Bristol Township Municipal Building; typically the 3rd Friday of each month, but dates can change and are posted on the shelter's social media.",
+   "hours": "11:00am-1:00pm on distribution days (typically 3rd Friday of the month)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://womensanimalcenter.org/our-community-programs/pet-food-pantry"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -7636,6 +7794,54 @@
      "Fix'N Wag'N Erie County",
      "https://www.fixnwagn.com/erie-county",
      "already have"
+    ]
+   ]
+  },
+  "Quakertown": {
+   "date": "2026-12-21",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bucks County SPCA",
+     "https://www.bcspca.org/",
+     "already have"
+    ],
+    [
+     "Women's Animal Center",
+     "https://www.womenshumanesociety.org/",
+     "recorded"
+    ],
+    [
+     "Women's Animal Center Pet Food Pantry",
+     "https://womensanimalcenter.org/our-community-programs/pet-food-pantry",
+     "recorded"
+    ],
+    [
+     "Stray Cat Project",
+     "https://www.straycatproject.org/",
+     "recorded"
+    ],
+    [
+     "Humane Pennsylvania",
+     "https://humanepa.org/healthy-pets/pay-what-you-can-clinics/",
+     "already have"
+    ],
+    [
+     "Lower Southampton Pet Food Pantry",
+     "https://lowersouthamptontownship.org/?p=16419",
+     "no prices or services published"
+    ],
+    [
+     "Bosco's Fund",
+     "https://www.boscosfund.org/",
+     "page would not load"
+    ],
+    [
+     "Thinking Outside the Cage",
+     "https://www.thinkingoutsidethecage.org/pet-resources/pet-food-bank",
+     "page would not load"
     ]
    ]
   }
