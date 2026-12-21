@@ -337,6 +337,154 @@
     "https://news.uark.edu/articles/63702/attention-free-pet-food-for-university-affiliates-at-full-circle-food-pantry"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Kitties and Kanines Veterinary Clinic (Pet Resource Center)",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Fort Smith",
+   "street": "4300 Phoenix Avenue",
+   "zip": "72903",
+   "phone": "479-434-4740",
+   "website": "https://www.kittiesandkanines.com/",
+   "service_area": "Fort Smith and the River Valley, including Barling",
+   "run_by": "501(c)(3) nonprofit (Friends of Kitties & Kanines)",
+   "about": "Kitties and Kanines is a nonprofit high-volume spay/neuter clinic that opened in 2009 and has since added a low-cost wellness clinic, subsidized vaccines, free pet food for owners in need, a trap-neuter-release program and a payment plan. Its own site says it performs about 7,000 spay/neuter surgeries and gives over 14,000 vaccines a year. Surgeries need an appointment and are checked in at set times; basic wellness care is walk-in. It serves Fort Smith and nearby River Valley towns such as Barling.",
+   "services": [
+    "dog and cat spay/neuter",
+    "rabies, DHPP, bordetella and feline vaccines",
+    "heartworm, FeLV/FIV and Giardia testing",
+    "microchipping with registration",
+    "dewormer and flea/tick preventives",
+    "trap-neuter-release for community cats",
+    "free pet food for owners in need"
+   ],
+   "eligibility": "Spay/neuter surgery is not done on flat-faced breeds (Bulldog, French Bulldog, Pug, Pekingese, Persian) or Great Danes; those pets need a full-service vet. Proof of a current rabies vaccine from a vet is required or the clinic vaccinates during surgery for $20.",
+   "prices": [
+    {
+     "item": "dog spay/neuter under 25 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 26 to 50 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 51 to 75 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter 76 to 100 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay/neuter 3 lbs and up",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat ear tip",
+     "price": "$2",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DHPP + L4",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat rabies vaccine (1 year)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FeLV vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test only",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with registration",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test for worms",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vet consultation",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "office visit",
+     "price": "$5",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by appointment (online booking through the clinic's scheduling page or by phone); surgery check-in 8:00-8:30 am on surgery days, which vary. Wellness clinic: no appointment needed.",
+   "hours": "Phones answered 9am-5pm; basic wellness services Mon-Fri 9am-3pm; wellness vaccine clinic Wednesdays 10am-2pm and first Saturday of each month 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Cherry payment plans; cards, debit or cash accepted",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.kittiesandkanines.com/",
+    "https://www.kittiesandkanines.com/post/wellness-clinic-prevents-illness",
+    "https://www.kittiesandkanines.com/post/big-news",
+    "https://www.kittiesandkanines.com/payment-plans"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
