@@ -571,6 +571,263 @@
     "https://enidspca.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Edmond Animal Services Low Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "microchip"
+   ],
+   "city": "Edmond",
+   "street": "2424 Old Timbers Dr.",
+   "zip": "73034",
+   "phone": "(405) 216-7615",
+   "website": "https://www.edmondok.gov/1878/Low-Cost-SpayNeuter",
+   "service_area": "Edmond; priority for Logan County and northern Oklahoma County residents",
+   "run_by": "City of Edmond Animal Services with the Oklahoma Humane Society",
+   "about": "The city animal shelter hosts low-cost spay and neuter clinics twice a month in partnership with the Oklahoma Humane Society, whose mobile surgery team does the procedures. New clinic dates are released on the first Monday of each month. Pets are dropped off in the morning and picked up the same afternoon. Nail trims, heartworm tests and microchipping can be added during the surgery visit.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "microchipping added at surgery",
+    "heartworm tests added at surgery",
+    "nail trims added at surgery"
+   ],
+   "eligibility": "Appointments are limited per category (male or female, cat or dog) and priority goes to Logan County and northern Oklahoma County residents.",
+   "prices": [
+    {
+     "item": "deposit at booking",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter (mobile unit)",
+     "price": "$95-$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (mobile unit)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter (mobile unit)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (mobile unit)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic scheduling link on the city page; new appointments open the first Monday of each month. A $25 deposit is required when booking and the rest is due after surgery. Drop-off 7:30-8:30 am on the west side of the shelter; pick-up 4:00-5:00 pm.",
+   "hours": "Shelter: Mon-Fri 10:00 am-5:00 pm, Sat 12:00 pm-4:00 pm, Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.edmondok.gov/1878/Low-Cost-SpayNeuter",
+    "https://www.edmondok.gov/558/Edmond-Animal-Services",
+    "https://okhumane.org/statewide-initiative/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma Humane Society Spay + Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Oklahoma City",
+   "street": "4301 Will Rogers Parkway",
+   "zip": "73108",
+   "phone": "405-947-7729",
+   "website": "https://okhumane.org/spay-neuter/",
+   "service_area": "Oklahoma City metro including Edmond; appointments by schedule",
+   "run_by": "nonprofit humane society",
+   "about": "The Oklahoma Humane Society runs a spay and neuter clinic in Oklahoma City that works by appointment with curbside drop-off and pick-up only. It publishes set prices for dog and cat surgery, vaccines, parasite prevention, and microchips. Owned pets may be eligible for free DHPP or FVRCP vaccines through a Petco Love program while supplies last, and financial help may be available by email request.",
+   "services": [
+    "dog and cat spay and neuter",
+    "vaccinations",
+    "microchipping",
+    "heartworm testing",
+    "flea and tick prevention",
+    "wellness visits",
+    "feral cat TNR surgeries"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$75",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "dog spay or neuter, 1-49 pounds",
+     "price": "$99",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "dog spay or neuter, 50-100 pounds",
+     "price": "$120",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "dog spay or neuter, 100+ pounds",
+     "price": "$135",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$18",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "effective 10-1-2026"
+    },
+    {
+     "item": "feral or community cat TNR package (surgery, rabies vaccine, ear tip)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgeries and wellness visits must be scheduled ahead online; no walk-ins for regular surgery. Feral and community cats with an ear tip: up to 15 walk-in appointments per day Mon-Fri, drop-off 7:30-8:30 am, pick-up 4:00-5:00 pm.",
+   "hours": "Mon-Fri 7:30 am-5:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://okhumane.org/spay-neuter/",
+    "https://okhumane.org/trap-neuter-release-program/",
+    "https://okhumane.org/statewide-initiative/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma Humane Society Statewide Mobile Spay/Neuter Unit",
+   "kinds": [
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Oklahoma City",
+   "street": "",
+   "zip": "",
+   "phone": "405-724-9087",
+   "website": "https://okhumane.org/statewide-initiative/",
+   "service_area": "Partner communities across Oklahoma including Edmond, Chickasha, Duncan, Guthrie, Crescent, Woodward, Altus, Watonga and El Reno; travels up to 2.5 hours from the OKC metro",
+   "run_by": "nonprofit humane society",
+   "about": "A rolling surgery suite run by the Oklahoma Humane Society brings low-cost spay, neuter and wellness services to partner shelters and rescues across the state, especially in rural areas that lack a nearby clinic. Each partner site sets its own scheduling, and priority goes to residents of the local area. Appointments open four weeks ahead for local residents and two weeks ahead for people outside the area. A non-refundable deposit is taken at booking, and pain medication is included in the surgery price.",
+   "services": [
+    "mobile spay and neuter for dogs and cats",
+    "vaccines",
+    "microchipping",
+    "heartworm tests",
+    "flea and tick prevention",
+    "TNR package for community cats"
+   ],
+   "eligibility": "Priority is given to residents of the targeted local area; limited availability.",
+   "prices": [
+    {
+     "item": "dog spay or neuter",
+     "price": "$95-$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR package",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog fee for dogs over 60 pounds",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for Edmond, Chickasha, Duncan, Guthrie and Crescent; other partner communities schedule through the partner listed on the page. A non-refundable $25 deposit is required at booking. Financial assistance may be available by email request.",
+   "hours": "Statewide team Mon-Fri 7:30 am-5:00 pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://okhumane.org/statewide-initiative/"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Edmond": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Edmond Animal Services Low Cost Spay/Neuter Clinic",
+     "https://www.edmondok.gov/1878/Low-Cost-SpayNeuter",
+     "recorded"
+    ],
+    [
+     "Oklahoma Humane Society",
+     "https://okhumane.org/spay-neuter/",
+     "recorded"
+    ],
+    [
+     "Abri Animal Clinic",
+     "https://abrianimalclinic.com/",
+     "no prices or services published"
+    ],
+    [
+     "CityVet Edmond",
+     "https://www.cityvet.com/location/edmond/",
+     "not low-cost"
+    ],
+    [
+     "Pet Food Pantry of Oklahoma City",
+     "https://www.petfoodpantryokc.org/",
+     "already have"
+    ],
+    [
+     "Witty Kitty TNR",
+     "https://wittykittytnr.org/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
