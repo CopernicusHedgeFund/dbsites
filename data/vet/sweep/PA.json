@@ -2839,6 +2839,7 @@
    "name": "Animal House Project Chester County Pet Food Pantry",
    "kinds": [
     "pet_food",
+    "spay_neuter",
     "vaccines"
    ],
    "city": "Pottstown",
@@ -2846,26 +2847,28 @@
    "zip": "19464",
    "phone": "(484) 558-0467",
    "website": "https://animalhouseproject.org/companion-pet-food-pantry/",
-   "service_area": "Chester County pet food pantry; Pennsylvania residents",
-   "run_by": "nonprofit 501(c)(3)",
+   "service_area": "Chester County pet food pantry based in Pottstown; Pennsylvania residents",
+   "run_by": "nonprofit 501(c)(3) (doing business as Chester County Pet Food Pantry)",
    "about": "Animal House Project runs a donated pet food and supplies pantry out of its Pottstown warehouse for families under financial strain, so pets stay home instead of entering shelters. It started as a rescue group in 2001 and opened its pantry in 2004. The pantry gives food for dogs, cats, horses, birds, fish, reptiles and small animals, plus treats, litter, flea and tick products and grooming supplies when stocked. A veterinary assistance program points pantry clients to low-cost vaccinations.",
    "services": [
     "donated pet food and supplies",
-    "pet care items when available",
-    "help reaching low-cost vaccinations"
+    "pet care products when available",
+    "low-cost vaccination clinic",
+    "low-cost spay/neuter access through grants"
    ],
-   "eligibility": "",
+   "eligibility": "Federal taxable income within 200% of Federal Poverty Guidelines; no more than 6 companion pets at home (up to 4 cats/dogs plus other small animals); proof of financial need or crisis; copy of valid Pennsylvania photo ID with address matching the application; pets for companionship only; proof pets are spayed/neutered; commitment to provide medical care including vaccinations. Requirements may change without notice.",
    "prices": [],
-   "booking": "Pantry is open to the public on set days; call (484) 558-0467 or use the application on the site.",
-   "hours": "First Saturday of every month, 11:00 AM - 1:00 PM, at the rear of the warehouse",
+   "booking": "Download and complete the Assistance Application on the website and wait for approval; questions by phone (484) 558-0467.",
+   "hours": "Pantry open first Saturday of every month, 11:00 AM-1:00 PM (rear of the warehouse)",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs, cats, horses, birds, fish, reptiles and small animals",
+   "species": "dogs, cats, horses, rabbits, ferrets, guinea pigs, birds and reptiles",
    "src": [
     "https://animalhouseproject.org/companion-pet-food-pantry/",
     "https://animalhouseproject.org/contact/",
     "https://animalhouseproject.org/about",
-    "https://animalhouseproject.org/programs"
+    "https://animalhouseproject.org/programs",
+    "https://animalhouseproject.org/programs/"
    ],
    "checked": "December 2026"
   },
@@ -7196,6 +7199,87 @@
      "Peaceable Kingdom Low-Cost Spay/Neuter Clinic",
      "https://www.lvpeaceablekingdom.info/",
      "recorded"
+    ]
+   ]
+  },
+  "Pottstown": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal House Project Chester County Pet Food Pantry",
+     "https://animalhouseproject.org/",
+     "updated"
+    ],
+    [
+     "Cat NAPS of Pottstown",
+     "https://catnapsofpottstown.org/",
+     "not low-cost"
+    ],
+    [
+     "Pottsgrove Animal Hospital",
+     "https://www.pottsgroveanimalhospital.com/",
+     "page would not load"
+    ],
+    [
+     "Friends of Animals",
+     "https://friendsofanimals.org/",
+     "already have"
+    ],
+    [
+     "Humane Pennsylvania",
+     "https://www.humanepa.org/",
+     "already have"
+    ],
+    [
+     "Pennsylvania SPCA Philadelphia Vaccine Clinic",
+     "https://www.pspca.org/vaccine-clinics",
+     "already have"
+    ],
+    [
+     "Animal Rescue League of Berks County",
+     "https://berksarl.org/medical-services/",
+     "already have"
+    ]
+   ]
+  },
+  "Cranberry Township": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Butler County Humane Society",
+     "https://www.bchspa.info/",
+     "already have"
+    ],
+    [
+     "VEG Cranberry Emergency Vet",
+     "https://www.veg.com/lp/cranberry-pa",
+     "already have"
+    ],
+    [
+     "PetVet365 Pet Hospital Pittsburgh/Cranberry",
+     "https://www.petvet365.com/",
+     "not low-cost"
+    ],
+    [
+     "Operation Spay Neuter, Inc.",
+     "https://www.operationspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Friends",
+     "https://thinkingoutsidethecage.org/",
+     "already have"
+    ],
+    [
+     "Township of Cranberry",
+     "https://www.cranberryco.com/",
+     "page would not load"
     ]
    ]
   }
