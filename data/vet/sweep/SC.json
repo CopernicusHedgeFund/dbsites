@@ -568,8 +568,8 @@
    "name": "Humane Society of North Myrtle Beach Pet Wellness Clinic",
    "kinds": [
     "low_cost_vet",
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "North Myrtle Beach",
    "street": "409 Bay Street",
@@ -585,7 +585,8 @@
     "heartworm testing",
     "feline leukemia/FIV/heartworm testing",
     "flea and heartworm preventatives",
-    "microchipping with registration"
+    "microchipping with registration",
+    "community cat trap loans for trap-neuter-return"
    ],
    "eligibility": "",
    "prices": [
@@ -643,6 +644,11 @@
      "item": "nonrefundable deposit required for all services",
      "price": "$20",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat trap rental (refundable deposit)",
+     "price": "$50",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Appointment only, no walk-ins; book online through the clinic page. Cats must be in a carrier and dogs on a leash.",
@@ -653,7 +659,8 @@
    "src": [
     "https://humanesocietynmb.org/clinic/",
     "https://humanesocietynmb.org/microchip/",
-    "https://humanesocietynmb.org/contact/"
+    "https://humanesocietynmb.org/contact/",
+    "https://humanesocietynmb.org/spay-and-neuter-information/"
    ],
    "checked": "December 2026"
   },
@@ -3716,6 +3723,59 @@
      "Speak for Animals Spay/Neuter Voucher Programs",
      "https://www.speakforanimals.com/resources",
      "already have"
+    ]
+   ]
+  },
+  "Myrtle Beach": {
+   "date": "2026-12-21",
+   "examined": 9,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Emergency Hospital of the Strand",
+     "https://www.animalemergencymyrtlebeach.com/",
+     "not low-cost"
+    ],
+    [
+     "Horry County Animal Care Center",
+     "https://horrycountysc.gov/departments/animal-care-center/",
+     "already have"
+    ],
+    [
+     "Humane Society of North Myrtle Beach Pet Wellness Clinic",
+     "https://humanesocietynmb.org/",
+     "updated"
+    ],
+    [
+     "Kind Keeper Animal Rescue",
+     "https://www.kindkeeper.org/",
+     "already have"
+    ],
+    [
+     "Waccamaw Animal Rescue Mission",
+     "https://www.warmfarms.org/home.html",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Myrtle Beach",
+     "https://www.banfield.com/locations/veterinarians/sc/myrtle-beach/mrb",
+     "not low-cost"
+    ],
+    [
+     "Mollie's Morsels Pet Pantry",
+     "https://www.molliesmorsels.org/",
+     "page would not load"
+    ],
+    [
+     "Keep Our Pets Food Bank",
+     "https://www.keepourpets.org/",
+     "page would not load"
+    ],
+    [
+     "Grand Strand Humane Society",
+     "https://www.grandstrandhumane.org/",
+     "page would not load"
     ]
    ]
   }
