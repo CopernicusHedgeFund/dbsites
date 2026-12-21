@@ -8610,6 +8610,42 @@
     "https://sugarlandtx.gov/2665/Programs-Events"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "All Kind Animal Initiative Pets for Life",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Abilene",
+   "street": "610 ES 11th St",
+   "zip": "79602",
+   "phone": "325-238-7082",
+   "website": "https://allkindabilene.squarespace.com/pets-for-life",
+   "service_area": "Designated service area in Abilene, Texas, particularly zip code 79603",
+   "run_by": "nonprofit (All Kind Animal Initiative), with mentorship from Humane World for Animals",
+   "about": "Outreach program of the nonprofit that runs the Abilene shelter. Staff go door to door in parts of Abilene, especially the 79603 zip code, where affordable vet care is hard to reach, and connect families with free vaccines and microchips, pet food and supplies, spay and neuter surgery, and limited help with vet care. Surgery slots are limited so there may be a wait. Households call, text or email to learn whether they are inside the service area.",
+   "services": [
+    "free vaccinations and microchips for eligible families",
+    "pet food and supplies, delivered on outreach days",
+    "spay and neuter surgery access (limited availability)",
+    "case-by-case help finding vet care"
+   ],
+   "eligibility": "Families inside the program's designated service area; call, text or email to confirm whether your household qualifies.",
+   "prices": [],
+   "booking": "Call or text 325-238-7082 or email petsforlife@allkindabilene.org. Free vaccines and microchips Monday to Friday at the shelter and at quarterly community vaccine clinics.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://allkindabilene.squarespace.com/pets-for-life"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11399,6 +11435,39 @@
      "VEG Veterinary Emergency Group Sugar Land",
      "https://www.veg.com/lp/sugar-land",
      "recorded"
+    ]
+   ]
+  },
+  "Abilene": {
+   "date": "2026-12-21",
+   "examined": 5,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "All Kind Animal Initiative",
+     "https://allkindabilene.squarespace.com/",
+     "already have"
+    ],
+    [
+     "All Kind Animal Initiative Pets for Life",
+     "https://allkindabilene.squarespace.com/pets-for-life",
+     "recorded"
+    ],
+    [
+     "Rescue the Animals",
+     "https://rescuetheanimals.org/",
+     "not low-cost"
+    ],
+    [
+     "City of Abilene Animal Outreach",
+     "https://abilenetx.gov/192/Animal-Outreach",
+     "no prices or services published"
+    ],
+    [
+     "Texas Spay and Neuter Program (TXSNP)",
+     "https://www.dshs.texas.gov/spay-neuter",
+     "already have"
     ]
    ]
   }
