@@ -788,6 +788,71 @@
     "https://okhumane.org/statewide-initiative/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Animal Emergency Center of Tulsa",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Tulsa",
+   "street": "4055 S. 102nd E. Ave",
+   "zip": "74146",
+   "phone": "918-665-0508",
+   "website": "https://www.aectulsa.com",
+   "service_area": "Metropolitan Tulsa including Broken Arrow, Owasso, Claremore, Sand Springs, Glenpool, Sapulpa and Jenks",
+   "run_by": "private emergency veterinary hospital (established 1987)",
+   "about": "Animal Emergency Center is an emergency, trauma and critical care animal hospital in Tulsa that says it has been open since 1987. Its own site states it is open 24 hours a day, seven days a week, every day of the year. The facility has an intensive care unit, surgery, in-house laboratory, digital radiology, endoscopy, CT imaging and ultrasound. It sees dogs and cats from the Tulsa area and lists Broken Arrow among the communities it serves, and it works alongside each pet's regular veterinarian. This is a full-price emergency hospital; no discount program is published on the home page.",
+   "services": [
+    "24-hour emergency and critical care",
+    "trauma care",
+    "intensive care",
+    "emergency surgery",
+    "digital radiology, CT and ultrasound"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 918-665-0508 or come in; open every day around the clock.",
+   "hours": "Open 24 hours, 7 days a week, 365 days a year",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.aectulsa.com"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Stillwater Animal Welfare Companion Animal Assistance Program (CAAP) Referral",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Stillwater",
+   "street": "1710 S. Main St.",
+   "zip": "74074",
+   "phone": "(405) 372-0334",
+   "website": "https://stillwaterok.gov/187/Get-Involved",
+   "service_area": "Stillwater",
+   "run_by": "City of Stillwater Police Department, Animal Welfare division",
+   "about": "Stillwater Animal Welfare is the city animal shelter, run as a division of the police department at the municipal animal complex on South Main Street. Residents who need financial help paying for spaying or neutering a pet can stop by the shelter and pick up a Companion Animal Assistance Program (CAAP) form that helps with the cost. The shelter also gives away donated dog houses and, in winter, straw for outdoor animals when supplies allow. The shelter is a no-kill shelter and serves residents inside Stillwater city limits. Surgery prices and income limits are not published on the pages read.",
+   "services": [
+    "CAAP form for help with spay and neuter costs",
+    "free donated dog houses when available",
+    "winter straw for outdoor animals"
+   ],
+   "eligibility": "Shelter serves residents within Stillwater city limits; no income limits are published on the page.",
+   "prices": [],
+   "booking": "Stop by the shelter at 1710 S. Main St. to get a CAAP form; phone (405) 372-0334.",
+   "hours": "Mon-Fri 8am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stillwaterok.gov/187/Get-Involved",
+    "https://stillwaterok.gov/591/Animal-Welfare"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -826,6 +891,87 @@
      "Witty Kitty TNR",
      "https://wittykittytnr.org/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Broken Arrow": {
+   "date": "2026-12-21",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Southern Agriculture Low Cost Vaccination Clinics",
+     "https://www.southernagriculture.com/pages/veterinary-services",
+     "already have"
+    ],
+    [
+     "Animal Emergency Center of Tulsa",
+     "https://www.aectulsa.com",
+     "recorded"
+    ],
+    [
+     "Fix It, Tulsa (Tulsa Animal Services)",
+     "https://www.cityoftulsa.org/fixit",
+     "already have"
+    ],
+    [
+     "Tulsa SPCA Clinic",
+     "https://www.tulsaspca.org",
+     "already have"
+    ],
+    [
+     "VCA Woodland Animal Hospital Broken Arrow",
+     "https://vcahospitals.com/woodland-broken-arrow/hospital",
+     "not low-cost"
+    ],
+    [
+     "City of Broken Arrow Animal Control",
+     "https://www.brokenarrowok.gov",
+     "page would not load"
+    ],
+    [
+     "Spay Oklahoma",
+     "https://www.alleycat.org/listing/spay-oklahoma-inc/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Stillwater": {
+   "date": "2026-12-21",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Stillwater Animal Welfare",
+     "https://stillwaterok.gov/591/Animal-Welfare",
+     "recorded"
+    ],
+    [
+     "Humane Society of Stillwater",
+     "https://hspets.org",
+     "page would not load"
+    ],
+    [
+     "OSU Veterinary Medical Teaching Hospital",
+     "https://vethospital.okstate.edu/",
+     "page would not load"
+    ],
+    [
+     "OSU Operation Catnip",
+     "https://operationcatnip.okstate.edu",
+     "page would not load"
+    ],
+    [
+     "MICAH Pet Food Project",
+     "https://stillwaterliving.com/micah-pet-food-project",
+     "page would not load"
+    ],
+    [
+     "OSU vet students low cost vaccine clinic",
+     "https://news.okstate.edu/articles/veterinary-medicine/2023/vet-med-students-servce-community-with-low-cost-vaccine-clini",
+     "page would not load"
     ]
    ]
   }
