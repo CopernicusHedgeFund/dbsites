@@ -635,6 +635,8 @@
    "state": "AL",
    "name": "Tuscaloosa Metro Animal Shelter",
    "kinds": [
+    "bill_help",
+    "pet_food",
     "spay_neuter"
    ],
    "city": "Tuscaloosa",
@@ -644,16 +646,17 @@
    "website": "https://www.metroanimalshelter.org/",
    "service_area": "Tuscaloosa County, City of Tuscaloosa and Northport",
    "run_by": "nonprofit contracted as the municipal animal shelter",
-   "about": "The shelter is the only stray-receiving facility for Tuscaloosa County, the City of Tuscaloosa and Northport. It has no spay/neuter clinic on site; it sends animals out for surgery and says it also helps about 150 people a year get a pet that did not come from the shelter spayed or neutered. The site points owners who need spay/neuter help to an assistance page.",
+   "about": "The municipal animal shelter for Tuscaloosa County, the City of Tuscaloosa and Northport is run as a nonprofit. Its No Pets Left Behind, Keeping Families and Pets Together program aims to help owners keep their pets instead of surrendering them. As long as funding allows, staff can supply pet food, crates, cages, fence repairs, leashes, collars and litter, and can help with minor vet expenses and with spaying or neutering. It has no spay/neuter clinic on site and sends animals out for surgery. Owners are asked to call and explain what they need.",
    "services": [
-    "spay and neuter assistance for owned pets (about 150 people a year)",
-    "stray intake",
-    "adoption",
-    "lost and found"
+    "pet food assistance, funding permitting",
+    "help with minor vet expenses, funding permitting",
+    "spay and neuter assistance for owned pets",
+    "crates, collars, leashes and litter",
+    "temporary foster homes in emergencies, when available"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call 205-752-9101 or use the spay/neuter assistance link on the shelter website.",
+   "booking": "Call 205-752-9101 to talk with shelter staff about your needs.",
    "hours": "Mon, Tue, Thu, Fri, Sat 12pm-6pm; closed Wednesday and Sunday",
    "open_24h_confirmed": false,
    "payment": "",
@@ -661,7 +664,9 @@
    "src": [
     "https://www.metroanimalshelter.org/",
     "https://www.metroanimalshelter.org/why-is-spaying--neutering-so-important",
-    "https://www.metroanimalshelter.org/location"
+    "https://www.metroanimalshelter.org/location",
+    "https://www.metroanimalshelter.org/services/owner-assistance",
+    "https://www.metroanimalshelter.org/services"
    ],
    "checked": "December 2026"
   },
@@ -727,6 +732,201 @@
     "https://www.alvmf.org/spayneuter-participating-clinics.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "North Alabama Spay Neuter Clinic",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "low_cost_vet"
+   ],
+   "city": "Huntsville",
+   "street": "2115 Jonathan Drive NW",
+   "zip": "35810",
+   "phone": "(256) 489-0418",
+   "website": "https://www.nalspayneuter.org/",
+   "service_area": "North Alabama and Middle Tennessee; open to the public, rescues and shelters (serves Athens and Limestone County residents)",
+   "run_by": "nonprofit 501(c)(3)",
+   "about": "A nonprofit clinic in Huntsville that does low-cost spay and neuter surgery for dogs and cats from the public, rescues and shelters across North Alabama and Middle Tennessee. Vaccines, microchips and tests are offered only alongside a surgery; there are no wellness visits or booster shots. Surgery prices include anesthesia and pain injections. A $20 deposit is taken when booking online. Assistance programs and a feral cat package lower the cost further.",
+   "services": [
+    "dog neuter and spay",
+    "cat neuter and spay",
+    "feral cat sterilization package with rabies vaccine and ear tip",
+    "rabies, distemper/parvo, bordetella, FVRCP and feline leukemia vaccines at time of surgery",
+    "microchip with lifetime registration",
+    "heartworm and FeLV/FIV testing",
+    "preanesthetic bloodwork for pets 7 and older"
+   ],
+   "eligibility": "Open to the public for spay/neuter surgery of dogs 3 to 100 lbs (no English Bulldogs) and friendly cats; pets must be at least 3 months old and 3 lbs. Assistance programs: Huntsville city residents can use Huntsville Animal Services vouchers with no income limit; other income-based programs need photo ID with current address plus Medicaid, WIC/EBT, SSD letter, or proof of household income under $35000 a year. Feral price is for unowned cats in a live trap with ear tip.",
+   "prices": [
+    {
+     "item": "male dog neuter under 50 lbs",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 50-79 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 80-100 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay under 50 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 50-79 lbs",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 80-100 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat package (sterilization, rabies vaccine, ear tip)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year (with surgery)",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog parvo/distemper vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat distemper (FVRCP) vaccine",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "preanesthetic bloodwork, pets 7 and older",
+     "price": "$80",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "All appointments are booked online; a $20 deposit is held at booking (refundable until 48 hours before drop-off). Cat check-in 7:30am and dog check-in 8:00am, Monday-Thursday. Email info@nalspayneuter.org with questions or to join the waitlist.",
+   "hours": "Business hours 7:30am-4:30pm; surgery drop-off Monday-Thursday",
+   "open_24h_confirmed": false,
+   "payment": "Payment links are emailed after surgery; cash accepted; checks not accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.nalspayneuter.org/",
+    "https://www.nalspayneuter.org/fees-services-products",
+    "https://www.nalspayneuter.org/assistance-programs",
+    "https://www.nalspayneuter.org/appointments"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Athens": {
+   "date": "2026-12-22",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "North Alabama Spay Neuter Clinic",
+     "https://www.nalspayneuter.org/",
+     "recorded"
+    ],
+    [
+     "Limestone County Animal Care & Control",
+     "https://www.limestonecounty-al.gov/Departments/Animal-Care-Control",
+     "no prices or services published"
+    ],
+    [
+     "Madison Veterinary Emergency",
+     "https://www.madisonvetemergency.com/",
+     "not low-cost"
+    ],
+    [
+     "Limestone County Health Department",
+     "https://alabamapublichealth.gov/limestone/services.html",
+     "no prices or services published"
+    ],
+    [
+     "Athens Limestone Humane Society",
+     "https://www.adoptapet.com/shelter/63216-athens-limestone-humane-society-athens-alabama",
+     "page would not load"
+    ]
+   ]
+  },
+  "Northport": {
+   "date": "2026-12-22",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Tuscaloosa Spay Neuter Incentive Program (TSNIP)",
+     "https://www.tsnip.org/",
+     "already have"
+    ],
+    [
+     "Tuscaloosa Metro Animal Shelter",
+     "https://www.metroanimalshelter.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of West Alabama",
+     "https://humanesocietyofwa.org/",
+     "already have"
+    ],
+    [
+     "City of Tuscaloosa",
+     "https://www.tuscaloosa-al.gov/",
+     "no prices or services published"
+    ]
+   ]
+  }
+ }
 }
