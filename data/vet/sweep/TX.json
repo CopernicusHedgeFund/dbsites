@@ -2863,7 +2863,7 @@
    "website": "https://www.petsclinic.org/locations/lubbock",
    "service_area": "Lubbock and the South Plains; no residency requirement",
    "run_by": "501(c)(3) nonprofit (PETS Clinic)",
-   "about": "The Lubbock location of PETS Clinic, a nonprofit offering low-cost spay and neuter surgery and walk-in preventative care for dogs and cats. Surgery starts with an appointment request form, while vaccines and similar services are walk-in with no appointment. It is not an emergency hospital and does not treat illness or injury. Feral and free-roaming cats are brought in on Wednesday and Thursday mornings for trap-neuter-return.",
+   "about": "The Lubbock location of PETS Clinic, a nonprofit offering low-cost spay and neuter surgery and walk-in preventative care for dogs and cats. Surgery starts with an appointment request form, while vaccines and similar services are walk-in with no appointment. It is not an emergency hospital and does not treat illness or injury. Feral and free-roaming cats are brought in on Wednesday and Thursday mornings for trap-neuter-return. Surgery add-ons apply: dog spay in heat +$10, pregnant +$20, overweight +$20; cat spay in heat +$10, pregnant +$20, overweight +$20.",
    "services": [
     "spay and neuter for dogs and cats",
     "core vaccines including rabies",
@@ -2877,13 +2877,103 @@
    "eligibility": "No income limit, no income verification and no residency requirement.",
    "prices": [
     {
+     "item": "dog spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 yr), two prices listed (altered / unaltered)",
+     "price": "$15 / $20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAV2PPv + L4 vaccine (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dogs)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "canine influenza vaccine",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
+     "item": "rattlesnake vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HCPCh vaccine (cats)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cats)",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy booster shot, per round",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten booster shot, per round",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4dx heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "e-collar, cats / dogs",
      "price": "$5 / $7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim with another service / nail trim only",
+     "price": "$5 / $10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming, depends on weight",
+     "price": "$7.30 - $55",
      "as_shown": "December 2026"
     },
     {
@@ -2975,7 +3065,7 @@
    "website": "https://lubbockemergencyvets.com/",
    "service_area": "Lubbock and a 200 mile radius",
    "run_by": "private emergency veterinary hospital",
-   "about": "Emergency-only small animal hospital in Lubbock that states it is open 24 hours a day, 7 days a week, 365 days a year, and is the only 24-hour emergency veterinary hospital within 200 miles. It lists emergency care, digital X-ray, ultrasound, breathing support and monitoring, full surgical facilities, an in-house pharmacy and CT scans. A payment options page is listed on the site.",
+   "about": "Emergency-only small animal hospital in Lubbock that states it is open 24 hours a day, 7 days a week, 365 days a year, and is the only 24-hour emergency veterinary hospital within 200 miles. It lists emergency care, digital X-ray, ultrasound, breathing support and monitoring, full surgical facilities, an in-house pharmacy and CT scans. Payment is taken in person at the end of the visit, and CareCredit financing is offered.",
    "services": [
     "emergency care",
     "digital radiology (X-ray)",
@@ -2990,10 +3080,12 @@
    "booking": "Call (806) 797-6483 or text the same number.",
    "hours": "Open 24/7/365",
    "open_24h_confirmed": true,
-   "payment": "",
+   "payment": "Accepts cash, all major credit cards, CareCredit and Scratchpay; payment taken in person at the end of the visit.",
    "species": "small animals",
    "src": [
-    "https://lubbockemergencyvets.com/"
+    "https://lubbockemergencyvets.com/",
+    "https://lubbockemergencyvets.com/resources/payment-options",
+    "https://lubbockemergencyvets.com/contact-us"
    ],
    "checked": "December 2026"
   },
@@ -9319,6 +9411,41 @@
     "https://www.amarillo.gov/?p=20013"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Georgetown Animal Outreach",
+   "kinds": [
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Georgetown",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://georgetownanimaloutreach.org/",
+   "service_area": "Williamson County, Texas",
+   "run_by": "501(c)(3) nonprofit animal group",
+   "about": "Georgetown Animal Outreach no longer takes in or fosters animals, but still helps pet owners in Williamson County with spay and neuter surgeries, veterinary care for low-income families, and a trap-neuter-return program for community cats. Spay/neuter spots are limited each month and are arranged with Texas Humane Heroes, with a co-payment asked from owners. The board considers emergency medical assistance requests for owned pets, and any money is paid only to the veterinarian, never to the owner.",
+   "services": [
+    "limited monthly spay and neuter surgeries for owned dogs and cats, through Texas Humane Heroes",
+    "emergency medical assistance fund for owned pets, paid to the veterinarian",
+    "community cat trap-neuter-return"
+   ],
+   "eligibility": "Spay/neuter is for owned dogs and cats in Williamson County, with a focus on low-income pet owners. Emergency medical assistance is for owned pets in Williamson County and is decided by the board.",
+   "prices": [],
+   "booking": "For spay/neuter, contact Texas Humane Heroes. Emergency medical assistance requests go to the GAO board of directors.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "A co-payment is requested for the spay/neuter program; emergency help is paid directly to the veterinarian.",
+   "species": "dogs and cats",
+   "src": [
+    "https://georgetownanimaloutreach.org/",
+    "https://georgetownanimaloutreach.org/low-cost-spay-and-neuter-program/",
+    "https://georgetownanimaloutreach.org/emergency-medical-assistance/",
+    "https://georgetownanimaloutreach.org/cat-trap-neuter-return/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12445,6 +12572,87 @@
      "Allie's Haven Animal Rescue",
      "https://www.alliesharen.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "Lubbock": {
+   "date": "2026-12-22",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "PETS Clinic of Lubbock",
+     "https://www.petsclinic.org/locations/lubbock",
+     "updated"
+    ],
+    [
+     "Lubbock Small Animal Emergency Clinic",
+     "https://lubbockemergencyvets.com/",
+     "updated"
+    ],
+    [
+     "Texas Tech School of Veterinary Medicine",
+     "https://www.depts.ttu.edu/vetschool/",
+     "no prices or services published"
+    ],
+    [
+     "City of Lubbock Animal Services",
+     "https://mylubbock.us/",
+     "page would not load"
+    ],
+    [
+     "The Daisy Project Pet Pantry",
+     "https://sites.google.com/thedaisyprojectpetpantry.org/thedaisyprojectpetpantry",
+     "page would not load"
+    ],
+    [
+     "South Plains SPCA",
+     "https://www.southplainsspca.org",
+     "page would not load"
+    ]
+   ]
+  },
+  "Georgetown": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Georgetown Animal Outreach",
+     "https://georgetownanimaloutreach.org/",
+     "recorded"
+    ],
+    [
+     "PetVet365 Georgetown",
+     "https://www.petvet365.com/georgetown",
+     "not low-cost"
+    ],
+    [
+     "Emancipet Mobile Clinics Central Texas",
+     "https://emancipet.org/",
+     "already have"
+    ],
+    [
+     "VEG Veterinary Emergency Group Cedar Park",
+     "https://www.veg.com/locations/texas/cedar-park",
+     "already have"
+    ],
+    [
+     "Furrbaby Food Pantry",
+     "https://www.furrbabyfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Texas Humane Heroes Low-Cost Clinic",
+     "https://texashumaneheroes.org/",
+     "already have"
+    ],
+    [
+     "Williamson County Regional Animal Shelter",
+     "https://georgetowntexas.gov/pets/",
+     "already have"
     ]
    ]
   }
