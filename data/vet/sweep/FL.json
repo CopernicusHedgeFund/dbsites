@@ -3699,40 +3699,139 @@
    "open_24h_confirmed": false
   },
   {
+   "state": "FL",
    "name": "Operation Spay Bay",
    "kinds": [
-    "spay_neuter",
-    "low_cost_vet",
     "dental",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Panama City",
+   "street": "3610 E 14th St",
+   "zip": "32404",
+   "phone": "(850) 215-1022",
    "website": "https://spaybay.com/",
-   "service_area": "Bay and surrounding counties in NW Florida",
-   "run_by": "nonprofit",
-   "about": "Operation Spay Bay is a nonprofit clinic in the Panama City area whose stated mission is affordable spay/neuter and veterinary care. It follows ASPCA Humane Alliance high-volume spay/neuter standards and says it has fixed more than 110,000 cats and dogs and now serves over 1,000 pets a month with four veterinarians. Beyond surgery it offers dental care, microchips, sick-pet and check-up visits, a mail-order pharmacy, a trap-neuter-release program and mobile units. Appointments can be booked online or by phone.",
+   "service_area": "Bay County and surrounding NW Florida counties; a transport van runs to neighboring counties several times a month",
+   "run_by": "nonprofit (501(c)(3)) high-volume spay/neuter and veterinary clinic",
+   "about": "Operation Spay Bay is a Panama City nonprofit whose stated mission is affordable spay/neuter and veterinary care. It follows ASPCA Humane Alliance high-volume standards and says it has fixed more than 110,000 cats and dogs. Besides surgery, it runs wellness and sick-pet visits, dental cleanings, microchips, a mail-order pharmacy, a trap-neuter-return program with walk-in community cat days, and a mobile unit that holds off-site vaccination clinics. Prices are posted on its service pages, which are headed as 2025 price lists. Appointments go through an online scheduler or by phone.",
    "services": [
-    "spay/neuter",
-    "dental care",
+    "spay and neuter for dogs and cats",
+    "community cat (TNR) surgery with ear tip and rabies vaccine",
+    "wellness exams and vaccines",
+    "sick and injured pet visits",
+    "dental cleanings",
     "microchips",
-    "sick pet and check-up visits",
-    "online pharmacy",
-    "trap-neuter-release program",
-    "mobile units",
+    "mail-order pharmacy",
+    "mobile vaccination unit",
     "pay over time through Cherry"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Schedule online at the site or call 850-215-1022.",
-   "hours": "",
-   "payment": "Site lists a Pay Over Time With Cherry option.",
+   "eligibility": "Open to the public. City of Panama City Beach residents inside city limits may be eligible for free spay/neuter vouchers under a city program, per the clinic's site. Spay/neuter minimum age 3 months and weight 3 pounds. All spay/neuter visits need an additional $18 rabies vaccine unless official paper proof is provided.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community or feral cat surgery (includes ear tip and rabies vaccine)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine added to spay/neuter without paper proof",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "full base exam",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "brief exam when only getting vaccines",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "emergency fee in addition to exam fee",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP 3-in-1 vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat leukemia vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat triple test",
+     "price": "$26",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAPP-L 5-in-1 vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog heartworm test",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$16",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "base dental cleaning (extractions and medications extra; $35 exam required)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal exam",
+     "price": "$14",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning",
+     "price": "$16",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's ClinicHQ scheduler or call (850) 215-1022. Mondays are walk-in community cat days (limit two cats per household; ear tips required). Wellness appointments begin at 9 a.m.",
+   "hours": "7:15 a.m. to 5 p.m. (days not listed on site); wellness appointments 9 a.m. to about 2:30-3:30 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Pay over time with Cherry. Spay It Forward fund covers shortfalls case by case; clients are asked to pay what they can.",
    "species": "dogs and cats",
    "src": [
-    "https://spaybay.com/"
+    "https://spaybay.com/",
+    "https://spaybay.com/services/spay-neuter/",
+    "https://spaybay.com/services/wellness-services/",
+    "https://spaybay.com/services/dental/",
+    "https://spaybay.com/services/microchips/",
+    "https://spaybay.com/services/trap-neuter-and-release/",
+    "https://spaybay.com/services/mobile-unit/",
+    "https://spaybay.com/contact/"
    ],
-   "state": "FL",
-   "checked": "December 2026",
-   "open_24h_confirmed": false
+   "checked": "December 2026"
   },
   {
    "state": "FL",
@@ -8838,6 +8937,78 @@
     "https://hospitals.vetmed.ufl.edu/pay"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Operation Spay Bay Spay It Forward Fund and TNR Fund",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "Panama City",
+   "street": "3610 E 14th St",
+   "zip": "32404",
+   "phone": "(850) 215-1022",
+   "website": "https://spaybay.com/",
+   "service_area": "Clients of Operation Spay Bay (Bay County and surrounding NW Florida)",
+   "run_by": "nonprofit clinic, donor-funded",
+   "about": "Operation Spay Bay keeps two donor-funded funds. The Spay It Forward Fund helps pet owners who cannot cover the full cost of spay/neuter or care for a sick or injured pet; clients are asked to pay what they can and the fund covers the shortfall, decided case by case depending on available money. The TNR Fund supports trapping, fixing, ear-tipping, vaccinating and returning community cats; the clinic gives a base cost of $50 per trapped cat for its outreach team program.",
+   "services": [
+    "help with shortfalls on spay/neuter and sick or injured pet care",
+    "community cat trap-neuter-return support"
+   ],
+   "eligibility": "Owners who cannot afford the full cost; handled case by case depending on fund availability.",
+   "prices": [
+    {
+     "item": "TNR outreach base cost per trapped cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (850) 215-1022 to ask about help.",
+   "hours": "7:15 a.m. to 5 p.m.",
+   "open_24h_confirmed": false,
+   "payment": "Clients pay what they can; fund covers shortfall.",
+   "species": "dogs and cats",
+   "src": [
+    "https://spaybay.com/spay-it-forward-tnr-fund/",
+    "https://spaybay.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "SoBe Cats Spay & Neuter (Miami Beach Community Cat Program)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Miami Beach",
+   "street": "8128 Collins Ave",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.sobecatsspayandneuter.org",
+   "service_area": "City of Miami Beach",
+   "run_by": "all-volunteer nonprofit (501(c)(3)) partnering with the City of Miami Beach",
+   "about": "SoBe Cats is a volunteer nonprofit that works with the City of Miami Beach on its community cat program. Volunteers connect residents who need cats fixed with trappers, loan out traps, train new trappers on free spay/neuter options, and hold periodic trap-neuter-vaccinate-return events at its Kitty Campus in cooperation with Miami-Dade Animal Services' mobile clinic. It also fixes and places friendly kittens and cats for adoption and runs a city-backed Registered Feeder Program. The city's own program page lists Saving Sage Animal Rescue, Operation Paw and the county mobile clinic as partners.",
+   "services": [
+    "trap-neuter-vaccinate-return (TNVR) events for community cats",
+    "trap loans and trapper training",
+    "registered feeder program",
+    "kitten and cat adoption at the Kitty Campus"
+   ],
+   "eligibility": "For free-roaming community cats in Miami Beach; trapping or medical help is requested through the group's online link.",
+   "prices": [],
+   "booking": "Request trapping or TNVR help through the request links on the group's site (linked from the City of Miami Beach program page) or email info@SoBeCats.org.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "community cats and kittens",
+   "src": [
+    "https://www.sobecatsspayandneuter.org",
+    "https://miamibeachfl.gov/?p=110075",
+    "https://www.miamibeachfl.gov/city-hall/public-works/sobecats/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -11498,6 +11669,92 @@
      "Florida Animal Friend",
      "https://www.floridaanimalfriend.org/",
      "not low-cost"
+    ]
+   ]
+  },
+  "Panama City": {
+   "date": "2026-12-22",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Operation Spay Bay",
+     "https://spaybay.com/",
+     "updated"
+    ],
+    [
+     "Bay County Animal Services",
+     "https://www.baycountyfl.gov/149/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet (urgent care for pets)",
+     "https://urgentvet.com",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Panama City",
+     "https://www.banfield.com/veterinarians/fl/panama-city/pan",
+     "not low-cost"
+    ],
+    [
+     "Florida Department of Health in Bay County (rabies)",
+     "https://bay.floridahealth.gov/programs-and-services/infectious-disease-services/rabies/",
+     "not low-cost"
+    ],
+    [
+     "City of Panama City Beach feral cat voucher program",
+     "https://www.pcbfl.gov/how-do-i/help-reduce-the-feral-cat-population",
+     "page would not load"
+    ]
+   ]
+  },
+  "Miami Beach": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Miami-Dade Animal Services Wellness on Wheels (WOW) Mobile at Miami Beach",
+     "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach",
+     "already have"
+    ],
+    [
+     "SoBe Cats Spay & Neuter",
+     "https://www.sobecatsspayandneuter.org",
+     "recorded"
+    ],
+    [
+     "City of Miami Beach Community Cat Program",
+     "https://miamibeachfl.gov/?p=110075",
+     "recorded"
+    ],
+    [
+     "Humane Society of Greater Miami Wags & Wellness Care Clinic",
+     "https://www.humanesocietymiami.org/",
+     "already have"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic in Liberty City",
+     "https://clinic.aspca.org/clinics/miami/liberty-city",
+     "already have"
+    ],
+    [
+     "VCA Alton Road Animal Hospital",
+     "https://vcahospitals.com/alton-road",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Miami",
+     "https://www.veg.com/locations/florida/miami",
+     "no prices or services published"
+    ],
+    [
+     "Low Cost Pet Vax Miami",
+     "https://www.lowcostpetvaccinations.net/?p=5658",
+     "no prices or services published"
     ]
    ]
   }
