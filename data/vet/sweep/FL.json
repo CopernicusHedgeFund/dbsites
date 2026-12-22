@@ -8307,6 +8307,120 @@
     "https://animalshelterfoundation.org/programs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Orange County Animal Services ARM Your Pet Free Rabies Vaccine and Microchip Events",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "free_vet"
+   ],
+   "city": "Orlando",
+   "street": "2769 Conroy Rd",
+   "zip": "32839",
+   "phone": "(407) 836-3111",
+   "website": "https://ocnetpets.com/",
+   "service_area": "Orange County, Florida",
+   "run_by": "county animal services department (Orange County Government)",
+   "about": "Orange County Animal Services holds recurring Animal Rabies Vaccine and Microchipping (ARM) Your Pet events at which dogs and cats get vaccines and a microchip at no charge. Cat and dog events are held on separate days. The April 2026 round was a cat event at the Conroy Road shelter and a dog event at Barnett Park. The county also publishes a general microchipping page explaining why chips matter and why the number must be registered in the owner's name. Watch the county's news releases for the dates of later rounds.",
+   "services": [
+    "free rabies vaccine for dogs and cats",
+    "free microchip with free registration in the national database",
+    "free FVRCP combination vaccine at cat events",
+    "free DAPP combination vaccine and Bordetella vaccine at dog events"
+   ],
+   "eligibility": "Pet owners in Orange County; the April 2026 release names dogs and cats and states no income test.",
+   "prices": [
+    {
+     "item": "rabies vaccine and microchip at ARM Your Pet events",
+     "price": "Free",
+     "as_shown": "April 2026"
+    }
+   ],
+   "booking": "No booking is described in the release; events run on set dates and hours. Check ocnetpets.com or call the shelter for upcoming dates.",
+   "hours": "April 22, 2026 cat event 8 a.m. to 12 p.m. at 2769 Conroy Rd; April 29, 2026 dog event 7 a.m. to 11 a.m. at Barnett Park, 4801 W. Colonial Dr (event dates, not regular hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://newsroom.ocfl.net/media-advisories/press-releases/2026/04/orange-county-animal-services-announces-free-animal-rabies-vaccine-and-microchipping-arm-your-pet-events/",
+    "https://ocnetpets.com/ProgramsServices/Microchipping.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Orange County Animal Services East Side Spay/Neuter Clinic (with Pet Alliance of Greater Orlando)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "low_cost_vet"
+   ],
+   "city": "Orlando",
+   "street": "12050 E. Colonial Dr",
+   "zip": "32826",
+   "phone": "407-351-7722",
+   "website": "https://ocnetpets.com/ProgramsServices/SpayNeuter/EastSideSpayNeuterClinic.aspx",
+   "service_area": "Orange County, Florida; open to the public",
+   "run_by": "Orange County Animal Services in partnership with the Pet Alliance of Greater Orlando",
+   "about": "An offsite clinic opened by Orange County Animal Services together with the Pet Alliance of Greater Orlando for pets of the public. It offers low-cost spays and neuters plus basic veterinary services such as vaccinations and heartworm testing and prevention. The county set it up to help curb pet overpopulation in Orange County. The county's page links to a price list but the prices were not in the page text read, so none are recorded here.",
+   "services": [
+    "low-cost spay and neuter",
+    "vaccinations",
+    "heartworm testing",
+    "heartworm prevention"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 407-351-7722 and choose option 2, or use the online scheduling link on the county's clinic page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://ocnetpets.com/ProgramsServices/SpayNeuter/EastSideSpayNeuterClinic.aspx",
+    "https://ocnetpets.com/ProgramsServices/SpayNeuter.aspx"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Orange County Animal Services Free Trap-Neuter-Return Program for Outside Cats",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Orlando",
+   "street": "2769 Conroy Rd",
+   "zip": "32839",
+   "phone": "(407) 836-3111",
+   "website": "https://ocnetpets.com/ProgramsServices/OutsideCats.aspx",
+   "service_area": "Orange County, Florida",
+   "run_by": "county animal services department (Orange County Government)",
+   "about": "Orange County Animal Services runs a trap-neuter-return program for community (outside) cats. Its enforcement team sets the trap and moves the cat or cats to and from the clinic for sterilization and vaccination, and the cats are returned where they live. The program suits residents who are fine with the cats staying on their property and is best for smaller groups. The county also lists a barn and working cat option, and points to Pet Alliance's targeted program in two zip codes and to CARE Feline TNR for colony caretakers.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "sterilization and vaccination of outside cats",
+    "working cat (barn cat) adoption with spay or neuter, vaccines and ear notch"
+   ],
+   "eligibility": "Orange County residents; free for up to five cats per household per year.",
+   "prices": [
+    {
+     "item": "TNR for up to five cats per household per year",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 3-1-1 to begin. For a working cat, email AnimalServices@ocfl.net.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://ocnetpets.com/ProgramsServices/OutsideCats.aspx"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10790,6 +10904,54 @@
      "Brevard Spay-Neuter Clinic",
      "https://www.brevardsnc.com/",
      "already have"
+    ]
+   ]
+  },
+  "Orlando": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Orange County Animal Services Spay/Neuter Voucher Program",
+     "https://ocnetpets.com/ProgramsServices/SpayNeuter.aspx",
+     "already have"
+    ],
+    [
+     "Orange County Animal Services ARM Your Pet Events",
+     "https://ocnetpets.com/",
+     "recorded"
+    ],
+    [
+     "Orange County Animal Services East Side Spay/Neuter Clinic",
+     "https://ocnetpets.com/ProgramsServices/SpayNeuter/EastSideSpayNeuterClinic.aspx",
+     "recorded"
+    ],
+    [
+     "Orange County Animal Services Outside Cats TNR",
+     "https://ocnetpets.com/ProgramsServices/OutsideCats.aspx",
+     "recorded"
+    ],
+    [
+     "Pet Alliance of Greater Orlando",
+     "https://petallianceorlando.org/",
+     "page would not load"
+    ],
+    [
+     "Veterinary Emergency Group Winter Park",
+     "https://www.veg.com/locations/florida/winter-park",
+     "page would not load"
+    ],
+    [
+     "Frankie's Friends Crucial Care Fund",
+     "https://www.frankiesfriends.org/crucial-care-fund",
+     "already have"
+    ],
+    [
+     "Veterinary Healthcare Associates 24/7 ER (Winter Haven)",
+     "https://vhavets.com/emergency-vet-orlando/",
+     "not low-cost"
     ]
    ]
   }
