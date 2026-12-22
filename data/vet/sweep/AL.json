@@ -529,6 +529,70 @@
     "https://www.mobilespca.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Huntsville Animal Services Pet Food Pantry and Spay/Neuter Voucher Events",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Huntsville",
+   "street": "4950 Triana Blvd SW",
+   "zip": "35805",
+   "phone": "256-883-3782",
+   "website": "https://www.huntsvilleal.gov/environment/animal-services/",
+   "service_area": "City of Huntsville residents",
+   "run_by": "city animal services department",
+   "about": "Huntsville Animal Services runs a pet food pantry for local households facing financial hardship and holds drive-thru giveaway events with its partner Helping Animals Without Shelter. At its annual Kisses & Kibbles event in February 2026, each household could take one free bag of dog or cat food and a voucher for a free spay or neuter listing participating providers. Staff also help people sign up for the pantry at community outreach events.",
+   "services": [
+    "pet food pantry",
+    "free dog and cat food at drive-thru events",
+    "free spay/neuter vouchers at events"
+   ],
+   "eligibility": "Food at the February 2026 event: City of Huntsville residents with valid ID, while supplies last. Spay/neuter voucher: City residents with ID.",
+   "prices": [],
+   "booking": "Watch the city animal services page for event dates; sign up for the pet food pantry at outreach events or call the shelter.",
+   "hours": "Mon, Wed, Thu, Fri 9am-5pm; Tue 9am-6pm; Sat 9am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.huntsvilleal.gov/animal-services-offering-free-pet-food-and-spay-neuter-vouchers-at-kisses-kibbles-event-feb-21/",
+    "https://www.huntsvilleal.gov/animal-services-invites-residents-to-outreach-event-to-support-families-and-pets-in-need",
+    "https://www.huntsvilleal.gov/pet-services-faq/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Madison Animal Rescue Foundation",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Madison",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://madisonarf.org/",
+   "service_area": "City of Madison and nearby counties",
+   "run_by": "volunteer-run nonprofit rescue",
+   "about": "Volunteer-run 501(c)(3) rescue founded in 2008 that saves animals from Madison Animal Control and nearby shelters. It says it sometimes helps owners going through hard times with vetting, food or medicine as its budget allows, and that it started a spay/neuter program for the city of Madison at its own expense. Every adopted animal is vaccinated and spayed or neutered.",
+   "services": [
+    "occasional help with vetting, food or medicine for owners in hard times, as budget allows",
+    "spay/neuter program for the city of Madison"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "See the contact page on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://madisonarf.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
