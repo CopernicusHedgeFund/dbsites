@@ -903,11 +903,13 @@
    "booking": "Call for emergencies; urgent care appointments can be booked online on the hospital site.",
    "hours": "Emergency care 24 hours a day, 7 days a week; urgent care appointments Monday-Saturday",
    "open_24h_confirmed": true,
-   "payment": "Financing options page on the hospital site.",
+   "payment": "The hospital's financing page offers the CareCredit credit card and Scratchpay payment plans, both subject to credit approval.",
    "species": "dogs and cats",
    "src": [
     "https://rock-hill.carolinavet.com/",
-    "https://www.rock-hill.carolinavet.com/site/emergency-care-vet"
+    "https://www.rock-hill.carolinavet.com/site/emergency-care-vet",
+    "https://www.rock-hill.carolinavet.com/site/financing-options",
+    "https://www.rock-hill.carolinavet.com/site/emergency-care"
    ],
    "checked": "December 2026"
   },
