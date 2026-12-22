@@ -593,6 +593,140 @@
     "https://madisonarf.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Tuscaloosa Spay Neuter Incentive Program (TSNIP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Tuscaloosa",
+   "street": "",
+   "zip": "35402",
+   "phone": "",
+   "website": "https://www.tsnip.org/",
+   "service_area": "Tuscaloosa, Northport and Tuscaloosa County",
+   "run_by": "nonprofit 501(c)(3), founded 2013",
+   "about": "A volunteer-driven nonprofit working to reduce unwanted dogs and cats in Tuscaloosa County, the City of Tuscaloosa and the City of Northport. Its main programs are community education and a feral cat Trap-Neuter-Return program supported by the two cities and the county, which has covered more than 175 colonies and over 1,200 cats. Its spay and neuter assistance gives need-based funding toward surgery, rabies vaccination and transportation, and it loans traps to residents who want to help with TNR. The site lists a mailing address only.",
+   "services": [
+    "need-based funding for spay and neuter surgery",
+    "rabies vaccination with surgery",
+    "trap-neuter-return for feral cat colonies",
+    "trap loan program",
+    "community outreach and education"
+   ],
+   "eligibility": "Spay-neuter funding is described as need-based; the site gives no income limits. Feral cat help is for colonies in Tuscaloosa County, Tuscaloosa and Northport.",
+   "prices": [],
+   "booking": "Contact TSNIP through the website; trap loans are requested with an online form on the site and depend on spay/neuter appointment availability.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.tsnip.org/",
+    "https://www.tsnip.org/spayneuterassistance",
+    "https://www.tsnip.org/feralcatprogram",
+    "https://www.tsnip.org/abouttsnip",
+    "https://www.tsnip.org/tsniptraploan"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Tuscaloosa Metro Animal Shelter",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Tuscaloosa",
+   "street": "3140 Inv Dornell Cousette Street",
+   "zip": "35401",
+   "phone": "205-752-9101",
+   "website": "https://www.metroanimalshelter.org/",
+   "service_area": "Tuscaloosa County, City of Tuscaloosa and Northport",
+   "run_by": "nonprofit contracted as the municipal animal shelter",
+   "about": "The shelter is the only stray-receiving facility for Tuscaloosa County, the City of Tuscaloosa and Northport. It has no spay/neuter clinic on site; it sends animals out for surgery and says it also helps about 150 people a year get a pet that did not come from the shelter spayed or neutered. The site points owners who need spay/neuter help to an assistance page.",
+   "services": [
+    "spay and neuter assistance for owned pets (about 150 people a year)",
+    "stray intake",
+    "adoption",
+    "lost and found"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call 205-752-9101 or use the spay/neuter assistance link on the shelter website.",
+   "hours": "Mon, Tue, Thu, Fri, Sat 12pm-6pm; closed Wednesday and Sunday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.metroanimalshelter.org/",
+    "https://www.metroanimalshelter.org/why-is-spaying--neutering-so-important",
+    "https://www.metroanimalshelter.org/location"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Humane Society of West Alabama Medical Aid Support",
+   "kinds": [
+    "bill_help"
+   ],
+   "city": "Tuscaloosa",
+   "street": "",
+   "zip": "35407",
+   "phone": "",
+   "website": "https://humanesocietyofwa.org/",
+   "service_area": "Tuscaloosa County",
+   "run_by": "no-kill, volunteer-run nonprofit, founded 1971",
+   "about": "The Humane Society of West Alabama is a volunteer-run, no-kill adoption center for dogs and cats in Tuscaloosa County. It offers financial assistance toward veterinary bills when it can, aiming to keep pets with their families and out of shelters. Help depends on its current budget and resources. Owners read the medical aid policy, fill in the request form and email it with the required documents. It is not a drop-off for strays; those go to Tuscaloosa Metro Animal Shelter.",
+   "services": [
+    "financial assistance for veterinary care, subject to budget",
+    "medical aid application and policy review"
+   ],
+   "eligibility": "Requests need the documentation named in the medical aid policy; aid is limited by available funds.",
+   "prices": [],
+   "booking": "Email the completed request form and documents to the address on the website with Medical Aid Request in the subject line.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietyofwa.org/",
+    "https://humanesocietyofwa.org/resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Alabama Veterinary Medical Foundation Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "334-513-2993",
+   "website": "https://www.alvmf.org/",
+   "service_area": "Statewide, through participating veterinary clinics in many Alabama counties",
+   "run_by": "nonprofit foundation of the Alabama Veterinary Medical Association",
+   "about": "A statewide program funded by the Alabama spay/neuter license plate and an income tax check-off. It pays participating veterinary clinics part of the cost of spaying or neutering pets owned by Alabama Medicaid recipients; the owner pays the remaining balance to the clinic. Clinics must get a permit number before surgery, and the program stops at two animals per household per calendar year. The site lists participating clinics by county.",
+   "services": [
+    "partial payment toward dog and cat spay and neuter at participating clinics",
+    "county list of participating veterinary clinics"
+   ],
+   "eligibility": "Alabama residents who are Alabama Medicaid recipients (not Medicare); photo ID matching the Medicaid card; limit of two surgeries per household per calendar year; owner pays the remaining balance.",
+   "prices": [],
+   "booking": "Pick a participating clinic from the county list on the website; the clinic requests a permit number from the foundation before surgery. Office hours Mon-Fri 8am-5pm.",
+   "hours": "Mon-Fri 8am-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.alvmf.org/spayneuter-program.html",
+    "https://www.alvmf.org/sn-enrollment-procedures.html",
+    "https://www.alvmf.org/spayneuter-participating-clinics.html"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
