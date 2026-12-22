@@ -7998,6 +7998,130 @@
     "https://plannedpethoodflorida.com/emergency-referrals/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Pet Emergency of Martin County",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Stuart",
+   "street": "2239 S Kanner Highway",
+   "zip": "34994",
+   "phone": "(772) 781-3302",
+   "website": "https://petemergencyofmc.com/",
+   "service_area": "Stuart, Martin County and the Treasure Coast",
+   "run_by": "locally owned private emergency hospital",
+   "about": "After-hours and weekend emergency animal hospital on Kanner Highway in Stuart. Its site says a doctor is on site around the clock, including weekends and holidays, and that it has served the Treasure Coast for more than 18 years, describing its care as affordable. It offers emergency medical and surgical care, critical care, X-rays, lab tests, oxygen and IV fluid therapy, transfusions and short hospitalization. An emergency consultation fee applies to every client, the doctor gives an estimate before treatment, and payment in full is due at the time of service.",
+   "services": [
+    "24-hour emergency medical and surgical care",
+    "critical care",
+    "diagnostic lab tests and X-rays",
+    "oxygen and IV fluid therapy",
+    "blood transfusions",
+    "emergency anesthesia and surgery",
+    "short-term hospitalization"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in or call (772) 781-3302 to speak with a veterinary technician at any hour.",
+   "hours": "Doctor on site 24 hours, including weekends and holidays",
+   "open_24h_confirmed": true,
+   "payment": "Payment in full is due when services are given and a deposit is required for admitted patients; the site links to Cherry (pay over time, 0% APR options), Scratchpay and CareCredit.",
+   "species": "",
+   "src": [
+    "https://petemergencyofmc.com/",
+    "https://petemergencyofmc.com/petz-about/",
+    "https://petemergencyofmc.com/contact/",
+    "https://petemergencyofmc.com/client-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Vetco Vaccination Clinic at Petco Stuart",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Stuart",
+   "street": "2353 S Federal Hwy",
+   "zip": "34994",
+   "phone": "(772) 781-7438",
+   "website": "https://stores.petco.com/fl/stuart/vaccinations-stuart-fl-2711.html",
+   "service_area": "Stuart and Martin County",
+   "run_by": "Petco retail store vaccination clinic (Vetco)",
+   "about": "A vaccination clinic inside the Petco store on South Federal Highway in Stuart. It offers only routine vaccines and preventive tests, so it is not for emergencies or sick-pet visits. The page lists set packages for puppies and adult dogs along with single vaccines, tests, dewormers and microchips. A clinic vet is not on site every day, so the page tells owners to book an appointment to be sure someone is there.",
+   "services": [
+    "puppy vaccine series",
+    "adult dog vaccine packages",
+    "single vaccines",
+    "heartworm and tick-borne disease test",
+    "dewormers",
+    "microchips"
+   ],
+   "eligibility": "Proof of a prior vaccination is required for a 3-year rabies vaccine.",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog, a la carte; plus license fees and tax)",
+     "price": "$39",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 vaccine (dog)",
+     "price": "$46",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo with lepto 6-in-1 (dog)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$36",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Complete package (rabies, distemper/parvo, lepto, bordetella, heartworm test, dewormer)",
+     "price": "$149",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Maintenance package",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$269",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online or call (772) 781-7438; a vet is not on site every day.",
+   "hours": "Store hours: Mon-Sat 9:00 AM-9:00 PM, Sun 9:00 AM-8:00 PM; clinic availability varies by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/fl/stuart/vaccinations-stuart-fl-2711.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -10400,6 +10524,87 @@
      "Lap of Love Hernando (in-home euthanasia)",
      "https://www.lapoflove.com/find-a-vet/Florida/Hernando/resources",
      "not low-cost"
+    ]
+   ]
+  },
+  "Stuart": {
+   "date": "2026-12-22",
+   "examined": 5,
+   "searches": 16,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Pet Emergency of Martin County",
+     "https://petemergencyofmc.com/",
+     "recorded"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Stuart",
+     "https://stores.petco.com/fl/stuart/vaccinations-stuart-fl-2711.html",
+     "recorded"
+    ],
+    [
+     "Humane Society of the Treasure Coast",
+     "https://hstc1.org/",
+     "page would not load"
+    ],
+    [
+     "Animal Care Extraordinaire",
+     "https://www.acevets.com/",
+     "not low-cost"
+    ],
+    [
+     "Martin County government",
+     "https://www.martin.fl.us/",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "West Melbourne": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 16,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brevard Humane Society Spay/Neuter & Wellness Clinic",
+     "https://brevardhumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Brevard Humane Society Pet Food Pantry",
+     "https://brevardhumanesociety.org/",
+     "already have"
+    ],
+    [
+     "Brevard County Sheriff's Office Animal Services",
+     "https://www.brevardsheriff.com/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "Vetco Total Care Animal Hospital at Petco West Melbourne",
+     "https://stores.petco.com/fl/melbourne/vet-hospital-melbourne-fl-1515.html",
+     "no prices or services published"
+    ],
+    [
+     "VEG Viera 24/7 Emergency Vet",
+     "https://www.veg.com/locations/florida/viera",
+     "already have"
+    ],
+    [
+     "Animal Specialty & Emergency Center of Brevard",
+     "https://www.animalspecialtyemergencycenter.com/",
+     "already have"
+    ],
+    [
+     "Florida Aid to Animals (Palm Bay and Melbourne Clinics)",
+     "https://floridaaidtoanimals.org/",
+     "already have"
+    ],
+    [
+     "Brevard Spay-Neuter Clinic",
+     "https://www.brevardsnc.com/",
+     "already have"
     ]
    ]
   }
