@@ -2702,10 +2702,10 @@
    "name": "PETS Clinic of Amarillo",
    "kinds": [
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "mobile_clinic"
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Amarillo",
    "street": "2500 SW 6th Ave.",
@@ -2714,14 +2714,15 @@
    "website": "https://www.petsclinic.org/locations/amarillo",
    "service_area": "Amarillo and the Texas Panhandle; no residency requirement",
    "run_by": "501(c)(3) nonprofit (PETS Clinic)",
-   "about": "The Amarillo location of PETS Clinic, a nonprofit that offers low-cost spay and neuter surgery plus walk-in preventative care for dogs and cats. It does not treat illness or injury and is not an emergency hospital, so owners are asked to keep a regular veterinarian. Feral and free-roaming community cats can be sterilized through trap-neuter-return, with ear-notching included.",
+   "about": "The Amarillo clinic of PETS Clinic, a Texas nonprofit offering low-cost spay and neuter surgery plus preventative care for dogs and cats. Vaccines, microchips, heartworm and flea products are handled at wellness visits, walk-ins welcome with appointments prioritized. Healthy-pet exams are limited to monthly Saturday clinics. It is not an emergency hospital and cannot diagnose or treat illness. Feral and free-roaming cats are sterilized through trap-neuter-return.",
    "services": [
     "spay and neuter for dogs and cats",
     "core vaccines including rabies",
     "microchips",
-    "flea and tick prevention",
     "heartworm testing and prevention",
-    "wellness exams on monthly Saturday clinics",
+    "flea and tick prevention",
+    "deworming",
+    "wellness exams at monthly Saturday clinics",
     "feral and community cat trap-neuter-return"
    ],
    "eligibility": "No income limit, no income verification and no residency requirement.",
@@ -2747,33 +2748,93 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "wellness exam (monthly Saturday clinic, deposit required)",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine, 1 year (altered / unaltered)",
+     "item": "rabies vaccine, 1 year (altered / unaltered pet)",
      "price": "$15 / $20",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog DAV2PPv + L4 vaccine",
+     "item": "dog core vaccine DAV2PPv + L4",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "bordetella vaccine (dogs)",
+     "item": "dog core vaccine plus rabies package (altered / unaltered)",
+     "price": "$35 / $40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella, dogs",
      "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rattlesnake vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat core vaccine HCPCh",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat core vaccine plus rabies package (altered / unaltered)",
+     "price": "$35 / $40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine, cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy or kitten booster shot, per round",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4Dx heartworm and tick-borne disease test",
+     "price": "$40",
      "as_shown": "December 2026"
     },
     {
      "item": "microchip",
      "price": "$15",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming, by weight",
+     "price": "$7.30 - $55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "e-collar",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Nexgard for dogs, 1 month",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bravecto for dogs, 3 months",
+     "price": "$70",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter is by appointment only (request form on the website) Monday to Thursday. Vaccines, microchips and other wellness care are walk-in, with appointments prioritized. Wellness exams are by appointment at monthly Saturday clinics with a deposit.",
-   "hours": "Wellness and preventative care Mon-Thu 10:00am-1:30pm; 3rd Saturday of each month 10:00am-1:30pm; spay and neuter Mon-Thu by appointment",
+   "booking": "Spay and neuter by appointment (Mon-Thu) through an appointment request form. Wellness care walk-ins welcome, appointments prioritized. Wellness exams are by appointment only at monthly Saturday clinics, with a deposit. Feral cats must arrive in secure humane traps; contact the clinic first for trapping guidelines.",
+   "hours": "Wellness and preventative care Mon-Thu 10:00am-1:30pm; 3rd Saturday of each month 10:00am-1:30pm; spay/neuter Mon-Thu by appointment",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -2791,9 +2852,9 @@
    "name": "PETS Clinic of Lubbock",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Lubbock",
    "street": "2207 34th St.",
@@ -2807,66 +2868,42 @@
     "spay and neuter for dogs and cats",
     "core vaccines including rabies",
     "microchips",
-    "flea and tick prevention",
     "heartworm testing and prevention",
+    "flea and tick prevention",
+    "deworming",
     "wellness exams",
     "feral and community cat trap-neuter-return"
    ],
    "eligibility": "No income limit, no income verification and no residency requirement.",
    "prices": [
     {
-     "item": "dog spay",
-     "price": "$70",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter",
-     "price": "$65",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat spay",
-     "price": "$50",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "cat neuter",
-     "price": "$40",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "wellness exam",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine, 1 year (altered / unaltered)",
-     "price": "$15 / $20",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog DAV2PPv + L4 vaccine",
-     "price": "$20",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "bordetella vaccine (dogs)",
-     "price": "$15",
-     "as_shown": "December 2026"
-    },
-    {
      "item": "canine influenza vaccine",
      "price": "$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip",
-     "price": "$15",
+     "item": "e-collar, cats / dogs",
+     "price": "$5 / $7",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Nexgard for dogs, 1 month",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bravecto for dogs, 1 month",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bravecto for dogs, 3 months",
+     "price": "$70",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter by appointment request form on the website. Vaccines and preventative care are walk-in, no appointment needed.",
-   "hours": "Walk-in wellness and preventative care Mon 8:00am-12:00pm and 4:00pm-7:00pm; Tue-Thu 9:00am-2:00pm; 3rd Saturday of each month 10:00am-2:00pm. Wellness exams Mon 4:00pm-7:00pm and 3rd Saturday 10:00am-2:00pm",
+   "booking": "Spay and neuter by appointment request form. Wellness and preventative care is walk-in with no appointment needed. Wellness exams run Monday 4:00pm-7:00pm only (and 3rd Saturday starting January 16, 2027). Feral cats are brought in on Wednesday and Thursday mornings; call ahead before trapping.",
+   "hours": "Wellness and preventative care walk-in Mon 8:00am-12:00pm and 4:00pm-7:00pm; Tue-Thu 9:00am-2:00pm; 3rd Saturday of each month 8am-noon starting January 16, 2027",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -9193,6 +9230,93 @@
    "src": [
     "https://www.i-20animalhospital.com/emergency",
     "https://www.i-20animalhospital.com/payment-options"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Amarillo Animal Management and Welfare Neighborhood Spay/Neuter Voucher Clinics",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Amarillo",
+   "street": "3501 S Osage St",
+   "zip": "79118",
+   "phone": "(806) 378-9032",
+   "website": "https://www.amarillo.gov/animal-management-welfare/",
+   "service_area": "Selected Amarillo recognized neighborhoods, announced one at a time (San Jacinto pilot, Barrio, North Heights)",
+   "run_by": "City of Amarillo Animal Management and Welfare Department",
+   "about": "The city animal department runs free spay and neuter voucher clinics for residents of one Amarillo neighborhood at a time. Vouchers pay for surgery at participating local veterinary clinics, and vaccines and microchips are given free at the event. The pilot in San Jacinto issued 89 vouchers, Barrio received 55 in March, and a North Heights clinic was held June 27, 2026 at Hines Memorial Park. Funding came from Amarillo city council.",
+   "services": [
+    "free spay and neuter vouchers redeemed at participating veterinarians",
+    "free vaccines at the voucher event",
+    "free microchips at the voucher event"
+   ],
+   "eligibility": "For the North Heights clinic: residents of that neighborhood with proof of residence, bringing the pet in person; pets at least four months old; up to four pets per household. Other neighborhoods are announced separately.",
+   "prices": [
+    {
+     "item": "spay/neuter voucher",
+     "price": "free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccines and microchip at voucher event",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Attend the neighborhood clinic in person; vouchers are first come, first served and limited. Contact the department at (806) 378-9032 or animals@amarillo.gov to ask about the next neighborhood.",
+   "hours": "Shelter Tue-Sat 10:00am-6:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.amarillo.gov/?p=26565",
+    "https://www.amarillo.gov/animal-management-welfare/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Amarillo Animal Management and Welfare Free Pet Vaccine and Microchip Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Amarillo",
+   "street": "3501 S Osage St",
+   "zip": "79118",
+   "phone": "(806) 378-9032",
+   "website": "https://www.amarillo.gov/animal-management-welfare/",
+   "service_area": "Amarillo residents",
+   "run_by": "City of Amarillo Animal Management and Welfare Department",
+   "about": "The city animal department periodically holds free pet vaccine and microchip clinics with partners including the Texas Tech School of Veterinary Medicine, Petco Love and the Bissell Pet Foundation. Past clinics: three Mondays in May 2025 at the shelter, and Saturday April 11, 2026, 10am-2pm at the Santa Fe Depot pavilion, 401 S. Grant St. No registration; first come, first served while supplies last. Watch for new dates.",
+   "services": [
+    "free rabies vaccine for dogs and cats",
+    "free DAPP vaccine for dogs",
+    "free HCP vaccine for cats",
+    "free microchips"
+   ],
+   "eligibility": "Amarillo residents only; dogs on leash, cats in carriers.",
+   "prices": [
+    {
+     "item": "vaccines and microchips at city clinics",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No registration at past clinics; contact (806) 378-9032 or animals@amarillo.gov for upcoming dates.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.amarillo.gov/?p=25897",
+    "https://www.amarillo.gov/?p=20013"
    ],
    "checked": "December 2026"
   }
