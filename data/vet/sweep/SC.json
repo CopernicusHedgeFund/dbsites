@@ -3126,6 +3126,84 @@
     "https://charlestonanimalsociety.org/feral-cats/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Vetco Vaccination Clinic at Petco Conway",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Conway",
+   "street": "2918 Church St",
+   "zip": "29526",
+   "phone": "(843) 772-6031",
+   "website": "https://stores.petco.com/sc/conway/vaccinations-conway-sc-5525.html",
+   "service_area": "Conway and the Horry County area; open to any pet owner",
+   "run_by": "Petco (Vetco Vaccination Clinic inside the Conway store)",
+   "about": "A walk-up vaccination clinic inside the Conway Petco that sells routine vaccines, preventive tests and microchips at posted prices, with bundled packages for puppies, adult dogs and cats. The clinic handles routine preventive care only, not emergencies or sick visits. Clinic availability varies by day, so the store advises booking an appointment to be sure a clinic is on site.",
+   "services": [
+    "rabies vaccine",
+    "distemper and parvo vaccines",
+    "leptospirosis and bordetella vaccines",
+    "canine influenza vaccine",
+    "heartworm and tick-borne disease test",
+    "dewormers",
+    "microchips",
+    "puppy vaccine series packages"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine (dog)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper and parvo 5-in-1 vaccine (dog)",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccine (dog)",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1 package",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$249",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog complete package (6+ months, due for distemper and rabies)",
+     "price": "$140",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book an appointment online or by phone; availability of the clinic varies by day.",
+   "hours": "Sun 9am-7pm; Mon-Sat 8am-9pm (store hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/sc/conway/vaccinations-conway-sc-5525.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3809,6 +3887,72 @@
     [
      "Grand Strand Humane Society",
      "https://www.grandstrandhumane.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Conway": {
+   "date": "2026-12-22",
+   "examined": 4,
+   "searches": 16,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Horry County Animal Care Center",
+     "https://www.horrycountysc.gov/departments/animal-care-center",
+     "already have"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Conway",
+     "https://stores.petco.com/sc/conway/vaccinations-conway-sc-5525.html",
+     "recorded"
+    ],
+    [
+     "Keep Our Pets Food Bank",
+     "https://www.keepourpetsfoodbank.org/",
+     "page would not load"
+    ],
+    [
+     "SCVets Care Foundation Pet Vets for Seniors",
+     "https://scav.memberclicks.net/senior-pets-program",
+     "already have"
+    ]
+   ]
+  },
+  "Mount Pleasant": {
+   "date": "2026-12-22",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Charleston Animal Society TVAR Program",
+     "https://charlestonanimalsociety.org/?p=52614",
+     "already have"
+    ],
+    [
+     "VEG Mount Pleasant",
+     "https://www.veg.com/locations/south-carolina/mount-pleasant",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Mount Pleasant",
+     "https://bluepearlvet.com/hospital/mount-pleasant-sc/",
+     "already have"
+    ],
+    [
+     "East Cooper Community Outreach",
+     "https://www.eccocharleston.org/",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Mount Pleasant",
+     "https://www.banfield.com/locations/veterinarians/sc/mt-pleasant/mtp",
+     "not low-cost"
+    ],
+    [
+     "Feral Cat Helpers",
+     "https://feralcathelpers.org/",
      "page would not load"
     ]
    ]
