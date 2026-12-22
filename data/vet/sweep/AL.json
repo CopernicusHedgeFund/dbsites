@@ -864,6 +864,64 @@
     "https://www.nalspayneuter.org/appointments"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Auburn University Bailey Small Animal Teaching Hospital Emergency Services",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Auburn",
+   "street": "1220 Wire Rd",
+   "zip": "36832",
+   "phone": "(334) 844-9966",
+   "website": "https://www.vetmed.auburn.edu/animal-owners/emergency-services/",
+   "service_area": "Auburn, Opelika and east Alabama; clients from across Alabama and neighboring states",
+   "run_by": "Auburn University College of Veterinary Medicine (teaching hospital)",
+   "about": "The small animal teaching hospital of the Auburn University College of Veterinary Medicine runs emergency services for dogs and cats every day of the year, around the clock, holidays included. The college asks owners to phone the emergency number before driving in so the on-duty clinician can prepare. Contacting your regular veterinarian for a referral is suggested but not required, and can speed up triage and treatment. Large animals such as horses and livestock go to a separate large animal hospital with its own emergency number.",
+   "services": [
+    "24-hour emergency care for dogs and cats",
+    "emergency triage by on-duty clinician"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (334) 844-9966 before arriving with a dog or cat emergency; referral from your own veterinarian is recommended but not required.",
+   "hours": "24 hours a day, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.vetmed.auburn.edu/animal-owners/emergency-services/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "CARE Humane Society Community Cat Program (Ann Pearson Memorial TNR)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Auburn",
+   "phone": "(334) 821-3222",
+   "website": "https://carehumane.org/tnr",
+   "service_area": "Lee County",
+   "run_by": "nonprofit humane society",
+   "about": "CARE Humane Society, formerly the Lee County Humane Society, offers the Ann Pearson Memorial Community Cat Program for unowned feral and community cats in Lee County. Cats must arrive in a humane trap and are taken to a participating partner veterinary clinic for the surgery, which includes a rabies vaccine. CARE notes that Lee County has no official county trap-neuter-release program, so residents can also apply for its low-cost spay and neuter programs for these cats. Partner clinics listed include Affordable Veterinary Services, Auburn Veterinary Hospital, Dadeville Animal Clinic, Lanett Animal Clinic, Parkway Animal Hospital, North Gay Veterinary Clinic, Village Vet Clinic and Opelika Animal Hospital.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "rabies vaccine with surgery"
+   ],
+   "eligibility": "For unowned feral or community cats in Lee County; cats must be brought in a humane trap.",
+   "prices": [],
+   "booking": "Complete the TNR application on the CARE website or email spayneuter@carehumane.org.",
+   "hours": "",
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://carehumane.org/tnr",
+    "https://carehumane.org/low-cost-spay-neuter"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
