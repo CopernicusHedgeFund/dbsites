@@ -3206,6 +3206,37 @@
     "https://stores.petco.com/sc/conway/vaccinations-conway-sc-5525.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "City of Spartanburg Animal Services Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Spartanburg",
+   "street": "",
+   "zip": "",
+   "phone": "864-582-1558",
+   "website": "https://www.cityofspartanburg.org/171/Animal-Services",
+   "service_area": "City of Spartanburg limits only; residents outside the city are directed to Spartanburg County Animal Control (864-562-4083)",
+   "run_by": "city police department animal services division",
+   "about": "The Animal Services Division of the Spartanburg Police Department runs a trap-neuter-return program for feral cats living inside the city limits. Staff help trap and sterilize a feral cat found on a resident's property, and each cat gets vaccinations and a basic health check as part of the process. Cats are returned to the spot where they were trapped. The city says funds and traps for the program are limited, so residents call first. The page also points owners who want low-cost surgery for pets to the Animal Allies clinic.",
+   "services": [
+    "trap-neuter-return for feral cats inside the city limits",
+    "vaccinations and basic health assessment for TNR cats",
+    "referral to Animal Allies low-cost spay and neuter clinic"
+   ],
+   "eligibility": "Feral cats located within City of Spartanburg limits; funds and traps are limited.",
+   "prices": [],
+   "booking": "Call 864-582-1558 to ask Animal Services to help trap and alter a feral cat on your property.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://www.cityofspartanburg.org/171/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -3955,6 +3986,54 @@
     [
      "Feral Cat Helpers",
      "https://feralcathelpers.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Spartanburg": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "City of Spartanburg Animal Services TNR Program",
+     "https://www.cityofspartanburg.org/171/Animal-Services",
+     "recorded"
+    ],
+    [
+     "Animal Allies Spay & Neuter Clinic",
+     "https://animalalliesclinic.org/",
+     "already have"
+    ],
+    [
+     "Spartanburg Humane Society",
+     "https://spartanburghumane.org/",
+     "already have"
+    ],
+    [
+     "UrgentVet Spartanburg",
+     "https://urgentvet.com/?p=5855",
+     "not low-cost"
+    ],
+    [
+     "South Carolina Community Cat Project",
+     "https://scccp.neocities.org/",
+     "no prices or services published"
+    ],
+    [
+     "Hub City Animal Project",
+     "https://hubcityanimalproject.squarespace.com/",
+     "no prices or services published"
+    ],
+    [
+     "Mobile Meals of Spartanburg",
+     "https://www.mobile-meals.org/",
+     "no prices or services published"
+    ],
+    [
+     "Spartanburg County Pet Resource Center",
+     "https://www.spartanburgcounty.gov/",
      "page would not load"
     ]
    ]
