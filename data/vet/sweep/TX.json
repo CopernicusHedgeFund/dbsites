@@ -9112,6 +9112,89 @@
     "https://lakefieldvet.com/pawdoc-katy-opening/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Weatherford Whiskers TNR Program and Pet Food Pantry",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Weatherford",
+   "street": "807 E. Park Ave.",
+   "zip": "76086",
+   "phone": "",
+   "website": "https://www.weatherfordwhiskers.org/",
+   "service_area": "Parker County, Texas",
+   "run_by": "all-volunteer 501(c)(3) nonprofit cat rescue",
+   "about": "Weatherford Whiskers is a volunteer nonprofit cat rescue in Parker County. Besides adoptions, it runs a pet food pantry that gives dog and cat food to Parker County residents in financial hardship, as an alternative to giving up a pet. It also helps people with feral cat colonies: it loans humane traps and points them to free spay or neuter at the Weatherford shelter, or a $5 per cat rabies fee at the Texas Coalition for Animal Protection clinic, with ear tipping on every cat.",
+   "services": [
+    "free dog and cat food for Parker County residents in hardship",
+    "trap-neuter-return help for feral cats",
+    "humane trap loans",
+    "ear tipping and rabies vaccine through partner clinics"
+   ],
+   "eligibility": "Pet food pantry: sign-up requires a valid Texas driver license or Texas ID card showing a Parker County address. TNR: free for most Parker County residents at the Weatherford shelter; cats must be in a trap. Trap loans need a credit card deposit and ID.",
+   "prices": [
+    {
+     "item": "feral cat spay or neuter with ear tip at Weatherford shelter",
+     "price": "No cost for most Parker County residents",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine per feral cat when using Texas Coalition for Animal Protection",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap loan",
+     "price": "No charge (credit card deposit and ID required)",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Email weatherfordwhiskers@gmail.com (replies can take 24 to 48 business hours) or visit the adoption center during open hours to sign up for the pantry or arrange a trap loan.",
+   "hours": "Adoption center Tue-Fri 12:00-6:00 pm, Sat 12:00-4:00 pm, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.weatherfordwhiskers.org/about-5",
+    "https://www.weatherfordwhiskers.org/tnr-barn-cat-program",
+    "https://www.weatherfordwhiskers.org/contact-us"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "I-20 Animal Hospital 24-Hour Emergency Care",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Hudson Oaks",
+   "street": "3713 Fort Worth Hwy",
+   "zip": "76087",
+   "phone": "(817) 341-3331",
+   "website": "https://www.i-20animalhospital.com/",
+   "service_area": "Hudson Oaks, Weatherford and surrounding Parker County",
+   "run_by": "private animal hospital",
+   "about": "I-20 Animal Hospital in Hudson Oaks, next to Weatherford, says it offers emergency and critical care 24 hours a day, 7 days a week, every day of the year including holidays. It provides diagnostics, surgery, monitoring and hospitalization, and takes emergency and critical cases referred by other area clinics, forwarding records to the pet's regular vet with the owner's approval. Weatherford's city animal services page lists it as the local 24-hour emergency option.",
+   "services": [
+    "24-hour emergency care",
+    "critical care and monitoring",
+    "emergency surgery and diagnostics"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (817) 341-3331; walk-in emergencies are accepted.",
+   "hours": "Open 24 hours, every day including holidays",
+   "open_24h_confirmed": true,
+   "payment": "Payment is expected when services are rendered. Accepts debit and credit cards (Visa, Mastercard, Discover, American Express), cash, CareCredit and Scratchpay payment plans.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.i-20animalhospital.com/emergency",
+    "https://www.i-20animalhospital.com/payment-options"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12147,6 +12230,97 @@
      "Emancipet V.E.T. Fund",
      "https://emancipet.org/vetfund",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Tomball": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 5,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Texas Litter Control Tomball Clinic",
+     "https://www.texaslittercontrol.org/",
+     "already have"
+    ],
+    [
+     "Emergency Pet Care of Texas",
+     "https://www.emergencypetcareoftexas.com/",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Veterinary Clinic",
+     "https://www.houstonhumane.org/clinic",
+     "already have"
+    ],
+    [
+     "BARC Houston Low-Cost Wellness Center",
+     "https://www.houstontx.gov/barc/wellnesscenter.html",
+     "already have"
+    ],
+    [
+     "VCA Tomball Veterinary Hospital",
+     "https://vcahospitals.com/tomball",
+     "not low-cost"
+    ],
+    [
+     "Harris County Pets",
+     "https://www.harriscountypets.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Weatherford": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 5,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Weatherford Animal Shelter Whisker Wednesday and TNR Program",
+     "https://www.weatherfordtx.gov/3432/Whisker-Wednesday",
+     "already have"
+    ],
+    [
+     "Weatherford Whiskers",
+     "https://www.weatherfordwhiskers.org/",
+     "recorded"
+    ],
+    [
+     "I-20 Animal Hospital",
+     "https://www.i-20animalhospital.com/",
+     "recorded"
+    ],
+    [
+     "Parker Paws",
+     "https://www.parkerpaws.org/",
+     "closed"
+    ],
+    [
+     "The PARC Express",
+     "https://theparcvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Texas Coalition for Animal Protection Weatherford",
+     "https://www.tcapspayneuter.org/",
+     "page would not load"
+    ],
+    [
+     "Vaccination Station at Russell Feed Weatherford",
+     "https://www.russellfeed.com/pages/weatherford",
+     "already have"
+    ],
+    [
+     "Allie's Haven Animal Rescue",
+     "https://www.alliesharen.org/",
+     "page would not load"
     ]
    ]
   }
