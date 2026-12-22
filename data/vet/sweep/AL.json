@@ -922,6 +922,68 @@
     "https://carehumane.org/low-cost-spay-neuter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Vetco Vaccination Clinic at Petco Opelika",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Opelika",
+   "street": "2285 Tiger Town Pkwy",
+   "zip": "36801",
+   "phone": "(334) 705-7012",
+   "website": "https://stores.petco.com/al/opelika/vaccinations-opelika-al-1630.html",
+   "service_area": "Opelika and the Auburn-Opelika area; open to any pet owner",
+   "run_by": "Vetco clinic operating inside a Petco store",
+   "about": "Vaccination clinic located inside the Petco store in Opelika. The store page is titled as a low-cost pet vaccination option and says the clinic gives routine preventive care such as rabies vaccines and core dog vaccinations. It offers only routine vaccines and preventive tests, not emergency care. Availability varies, so an appointment is advised to be sure a clinic is on site.",
+   "services": [
+    "rabies vaccines",
+    "core dog vaccinations",
+    "routine preventive tests"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book an appointment online through the Petco store page; availability varies, so booking ensures a clinic is on site.",
+   "hours": "Store hours: Sun 9:00 AM-8:00 PM; Mon-Sat 9:00 AM-9:00 PM (clinic availability varies)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://stores.petco.com/al/opelika/vaccinations-opelika-al-1630.html"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Vetco Vaccination Clinic at Petco Gadsden",
+   "kinds": [
+    "vaccines"
+   ],
+   "city": "Gadsden",
+   "street": "308 E Meighan Blvd",
+   "zip": "35903",
+   "phone": "(256) 547-6696",
+   "website": "https://stores.petco.com/al/gadsden/vaccinations-gadsden-al-1633.html",
+   "service_area": "Gadsden and Etowah County; open to any pet owner",
+   "run_by": "Vetco clinic operating inside a Petco store",
+   "about": "Vaccination clinic located inside the Petco store in Gadsden. The store page is titled as a low-cost pet vaccination option and says the clinic gives routine preventive care such as rabies vaccines and core dog vaccinations. It offers only routine vaccines and preventive tests, not emergency care. Availability varies, so an appointment is advised to be sure a clinic is on site.",
+   "services": [
+    "rabies vaccines",
+    "core dog vaccinations",
+    "routine preventive tests"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book an appointment online through the Petco store page; availability varies, so booking ensures a clinic is on site.",
+   "hours": "Store hours: Sun 10:00 AM-7:00 PM; Mon-Sat 9:00 AM-9:00 PM (clinic availability varies)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs",
+   "src": [
+    "https://stores.petco.com/al/gadsden/vaccinations-gadsden-al-1633.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -983,6 +1045,54 @@
      "City of Tuscaloosa",
      "https://www.tuscaloosa-al.gov/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Opelika": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "CARE Humane Society",
+     "https://carehumane.org/",
+     "already have"
+    ],
+    [
+     "Auburn University Veterinary Clinic",
+     "https://www.vetmed.auburn.edu/animal-owners/au-veterinary-clinic/",
+     "not low-cost"
+    ],
+    [
+     "Auburn University Bailey Small Animal Teaching Hospital Emergency",
+     "https://www.vetmed.auburn.edu/emergency",
+     "already have"
+    ],
+    [
+     "Auburn Animal Control",
+     "https://openline.auburnalabama.org/article/9095/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Health Center",
+     "https://www.animalhealthcenterofopelika.com/",
+     "page would not load"
+    ],
+    [
+     "Opelika Animal Hospital",
+     "https://www.opelikaanimalhospital.com/",
+     "not low-cost"
+    ],
+    [
+     "George Veterinary Clinic Opelika",
+     "https://www.georgeveterinaryclinic.com/opelika/",
+     "not low-cost"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Opelika",
+     "https://stores.petco.com/al/opelika/vaccinations-opelika-al-1630.html",
+     "recorded"
     ]
    ]
   }
