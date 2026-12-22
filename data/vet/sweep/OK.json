@@ -1023,6 +1023,116 @@
     "https://spayok.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma Alliance for Animals Pet Food Pantry and Spay/Neuter Vouchers",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Tulsa",
+   "street": "7140 S. 69th E. Ave.",
+   "zip": "74133",
+   "phone": "(918) 742-3700",
+   "website": "https://animalallianceok.org/",
+   "service_area": "Tulsa metropolitan area (pantry); voucher programs for Tulsa and surrounding communities",
+   "run_by": "nonprofit (Oklahoma Alliance for Animals)",
+   "about": "Oklahoma Alliance for Animals runs a pet food pantry that gives free dry dog and cat food to families facing financial hardship, so pets are not surrendered over a temporary setback. The same Tulsa office sells three kinds of low-cost spay and neuter vouchers, with a limited number available each month. The group does not perform surgeries at its office; vouchers are redeemed at partner clinics.",
+   "services": [
+    "free dry dog and cat food (pet food pantry)",
+    "H.E.L.P. Tulsa spay/neuter vouchers",
+    "FIX ME spay/neuter vouchers for low-income households",
+    "S.N.A.P. Tulsa spay/neuter vouchers"
+   ],
+   "eligibility": "Pantry: ID and a signed pantry agreement form required; one visit per month; serves the Tulsa metro area; no delivery. H.E.L.P. vouchers: pet owner must live in zip codes 74110, 74115, 74116, 74108, 74126, 74106, 74127, 74134, 74128 or 74130 (driver's license or a bill in the owner's name). FIX ME and S.N.A.P. vouchers: low-income families in Tulsa and surrounding communities, with proof of income or government assistance.",
+   "prices": [
+    {
+     "item": "H.E.L.P. Tulsa spay/neuter voucher (redeemable at Spay Oklahoma)",
+     "price": "$30 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FIX ME spay/neuter voucher",
+     "price": "$30 to $75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "S.N.A.P. Tulsa spay/neuter voucher (redeemed at a monthly clinic at Alta Vista Animal Hospital)",
+     "price": "$30 each",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pantry: walk in during open hours; calling (918) 742-3700 24 to 48 hours ahead is recommended to be sure food is in stock. Vouchers: buy at the office Monday through Friday 10am-2pm (cash or card), or call to arrange another time; do not bring the pet.",
+   "hours": "Pet food pantry Wed 10am-7pm, Sat 10am-2pm; voucher sales Mon-Fri 10am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "Vouchers can be paid for with cash or card.",
+   "species": "dogs and cats",
+   "src": [
+    "https://animalallianceok.org/pet-food-pantry/",
+    "https://animalallianceok.org/spay-and-neuter-vouchers/",
+    "https://www.animalallianceok.org/",
+    "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma Pet Collective Society",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "bill_help"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.okpetcollective.org/",
+   "service_area": "Oklahoma",
+   "run_by": "nonprofit animal rescue",
+   "about": "Oklahoma Pet Collective Society is a nonprofit rescue founded in December 2020. Besides pulling animals from shelters, it offers help with spay/neuter surgeries, vaccines and pet care education for low-income families, and a veterinary financial assistance application, when its finances allow. It holds a community vaccine and microchip clinic twice a year with first-come service in vehicles.",
+   "services": [
+    "community vaccine clinic twice a year",
+    "microchips with lifetime registration",
+    "nail trims",
+    "veterinary financial assistance application",
+    "spay/neuter assistance for low-income families when funds allow"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccine at clinic",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPP (dogs) and FVRCP (cats) vaccine at clinic",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration at clinic",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim at clinic",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Clinic: no pre-registration, first come first served, pets stay in the vehicle; watch the website and Facebook for the next date. Financial help: online veterinary financial assistance application (login page on site).",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.okpetcollective.org/",
+    "https://www.okpetcollective.org/about-us.html",
+    "https://www.okpetcollective.org/events-and-information.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1141,6 +1251,92 @@
     [
      "OSU vet students low cost vaccine clinic",
      "https://news.okstate.edu/articles/veterinary-medicine/2023/vet-med-students-servce-community-with-low-cost-vaccine-clini",
+     "page would not load"
+    ]
+   ]
+  },
+  "Jenks": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Tulsa SPCA Clinic",
+     "https://www.tulsaspca.org/",
+     "already have"
+    ],
+    [
+     "Fix It, Tulsa",
+     "https://www.cityoftulsa.org/FixIt",
+     "already have"
+    ],
+    [
+     "City of Tulsa Animal Services local assistance resources",
+     "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/",
+     "already have"
+    ],
+    [
+     "Oklahoma Alliance for Animals",
+     "https://www.animalallianceok.org/",
+     "recorded"
+    ],
+    [
+     "Oklahoma Pet Collective Society",
+     "https://www.okpetcollective.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Tulsa",
+     "https://humanetulsa.org/",
+     "page would not load"
+    ],
+    [
+     "Spay Oklahoma",
+     "https://www.spayoklahoma.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Claremore": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Claremore Animal Shelter low-income spay/neuter",
+     "https://claremore.com/animal-welfare/animal-resources/",
+     "recorded"
+    ],
+    [
+     "Oklahoma Alliance for Animals",
+     "https://www.animalallianceok.org/",
+     "recorded"
+    ],
+    [
+     "Oklahoma Pet Collective Society",
+     "https://www.okpetcollective.org/",
+     "recorded"
+    ],
+    [
+     "Tulsa SPCA Clinic",
+     "https://www.tulsaspca.org/",
+     "already have"
+    ],
+    [
+     "Rogers County Humane Society",
+     "https://www.rogerscountyhumanesociety.com/",
+     "page would not load"
+    ],
+    [
+     "Light of Hope",
+     "https://www.lightofhopeok.org/",
+     "page would not load"
+    ],
+    [
+     "Spay Oklahoma",
+     "https://www.spayoklahoma.org/",
      "page would not load"
     ]
    ]
