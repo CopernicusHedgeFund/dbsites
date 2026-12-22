@@ -580,6 +580,105 @@
     "https://cabotanimalsupportservices.com/program/cat-programs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Companions Spay & Neuter Clinic and Companions Plus Vaccine Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Greenbrier",
+   "street": "589 Highway 65N",
+   "zip": "72058",
+   "phone": "501-679-7900",
+   "website": "https://www.companionsspayandneuter.com/",
+   "service_area": "Central Arkansas; open to the general public regardless of income or place of residence",
+   "run_by": "spay/neuter clinic with attached vaccine clinic",
+   "about": "Two linked clinics at one Greenbrier (Springhill) address. The spay and neuter clinic works by appointment only and takes dogs and cats from age 3 months, with a $25 non-refundable deposit credited to the bill. The Companions Plus vaccine clinic takes walk-ins, up to 3 pets per visit, for vaccines, heartworm tests, microchips, deworming and nail trims. Financial aid is offered through an Arkansas Animal Rescue Foundation voucher partnership and a community cat fund.",
+   "services": [
+    "dog and cat spay and neuter",
+    "walk-in vaccine clinic",
+    "heartworm testing",
+    "microchipping",
+    "deworming",
+    "nail trims",
+    "community cat spay/neuter with ear-tip"
+   ],
+   "eligibility": "Open to everyone. The AARF voucher is for low-income families only and requires proof of eligibility. The community cat fund requires ear-tipping and has limited funding.",
+   "prices": [
+    {
+     "item": "cat spay",
+     "price": "$50.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay up to 39 lbs",
+     "price": "$80.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40-79 lbs",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 80 lbs and up",
+     "price": "$135.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 79 lbs",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 80 lbs and over",
+     "price": "$95.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at vaccine clinic",
+     "price": "$12.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "distemper/parvo vaccine at vaccine clinic",
+     "price": "$12.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$12.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter, vaccinate and ear-tip (Community Cat Fund)",
+     "price": "$25 per cat",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay/neuter by online appointment request or phone, $25 deposit; vaccine clinic is walk-in, first come first served.",
+   "hours": "Spay/neuter clinic Mon-Thu 7:30am-5:00pm; vaccine clinic Mon-Thu 8:30am-4:30pm, closed 1-2pm daily",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit/debit (2% convenience fee)",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.companionsspayandneuter.com/",
+    "https://www.companionsspayandneuter.com/dogs",
+    "https://www.companionsspayandneuter.com/cats",
+    "https://www.companionsspayandneuter.com/vaccineclinic",
+    "https://www.companionsspayandneuter.com/need-help",
+    "https://www.companionsspayandneuter.com/contact-us"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
