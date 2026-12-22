@@ -680,5 +680,88 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Barling": {
+   "date": "2026-12-22",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Kitties and Kanines Veterinary Clinic (Pet Resource Center)",
+     "https://www.kittiesandkanines.com/",
+     "already have"
+    ],
+    [
+     "Sebastian County Humane Society",
+     "https://www.sebastiancountyhumanesociety.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Fort Smith animal ordinance and spay/neuter voucher page",
+     "https://www.fortsmithar.gov/resident-services/animal-ordinance-information",
+     "page would not load"
+    ],
+    [
+     "River Valley Regional Food Bank",
+     "https://www.rvrfb.org/",
+     "page would not load"
+    ],
+    [
+     "Fort Smith Animal Emergency",
+     "https://www.fortsmithanimalemergency.com/",
+     "page would not load"
+    ],
+    [
+     "HOPE Humane Society",
+     "https://www.hopehumanesociety.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Jacksonville": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Jacksonville Animal Services (city shelter)",
+     "https://www.cityofjacksonville.net/143/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "City of Jacksonville AR",
+     "https://www.jacksonvillear.gov/",
+     "no prices or services published"
+    ],
+    [
+     "North Little Rock Animal Services",
+     "https://nlr.ar.gov/departments/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "Little Rock Animal Services / Animal Village",
+     "https://www.littlerock.gov/departments/animal-services/",
+     "no prices or services published"
+    ],
+    [
+     "After Hour Animal Hospital (Thrive)",
+     "https://www.thrivepetcare.com/locations/arkansas/north-little-rock/after-hour-animal-hospital",
+     "page would not load"
+    ],
+    [
+     "Humane Society of Pulaski County",
+     "https://www.hspulaski.org/",
+     "page would not load"
+    ],
+    [
+     "Arkansans for Animals",
+     "https://arkansansforanimals.org/",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
