@@ -6503,55 +6503,57 @@
    "state": "FL",
    "name": "Pasco County Animal Services SNIP Low-Income Spay/Neuter and TNVR",
    "kinds": [
-    "spay_neuter"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Land O' Lakes",
    "street": "19640 Dogpatch Lane",
    "zip": "34638",
-   "phone": "813-929-1212",
-   "website": "https://www.pascocountyfl.gov/services/animal_services/programs/spay_neuter.php",
-   "service_area": "Pasco County, including Land O' Lakes, Lutz area and Wesley Chapel; surgeries are done at participating Pasco veterinary offices",
-   "run_by": "county animal services department",
+   "phone": "(813) 929-1212",
+   "website": "https://www.pascocountyfl.gov/services/animal_services/",
+   "service_area": "Pasco County (includes New Port Richey)",
+   "run_by": "county animal services",
    "about": "The Spay and Neuter in Pasco (SNIP) program pays for most of the cost of sterilizing owned pets for low-income households, with surgeries done at participating private veterinary offices. A separate trap-neuter-vaccinate-return option for community cats has no income test. Vouchers expire after six months with no refunds. The program is paid for by pet license sales. A limited-time income-based canine vaccine voucher also exists for free rabies, DAPPv and microchips.",
    "services": [
-    "income-based spay and neuter for dogs and cats",
-    "trap-neuter-vaccinate-return for feral and community cats with rabies and FVRCP vaccines",
-    "ear tipping of community cats",
-    "canine vaccine clinic voucher (free rabies, DAPPv, microchip, up to 3 pets)"
+    "income-based spay and neuter vouchers",
+    "trap-neuter-vaccinate-return for community cats",
+    "income-based vaccine and microchip voucher"
    ],
-   "eligibility": "Pasco County residents, up to 3 pets per household per year, who receive Medicaid, SNAP or SSI or meet the published household income guidelines. Social Security, disability, unemployment or workers' compensation alone do not qualify. TNVR has no income requirement but cats must be from Pasco, healthy, at least 3 pounds and arrive in a feral cat trap, one per trap. A county license is also required for owned pets.",
+   "species": "dogs and cats",
+   "eligibility": "Pasco County residents, up to 3 pets per household per year. Qualify by receiving Medicaid, SNAP or SSI, or by meeting the household income guidelines (Social Security, disability, unemployment or workers' compensation alone do not qualify automatically). TNVR has no income requirement but cats must come from Pasco County, look healthy, weigh at least 3 lbs and arrive in a trap, one cat per trap.",
    "prices": [
     {
-     "item": "SNIP surgery, cat",
+     "item": "SNIP spay/neuter, cat",
      "price": "$10",
      "as_shown": "December 2026"
     },
     {
-     "item": "SNIP surgery, dog",
+     "item": "SNIP spay/neuter, dog",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "SNIP surgery, additional cat",
+     "item": "SNIP additional cat",
      "price": "$55",
      "as_shown": "December 2026"
     },
     {
-     "item": "SNIP surgery, additional dog",
+     "item": "SNIP additional dog",
      "price": "$85",
      "as_shown": "December 2026"
     },
     {
-     "item": "TNVR per cat, includes rabies and FVRCP vaccines and surgery",
+     "item": "TNVR per community cat (includes rabies and FVRCP vaccines)",
      "price": "$5",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Apply online through the county Pet Licensing portal; once approved, schedule surgery at a participating Pasco veterinary office.",
-   "hours": "",
+   "booking": "Apply online through the Pasco pet licensing portal; approved vouchers expire after 6 months with no refunds. A county license must be bought at surgery.",
+   "hours": "Phone Mon-Fri 8am-5pm",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs and cats",
    "src": [
     "https://www.pascocountyfl.gov/services/animal_services/programs/spay_neuter.php"
    ],
@@ -9007,6 +9009,350 @@
     "https://www.sobecatsspayandneuter.org",
     "https://miamibeachfl.gov/?p=110075",
     "https://www.miamibeachfl.gov/city-hall/public-works/sobecats/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "city": "Bradenton",
+   "zip": "34205",
+   "phone": "(941) 747-8808",
+   "website": "https://humanemanatee.org/",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "run_by": "nonprofit humane society",
+   "species": "dogs and cats",
+   "name": "Humane Society of Manatee County Veterinary Clinic",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "street": "2415 14th St W",
+   "service_area": "Manatee County and surrounding counties",
+   "about": "The humane society runs a 10,000 square foot veterinary clinic next to its shelter in Bradenton. It calls its pricing low-to-moderate cost and began as a high-volume spay and neuter clinic, later adding wellness exams, vaccine packages, dental cleanings, heartworm treatment and dermatology visits. Revenue above costs funds care for shelter animals and subsidized services for owners facing financial hardship. Care is by appointment for cats and dogs. It does not treat sick or injured animals.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "vaccines and vaccine packages",
+    "wellness exams",
+    "dog and cat dental cleanings",
+    "heartworm treatment",
+    "dermatology visits",
+    "pet medications",
+    "trap-neuter-return for feral cats"
+   ],
+   "eligibility": "Open to cats and dogs in Manatee County and surrounding counties. Pets must be spayed or neutered to use the wellness, vaccine and dental services (a 40% upcharge applies to vaccine prices for pets not yet sterilized, and the clinic offers to book surgery first). Sick or injured animals are not seen. Large breed dogs may be required to take calming medication before surgery.",
+   "prices": [
+    {
+     "item": "dog spay under 7 years, 1-50 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 7 years, 51-89 lbs",
+     "price": "$205",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 7 years and older, 1-50 lbs (includes bloodwork)",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 7 years and older, 51-89 lbs (includes bloodwork)",
+     "price": "$290",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 7 years, 1-50 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 7 years, 51-100 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 7 years, over 100 lbs",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 7 years and older, 1-50 lbs (includes bloodwork)",
+     "price": "$235",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 7 years and older, 51-100 lbs (includes bloodwork)",
+     "price": "$265",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 7 years and older, over 100 lbs (includes bloodwork)",
+     "price": "$350",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog dental cleaning (to $600 on Jan 1, 2027)",
+     "price": "$575",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat dental cleaning (to $575 on Jan 1, 2027)",
+     "price": "$550",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "booster-only visit technician fee",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for vaccine appointment (credited to visit)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for visit with physical exam (credited to visit)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deposit for dog spay/neuter surgery",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 941-747-8808 option 1 (dogs, rabies and skin or ear visits) or book cats and spay/neuter surgery online through the clinic site. Surgery is Monday to Friday by appointment with check-in at 8 am; check back daily for released openings. Deposits are forfeited if not cancelled in time.",
+   "hours": "Mon-Fri 8am-5pm; Sat 8am-2pm",
+   "payment": "Cash, Visa, Mastercard, American Express, Discover and CareCredit; no checks; payment due at time of service.",
+   "src": [
+    "https://humanemanatee.org/",
+    "https://humanemanatee.org/clinic/",
+    "https://humanemanatee.org/clinic/spay-neuter/",
+    "https://humanemanatee.org/clinic/vaccines/",
+    "https://humanemanatee.org/clinic/dental-services/",
+    "https://humanemanatee.org/clinic/wellness-services/"
+   ]
+  },
+  {
+   "state": "FL",
+   "city": "Bradenton",
+   "zip": "34205",
+   "phone": "(941) 747-8808",
+   "website": "https://humanemanatee.org/",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "run_by": "nonprofit humane society",
+   "species": "dogs and cats",
+   "name": "Humane Society of Manatee County Pet Food Pantry",
+   "kinds": [
+    "pet_food"
+   ],
+   "street": "2515 14th St W",
+   "service_area": "Manatee County residents",
+   "about": "The shelter's pet pantry gives temporary dog and cat food to Manatee County households that cannot currently feed their owned pets and plan to keep them. The amount depends on the number and size of pets and on donated supply. Food must be picked up at the shelter and may not be resold. It is short-term help, not a permanent supply.",
+   "services": [
+    "temporary dog food",
+    "temporary cat food"
+   ],
+   "eligibility": "Manatee County residents with owned cats or dogs who intend to keep them. Applicants show proof of spay/neuter or agree to spay or neuter (the humane society clinic can help), and show up-to-date rabies vaccination or agree to vaccinate. Quantity depends on pets and supply; the society may deny or make exceptions.",
+   "prices": [],
+   "booking": "Call 941-747-8808 ext. 313 or email the adoption center; pick up in person at 2515 14th St W.",
+   "hours": "Food distributed Tue-Sat 10am-4pm, closed 12pm-1pm",
+   "payment": "",
+   "src": [
+    "https://humanemanatee.org/resources/pet-food-pantry/"
+   ]
+  },
+  {
+   "state": "FL",
+   "city": "Bradenton",
+   "zip": "34205",
+   "phone": "(941) 747-8808",
+   "website": "https://humanemanatee.org/",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "run_by": "nonprofit humane society",
+   "species": "dogs and cats",
+   "name": "Humane Society of Manatee County Angel Fund",
+   "kinds": [
+    "bill_help"
+   ],
+   "street": "2415 14th St W",
+   "service_area": "Manatee County",
+   "about": "The Angel Fund is a donor-supported fund of the humane society that pays for necessary medical care for owned animals in families with financial challenges. It exists so that owners do not feel they must surrender a companion animal because they cannot afford treatment. It supports low-income households, seniors on fixed incomes and families in short-term hardship.",
+   "services": [
+    "help paying for necessary medical care for owned pets",
+    "assistance for seniors and low-income households at risk of surrendering a pet"
+   ],
+   "eligibility": "Owned animals in families with financial challenges, including low-income households, seniors with fixed incomes and families facing short-term hardship. No specific income limit is stated on the page.",
+   "prices": [],
+   "booking": "Call the clinic at 941-747-8808 option 1; see the Angel Fund page for details.",
+   "hours": "Mon-Fri 8am-5pm; Sat 8am-2pm",
+   "payment": "",
+   "src": [
+    "https://humanemanatee.org/donate/hsmc-angel-fund/",
+    "https://humanemanatee.org/clinic/"
+   ]
+  },
+  {
+   "state": "FL",
+   "city": "Bradenton",
+   "zip": "34205",
+   "phone": "(941) 747-8808",
+   "website": "https://humanemanatee.org/",
+   "checked": "December 2026",
+   "open_24h_confirmed": false,
+   "run_by": "nonprofit humane society",
+   "species": "cats",
+   "name": "Humane Society of Manatee County Trap-Neuter-Return (TNR) for Feral Cats",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "street": "2415 14th St W",
+   "service_area": "Manatee County",
+   "about": "The clinic spays or neuters free-roaming and feral cats on set TNR days. Cats must arrive in humane traps. Every cat receives rabies and FVRCP vaccines and dewormer and is ear-tipped. The page says funding for the program is not yet secured, so the society keeps offering the service at no charge but only in limited numbers, and charges a per-cat fee once the free slots are used. Dates are posted on the page and January 2027 has no TNR day.",
+   "services": [
+    "spay and neuter of feral cats",
+    "rabies and FVRCP vaccines",
+    "ear-tipping"
+   ],
+   "eligibility": "Feral or free-roaming cats brought in humane traps; kittens must be at least 2 months old and weigh at least 3 lbs. Limit 2 cats per person, household and address for the free slots.",
+   "prices": [
+    {
+     "item": "TNR, first 35 cats checked in on a TNR day",
+     "price": "No charge",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR per cat after the first 35 (and for any additional cats beyond 2)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical work-up fee per cat with a medical concern",
+     "price": "$125",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Drop off Tuesday and pick up Thursday, 12pm-2pm, on posted TNR days (December 1, 2026 posted; none in January 2027). Call 941-747-8808 option 1 or email the clinic for pricing and funding.",
+   "hours": "Drop-off/pick-up 12pm-2pm on TNR days",
+   "payment": "",
+   "src": [
+    "https://humanemanatee.org/clinic/trap-neuter-return-feral-cats/"
+   ]
+  },
+  {
+   "state": "FL",
+   "name": "EZ Pet Low Cost Vaccination Clinic",
+   "kinds": [
+    "vaccines",
+    "mobile_clinic",
+    "microchip"
+   ],
+   "city": "New Port Richey",
+   "phone": "352-589-6008",
+   "website": "https://ezpetshots.com/",
+   "service_area": "Weekend pop-up clinics at store parking lots in Florida (including New Port Richey, Holiday, Tampa and Valrico) and Georgia",
+   "run_by": "mobile vaccine clinic staffed by state-licensed veterinarians",
+   "about": "EZ Pet brings walk-up vaccine clinics to retail parking lots on weekends, with no appointment and no exam fee. It sells canine and feline vaccines, deworming, heartworm testing and prevention, flea and tick products and microchips. A posted schedule lists New Port Richey stops and other Tampa Bay area stops, and the clinic says its prices apply at all of its pet wellness clinics. Cats must be in carriers. The vaccines are given by state-licensed veterinarians, and flea, tick and heartworm products can be bought on site or by phone.",
+   "services": [
+    "dog and cat vaccines",
+    "deworming",
+    "heartworm test",
+    "HomeAgain microchips",
+    "flea, tick and heartworm products"
+   ],
+   "eligibility": "",
+   "species": "dogs and cats",
+   "prices": [
+    {
+     "item": "dog rabies vaccine, 1 year",
+     "price": "$17",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog rabies vaccine, 3 year",
+     "price": "$59",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DAP, 3 year",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog H3N8/H3N2",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Lymevax",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "biowaste fee per pet",
+     "price": "$3",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HomeAgain microchip",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming up to 4 months",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming over 4 months",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "No appointment. Arrive at the start of the posted stop. Posted New Port Richey stops: Saturday January 2 (2027), 3:30-4pm at 8080 Moon Lake Rd and 4:30-5pm at 6528 Massachusetts Ave. Cards accepted, no checks.",
+   "hours": "Weekend pop-up stops; see posted schedule",
+   "open_24h_confirmed": false,
+   "payment": "Credit and debit cards; no checks.",
+   "src": [
+    "https://ezpetshots.com/",
+    "https://ezpetshots.com/pet-vaccines/",
+    "https://ezpetshots.com/this-is-our-storydog-cat-vaccine-clinics/"
    ],
    "checked": "December 2026"
   }
@@ -11754,6 +12100,92 @@
     [
      "Low Cost Pet Vax Miami",
      "https://www.lowcostpetvaccinations.net/?p=5658",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Bradenton": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 16,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "Humane Society of Manatee County Veterinary Clinic",
+     "https://humanemanatee.org/",
+     "recorded"
+    ],
+    [
+     "Nate's Honor Animal Rescue",
+     "https://nateshonoranimalrescue.org/",
+     "recorded"
+    ],
+    [
+     "Manatee County Animal Welfare Resource Center",
+     "https://www.mymanatee.org/pets",
+     "already have"
+    ],
+    [
+     "Animal Rescue Coalition",
+     "https://www.arcsrq.org/",
+     "already have"
+    ],
+    [
+     "Bradenton Veterinary Emergency",
+     "https://www.bradentonervet.com/home.html",
+     "not low-cost"
+    ],
+    [
+     "Companion Veterinary and Urgent Care Center",
+     "https://www.bradentonveter.com",
+     "page would not load"
+    ],
+    [
+     "Bradenton Veterinary Hospital",
+     "https://bradentonveterinary.com/after-hours-emergency/",
+     "page would not load"
+    ]
+   ]
+  },
+  "New Port Richey": {
+   "date": "2026-12-22",
+   "examined": 7,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "EZ Pet Low Cost Vaccination Clinic",
+     "https://ezpetshots.com/",
+     "recorded"
+    ],
+    [
+     "Pasco County Animal Services",
+     "https://www.pascocountyfl.gov/services/animal_services/",
+     "updated"
+    ],
+    [
+     "SPCA Suncoast of West Pasco",
+     "https://spcasuncoast.com/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Emergency of Pasco",
+     "https://animalerpasco.com/",
+     "not low-cost"
+    ],
+    [
+     "Animal Hospital of Regency Park",
+     "https://www.ahrpvet.com/",
+     "not low-cost"
+    ],
+    [
+     "All Pets Hospital",
+     "https://www.allpetshospitalnpr.com/services/wellness-exams/",
+     "page would not load"
+    ],
+    [
+     "City of New Port Richey Animal Control",
+     "https://www.cityofnewportrichey.org/Residents/Services/FAQs/Animal-Control",
      "no prices or services published"
     ]
    ]
