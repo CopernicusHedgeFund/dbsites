@@ -8122,6 +8122,161 @@
     "https://stores.petco.com/fl/stuart/vaccinations-stuart-fl-2711.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Tally Spay (Animal Shelter Foundation Low Cost Spay/Neuter Clinic)",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tallahassee",
+   "street": "5021 W. Tennessee St.",
+   "zip": "32304",
+   "phone": "850-894-6738",
+   "website": "https://tallyspay.com/",
+   "service_area": "Tallahassee and surrounding areas",
+   "run_by": "nonprofit (Animal Shelter Foundation)",
+   "about": "Tally Spay is a nonprofit high-volume clinic run by the Animal Shelter Foundation. It takes dogs and cats from Tallahassee and nearby communities by appointment for same-day, low-cost spay and neuter surgery. Surgery prices include a pre-surgical exam and pain medication. Vaccines, tests and extras such as microchips are offered only at the time of surgery. The clinic accepts vouchers from the Animal Shelter Foundation, Be the Solution, Jackson County, Franklin County Humane Society, Calhoun County Animal Control and the ASF Community Cat Program.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies, FVRCP, DA2PP/Lepto and Bordetella vaccines at time of surgery",
+    "FeLV/FIV and heartworm tests at time of surgery",
+    "microchips at time of surgery",
+    "spay/neuter wellness packages",
+    "community cat package with ear tip"
+   ],
+   "eligibility": "Dogs and cats from Tallahassee and surrounding areas. Proof of current rabies vaccination certificate required (tags alone not accepted); if none, rabies vaccine is given on surgery day for $18. Vouchers must be obtained before requesting the appointment.",
+   "prices": [
+    {
+     "item": "female cat spay",
+     "price": "$70",
+     "as_shown": "December 2026 (fees updated for 2027)"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$60",
+     "as_shown": "December 2026 (fees updated for 2027)"
+    },
+    {
+     "item": "female dog spay up to 79 lbs",
+     "price": "$105",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 80-100 lbs",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay over 100 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter up to 79 lbs",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 80-100 lbs",
+     "price": "$115",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter over 100 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog DA2PP/Lepto vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Bordetella vaccine at surgery",
+     "price": "$18",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat FVRCP vaccine at surgery",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV combo test at surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test at surgery",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip at surgery",
+     "price": "$12",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "appointment deposit (applied to surgery day)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request an appointment on the clinic website; surgery is by appointment only Tuesday-Friday with a $20 non-refundable deposit. Dogs check in 7:30-7:50am, pick up 3:30-4:00pm; cats check in 8:00-8:20am, pick up 4:00-4:30pm. Site notes a holiday closure Dec. 22 - Jan. 4.",
+   "hours": "Surgery by appointment Tuesday-Friday",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://tallyspay.com/",
+    "https://www.talgov.com/animals/asc-id"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Leon County Humane Society Pet Food Pantry and Spay/Neuter Vouchers",
+   "kinds": [
+    "pet_food",
+    "spay_neuter",
+    "bill_help"
+   ],
+   "city": "Tallahassee",
+   "street": "413 Timberlane Road",
+   "zip": "32312",
+   "phone": "(850) 224-9193",
+   "website": "https://www.leoncountyhumane.org/resources/pet-food-pantry/",
+   "service_area": "Leon County",
+   "run_by": "nonprofit humane society",
+   "about": "Leon County Humane Society gives free pet food to individuals and families in need from a pantry that depends on donated food, so supplies are limited. It also hands out low-cost or free spay/neuter vouchers funded by Be the Solution, and reviews limited, case-by-case medical financial assistance requests for sick or injured pets. Pantry and voucher help is handled at its office on set weekday hours.",
+   "services": [
+    "free pet food pantry",
+    "spay/neuter vouchers (Be the Solution)",
+    "case-by-case pet medical financial assistance requests",
+    "referrals to Tally Spay, Animal Aid and city animal shelter clinics"
+   ],
+   "eligibility": "Pet food: apply in person during pantry hours; all animals must be spayed or neutered or the owner must be willing to have them fixed. Medical assistance is limited, not guaranteed, and the pet must be stabilized first.",
+   "prices": [],
+   "booking": "Visit the office during pantry hours (an online new-client form is available) or call; vouchers are available at the office Tuesday-Thursday 10am-3pm; medical help by request form on the Pet Medical Assistance page.",
+   "hours": "Tue-Thu 10am-3pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other pets",
+   "src": [
+    "https://www.leoncountyhumane.org/resources/pet-food-pantry/",
+    "https://www.leoncountyhumane.org/resources/pet-medical-assistance/",
+    "https://www.leoncountyhumane.org/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
