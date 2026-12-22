@@ -9481,6 +9481,43 @@
     "https://dasf.squarespace.com/financial-assistance"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Community Pet Outreach (Pet Health Hub)",
+   "kinds": [
+    "low_cost_vet"
+   ],
+   "city": "Lewisville",
+   "street": "1150 W Main St",
+   "zip": "75067",
+   "phone": "972.353.9672",
+   "website": "https://communitypetoutreach.com/",
+   "service_area": "Lewisville, Carrollton, Highland Village, Flower Mound and nearby North Texas communities",
+   "run_by": "independently owned veterinary practice that began as a low-cost vet truck",
+   "about": "Lewisville veterinary clinic that started in 2011 as a mobile 'Vet Truck' offering low-cost vaccinations and preventive care, later adding clinics with affordable spay and neuter. Today it runs as a full-service hospital that lists affordability among its core values and says it strives to keep costs low. It offers wellness exams, vaccines, sick visits, spay and neuter surgery, dental cleanings, urgent care with extended hours and diagnostics. A pricing preview page is on its site, and it accepts third-party payment plans to spread out costs.",
+   "services": [
+    "wellness exams and vaccines",
+    "spay and neuter surgery",
+    "dental cleanings",
+    "urgent care with extended hours",
+    "diagnostics: x-ray, ultrasound and lab testing",
+    "online pharmacy with home delivery"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Book online or through the pet portal, or call or text 972.353.9672.",
+   "hours": "Mon-Sat 8am-6pm; Sunday closed",
+   "open_24h_confirmed": false,
+   "payment": "Accepts CareCredit, ScratchPay and Cherry payment plans; approval is up to the lender.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.communitypetoutreach.com/",
+    "https://communitypetoutreach.com/who-we-are/",
+    "https://communitypetoutreach.com/client-care/",
+    "https://communitypetoutreach.com/contact/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12688,6 +12725,92 @@
      "Williamson County Regional Animal Shelter",
      "https://georgetowntexas.gov/pets/",
      "already have"
+    ]
+   ]
+  },
+  "Lewisville": {
+   "date": "2026-12-22",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Community Pet Outreach",
+     "https://communitypetoutreach.com/",
+     "recorded"
+    ],
+    [
+     "Denton Animal Support Foundation",
+     "https://dasf.squarespace.com/",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital North Dallas",
+     "https://bluepearlvet.com/hospital/lewisville-tx/",
+     "already have"
+    ],
+    [
+     "City of Lewisville Animal Services",
+     "https://www.cityoflewisville.com/our-services/animal-services",
+     "page would not load"
+    ],
+    [
+     "Texas Coalition for Animal Protection",
+     "https://texasforthem.org/",
+     "page would not load"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "page would not load"
+    ],
+    [
+     "Humane Tomorrow",
+     "https://humanetomorrow.org/",
+     "page would not load"
+    ],
+    [
+     "Denton County Animal ER",
+     "https://www.dcaer.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Spring": {
+   "date": "2026-12-22",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Wunsche Pet Clinic (Spring ISD)",
+     "https://heritage.springisd.org/o/wca/page/cwhs-pet-clinic",
+     "no prices or services published"
+    ],
+    [
+     "Harris County Precinct 3 Spay and Neuter",
+     "https://www.pct3.com/petservices",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry",
+     "https://www.houstonhumane.org/about-us/pet-pantry",
+     "already have"
+    ],
+    [
+     "Houston SPCA",
+     "https://houstonspca.org/clinic/",
+     "page would not load"
+    ],
+    [
+     "Texas Spay and Neuter Program (DSHS)",
+     "https://www.dshs.texas.gov/disease-surveillance-epidemiology-section/zoonosis-control/texas-spay-neuter-program",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Houston",
+     "https://www.veg.com/locations/texas/houston",
+     "no prices or services published"
     ]
    ]
   }
