@@ -9259,9 +9259,9 @@
    "state": "FL",
    "name": "EZ Pet Low Cost Vaccination Clinic",
    "kinds": [
-    "vaccines",
+    "microchip",
     "mobile_clinic",
-    "microchip"
+    "vaccines"
    ],
    "city": "New Port Richey",
    "phone": "352-589-6008",
@@ -9353,6 +9353,37 @@
     "https://ezpetshots.com/",
     "https://ezpetshots.com/pet-vaccines/",
     "https://ezpetshots.com/this-is-our-storydog-cat-vaccine-clinics/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Nate's Honor Animal Rescue Community Pet Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Bradenton",
+   "street": "4951 Lorraine Rd",
+   "zip": "34211",
+   "phone": "(941) 747-4900",
+   "website": "https://nateshonoranimalrescue.org/",
+   "service_area": "Bradenton and Manatee County area",
+   "run_by": "nonprofit animal rescue",
+   "about": "Nate's Honor Animal Rescue runs a community food bank to keep pets in their homes and out of the shelter. Owners who need help feeding a pet fill out an online form, and staff then contact them to schedule a food distribution appointment. The rescue is a registered nonprofit with an adoption center on Lorraine Road in Bradenton, and the food bank is one of its listed community services alongside lost-and-found help.",
+   "services": [
+    "pet food distribution by appointment",
+    "online request form for food assistance"
+   ],
+   "eligibility": "Pet owners who need help providing food for their pet; no specific income rule is stated.",
+   "prices": [],
+   "booking": "Complete the request form on the food bank page; staff call to schedule an appointment.",
+   "hours": "Wed-Fri 11am-4pm; Sat 10am-4pm; Sun 12pm-3pm (rescue center hours)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://nateshonoranimalrescue.org/services/pet-food-bank/",
+    "https://nateshonoranimalrescue.org/services/low-cost-spay-and-neuter/"
    ],
    "checked": "December 2026"
   }
@@ -12108,7 +12139,7 @@
    "date": "2026-12-22",
    "examined": 7,
    "searches": 16,
-   "records_now": 5,
+   "records_now": 6,
    "outcomes": [
     [
      "Humane Society of Manatee County Veterinary Clinic",
