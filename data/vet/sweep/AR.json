@@ -485,6 +485,101 @@
     "https://www.kittiesandkanines.com/payment-plans"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AR",
+   "name": "Cabot Animal Support Services (CASS) Low-Cost Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip",
+    "pet_food",
+    "bill_help"
+   ],
+   "city": "Cabot",
+   "street": "2951 S. 1st Street",
+   "zip": "72023",
+   "phone": "501-628-5900",
+   "website": "https://cabotanimalsupportservices.com/",
+   "service_area": "Cabot; spay/neuter open to the public with no income or residency restrictions (reachable from Jacksonville and the rest of Lonoke and Pulaski counties)",
+   "run_by": "City of Cabot animal services department",
+   "about": "The city-run animal services program in Cabot offers a weekly low-cost spay and neuter clinic at its shelter, with vaccines, a heartworm test, microchips and other wellness add-ons available at the time of surgery. It also microchips dogs and cats by appointment, runs a semi-annual drive-through vaccination clinic, and operates need-based programs for Cabot city residents, including a Hope Fund vet voucher and a community pet food pantry.",
+   "services": [
+    "low-cost spay and neuter for dogs and cats",
+    "rabies vaccine at time of surgery",
+    "annual core vaccinations at time of surgery",
+    "bordetella vaccine",
+    "heartworm test",
+    "microchipping",
+    "fecal float",
+    "nail trim",
+    "community cat spay/neuter, vaccination and microchip program",
+    "Hope Fund veterinary voucher for Cabot city residents",
+    "dog and cat food pantry",
+    "semi-annual drive-through vaccination clinic"
+   ],
+   "eligibility": "Spay/neuter has no income or residency restrictions. Pets must be at least 4 months old and weigh at least 2 lbs. Hope Fund and No Paws Left Behind applicants and pets must reside within Cabot city limits.",
+   "prices": [
+    {
+     "item": "rabies vaccine (at time of surgery)",
+     "price": "$0.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual core vaccinations, dog or cat (at time of surgery)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella vaccination, dog (at time of surgery)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test, dog (at time of surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with lifetime registration (at time of surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Cabot city license (at time of surgery)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal float (at time of surgery)",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim (at time of surgery)",
+     "price": "$5.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip for dogs and cats (standalone, includes lifetime registration and one year maintenance plan)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgeries are by appointment only, booked online by pet weight class (2-25 lbs, 26-50 lbs, 51-100+ lbs); payment is due within 5 business days of appointment confirmation. CARE for Animals low-income vouchers are accepted; call 501-628-5900, Option 1 to check other vouchers. Microchips by appointment through the shelter at 501-843-2021. Pet food help: call 501-628-5900.",
+   "hours": "Shelter Mon-Fri 8am-5pm (lobby 12pm-5pm); programs office Mon-Fri 8am-4:30pm by appointment",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cabotanimalsupportservices.com/services/low-cost-spay-neuter-clinic/",
+    "https://cabotanimalsupportservices.com/services/microchipping/",
+    "https://cabotanimalsupportservices.com/program/need-based-assistance/",
+    "https://cabotanimalsupportservices.com/program/public-services/",
+    "https://cabotanimalsupportservices.com/program/cat-programs/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
