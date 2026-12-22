@@ -1133,6 +1133,36 @@
     "https://www.okpetcollective.org/events-and-information.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Claremore Animal Shelter Low-Income Spay/Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Claremore",
+   "street": "815 W Ramm Rd",
+   "zip": "",
+   "phone": "",
+   "website": "https://claremore.com/animal-welfare/animal-resources/",
+   "service_area": "Claremore",
+   "run_by": "City of Claremore animal shelter, partnering with a local veterinarian",
+   "about": "The City of Claremore Animal Shelter, on West Ramm Road, works with a Claremore veterinarian to offer a spay and neuter program for lower-income households. Residents bring proof of household income to the shelter and fill out paperwork there. City ordinance requires dogs and cats to be spayed or neutered, or else covered by a yearly intact permit, so the program helps owners comply. The city's resource page also points residents to Spay Oklahoma in Tulsa as another low-cost option.",
+   "services": [
+    "low-income spay/neuter program through a partner veterinarian",
+    "income verification and paperwork handled at the shelter"
+   ],
+   "eligibility": "Household income must be under $40,000; bring income verification to the shelter.",
+   "prices": [],
+   "booking": "Visit the shelter at 815 W Ramm Rd with income verification to complete paperwork.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://claremore.com/animal-welfare/animal-resources/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1302,7 +1332,7 @@
    "date": "2026-12-22",
    "examined": 7,
    "searches": 8,
-   "records_now": 0,
+   "records_now": 1,
    "outcomes": [
     [
      "Claremore Animal Shelter low-income spay/neuter",
