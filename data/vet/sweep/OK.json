@@ -389,25 +389,29 @@
    "state": "OK",
    "name": "Southern Agriculture Low Cost Vaccination Clinics",
    "kinds": [
-    "vaccines",
-    "microchip"
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Tulsa",
    "phone": "(918) 488-1993",
    "website": "https://southernagriculture.com/pages/veterinary-services",
-   "service_area": "Tulsa, Tulsa Hills, Broken Arrow and Owasso store locations",
+   "service_area": "Tulsa, Tulsa Hills, Broken Arrow and Owasso store locations (Owasso store at 92nd & Hwy 169, phone (918) 274-3770)",
    "run_by": "farm and pet supply retailer with state-licensed veterinarians",
-   "about": "Southern Agriculture holds weekly low-cost vaccination clinics inside its stores in Tulsa, Tulsa Hills, Broken Arrow and Owasso. Licensed veterinarians give vaccines and microchips with no appointment and no office visit fee. Clinic days rotate by store, with evening slots most weekdays and Saturday mornings at some stores. The clinics are closed on a list of holidays including New Year's Day, Memorial Day, Thanksgiving and Christmas. Cat neuter surgeries are also booked by appointment with a refundable deposit.",
+   "about": "Southern Agriculture runs weekly low-cost vaccination clinics inside its stores in Tulsa, Tulsa Hills, Broken Arrow and Owasso, with state-licensed veterinarians, no office visit fee and no appointment needed for the clinic vaccines. The Owasso store holds clinics on Tuesday and Friday and on the first Saturday of the month. Veterinary services by appointment include exams, microchips, parasite checks, and cat spay and neuter surgery at set prices. Rabies vaccination must be current for pets receiving services.",
    "services": [
-    "dog, cat and ferret vaccines without appointment",
+    "dog, cat and ferret vaccines at weekly clinics",
     "microchipping with registration",
-    "heartworm and intestinal worm checks",
-    "FeLV/FIV test"
+    "cat spay and neuter by appointment",
+    "heartworm, stool and giardia checks",
+    "FeLV/FIV test",
+    "wellness exam"
    ],
-   "eligibility": "",
+   "eligibility": "Rabies vaccine must be current for animals over 4 months old (proof needed if given elsewhere). Cat surgery: healthy, over 4 lbs, at least 16 weeks old, current rabies. Cat neuter and spay are not offered at the Harvard store.",
    "prices": [
     {
-     "item": "dog or cat or ferret rabies 1 year at vaccination clinic",
+     "item": "rabies 1 year at vaccination clinic",
      "price": "$17.00",
      "as_shown": "December 2026"
     },
@@ -422,7 +426,17 @@
      "as_shown": "December 2026"
     },
     {
+     "item": "feline leukemia vaccine at clinic",
+     "price": "$45.00",
+     "as_shown": "December 2026"
+    },
+    {
      "item": "microchip with registration",
+     "price": "$40.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "examination",
      "price": "$40.00",
      "as_shown": "December 2026"
     },
@@ -430,10 +444,25 @@
      "item": "canine heartworm blood check",
      "price": "$34.00",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "neuter male cat",
+     "price": "$70.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$110.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV and heartworm test",
+     "price": "$65.00",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Walk in during the weekly clinic hours at the store of your choice; cat neuter surgery needs an appointment and a $30 refundable deposit.",
-   "hours": "Mon 4-7pm Tulsa 71st & Sheridan, Tulsa Hills and Broken Arrow 71st & Lynn Lane; Tue Owasso 4-7pm; Wed Tulsa Hills, Broken Arrow 90th & Elm and Tulsa 26th & Harvard 4-7pm; Thu Tulsa 71st & Sheridan and Broken Arrow 71st & Lynn Lane 4-7pm; Fri Broken Arrow 90th & Elm and Owasso 1-4pm; Sat Tulsa 71st & Sheridan every Saturday 9am-12pm, others on set Saturdays of the month",
+   "booking": "Walk in during weekly clinic hours at the store of your choice for clinic vaccines. Other services and cat surgery are by appointment; cat neuter needs a $30 refundable deposit (forfeited on no-show).",
+   "hours": "Owasso 92nd & Hwy 169: Tue 4-7pm, Fri 1-4pm, 1st Saturday 9am-12pm. Other stores on rotating days; no clinics on New Year's Eve and Day, Memorial Day, July 4, Labor Day, Thanksgiving, Christmas Eve and Day.",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs, cats and ferrets",
@@ -1455,6 +1484,92 @@
     [
      "Spay Oklahoma",
      "https://www.spayoklahoma.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Owasso": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Southern Agriculture Low Cost Vaccination Clinics",
+     "https://www.southernagriculture.com/",
+     "updated"
+    ],
+    [
+     "Banfield Pet Hospital Owasso",
+     "https://www.banfield.com/locations/veterinarians/ok/owasso/ows",
+     "not low-cost"
+    ],
+    [
+     "VCA Owasso Animal Medical Center",
+     "https://vcahospitals.com/owasso/hospital",
+     "not low-cost"
+    ],
+    [
+     "City of Owasso Animal Control",
+     "https://www.cityofowasso.com/",
+     "no prices or services published"
+    ],
+    [
+     "UrgentVet Tulsa",
+     "https://urgentvet.com/location/tulsa-ok",
+     "not low-cost"
+    ],
+    [
+     "Fix It, Tulsa (Tulsa Animal Services)",
+     "https://www.cityoftulsa.org/FixIt",
+     "already have"
+    ],
+    [
+     "Oklahoma Veterinary Medical Association Low Income Sterilization Program",
+     "https://okvma.org/low-income-sterilization-program/",
+     "page would not load"
+    ],
+    [
+     "Operation Catnip, OSU",
+     "https://vetmed.okstate.edu/operation-catnip",
+     "page would not load"
+    ]
+   ]
+  },
+  "The Village": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "OKC Animal Welfare Veterinary Care page",
+     "https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources/Veterinary-Care",
+     "already have"
+    ],
+    [
+     "OKC Animal Shelter euthanasia service",
+     "https://www.okc.gov/Services/Animal-Welfare/Euthanasia",
+     "recorded"
+    ],
+    [
+     "OKC Animal Welfare Free and Low-Cost Pet Food",
+     "https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources/Free-and-Low-Cost-Pet-Food-and-Supplies",
+     "already have"
+    ],
+    [
+     "OKC Animal Welfare Community Cats TNR",
+     "https://www.okc.gov/Services/Animal-Welfare/Education-and-Resources/Community-Cats",
+     "no prices or services published"
+    ],
+    [
+     "OKC Animal Welfare Free Wellness Exam Partners",
+     "https://okc.gov/departments/animal-welfare/education-and-resources/veterinary-care/free-wellness-exam-partners",
+     "page would not load"
+    ],
+    [
+     "OSU Community vaccine clinic news",
+     "https://news.okstate.edu/articles/veterinary-medicine/2023/vet-med-students-servce-community-with-low-cost-vaccine-clini",
      "page would not load"
     ]
    ]
