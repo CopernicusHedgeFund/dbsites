@@ -4615,11 +4615,11 @@
    "state": "TX",
    "name": "El Paso Animal Services",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
+    "low_cost_vet",
     "microchip",
     "pet_food",
-    "low_cost_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "El Paso",
    "street": "5001 Fred Wilson Ave",
@@ -4630,57 +4630,57 @@
    "run_by": "City of El Paso animal services department",
    "about": "The City of El Paso's animal shelter runs several affordable-care programs. Its community spay/neuter program books low-cost surgeries for city residents at partner clinics, and each surgery bundles vaccines, a microchip, a city license and pain medication. It also holds pop-up events with free microchips and low-cost vaccines, and a pet pantry gives free dog and cat food to families who apply. A community cat program handles trap-neuter-return, and its pet support pages list financial help and other resources.",
    "services": [
-    "community spay and neuter program at partner clinics",
+    "spay and neuter vouchers at partner clinics",
+    "pet pantry free monthly pet food",
     "free microchip events",
-    "low-cost vaccine pop-up events",
-    "free pet pantry food for approved families",
-    "community cat trap-neuter-return program",
-    "pet support and resource referrals"
+    "discounted vaccine pop-up clinics",
+    "community cat trap-neuter-return program"
    ],
-   "eligibility": "Spay/neuter program: El Paso city residents only, valid photo ID required, pet at least 3 months old and at least 2 pounds. Pet pantry: apply online or on paper; supplies depend on donations.",
+   "eligibility": "Spay/neuter: City of El Paso residents only, valid photo ID, pet at least 3 months old and 2 pounds or more. Pet pantry: El Paso County resident age 18 or older, registered owner, pets microchipped, current on rabies and distemper/parvo (dogs) or FVRCP (cats), and spayed or neutered; staff can microchip or vaccinate at the onboarding visit.",
    "prices": [
     {
-     "item": "male cat spay/neuter, over 3 months",
+     "item": "male cat spay/neuter package",
      "price": "$65",
      "as_shown": "December 2026"
     },
     {
-     "item": "female cat spay, over 3 months",
+     "item": "female cat spay/neuter package",
      "price": "$85",
      "as_shown": "December 2026"
     },
     {
-     "item": "male dog neuter, under 40 lbs",
+     "item": "male dog under 40 lbs",
      "price": "$110",
      "as_shown": "December 2026"
     },
     {
-     "item": "female dog spay, under 40 lbs",
+     "item": "female dog under 40 lbs",
      "price": "$130",
      "as_shown": "December 2026"
     },
     {
-     "item": "male dog neuter, 40+ lbs",
+     "item": "male dog 40 lbs and over",
      "price": "$130",
      "as_shown": "December 2026"
     },
     {
-     "item": "female dog spay, 40+ lbs",
+     "item": "female dog 40 lbs and over",
      "price": "$145",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Spay/neuter: submit the online appointment request; staff phone you to take payment and schedule, first come first served, and payment is due when scheduling. Pet pantry: online or paper application, then an appointment. Vaccine and microchip events are on the city events calendar.",
-   "hours": "Adoption and foster hours: seven days a week, 11am to 6pm (main campus)",
+   "booking": "Spay/neuter: submit the online request, then staff phone to take payment and schedule; first come, first served, no reschedules or refunds. Pet pantry: apply online or on paper at the shelter, then book onboarding and monthly pick-up appointments.",
+   "hours": "Open seven days a week 11:00am-6:00pm",
    "open_24h_confirmed": false,
-   "payment": "Credit card processing fees may apply to spay/neuter payments. Appointments cannot be rescheduled or refunded.",
+   "payment": "Payment is due when scheduling; credit card fees may apply.",
    "species": "dogs and cats",
    "src": [
     "https://elpasoanimalservices.org/services/fixmypet",
     "https://elpasoanimalservices.org/services/vaccines-and-microchipping",
     "https://elpasoanimalservices.org/resources/helpful-resources/pet-support-and-resources",
     "https://elpasoanimalservices.org/about/contact",
-    "https://events.elpasotexas.gov/index.php?departments%5B%5D=15"
+    "https://events.elpasotexas.gov/index.php?departments%5B%5D=15",
+    "https://elpasoanimalservices.org/resources/helpful-resources/pet-pantry"
    ],
    "checked": "December 2026"
   },
@@ -9554,6 +9554,246 @@
     "https://vetmed.tamu.edu/vethospital/contact/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Mobile Pet Vet El Paso",
+   "kinds": [
+    "low_cost_vet",
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "El Paso",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://mobilepetvetep.com/",
+   "service_area": "El Paso, Horizon City, Socorro and Sunland Park, at weekly parking-lot stops listed on its calendar",
+   "run_by": "mobile veterinary clinic (van) serving El Paso since 2011",
+   "about": "A van-based clinic that advertises low-cost spay and neuter surgery, vaccinations and microchipping for dogs and cats. It parks at published stops at store lots and parks Wednesday through Sunday, and the stop calendar is posted monthly. Spay and neuter surgery is first come, first served with no appointment; owners are told to arrive two hours before opening, and the van can do about 10 surgeries a day. Vaccine and microchip customers should arrive after 7:00 am. It gives shots only to healthy, non-aggressive pets and does not offer exams, diagnostics or consultations. A pharmacy ordering page is linked for prescriptions.",
+   "services": [
+    "spay and neuter for dogs and cats",
+    "puppy and kitten vaccine series",
+    "yearly adult dog and cat vaccines including rabies with city license and tag",
+    "microchipping with free online registration",
+    "heartworm tests",
+    "fecal exams"
+   ],
+   "eligibility": "Healthy pets only. Surgery needs a full vaccination record, with the last shot at least two weeks before surgery; pets must be over 5 months old, 6 to 50 pounds, females under 2 years and males under 4 years. Declined: obese pets, females in heat, pregnant or nursing, males with undescended testicles, aggressive pets, pets with fleas or ticks, feral cats and Dobermans. Maximum two pets per client per visit.",
+   "prices": [
+    {
+     "item": "puppy vaccines, 1st set (parvo/distemper)",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy vaccines, 2nd and 3rd set",
+     "price": "$33",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy vaccines, 4th set (rabies with city license and tag, parvo plus leptospira, KC/Bordetella, heartworm dose)",
+     "price": "$93",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult dog yearly vaccines (rabies with city license and tag, parvo plus leptospira, KC/Bordetella)",
+     "price": "$84",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten vaccines, 1st and 2nd set (feline distemper)",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten vaccines, 3rd set (rabies with city license and tag, distemper, feline leukemia)",
+     "price": "$86",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult cat yearly vaccines (rabies with city license and tag, distemper, feline leukemia)",
+     "price": "$86",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "small dog spay or neuter (6 to 19 lbs)",
+     "price": "$136",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medium dog spay or neuter (20 to 29 lbs)",
+     "price": "$146",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "large dog spay or neuter (30 to 50 lbs)",
+     "price": "$196",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$86",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$116",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$29",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test",
+     "price": "$29",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal exam",
+     "price": "$49",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "late pick-up fee (30 minutes after pick-up time)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Walk-up at the van; no appointment for surgery or shots. Arrive two hours before opening for surgery. Weekly stops are listed at mobilepetvetep.com/calendar-stops.",
+   "hours": "Stops Wednesday to Sunday, usually 8:00am-1:00pm, with some 4:00pm-6:30pm vaccine-only stops; check the posted calendar",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit and credit cards accepted.",
+   "species": "dogs and cats",
+   "src": [
+    "https://mobilepetvetep.com/",
+    "https://mobilepetvetep.com/prices",
+    "https://mobilepetvetep.com/services",
+    "https://mobilepetvetep.com/calendar-stops",
+    "https://mobilepetvetep.com/locations"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "El Paso County Animal Welfare Pet Wellness Clinic",
+   "kinds": [
+    "free_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "El Paso",
+   "street": "9521 Socorro Rd, Suite B3",
+   "zip": "79927",
+   "phone": "915-273-3470",
+   "website": "https://www.epcounty.com/188/Animal-Welfare-Department",
+   "service_area": "El Paso County residents",
+   "run_by": "El Paso County Animal Welfare Department",
+   "about": "The county's animal welfare department runs a pet wellness clinic that spays or neuters, vaccinates and microchips pets at no fee for county residents and the department's rescue partners. The county describes the clinic as part of keeping families together. Only healthy pets are accepted and the clinic veterinarian can turn away any pet not judged healthy. Appointments are set by email, and the department says it is typically booked three to four weeks out.",
+   "services": [
+    "spay and neuter",
+    "vaccinations",
+    "microchipping"
+   ],
+   "eligibility": "El Paso County residents and county rescue partners. Only healthy pets are accepted; the clinic veterinarian decides.",
+   "prices": [],
+   "booking": "Email the wellness clinic through the county page to request an appointment; staff reply to schedule it. Typically booked 3 to 4 weeks out.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://www.epcounty.com/188/Animal-Welfare-Department"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Humane Society of El Paso Mary Speer Community Cat Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "El Paso",
+   "street": "4991 Fred Wilson Ave",
+   "zip": "79906",
+   "phone": "915-838-5536",
+   "website": "https://hselpaso.org/mary-speer-program/",
+   "service_area": "El Paso free-roaming community cats",
+   "run_by": "nonprofit humane society (Humane Society of El Paso)",
+   "about": "A trap-neuter-return program for El Paso's free-roaming cats. The Humane Society of El Paso provides free spay and neuter surgery plus a rabies vaccine, and ear-tips each cat so it can be recognized as fixed. The program does not trap or transport cats and offers no other vaccines or procedures. The program is funded by a bequest, a foundation grant and donors, and the society itself receives no city, state or federal funding.",
+   "services": [
+    "free spay and neuter for community cats",
+    "rabies vaccine",
+    "ear-tipping"
+   ],
+   "eligibility": "Free-roaming community cats only. Cats must arrive at the scheduled clinic in an approved humane live trap, whatever their temperament.",
+   "prices": [],
+   "booking": "Call 915-838-5536 or email the program team to schedule a clinic date.",
+   "hours": "Shelter: Mon, Tue, Thu, Fri 11:00am-6:00pm; Wed 1:00pm-6:00pm; Sat-Sun 11:00am-5:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://hselpaso.org/mary-speer-program/",
+    "https://hselpaso.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Killeen Animal Services Rabies Vaccine and Microchip",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Killeen",
+   "street": "3118 Commerce Dr",
+   "zip": "76541",
+   "phone": "254-526-4455",
+   "website": "https://killeentexas.gov/animals",
+   "service_area": "City of Killeen",
+   "run_by": "City of Killeen animal services department",
+   "about": "The city animal shelter's fee schedule lists a $10 rabies vaccination for privately owned pets and a $15 microchip, plus $5 replacement rabies tags. City rules require dogs and cats over four months old to be microchipped and those over six months to be spayed or neutered. Its animal center building is listed as closed until further notice, so call before visiting. The city also keeps a page of affordable-care providers (an Emancipet clinic and a nonprofit spay and neuter clinic) for residents.",
+   "services": [
+    "rabies vaccination for privately owned pets",
+    "microchipping",
+    "replacement rabies tags"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "rabies vaccination for privately owned pet",
+     "price": "$10",
+     "as_shown": "FY 2027 fee schedule, effective October 1, 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$15",
+     "as_shown": "FY 2027 fee schedule, effective October 1, 2026"
+    },
+    {
+     "item": "replacement rabies tag",
+     "price": "$5",
+     "as_shown": "FY 2027 fee schedule, effective October 1, 2026"
+    }
+   ],
+   "booking": "Call 254-526-4455 to confirm service and availability before visiting.",
+   "hours": "Tue-Sat 11:30am-5:30pm; closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://killeentexas.gov/animals",
+    "https://killeentexas.gov/778/Medical-Fees",
+    "https://killeentexas.gov/782/Veterinary-Care",
+    "https://killeentexas.gov/FAQ.aspx?QID=67"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12948,6 +13188,107 @@
      "Thrive Affordable Vet Care",
      "https://www.thriveaffordablevet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "El Paso": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 11,
+   "records_now": 5,
+   "outcomes": [
+    [
+     "El Paso Animal Services",
+     "https://elpasoanimalservices.org/",
+     "updated"
+    ],
+    [
+     "Borderland Rescue Fund Public Pet Pantries",
+     "https://epcf.org/borderlandrescuefund",
+     "already have"
+    ],
+    [
+     "El Paso County Animal Welfare Pet Wellness Clinic",
+     "https://www.epcounty.com/188/Animal-Welfare-Department",
+     "recorded"
+    ],
+    [
+     "Mobile Pet Vet El Paso",
+     "https://mobilepetvetep.com/",
+     "recorded"
+    ],
+    [
+     "Humane Society of El Paso Mary Speer Community Cat Program",
+     "https://hselpaso.org/mary-speer-program/",
+     "recorded"
+    ],
+    [
+     "Sun City Cats",
+     "https://www.suncitycats.org/",
+     "no prices or services published"
+    ],
+    [
+     "El Paso TNR",
+     "https://www.elpasotnr.org/",
+     "no prices or services published"
+    ],
+    [
+     "Paws N Hooves",
+     "https://pnhvet.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Killeen": {
+   "date": "2026-12-23",
+   "examined": 9,
+   "searches": 8,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Killeen Animal Services",
+     "https://killeentexas.gov/animals",
+     "recorded"
+    ],
+    [
+     "Emancipet Killeen Clinic",
+     "https://emancipet.org/killeen/",
+     "already have"
+    ],
+    [
+     "Texas Vets for Pets",
+     "https://texasvetsforpets.weebly.com/",
+     "already have"
+    ],
+    [
+     "Harker Heights Pet Adoption Center Pet Food Pantry",
+     "https://harkerheights.gov/pac-services",
+     "already have"
+    ],
+    [
+     "Lend-A-Heart Ranch Pet Food Pantry",
+     "https://killeentexas.gov/783/Pet-Food-and-Supply-Assistance",
+     "already have"
+    ],
+    [
+     "Human-Animal Support Coalition",
+     "https://killeentexas.gov/783/Pet-Food-and-Supply-Assistance",
+     "already have"
+    ],
+    [
+     "Animal Emergency Center of Killeen",
+     "https://killeentexas.gov/784/Emergency-Pet-Hospitals-and-Centers",
+     "not low-cost"
+    ],
+    [
+     "Animal Emergency Center of Temple-Belton",
+     "https://killeentexas.gov/784/Emergency-Pet-Hospitals-and-Centers",
+     "not low-cost"
+    ],
+    [
+     "Stagecoach Pet Hospital",
+     "https://killeentexas.gov/784/Emergency-Pet-Hospitals-and-Centers",
+     "not low-cost"
     ]
    ]
   }
