@@ -479,6 +479,70 @@
     "https://sgcity.org/departments/police_department/animal_services___shelter.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Animal Care of Davis County",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Fruit Heights",
+   "street": "1422 E 600 N",
+   "zip": "84037",
+   "phone": "(801) 444-2200",
+   "website": "https://www.daviscountyutah.gov/animalcare",
+   "service_area": "Davis County, including Layton, Clearfield, Kaysville and Farmington",
+   "run_by": "county animal shelter and animal control (Davis County government)",
+   "about": "The county shelter in Fruit Heights runs a small pet-services program for Davis County residents. It sells low-cost dog and cat vaccines (rabies is not offered), low-cost microchips for county residents, and discounted euthanasia for low-income owners. Free spay and neuter is offered for community (feral) cats that a resident traps and brings in during business hours; owned dogs and cats are not altered here and the county points owners to a low-cost clinic in Roy. A free temporary-boarding Safe Haven program and free pet food assistance are offered for owners in an emergency or hardship, as space allows.",
+   "services": [
+    "low-cost dog vaccines (Bordetella, DH2PP)",
+    "low-cost cat vaccine (FVRCP)",
+    "low-cost microchips for Davis County residents",
+    "low-income euthanasia",
+    "free spay/neuter for community cats",
+    "humane trap rental",
+    "free temporary boarding (Safe Haven) in an owner emergency",
+    "free pet food assistance"
+   ],
+   "eligibility": "Microchips are for Davis County residents. Euthanasia discount is for low-income owners. Boarding and food help are for owners facing an emergency or temporary hardship, as space allows. Community cat surgery is for free-roaming cats brought in by caretakers. No dog or owned-cat spay/neuter. Rabies vaccine not offered.",
+   "prices": [
+    {
+     "item": "Bordetella vaccine (dog)",
+     "price": "$18.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DH2PP vaccine (dog)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine (cat)",
+     "price": "$20.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap rental",
+     "price": "$30/month",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines, microchips and euthanasia are booked through online appointment links on the Pet Resources page. Community cats can be brought in without an appointment during business hours; officer pick-up by calling 801-444-2200, option 6.",
+   "hours": "Business Mon-Fri 10am-6pm; shelter Sat 10am-5pm; kennels closed 12pm-1pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.daviscountyutah.gov/animalcare/pet-services",
+    "https://www.daviscountyutah.gov/animalcare",
+    "https://www.daviscountyutah.gov/animalcare/field-services/community-cats"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
