@@ -1280,6 +1280,44 @@
     "https://www.midwestcityok.org/183/Animal-Welfare"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "OKC Animal Shelter Low-Cost Euthanasia Service",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Oklahoma City",
+   "street": "2811 SE 29th St",
+   "zip": "73129",
+   "phone": "(405) 297-3100",
+   "website": "https://www.okc.gov/Services/Animal-Welfare/Euthanasia",
+   "service_area": "Residents living within Oklahoma City limits",
+   "run_by": "City of Oklahoma City Animal Welfare",
+   "about": "The Oklahoma City Animal Shelter, run by the city's Animal Welfare department, offers euthanasia for owned pets when the owner cannot afford the cost at a local veterinarian. The city encourages owners to talk to their own veterinarian first about end-of-life decisions. Viewing is not offered. The service is available only to people living inside Oklahoma City limits, so residents of neighboring cities such as The Village are not covered. The shelter is at 2811 SE 29th St and is open Tuesday through Saturday.",
+   "services": [
+    "pet euthanasia for owners who cannot afford a private vet",
+    "drop-off of found animals",
+    "adoptions and lost-and-found"
+   ],
+   "eligibility": "Only for residents living within Oklahoma City limits; for owners who cannot afford care at a local veterinarian.",
+   "prices": [
+    {
+     "item": "euthanasia at OKC Animal Shelter",
+     "price": "$53",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Contact the shelter at (405) 297-3100 or awinfo@okc.gov.",
+   "hours": "Shelter open for adoptions and lost & found noon-5pm Tuesday-Saturday; drop-offs 9am-5pm Tuesday-Saturday; closed Sunday, Monday and holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "owned pets",
+   "src": [
+    "https://www.okc.gov/Services/Animal-Welfare/Euthanasia",
+    "https://www.okc.gov/Services/Animal-Welfare/Locations-and-Hours"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
