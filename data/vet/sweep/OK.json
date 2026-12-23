@@ -1318,6 +1318,211 @@
     "https://www.okc.gov/Services/Animal-Welfare/Locations-and-Hours"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "SpayXperts Affordable Vet Care",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Moore",
+   "street": "1065 S.W. 4th St.",
+   "zip": "73160",
+   "phone": "(405) 217-9700",
+   "website": "https://www.spayxperts.com/",
+   "service_area": "Moore; its own page says it sees Newcastle residents weekly; serves pet owners across Oklahoma",
+   "run_by": "family-owned private clinic focused on affordable spay/neuter and basic well-pet care",
+   "about": "Moore clinic that focuses on spay and neuter surgery and basic preventive care so it can keep prices low. It publishes a full price list for dogs and cats, includes the pre-op exam, anesthesia and pain medication in surgery prices, and charges no extra taxes or fees on those services. Walk-in vaccines, parasite control and microchips are offered four days a week, and its Newcastle page says it regularly treats Newcastle residents.",
+   "services": [
+    "dog and cat spay and neuter",
+    "rabies and core vaccines",
+    "walk-in vaccinations",
+    "microchip with enrollment",
+    "heartworm test and prevention",
+    "flea, tick and deworming treatments",
+    "feline leukemia/FIV test"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "male dog neuter up to 20 pounds",
+     "price": "$145",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "male dog neuter 21-40 pounds",
+     "price": "$185",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "female dog spay up to 20 pounds",
+     "price": "$165",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "female dog spay 21-40 pounds",
+     "price": "$215",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "cat spay, females up to 5 lbs",
+     "price": "$95",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "cat neuter, males up to 5 lbs",
+     "price": "$85",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "walk-in rabies vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in DA2PP or FVRCP combo vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine added to a surgery",
+     "price": "$15",
+     "as_shown": "prices current as of 10/30/2025"
+    },
+    {
+     "item": "microchip with enrollment",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dogs)",
+     "price": "$20",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Reserve surgery online through the clinic's account system or by phone, text or email. Walk-in for vaccines and parasite control Monday, Tuesday, Thursday and Friday 10:00am to 5:30pm.",
+   "hours": "Voice calls Mon, Tue, Thu, Fri 10:00am-5:30pm; walk-in vaccines same days; closed Wednesdays and weekends",
+   "open_24h_confirmed": false,
+   "payment": "Cash, credit and debit cards; cash paid at check-in earns a free nail trim with surgery.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.spayxperts.com/",
+    "https://www.spayxperts.com/dog-spay-and-neuter/",
+    "https://www.spayxperts.com/cat-spay-and-neuter/",
+    "https://www.spayxperts.com/vaccinations/",
+    "https://www.spayxperts.com/newcastle-spay-and-neuter-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "GetFixedOK",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Tuttle",
+   "street": "100 Ridgecrest Drive",
+   "zip": "73089",
+   "phone": "405-505-2545",
+   "website": "https://www.getfixedok.com/",
+   "service_area": "Tuttle, near Newcastle and Grady and McClain counties; serves rescues, shelters and pet owners",
+   "run_by": "private high-volume spay and neuter clinic serving rescues, shelters and pet owners",
+   "about": "High-volume spay and neuter clinic in Tuttle that publishes its surgery prices by weight. It also runs a trap-neuter-return program for community cats and adds vaccines, microchips, deworming and flea or heartworm products to surgery visits. Wellness visits are only for pets that are already spayed or neutered. Everything is by appointment, and aftercare questions have a dedicated call or text line.",
+   "services": [
+    "dog and cat spay and neuter",
+    "TNR for community cats",
+    "vaccinations",
+    "microchips",
+    "deworming",
+    "heartworm and FeLV/FIV testing",
+    "flea control and heartworm prevention"
+   ],
+   "eligibility": "Surgery for cats and dogs only; puppies and kittens must be at least 8 weeks old and 2 pounds. Wellness appointments are for pets already spayed or neutered. TNR cats must arrive in a trap.",
+   "prices": [
+    {
+     "item": "canine spay 2-49 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine spay 50-69 lbs",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 2-49 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter 50-69 lbs",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline spay",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNR cat (spay or neuter, ear tip, deworming, rabies if age appropriate)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Online scheduling through the clinic's portal; phone calls are returned on clinic days. All services by appointment only.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.getfixedok.com/",
+    "https://www.getfixedok.com/services",
+    "https://www.getfixedok.com/faqs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Chickasaw Nation Free Rabies Vaccination Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines"
+   ],
+   "city": "",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://www.chickasaw.net/RabiesClinics",
+   "service_area": "Chickasaw Nation area offices in southern and central Oklahoma",
+   "run_by": "Chickasaw Nation tribal government",
+   "about": "Tribal government program that provides rabies shots at no charge for pets owned by eligible tribal members. Licensed veterinarians give the vaccines at drive-thru clinics held at Chickasaw Nation area offices across the Nation's service area. Dogs, cats and ferrets qualify, and the page notes that Oklahoma law requires a licensed veterinarian to give these vaccines before a pet reaches four months of age. Contact the area office closest to you to learn the date of the next clinic.",
+   "services": [
+    "free rabies vaccination for dogs",
+    "free rabies vaccination for cats and ferrets"
+   ],
+   "eligibility": "Pets belonging to any First American with a CDIB or tribal citizenship card; bring that card.",
+   "prices": [],
+   "booking": "Call the area office near you; after-hours help (580) 757-9082 or (833) 551-0980.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats, dogs and ferrets",
+   "src": [
+    "https://www.chickasaw.net/RabiesClinics"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1609,6 +1814,82 @@
      "OSU Community vaccine clinic news",
      "https://news.okstate.edu/articles/veterinary-medicine/2023/vet-med-students-servce-community-with-low-cost-vaccine-clini",
      "page would not load"
+    ]
+   ]
+  },
+  "Newcastle": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 3,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "SpayXperts Affordable Vet Care",
+     "https://www.spayxperts.com/",
+     "recorded"
+    ],
+    [
+     "GetFixedOK",
+     "https://www.getfixedok.com/",
+     "recorded"
+    ],
+    [
+     "Chickasaw Nation Free Rabies Vaccination Clinics",
+     "https://www.chickasaw.net/RabiesClinics",
+     "recorded"
+    ],
+    [
+     "Oklahoma Humane Society",
+     "https://www.oklahomahumane.org/",
+     "already have"
+    ],
+    [
+     "Bella SPCA",
+     "https://www.bellaspca.org/",
+     "already have"
+    ],
+    [
+     "OKC Animal Welfare",
+     "https://www.okc.gov/Services/Animal-Welfare/Spaying-and-Neutering",
+     "already have"
+    ]
+   ]
+  },
+  "Warr Acres": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 4,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "OKC Animal Welfare",
+     "https://www.okc.gov/Services/Animal-Welfare/Spaying-and-Neutering",
+     "already have"
+    ],
+    [
+     "Oklahoma Humane Society",
+     "https://www.oklahomahumane.org/",
+     "already have"
+    ],
+    [
+     "Bella SPCA",
+     "https://www.bellaspca.org/",
+     "already have"
+    ],
+    [
+     "Pet Food Pantry of Oklahoma City",
+     "https://www.pfpokc.org/",
+     "already have"
+    ],
+    [
+     "SpayXperts Affordable Vet Care",
+     "https://www.spayxperts.com/",
+     "recorded"
+    ],
+    [
+     "GetFixedOK",
+     "https://www.getfixedok.com/",
+     "recorded"
     ]
    ]
   }
