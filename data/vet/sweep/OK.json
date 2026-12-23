@@ -1523,6 +1523,135 @@
     "https://www.chickasaw.net/RabiesClinics"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Comanche County Pet Resource Foundation",
+   "kinds": [
+    "bill_help",
+    "pet_food",
+    "vaccines"
+   ],
+   "city": "Lawton",
+   "phone": "580-736-5499",
+   "website": "https://www.comanchecountypetresourcefoundation.org/",
+   "service_area": "Comanche County, Oklahoma (Lawton, Elgin and surrounding area)",
+   "run_by": "nonprofit foundation",
+   "about": "A Comanche County nonprofit that helps families keep their pets at home. It gives case-by-case help with emergency veterinary bills (the owner pays half and the foundation covers up to $200), runs a monthly pet food and supplies pantry, and holds free pet vaccination clinics around the county in spring. Aid depends on donations, and applications are required.",
+   "services": [
+    "veterinary care assistance",
+    "emergency pet food and supplies",
+    "free vaccination clinics",
+    "cat litter, collars, leashes, flea prevention and crates when available"
+   ],
+   "eligibility": "Applicants must live in Comanche County, Oklahoma, with proof of residency. Pets must be spayed or neutered and microchipped (food help allows 6 months to comply). Vet-bill help: owner cannot pay the full cost, must pay 50% of the bill and show proof of denial from CareCredit or another assistance program. Vet help is one-time and for emergencies.",
+   "prices": [],
+   "booking": "Apply online with the Pet Assistance Request Form or Pet Supply Request Form. Vet assistance approval can take up to 72 hours; supplies 24 to 48 hours. Pet food pickup is the third Tuesday of the month 11am-1pm at Hungry Hearts Feeding Ministry in Lawton and the third Friday in Elgin. Free vaccination clinics run the first Saturday of the month March to June, 9am-12pm, at varying county locations.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Assistance up to $200 per approved vet case; owner pays 50% of the bill",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.comanchecountypetresourcefoundation.org/",
+    "https://www.comanchecountypetresourcefoundation.org/veterinary-care-assistance",
+    "https://www.comanchecountypetresourcefoundation.org/pet-food-and-supplies-assistance",
+    "https://www.comanchecountypetresourcefoundation.org/free-vaccination-clinics"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Norman Animal Welfare Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter",
+    "free_vet"
+   ],
+   "city": "Norman",
+   "street": "3428 Jenkins Avenue",
+   "zip": "73072",
+   "phone": "405-292-9736",
+   "website": "https://www.normanok.gov/residents-visitors/animal-welfare",
+   "service_area": "City of Norman (cats must be trapped inside city limits)",
+   "run_by": "City of Norman Animal Welfare",
+   "about": "The city animal welfare center in Norman, Oklahoma neuters and spays feral cats at no charge as part of a trap-neuter-return program. Each cat is also vaccinated and ear-tipped during the procedure. The cat has to be trapped inside Norman city limits and brought in by a Norman resident in a live trap. Drop-off is early in the morning on four weekdays, pick-up is the same afternoon, and the cat must be returned to the spot where it was trapped within 24 hours.",
+   "services": [
+    "free spay and neuter for feral cats",
+    "vaccination of feral cats",
+    "ear-tipping"
+   ],
+   "eligibility": "Cats must be trapped in the City of Norman and brought in by a Norman resident. Cats must arrive in a live trap.",
+   "prices": [
+    {
+     "item": "spay or neuter of a trapped feral cat",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Drop cats in live traps between 8:15 a.m. and 8:45 a.m. on Mondays, Tuesdays, Thursdays or Fridays; pick up the same day between 3:30 p.m. and 5 p.m. Call 405-292-9736 for details.",
+   "hours": "Drop-off Mon, Tue, Thu, Fri 8:15am-8:45am; pick-up 3:30pm-5pm same day",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://normanok.gov/residents-visitors/animal-welfare/trap-neuter-and-return-services",
+    "https://www.normanok.gov/residents-visitors/animal-welfare"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Norman Animal Welfare Center Low-Fee Euthanasia and Microchip Services",
+   "kinds": [
+    "euthanasia",
+    "microchip"
+   ],
+   "city": "Norman",
+   "street": "3428 Jenkins Avenue",
+   "zip": "73072",
+   "phone": "405-292-9736",
+   "website": "https://normanok.gov/residents-visitors/animal-welfare/fees",
+   "service_area": "City of Norman",
+   "run_by": "City of Norman Animal Welfare",
+   "about": "Norman's city animal welfare center publishes a fee schedule with low set prices for several pet services. Owner-requested euthanasia, which includes disposal, is performed case by case, and cremation of animal remains is listed separately. A microchip and a rabies vaccine are listed as optional extras for pets returned to their owners. The center is on Jenkins Avenue and takes calls during its posted weekday and Saturday hours.",
+   "services": [
+    "owner-requested euthanasia (case by case)",
+    "cremation of animal remains",
+    "microchip",
+    "rabies vaccine as an optional extra on return to owner"
+   ],
+   "eligibility": "Euthanasia is performed case by case. The microchip and rabies prices are listed as optional fees for animals returned to their owners.",
+   "prices": [
+    {
+     "item": "owner-requested euthanasia (includes disposal)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation of animal remains",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip (return to owner option)",
+     "price": "$20 per animal",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (return to owner option)",
+     "price": "$10 per animal",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the animal welfare center at 405-292-9736.",
+   "hours": "Mon-Fri 10am-5:30pm; Sat 10am-4pm; closed Sun; closed daily 1pm-2pm; closed 2nd Wednesday of each month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://normanok.gov/residents-visitors/animal-welfare/fees",
+    "https://www.normanok.gov/residents-visitors/animal-welfare"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1890,6 +2019,52 @@
      "GetFixedOK",
      "https://www.getfixedok.com/",
      "recorded"
+    ]
+   ]
+  },
+  "Norman": {
+   "date": "2026-12-23",
+   "examined": 3,
+   "searches": 13,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "City of Norman Animal Welfare",
+     "https://www.normanok.gov/residents-visitors/animal-welfare",
+     "recorded"
+    ],
+    [
+     "City of Norman Spay and Neuter Assistance Program",
+     "https://www.normanok.gov/residents-visitors/animal-welfare/spay-and-neuter-assistance-program",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Referral Center",
+     "https://www.petsbest.com/veterinarians/OK/Norman/animal-emergency-center-of-norman-3661164",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Lawton": {
+   "date": "2026-12-23",
+   "examined": 3,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Comanche County Pet Resource Foundation",
+     "https://www.comanchecountypetresourcefoundation.org/",
+     "recorded"
+    ],
+    [
+     "Lawton Animal Welfare",
+     "https://lawtonanimalwelfare.com/",
+     "already have"
+    ],
+    [
+     "City of Lawton Animal Welfare",
+     "https://www.lawtonok.gov/262",
+     "already have"
     ]
    ]
   }
