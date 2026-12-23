@@ -4197,25 +4197,25 @@
    "website": "https://ctvsh.com/round-rock-location/",
    "service_area": "Round Rock and the Austin area",
    "run_by": "private veterinary emergency and specialty hospital",
-   "about": "A private specialty and emergency animal hospital with a Round Rock location that says it provides 24-hour emergency care and sees emergencies without an appointment. Specialty departments cover surgery, neurology and neurosurgery, oncology, internal medicine, rehabilitation and conditioning, allergy and dermatology, and these run Monday to Friday from 8am to 6pm, generally by referral from a primary veterinarian. The hospital lists digital radiology, CT and MRI among its tools, and the same group runs a second hospital in South Austin.",
+   "about": "A private specialty and emergency animal hospital with a Round Rock location that says it provides 24-hour emergency care and sees emergencies without an appointment. Specialty departments cover surgery, neurology and neurosurgery, oncology, rehabilitation and conditioning, and allergy and dermatology, with specialty hours Monday to Friday 8:00 AM to 6:00 PM. Its fees page says consultation fees vary by department, a comprehensive estimate is given at the first visit, estimates can vary by 20%, and a deposit is required at admission with the balance due at discharge.",
    "services": [
     "24-hour emergency and critical care",
     "surgery",
     "neurology and neurosurgery",
     "oncology",
-    "internal medicine",
     "digital radiology, CT and MRI"
    ],
    "eligibility": "",
    "prices": [],
    "booking": "Emergencies are seen without an appointment; call (512) 892-9038. Specialty care is by referral.",
-   "hours": "Emergency care 24 hours; specialty Mon-Fri 8am-6pm",
+   "hours": "Emergency care 24 hours, every day; specialty care Mon-Fri 8:00 AM-6:00 PM",
    "open_24h_confirmed": true,
-   "payment": "",
+   "payment": "Deposit required at admission; balance due at discharge. Online bill payment offered.",
    "species": "",
    "src": [
     "https://ctvsh.com/round-rock-location/",
-    "https://ctvsh.com/services/emergency-vet"
+    "https://ctvsh.com/services/emergency-vet",
+    "https://ctvsh.com/fees-and-payment-options/"
    ],
    "checked": "December 2026"
   },
@@ -8518,21 +8518,23 @@
    "website": "https://bcsspay.org/",
    "service_area": "Brazos County (Bryan-College Station)",
    "run_by": "nonprofit spay/neuter and cat rescue group",
-   "about": "BCS Spay Neuter Project is a Bryan-College Station nonprofit that helps people in Brazos County locate low-cost spay and neuter assistance for pets. It also runs a trap-neuter-return program for feral and community cats and fosters and adopts out socialized cats and kittens from those colonies. Its site reports more than 4,200 animals spayed or neutered and more than 800 cats adopted.",
+   "about": "BCS Spay Neuter Project is a Bryan-College Station nonprofit that helps people in Brazos County find low-cost spay and neuter assistance. It runs a trap-neuter-return program for feral and community cats and fosters and adopts out socialized cats and kittens from those colonies. Its site says it no longer offers vouchers for owned pets, only for feral cats, and points pet owners to other local low-cost resources. The site reports more than 4,200 animals spayed or neutered and more than 800 cats adopted.",
    "services": [
-    "spay and neuter assistance referrals",
     "trap-neuter-return for community cats",
+    "spay/neuter vouchers for feral cats",
+    "referrals to low-cost spay/neuter resources",
     "cat foster and adoption"
    ],
-   "eligibility": "",
+   "eligibility": "Vouchers are for feral cats only; owned pets are no longer offered vouchers.",
    "prices": [],
-   "booking": "Contact by phone at (979) 393-0043 or through the contact page on the site.",
+   "booking": "Call (979) 393-0043 or use the contact page; owners of pets are referred to Aggieland Humane Society, Animal Friends of Washington County, Bryan Animal Center and Long Way Home Adoptables.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "cats and dogs",
+   "species": "cats",
    "src": [
-    "https://bcsspay.org/"
+    "https://bcsspay.org/",
+    "https://bcsspayday.wixsite.com/mysite/spay-neuter"
    ],
    "checked": "December 2026"
   },
@@ -9516,6 +9518,40 @@
     "https://communitypetoutreach.com/who-we-are/",
     "https://communitypetoutreach.com/client-care/",
     "https://communitypetoutreach.com/contact/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "Texas A&M Veterinary Medical Teaching Hospital Small Animal Emergency Room",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "College Station",
+   "street": "408 Raymond Stotzer Pkwy",
+   "zip": "77845",
+   "phone": "979.845.2351",
+   "website": "https://vethospital.tamu.edu/small-animal/emergency-medicine/",
+   "service_area": "College Station, Bryan and the Brazos Valley",
+   "run_by": "Texas A&M University College of Veterinary Medicine and Biomedical Sciences teaching hospital",
+   "about": "The small animal emergency room of the Texas A&M teaching hospital takes pets with life-threatening conditions or severe distress. Board-certified emergency and critical care specialists, residents and interns stabilize patients and run diagnostics, and fourth-year veterinary students take part in each case under supervision. The site says a referral from your own veterinarian is not required, though it is best to discuss one if your pet has a regular vet. Its prices are described as comparable to other specialty or emergency hospitals, so this is not a reduced-fee service.",
+   "services": [
+    "emergency triage and stabilization",
+    "trauma management",
+    "cardiopulmonary cerebral resuscitation",
+    "point-of-care diagnostics",
+    "pain management"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead at 979.845.2351; advance notice is requested, especially if you need help with your animal. No referral is required. An estimate is given before treatment and a 50% deposit is required.",
+   "hours": "Small animal emergencies accepted 24 hours per day, 7 days per week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and other small animals",
+   "src": [
+    "https://vethospital.tamu.edu/small-animal/emergency-medicine/",
+    "https://vetmed.tamu.edu/vethospital/contact/"
    ],
    "checked": "December 2026"
   }
@@ -12811,6 +12847,107 @@
      "Veterinary Emergency Group Houston",
      "https://www.veg.com/locations/texas/houston",
      "no prices or services published"
+    ]
+   ]
+  },
+  "College Station": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 8,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Texas A&M VMTH Small Animal Emergency Room",
+     "https://vethospital.tamu.edu/small-animal/emergency-medicine/",
+     "recorded"
+    ],
+    [
+     "Texas A&M VMTH Community Surgical Program",
+     "https://vetmed.tamu.edu/vethospital/community-surgical/",
+     "already have"
+    ],
+    [
+     "BCS Spay Neuter Project",
+     "https://bcsspay.org/",
+     "updated"
+    ],
+    [
+     "Bryan Animal Center",
+     "https://www.bryantx.gov/animal-services/animal-center/",
+     "already have"
+    ],
+    [
+     "Aggieland Humane Society",
+     "https://www.aggielandhumane.org/",
+     "already have"
+    ],
+    [
+     "Texas A&M VMBS Primary Care outreach clinics",
+     "https://vetmed.tamu.edu/news/press-releases/primary-care-outreach-clinics/",
+     "no prices or services published"
+    ],
+    [
+     "Brazos Valley Food Bank",
+     "https://www.brazosvalleyfoodbank.org/",
+     "page would not load"
+    ],
+    [
+     "City of College Station Animal Services",
+     "https://cstx.gov/departments_/police_department/animal_services",
+     "page would not load"
+    ]
+   ]
+  },
+  "Round Rock": {
+   "date": "2026-12-23",
+   "examined": 9,
+   "searches": 11,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Central Texas Veterinary Specialty & Emergency Hospital Round Rock",
+     "https://ctvsh.com/round-rock-location/",
+     "updated"
+    ],
+    [
+     "Round Rock Animal Control Microchip Service",
+     "https://www.roundrocktexas.gov/departments/police/animal-control/",
+     "already have"
+    ],
+    [
+     "Emancipet Mobile Clinics Central Texas",
+     "https://emancipet.org/mobile",
+     "already have"
+    ],
+    [
+     "Furrbaby Food Pantry",
+     "https://www.furrbabyfoodpantry.org/",
+     "already have"
+    ],
+    [
+     "Central Texas Food Bank",
+     "https://www.centraltexasfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Heart of Texas Emergency Care (Thrive)",
+     "https://www.thrivepetcare.com/locations/texas/round-rock/heart-of-texas-veterinary-specialty-center/hot-emergency-care",
+     "page would not load"
+    ],
+    [
+     "Williamson County Regional Animal Shelter",
+     "https://pets.wilco.org/",
+     "page would not load"
+    ],
+    [
+     "Fans of WCRAS",
+     "https://fansofwcras.org/",
+     "page would not load"
+    ],
+    [
+     "Thrive Affordable Vet Care",
+     "https://www.thriveaffordablevet.com/",
+     "page would not load"
     ]
    ]
   }
