@@ -415,6 +415,70 @@
     "https://sslc.gov/405/Adopt-a-Pet"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Humane Society of Utah Pet Retention Program",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Murray",
+   "street": "4242 South 300 West",
+   "zip": "84107",
+   "phone": "(801) 261-2919",
+   "website": "https://www.utahhumane.org/programs-services/pet-retention",
+   "service_area": "Utah; help is given through the society's own facilities",
+   "run_by": "nonprofit humane society",
+   "about": "A Humane Society of Utah program meant to keep pets in their homes when a family hits a crisis. Owners fill in an online request form asking for temporary help with pet food and supplies, medical needs or behavior support. Help is delivered only through the society's own facility; it does not pay for care at outside veterinarians. Pets that get help must be spayed or neutered unless already altered. The society says it is not a 24-hour helpline.",
+   "services": [
+    "temporary pet food and supplies",
+    "medical help through the society's own clinic",
+    "behavior support"
+   ],
+   "eligibility": "Owners in crisis who complete the pet assistance request application. Pets receiving help must be spayed or neutered unless previously altered.",
+   "prices": [],
+   "booking": "Complete the Pet Assistance Request Application on the program page.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.utahhumane.org/programs-services/pet-retention",
+    "https://www.utahhumane.org/programs"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "St. George Animal Shelter Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "St. George",
+   "street": "605 E Waterworks Rd",
+   "zip": "84770",
+   "phone": "435-627-4350",
+   "website": "https://sgcityutah.gov/departments/police_department/trap___neuter___return_program.php",
+   "service_area": "St. George",
+   "run_by": "city animal shelter (St. George Police Department)",
+   "about": "The city-run St. George Animal Shelter takes part in trap-neuter-return for community cats. Cats are humanely trapped, checked, sterilized by a licensed veterinarian, ear-tipped, vaccinated against rabies and distemper, then returned to where they were found. The shelter page does not publish prices or an application process; call the shelter for details. The shelter itself is open by appointment only.",
+   "services": [
+    "trap-neuter-return for community cats",
+    "ear tipping",
+    "rabies and distemper vaccination of returned cats"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the shelter at 435-627-4350; the shelter is open by appointment only.",
+   "hours": "Mon 10 a.m.-5 p.m.; Tue-Fri 10 a.m.-6 p.m.; Sat 9 a.m.-4 p.m.; Sun closed (by appointment only)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://sgcityutah.gov/departments/police_department/trap___neuter___return_program.php",
+    "https://sgcity.org/departments/police_department/animal_services___shelter.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -463,6 +527,54 @@
      "Salt Lake County Pet Crew Pantry",
      "https://saltlakecounty.gov/animal-services/get-owner-resources/pet-crew-pantry",
      "page would not load"
+    ]
+   ]
+  },
+  "Taylorsville": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Salt Lake County Animal Services",
+     "https://www.saltlakecounty.gov/animal-services/clinic-services/",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/clinic-locations",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah Pet Retention Program",
+     "https://www.utahhumane.org/programs-services/pet-retention",
+     "recorded"
+    ],
+    [
+     "UrgentVet Taylorsville",
+     "https://urgentvet.com/location/taylorsville-ut/",
+     "not low-cost"
+    ],
+    [
+     "VCA All Pet Animal Hospital Taylorsville",
+     "https://vcahospitals.com/all-pet-taylorsville/hospital",
+     "not low-cost"
+    ],
+    [
+     "Salt Lake County Pet Crew Pantry",
+     "https://www.saltlakecounty.gov/animal-services/get-owner-resources/pet-crew-pantry",
+     "page would not load"
+    ],
+    [
+     "Salt Lake County Pet Crew Pet Retention Program",
+     "https://www.saltlakecounty.gov/animal-services/programs/pet-crew-pet-retention-program/",
+     "no prices or services published"
+    ],
+    [
+     "Salt Lake County Community Cat Program",
+     "https://www.saltlakecounty.gov/animal-services/programs/community-cat-program--tnr/",
+     "no prices or services published"
     ]
    ]
   }
