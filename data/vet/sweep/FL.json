@@ -396,8 +396,8 @@
    "state": "FL",
    "name": "SPCA Tampa Bay Vaccine Clinics",
    "kinds": [
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "Largo",
    "street": "9099 130th Ave N",
@@ -408,9 +408,9 @@
    "run_by": "nonprofit SPCA",
    "about": "SPCA Tampa Bay holds regular community vaccine clinics on its Largo shelter campus, offering low fixed-price vaccines and microchips for dogs and cats. Fees are waived with proof of government assistance. Pet owners register online for each clinic, and a text-alert signup tells people when the next clinic opens for registration. At the time of the page, registration was open for a Saturday, December 12 clinic. The SPCA also publishes a 2026 list of affordable veterinary services in the Tampa Bay area.",
    "services": [
-    "dog rabies and DAPPL vaccines",
-    "cat rabies and FVRCP vaccines",
-    "microchips for dogs and cats"
+    "dog rabies, DAPPL vaccines",
+    "cat rabies, FVRCP vaccines",
+    "microchips"
    ],
    "eligibility": "Fees waived with proof of government assistance.",
    "prices": [
@@ -445,13 +445,14 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Register online for each clinic; sign up for text alerts for when registration opens.",
+   "booking": "Online registration for each clinic; registration was closed when read, with a text-alert sign-up for the next one.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://spcatampabay.org/pet-vaccine-clinics/"
+    "https://spcatampabay.org/pet-vaccine-clinics/",
+    "https://spcatampabay.org/client-update/"
    ],
    "checked": "December 2026"
   },
@@ -1918,8 +1919,9 @@
    "name": "Pet Pal Animal Clinic",
    "kinds": [
     "low_cost_vet",
-    "vaccines",
-    "spay_neuter"
+    "microchip",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Saint Petersburg",
    "street": "1900 34th Street South",
@@ -1930,17 +1932,23 @@
    "run_by": "clinic that supports the Pet Pal animal shelter",
    "about": "Pet Pal Animal Clinic has operated in St. Petersburg since 2008 and calls itself an affordable vet clinic. It runs a walk-in vaccine clinic for healthy pets, doctor exams by appointment, prevention products and surgeries, and says it specializes in affordable spay and neuter. The clinic does not handle emergencies and lists nearby emergency hospitals. Its pharmacy sales help fund the shelter. A separate Susie's Fund takes donations to help clinic clients pay for treatment.",
    "services": [
-    "walk-in vaccine clinic",
+    "walk-in vaccine clinic for healthy pets",
     "doctor exams by appointment",
-    "spay and neuter surgery",
-    "flea, tick and heartworm prevention",
-    "pharmacy",
-    "Pinellas County license tags"
+    "dog, puppy, cat and kitten vaccine packages",
+    "microchips",
+    "heartworm and FeLV/FIV tests",
+    "nail trims",
+    "Pinellas County pet license sales"
    ],
-   "eligibility": "Walk-in vaccine clinic is for healthy pets that do not need a veterinarian exam. Cats must arrive in individual carriers.",
+   "eligibility": "",
    "prices": [
     {
-     "item": "dog vaccine package (basic exam, 1-year rabies, distemper/parvo, heartworm test)",
+     "item": "doctor exam",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog package (exam, 1-year rabies, distemper/parvo, heartworm test)",
      "price": "$90",
      "as_shown": "December 2026"
     },
@@ -1950,7 +1958,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "cat vaccine package (basic exam, 1-year rabies, FVRCP)",
+     "item": "cat package (exam, 1-year rabies, FVRCP)",
      "price": "$55",
      "as_shown": "December 2026"
     },
@@ -1960,12 +1968,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 1 year",
+     "item": "technician exam",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
      "price": "$23",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine, 3 year",
+     "item": "rabies vaccine 3 year",
      "price": "$46",
      "as_shown": "December 2026"
     },
@@ -1980,8 +1993,13 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "bordetella vaccine",
+     "item": "Bordetella vaccine",
      "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis vaccine",
+     "price": "$30",
      "as_shown": "December 2026"
     },
     {
@@ -1990,25 +2008,35 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "doctor exam",
-     "price": "$45",
+     "item": "feline leukemia/FIV test",
+     "price": "$44",
      "as_shown": "December 2026"
     },
     {
-     "item": "technician exam",
+     "item": "feline leukemia vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, cat",
      "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "Pinellas County license tag (optional)",
-     "price": "$24.00",
+     "item": "nail trim, dog",
+     "price": "$25",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Vaccine clinic is walk-in only. Doctor exams are by appointment with a $45 deposit; call (727) 328-7729.",
-   "hours": "Monday-Friday 8am-5pm (closed 12pm-1pm); Saturday 8am-12pm. Walk-in vaccine hours: Monday-Friday 8am-4:30pm (closed 12pm-1pm), Saturday 8am-11:30am (the vaccinations page says Saturday until 11am)",
+   "booking": "Walk-in vaccine clinic for healthy pets; cats must be in their own carrier. Doctor exams are by appointment only with a $45 deposit, which is lost for no-shows, late arrivals or cancellations under 24 hours.",
+   "hours": "Mon-Fri 8am-5pm (closed 12pm-1pm); Sat 8am-12pm. Walk-in vaccines Mon-Fri 8am-11:30am and 1pm-4:30pm, Sat 8am-11am",
    "open_24h_confirmed": false,
-   "payment": "Cherry payment plans and a credit application are listed on the site.",
+   "payment": "Site links to an apply-for-credit page and Cherry payment solutions.",
    "species": "dogs and cats",
    "src": [
     "https://petpalanimalclinic.com/",
@@ -9386,6 +9414,36 @@
     "https://nateshonoranimalrescue.org/services/low-cost-spay-and-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "BluePearl Pet Hospital Jacksonville 24/7 Emergency and Specialty",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Jacksonville",
+   "street": "3444 Southside Blvd. Ste. 103",
+   "zip": "32216",
+   "phone": "904.646.1287",
+   "website": "https://bluepearlvet.com/hospital/jacksonville-fl/",
+   "service_area": "Jacksonville, Clay County and Northeast Florida",
+   "run_by": "BluePearl Pet Hospital",
+   "about": "BluePearl Jacksonville is an emergency and specialty animal hospital that says it is open 24 hours a day, 7 days a week, 365 days a year, including holidays. Emergency patients are seen without an appointment, and the site asks owners to call ahead. Specialty visits are usually by referral and appointment on weekdays. The site lists CareCredit as a payment option. The Gainesville hospital has merged into this location.",
+   "services": [
+    "24-hour emergency care",
+    "specialty care by referral"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call ahead for emergencies; no appointment needed. Specialty by referral and appointment.",
+   "hours": "Emergency 24/7; specialty Mon-Fri 8am-5pm",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/hospital/jacksonville-fl/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12218,6 +12276,107 @@
      "City of New Port Richey Animal Control",
      "https://www.cityofnewportrichey.org/Residents/Services/FAQs/Animal-Control",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Orange Park": {
+   "date": "2026-12-23",
+   "examined": 7,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Clay Humane (Clay County Humane Society) Veterinary Clinic",
+     "https://clayhumane.org/",
+     "already have"
+    ],
+    [
+     "Clay County Animal Services",
+     "https://www.claycountygov.com/community/animal-services",
+     "page would not load"
+    ],
+    [
+     "BluePearl Pet Hospital Jacksonville",
+     "https://bluepearlvet.com/hospital/jacksonville-fl/",
+     "recorded"
+    ],
+    [
+     "Clay Duval Pet Emergency Clinic",
+     "https://www.petsbest.com/veterinarians/FL/Orange%20Park/clay-duval-pet-emergency-clinic-7749",
+     "not low-cost"
+    ],
+    [
+     "VEG Jacksonville",
+     "https://veg.com/locations/florida/jacksonville",
+     "no prices or services published"
+    ],
+    [
+     "Capital Veterinary Specialists Jax Emergency Care",
+     "https://www.thrivepetcare.com/locations/florida/jacksonville/capital-veterinary-specialists-jax/cvs-jax-emergency-care",
+     "page would not load"
+    ],
+    [
+     "Jacksonville Humane Society clinic list",
+     "https://jaxhumane.org/wp-content/uploads/2026/06/2026-Veterinary-Clinics-in-Jacksonville.pdf",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Pinellas Park": {
+   "date": "2026-12-23",
+   "examined": 10,
+   "searches": 6,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Pinellas County Animal Services",
+     "https://pinellas.gov/pinellas-county-community-resources/",
+     "already have"
+    ],
+    [
+     "SPOT Low Cost Spay & Neuter Clinic",
+     "https://www.spotusa.org/",
+     "already have"
+    ],
+    [
+     "Pet Pal Animal Clinic",
+     "https://petpalanimalclinic.com/",
+     "updated"
+    ],
+    [
+     "SPCA Tampa Bay",
+     "https://spcatampabay.org/pet-vaccine-clinics/",
+     "updated"
+    ],
+    [
+     "Humane Society of Tampa Bay Pinellas",
+     "https://hstb.org/pet-assistance/",
+     "already have"
+    ],
+    [
+     "Operation SNIP",
+     "https://operationsnipfl.org/",
+     "page would not load"
+    ],
+    [
+     "CentralPet Express Care",
+     "https://centralpetec.com/services/",
+     "not low-cost"
+    ],
+    [
+     "Livwell Pet Care",
+     "https://livwellpetcare.vet/",
+     "page would not load"
+    ],
+    [
+     "Vetco Vaccination Clinic at Petco Pinellas Park",
+     "https://stores.petco.com/fl/pinellaspark/vaccinations-pinellaspark-fl-2788.html",
+     "no prices or services published"
+    ],
+    [
+     "East Bay Animal Hospital Veterans Pet Assistance Program",
+     "https://www.eastbayanimalhospital.com/PCAS-Veterans-Assistance-Program.html",
+     "already have"
     ]
    ]
   }
