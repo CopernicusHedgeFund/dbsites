@@ -1977,12 +1977,12 @@
    "state": "TX",
    "name": "PETS Clinic Wichita Falls",
    "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip",
     "dental",
-    "pet_food"
+    "low_cost_vet",
+    "microchip",
+    "pet_food",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Wichita Falls",
    "street": "3001 Central Fwy.",
@@ -1991,7 +1991,7 @@
    "website": "https://www.petsclinic.org/",
    "service_area": "Wichita Falls and surrounding communities; no residency requirement",
    "run_by": "501(c)(3) nonprofit",
-   "about": "PETS Clinic is a Texas nonprofit that offers affordable spay and neuter surgery, vaccines and other preventive care at its Central Freeway clinic in Wichita Falls. The site states there is no income limit, no income verification and no residency requirement. At this location it currently offers wellness visits, spay/neuter surgery and dental consults, but no longer offers full exams for sick or injured pets, hospitalization or emergency care. It also runs a pet food pantry for local families and a free spay/neuter program for feral cats.",
+   "about": "PETS Clinic's Central Freeway location in Wichita Falls is a nonprofit offering low-cost spay and neuter, vaccines, microchips, heartworm and flea/tick prevention, dental consults and free nail trims, plus free spay/neuter for feral and free-roaming cats and a pet food pantry. A November 25, 2026 clinic notice says it no longer offers full exams for sick or injured pets, hospitalization or emergency care; it refers those to full-service clinics and emergency hospitals. Wellness visits take walk-ins on weekdays and surgery is by appointment.",
    "services": [
     "spay and neuter for dogs and cats",
     "core vaccines",
@@ -2055,6 +2055,51 @@
      "item": "feral cat rabies shot (required with free feral spay/neuter)",
      "price": "$12",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies + DAV2PPv + L4 package, dogs (altered / unaltered)",
+     "price": "$35 / $40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella, dogs",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza vaccine",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine, cats",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test, dogs",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4dx heartworm test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworming (by weight)",
+     "price": "$7.30 - $55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "in heat / pregnant surgical fee",
+     "price": "+$20 / +$30",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Wellness appointments or walk-ins Monday through Friday, 8:45 a.m. to 3 p.m.; spay/neuter and dental consults by appointment through the online scheduler or by phone. Feral cats can come Mon-Thu 7:30am-8:30am without an appointment. PETS Pantry: Monday-Thursday 8:30am-4:30pm, no appointment needed.",
@@ -2089,19 +2134,107 @@
    "website": "https://fixwesttexas.org/",
    "service_area": "Midland and West Texas",
    "run_by": "501(c)(3) nonprofit",
+   "about": "Fix West Texas is a nonprofit clinic in Midland that publishes a full price list for spay and neuter, vaccine packages, preventatives, exams and end-of-life care. The spay/neuter fee includes an annual vaccine package, microchip, flea and tick treatment and pain medicine, with no extra charge for pets in heat, pregnant or cryptorchid. Vaccine packages include a free microchip when the pet has none. It runs a no-interest, no-credit-check payment plan, a Pets in Need fund, and a pet pantry used by appointment. Midland city and county residents must use the available voucher programs first.",
+   "services": [
+    "spay and neuter for dogs and cats under 100 lbs",
+    "vaccine packages and a la carte vaccines",
+    "microchips",
+    "wellness exams",
+    "flea, tick and heartworm preventatives",
+    "community cat TNR surgery by appointment",
+    "pet pantry co-op by appointment",
+    "end-of-life euthanasia and cremation",
+    "Lifetime Care for owners without access to a full-service vet"
+   ],
+   "eligibility": "Midland city and county residents must use the available voucher programs before Fix West Texas covers any further spay/neuter cost. Owners who cannot pay anything for spay/neuter are asked to volunteer at the clinic while the pet is fixed.",
    "prices": [
+    {
+     "item": "spay or neuter, dog or cat under 100 lbs (includes annual vaccine package, microchip, flea and tick treatment, pain medicine)",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult annual vaccine package",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "adult annual vaccine package with 4DX or FELV/FIV test",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten vaccine package, 4-7 weeks",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten vaccine package, 8-11 weeks",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten vaccine package, 12-15 weeks",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten vaccine package, 16-19 weeks",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy/kitten final package, 20 weeks",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DAPPV/FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "examination",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "4DX test",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "parvo treatment (includes $30 test)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
     {
      "item": "end-of-life euthanasia",
      "price": "$125",
      "as_shown": "December 2026"
     },
     {
-     "item": "communal cremation, no ashes returned",
+     "item": "cremation, no ashes returned",
      "price": "$50",
      "as_shown": "December 2026"
     },
     {
-     "item": "individual cremation with ashes returned in an urn",
+     "item": "cremation, ashes returned in urn",
      "price": "$200",
      "as_shown": "December 2026"
     },
@@ -2111,27 +2244,20 @@
      "as_shown": "December 2026"
     }
    ],
-   "hours": "Wed-Sat 8am-2pm",
-   "payment": "Payment plan; Pets in Need fund and Petco Love Vaccination Program help reduce costs",
+   "booking": "Book online through the Book Now button on the site; for financial assistance email info@fixwesttexas.org and request a Pets in Need appointment. Text-only line (432) 201-1124.",
+   "hours": "Clinic Wed-Sat 8am-2pm",
+   "open_24h_confirmed": false,
+   "payment": "No credit check, no interest payment plan; Pets in Need fund; Petco Love Vaccination Program; ask for financial assistance by email",
+   "species": "dogs and cats",
    "src": [
     "https://fixwesttexas.org/",
     "https://fixwesttexas.org/financial-assistance/",
     "https://fixwesttexas.org/contact/",
     "https://fixwesttexas.org/end-of-life-euthanasia-program/",
-    "https://fixwesttexas.org/community-cats/"
+    "https://fixwesttexas.org/community-cats/",
+    "https://fixwesttexas.org/pricing/"
    ],
-   "checked": "December 2026",
-   "about": "Fix West Texas is a nonprofit in Midland offering low-cost spay, neuter, vaccines and microchips, plus adoptions and a pet pantry used by appointment. Its end-of-life program charges $125 for euthanasia and lets owners choose burial, communal cremation for $50, or individual cremation with an urn for $200. A Lifetime Care service covers basic care for owners who cannot reach a full-service vet, with fees from $50 to $500. Payment plans and its Pets in Need fund reduce what owners pay; owners who cannot pay for spay or neuter are asked to volunteer at the clinic.",
-   "services": [
-    "low-cost spay and neuter",
-    "vaccines, microchips and preventatives",
-    "community cat TNR surgery by appointment",
-    "pet pantry co-op by appointment",
-    "end-of-life euthanasia",
-    "Lifetime Care for owners without access to a full-service vet"
-   ],
-   "eligibility": "Midland city and county residents must use the available voucher programs before Fix West Texas covers any further spay/neuter cost. Owners who cannot pay anything for spay/neuter are asked to volunteer at the clinic while the pet is fixed.",
-   "booking": "Book online through the Book Now button; email info@fixwesttexas.org to request a Pets in Need appointment or a euthanasia appointment."
+   "checked": "December 2026"
   },
   {
    "state": "TX",
@@ -9871,6 +9997,44 @@
     "https://www.cvpaws.org/spay-it-forward"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "TX",
+   "name": "City of Midland Animal Services Microchipping",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Midland",
+   "street": "1200 N Fairgrounds Rd",
+   "zip": "79706",
+   "phone": "432-685-7420",
+   "website": "https://www.midlandtexas.gov/1205/Microchipping",
+   "service_area": "City of Midland residents",
+   "run_by": "city animal services department",
+   "about": "Midland Animal Services microchips owned dogs and cats at its shelter and registers chips placed there within 24 hours. The city's microchipping page says chips are free for current City of Midland residents for a limited time, without giving an end date. The city's fee schedule, last updated April 8, 2024, lists an $8 charge for microchipping owned animals. Pets are microchipped once weaned. Hours are Monday, Tuesday, Thursday and Friday 11am to 6pm and Saturday 10am to 2pm; closed Sunday and Wednesday.",
+   "services": [
+    "microchipping of owned dogs and cats",
+    "microchip registration within 24 hours"
+   ],
+   "eligibility": "Free microchips are offered to current City of Midland residents for a limited time; the page gives no end date.",
+   "prices": [
+    {
+     "item": "microchip for owned animals (fee schedule last updated 04/08/2024)",
+     "price": "$8",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Visit Midland Animal Services during open hours or call 432-685-7420.",
+   "hours": "Mon, Tue, Thu, Fri 11am-6pm; Sat 10am-2pm; closed Sun and Wed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.midlandtexas.gov/1205/Microchipping",
+    "https://midlandtexas.gov/146/Fees",
+    "https://www.midlandtexas.gov/404/Animal-Services"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -13457,6 +13621,72 @@
      "Texas Spay and Neuter Program (TXSNP)",
      "https://www.dshs.texas.gov/news-alerts/dshs-launches-low-cost-spay-and-neuter-program-dogs-and-cats",
      "already have"
+    ]
+   ]
+  },
+  "Midland": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Fix West Texas",
+     "https://fixwesttexas.org/",
+     "updated"
+    ],
+    [
+     "City of Midland Animal Services Spay and Neuter Voucher Program",
+     "https://midlandtexas.gov/258/Spay-and-Neuter-Voucher",
+     "already have"
+    ],
+    [
+     "City of Midland Animal Services Microchipping",
+     "https://www.midlandtexas.gov/1205/Microchipping",
+     "recorded"
+    ],
+    [
+     "Midland Humane Coalition",
+     "https://midlandhumane.org/",
+     "no prices or services published"
+    ],
+    [
+     "VCA Greenbelt Animal Hospital",
+     "https://vcahospitals.com/greenbelt",
+     "not low-cost"
+    ],
+    [
+     "Midland Area Community Foundation SOS Animal Rescue Personal Pet Assistance Fund",
+     "https://www.midlandfoundation.org/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Wichita Falls": {
+   "date": "2026-12-23",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "PETS Clinic Wichita Falls",
+     "https://www.petsclinic.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of Wichita County Low Cost Medical Services",
+     "https://www.humanesocietyofwichitacounty.org/",
+     "already have"
+    ],
+    [
+     "VCA Callfield Animal Hospital",
+     "https://vcahospitals.com/callfield",
+     "not low-cost"
+    ],
+    [
+     "City of Wichita Falls Animal Services",
+     "https://www.wichitafallstx.gov/",
+     "page would not load"
     ]
    ]
   }
