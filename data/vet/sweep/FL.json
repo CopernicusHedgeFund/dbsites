@@ -1695,23 +1695,26 @@
    "phone": "(863) 655-1522",
    "website": "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic",
    "service_area": "Highlands County",
-   "run_by": "nonprofit humane society",
-   "about": "The Humane Society of Highlands County, a no-kill-for-space nonprofit in Sebring, runs a low-cost spay and neuter clinic. Spay and neuter appointments are booked by phone, with separate dog and cat application forms on the site. Every Monday it offers low-cost vaccinations, heartworm and feline leukemia testing and deworming with no appointment needed. The society says it is funded only by donations.",
+   "run_by": "nonprofit humane society (no-kill for space, donation funded)",
+   "about": "The Humane Society of Highlands County in Sebring is a no-kill-for-space nonprofit that runs on donations. On its grounds it offers a low-cost spay and neuter clinic booked by phone, a Monday walk-in clinic for low-cost vaccinations, heartworm and feline leukemia testing and deworming, and a separate full-service veterinary clinic that it describes as offering affordable prices. Dog and cat spay/neuter application forms are on the website.",
    "services": [
     "low-cost spay and neuter for dogs and cats",
     "low-cost vaccinations on Mondays, no appointment",
     "heartworm and feline leukemia testing",
-    "deworming"
+    "deworming",
+    "full-service veterinary clinic at affordable prices, by appointment"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call (863) 655-1522 for spay/neuter appointments; complete the dog or cat application on the site. Monday vaccine clinic is walk-in.",
-   "hours": "Tue 10am-5:30pm; Wed-Sun 10am-4pm; low-cost vaccinations Mon 10am-3pm",
+   "booking": "Call (863) 655-1522 for spay/neuter and veterinary clinic appointments; complete the dog or cat spay/neuter application on the site. Monday vaccine clinic is walk-in, no appointment needed.",
+   "hours": "Shelter Tue 10am-5:30pm; Wed-Sun 10am-4pm; low-cost vaccinations Mon 10am-3pm; veterinary clinic Tue-Sat 8:30am-4:30pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
-    "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic"
+    "https://www.humanesocietyofhighlandscounty.org/low-cost-clinic",
+    "https://www.humanesocietyofhighlandscounty.org/veterinary-clinic",
+    "https://www.humanesocietyofhighlandscounty.org/contact-us"
    ],
    "checked": "December 2026"
   },
@@ -12497,6 +12500,82 @@
     [
      "ACCESS Specialty Animal Hospital",
      "https://accessvet.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Saint Cloud": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Osceola County Animal Services",
+     "https://osceolacountypets.com/",
+     "already have"
+    ],
+    [
+     "Osceola County Animal Services Veterinary Assistance Program",
+     "https://www.osceolacountypets.com/vet-assistance-request/",
+     "closed"
+    ],
+    [
+     "SNiP-it of Central Florida",
+     "https://letssnipit.org/",
+     "already have"
+    ],
+    [
+     "Harmony High School low-cost clinic (Osceola County, 2021 announcement)",
+     "https://www.osceola.org/news/new-low-cost-veterinary-clinic-to-open-in-osceola-county-thanks-to-unique-partnership.stml",
+     "no prices or services published"
+    ],
+    [
+     "Pet Alliance of Greater Orlando Pet Food Pantry",
+     "https://petallianceorlando.org/pet-food-pantry/",
+     "page would not load"
+    ],
+    [
+     "Spay N Save",
+     "https://www.spaynsave.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Sebring": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Humane Society of Highlands County",
+     "https://www.humanesocietyofhighlandscounty.org/",
+     "updated"
+    ],
+    [
+     "Highlands County Sheriff's Office Animal Services",
+     "https://highlandsfl.animalservices.website/shelterpronet/home.spn",
+     "no prices or services published"
+    ],
+    [
+     "Sebring Angels",
+     "https://sebringangels.com/",
+     "no prices or services published"
+    ],
+    [
+     "Heartland Cat Rescue",
+     "https://heartlandcatrescue.org/adoption-fees/",
+     "not low-cost"
+    ],
+    [
+     "Pawprints on the Heartland",
+     "https://www.pawprintsontheheartland.org/",
+     "page would not load"
+    ],
+    [
+     "Florida Department of Health in Highlands County rabies page",
+     "https://highlands.floridahealth.gov/programs-and-services/environmental-health/rabies-surveillance/rabies.html",
      "page would not load"
     ]
    ]
