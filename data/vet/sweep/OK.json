@@ -1214,6 +1214,43 @@
     "https://stores.petco.com/ok/muskogee/vaccinations-muskogee-ok-1473.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "OK",
+   "name": "Midwest City Animal Welfare Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Midwest City",
+   "street": "8485 E Reno Ave",
+   "zip": "73110",
+   "phone": "405-739-1400",
+   "website": "https://www.midwestcityok.org/183/Animal-Welfare",
+   "service_area": "Midwest City; the online application asks for proof of residency",
+   "run_by": "City of Midwest City Animal Welfare",
+   "about": "Midwest City's municipal animal welfare department takes applications online for a reduced-cost spay and neuter program aimed at income-qualified residents. Applicants fill in a form for one dog or cat, say whether rabies vaccination is current, agree to a $25 non-refundable fee and upload residency, income and photo ID documents. The department's animal services center sits just north of Happy Tails Dog Park on E Reno Ave.",
+   "services": [
+    "spay and neuter for dogs",
+    "spay and neuter for cats"
+   ],
+   "eligibility": "The application requires: a recent utility bill whose name and address match the applicant as proof of residency; a copy of the 2025 tax return or proof of enrollment in the approved programs listed on the form as proof of income; a driver's license or ID card whose name and address match the applicant; and a pet whose rabies vaccination is current (the form asks yes or no).",
+   "prices": [
+    {
+     "item": "spay/neuter program fee (non-refundable)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit the Spay & Neuter Program Form on the city website with the uploaded documents; questions to the animal services center by phone.",
+   "hours": "Mon, Tue, Thu, Fri 10 am-4 pm; Wed 10 am-1 pm; Sat noon-4 pm; Sun closed (animal services center)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.midwestcityok.org/FormCenter/Animal-Welfare-5/Spay-Neuter-Program-Form-83",
+    "https://www.midwestcityok.org/183/Animal-Welfare"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
