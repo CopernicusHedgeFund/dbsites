@@ -792,9 +792,9 @@
    "name": "SnipWell Spay Neuter and Wellness Clinic",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Fort Mill",
    "street": "3463 Hwy 21, Suite 110",
@@ -805,15 +805,15 @@
    "run_by": "nonprofit (501(c)(3)) clinic",
    "about": "Nonprofit clinic in Fort Mill founded to bring reduced-cost spay, neuter and routine veterinary care to York County residents and nearby communities. It also offers wellness and minor medical-concern visits, microchipping, a pharmacy and a trap-neuter-return program for community cats. It does not handle emergencies or hospitalize sick pets and has no X-ray or ultrasound equipment. Surgery bookings were running about 8 weeks out and wellness visits 4 to 6 weeks out.",
    "services": [
-    "spay and neuter for dogs, cats and rabbits",
-    "wellness appointments",
-    "medical concern visits for minor illness",
-    "vaccines on the day of surgery or by appointment",
+    "low-cost spay and neuter for dogs, cats and rabbits",
+    "trap-neuter-return for stray and feral cats",
+    "low-cost vaccines including rabies",
+    "annual wellness exams and medical concern visits for minor issues",
     "microchips",
-    "pharmacy",
-    "trap-neuter-return for stray and feral cats"
+    "heartworm and FeLV/FIV testing",
+    "pharmacy"
    ],
-   "eligibility": "",
+   "eligibility": "Puppies and kittens must be at least 2 months old and 2 pounds; rabbits at least 3 months and 3 pounds. Stray or feral cats need an ear tip and must arrive in a humane trap. Proof of rabies vaccination by certificate is required (tags are not accepted); without it a rabies vaccine is given at the visit. An annual office visit is required before wellness services or prescriptions (except nail trims and anal gland expressions). No emergency care, hospitalization, X-ray or ultrasound.",
    "prices": [
     {
      "item": "spay or neuter for stray or feral cats (ear tip required)",
@@ -821,7 +821,232 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "surgery deposit per pet (nonrefundable)",
+     "item": "female dog spay 2-30 lbs",
+     "price": "$155",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 30.1-60 lbs",
+     "price": "$195",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 60.1-90 lbs",
+     "price": "$240",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 90.1+ lbs",
+     "price": "$285",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 2-30 lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 30.1-60 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 60.1-90 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter 90.1+ lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay or neuter",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female rabbit spay",
+     "price": "$325",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male rabbit neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid cat or rabbit (inguinal)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid cat or rabbit (abdominal)",
+     "price": "$65",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid dog (inguinal)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cryptorchid dog (abdominal)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "umbilical hernia repair",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "unattached dewclaw removal (each)",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-op bloodwork",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual exam dog or cat",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "annual exam exotic or other",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical concern visit dog or cat",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "medical concern visit exotic or other",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "technician visit",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test (cat)",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm test (dog)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "fecal exam",
+     "price": "$45+",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "anal gland expression",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1 year",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3 year",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP 1 year (dog)",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP 3 year (dog)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPL (dog)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "leptospirosis only 1 year (dog)",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "bordetella (dog)",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine influenza",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP 1 year (cat)",
+     "price": "$22",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP 3 year (cat)",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV vaccine (cat)",
+     "price": "$37",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "PureVax feline rabies 1 year",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "PureVax feline rabies 3 year",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit RHDV2 vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nonrefundable surgery deposit per pet",
      "price": "$50",
      "as_shown": "December 2026"
     },
@@ -831,7 +1056,7 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Book spay/neuter and wellness appointments through the clinic site or by phone; a $50 nonrefundable deposit per pet is required for surgery. Feral cats must come in a humane trap.",
+   "booking": "Book spay/neuter and wellness appointments through the clinic site or by phone at 803.228.4208; a $50 nonrefundable deposit per pet is required for surgery. The site says surgery is booking about 8 weeks out and wellness visits 4-6 weeks out. Owned pets go home the same afternoon.",
    "hours": "Mon-Thu 8:00 am-4:00 pm; closed Fri-Sun",
    "open_24h_confirmed": false,
    "payment": "Cash, CareCredit, Visa, Mastercard, Discover and American Express; a 2.57% surcharge applies to credit cards but not to debit, cash or CareCredit.",
@@ -839,7 +1064,11 @@
    "src": [
     "https://snipwell.squarespace.com",
     "https://snipwell.squarespace.com/faqs",
-    "https://snipwell.squarespace.com/about-1"
+    "https://snipwell.squarespace.com/about-1",
+    "https://www.snipwell.org/",
+    "https://www.snipwell.org/new-page",
+    "https://www.snipwell.org/wellness-clinic-services",
+    "https://www.snipwell.org/faqs"
    ],
    "checked": "December 2026"
   },
@@ -4155,6 +4384,97 @@
      "Pawmetto Lifeline Care-A-Van",
      "https://pawmettolifeline.org/medical-services/care-a-van-mobile-vaccine-clinic/",
      "already have"
+    ]
+   ]
+  },
+  "Anderson": {
+   "date": "2026-12-23",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Anderson County Humane Society Low-Cost Spay Neuter Clinic",
+     "https://www.achsonline.com/",
+     "already have"
+    ],
+    [
+     "Anderson County PAWS Animal Shelter",
+     "https://www.andersoncountysc.org/work-live/for-residents/adopt-a-pet/",
+     "already have"
+    ],
+    [
+     "Electric City Animal Clinic",
+     "https://www.electriccityanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Anderson Northlake",
+     "https://www.banfield.com/locations/veterinarians/sc/anderson/asn",
+     "not low-cost"
+    ],
+    [
+     "Clemson University Veterinary Services",
+     "https://www.clemson.edu/veterinary-medicine/about/veterinary-services.html",
+     "no prices or services published"
+    ],
+    [
+     "PetVet Community Clinic",
+     "https://www.petvetcommunityclinic.com/",
+     "page would not load"
+    ],
+    [
+     "Southeastern Pet Vacc",
+     "https://www.southeasternpetvacc.com/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Fort Mill": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 10,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "SnipWell Spay Neuter and Wellness Clinic",
+     "https://www.snipwell.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of York County",
+     "https://www.humanesocietyofyorkcounty.org/",
+     "already have"
+    ],
+    [
+     "Carolina Veterinary Specialists Rock Hill",
+     "https://www.rock-hill.carolinavet.com/",
+     "already have"
+    ],
+    [
+     "UrgentVet Fort Mill",
+     "https://urgentvet.com/after-hours-fort-mill-veterinarian",
+     "not low-cost"
+    ],
+    [
+     "Petfolk Fort Mill",
+     "https://petfolk.com/fort-mill-vet-clinic",
+     "not low-cost"
+    ],
+    [
+     "VCA Indian Land Animal Hospital",
+     "https://vcahospitals.com/indian-land/hospital",
+     "not low-cost"
+    ],
+    [
+     "Palmetto Pet Hospital",
+     "https://www.palmettopethospital.com/",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital Rock Hill",
+     "https://www.banfield.com/veterinarians/sc/rock-hill/roc",
+     "not low-cost"
     ]
    ]
   }
