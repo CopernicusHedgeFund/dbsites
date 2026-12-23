@@ -5484,10 +5484,10 @@
    "state": "TX",
    "name": "Concho Valley PAWS SNIP Spay/Neuter Voucher Program",
    "kinds": [
-    "spay_neuter",
-    "vaccines",
+    "low_cost_vet",
     "microchip",
-    "low_cost_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "San Angelo",
    "street": "3134 N US Hwy 67",
@@ -5504,7 +5504,7 @@
     "microchip with registration",
     "24-hour pain injection at surgery"
    ],
-   "eligibility": "Intended for low-income or fixed-income households. Limited vouchers per month by gender and weight, as set by the clinics.",
+   "eligibility": "Intended for low-income or fixed-income households. Limited vouchers per month by gender and weight, as set by the clinics. The Spay It Forward fund page says families with a household income of less than $24,000 qualify for help from donated spay and neuter funds.",
    "prices": [
     {
      "item": "cat neuter voucher",
@@ -5570,16 +5570,28 @@
      "item": "extra pain medication after surgery",
      "price": "$10",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination (add-on)",
+     "price": "$35.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "HomeAgain microchip with registration (add-on)",
+     "price": "$55.00",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Buy a voucher in person at the PAWS adoption center (cash or card), or email to check availability. Seniors or people with limited mobility can email to arrange a voucher by mail. Then book surgery at the chosen clinic.",
-   "hours": "Voucher sales Tue-Fri 12pm-6pm and Sat 11am-3pm",
+   "hours": "Voucher sales Tue-Fri 12pm-6pm and Sat 11am-3pm (other PAWS pages list Sat 11am-4pm)",
    "open_24h_confirmed": false,
    "payment": "Cash or cards accepted for vouchers.",
    "species": "dogs and cats",
    "src": [
     "https://www.cvpaws.org/spay-neuter-vouchers",
-    "https://www.cvpaws.org/snip"
+    "https://www.cvpaws.org/snip",
+    "https://www.cvpaws.org/spay-it-forward",
+    "https://conchovalleypaws.org/"
    ],
    "checked": "December 2026"
   },
