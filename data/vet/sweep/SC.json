@@ -3515,6 +3515,125 @@
     "https://www.cityofspartanburg.org/171/Animal-Services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "SC",
+   "name": "Lowcountry Pet Wellness Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "spay_neuter",
+    "dental",
+    "microchip"
+   ],
+   "city": "North Charleston",
+   "street": "7800 Rivers Avenue, Unit 1260",
+   "zip": "29406",
+   "phone": "(843) 556-7387",
+   "website": "https://www.lowcountrypet.com/",
+   "service_area": "North Charleston and the surrounding Charleston area; no residency or income rules stated",
+   "run_by": "privately owned low-cost veterinary clinic (family business, open since 2000)",
+   "about": "A small family-owned walk-in wellness clinic in North Charleston that describes itself as a low-cost clinic. It runs scheduled walk-in hours for vaccines, exams for minor illnesses and medication pick-up, and does spay, neuter and dental surgery on Tuesdays and Fridays by appointment. Rabies proof is required for every pet, or a $15 rabies vaccine is given at the visit. Surgery is booked online or in person only, with a prepaid scheduling fee that counts toward the final bill. It does not treat feral animals and lists several breeds it will not operate on.",
+   "services": [
+    "walk-in vaccine clinic for dogs and cats",
+    "vaccine packages for dogs, cats, puppies and kittens",
+    "exams for minor illnesses",
+    "spay and neuter surgery for dogs and cats",
+    "dental cleaning and extractions",
+    "mass removal",
+    "microchips",
+    "heartworm and FeLV/FIV testing",
+    "medication pick-up"
+   ],
+   "eligibility": "Every pet needs a valid rabies certificate (a tag, invoice or reminder is not accepted) or gets the $15 rabies vaccine at the visit. Feral cats and dogs are not seen or operated on. Surgery is not offered for Rottweilers, French Bulldogs, wolves or wolfdog hybrids, Savannah cats or Bengals. Dobermans need von Willebrand testing done elsewhere before surgery is booked. Pets aged 7 and over need a physical exam and comprehensive bloodwork before a dental is booked. A First Responder and Military discount is offered with ID, but not on base surgery costs.",
+   "prices": [
+    {
+     "item": "rabies vaccine (1 year), dog or cat",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Better Package (rabies, distemper/parvo + lepto, bordetella, dewormer)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog Best Package (Better Package plus heartworm test)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy shots, each of 4 visits",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Better Package (rabies, distemper/rhino, FeLV, dewormer)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat Best Package (Better Package plus FeLV + FIV test)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten shots, each visit",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning",
+     "price": "$400",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental extraction, per tooth",
+     "price": "$10 - $100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery scheduling fee, canine spay (counts toward the surgery total)",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery scheduling fee, feline spay (counts toward the surgery total)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery scheduling fee, canine neuter (counts toward the surgery total)",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery scheduling fee, feline neuter (counts toward the surgery total)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Vaccines and exams are walk-in: sign in during walk-in hours, no appointment. Surgery and dental are booked online on a desktop or laptop, or in person during open hours; they are not booked by phone or email. A non-refundable scheduling fee is prepaid, and cancelling within 48 hours loses it. Surgery drop-off is 8:00am and pick-up is 4:00pm to 6:00pm.",
+   "hours": "Walk-in clinic: Tue 5:00pm-6:30pm (capped at 40 pets, sign-in from 4pm), Wed 9:00am-11:30am, Sat 9:00am-2:30pm. Medication pick-up: Wed and Fri 4:00pm-6:00pm. Surgery: Tue and Fri by appointment.",
+   "open_24h_confirmed": false,
+   "payment": "Full payment is due on the day of the visit. The site says no payment plans, no CareCredit, no pet insurance and no personal checks, and adds a 3% surcharge on credit transactions.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lowcountrypet.com/",
+    "https://www.lowcountrypet.com/hours-1",
+    "https://www.lowcountrypet.com/vaccines",
+    "https://www.lowcountrypet.com/surgery",
+    "https://www.lowcountrypet.com/dental",
+    "https://www.lowcountrypet.com/walk-in",
+    "https://www.lowcountrypet.com/general-4",
+    "https://www.lowcountrypet.com/about-us"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -4475,6 +4594,54 @@
      "Banfield Pet Hospital Rock Hill",
      "https://www.banfield.com/veterinarians/sc/rock-hill/roc",
      "not low-cost"
+    ]
+   ]
+  },
+  "North Charleston": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Lowcountry Pet Wellness Clinic",
+     "https://www.lowcountrypet.com/",
+     "recorded"
+    ],
+    [
+     "Pet Helpers Adoption Center and Spay/Neuter Clinic",
+     "https://pethelpers.org/",
+     "already have"
+    ],
+    [
+     "Charleston Animal Society",
+     "https://charlestonanimalsociety.org/",
+     "already have"
+    ],
+    [
+     "Pawmetto Lifeline",
+     "https://pawmettolifeline.org/",
+     "already have"
+    ],
+    [
+     "SCVets Care Foundation Pet Vets for Seniors",
+     "https://scav.memberclicks.net/senior-pets-program",
+     "already have"
+    ],
+    [
+     "Joint Base Charleston Veterinary Treatment Facility",
+     "https://www.jbcharleston.jb.mil/",
+     "page would not load"
+    ],
+    [
+     "Lowcountry Food Bank",
+     "https://www.lowcountryfoodbank.org/",
+     "page would not load"
+    ],
+    [
+     "SC Department of Public Health rabies clinics",
+     "https://dph.sc.gov/",
+     "page would not load"
     ]
    ]
   }
