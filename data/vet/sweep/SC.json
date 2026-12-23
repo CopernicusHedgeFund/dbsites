@@ -2722,11 +2722,12 @@
    "state": "SC",
    "name": "SPCA Albrecht Center Veterinary Care Center",
    "kinds": [
+    "bill_help",
+    "dental",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "bill_help"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Aiken",
    "street": "199 Willow Run Road",
@@ -2743,7 +2744,9 @@
     "heartworm testing and prevention",
     "flea and tick prevention",
     "trap-neuter-return for feral cats within Aiken city limits",
-    "dental cleaning by appointment"
+    "dental cleaning by appointment",
+    "feline leukemia and leptospirosis vaccines",
+    "rescue organization discounts on spay/neuter (501(c)(3) proof required)"
    ],
    "eligibility": "Privately owned dogs and cats. City of Aiken voucher: Aiken city residents only. Aiken County No More Homeless Pets voucher: county residents, application from the Aiken County Code Enforcement Office. Edgefield County voucher: Edgefield County residents who meet income requirements. Pets for the Elderly assistance: owners aged 60 or older. Vets for Vets Fund: veterans. Puppies at least 16 weeks and kittens at least 2 lbs for surgery.",
    "prices": [
@@ -2856,6 +2859,51 @@
      "item": "nail trim",
      "price": "$22",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline leukemia vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FeLV/FIV test",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "parvo test",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "ear cleaning",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "express anal glands",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-anesthetic bloodwork (optional)",
+     "price": "$100-$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay/neuter surgery deposit without a voucher (nonrefundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "overnight boarding for surgery patients left overnight, per pet per night",
+     "price": "$50",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Spay and neuter: call (803) 648-6864 or use the online sign-up form; a nonrefundable deposit is due when scheduling ($15 for Aiken and Edgefield County vouchers, $20 for City of Aiken vouchers, $50 without a voucher). Vouchers are scheduled in person. Walk-in clinic for exams and vaccines on posted dates; cats in hard-sided carriers and dogs on non-retractable leashes.",
@@ -2868,7 +2916,8 @@
     "https://www.spcavetcare.org/spayneuter",
     "https://www.spcavetcare.org/tnr",
     "https://www.spcavetcare.org/contact",
-    "https://www.letlovelive.org/news/expanded-clinic-hours/"
+    "https://www.letlovelive.org/news/expanded-clinic-hours/",
+    "https://www.spcavetcare.org/walk-in-clinic"
    ],
    "checked": "December 2026"
   },
@@ -4035,6 +4084,77 @@
      "Spartanburg County Pet Resource Center",
      "https://www.spartanburgcounty.gov/",
      "page would not load"
+    ]
+   ]
+  },
+  "Rock Hill": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 16,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Healthy Pets Spay, Neuter, and Wellness Clinic",
+     "https://healthypetsspayneuter.com/",
+     "already have"
+    ],
+    [
+     "SnipWell Spay Neuter and Wellness Clinic",
+     "https://snipwell.squarespace.com",
+     "already have"
+    ],
+    [
+     "Humane Society of York County",
+     "https://humanesocietyofyorkcounty.org/",
+     "already have"
+    ],
+    [
+     "Carolina Veterinary Specialists Rock Hill",
+     "https://www.rock-hill.carolinavet.com/",
+     "already have"
+    ],
+    [
+     "Banfield Pet Hospital Rock Hill",
+     "https://assets.banfield.com/locations/veterinarians/sc/rock-hill/roc",
+     "not low-cost"
+    ],
+    [
+     "PetVet Wellness Center (Tractor Supply Rock Hill)",
+     "https://www.tractorsupply.com/tsc/cms/petvet.html",
+     "page would not load"
+    ]
+   ]
+  },
+  "Aiken": {
+   "date": "2026-12-23",
+   "examined": 5,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "SPCA Albrecht Center Veterinary Care Center",
+     "https://www.spcavetcare.org/",
+     "updated"
+    ],
+    [
+     "SPCA Albrecht Center for Animal Welfare",
+     "https://www.letlovelive.org/",
+     "already have"
+    ],
+    [
+     "FOTAS Fix-A-Pet Spay/Neuter Program",
+     "https://www.fotasaiken.org/",
+     "already have"
+    ],
+    [
+     "Aiken County Animal Services",
+     "https://www.aikencountysc.gov/",
+     "page would not load"
+    ],
+    [
+     "Pawmetto Lifeline Care-A-Van",
+     "https://pawmettolifeline.org/medical-services/care-a-van-mobile-vaccine-clinic/",
+     "already have"
     ]
    ]
   }
