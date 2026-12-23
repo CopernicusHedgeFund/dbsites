@@ -96,30 +96,125 @@
    "state": "UT",
    "name": "Humane Society of Utah St. George Clinic",
    "kinds": [
+    "dental",
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "dental"
+    "vaccines"
    ],
    "city": "St. George",
    "street": "1192 W. Sunset Blvd, Ste 2",
    "zip": "84770",
    "phone": "(435) 216-7960",
    "website": "https://www.utahhumane.org/clinic-locations/st-george-clinic",
-   "service_area": "St. George and southern Utah",
+   "service_area": "Southern Utah",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of Utah runs a spay, neuter and vaccine clinic in St. George with full-time licensed veterinarians. Vaccines are available as walk-ins or by appointment, while spay/neuter and dental cleanings are by appointment only. It now offers dental services. The clinic says it is not a full-service veterinary hospital, does not take CareCredit to keep prices low, and requires payment at the time of service. At the time of reading it was not offering euthanasia, Lyme vaccine or heartworm testing.",
    "services": [
-    "vaccinations (walk-in or scheduled)",
     "spay and neuter for dogs and cats",
-    "dental cleanings by appointment"
+    "vaccinations",
+    "dental cleaning",
+    "microchips",
+    "deworming",
+    "FeLV/FIV testing"
    ],
-   "eligibility": "Cats must be at least 2 months old and dogs at least 3 months old to be sterilized; animals over age 6 need a bloodwork appointment at least two business days before surgery; rabies vaccination is required at 3 months and older.",
-   "prices": [],
-   "booking": "Vaccine appointments recommended but not required; spay/neuter and dental by appointment; surgery check-in 7:45 a.m. for dogs and 8 a.m. for cats.",
-   "hours": "Spay/neuter Mon-Fri 7:45 a.m.-5 p.m. (closed 12:30-1:30); vaccine clinic Mon-Fri 9 a.m.-4 p.m., limited Saturdays",
+   "eligibility": "Dogs and cats only. Cats must be at least 2 months old and dogs at least 3 months old for surgery. Rabies vaccine required for pets 3 months and older. Animals over age 6 need a blood work appointment at least two business days before surgery. No surgery on an animal that has bitten a person within the last 10 days.",
+   "prices": [
+    {
+     "item": "dog spay up to 30 lbs",
+     "price": "$165",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 31-60 lbs",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 61-90 lbs",
+     "price": "$185",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter up to 30 lbs",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 31-60 lbs",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 61-90 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat neuter",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "mother cat plus 4 kittens special",
+     "price": "$175",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral cat Catnip program",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine",
+     "price": "$24",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PP vaccine",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$27",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$26.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning level 1",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning level 2",
+     "price": "$500",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental cleaning level 3",
+     "price": "$850",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Request spay/neuter or dental appointments online or call; vaccines are walk-in or scheduled. Deposit of $25 for dogs and $10 for cats when surgery is booked.",
+   "hours": "Spay/neuter Mon-Fri 7:45am-5pm; vaccine clinic Mon-Fri 9am-4pm; closed 12:30-1:30pm for lunch",
    "open_24h_confirmed": false,
-   "payment": "All fees due at time of service; credit cards encouraged; CareCredit not accepted; no payment arrangements.",
+   "payment": "Credit card payments encouraged; no payment arrangements; CareCredit not accepted.",
    "species": "dogs and cats",
    "src": [
     "https://www.utahhumane.org/clinic-locations/st-george-clinic"
@@ -241,6 +336,39 @@
    "species": "feral and community cats",
    "src": [
     "https://westjordan.utah.gov/animalservices"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "MedVet Salt Lake City",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Salt Lake City",
+   "street": "331 W. Bearcat Dr.",
+   "zip": "84115",
+   "phone": "385.341.4444",
+   "website": "https://www.medvet.com/",
+   "service_area": "Salt Lake City area, including Weber, Davis, Morgan and Summit County communities",
+   "run_by": "private emergency and specialty animal hospital",
+   "about": "A 24-hour emergency, critical care and specialty animal hospital in Salt Lake City. Its own page lists the emergency room as open 24/7 and says it provides care every day of the year. Specialty services listed include critical care, internal medicine, surgery, cardiology, oncology, neurology, radiology and social work. It is not a low-cost clinic, and no prices are published on the page.",
+   "services": [
+    "24-hour emergency medicine",
+    "critical care",
+    "specialty care",
+    "surgery",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call the hospital or arrive for emergency care.",
+   "hours": "ER Open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/?p=20143"
    ],
    "checked": "December 2026"
   }
