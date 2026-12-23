@@ -9672,6 +9672,75 @@
     "https://bluepearlvet.com/hospital/sarasota-fl/specialties-services/emergency-medicine/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Humane Society of Greater Miami Clinic Financial Assistance (Free Big Dog Spay/Neuter, $25 Owned Cat Spay/Neuter, Community Cat TNVR)",
+   "kinds": [
+    "bill_help",
+    "spay_neuter"
+   ],
+   "city": "North Miami Beach",
+   "street": "16101 West Dixie Highway",
+   "zip": "33160",
+   "phone": "(305) 749-1827",
+   "website": "https://www.humanesocietymiami.org/how-we-help/financial-assistance-programs/",
+   "service_area": "Miami-Dade County residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Greater Miami clinic in North Miami Beach offers grant-funded help for owners who cannot meet the usual price of surgery. Three programs are listed: free spay or neuter packages for large dogs, a $25 surgery for owned cats from low-income households, and free trap-neuter-vaccinate-return work for outdoor community cats, who get an ear tip. The big-dog program covers surgery, microchip, rabies and DA2PP vaccines and a heartworm test. Help depends on grant money and is not guaranteed. Standard clinic spay/neuter prices are also posted.",
+   "services": [
+    "free spay/neuter package for owned dogs over 40 lbs",
+    "$25 spay/neuter for owned cats from low-income households",
+    "free community cat trap-neuter-vaccinate-return with ear tip"
+   ],
+   "eligibility": "Big dog program: Miami-Dade County resident, owned dog over 40 lbs or a large-breed puppy expected to pass 40 lbs, proof of financial hardship. Owned cat program: low-income household with proof of financial hardship. Community cat TNVR: Miami-Dade County resident. Proof can be government benefits, unemployment papers, disability benefits or SSI. Funding is limited and not guaranteed.",
+   "prices": [
+    {
+     "item": "free spay/neuter package for owned dogs over 40 lbs (with proof of hardship)",
+     "price": "$0",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "owned cat spay/neuter through the Rosenak Family Foundation assistance",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard cat spay/neuter Essential Package",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard cat spay/neuter Comprehensive Package",
+     "price": "$229",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard dog spay/neuter Essential Package",
+     "price": "$275",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "standard dog spay/neuter Comprehensive Package",
+     "price": "$375",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine (1 year), required for surgery",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online through the clinic's spay/neuter appointment page and choose the free big dog option when it applies; a non-refundable $25 deposit that goes toward the bill reserves a spot. Walk-ins are accepted when there is room. Call (305) 749-1827 with questions.",
+   "hours": "Surgery days Tue-Sat; check-in 8:00am; pick-up dogs 2:30pm, cats 4:30pm",
+   "open_24h_confirmed": false,
+   "payment": "Clinic financing options are listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanesocietymiami.org/how-we-help/financial-assistance-programs/",
+    "https://www.humanesocietymiami.org/low-cost-spay-and-neuter/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12863,6 +12932,102 @@
      "Tip My Ear TNR & Rescue",
      "https://www.tipmyear.org/",
      "page would not load"
+    ]
+   ]
+  },
+  "North Miami Beach": {
+   "date": "2026-12-23",
+   "examined": 10,
+   "searches": 12,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Humane Society of Greater Miami Wags & Wellness Care Clinic",
+     "https://www.humanesocietymiami.org/",
+     "already have"
+    ],
+    [
+     "Humane Society of Greater Miami Community Pet Pantry",
+     "https://www.humanesocietymiami.org/community-pet-support/",
+     "already have"
+    ],
+    [
+     "Humane Society of Greater Miami Clinic Financial Assistance",
+     "https://www.humanesocietymiami.org/how-we-help/financial-assistance-programs/",
+     "recorded"
+    ],
+    [
+     "ASPCA Community Veterinary Clinic in Liberty City",
+     "https://clinic.aspca.org/clinics/miami/liberty-city",
+     "already have"
+    ],
+    [
+     "Miami-Dade Animal Services Wellness on Wheels (WOW) Mobile at Miami Beach",
+     "https://www.miamibeachfl.gov/free-mobile-veterinary-care-coming-to-miami-beach",
+     "already have"
+    ],
+    [
+     "Miami-Dade Animal Services",
+     "https://www.miamidade.gov/animals",
+     "page would not load"
+    ],
+    [
+     "Arch Creek Animal Clinic",
+     "https://www.archcreekanimalclinic.com/",
+     "not low-cost"
+    ],
+    [
+     "Petfolk North Miami Biscayne",
+     "https://petfolk.com/north-miami-biscayne-vet-clinic",
+     "not low-cost"
+    ],
+    [
+     "Banfield Pet Hospital North Miami Beach",
+     "https://www.banfield.com/veterinarians/fl/north-miami-beach/aah",
+     "not low-cost"
+    ],
+    [
+     "Frankie's Friends",
+     "https://www.frankiesfriends.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Melbourne": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 14,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Florida Aid to Animals (Palm Bay and Melbourne Clinics)",
+     "https://www.floridaaidtoanimals.org/",
+     "already have"
+    ],
+    [
+     "Brevard Humane Society Spay/Neuter & Wellness Clinic",
+     "https://brevardhumanesociety.org/health-wellness",
+     "already have"
+    ],
+    [
+     "Brevard Humane Society Pet Food Pantry",
+     "https://brevardhumanesociety.org/partnerships",
+     "already have"
+    ],
+    [
+     "Brevard County Sheriff's Office Animal Care Center",
+     "https://www.brevardsheriff.com/animal-services/animal-care-center/",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group (VEG) Viera",
+     "https://www.veg.com/locations/florida/viera",
+     "already have"
+    ],
+    [
+     "Space Coast Kibble Kitchen",
+     "https://spacecoastkibblekitchen.blogspot.com/",
+     "no prices or services published"
     ]
    ]
   }
