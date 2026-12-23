@@ -21,64 +21,85 @@
    "state": "UT",
    "name": "Humane Society of Utah Murray Clinic",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "euthanasia"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Murray",
-   "street": "4242 S 300 W",
+   "street": "4242 South 300 West",
    "zip": "84107",
-   "phone": "(801) 261-2919 ext. 230",
+   "phone": "(801) 261-2919",
    "website": "https://www.utahhumane.org/clinic-locations/murray-clinic",
-   "service_area": "Salt Lake Valley and northern Utah",
+   "service_area": "Open to the public; Salt Lake Valley and Northern Utah",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of Utah's Murray Clinic offers affordable preventive care and surgery. It takes walk-ins on Monday to Saturday for vaccinations, microchips and canine heartworm tests, and books wellness exams with a veterinarian and spay and neuter surgery for dogs, cats and rabbits by appointment. A separate CATNIP program sterilizes and vaccinates community cats for $25 per cat. The clinic says it is not a full-service veterinary hospital and that all fees are due at time of service, with no payment arrangements.",
    "services": [
-    "walk-in vaccinations",
+    "walk-in vaccinations for dogs, cats and rabbits",
     "microchip implants",
-    "canine heartworm testing",
-    "wellness exams by appointment",
-    "spay and neuter for dogs, cats and rabbits",
-    "CATNIP community cat spay/neuter and vaccines",
-    "low-income discounted euthanasia through the admissions department"
+    "canine heartworm tests",
+    "deworming",
+    "spay and neuter for dogs, cats and rabbits (by appointment)",
+    "community cat spay/neuter (CATNIP program)",
+    "low-income discounted euthanasia through admissions",
+    "humane cat trap rental for TNR"
    ],
-   "eligibility": "Dog spay/neuter: ages 4 months to 7 years (older needs wellness exam and bloodwork), 4 to 90 lbs, current on rabies, DA2PP and Bordetella. CATNIP is for community (unowned, free-roaming) cats only, at least 2 lbs, in a humane trap. Dogs with heart murmurs or seizure history are referred to full-service clinics.",
+   "eligibility": "Spay/neuter: dogs 4 months to 7 years and 4 to 90 lbs, cats 4 months to 7 years, rabbits 6 months to 5 years and at least 2 lbs; older animals need a wellness exam and bloodwork. Pets that bit a person within 10 days cannot be served. Dogs must be leashed and cats in carriers.",
    "prices": [
-    {
-     "item": "dog spay/neuter",
-     "price": "$300",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "CATNIP community cat spay/neuter with rabies and feline distemper vaccines",
-     "price": "$25",
-     "as_shown": "December 2026"
-    },
     {
      "item": "dog rabies vaccine",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog DA2PP vaccine",
+     "item": "dog DA2PP",
      "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog Bordetella vaccine",
+     "item": "cat FVRCP",
      "price": "$45",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog leptospirosis vaccine",
+     "item": "cat rabies vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
      "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "deworm",
+     "price": "$10",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay or neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay or neuter",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabbit spay or neuter",
+     "price": "$300",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap rental deposit (7 days, refundable)",
+     "price": "$150",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Vaccines, microchips and heartworm tests: walk in, no appointment; sign-in closes at 5:45 PM Mon-Fri and 3:45 PM Sat. Wellness exams and spay/neuter: book online. Rabbit vaccines by phone.",
-   "hours": "Walk-in Mon-Fri 9-5:45 PM, Sat 9-3:45 PM, Sun closed; wellness exams Tue-Fri 9-11:30 am",
+   "booking": "Vaccines, microchips and heartworm tests are walk-in (sign-in closes 5:45 PM Mon-Fri, 3:45 PM Sat). Spay/neuter by appointment through the online Pet Portal; the site said scheduling was paused and booked through the end of the year. Euthanasia: call (801) 261-2919 ext. 214.",
+   "hours": "Clinic Mon-Fri 9:00 am-5:45 pm, Sat 9:00 am-3:45 pm, Sun closed",
    "open_24h_confirmed": false,
    "payment": "All fees due at time of service; no payment arrangements.",
    "species": "dogs, cats and rabbits",
@@ -88,7 +109,8 @@
     "https://www.utahhumane.org/clinic-locations/murray-clinic/spay-neuter",
     "https://www.utahhumane.org/clinic-locations/murray-clinic/wellness-clinic",
     "https://www.utahhumane.org/programs-services/catnip",
-    "https://www.utahhumane.org/programs-services/end-of-life-euthanasia"
+    "https://www.utahhumane.org/programs-services/end-of-life-euthanasia",
+    "https://www.utahhumane.org/clinic-locations/murray-clinic/faq"
    ],
    "checked": "December 2026"
   },
@@ -103,22 +125,23 @@
     "vaccines"
    ],
    "city": "St. George",
-   "street": "1192 W. Sunset Blvd, Ste 2",
+   "street": "1192 W. Sunset Blvd., Ste 2",
    "zip": "84770",
    "phone": "(435) 216-7960",
    "website": "https://www.utahhumane.org/clinic-locations/st-george-clinic",
-   "service_area": "Southern Utah",
+   "service_area": "Southern Utah; open to the public",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of Utah runs a spay, neuter and vaccine clinic in St. George with full-time licensed veterinarians. Vaccines are available as walk-ins or by appointment, while spay/neuter and dental cleanings are by appointment only. It now offers dental services. The clinic says it is not a full-service veterinary hospital, does not take CareCredit to keep prices low, and requires payment at the time of service. At the time of reading it was not offering euthanasia, Lyme vaccine or heartworm testing.",
    "services": [
     "spay and neuter for dogs and cats",
-    "vaccinations",
-    "dental cleaning",
+    "vaccinations without exam fee",
     "microchips",
     "deworming",
-    "FeLV/FIV testing"
+    "FeLV/FIV testing",
+    "dental cleaning under anesthesia",
+    "community cat spay/neuter with ear tip"
    ],
-   "eligibility": "Dogs and cats only. Cats must be at least 2 months old and dogs at least 3 months old for surgery. Rabies vaccine required for pets 3 months and older. Animals over age 6 need a blood work appointment at least two business days before surgery. No surgery on an animal that has bitten a person within the last 10 days.",
+   "eligibility": "Dogs and cats only. Surgery: cats at least 2 months old, dogs at least 3 months; animals over 6 need bloodwork two business days before surgery. Rabies vaccine required if not current. No service for animals that bit a person within 10 days.",
    "prices": [
     {
      "item": "dog spay up to 30 lbs",
@@ -161,33 +184,23 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "mother cat plus 4 kittens special",
-     "price": "$175",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "feral cat Catnip program",
+     "item": "feral cat surgery in trap with ear tip, FVRCP and rabies",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine",
+     "item": "dog rabies vaccine",
      "price": "$24",
      "as_shown": "December 2026"
     },
     {
-     "item": "DA2PP vaccine",
+     "item": "dog DA2PP",
      "price": "$27",
      "as_shown": "December 2026"
     },
     {
-     "item": "FVRCP vaccine",
+     "item": "cat FVRCP",
      "price": "$27",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "Bordetella vaccine",
-     "price": "$26.50",
      "as_shown": "December 2026"
     },
     {
@@ -211,13 +224,14 @@
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Request spay/neuter or dental appointments online or call; vaccines are walk-in or scheduled. Deposit of $25 for dogs and $10 for cats when surgery is booked.",
-   "hours": "Spay/neuter Mon-Fri 7:45am-5pm; vaccine clinic Mon-Fri 9am-4pm; closed 12:30-1:30pm for lunch",
+   "booking": "Request an appointment online; spay/neuter needs a deposit of $25 for dogs or $10 for cats when booked. Vaccines walk-in or scheduled.",
+   "hours": "Surgery/clinic Mon-Fri 7:45 am-5 pm (closed 12:30-1:30 pm); vaccines Mon-Fri 9 am-4 pm, limited Saturdays",
    "open_24h_confirmed": false,
-   "payment": "Credit card payments encouraged; no payment arrangements; CareCredit not accepted.",
+   "payment": "Fees due at time of service; no payment arrangements; CareCredit not accepted; credit card encouraged.",
    "species": "dogs and cats",
    "src": [
-    "https://www.utahhumane.org/clinic-locations/st-george-clinic"
+    "https://www.utahhumane.org/clinic-locations/st-george-clinic",
+    "https://www.utahhumane.org/clinic-locations"
    ],
    "checked": "December 2026"
   },
@@ -225,43 +239,48 @@
    "state": "UT",
    "name": "Salt Lake County Animal Services",
    "kinds": [
-    "spay_neuter",
     "free_vet",
-    "vaccines",
+    "microchip",
     "mobile_clinic",
-    "microchip"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Salt Lake City",
    "street": "511 West 3900 South",
    "zip": "84123",
    "phone": "385-468-7387",
    "website": "https://saltlakecounty.gov/animal-services/clinic-services",
-   "service_area": "Salt Lake County residents; mobile clinic visits every city in the county",
-   "run_by": "county animal services",
-   "about": "Salt Lake County Animal Services runs several pet health programs for county residents. The Feline Fix offers cat spay/neuter, vaccines and a microchip for $100 on a bimonthly schedule with limited space. The P.A.W.S. (Pet Assistance on Wheels) mobile clinic offers free spay and neuter for owned pets by appointment and now also takes vaccine-only appointments. The shelter clinic offers vaccines for dogs, cats and ferrets, and every pet in the county qualifies for a free microchip with proof of a current license.",
+   "service_area": "Salt Lake County",
+   "run_by": "county government animal services",
+   "about": "Salt Lake County Animal Services is the county government shelter and licensing agency based on West 3900 South in Salt Lake City. For owned pets it runs the Feline Fix, a bimonthly cat spay/neuter program priced at $100 that includes vaccinations and a microchip, booked online with limited space. Microchips are walk-in and free for any county pet with proof of a current license. Vaccines are at present offered only to animals in the shelter's own care, and the agency holds community licensing and microchip events listed on its calendar.",
    "services": [
-    "Feline Fix cat spay/neuter with vaccines and microchip",
-    "free mobile spay and neuter clinic (P.A.W.S.)",
-    "vaccine appointments for dogs, cats and ferrets",
-    "free microchips with a current pet license",
-    "deworming"
+    "Feline Fix cat spay/neuter, bimonthly",
+    "walk-in PetLink microchips",
+    "community licensing and microchipping clinics",
+    "free spay/neuter through the P.A.W.S. mobile clinic"
    ],
-   "eligibility": "Salt Lake County residents. Mobile clinic: owned pets only, by appointment, no walk-ins; dogs ideally under 40 lbs (larger needs pre-approval); puppies and kittens at least 2 lbs and 8 weeks old; cats and dogs under 7 years old and in good health. Free microchip requires proof of a current pet license.",
+   "eligibility": "Feline Fix is for pets within Salt Lake County. Free microchip requires proof of a current pet license.",
    "prices": [
     {
-     "item": "Feline Fix cat spay/neuter with vaccinations and microchip",
+     "item": "Feline Fix cat surgery (includes vaccinations and microchip)",
      "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with proof of current pet license",
+     "price": "FREE",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Feline Fix and clinic vaccines: book online through the county scheduler. Mobile clinic: appointment only, no walk-ins. Microchips: walk-in during open hours.",
-   "hours": "Tuesday-Saturday 10:00 AM-6:00 PM",
+   "booking": "Feline Fix is booked online; space is limited. Microchips are walk-in during open hours.",
+   "hours": "Tue-Sat 10:00 AM-6:00 PM",
    "open_24h_confirmed": false,
    "payment": "",
-   "species": "dogs, cats and ferrets",
+   "species": "cats, dogs and ferrets",
    "src": [
     "https://saltlakecounty.gov/animal-services/clinic-services",
-    "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/"
+    "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+    "https://www.saltlakecounty.gov/animal-services/clinic-services/"
    ],
    "checked": "December 2026"
   },
@@ -270,34 +289,33 @@
    "name": "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
    "kinds": [
     "free_vet",
-    "spay_neuter",
-    "vaccines",
+    "microchip",
     "mobile_clinic",
-    "microchip"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Salt Lake City",
-   "service_area": "Salt Lake County; the mobile clinic is planned to visit every city in the county",
    "phone": "385-468-7387",
    "website": "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+   "service_area": "Salt Lake County; visits every city in the county",
    "run_by": "county government animal services",
-   "about": "P.A.W.S. (Pet Assistance on Wheels Service) is a mobile clinic run by Salt Lake County Animal Services. Salt Lake County residents can book free spay and neuter surgery for their owned pets, and the program also takes appointments that are for pet vaccines only. Every surgery visit includes the operation, vaccinations, nail trimming and a microchip. The county says the clinic will travel to every city in the county. It works by appointment only and does not accept walk-ins.",
+   "about": "Pet Assistance on Wheels, or P.A.W.S., is a mobile clinic operated by Salt Lake County Animal Services. It provides free spay and neuter surgery for owned dogs and cats belonging to county residents, and also takes vaccine-only appointments. Every surgery includes vaccinations, a nail trim and a microchip. Care is by appointment only with no walk-ins, and the county says the van will visit every city in the county. Size, age and health limits apply to dogs and cats, and larger dogs need preapproval.",
    "services": [
-    "free spay and neuter for owned dogs and cats",
-    "pet vaccines-only appointments",
-    "vaccinations with surgery",
+    "free spay and neuter",
+    "vaccine-only appointments",
     "nail trimming",
-    "microchipping with surgery"
+    "microchipping"
    ],
-   "eligibility": "Salt Lake County residents with owned pets. Dogs ideally under 40 lbs (over 40 lbs needs preapproval). Puppies and kittens at least 8 weeks old and at least 2 lbs. Cats and dogs must be under 7 years old and in good health.",
+   "eligibility": "Salt Lake County residents, owned pets only. Dogs ideally under 40 lbs (over 40 lbs needs preapproval). Puppies and kittens at least 8 weeks old and 2 lbs. Cats and dogs under 7 years and in good health.",
    "prices": [
     {
-     "item": "spay or neuter surgery",
-     "price": "Free",
+     "item": "spay or neuter",
+     "price": "FREE",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Appointment only, no walk-ins; contact P.A.W.S. through Salt Lake County Animal Services.",
-   "hours": "By appointment",
+   "booking": "By appointment only; no walk-ins.",
+   "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -350,20 +368,18 @@
    "zip": "84115",
    "phone": "385.341.4444",
    "website": "https://www.medvet.com/",
-   "service_area": "Salt Lake City area, including Weber, Davis, Morgan and Summit County communities",
-   "run_by": "private emergency and specialty animal hospital",
-   "about": "A 24-hour emergency, critical care and specialty animal hospital in Salt Lake City. Its own page lists the emergency room as open 24/7 and says it provides care every day of the year. Specialty services listed include critical care, internal medicine, surgery, cardiology, oncology, neurology, radiology and social work. It is not a low-cost clinic, and no prices are published on the page.",
+   "service_area": "Salt Lake City area",
+   "run_by": "private specialty and emergency hospital",
+   "about": "MedVet Salt Lake City is a private emergency, critical care and specialty animal hospital on West Bearcat Drive in Salt Lake City. Its own page lists the emergency room as open 24/7 and says it serves pets every day of the year. Specialty services listed include anesthesia and pain management, cardiology, critical care, internal medicine, medical oncology, neurology, ophthalmology, radiation oncology, radiology, surgery, social work and urgent care. It is a full-price hospital, recorded here only as a 24-hour emergency option for Salt Lake area pet owners.",
    "services": [
-    "24-hour emergency medicine",
+    "24/7 emergency care",
     "critical care",
-    "specialty care",
-    "surgery",
-    "urgent care"
+    "specialty services"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call the hospital or arrive for emergency care.",
-   "hours": "ER Open 24/7",
+   "booking": "Walk-in emergency; call 385.341.4444.",
+   "hours": "ER open 24/7",
    "open_24h_confirmed": true,
    "payment": "",
    "species": "",
@@ -372,5 +388,55 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "South Salt Lake": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 7,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "updated"
+    ],
+    [
+     "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+     "updated"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/clinic-locations/murray-clinic",
+     "updated"
+    ],
+    [
+     "MedVet Salt Lake City",
+     "https://www.medvet.com/",
+     "updated"
+    ],
+    [
+     "VCA Urgent Care Sugar House",
+     "https://vcahospitals.com/urgent-care-sugar-house",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Sandy",
+     "https://www.veg.com/locations/utah/sandy",
+     "not low-cost"
+    ],
+    [
+     "South Salt Lake Animal Services",
+     "https://sslc.gov/405/Adopt-a-Pet",
+     "recorded"
+    ],
+    [
+     "Salt Lake County Pet Crew Pantry",
+     "https://saltlakecounty.gov/animal-services/get-owner-resources/pet-crew-pantry",
+     "page would not load"
+    ]
+   ]
+  }
+ }
 }
