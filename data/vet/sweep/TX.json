@@ -6976,6 +6976,14 @@
   },
   {
    "state": "TX",
+   "name": "Rogers' Spay, Neuter & Wellness Clinic at the Humane Society of Southeast Texas",
+   "kinds": [
+    "dental",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
    "city": "Beaumont",
    "street": "2050 Spindletop Ave.",
    "zip": "77705",
@@ -6985,63 +6993,135 @@
    "run_by": "nonprofit humane society",
    "open_24h_confirmed": false,
    "species": "dogs and cats",
-   "checked": "December 2026",
-   "name": "Rogers' Spay, Neuter & Wellness Clinic at the Humane Society of Southeast Texas",
-   "kinds": [
-    "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
-    "microchip"
-   ],
-   "about": "The Humane Society of Southeast Texas runs a low-cost clinic on its Beaumont shelter grounds, set up to cut unwanted litters and make routine pet care affordable for families across the region. It offers spay and neuter surgery, vaccinations, microchipping and wellness visits, all by appointment only. Surgery is on Wednesdays and the fourth Monday of each month, and wellness visits fall on Mondays and Wednesdays. An income-based surgery price is available by phone.",
+   "about": "The Humane Society of Southeast Texas runs a low-cost clinic at its Beaumont shelter to cut unwanted litters and make routine pet care affordable, including for low-income households. It does spay and neuter surgery, vaccines, microchips, heartworm and parasite testing, dental cleanings and wellness panels, all by appointment through an online self-schedule portal with no walk-ins. A separate income-based price list for spay and neuter applies to households earning up to $45k a year.",
    "services": [
-    "spay and neuter surgery",
-    "vaccinations",
-    "microchipping",
-    "wellness exams",
-    "dental cleaning and minor surgeries"
+    "spay and neuter surgery for dogs and cats",
+    "income-based spay and neuter prices",
+    "vaccines",
+    "microchips",
+    "heartworm and parasite testing and prevention",
+    "dental cleaning",
+    "wellness blood panels",
+    "vaccine puppy, kitten and adult packs"
    ],
-   "eligibility": "Dogs up to 75 lbs; pets must be at least 3 months old and 3 lbs; feral cats must arrive in a trap; rabies vaccine required",
+   "eligibility": "Dogs 3 to 75 lbs; cats at least 3 lbs; proof of rabies vaccination required for surgery; animals over 5 years are high-risk and need a signed waiver; income-based prices are for total household income up to $45k.",
    "prices": [
     {
-     "item": "Spay or neuter, dog",
-     "price": "$160",
-     "as_shown": "$160 – Includes surgery, pain injection, post-op pain meds, & e-collar"
+     "item": "Dog spay or neuter, 3 to 75 lbs",
+     "price": "$155",
+     "as_shown": "Canine Spay/Neuter 3 to 75lbs - $155 (includes anesthesia, post-op pain meds, & e-collar)"
     },
     {
-     "item": "Spay or neuter, domestic cat",
+     "item": "Cat spay or neuter",
      "price": "$100",
-     "as_shown": "$100 – Includes surgery, pain injection, & e-collar"
+     "as_shown": "Feline Spay/Neuter Minimum of 3 lbs - $100"
     },
     {
-     "item": "Spay or neuter, feral cat in trap",
-     "price": "$100",
-     "as_shown": "$100 – Includes surgery, ear tip, & pain injection"
+     "item": "Income-based spay or neuter, household income up to 25k",
+     "price": "Dog $85, cat $65",
+     "as_shown": "Canine/$85 - Feline/$65"
     },
     {
-     "item": "Income-based spay or neuter",
-     "price": "$85-$115",
-     "as_shown": "$85 – $115 Please call for full details"
+     "item": "Income-based spay or neuter, household income 26k-35k",
+     "price": "Dog $95, cat $75",
+     "as_shown": "Canine/$95 - Feline/$75"
     },
     {
-     "item": "Office visit",
+     "item": "Income-based spay or neuter, household income 36k-45k",
+     "price": "Dog $105, cat $85",
+     "as_shown": "Canine /$105 - Feline/$85"
+    },
+    {
+     "item": "Spay/neuter deposit",
+     "price": "$65",
+     "as_shown": "$65 NON-REFUNDABLE deposit applied to balance"
+    },
+    {
+     "item": "Wellness appointment deposit",
+     "price": "$25",
+     "as_shown": "non-refundable $25 deposit applied to cost"
+    },
+    {
+     "item": "DHPP vaccine",
      "price": "$30",
-     "as_shown": "OFFICE VISIT: $30"
+     "as_shown": "DHPP Vaccine - $30"
     },
     {
-     "item": "Dental cleaning",
-     "price": "$250",
-     "as_shown": "$250 – Includes pre-op labs, up to 4 simple extractions, & post-op antibiotics"
+     "item": "FVRCP vaccine",
+     "price": "$30",
+     "as_shown": "FVRCP Vaccine - $30"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$30",
+     "as_shown": "Bordetella Vaccine - $30"
+    },
+    {
+     "item": "Rabies vaccine with tag",
+     "price": "$25",
+     "as_shown": "Rabies Vaccine w/Tag (must be at least 12wks of age) - $25"
+    },
+    {
+     "item": "Microchip",
+     "price": "$30",
+     "as_shown": "Microchip - $30"
+    },
+    {
+     "item": "Canine dental cleaning",
+     "price": "$175",
+     "as_shown": "Canine Dental (includes post-op antibiotics) - $175"
+    },
+    {
+     "item": "Feline dental cleaning",
+     "price": "$125",
+     "as_shown": "Feline Dental (includes post-op antibiotics) - $125"
+    },
+    {
+     "item": "Canine heartworm test",
+     "price": "$30",
+     "as_shown": "Canine Heartworm Test - $30"
+    },
+    {
+     "item": "Feline triple snap test",
+     "price": "$40",
+     "as_shown": "Feline Triple Snap Test - $40"
+    },
+    {
+     "item": "Fecal exam",
+     "price": "$25",
+     "as_shown": "Fecal Exam - $25"
+    },
+    {
+     "item": "Canine heartworm treatment",
+     "price": "$620",
+     "as_shown": "Flat Rate - $620"
+    },
+    {
+     "item": "Dog shot pack",
+     "price": "$75",
+     "as_shown": "K-9 Shot Pack - $75 (DHPP, Bordetella, Rabies w/Tag)"
+    },
+    {
+     "item": "Cat shot pack",
+     "price": "$50",
+     "as_shown": "Feline Shot Pack - $50 (FVRCP, Rabies w/Tag)"
+    },
+    {
+     "item": "Senior wellness panel",
+     "price": "$130",
+     "as_shown": "Senior Wellness Panel - $130"
     }
    ],
-   "booking": "By appointment only; call (409) 853-1588 or use the self-schedule client portal. $65 non-refundable deposit for surgery, applied to the bill.",
-   "hours": "Wellness Mon and Wed 8:00 am-4:30 pm by appointment; surgery Wed and 4th Monday of the month",
+   "booking": "By appointment only, no walk-ins; use the self-schedule client portal or call (409) 853-1588.",
+   "hours": "Spay and neuter surgery Wednesdays 8:30am-4:00pm and the 4th Monday of each month; wellness appointments Wednesdays 9:30am-2:45pm (clinic page); the site's About page lists wellness on Mondays and Wednesdays",
    "payment": "",
    "src": [
     "https://humanesocietyofsoutheasttexas.org/services/",
     "https://humanesocietyofsoutheasttexas.org/about-our-clinic/",
-    "https://www.hsset.org"
-   ]
+    "https://www.hsset.org",
+    "https://www.hsset.org/clinic"
+   ],
+   "checked": "December 2026"
   },
   {
    "state": "TX",
@@ -13687,6 +13767,92 @@
      "City of Wichita Falls Animal Services",
      "https://www.wichitafallstx.gov/",
      "page would not load"
+    ]
+   ]
+  },
+  "Beaumont": {
+   "date": "2026-12-23",
+   "examined": 7,
+   "searches": 9,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Humane Society of Southeast Texas Rogers' Clinic",
+     "https://www.hsset.org/clinic",
+     "updated"
+    ],
+    [
+     "Humane Society of Southeast Texas Share Food Program",
+     "https://humanesocietyofsoutheasttexas.org/pet-pantry/",
+     "already have"
+    ],
+    [
+     "Houston Humane Society Pet Pantry Beaumont event",
+     "https://www.houstonhumane.org/events/calendar/pet-pantry-beaumont",
+     "already have"
+    ],
+    [
+     "Texas Spay and Neuter Program (DSHS)",
+     "https://dshs.texas.gov/spay-neuter",
+     "already have"
+    ],
+    [
+     "Beaumont Pets Alive",
+     "https://www.beaumontpetsalive.org/",
+     "no prices or services published"
+    ],
+    [
+     "Southeast Texas Food Bank",
+     "https://www.setxfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "City of Beaumont",
+     "https://www.beaumonttexas.gov/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Bryan": {
+   "date": "2026-12-23",
+   "examined": 7,
+   "searches": 7,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Bryan Animal Center",
+     "https://bryantx.gov/animal-center",
+     "already have"
+    ],
+    [
+     "Texas A&M VMTH Small Animal Emergency Room",
+     "https://vethospital.tamu.edu/small-animal/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Texas A&M VMTH Primary Care",
+     "https://vethospital.tamu.edu/small-animal/primary-care/",
+     "not low-cost"
+    ],
+    [
+     "Texas A&M VMBS Primary Care outreach clinics",
+     "https://vetmed.tamu.edu/news/press-releases/primary-care-outreach-clinics/",
+     "no prices or services published"
+    ],
+    [
+     "Texas A&M Oncology Petco Love fund",
+     "https://vetmed.tamu.edu/news/press-releases/texas-am-petco-love-grant-renewal/",
+     "no prices or services published"
+    ],
+    [
+     "REACH Pet Health Fair (Texas A&M)",
+     "https://vetmed.tamu.edu/news/press-releases/reach-pet-health-fair/",
+     "no prices or services published"
+    ],
+    [
+     "Aggieland Humane Society",
+     "https://www.aggielandhumane.org/",
+     "already have"
     ]
    ]
   }
