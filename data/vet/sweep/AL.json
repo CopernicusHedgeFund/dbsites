@@ -984,6 +984,130 @@
     "https://stores.petco.com/al/gadsden/vaccinations-gadsden-al-1633.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Alabama Spay/Neuter Clinic",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Birmingham",
+   "street": "2721 Crestwood Blvd",
+   "zip": "35210",
+   "phone": "(205) 956-0012",
+   "website": "https://www.alspay.org/",
+   "service_area": "Central Alabama, a 16-county area; Snip Express transport pick-up points in Shelby, Jefferson-area, Blount, Bibb, Calhoun, Chilton, Etowah, Clay, Tuscaloosa, Walker and other counties",
+   "run_by": "nonprofit (501(c)(3)) spay/neuter clinic",
+   "about": "High-volume nonprofit clinic in the Birmingham area that has done spay and neuter surgery since 2008. Pets can be dropped off at the clinic, or ride the Snip Express transport truck from set pick-up points in many central Alabama counties, including a Shelby County stop. A wellness service adds vaccines, parasite prevention and heartworm and FIV/leukemia testing with no exam fee, and a financial assistance program lowers surgery costs for households on government assistance. Surgery is by appointment with prepayment. Feral cats need an appointment and must arrive in a raccoon-size trap.",
+   "services": [
+    "dog and cat spay and neuter",
+    "feral cat TNR surgeries with rabies and FVRCP vaccines and ear tip",
+    "rabies vaccination",
+    "core vaccines (wellness service)",
+    "heartworm and FIV/leukemia testing",
+    "flea control, dewormer and heartworm prevention",
+    "microchips",
+    "Snip Express transport to and from the clinic",
+    "humane trap rental for TNR"
+   ],
+   "eligibility": "Standard surgery prices are open to the public. The Low Cost Spay Neuter Financial Assistance Program (up to 3 pets per household) requires a household member to show proof of a qualifying government assistance program such as Medicaid, W.I.C., Disability or SNAP. Surgery age and size minimum is 3 months and 3 pounds. Alabama law requires a current rabies vaccination; pets that are not current are vaccinated for $16.",
+   "prices": [
+    {
+     "item": "female dog spay",
+     "price": "$145",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male dog neuter",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female cat spay",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male cat neuter",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccination (add-on)",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery add-on: in heat, pregnant cat or pregnant dog",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "surgery add-on by weight: 50+ lbs / 65+ lbs / 80+ lbs / 95+ lbs",
+     "price": "$20 / $30 / $40 / $60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Snip Express transport",
+     "price": "$10 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "financial assistance program spay or neuter (qualifying households, up to 3 pets)",
+     "price": "$25 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness vaccines",
+     "price": "$30 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness flea control and dewormer",
+     "price": "$15 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness heartworm prevention",
+     "price": "$6-$10 per dose by weight",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness heartworm or FIV/leukemia test",
+     "price": "$35 each",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam or office visit",
+     "price": "no charge",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "humane trap rental deposit (refundable)",
+     "price": "$65",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Surgery by appointment: call (205) 956-0012 or use the online request on the website; prepayment required when booking, with a $10 no-show fee without 2 business days notice. Transport bookings: 877-334-9738. Wellness walk-ins 9 AM to 12 noon Monday to Wednesday, or call to schedule; the wellness service does not treat sick or injured animals.",
+   "hours": "Mon 7:00am-4:00pm; Tue-Thu 6:30am-4:00pm (contact page lists Thursday until 5:00pm); closed Fri-Sun",
+   "open_24h_confirmed": false,
+   "payment": "Prepayment by cash, credit card, debit card, check or money order.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.alspay.org/",
+    "https://www.alspay.org/feesandservices",
+    "https://www.alspay.org/faqs",
+    "https://www.alspay.org/asnprograms",
+    "https://www.alspay.org/transport",
+    "https://www.alspay.org/wellness",
+    "https://www.alspay.org/contactus",
+    "https://www.alspay.org/prepaymentpolicy",
+    "https://www.alspay.org/tnr"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1093,6 +1217,44 @@
      "Vetco Vaccination Clinic at Petco Opelika",
      "https://stores.petco.com/al/opelika/vaccinations-opelika-al-1630.html",
      "recorded"
+    ]
+   ]
+  },
+  "Indian Springs Village": {
+   "date": "2026-12-23",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Alabama Spay/Neuter Clinic",
+     "https://www.alspay.org/",
+     "recorded"
+    ],
+    [
+     "Shelby County Animal Control",
+     "https://shelbyal.com/304/Animal-Control",
+     "no prices or services published"
+    ],
+    [
+     "BluePearl Pet Hospital Birmingham (Hoover)",
+     "https://bluepearlvet.com/hospital/birmingham-al",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Hoover",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Greater Birmingham Humane Society",
+     "https://gbhs.org/",
+     "already have"
+    ],
+    [
+     "Shelby Humane (Humane Society of Shelby County)",
+     "https://www.shelbyhumane.org/",
+     "already have"
     ]
    ]
   }
