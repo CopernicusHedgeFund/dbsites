@@ -1391,25 +1391,27 @@
    "name": "ARC Spay & Neuter Specialists (Animal Rescue Coalition)",
    "kinds": [
     "low_cost_vet",
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
    "city": "Sarasota",
-   "street": "6320 Tower Ln",
+   "street": "6320 Tower Lane",
    "zip": "34240",
    "phone": "941.957.1955",
    "website": "https://www.arcsrq.org/",
-   "service_area": "Sarasota and Manatee counties for discounted rates; open to Florida pet owners at standard income-based rates",
+   "service_area": "Sarasota and Manatee counties get the lowest discounted rates; open to Florida pet owners at standard rates",
    "run_by": "nonprofit spay/neuter clinic",
    "about": "ARC is a nonprofit spay and neuter clinic in Sarasota that says it has done over 170,000 surgeries since 1999. Surgery prices are set by household income and, for dogs, weight. Residents of Sarasota and Manatee counties, plus veterans and active-duty service members, can qualify for much lower public rates backed by county funding. ARC also runs a wellness clinic with set-price vaccines and a feral cat program. A deposit is needed to book, and dogs over 100 pounds are not accepted.",
    "services": [
-    "spay and neuter for dogs and cats",
-    "wellness clinic with exams and vaccines",
-    "heartworm and FeLV/FIV testing",
-    "flea, tick and heartworm prevention",
-    "feral cat program"
+    "dog and cat spay and neuter",
+    "low-cost vaccines at wellness clinics",
+    "wellness exams",
+    "heartworm and FeLV/FIV tests",
+    "feral cat TNVR by appointment",
+    "free trap rental"
    ],
-   "eligibility": "Income-based rates need the first page of a Form 1040, disability documentation or proof of government assistance, plus a matching driver's license; without proof the standard rate applies. Sarasota County discount: residents on Food Stamps, SSI, SSDI, WIC, Medicaid or Free School Lunch. Manatee County discount: residents on Food Stamps, WIC or Medicaid. Active-duty and veterans get 50% off surgery. Dogs over 100 lbs are not accepted.",
+   "eligibility": "Standard rates are tiered by household income (under $75,000 or $75,000 and over) with the first page of Form 1040 as proof; without it the standard rate is charged. Discounted rates are for qualifying Sarasota and Manatee county residents (Sarasota qualifiers: Food Stamps, SSI, SSDI, WIC, Medicaid or Free School Lunch) and for military veterans and active duty service members. Dogs over 100 lbs are not accepted. Rabies vaccine proof required or $20 charged.",
    "prices": [
     {
      "item": "female cat spay, household income under $75,000",
@@ -1422,27 +1424,47 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "surgery for Sarasota County residents who qualify (plus $10 county tag and rabies if needed)",
+     "item": "male dog neuter 0-25 lb, household income under $75,000",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female dog spay 0-25 lb, household income under $75,000",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "discounted spay/neuter, Sarasota County qualifying resident",
      "price": "$25",
      "as_shown": "December 2026"
     },
     {
-     "item": "surgery for qualifying Manatee County residents",
+     "item": "discounted spay/neuter, Manatee County qualifying resident",
      "price": "Free",
      "as_shown": "December 2026"
     },
     {
-     "item": "wellness exam",
+     "item": "exam at wellness clinic",
      "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine 1 year / 3 year",
-     "price": "$20 / $30",
+     "item": "rabies vaccine 1 year",
+     "price": "$20",
      "as_shown": "December 2026"
     },
     {
-     "item": "DHPP, bordetella, lepto or FVRCP vaccine (each)",
+     "item": "rabies vaccine 3 year",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DHPP vaccine",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
      "price": "$20",
      "as_shown": "December 2026"
     },
@@ -1450,24 +1472,20 @@
      "item": "heartworm test",
      "price": "$20",
      "as_shown": "December 2026"
-    },
-    {
-     "item": "FeLV/FIV test",
-     "price": "$30",
-     "as_shown": "December 2026"
     }
    ],
-   "booking": "Book online or call; a $50 deposit is credited toward the services.",
-   "hours": "Mon-Fri 8am-5pm; Sat-Sun closed",
+   "booking": "Book online through the clinic's scheduler or call 941.957.1955 (text 941.321.1600). A $50 deposit holds a surgery or wellness appointment and is credited to the bill. December wellness clinic dates were 3rd, 11th and 18th. Feral cat surgeries are by appointment Monday-Thursday.",
+   "hours": "Mon-Fri 8 am - 5 pm; closed Saturday and Sunday",
    "open_24h_confirmed": false,
-   "payment": "Accepts Cherry payment plans (third-party financing).",
+   "payment": "Cherry payment plans accepted (financing provided by Cherry, not ARC). Other proof-of-income discounts applied at appointment.",
    "species": "dogs and cats",
    "src": [
     "https://www.arcsrq.org/pricing",
     "https://www.arcsrq.org/spay-neuter",
     "https://www.arcsrq.org/wellness-clinic",
     "https://www.arcsrq.org/whats-happening/december-wellness-clinics",
-    "https://www.arcsrq.org/"
+    "https://www.arcsrq.org/",
+    "https://www.arcsrq.org/feral-cat-program"
    ],
    "checked": "December 2026"
   },
@@ -9477,6 +9495,183 @@
     "https://petpalanimalclinic.com/susies-fund/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Cat Depot Cat Care Clinic",
+   "kinds": [
+    "dental",
+    "euthanasia",
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Sarasota",
+   "street": "2542 17th St",
+   "zip": "34234",
+   "phone": "941-366-CATS (2287)",
+   "website": "https://catdepot.org/clinic/",
+   "service_area": "Open to the public; the low-cost vaccine clinic and financial assistance are for Sarasota and Manatee county residents",
+   "run_by": "nonprofit cat rescue (Cat Depot)",
+   "about": "Cat Depot opened its Cat Care Clinic in 2014 as a full-service veterinary clinic just for cats and kittens, aimed at keeping veterinary care affordable so owners do not have to give up their cats. It treats sick and well cats, does surgery including spay/neuter, dental work, microchips and euthanasia. Periodic low-cost vaccine clinics are limited to Sarasota and Manatee residents.",
+   "services": [
+    "sick and wellness exams",
+    "spay and neuter surgery",
+    "vaccinations",
+    "microchips",
+    "dental cleaning and surgery",
+    "lab work, ultrasound and radiology",
+    "euthanasia services",
+    "emergency care and pain management"
+   ],
+   "eligibility": "Clinic is open to the public for cats and kittens. Low-cost vaccine clinic: cats four months and older, Sarasota and Manatee residents only, appointment required.",
+   "prices": [
+    {
+     "item": "low-cost vaccine clinic package: 1-year rabies, FVRCP, microchip and brief exam",
+     "price": "$55",
+     "as_shown": "December 2026 (page listed a Saturday, January 16, 2026 clinic date)"
+    }
+   ],
+   "booking": "Call 941-366-CATS (2287) ahead for an appointment, or use the callback form on the vaccine clinic page.",
+   "hours": "Mon-Sat 8:00 AM - 5:00 PM",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats and kittens",
+   "src": [
+    "https://catdepot.org/clinic/",
+    "https://catdepot.org/low-cost-cat-vaccine-clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Cat Depot Safety Net Programs and Veterinary Assistance Fund",
+   "kinds": [
+    "bill_help",
+    "pet_food"
+   ],
+   "city": "Sarasota",
+   "street": "2542 17th St",
+   "zip": "34234",
+   "phone": "941-366-2404",
+   "website": "https://catdepot.org/services/safety-net-programs/",
+   "service_area": "Sarasota and Manatee counties",
+   "run_by": "nonprofit cat rescue (Cat Depot)",
+   "about": "Cat Depot's Safety Net Programs are meant for cat owners in crisis, so that a cat does not have to be given up because of money or circumstances. Help can include veterinary financial assistance through the Cat Care Clinic, cat food and supplies, behavioral support, temporary housing for cats and kittens, rental deposit assistance and transportation. Applicants must live in Sarasota or Manatee county and show ID and income proof. Availability depends on current resources and is decided case by case",
+   "services": [
+    "veterinary financial assistance (Veterinary Assistance Fund)",
+    "cat food and critical supplies",
+    "behavioral support",
+    "temporary housing for cats",
+    "pet rental deposit assistance",
+    "transportation"
+   ],
+   "eligibility": "Qualified Sarasota or Manatee county residents. Photo ID and proof of income required, such as a state or federal welfare program, SNAP, Social Security plus annual income proof, SSI disability, Medicaid, unemployment proof, or income proof for each household member.",
+   "prices": [],
+   "booking": "Complete the Safety Net Application on the website; a staff member responds.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://catdepot.org/services/safety-net-programs/",
+    "https://catdepot.org/clinic/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Cat Depot Food Bank",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Sarasota",
+   "street": "2542 17th St",
+   "zip": "34234",
+   "phone": "941-366-2404",
+   "website": "https://catdepot.org/food-bank/",
+   "service_area": "Sarasota and Manatee counties",
+   "run_by": "nonprofit cat rescue (Cat Depot)",
+   "about": "Cat Depot runs what it describes as the area's largest food bank for household and community cats. It is free to income-qualified residents of Sarasota and Manatee counties and to caregivers of managed community cat colonies, and it feeds about 1,500 cats a month with roughly 3,000 pounds of food, all from donated wet and dry cat food. Pickup is on the last Saturday of each month and requires pre-approval through the Safety Net application",
+   "services": [
+    "free cat food for income-qualified households",
+    "food for managed community cat colony caregivers"
+   ],
+   "eligibility": "Free to income-qualified residents of Sarasota and Manatee counties and to caregivers of managed community cat colonies; must be pre-approved.",
+   "prices": [],
+   "booking": "Complete the Safety Net Application. Food bank is held the last Saturday of every month; pre-approval required to attend.",
+   "hours": "Food bank: last Saturday of every month",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://catdepot.org/food-bank/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Cat Depot Community Cat TNVR Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Sarasota",
+   "street": "2542 17th St",
+   "zip": "34234",
+   "phone": "941-366-2404",
+   "website": "https://catdepot.org/community-cats/",
+   "service_area": "Sarasota, Manatee and DeSoto counties",
+   "run_by": "nonprofit cat rescue (Cat Depot)",
+   "about": "Cat Depot offers trap-neuter-vaccinate-return for unowned, free-roaming community cats, whether friendly or feral, living in Sarasota and Manatee counties. The goal is no cost to caretakers, depending on grant and donation funding. Each cat gets spay or neuter surgery, rabies and FVRCP vaccines and an ear tip, and optional extras cost more. Owned pet cats are not eligible for this program and are seen at the public Cat Care Clinic instead. Being brought in does not guarantee a cat is returned outdoors",
+   "services": [
+    "free spay/neuter for unowned community cats",
+    "rabies vaccination",
+    "FVRCP vaccination",
+    "ear tipping"
+   ],
+   "eligibility": "Unowned community cats in Sarasota and Manatee counties only (the home page also names DeSoto); not for pet cats. Bringing a cat does not guarantee return outdoors.",
+   "prices": [],
+   "booking": "Schedule through the Community Cats page on the website.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://catdepot.org/community-cats/",
+    "https://catdepot.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "BluePearl Pet Hospital Sarasota 24/7 Emergency and Specialty",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Sarasota",
+   "street": "7414 South Tamiami Trail",
+   "zip": "34231",
+   "phone": "941.923.7260",
+   "website": "https://bluepearlvet.com/hospital/sarasota-fl/specialties-services/emergency-medicine/",
+   "service_area": "Sarasota and surrounding area",
+   "run_by": "BluePearl Pet Hospital (private emergency and specialty hospital)",
+   "about": "BluePearl Pet Hospital in Sarasota is an emergency and specialty animal hospital. Its own page lists emergency care as available 24/7, while specialty care is by appointment. The emergency team handles common urgent problems such as accidents and trauma, bleeding, bloat, collapse, difficulty breathing, ingestion of poisons or objects, seizures, and vomiting and diarrhea. Prices are not published on the page, and the hospital lists CareCredit as a way to pay on its site menu",
+   "services": [
+    "24/7 emergency care",
+    "specialty care by appointment"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk in for emergencies or call 941.923.7260.",
+   "hours": "Emergency: 24/7",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://bluepearlvet.com/hospital/sarasota-fl/specialties-services/emergency-medicine/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -12576,6 +12771,97 @@
     [
      "Florida Department of Health in Highlands County rabies page",
      "https://highlands.floridahealth.gov/programs-and-services/environmental-health/rabies-surveillance/rabies.html",
+     "page would not load"
+    ]
+   ]
+  },
+  "Sarasota": {
+   "date": "2026-12-23",
+   "examined": 7,
+   "searches": 10,
+   "records_now": 7,
+   "outcomes": [
+    [
+     "ARC Spay & Neuter Specialists",
+     "https://www.arcsrq.org/",
+     "updated"
+    ],
+    [
+     "Humane Society of Sarasota County",
+     "https://www.hssc.org/",
+     "already have"
+    ],
+    [
+     "Cat Depot",
+     "https://catdepot.org/",
+     "recorded"
+    ],
+    [
+     "BluePearl Pet Hospital Sarasota",
+     "https://bluepearlvet.com/hospital/sarasota-fl/specialties-services/emergency-medicine/",
+     "recorded"
+    ],
+    [
+     "Sarasota County Sheriff Animal Services",
+     "https://www.sarasotasheriff.org/programs_and_amp_services/animal_services",
+     "no prices or services published"
+    ],
+    [
+     "All Faiths Food Bank",
+     "https://www.allfaithsfoodbank.org/",
+     "no prices or services published"
+    ],
+    [
+     "Pets of the Homeless",
+     "https://petsofthehomeless.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Wesley Chapel": {
+   "date": "2026-12-23",
+   "examined": 8,
+   "searches": 14,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Planned Pethood Wesley Chapel",
+     "https://www.plannedpethood.com/",
+     "already have"
+    ],
+    [
+     "Pasco County Animal Services",
+     "https://www.pascocountyfl.net/278/Animal-Services",
+     "already have"
+    ],
+    [
+     "Vetco at Petco Wesley Chapel",
+     "https://stores.petco.com/fl/wesleychapel/vet-hospital-wesleychapel-fl-1733.html",
+     "not low-cost"
+    ],
+    [
+     "Livewell Animal Hospital of Wesley Chapel",
+     "https://www.livewellanimal.com/our-locations/wesley-chapel-fl/wesley-chapel/",
+     "not low-cost"
+    ],
+    [
+     "Thrive Wholistic Veterinary Care",
+     "https://www.thrivepetvet.com/",
+     "not low-cost"
+    ],
+    [
+     "BluePearl Pet Hospital Tampa",
+     "https://bluepearlvet.com/hospital/tampa-fl/specialties-services/emergency-medicine/",
+     "already have"
+    ],
+    [
+     "Veterinary Emergency Group Tampa",
+     "https://veg.com/locations/florida/tampa",
+     "page would not load"
+    ],
+    [
+     "Tip My Ear TNR & Rescue",
+     "https://www.tipmyear.org/",
      "page would not load"
     ]
    ]
