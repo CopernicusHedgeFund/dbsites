@@ -463,6 +463,110 @@
     "https://www.louisianaspca.org/pet-care/training/resources/food-pantry/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Low Cost Animal Medical Center",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter",
+    "vaccines",
+    "dental",
+    "microchip"
+   ],
+   "city": "New Orleans",
+   "street": "4300 Washington Ave",
+   "zip": "70125",
+   "phone": "504-444-1124",
+   "website": "https://www.lowcostanimal.org/",
+   "service_area": "New Orleans area; honors the Jefferson Parish spay/neuter voucher program for Jefferson Parish residents (including Kenner)",
+   "run_by": "501(c)(3) nonprofit veterinary clinic",
+   "about": "A nonprofit full-service clinic in New Orleans whose stated mission is affordable veterinary care and high-volume low-cost spay and neuter to reduce shelter intake. It offers wellness exams, vaccines, microchips, in-house diagnostics, dentals and soft-tissue surgery for dogs and cats, takes walk-ins for non-emergencies on weekdays, and gives reduced spay/neuter prices to Jefferson Parish residents.",
+   "services": [
+    "annual exam packages with vaccines",
+    "puppy and kitten visits",
+    "spay and neuter",
+    "microchipping",
+    "in-house bloodwork and diagnostics",
+    "dental cleanings and extractions",
+    "digital x-rays",
+    "heartworm treatment and prevention",
+    "soft tissue surgery"
+   ],
+   "eligibility": "Rabies vaccination proof (certificate or medical record, not a tag label) is required for all procedures. Jefferson Parish residents get the voucher-program spay/neuter prices.",
+   "prices": [
+    {
+     "item": "canine neuter/spay 3-80 lbs",
+     "price": "$153.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter/spay over 80 lbs",
+     "price": "$210",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine neuter/spay, Jefferson Parish residents",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter/spay, all cats",
+     "price": "$103",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline neuter/spay, Jefferson Parish residents",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Orleans Parish feral cat spay/neuter (includes FVRCP and rabies)",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "scheduled basic exam",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in basic exam",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine annual exam package",
+     "price": "$155.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline annual exam package",
+     "price": "$147.50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dental grade 1 and 2 (consult required)",
+     "price": "starts at $465",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Schedule online or call; non-emergency walk-ins accepted Monday-Friday 8:30am-3:30pm, appointments encouraged. Surgery needs a non-refundable deposit ($50 dogs, $25 cats) applied to the bill; new clients pay a $50 deposit for annual exams.",
+   "hours": "Mon-Fri 8:30am-5:00pm; Sat 8:30am-2:00pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "Cash, debit, pet insurance, American Express, Visa, MasterCard, Discover and CareCredit; no checks; payment due at time of service, no billing options.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.lowcostanimal.org/",
+    "https://www.lowcostanimal.org/price-list",
+    "https://www.lowcostanimal.org/spay-neuter"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
