@@ -1494,38 +1494,65 @@
    "name": "Southwest Florida Spay Neuter Services",
    "kinds": [
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "mobile_clinic"
+    "mobile_clinic",
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Port Charlotte",
    "street": "941 Tamiami Trail, Suite D",
    "zip": "33953",
    "phone": "941-889-6777",
    "website": "https://swflspay.org/",
-   "service_area": "Southwest Florida; Port Charlotte clinic plus a mobile clinic; no zip code or income requirement",
+   "service_area": "Port Charlotte clinic serves pets from 7 counties; mobile clinic serves DeSoto, Hendry, Hardee, Highlands and Glades County residents; no zip code or income requirement",
    "run_by": "nonprofit 501(c)(3) clinic",
    "about": "Southwest Florida Spay Neuter Services is a nonprofit high-volume spay and neuter clinic in Port Charlotte that opened in July 2024 and says it has done over 17,000 surgeries. It serves dogs, cats and rabbits, along with rescues and feral cat groups, and also runs a mobile clinic. The clinic says there is no zip code or income qualification, though extra grant money may be available for some areas or types of pets. It does not see weekday wellness visits; vaccines and tests are given at surgery or at quarterly vaccine clinics.",
    "services": [
     "spay and neuter for dogs, cats and rabbits",
-    "vaccines at the time of surgery",
-    "heartworm and FeLV/FIV testing",
-    "microchipping",
+    "vaccines at surgery and at quarterly vaccine clinics",
+    "heartworm test",
+    "FeLV/FIV test",
     "pre-anesthetic bloodwork",
-    "mobile clinic",
-    "feral cat program"
+    "microchipping",
+    "nail trim",
+    "umbilical hernia repair",
+    "mobile spay/neuter clinic",
+    "TNVR for community cats"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Book online for the Port Charlotte clinic or the mobile clinic from the home page; phone 941-889-6777 or info@swflspay.org. Wellness visits are not offered on weekdays; vaccines are given at surgery or at quarterly vaccine clinics.",
-   "hours": "",
+   "eligibility": "Port Charlotte clinic: no zip code or income qualification; extra grant funding may be available for some areas or pets. Mobile clinic: owner must live in DeSoto, Hendry, Hardee, Highlands or Glades County; dogs under 60 lbs and all animals under 7 years old; rescues and breeders are not eligible for the grant prices. Pets over 6 years old need bloodwork.",
+   "prices": [
+    {
+     "item": "rabies vaccine given on surgery day (pet 4 months or older with no current rabies shot)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-surgery bloodwork (CBC and chemistry) done at the clinic the morning of surgery",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral/community cat TNVR package (spay/neuter, rabies, FVRCP, ear tip, Revolt flea treatment)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental deposit (refundable)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online for the Port Charlotte clinic or the mobile clinic from swflspay.org; call 941-889-6777 or email info@swflspay.org. Port Charlotte drop-off: dogs 7:30-8:00am, cats 8:00-8:30am, rabbits 8:30-9:00am. Mobile clinic is paid in full at scheduling.",
+   "hours": "Surgery drop-off mornings (dogs 7:30-8:00am, cats 8:00-8:30am, rabbits 8:30-9:00am); no weekday wellness visits",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Mobile clinic: payment in full at scheduling, no card terminal on the van.",
    "species": "dogs, cats and rabbits",
    "src": [
     "https://swflspay.org/",
-    "https://www.awlshelter.org/low-cost-clinic"
+    "https://www.awlshelter.org/low-cost-clinic",
+    "https://swflspay.org/Feral-and-Community-Cats/",
+    "https://swflspay.org/Mobile-Clinic-Pricing/",
+    "https://swflspay.org/FAQs/"
    ],
    "checked": "December 2026"
   },
@@ -9741,6 +9768,58 @@
     "https://www.humanesocietymiami.org/low-cost-spay-and-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "FL",
+   "name": "Southwest Florida Spay Neuter Services Free and $50 TNVR for Community Cats",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Port Charlotte",
+   "street": "941 Tamiami Trail, Suite D",
+   "zip": "33953",
+   "phone": "941-889-6777",
+   "website": "https://swflspay.org/Feral-and-Community-Cats/",
+   "service_area": "Charlotte County for the free grant TNVR; clinic also serves nearby counties",
+   "run_by": "nonprofit 501(c)(3) spay/neuter clinic",
+   "about": "The Port Charlotte clinic offers trap-neuter-vaccinate-return for free-roaming cats at its clinic and mobile clinic. The package price is made possible by community grants, and a grant from St. Francis Animal Rescue and the Florida Animal Friend Grant pays for free TNVR for unowned community cats in Charlotte County. Cats must arrive in a trap, and an ear tip is required.",
+   "services": [
+    "spay/neuter",
+    "rabies vaccine",
+    "FVRCP vaccine",
+    "ear tip",
+    "Revolt flea and parasite treatment",
+    "trap rental"
+   ],
+   "eligibility": "Free TNVR is for unowned community cats in Charlotte County only, every cat in a trap. Cats not trapped or without the ear tip are charged full price.",
+   "prices": [
+    {
+     "item": "TNVR package",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "TNVR for Charlotte County community cats (grant funded)",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap rental refundable deposit",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 941-889-6777 or email info@swflspay.org for TNVR appointments. TNVR drop-off 8:00-10:00am at the Port Charlotte clinic.",
+   "hours": "TNVR drop-off 8:00-10:00am",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "free-roaming cats",
+   "src": [
+    "https://swflspay.org/Feral-and-Community-Cats/",
+    "https://swflspay.org/Port-Charlotte-Pricing/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -13028,6 +13107,49 @@
      "Space Coast Kibble Kitchen",
      "https://spacecoastkibblekitchen.blogspot.com/",
      "no prices or services published"
+    ]
+   ]
+  },
+  "Port Charlotte": {
+   "date": "2026-12-24",
+   "examined": 7,
+   "searches": 17,
+   "records_now": 3,
+   "outcomes": [
+    [
+     "Southwest Florida Spay Neuter Services",
+     "https://swflspay.org/",
+     "updated"
+    ],
+    [
+     "Veterinary Emergency Clinic Port Charlotte",
+     "https://veterinaryemergencyclinic.com/",
+     "already have"
+    ],
+    [
+     "Animal Welfare League of Charlotte County",
+     "https://www.awlshelter.org/",
+     "no prices or services published"
+    ],
+    [
+     "Charlotte County Animal Control",
+     "https://www.charlottecountyfl.gov/departments/public-safety/animal-control/",
+     "not low-cost"
+    ],
+    [
+     "Florida Department of Health in Charlotte County Rabies Prevention",
+     "https://charlotte.floridahealth.gov/programs-and-services/infectious-disease-services/rabies-prevention-program/",
+     "not low-cost"
+    ],
+    [
+     "Petco Vetco Vaccination Clinics Florida",
+     "https://stores.petco.com/vaccination-clinics/fl",
+     "no prices or services published"
+    ],
+    [
+     "Banfield Pet Hospital Port Charlotte",
+     "https://www.banfield.com/veterinarians/fl/port-charlotte/poc",
+     "not low-cost"
     ]
    ]
   }
