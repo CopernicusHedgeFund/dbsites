@@ -684,6 +684,7 @@
    "state": "AR",
    "name": "Jonesboro Animal Services",
    "kinds": [
+    "microchip",
     "spay_neuter",
     "vaccines"
    ],
@@ -692,24 +693,35 @@
    "zip": "72401",
    "phone": "870-935-3920",
    "website": "https://www.jonesboroar.gov/132/Animal-Control",
-   "service_area": "Jonesboro; low-cost clinics run with Northeast Arkansans for Animals (NAFA Rescue)",
+   "service_area": "City of Jonesboro",
    "run_by": "city animal services department",
-   "about": "The City of Jonesboro's animal shelter and animal control department. Besides adoptions, it says it partners with the rescue group Northeast Arkansans for Animals (NAFA) to hold low-cost vaccination clinics and low-cost cat neuter clinics. A past clinic listing on the city calendar shows pre-registration was required and walk-ins were not accepted. Dogs adopted from the shelter can be microchipped for an added fee.",
+   "about": "The city animal services department runs the Jonesboro shelter, investigates cruelty, bite and attack reports, and cares for stray, abused and surrendered animals. It partners with Northeast Arkansans for Animals (NAFA) on low-cost vaccination clinics and low-cost cat neuter clinics, and offers free training and socialization classes. Adopted cats and dogs go home spayed or neutered with a rabies vaccine and worm treatment. Microchips are offered only for dogs adopted from the shelter. The office handles adoptions by appointment.",
    "services": [
-    "low-cost pet vaccination clinics with NAFA",
+    "low-cost vaccination clinics with NAFA",
     "low-cost cat neuter clinics with NAFA",
-    "microchipping for dogs adopted from the shelter"
+    "free training and socialization classes",
+    "adoptions with spay/neuter, rabies vaccine and worming included"
    ],
    "eligibility": "",
    "prices": [
     {
-     "item": "microchip with lifetime registration (added to an adoption)",
-     "price": "$10.00",
+     "item": "cat adoption fee",
+     "price": "$100.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog adoption fee",
+     "price": "$125.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip with adoption",
+     "price": "$10.00 additional",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the shelter for clinic information; a past city-listed vaccination clinic required pre-registration online or by email to NAFA, with no walk-ins.",
-   "hours": "Mon-Fri 8:00 am-5:00 pm (adoption viewing Mon-Fri 1:00 pm-4:00 pm)",
+   "booking": "Call the office; after hours call 870-935-5553. Clinic dates are posted on the department Facebook page.",
+   "hours": "Mon-Fri 8:00am-5:00pm; adoption and visiting Mon-Fri 1:00pm-4:00pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
