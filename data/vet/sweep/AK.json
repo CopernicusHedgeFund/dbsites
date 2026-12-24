@@ -219,27 +219,27 @@
    "state": "AK",
    "name": "Juneau Animal Rescue",
    "kinds": [
-    "vaccines",
-    "microchip"
+    "microchip",
+    "vaccines"
    ],
    "city": "Juneau",
    "street": "7705 Glacier Highway",
    "zip": "99801",
    "phone": "(907) 789-0260",
    "website": "https://www.juneauanimalrescue.org/",
-   "service_area": "Juneau and the City and Borough of Juneau",
-   "run_by": "private nonprofit shelter (also contracted for city animal control)",
-   "about": "A nonprofit shelter founded in 1963 that holds a public vaccine and microchip clinic every Tuesday. Most vaccines and the microchip are a flat $40 each, with a dog distemper/leptospirosis combo at $45, plus deworming, flea and tick treatment and nail trims as add-ons. A $40 deposit is taken when booking and counts toward services on the day.",
+   "service_area": "Juneau (City and Borough of Juneau)",
+   "run_by": "nonprofit animal shelter",
+   "about": "Juneau's animal shelter, a nonprofit that also provides animal control for the City and Borough of Juneau, runs a public vaccine and microchip clinic every Tuesday. Owners request an appointment through an online booking form, staff call back within a day, and a deposit is credited toward the services received on the appointment day. Rabies vaccination is required for dogs, cats and ferrets, and Juneau dogs over six months old must be licensed. Deworming, flea and tick treatment and nail trims are offered as add-ons.",
    "services": [
     "rabies vaccine for dogs, cats and ferrets",
-    "dog bordetella, distemper (DHPP) and leptospirosis vaccines",
-    "cat FVRCP and FeLV vaccines",
+    "DHPP, Bordetella and leptospirosis vaccines for dogs",
+    "FVRCP and FeLV vaccines for cats",
     "microchips",
     "deworming",
     "flea and tick treatment",
-    "nail trim as an add-on to a vaccine visit"
+    "nail trims"
    ],
-   "eligibility": "Dogs, cats and ferrets must be current on rabies or get the rabies vaccine at the visit. Dogs over 6 months old living in Juneau more than 30 days must be licensed and a license is bought at the appointment if needed.",
+   "eligibility": "Dogs, cats and ferrets must be current on rabies or get the vaccine at the visit; dogs over 6 months living in Juneau over 30 days must be licensed.",
    "prices": [
     {
      "item": "microchip",
@@ -247,17 +247,17 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "rabies vaccine (dogs, cats, ferrets)",
+     "item": "rabies vaccine",
      "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "bordetella vaccine (dogs)",
+     "item": "Bordetella vaccine (dogs)",
      "price": "$40",
      "as_shown": "December 2026"
     },
     {
-     "item": "distemper (DHPP) vaccine (dogs)",
+     "item": "DHPP vaccine (dogs)",
      "price": "$40",
      "as_shown": "December 2026"
     },
@@ -267,7 +267,7 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "distemper (DHPP)/leptospirosis combo (dogs)",
+     "item": "DHPP/leptospirosis combo (dogs)",
      "price": "$45",
      "as_shown": "December 2026"
     },
@@ -282,30 +282,26 @@
      "as_shown": "December 2026"
     },
     {
-     "item": "deworming (dog/cat)",
+     "item": "deworming",
      "price": "$10-$30",
      "as_shown": "December 2026"
     },
     {
-     "item": "flea and tick (dog/cat)",
+     "item": "flea and tick",
      "price": "$25-$35",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "nail trim (add-on to a vaccine visit)",
-     "price": "$30",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Fill out the online booking form (or the PDF form emailed to the shelter); staff contact you within 24 hours to schedule. A $40 deposit is required and is applied to the services; reschedule at least 24 hours ahead to keep it.",
-   "hours": "Vaccine clinic Tuesdays, 11:30 AM - 1:30 PM; shelter office Monday-Saturday 9:30am-5:30pm, closed Sunday",
+   "booking": "Complete the online booking form; staff contact you within 24 hours; a $40 deposit is required and applied to services; reschedule at least 24 hours ahead to keep it.",
+   "hours": "Vaccine clinic Tuesdays 11:30 AM - 1:30 PM; office Mon-Sat 9:30am-5:30pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs, cats and ferrets",
    "src": [
     "https://www.juneauanimalrescue.org/vaccine--microchip-clinics.html",
     "https://www.juneauanimalrescue.org/vaccine-booking.html",
-    "https://www.juneauanimalrescue.org/programs--services.html"
+    "https://www.juneauanimalrescue.org/programs--services.html",
+    "https://www.juneauanimalrescue.org/contact-us.html"
    ],
    "checked": "December 2026"
   },
