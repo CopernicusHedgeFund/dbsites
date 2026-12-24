@@ -685,6 +685,7 @@
    "name": "Jonesboro Animal Services",
    "kinds": [
     "microchip",
+    "pet_food",
     "spay_neuter",
     "vaccines"
    ],
@@ -699,36 +700,37 @@
    "services": [
     "low-cost vaccination clinics with NAFA",
     "low-cost cat neuter clinics with NAFA",
-    "free training and socialization classes",
-    "adoptions with spay/neuter, rabies vaccine and worming included"
+    "pet food for owners in need (donation-supplied)",
+    "adoption with spay or neuter, rabies vaccine and worm treatment included"
    ],
    "eligibility": "",
    "prices": [
     {
-     "item": "cat adoption fee",
+     "item": "cat adoption fee (includes spay or neuter and rabies vaccine)",
      "price": "$100.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "dog adoption fee",
+     "item": "dog adoption fee (includes spay or neuter, rabies, parvo and distemper vaccines)",
      "price": "$125.00",
      "as_shown": "December 2026"
     },
     {
-     "item": "microchip with adoption",
+     "item": "microchip for an adopted pet, with lifetime registration",
      "price": "$10.00 additional",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the office; after hours call 870-935-5553. Clinic dates are posted on the department Facebook page.",
-   "hours": "Mon-Fri 8:00am-5:00pm; adoption and visiting Mon-Fri 1:00pm-4:00pm",
+   "booking": "Call 870-935-3920. The office is closed to walk-in visitors and does adoptions by appointment; after hours call police dispatch.",
+   "hours": "Mon-Fri 8:00 am-5:00 pm; adoption visits Mon-Fri 1:00 pm-4:00 pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.jonesboroar.gov/132/Animal-Control",
     "https://www.jonesboroar.gov/Calendar.aspx?EID=1761",
-    "https://www.jonesboroar.gov/Faq.aspx?QID=204"
+    "https://www.jonesboroar.gov/Faq.aspx?QID=204",
+    "https://www.astate.edu/about/news/pre-veterinary-club-pet-food-drive-nets-over-1000-pounds-of-donated-items.html"
    ],
    "checked": "December 2026"
   },
@@ -747,20 +749,34 @@
    "run_by": "city animal services department with the nonprofit NLR Friends of Animals",
    "about": "The City of North Little Rock animal shelter in Burns Park works with the nonprofit NLR Friends of Animals, which runs a program that lets city residents have their pets spayed or neutered at a reduced cost. Details are given by Animal Services on request. The city has also advertised a one-day free spay and neuter clinic for dogs held at the shelter on May 15, 2026, with registration by QR code; that event required proof of vaccination and excluded aggressive dogs, dogs over 70 pounds, dogs over 7 years old and cats. The shelter also takes owner surrenders from city residents for a $20 fee.",
    "services": [
-    "reduced-cost spay and neuter program for North Little Rock residents",
-    "animal shelter adoptions (adoption fee includes spay/neuter)"
+    "reduced-cost spay and neuter through NLR Friends of Animals",
+    "free animal traps for residents",
+    "adoption with spay or neuter included"
    ],
-   "eligibility": "The program is described as helping North Little Rock residents; no income limits are published on the page.",
-   "prices": [],
-   "booking": "Contact Animal Services at 501-791-8577 for information on the spay/neuter program.",
-   "hours": "Office Mon-Fri 8:30am-5pm; adoption hours Mon-Fri 12:30pm-5pm and Sat 12pm-4pm (phones not answered on Saturdays)",
+   "eligibility": "The reduced-cost program is for North Little Rock residents; the city's past free clinic excluded rescues and shelters.",
+   "prices": [
+    {
+     "item": "yearly city license, sterilized pet",
+     "price": "$5",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "yearly city license, unsterilized pet",
+     "price": "$30",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call Animal Services at 501-791-8577 for program details.",
+   "hours": "Office Mon-Fri 8:30 am-5:00 pm; adoption Mon-Fri 12:30 pm-5:00 pm and Sat 12:00 pm-4:00 pm (phones not answered Saturdays)",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://nlr.ar.gov/departments/animal-services/animal-shelter/",
     "https://nlr.ar.gov/departments/animal-services/animal-control/",
-    "https://nlr.ar.gov/?p=20367"
+    "https://nlr.ar.gov/?p=20367",
+    "https://nlr.ar.gov/departments/animal-services/",
+    "https://nlr.ar.gov/event/free-spay-and-neuter-canine-clinic/"
    ],
    "checked": "December 2026"
   },
