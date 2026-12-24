@@ -52,6 +52,7 @@
    "name": "Humane Society of Western Montana",
    "kinds": [
     "bill_help",
+    "euthanasia",
     "low_cost_vet",
     "microchip",
     "pet_food",
@@ -63,20 +64,71 @@
    "zip": "59804",
    "phone": "(406) 549-3934",
    "website": "https://myhswm.org/",
-   "service_area": "Missoula area",
+   "service_area": "Missoula and western Montana",
    "run_by": "nonprofit humane society",
    "about": "The Humane Society of Western Montana in Missoula runs a clinic with spay and neuter surgery when staffing allows, walk-in vaccine clinics announced on its calendar, walk-in microchipping, a pet food pantry for people in need and for feral cat colony caregivers, and the Nandi & Friends fund that gives one-time partial help with a vet bill. Spay and neuter pricing is a flat package that includes vaccines, a microchip and a nail trim, and payment is required to book. Pets are dropped off in the morning and go home the same day.",
    "services": [
+    "spay and neuter for dogs and cats",
+    "annual vaccines and rabies vaccine",
+    "walk-in vaccine clinics",
+    "community microchipping",
+    "on-site pet cremation",
     "pet food pantry",
-    "collars, leashes and bowls",
-    "supplies for feral cat colony caregivers"
+    "feral cat colony spay and neuter assistance",
+    "financial assistance application"
    ],
-   "eligibility": "",
-   "prices": [],
-   "booking": "Knock or call (406) 549-3934 during business hours to be let in.",
+   "eligibility": "Surgery requires dogs and cats to be up to date on vaccines or to receive them at the visit. Payment is required to book. Feral cat assistance: apply by email.",
+   "prices": [
+    {
+     "item": "cat spay or neuter, includes vaccines, rabies, microchip, nail trim",
+     "price": "$125",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter, same package",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay, same package",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community microchip",
+     "price": "$20 per pet",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, pets 0-30 lbs",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, pets 31-50 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, pets 51-100 lbs",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, pets 100-150 lbs",
+     "price": "$190",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cremation, pets over 150 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book surgery online through the clinic calendar and registration form, or call (406) 549-3934. Drop-off 8:15am-8:45am, pickup 4:30pm-5:00pm same day. Walk-in vaccine clinics are posted on the events calendar.",
    "hours": "Wed-Sun 1pm-6pm; closed Mon, Tue and major holidays",
    "open_24h_confirmed": false,
-   "payment": "",
+   "payment": "Payment is required to make a surgery appointment. The site says to call if you cannot afford cremation, and has a financial assistance application.",
    "species": "dogs and cats",
    "src": [
     "https://myhswm.org/spay-neuter-services/",
@@ -84,7 +136,13 @@
     "https://myhswm.org/microchipping/",
     "https://myhswm.org/pet-food-pantry/",
     "https://myhswm.org/veterinary-financial-assistance/",
-    "https://myhswm.org/contact-us/"
+    "https://myhswm.org/contact-us/",
+    "https://myhswm.org/spay-neuter-services",
+    "https://myhswm.org/vaccinations",
+    "https://myhswm.org/microchipping",
+    "https://myhswm.org/cremation",
+    "https://myhswm.org/financial-assistance",
+    "https://myhswm.org/events/vaccine-clinic-missoula-county-fairgrounds"
    ],
    "checked": "December 2026"
   },
