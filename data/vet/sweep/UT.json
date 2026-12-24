@@ -657,6 +657,44 @@
     "https://utahdhhs.211utah.org/provider/street-dawg-crew-utah"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Ruff Haven Crisis Sheltering",
+   "kinds": [
+    "pet_food",
+    "euthanasia"
+   ],
+   "city": "Salt Lake City",
+   "street": "264 S. Glendale St. (1135 W.) #100",
+   "zip": "84104",
+   "phone": "(801) 251-6765",
+   "website": "https://www.ruffhaven.org/",
+   "service_area": "Salt Lake City area; pet owners in Utah",
+   "run_by": "nonprofit crisis sheltering organization",
+   "about": "Ruff Haven helps Utah pet owners in crisis keep their animals. Besides temporary crisis sheltering, it runs a pet food pantry that requires a short intake with staff, a Hercules Compassionate Pet Euthanasia Program that is free or low cost for owners facing financial hardship, a referral-only urgent care program with volunteer veterinarians, and free grooming for low-income dog owners. All visits are by appointment and it is not a 24-hour facility.",
+   "services": [
+    "pet food pantry (intake required, pickup)",
+    "free or low-cost euthanasia for owners in financial hardship",
+    "one-time urgent care by referral (exams, diagnostics, minor illness and injury)",
+    "free dog grooming for low-income owners",
+    "crisis sheltering for pets"
+   ],
+   "eligibility": "Pet food pantry: no walk-ins, must complete an application and intake meeting; it cannot serve community cat colonies. Euthanasia program: owners facing financial hardship with a pet that has a terminal illness, significant pain or poor quality of life; Ruff Haven must authorize the procedure. Urgent care: appointment only through a referral from a case manager, outreach worker or partner agency; one-time use, no surgery or hospitalization.",
+   "prices": [],
+   "booking": "Pet pantry: apply on the website, text 801-613-2198 or email petpantry@ruffhaven.org. Urgent care: advocate referral form. Euthanasia: apply through the program page; Ruff Haven refers to a partner veterinary clinic.",
+   "hours": "By appointment only",
+   "open_24h_confirmed": false,
+   "payment": "Euthanasia program asks owners to look at financing such as CareCredit or Scratchpay first if they can pay.",
+   "species": "dogs and cats",
+   "src": [
+    "https://ruffhaven.org/petpantry",
+    "https://www.ruffhaven.org/euthanasia",
+    "https://www.ruffhaven.org/urgentcare",
+    "https://www.ruffhaven.org/grooming",
+    "https://www.ruffhaven.org/faqs"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -900,6 +938,97 @@
      "Advanced Veterinary Care Emergency Care",
      "https://www.thrivepetcare.com/locations/utah/salt-lake-city/advanced-veterinary-care",
      "page would not load"
+    ]
+   ]
+  },
+  "Holladay": {
+   "date": "2026-12-24",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Sploot Veterinary Care Holladay",
+     "https://www.splootvets.com/locations/salt-lake-city/holladay",
+     "not low-cost"
+    ],
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/clinic-locations/murray-clinic",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah End-of-Life Services",
+     "https://www.utahhumane.org/?p=944",
+     "already have"
+    ],
+    [
+     "Street Dawg Crew of Utah",
+     "https://streetdawgcrew.org/",
+     "already have"
+    ],
+    [
+     "Ruff Haven Crisis Sheltering",
+     "https://www.ruffhaven.org/",
+     "recorded"
+    ],
+    [
+     "MedVet Salt Lake City",
+     "https://www.medvet.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Orem": {
+   "date": "2026-12-24",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Orem Animal Control",
+     "https://orem.gov/animal-control",
+     "no prices or services published"
+    ],
+    [
+     "South Utah Valley Animal Shelter",
+     "https://suvas.org/",
+     "no prices or services published"
+    ],
+    [
+     "North Utah Valley Animal Shelter",
+     "https://www.nuvas.org/",
+     "page would not load"
+    ],
+    [
+     "Ruff Haven Crisis Sheltering",
+     "https://www.ruffhaven.org/",
+     "recorded"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/clinic-locations/murray-clinic",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "already have"
+    ],
+    [
+     "Springville City pet vaccination clinic (South Utah Valley Animal Shelter)",
+     "https://www.springvilleutah.gov/events/pet-vaccination-and-licensing-clinic/",
+     "no prices or services published"
     ]
    ]
   }
