@@ -1227,6 +1227,39 @@
     "https://gbhs.org/petresources"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Save A Stray (Mobile) Low-Cost Spay/Neuter and TNR",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Mobile",
+   "street": "513 W I-65 Service Rd N",
+   "zip": "36604",
+   "phone": "",
+   "website": "https://www.mobilepubliclibrary.org/community-resources/save-stray",
+   "service_area": "Mobile area",
+   "run_by": "nonprofit",
+   "about": "Save A Stray runs low-cost spay and neuter surgery days in Mobile and a trap-neuter-return program that loans traps and arranges neutering and ear-tipping of community cats at a low-cost clinic. The program says the surgeries are only affordable because donations supplement the cost. Households with Medicaid can request a surgery by email with a Medicaid card; everyone else books an appointment online and pays a deposit to hold a spot because demand is high.",
+   "services": [
+    "low-cost spay and neuter surgery for dogs under 50 lbs and easily handled family pets",
+    "trap-neuter-return program with trap loans",
+    "ear tipping of community cats",
+    "Medicaid household surgery scheduling"
+   ],
+   "eligibility": "Dogs must be under 50 lbs and family pets must be easily handled; aggressive dogs and feral cats are not accepted for owned-pet surgery at this time. Households with Medicaid can book by email with a Medicaid card.",
+   "prices": [],
+   "booking": "Medicaid households email mobilealspayneuter@gmail.com with a Medicaid card; everyone else books an appointment online and pays a non-refundable deposit to hold a spot (deposit becomes a donation if the appointment is missed or cancelled). Choose the location carefully, as spaces are limited.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Non-refundable deposit required to hold a surgery spot for non-Medicaid appointments.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.mobilepubliclibrary.org/community-resources/save-stray"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1526,6 +1559,82 @@
      "Nave Veterinary Emergency Madison",
      "https://www.nave-vet.com/",
      "page would not load"
+    ]
+   ]
+  },
+  "Mobile": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Save A Stray (Mobile)",
+     "https://www.mobilepubliclibrary.org/community-resources/save-stray",
+     "recorded"
+    ],
+    [
+     "Mobile SPCA",
+     "https://www.mobilepubliclibrary.org/community-resources/mobile-spca",
+     "already have"
+    ],
+    [
+     "Mobile County Animal Shelter spay and neuter page",
+     "https://mobilecountyal.gov/government/departments/animal-control/spay-and-neuter-your-pets",
+     "no prices or services published"
+    ],
+    [
+     "MedVet Mobile",
+     "https://www.medvet.com/?p=478",
+     "not low-cost"
+    ],
+    [
+     "Prichard Poochies pet vaccine clinic listing",
+     "https://www.mobilecountyal.gov/community_events/pet-vaccine-clinic-2024-01-13/",
+     "no prices or services published"
+    ],
+    [
+     "Mobile County Animal Services",
+     "https://mobilecountyal.gov/government/departments/animal-control/animal-services",
+     "no prices or services published"
+    ]
+   ]
+  },
+  "Anniston": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Calhoun County Snip-It Ticket Spay/Neuter Program",
+     "https://calhouncounty.org/animal/index.html",
+     "already have"
+    ],
+    [
+     "Calhoun County Animal Control",
+     "https://calhouncountyal.gov/animal/",
+     "already have"
+    ],
+    [
+     "VCA Animal Medical Center of NE Alabama",
+     "https://vcahospitals.com/animal-medical-center-ne-al/hospital",
+     "not low-cost"
+    ],
+    [
+     "City of Anniston animal voucher process",
+     "https://annistonal.gov/wp-content/uploads/2025/06/Animal-Voucher-Process_June-27-2025.pdf",
+     "page would not load"
+    ],
+    [
+     "Alabama Spay/Neuter Clinic",
+     "https://www.alspay.org/",
+     "already have"
+    ],
+    [
+     "Calhoun County Humane Society",
+     "https://www.petfinder.com/shelters/AL75.html",
+     "no prices or services published"
     ]
    ]
   }
