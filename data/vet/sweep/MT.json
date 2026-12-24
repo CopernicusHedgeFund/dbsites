@@ -51,56 +51,32 @@
    "state": "MT",
    "name": "Humane Society of Western Montana",
    "kinds": [
+    "bill_help",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
     "pet_food",
-    "bill_help"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Missoula",
    "street": "5930 Highway 93 S",
    "zip": "59804",
    "phone": "(406) 549-3934",
-   "website": "https://www.myhswm.org/",
-   "service_area": "Missoula and western Montana; the assistance fund is mostly limited to pets in or near the Missoula area",
-   "run_by": "nonprofit humane society, no government funding",
+   "website": "https://myhswm.org/",
+   "service_area": "Missoula area",
+   "run_by": "nonprofit humane society",
    "about": "The Humane Society of Western Montana in Missoula runs a clinic with spay and neuter surgery when staffing allows, walk-in vaccine clinics announced on its calendar, walk-in microchipping, a pet food pantry for people in need and for feral cat colony caregivers, and the Nandi & Friends fund that gives one-time partial help with a vet bill. Spay and neuter pricing is a flat package that includes vaccines, a microchip and a nail trim, and payment is required to book. Pets are dropped off in the morning and go home the same day.",
    "services": [
-    "spay and neuter clinic",
-    "walk-in vaccine clinics",
-    "walk-in microchipping",
     "pet food pantry",
-    "vet bill assistance fund",
-    "trap-neuter-return help for feral cat colonies"
+    "collars, leashes and bowls",
+    "supplies for feral cat colony caregivers"
    ],
-   "eligibility": "Pantry open to community members in need and feral cat colony caregivers. The assistance fund needs an application and a vet estimate, pays only to veterinarians, and is often limited to pets in or near Missoula; it does not cover ongoing maintenance care.",
-   "prices": [
-    {
-     "item": "cat spay or neuter (includes vaccines, microchip, nail trim)",
-     "price": "$125",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog neuter",
-     "price": "$225",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "dog spay",
-     "price": "$250",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "community microchip",
-     "price": "$20",
-     "as_shown": "December 2026"
-    }
-   ],
-   "booking": "Check the clinic calendar for open spay and neuter slots and register online, or call (406) 549-3934; the pantry is a knock-or-call visit during open hours.",
-   "hours": "Wed-Sun 1-6pm; closed Mon, Tue and major holidays",
+   "eligibility": "",
+   "prices": [],
+   "booking": "Knock or call (406) 549-3934 during business hours to be let in.",
+   "hours": "Wed-Sun 1pm-6pm; closed Mon, Tue and major holidays",
    "open_24h_confirmed": false,
-   "payment": "Payment required to book spay and neuter; the site lists CareCredit and Scratchpay as outside options.",
+   "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://myhswm.org/spay-neuter-services/",
@@ -486,6 +462,51 @@
     "https://petpawsee.org/spay-and-neuter-payment",
     "https://petpawsee.org/contact",
     "https://www.petpawsee.org/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Flathead Spay & Neuter Task Force",
+   "kinds": [
+    "low_cost_vet",
+    "spay_neuter"
+   ],
+   "city": "Columbia Falls",
+   "street": "3491 Trumble Creek Road",
+   "zip": "59912",
+   "phone": "(406) 892-7387",
+   "website": "https://flatheadspayneuter.org/",
+   "service_area": "Flathead Valley, including Kalispell and Evergreen",
+   "run_by": "nonprofit, volunteer-staffed spay and neuter clinic",
+   "about": "A nonprofit clinic in Columbia Falls that describes itself as the only nonprofit spay and neuter clinic in Montana. It offers low-cost spay and neuter surgery for pets and feral cats, aimed at low-income owners. Staff are volunteers, and only the veterinarians and vet technicians receive a token fee. Appointments are made by phone, not by email. The group asks owners who can afford a regular veterinarian to use one instead.",
+   "services": [
+    "cat spay and neuter",
+    "dog spay and neuter",
+    "feral cat colony spay and neuter"
+   ],
+   "eligibility": "Meant for low-income pet owners. The site asks people who are not low-income, or who bought a dog from a breeder or paid a high price for a designer dog, to use their own veterinarian.",
+   "prices": [
+    {
+     "item": "cat spay or neuter",
+     "price": "$35.00",
+     "as_shown": "fees effective January 2026"
+    },
+    {
+     "item": "kittens under ten weeks old, whole litter brought in with the mother who is spayed",
+     "price": "Free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the appointment line at (406) 881-4500; appointments cannot be made by email. Dog fees are quoted case by case by phone. Fees for feral cat colony caretakers are adjusted; call for details.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flatheadspayneuter.org/makeanappointment.html",
+    "https://flatheadspayneuter.org/aboutus.html",
+    "https://flatheadspayneuter.org/contactdonate.html"
    ],
    "checked": "December 2026"
   }
