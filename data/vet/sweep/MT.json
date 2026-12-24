@@ -392,6 +392,102 @@
     "https://flatheadcounty.gov/department-directory/animal/programs-and-services"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "City of Great Falls Animal Shelter",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Great Falls",
+   "street": "1010 25th Avenue NE",
+   "zip": "59404",
+   "phone": "(406) 454-2276",
+   "website": "https://greatfallsmt.net/animalshelter",
+   "service_area": "Great Falls and surrounding area",
+   "run_by": "City of Great Falls (municipal shelter)",
+   "about": "The municipal animal shelter for Great Falls houses and cares for domestic animals, handles adoptions and reunites lost pets. Its published fee list includes microchipping for $25, or $15 when done at the time a pet is reclaimed, and weight-based pet cremation open to the Great Falls community and surrounding areas. Animal control itself is run by the police department.",
+   "services": [
+    "microchipping",
+    "pet cremation by weight",
+    "adoptions with spay/neuter, microchip and vaccinations included"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchipping",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchipping at time of reclaim",
+     "price": "$15",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or kitten adoption",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog or puppy adoption",
+     "price": "$150",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the office; after-hours emergencies 406-454-8599.",
+   "hours": "Mon, Tue, Wed, Fri 12-4:30pm; Thu 2-4pm; Sat 12-4pm; Sun closed",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and other small domestic animals",
+   "src": [
+    "https://greatfallsmt.net/animalshelter",
+    "https://greatfallsmt.gov/699/Shelter-Fee-List"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Pet Paw-see Low-Cost Cat Spay and Neuter Program",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Great Falls",
+   "street": "",
+   "zip": "59406",
+   "phone": "406-231-1132",
+   "website": "https://petpawsee.org/",
+   "service_area": "Great Falls area",
+   "run_by": "all-volunteer nonprofit cat rescue (Pet Paw-See, Inc)",
+   "about": "Pet Paw-see is a volunteer, foster-based cat rescue in Great Falls that has operated since 2008. Besides placing cats in homes, it runs a low-cost spay and neuter program for the public's cats and kittens. Owners call or text to get an appointment, then pay per cat by cash, check or card. The program is for cats and kittens only.",
+   "services": [
+    "low-cost spay and neuter for cats and kittens",
+    "trap-neuter-return efforts for community cats in Great Falls"
+   ],
+   "eligibility": "Cats and kittens only; no dogs or puppies. An appointment is required for each cat before paying.",
+   "prices": [
+    {
+     "item": "cat or kitten spay/neuter (cash or check)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat or kitten spay/neuter (credit card)",
+     "price": "$53",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call or text 406-231-1132 for an appointment, then pay at PetSmart in Great Falls on a Saturday from noon to 3pm, by mailed check to Box 6491, Great Falls, MT 59406, or online by card.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "Cash, check or credit/debit card; card payments cost $3 more.",
+   "species": "cats",
+   "src": [
+    "https://petpawsee.org/spay-and-neuter-payment",
+    "https://petpawsee.org/contact",
+    "https://www.petpawsee.org/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
