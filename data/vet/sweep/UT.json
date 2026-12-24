@@ -597,6 +597,66 @@
     "https://webercountyutah.gov/Animal_Shelter/spayneuter.php"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Humane Society of Utah End-of-Life Services",
+   "kinds": [
+    "euthanasia",
+    "low_cost_vet"
+   ],
+   "city": "Murray",
+   "street": "4242 South 300 West",
+   "zip": "84107",
+   "phone": "(801) 261-2919",
+   "website": "https://www.utahhumane.org/?p=944",
+   "service_area": "Salt Lake Valley and surrounding Utah; by appointment",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Society of Utah offers euthanasia by appointment through its admissions department for pet guardians who have no access to other veterinary services, including urgent cases and a discounted fee for low-income households. Guardians cannot be present during the procedure. Communal interment is included in the fee and private cremation is available at current prices from staff. The society says its community clinic is not taking euthanasia appointments right now.",
+   "services": [
+    "discounted euthanasia for low-income guardians",
+    "urgent euthanasia",
+    "communal interment included",
+    "private cremation"
+   ],
+   "eligibility": "For guardians and pets without access to other veterinary services. Guardians must bring personal identification, proof of ownership and supporting information such as medical records. Healthy or treatable pets are not euthanized, and pets that bit someone and broke skin within 10 days cannot be accepted.",
+   "prices": [],
+   "booking": "Call (801) 261-2919 extension 214 to schedule an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "companion animals",
+   "src": [
+    "https://www.utahhumane.org/?p=944"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Street Dawg Crew of Utah",
+   "kinds": [
+    "pet_food"
+   ],
+   "city": "Salt Lake City",
+   "website": "https://streetdawgcrew.org/",
+   "service_area": "Salt Lake City; outreach events for pet owners experiencing homelessness",
+   "run_by": "nonprofit outreach group",
+   "about": "Street Dawg Crew of Utah is a Salt Lake City group that runs outreach events for pet owners who are experiencing homelessness. At those events it gives out pet food and general pet supplies from an outreach van, and no application is needed: people simply walk up to the van. The Utah 211 directory, run by the state health and human services department, lists the service and notes that Spanish is spoken.",
+   "services": [
+    "pet food distribution",
+    "general pet supplies"
+   ],
+   "eligibility": "Pet owners experiencing homelessness.",
+   "prices": [],
+   "booking": "Walk up to the outreach van at an outreach event.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://utahdhhs.211utah.org/provider/street-dawg-crew-utah"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -749,6 +809,97 @@
      "Humane Society of Utah Murray Clinic",
      "https://www.utahhumane.org/clinic-locations",
      "already have"
+    ]
+   ]
+  },
+  "Cottonwood Heights": {
+   "date": "2026-12-24",
+   "examined": 8,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/clinic-locations/murray-clinic",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah End-of-Life Services",
+     "https://www.utahhumane.org/?p=944",
+     "recorded"
+    ],
+    [
+     "VCA Animal Hospitals Urgent Care Sugar House",
+     "https://vcahospitals.com/urgent-care-sugar-house",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet",
+     "https://urgentvet.com/",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Sandy",
+     "https://www.veterinaryemergencygroup.com/locations/utah/sandy",
+     "page would not load"
+    ],
+    [
+     "Street Dawg Crew of Utah",
+     "https://streetdawgcrew.org/",
+     "recorded"
+    ]
+   ]
+  },
+  "Herriman": {
+   "date": "2026-12-24",
+   "examined": 7,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Herriman City Animal Services",
+     "https://herriman.gov/animal-services",
+     "no prices or services published"
+    ],
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Livewell Animal Hospital of Herriman",
+     "https://www.livewellanimal.com/our-locations/salt-lake-city-ut/herriman",
+     "not low-cost"
+    ],
+    [
+     "A Gentle Vet",
+     "https://www.agentlevet.com/",
+     "not low-cost"
+    ],
+    [
+     "Salt Lake County Pet Crew Pantry",
+     "https://saltlakecounty.gov/animal-services/get-owner-resources/pet-crew-pantry",
+     "page would not load"
+    ],
+    [
+     "Advanced Veterinary Care Emergency Care",
+     "https://www.thrivepetcare.com/locations/utah/salt-lake-city/advanced-veterinary-care",
+     "page would not load"
     ]
    ]
   }
