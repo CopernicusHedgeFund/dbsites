@@ -847,6 +847,136 @@
     "https://www.humanesocietyofcascadecounty.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Yellowstone Valley Animal Shelter Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Billings",
+   "street": "5056 Jellison Rd",
+   "zip": "59101",
+   "phone": "(406) 294-7387",
+   "website": "https://yvas.org/community-resources/trap-neuter-return-tnr-program/",
+   "service_area": "Yellowstone County, outside Billings city limits",
+   "run_by": "nonprofit animal shelter",
+   "about": "Yellowstone Valley Animal Shelter runs a trap-neuter-return program for people who care for unowned community cats in Yellowstone County outside Billings city limits. Each cat gets the same package: spay or neuter, rabies and distemper vaccines, an ear tip and a single 24-hour dose of pain medication, then goes back to where it was trapped. Caretakers sign colonies up through the Catstats colony tracker. Optional male vasectomies cost extra. The shelter also holds walk-in Community Cat Clinics that are free, planned for February, March and April of 2026.",
+   "services": [
+    "spay or neuter for community cats",
+    "rabies and distemper vaccines",
+    "ear tipping",
+    "optional male vasectomy with FeLV/FIV test",
+    "free walk-in Community Cat Clinics"
+   ],
+   "eligibility": "Unowned outdoor cats that are not yet spayed or neutered, in Yellowstone County but outside Billings city limits. Not for house pets. Cats must arrive in a live trap and be returned to the spot where they were trapped. Caretakers must register the colony on Catstats.",
+   "prices": [
+    {
+     "item": "TNR package per cat (spay/neuter, ear tip, rabies and distemper vaccines, 24-hour pain medication)",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "optional male vasectomy instead of neuter (includes the package and FeLV/FIV test)",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Community Cat Clinic (walk-in)",
+     "price": "free, donations welcome",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Apply through the TNR application on the shelter website; the shelter accepts applications any time and schedules as capacity allows. Mention need for extra financial help or large-group discounts on the application or call (406) 294-7387.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "The page says to note on the application if more financial assistance is needed.",
+   "species": "unowned community cats",
+   "src": [
+    "https://yvas.org/community-resources/trap-neuter-return-tnr-program/",
+    "https://yvas.org/community-resources/spay-neuter/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Yellowstone Valley Animal Shelter End of Life Services",
+   "kinds": [
+    "euthanasia"
+   ],
+   "city": "Billings",
+   "street": "5056 Jellison Rd",
+   "zip": "59101",
+   "phone": "(406) 294-7387",
+   "website": "https://yvas.org/community-resources/euthanasia-cremation/",
+   "service_area": "Billings and Yellowstone County",
+   "run_by": "nonprofit animal shelter",
+   "about": "The Billings shelter offers euthanasia to the public at a price below typical clinics, aimed at families in financial need. Communal cremation is included, or the owner may take the body home for burial. Appointments are required and depend on when the shelter's medical team is available. Owners cannot be present during the procedure. Private cremation with ashes returned can be arranged through a partner crematorium for an added cost.",
+   "services": [
+    "euthanasia by appointment",
+    "communal cremation included",
+    "private cremation coordinated through a partner crematorium"
+   ],
+   "eligibility": "Owner must be at least 18 years old and bring photo ID to authorize euthanasia.",
+   "prices": [
+    {
+     "item": "euthanasia with communal cremation",
+     "price": "$75",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "added fee for aggressive dogs",
+     "price": "$25",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Appointment required; call (406) 294-7387. The shelter suggests completing the paperwork beforehand.",
+   "hours": "Mon-Tue and Thu-Fri 12pm-7pm; Wed closed; Sat-Sun 12pm-5pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "",
+   "src": [
+    "https://yvas.org/community-resources/euthanasia-cremation/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Yellowstone Valley Animal Shelter Annual Dental Giveaway",
+   "kinds": [
+    "dental",
+    "free_vet"
+   ],
+   "city": "Billings",
+   "street": "5056 Jellison Rd",
+   "zip": "59101",
+   "phone": "(406) 294-7387",
+   "website": "https://yvas.org/dental-noms/",
+   "service_area": "Billings community",
+   "run_by": "nonprofit animal shelter",
+   "about": "Each February the Billings shelter gives free dental care to a small number of pets whose owners cannot easily afford it. Owners nominate a pet through the shelter website or social media, and staff and volunteers pick the pets with the greatest need, on average two a year. The care covers the exam, cleaning or extractions, medication and follow-up. The shelter says it does not run routine dental clinics.",
+   "services": [
+    "free dental exam, cleaning and extractions for selected pets",
+    "medications and follow-up care"
+   ],
+   "eligibility": "No eligibility requirements to be nominated; pets with the greatest need are chosen by staff and volunteers.",
+   "prices": [
+    {
+     "item": "dental care for selected pets",
+     "price": "free",
+     "as_shown": "February 2026"
+    }
+   ],
+   "booking": "Submit a nomination through the shelter website or social media channels.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets",
+   "src": [
+    "https://yvas.org/dental-noms/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
