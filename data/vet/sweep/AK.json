@@ -345,9 +345,10 @@
    "state": "AK",
    "name": "Matanuska-Susitna Borough Animal Shelter (Animal Care and Regulation)",
    "kinds": [
+    "low_cost_vet",
+    "microchip",
     "spay_neuter",
-    "vaccines",
-    "microchip"
+    "vaccines"
    ],
    "city": "Palmer",
    "street": "9470 E. Chanlyut Circle",
@@ -356,16 +357,47 @@
    "website": "https://matsu.gov/facilities/animal-shelter",
    "service_area": "Matanuska-Susitna Borough (Mat-Su Valley)",
    "run_by": "borough government animal care department",
-   "about": "The Mat-Su Borough runs the valley's animal shelter in Palmer. In mid-2025 the borough announced a program in which shelter veterinary staff spay and neuter a limited number of public dogs and cats each month, with rabies vaccine and microchip included at those visits, plus a grant-funded program through a private partner. The shelter also accepts pet food and cash donations, and says donated funds can help owners facing financial difficulty. Pet licenses are sold online or at the shelter front desk.",
+   "about": "The Mat-Su Borough runs the valley's animal shelter in Palmer. Its veterinary staff offer low-cost spay and neuter surgery to the public for a limited number of dogs and cats each month, with rabies vaccine and microchip provided at those visits as needed at no added cost, according to a June 2025 news report. A second program funded by a borough grant sends animals to a private partner clinic. The shelter also takes pet food and cash donations, and says donated funds can help owners facing financial difficulty. Pet licenses are sold online or at the front desk.",
    "services": [
     "spay and neuter for dogs and cats (limited monthly slots)",
     "rabies vaccine and microchip with surgery visit",
     "pet licensing",
     "pet food donation drop-off"
    ],
-   "eligibility": "Spay and neuter programs are for Mat-Su residents only, according to borough officials.",
-   "prices": [],
-   "booking": "Sign-ups for the shelter spay/neuter program were announced as rolling monthly through the shelter website; check the borough site for current openings.",
+   "eligibility": "Both borough spay/neuter programs are for Mat-Su residents only, according to borough officials.",
+   "prices": [
+    {
+     "item": "cat neuter at the shelter",
+     "price": "$75",
+     "as_shown": "June 2025 news report"
+    },
+    {
+     "item": "cat spay at the shelter",
+     "price": "$150",
+     "as_shown": "June 2025 news report"
+    },
+    {
+     "item": "all dog spay and neuter procedures at the shelter",
+     "price": "$150",
+     "as_shown": "June 2025 news report"
+    },
+    {
+     "item": "grant-funded partner clinic spay or neuter (estimate)",
+     "price": "about $200",
+     "as_shown": "June 2025 news report"
+    },
+    {
+     "item": "pet license, 3 year, spayed or neutered",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pet license, lifetime, spayed or neutered",
+     "price": "$30.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Shelter spay/neuter slots (about 12 a month) were opened through rolling monthly sign-ups on the shelter website; check the borough site for current openings.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
