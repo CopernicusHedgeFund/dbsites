@@ -360,8 +360,8 @@
    "state": "MT",
    "name": "Heart of the Valley Animal Shelter SNAP Spay and Neuter Assistance",
    "kinds": [
-    "spay_neuter",
     "microchip",
+    "spay_neuter",
     "vaccines"
    ],
    "city": "Bozeman",
@@ -371,15 +371,27 @@
    "website": "https://www.heartofthevalleyshelter.org/programs-and-services/",
    "service_area": "Gallatin and Madison counties",
    "run_by": "nonprofit animal shelter",
-   "about": "Heart of the Valley Animal Shelter in Bozeman runs its Spay and Neuter Assistance Program, called SNAP. Cat surgeries are offered to residents on financial assistance in Madison and Gallatin counties, and dog surgeries to guardians who meet its low-income criteria as funding allows. There is no fee for the surgery, though donations are welcome. Discounted vaccines and microchipping can be added for a nominal fee at surgery time. Applications are reviewed first and do not guarantee an appointment. The shelter also rents live traps for trap-neuter-return.",
+   "about": "Heart of the Valley Animal Shelter in Bozeman runs its Spay and Neuter Assistance Program, called SNAP. Cat surgeries are offered to residents on financial assistance in Madison and Gallatin counties, and dog surgeries to guardians who meet its low-income criteria as funding allows. There is no fee for the surgery, though donations are welcome. Discounted vaccines and microchipping can be added for a nominal fee at surgery time. Applications are reviewed first and do not guarantee an appointment. Microchips for dogs and cats are also done by appointment during business hours.",
    "services": [
     "no-fee spay and neuter for qualifying households",
     "discounted vaccines and microchipping at surgery",
+    "microchipping by appointment for dogs and cats",
     "live trap rental for trap-neuter-return"
    ],
    "eligibility": "Cat program: residents on financial assistance in Madison and Gallatin counties. Dog program: guardians meeting the low-income criteria, as funding allows. An application is required and reviewed before scheduling.",
-   "prices": [],
-   "booking": "Submit a SNAP application online; for help call (406) 388-9399 ext. 204.",
+   "prices": [
+    {
+     "item": "microchip for a dog or cat",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "spay or neuter surgery under SNAP",
+     "price": "no fee, donations welcome",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Submit a SNAP application online; for help call (406) 388-9399 ext. 204. Call ahead for microchip appointments.",
    "hours": "Tue-Sun 12pm-5pm",
    "open_24h_confirmed": false,
    "payment": "",
@@ -621,6 +633,41 @@
     "https://flatheadcounty.gov/department-directory/animal/faq"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Bridger Veterinary Specialists and Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Bozeman",
+   "street": "1110 Campbell Road",
+   "zip": "59718",
+   "phone": "(406) 548-4226",
+   "website": "https://www.bridgervetspecialists.com/",
+   "service_area": "Bozeman and surrounding areas",
+   "run_by": "privately owned specialty and emergency veterinary hospital",
+   "about": "Bridger Veterinary Specialists and Emergency in Bozeman is a specialty hospital for dogs and cats that also runs an emergency and critical care service around the clock, including holidays. No appointment is needed for emergency or urgent care, and calling ahead lets the team prepare. Waits depend on how sick the patients ahead are. The hospital lists payment options through CareCredit and Cherry financing, and takes donations to an Angel Fund.",
+   "services": [
+    "24/7 emergency and urgent care",
+    "critical care",
+    "surgery",
+    "internal medicine",
+    "advanced imaging",
+    "advanced dental care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Emergency and urgent care: walk in, no appointment needed; call (406) 548-4226 ahead if possible.",
+   "hours": "Open 24 hours, 7 days a week, including holidays",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit and Cherry financing are listed on the site.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bridgervetspecialists.com/",
+    "https://www.bridgervetspecialists.com/emergencies"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -696,6 +743,82 @@
     [
      "Mission Valley Animal Shelter",
      "https://missionvalleyanimalshelter.squarespace.com/",
+     "already have"
+    ]
+   ]
+  },
+  "Laurel": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Yellowstone Valley Animal Shelter",
+     "https://yvas.org/",
+     "already have"
+    ],
+    [
+     "Animal Clinic of Billings 24-Hour Emergency",
+     "https://www.animalclinicofbillings.com/",
+     "already have"
+    ],
+    [
+     "Billings low-cost spay and neuter clinic listing",
+     "https://billings365.com/low-cost-spay-and-neuter-clinic",
+     "page would not load"
+    ],
+    [
+     "Beartooth Veterinary Services",
+     "https://www.beartoothvet.com/",
+     "page would not load"
+    ],
+    [
+     "Gallatin Valley Humane",
+     "https://www.gallatinvalleyhumane.org/",
+     "page would not load"
+    ],
+    [
+     "Spay Montana",
+     "https://tan-duck-rhk6.squarespace.com",
+     "already have"
+    ]
+   ]
+  },
+  "Bozeman": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 13,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Heart of the Valley Animal Shelter",
+     "https://www.heartofthevalleyshelter.org/",
+     "updated"
+    ],
+    [
+     "Bridger Veterinary Specialists and Emergency",
+     "https://www.bridgervetspecialists.com/",
+     "recorded"
+    ],
+    [
+     "Bozeman Vet",
+     "https://www.bozemanvet.com/",
+     "page would not load"
+    ],
+    [
+     "Gallatin Valley Food Bank",
+     "https://thehrdc.org/food-nutrition/gallatin-valley-food-bank",
+     "page would not load"
+    ],
+    [
+     "Spay Montana",
+     "https://tan-duck-rhk6.squarespace.com",
+     "already have"
+    ],
+    [
+     "Humane Society of Western Montana",
+     "https://myhswm.org/",
      "already have"
     ]
    ]
