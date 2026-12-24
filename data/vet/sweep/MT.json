@@ -1014,6 +1014,96 @@
     "https://www.animeals.com/honey-fund"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Humane Society of Northwest Montana",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "pet_food"
+   ],
+   "city": "Kalispell",
+   "street": "100 Adopt A Pet Way",
+   "zip": "59901",
+   "phone": "406-752-7297",
+   "website": "https://humanesocietypets.com/",
+   "service_area": "Flathead Valley",
+   "run_by": "nonprofit humane society (501(c)(3))",
+   "about": "The Humane Society of Northwest Montana in Kalispell holds recurring Healthy Paws low-cost vaccine clinics with microchipping, held on Saturdays from 10:00 am to 2:00 pm, with 2026 dates listed in March, June, September and December. It also runs the Nourishing Paws Pet Pantry, which gives free dog and cat food and litter to families in financial hardship. Clinic prices are not posted on the site; appointments are made by phone or email.",
+   "services": [
+    "low-cost vaccine clinic (Healthy Paws)",
+    "microchipping at the vaccine clinic",
+    "free pet food and litter pantry (Nourishing Paws)"
+   ],
+   "eligibility": "Vaccine clinic: dogs and cats only, no aggressive animals, no feral or under-socialized cats, limit of 4 pets per family. Pet pantry: aimed at low-income families, seniors on fixed incomes, veterans and disabled people, and anyone in a temporary crisis.",
+   "prices": [],
+   "booking": "Vaccine clinic by appointment: call (406) 752-7297 or email info@humanesocietypets.com. Pet pantry: contact the shelter.",
+   "hours": "Tue-Sat 11:00am-5:00pm, closed Sun and Mon",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://humanesocietypets.com/",
+    "https://humanesocietypets.com/services/",
+    "https://humanesocietypets.com/vaccine-clinic/",
+    "https://humanesocietypets.com/pet-pantry/"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Flathead Pet Emergency",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Kalispell",
+   "street": "2564 Hwy 2 East",
+   "zip": "59901",
+   "phone": "406-257-6870",
+   "website": "https://www.flatheadpet.com/",
+   "service_area": "Flathead Valley",
+   "run_by": "private emergency animal hospital",
+   "about": "Flathead Pet Emergency in Kalispell treats dogs and cats for urgent and emergency problems and has served the valley since 2008. Its site says it is open 24 hours a day, 7 days a week starting October 12, 2026. It has an on-site lab, ultrasound and digital X-ray, does emergency surgery and hospitalization, and offers euthanasia and cremation. Payment is due at the time of service, with financing through Scratchpay, CareCredit and Cherry.",
+   "services": [
+    "24-hour emergency and urgent care",
+    "emergency surgery",
+    "hospitalization",
+    "on-site diagnostics",
+    "euthanasia and cremation"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "exam fee (starts at)",
+     "price": "$140",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "x-rays (start at)",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "baseline bloodwork (starts at)",
+     "price": "$311",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 406-257-6870 for an emergency; walk-in emergency hospital.",
+   "hours": "Open 24 hours a day, 7 days a week (from October 12, 2026)",
+   "open_24h_confirmed": true,
+   "payment": "Payment required at time of service. Cherry payment plans, Scratchpay ($200-$10,000) and CareCredit accepted; no internal payment plans.",
+   "species": "primarily dogs and cats",
+   "src": [
+    "https://www.flatheadpet.com/",
+    "https://www.flatheadpet.com/financial-options",
+    "https://www.flatheadpet.com/services",
+    "https://www.flatheadpet.com/faq",
+    "https://www.flatheadpet.com/about"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1232,6 +1322,44 @@
      "Spay Montana",
      "https://tan-duck-rhk6.squarespace.com",
      "already have"
+    ]
+   ]
+  },
+  "Kalispell": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Humane Society of Northwest Montana",
+     "https://humanesocietypets.com/",
+     "recorded"
+    ],
+    [
+     "Flathead Pet Emergency",
+     "https://www.flatheadpet.com/",
+     "recorded"
+    ],
+    [
+     "Flathead County Animal Shelter",
+     "https://flatheadcounty.gov/department-directory/animal/services",
+     "already have"
+    ],
+    [
+     "Flathead Spay & Neuter Task Force",
+     "https://flatheadspayneuter.org/",
+     "already have"
+    ],
+    [
+     "Flathead Animal Clinic",
+     "https://www.flatheadanimalclinic.com/emergency/",
+     "not low-cost"
+    ],
+    [
+     "Central Valley Animal Hospital",
+     "https://centralvalleyanimalhospitalmt.com/emergency-care/",
+     "not low-cost"
     ]
    ]
   }
