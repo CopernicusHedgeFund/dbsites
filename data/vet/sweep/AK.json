@@ -409,5 +409,58 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Palmer": {
+   "date": "2026-12-24",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Matanuska-Susitna Borough Animal Shelter (Animal Care and Regulation)",
+     "https://matsu.gov/facilities/animal-shelter",
+     "already have"
+    ],
+    [
+     "Alaska PAWS (formerly Alaska SPCA) Veterinary Clinic",
+     "https://www.alaskaspca.org/",
+     "already have"
+    ],
+    [
+     "Susitna Animal Urgent Care",
+     "https://aksbdc.org/success_stories/susitna-animal-urgent-care/",
+     "not low-cost"
+    ],
+    [
+     "Palmer Veterinary Clinic",
+     "https://www.palmerveterinaryclinic.com/",
+     "page would not load"
+    ],
+    [
+     "MatSu Food Bank",
+     "https://www.matsufoodbank.org/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Juneau": {
+   "date": "2026-12-24",
+   "examined": 2,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Juneau Animal Rescue",
+     "https://juneauanimalrescue.org/",
+     "already have"
+    ],
+    [
+     "Tongass Veterinary Services",
+     "https://www.tongassvet.com/",
+     "not low-cost"
+    ]
+   ]
+  }
+ }
 }
