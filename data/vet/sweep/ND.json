@@ -361,5 +361,83 @@
    ],
    "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "West Fargo": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "CareVet of West Fargo",
+     "https://www.carevet.com/west-fargo/",
+     "not low-cost"
+    ],
+    [
+     "Homeward Animal Shelter",
+     "https://www.homewardonline.org/",
+     "no prices or services published"
+    ],
+    [
+     "Red River Animal Emergency Hospital & Referral Center",
+     "https://www.rraec.com/",
+     "already have"
+    ],
+    [
+     "Fargo Cass Public Health",
+     "https://fargond.gov/city-government/departments/fargo-cass-public-health/clinic-services/immunizations",
+     "not low-cost"
+    ],
+    [
+     "Minn-Kota PAAWS",
+     "https://minnkotapaaws.org/",
+     "already have"
+    ],
+    [
+     "Two Rivers Veterinary Hospital",
+     "https://www.pawlicy.com/vets-near-me/nd/west-fargo/two-rivers-veterinary-hospital-17375/",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Minot": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 7,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Souris Valley Animal Shelter",
+     "https://svaspets.com/",
+     "already have"
+    ],
+    [
+     "Severson Ahart Community Clinic",
+     "https://svaspetclinic.com/",
+     "no prices or services published"
+    ],
+    [
+     "Animal Empowerment League (Lend a Paw pantry)",
+     "https://animalempowermentleague.org/",
+     "page would not load"
+    ],
+    [
+     "Pinkerton Animal Hospital",
+     "https://www.pawlicy.com/vets-near-me/nd/minot/pinkerton-animal-hospital-17359/",
+     "not low-cost"
+    ],
+    [
+     "Core Animal Clinic",
+     "https://pets.thecountyoffice.com/vets-near-me/core-animal-clinic-16980/",
+     "not low-cost"
+    ],
+    [
+     "Minot Veterinary Clinic",
+     "https://petinsurancereview.com/find-a-vet/nd/minot/minot-veterinary-clinic",
+     "not low-cost"
+    ]
+   ]
+  }
+ }
 }
