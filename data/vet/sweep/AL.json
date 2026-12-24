@@ -1189,6 +1189,44 @@
     "https://www.montgomeryhumane.com/services/spay-and-neuter/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AL",
+   "name": "Greater Birmingham Humane Society Pet Owner Support Programs",
+   "kinds": [
+    "pet_food",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Birmingham",
+   "street": "300 Snow Drive",
+   "zip": "35209",
+   "phone": "205-942-1211",
+   "website": "https://gbhs.org/",
+   "service_area": "Greater Birmingham area",
+   "run_by": "nonprofit humane society",
+   "about": "The Greater Birmingham Humane Society runs an outreach team that helps pet owners who are struggling and at risk of giving up their animals. After an owner sends in a Pet Assistance Request Form, a staff member follows up to talk through the help that is available. Support can include pet food and supplies, vaccinations and preventive care, identification and microchipping, behavior and training help, medical grooming, short-term emergency boarding for some groups, and humane sheltering items such as dog houses, fencing and crates. The society notes that availability, including supplies, depends on current resources.",
+   "services": [
+    "pet food and supplies",
+    "vaccinations and preventive care",
+    "identification and microchipping",
+    "behavioral and training support",
+    "medical grooming for severe matting and overgrown nails",
+    "short-term emergency boarding for abuse victims, seniors and veterans in temporary hospital care, people in short-term rehabilitation programs and people experiencing homelessness",
+    "humane sheltering solutions such as dog houses, fencing and crates",
+    "supported self-rehoming"
+   ],
+   "eligibility": "For pet owners facing challenges that put them at risk of surrendering their pets. One request form per household, covering up to five pets.",
+   "prices": [],
+   "booking": "Complete the Pet Assistance Request Form (gbhs.org/petassistance); a team member follows up. Outreach department: outreach@gbhs.org, 205-942-1211 ext. 238.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://gbhs.org/petresources"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1412,6 +1450,82 @@
      "Alabama Veterinary Medical Foundation Spay/Neuter Program",
      "https://www.alspay.org/",
      "already have"
+    ]
+   ]
+  },
+  "Madison": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Animal Health Care Center",
+     "https://ahccmadison.com",
+     "not low-cost"
+    ],
+    [
+     "Huntsville Animal Services spay and neuter assistance (Fixin' Alabama)",
+     "https://www.huntsvilleal.gov/environment/animal-services/pet-services/spay-and-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "North Alabama Spay Neuter Clinic",
+     "https://www.huntsvilleal.gov/environment/animal-services/pet-services/spay-and-neuter-assistance/",
+     "already have"
+    ],
+    [
+     "Huntsville Animal Services Pet Services FAQ",
+     "https://www.huntsvilleal.gov/pet-services-faq/",
+     "already have"
+    ],
+    [
+     "Whitesburg Animal Hospital",
+     "https://www.whitesburganimalhospital.com/site/veterinary-services-huntsville/emergency-vet",
+     "not low-cost"
+    ],
+    [
+     "Madison County animal control",
+     "https://madisoncountyal.gov/services/animal-control",
+     "page would not load"
+    ]
+   ]
+  },
+  "Hoover": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Greater Birmingham Humane Society Pet Owner Support Programs",
+     "https://gbhs.org/",
+     "recorded"
+    ],
+    [
+     "Greater Birmingham Humane Society Free Vaccine Clinics",
+     "https://gbhs.org/events/2025/12/2/december-free-vaccine-clinic",
+     "already have"
+    ],
+    [
+     "BluePearl Pet Hospital Birmingham (Hoover)",
+     "https://bluepearlvet.com/hospital/birmingham-al",
+     "not low-cost"
+    ],
+    [
+     "UrgentVet Hoover",
+     "https://urgentvet.com/?p=7095",
+     "not low-cost"
+    ],
+    [
+     "St. Andrew's Episcopal Church Pet Food Pantry",
+     "https://www.standrewsbham.org/the-net/pet-food-pantry",
+     "no prices or services published"
+    ],
+    [
+     "Nave Veterinary Emergency Madison",
+     "https://www.nave-vet.com/",
+     "page would not load"
     ]
    ]
   }
