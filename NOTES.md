@@ -233,3 +233,5 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - No second new page (pages are released slowly; the remaining from-existing-facts candidates would repeat the waiting-periods page).
 - NEEDS ATTENTION: still open from Dec 10. The scheduled check-up cannot read outside web pages (each read waits for an approval). The law check and partner-link check have now been skipped on two runs (Dec 10, Dec 23); the state pages were last checked against the official sources Nov 30, 2026. New Jersey's law starts Jan 1, 2027: the first run on or after that date must switch its page to "in force", which needs no web read.
 - Result: 1 page added, 0 updated, 0 links fixed.
+
+- Dec 24, 7:30am: Traffic check. Real visitors: Dec 21 3, Dec 22 3, Dec 23 2, Dec 24 so far 0 (with bots 22, 32, 29, 7). Since launch 178 real visitors, 297 real page views, 7 real search visits (none since Dec 17); with bots 1,043 visitors, 1,230 page views. Linux-program visits 473 since launch (10, 11, 17, 4 a day). Income clicks still 21.
