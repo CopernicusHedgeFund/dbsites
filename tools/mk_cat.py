@@ -206,4 +206,37 @@ write("cancel-cat-insurance-refund", {
  "faqs": [["How long do I have to cancel new cat insurance for a refund?", "It depends on your state. Among the state pet insurance laws we have read, the free look runs from 10 days to 30 days from the day you receive the policy."],
           ["Can I cancel cat insurance after making a claim?", "You can cancel under the policy's own terms, but in nearly all of these laws the free look refund right ends once a claim has been filed."],
           ["How fast must the insurer refund me?", "In most of these states, within 30 days after it receives the returned policy."]]})
+# Added Dec 23, 2026 (check-up): preexisting conditions, for the "older cats with pre existing conditions" searches. Every legal figure is pulled from the pet site's state pages by code; no new source.
+_burden = [nm for nm in ST if sf(nm, "who must prove")]
+write("cat-insurance-preexisting-conditions", {
+ "keyword": "cat insurance pre existing conditions", "title": "Cat Insurance and Preexisting Conditions: The Rules",
+ "h1": "Cat insurance and preexisting conditions: what the law lets an insurer exclude",
+ "desc": "Insuring a cat that already has a health problem: what counts as preexisting under state pet insurance laws, who has to prove it, and what stays covered when you renew.",
+ "lede": "If your cat already has a health problem, the first question about any policy is whether that problem will be shut out as preexisting. Almost every pet insurance policy excludes preexisting conditions, and state laws allow that. What the laws do is say what the word means, make the insurer prove it, and protect a covered condition when the policy renews. This page sets out those rules for a cat owner. It is general information, not veterinary, insurance or legal advice.",
+ "facts_h2": "The rules at a glance",
+ "facts": [
+  law("Who must prove a condition is preexisting (Louisiana, as an example)", "Louisiana", "who must prove"),
+  law("Who must prove a condition is preexisting (Montana, as an example)", "Montana", "who must prove"),
+  law("How far back an insurer may look (Vermont)", "Vermont", "look-back"),
+  law("Waiting period for illness (Delaware, as an example)", "Delaware", "waiting period for illness"),
+  law("Waiting period for accidents (Delaware, as an example)", "Delaware", "waiting period for accidents"),
+  law("Vet exam to renew (Hawaii, as an example)", "Hawaii", "veterinary exam to renew", "medical exam to renew")],
+ "sections": [
+  {"h2": "What makes a cat's condition preexisting",
+   "html": "<p>The state laws that follow the national model use a three-part test. A condition is preexisting if, before the policy took effect or during a waiting period, any one of these is true: a veterinarian gave medical advice about it, your cat received treatment for it, or verifiable sources show your cat had signs or symptoms directly related to the condition being claimed.</p>"
+           "<p>Two points in that test catch cat owners out. First, no diagnosis is needed. A note in the record such as weight loss or drinking more than usual can be enough if the later claim is directly related to it. Second, the waiting period counts. Something that first shows up in the days after you buy, while the waiting period is still running, is treated the same as something from before the policy began.</p>"},
+  {"h2": "The insurer has to prove it",
+   "html": f"<p>In {'each' if len(_burden) == N else len(_burden)} of the {N} state pet insurance laws we have read, the law puts the burden of proof on the insurer. The table above shows two of them with the section of law. If a claim for your cat is refused as preexisting, it is the insurer's job to show that the exclusion applies to the condition you claimed for. In practice it needs something in the veterinary records.</p>"
+           "<p>So if you get a refusal you think is wrong, ask the insurer in writing which record, and which date, it relied on. Then compare that entry with the claim. The test is whether the earlier signs were directly related to the condition claimed, not whether your cat had ever been unwell. If the insurer does not change its answer, your state's insurance department takes complaints, and it helps to quote the section number from your state's law.</p>"},
+  {"h2": "How far back the insurer can look",
+   "html": "<p>In most of these states the definition has no time limit, so anything in the record before the policy's start date can count. That is why the age of the cat matters: a twelve-year-old cat has more years of vet notes than a kitten. Vermont is the exception among the laws we have read. Its definition reaches back only 180 days before the policy's effective date, plus any waiting period.</p>"
+           "<p>Before you buy, ask your vet for your cat's full record and read it the way an insurer would. You will then know what is likely to be excluded before you pay anything, and you can use the free look period to send a new policy back if the exclusions leave too little.</p>"},
+  {"h2": "What stays covered once your cat is insured",
+   "html": "<p>The same laws protect you in the other direction. Under most of them, a condition that was covered under your policy cannot be treated as preexisting when that policy renews. If your cat becomes ill while insured, renewing does not turn that illness into an exclusion. New Hampshire attaches a condition: there must be no break in coverage. Several of the laws also bar the insurer from requiring a veterinary examination in order to renew.</p>"
+           "<p>These protections belong to a renewal with the same insurer. A different company is a new policy: it may apply its own waiting period, and an illness your old policy covered can be preexisting to the new one. Weigh that before switching for a lower price, above all for a cat that has already claimed.</p>"
+           f'<p>For the rules in your own state, see <a href="{PETSITE}/states/">your rights by state</a> and <a href="{PETSITE}/questions/pet-insurance-preexisting-conditions-law/">preexisting conditions and the law</a> on our sister site. On this site, see <a href="/questions/insuring-an-older-cat/">insuring an older cat</a> and <a href="/questions/cat-insurance-chronic-conditions/">cat insurance and chronic illness</a>.</p>'}],
+ "faqs": [["Can I insure a cat with a preexisting condition?", "You can usually still buy a policy, but expect the existing condition to be excluded. State pet insurance laws allow insurers to exclude preexisting conditions as long as the exclusion is disclosed. Other, unrelated problems that start later are a separate question under the policy."],
+          ["Does my cat need a diagnosis for a condition to count as preexisting?", "No. Under these laws, signs or symptoms directly related to the condition, recorded before the policy started or during the waiting period, can be enough."],
+          ["Who has to prove my cat's condition was preexisting?", f"The insurer, in {'each' if len(_burden) == N else len(_burden)} of the {N} state pet insurance laws we have read."],
+          ["If my cat gets sick after the policy starts, can it be excluded when I renew?", "Under most of these laws, no: a condition that was covered under your policy cannot be treated as preexisting when that policy renews with the same insurer."]]})
 print("cat pages written")
