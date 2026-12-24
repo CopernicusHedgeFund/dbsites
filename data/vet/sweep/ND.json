@@ -208,6 +208,43 @@
     "https://www.2540nd.com/about-us"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ND",
+   "name": "Central Dakota Humane Society Spay/Neuter Assistance Program (SNAP)",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Mandan",
+   "street": "2104 37th Street",
+   "zip": "58554",
+   "phone": "(701) 667-2020",
+   "website": "https://cdhs.net/snap",
+   "service_area": "Bismarck-Mandan and surrounding central North Dakota communities",
+   "run_by": "nonprofit humane society",
+   "about": "The Central Dakota Humane Society gives out a limited number of coupons each month worth $50 off a dog or cat spay or neuter at participating veterinary clinics in Bismarck, Mandan and nearby towns. The surgery must already be booked before a coupon is requested, coupons expire, and the coupon has to be handed to the clinic the morning of surgery. It cannot be combined with other rescue or shelter discount coupons or used with a cat declaw. The shelter is open Tue-Fri 1pm-6pm and Sat 1pm-4pm.",
+   "services": [
+    "$50 spay/neuter coupon for dogs and cats",
+    "coupons usable at participating Bismarck, Mandan and surrounding-area veterinary clinics"
+   ],
+   "eligibility": "Surgery appointment must be scheduled before requesting a coupon; coupons are limited each month.",
+   "prices": [
+    {
+     "item": "discount off dog or cat spay or neuter at participating vets",
+     "price": "$50 off",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book the surgery with a participating vet first, then call (701) 667-2020 to request a coupon; allow at least two weeks if mailed.",
+   "hours": "Shelter: Tue-Fri 1:00pm-6:00pm, Sat 1:00pm-4:00pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://cdhs.net/snap",
+    "https://cdhs.net/contact/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
