@@ -695,6 +695,39 @@
     "https://www.ruffhaven.org/faqs"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "MedVet Northern Utah",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Sunset",
+   "street": "2465 N. Main St., Ste. 12A",
+   "zip": "84015",
+   "phone": "801.776.8118",
+   "website": "https://www.medvet.com/",
+   "service_area": "Northern Utah including Ogden and Weber County",
+   "run_by": "private specialty and emergency hospital",
+   "about": "MedVet Northern Utah is a private emergency and specialty animal hospital in Sunset, in Davis County just south of Ogden. Its own page says the emergency room is open 24 hours a day, 365 days a year, and that pets can be brought straight in with no appointment. Services listed are critical care, emergency medicine, radiology, social work, surgery and urgent care. It is a full-price hospital, recorded here only as the 24-hour emergency option for Ogden-area pet owners. Special financing is offered through the independent company CareCredit.",
+   "services": [
+    "24/7 emergency care",
+    "critical care",
+    "surgery",
+    "radiology",
+    "urgent care"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Walk-in emergencies, no appointment needed; call 801.776.8118.",
+   "hours": "ER open 24/7",
+   "open_24h_confirmed": true,
+   "payment": "CareCredit financing for qualified owners, through an independent company",
+   "species": "",
+   "src": [
+    "https://www.medvet.com/?p=10640"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1115,6 +1148,72 @@
      "Street Dawg Crew of Utah",
      "https://streetdawgcrew.org/",
      "already have"
+    ]
+   ]
+  },
+  "Ogden": {
+   "date": "2026-12-24",
+   "examined": 4,
+   "searches": 13,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Weber County Animal Services",
+     "https://www.webercountyutah.gov/Animal_Shelter/",
+     "already have"
+    ],
+    [
+     "MedVet Northern Utah",
+     "https://www.medvet.com/",
+     "recorded"
+    ],
+    [
+     "Weber-Morgan Health Department",
+     "https://www.webermorganhealth.gov/",
+     "no prices or services published"
+    ],
+    [
+     "Best Friends Ogden low-cost clinic story",
+     "https://bestfriends.org/node/297984",
+     "page would not load"
+    ]
+   ]
+  },
+  "West Jordan": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "West Jordan Animal Services",
+     "https://westjordan.utah.gov/animalservices",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services",
+     "https://saltlakecounty.gov/animal-services/clinic-services",
+     "already have"
+    ],
+    [
+     "Salt Lake County Animal Services P.A.W.S. Mobile Clinic",
+     "https://www.saltlakecounty.gov/animal-services/events/mobile-spay--neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Utah Murray Clinic",
+     "https://www.utahhumane.org/",
+     "already have"
+    ],
+    [
+     "VCA Amor Animal Hospital",
+     "https://vcahospitals.com/amor/hospital",
+     "not low-cost"
+    ],
+    [
+     "Veterinary Emergency Group Sandy",
+     "https://www.veg.com/locations/utah/sandy",
+     "not low-cost"
     ]
    ]
   }
