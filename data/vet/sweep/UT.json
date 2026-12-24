@@ -543,6 +543,60 @@
     "https://www.daviscountyutah.gov/animalcare/field-services/community-cats"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "UT",
+   "name": "Weber County Animal Services",
+   "kinds": [
+    "vaccines",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Ogden",
+   "street": "1373 North 750 West",
+   "zip": "84404",
+   "phone": "801-399-8244",
+   "website": "https://www.webercountyutah.gov/Animal_Shelter/",
+   "service_area": "Weber County; the community cat program excludes South Ogden and Pleasant View",
+   "run_by": "county government animal shelter",
+   "about": "Weber County Animal Services is the county shelter in Ogden. Owners can get a rabies shot there for a flat fee and a microchip for a flat fee, and pets adopted unaltered come with a voucher toward spay or neuter surgery at any veterinarian. The shelter has no veterinarian on site for surgeries. Its community cat program has cats trapped, neutered by a licensed veterinarian, vaccinated against distemper and rabies, and returned to where they were found. In March 2026 the shelter held a free pet vaccine and microchip event with partners.",
+   "services": [
+    "rabies vaccination",
+    "microchipping",
+    "community cat trap-neuter-return program",
+    "spay/neuter voucher with adoption",
+    "pet cremation and disposal"
+   ],
+   "eligibility": "Community cat program takes cats from Weber County only, excluding South Ogden and Pleasant View; call to schedule before trapping because space is limited and a wait list can apply. Dogs and cats must be leashed or carried in carriers at the rabies clinic.",
+   "prices": [
+    {
+     "item": "rabies shot",
+     "price": "$15 per animal",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "animal disposal at shelter crematorium",
+     "price": "$10.00",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call 801-399-8244 or email animalservices@webercountyutah.gov. Call first to schedule community cat drop-offs. First-time pet licensing is done at the shelter.",
+   "hours": "Mon-Fri 12:00pm-5:30pm; Sat 12:00pm-5:00pm for adoptions only; closed Sunday",
+   "open_24h_confirmed": false,
+   "payment": "Rabies shot accepts cash, check, Visa and MasterCard.",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.webercountyutah.gov/Animal_Shelter/",
+    "https://webercountyutah.gov/Animal_Shelter/faq.php",
+    "https://www.webercountyutah.gov/Animal_Shelter/community-feral-cat.php",
+    "https://webercountyutah.gov/Animal_Shelter/spayneuter.php"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
