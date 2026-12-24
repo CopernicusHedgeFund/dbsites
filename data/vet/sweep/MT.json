@@ -292,29 +292,36 @@
    "state": "MT",
    "name": "Animal Clinic of Billings 24-Hour Emergency",
    "kinds": [
-    "emergency_24h"
+    "emergency_24h",
+    "microchip",
+    "spay_neuter"
    ],
    "city": "Billings",
+   "street": "",
+   "zip": "",
    "phone": "(406) 252-9499",
-   "website": "https://www.animalclinicofbillings.com/services/24-hour-emergency-pet-care/",
-   "service_area": "Billings and surrounding area",
+   "website": "https://www.animalclinicofbillings.com/",
+   "service_area": "Billings area",
    "run_by": "private veterinary hospital",
-   "about": "Animal Clinic of Billings is a private veterinary hospital whose own site says its veterinarians provide emergency care 24 hours a day, 7 days a week, 365 days a year, and asks owners with a life-threatening emergency to call immediately. Regular office hours are weekdays and Saturday. Its site also lists a discounted spay and neuter service, but publishes no prices, so it is recorded here only as an emergency option. It is a full-price hospital, not a reduced-fee clinic.",
+   "about": "Animal Clinic of Billings and Animal Surgery Clinic of Billings says it provides emergency care 24 hours a day, every day of the year; callers are asked to phone the answering service first because a veterinarian may not be on site after regular hours. The clinic also advertises discounted spay and neuter services and microchipping. Business hours are listed as weekdays and Saturday, with the emergency line staffed around the clock. The clinic is a full-service practice, so its general rates are not low-cost; only the discounted spay and neuter offer and the emergency service are recorded here, and no prices are published.",
    "services": [
-    "24/7/365 emergency care",
-    "surgery",
-    "affordable spay and neuter (call for pricing)"
+    "24-hour emergency care",
+    "discounted spay and neuter",
+    "microchipping",
+    "vaccinations",
+    "wellness exams"
    ],
    "eligibility": "",
    "prices": [],
-   "booking": "Call (406) 252-9499 immediately in an emergency.",
-   "hours": "Emergency 24/7/365; office Mon-Fri 7:30am-6pm, Sat 9am-5pm",
+   "booking": "Call 406-252-9499; after hours the answering service connects the on-call veterinarian.",
+   "hours": "Mon-Fri 7:30 am to 6:00 pm; Sat 9:00 am to 5:00 pm; 24-hour emergency line",
    "open_24h_confirmed": true,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://www.animalclinicofbillings.com/services/24-hour-emergency-pet-care/",
-    "https://www.animalclinicofbillings.com/24-hour-emergency-care/"
+    "https://www.animalclinicofbillings.com/24-hour-emergency-care/",
+    "https://www.animalclinicofbillings.com/services/affordable-spay-and-neuter/"
    ],
    "checked": "December 2026"
   },
@@ -628,45 +635,34 @@
    "state": "MT",
    "name": "Flathead County Animal Shelter Pet Food Pantry and Low-Cost Services",
    "kinds": [
-    "pet_food",
+    "low_cost_vet",
     "microchip",
+    "pet_food",
     "spay_neuter"
    ],
    "city": "Kalispell",
-   "street": "225 Cemetery Road",
-   "zip": "59901",
+   "street": "800 S. Main Street",
+   "zip": "",
    "phone": "(406) 752-1310",
    "website": "https://flatheadcounty.gov/department-directory/animal/programs-and-services",
-   "service_area": "Flathead County, Kalispell area",
-   "run_by": "Flathead County government",
-   "about": "The county shelter in Kalispell runs a pet food pantry that gives temporary help to owners in hard times, microchips dogs and cats of Flathead County for a low fee, and runs a trap-neuter-return program with no-charge surgery, vaccines, parasite prevention, microchip and ear tip for outdoor feral cats. Seniors aged 65 or older can adopt a cat over 7 years old at no charge. Most visits are by appointment only.",
+   "service_area": "Flathead County",
+   "run_by": "county animal shelter",
+   "about": "The county animal shelter offers a Pet Food Pantry that gives short-term help to owners in financial hardship so pets can stay home, subject to donations and inventory. It also microchips dogs and cats of Flathead County at a low set fee and runs a free trap-neuter-return program for feral cats. Availability of food depends on what has been donated, so the shelter asks people to call before visiting. The same county department also handles dog licensing, adoptions, working cat placement and foster applications for the county.",
    "services": [
-    "temporary pet food pantry assistance",
-    "low-cost microchipping",
-    "no-charge trap-neuter-return for feral cats",
-    "free senior cats for seniors age 65 or older",
-    "rabies vaccine when reclaiming a stray"
+    "pet food pantry (temporary assistance)",
+    "microchip identification",
+    "trap-neuter-return for feral cats"
    ],
-   "eligibility": "TNR: outdoor feral cats only, at least 4 months old (16 weeks), brought in a humane live trap. Seniors for Seniors: adopter 65 or older with proof of age, cat over 7 years old. Pantry: temporary help, call to ask.",
+   "eligibility": "Pantry help is temporary and depends on current donations and inventory; call the shelter to learn how to access it.",
    "prices": [
     {
-     "item": "microchip for dogs and cats",
+     "item": "microchip for dogs and cats of Flathead County",
      "price": "$25.00",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "trap-neuter-return for feral cats",
-     "price": "no charge",
-     "as_shown": "December 2026"
-    },
-    {
-     "item": "rabies vaccine when reclaiming a stray, if needed",
-     "price": "$10",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call (406) 752-1310 to ask about pantry help or TNR appointments. Traps can be rented from Midway Rental or Montana Fish, Wildlife and Parks.",
-   "hours": "Tue-Fri 12pm-5pm and Sat 11am-4pm, by appointment only; closed Sun, Mon and federal holidays",
+   "booking": "Call the shelter for pantry availability and microchip appointments.",
+   "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
@@ -773,6 +769,48 @@
     "https://missoulaadvocats.org/",
     "https://form.jotform.com/240871476164057",
     "https://form.jotform.com/240457370330146"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Flathead County Animal Shelter Trap-Neuter-Return Program",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Kalispell",
+   "street": "800 S. Main Street",
+   "zip": "",
+   "phone": "(406) 752-1310",
+   "website": "https://flatheadcounty.gov/department-directory/animal/services/tnr-program",
+   "service_area": "Flathead County",
+   "run_by": "county animal shelter",
+   "about": "The Flathead County Animal Shelter runs a no-charge trap-neuter-return program for outdoor feral cats. Each cat is sterilized, vaccinated against rabies and FVRCP, given basic parasite prevention, microchipped and ear-tipped, then released where it was trapped or rehomed by the person who trapped it. Appointments are arranged by phone. The program is meant to reduce the number of feral cats and kittens in the county, and the trapper is responsible for returning the cat to the spot where it was found. Anyone planning to trap should phone first, since availability changes.",
+   "services": [
+    "free spay and neuter for feral cats",
+    "rabies and FVRCP vaccination for feral cats",
+    "parasite prevention",
+    "microchip",
+    "ear tipping"
+   ],
+   "eligibility": "Outdoor, feral cats only, at least 4 months (16 weeks) old, brought in a humane live trap. Traps are not supplied; the page says they can be rented from Midway Rental or Montana Fish, Wildlife & Parks or bought at a farm and ranch store.",
+   "prices": [
+    {
+     "item": "trap-neuter-return for eligible feral cat",
+     "price": "no charge",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter to ask about appointment availability and current requirements before trapping.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "feral cats",
+   "src": [
+    "https://flatheadcounty.gov/department-directory/animal/services/tnr-program",
+    "https://flatheadcounty.gov/department-directory/animal/programs-and-services"
    ],
    "checked": "December 2026"
   }
