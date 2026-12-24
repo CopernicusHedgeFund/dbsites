@@ -358,6 +358,80 @@
     "https://robinsonsrescue.org/prices/pre-post-surgery-info/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Jefferson SPCA Fix-A-Feline, Fix-A-Canine and Fix-A-Rabbit Spay/Neuter Programs",
+   "kinds": [
+    "spay_neuter",
+    "low_cost_vet"
+   ],
+   "city": "Jefferson",
+   "street": "4421 Jefferson Hwy",
+   "zip": "70121",
+   "phone": "504-733-5878",
+   "website": "https://www.jeffersonspca.org/",
+   "service_area": "Jefferson Parish, Louisiana (includes Kenner, Metairie, Harvey, Gretna, Marrero); open to parish residents",
+   "run_by": "nonprofit that supports Jefferson Protection & Animal Welfare Services",
+   "about": "The Jefferson SPCA runs voucher-style spay and neuter programs for Jefferson Parish residents, paid for by the parish's annual rabies license fees. Owners call a participating private veterinary clinic directly, mention the program, and pay only a small co-payment at the clinic. Separate programs cover cats, dogs and rabbits or male guinea pigs. Stray or feral cats brought in a trap are done at no charge, and spay/neuter is free for pit bull owners, seniors and active military living in the parish. The group also lends humane cat traps for trap-neuter-return. Rescue organizations may not use the programs.",
+   "services": [
+    "low-cost cat spay and neuter",
+    "low-cost dog spay and neuter",
+    "low-cost rabbit and male guinea pig spay and neuter",
+    "free spay and neuter for pit bulls, seniors and active military",
+    "free spay, neuter and rabies vaccine for feral cats in traps",
+    "cat trap loan for trap-neuter-return",
+    "rabies vaccine drives"
+   ],
+   "eligibility": "Jefferson Parish residents (ID required for cats and rabbits) or caretakers of cats in the parish. Free surgery for owners of a pit bull or pit bull mix, owners over 65, and active military living in the parish. If a litter and its parents are present, all parents and offspring must be fixed to get a voucher. Rescue organizations may not use the program.",
+   "prices": [
+    {
+     "item": "owned cat or kitten spay/neuter co-payment (Fix-A-Feline)",
+     "price": "$15.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feral or stray cat in a trap, spay/neuter with rabies vaccine",
+     "price": "Free",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay/neuter co-payment, any size (Fix-A-Canine)",
+     "price": "$60.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "male rabbit or male guinea pig spay/neuter co-payment",
+     "price": "$40",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "female rabbit spay co-payment",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "refundable security deposit on a borrowed cat trap",
+     "price": "$92",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call a participating clinic listed on the program page and mention Fix-A-Feline, Fix-A-Canine or Fix-A-Rabbit. For the free pit bull, senior or military surgery, request a no co-pay voucher at Jefferson Protection & Animal Welfare Services (2701 Lapalco Blvd, Harvey) or by email with proof of address, pet name, clinic and appointment date. Vouchers are valid for 60 days. Weekly group trap drop-offs for community cats can be reserved by email.",
+   "hours": "Jefferson SPCA office inside Jefferson Feed: Mon-Fri 8am-7pm, Sat 8am-5pm, Sun 10am-4pm",
+   "open_24h_confirmed": false,
+   "payment": "Co-payment is paid at the participating clinic; the clinic may charge additional costs, so ask when booking.",
+   "species": "cats, dogs, rabbits and male guinea pigs",
+   "src": [
+    "https://www.jeffersonspca.org/",
+    "https://www.jeffersonspca.org/jeffersonspcaservices",
+    "https://www.jeffersonspca.org/low-cost-feline-spayneuter",
+    "https://www.jeffersonspca.org/low-cost-dog-spayneuter",
+    "https://www.jeffersonspca.org/low-cost-rabbit-spayneuter",
+    "https://www.jeffersonspca.org/fix-a-pitbull-dog",
+    "https://www.jeffersonspca.org/feral-cats-tnr",
+    "https://www.jeffersonspca.org/cat-trap-program"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
