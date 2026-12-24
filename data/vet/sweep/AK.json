@@ -340,6 +340,42 @@
     "https://www.petemergencyak.com/payment-options"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AK",
+   "name": "Matanuska-Susitna Borough Animal Shelter (Animal Care and Regulation)",
+   "kinds": [
+    "spay_neuter",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Palmer",
+   "street": "9470 E. Chanlyut Circle",
+   "zip": "99645",
+   "phone": "",
+   "website": "https://matsu.gov/facilities/animal-shelter",
+   "service_area": "Matanuska-Susitna Borough (Mat-Su Valley)",
+   "run_by": "borough government animal care department",
+   "about": "The Mat-Su Borough runs the valley's animal shelter in Palmer. In mid-2025 the borough announced a program in which shelter veterinary staff spay and neuter a limited number of public dogs and cats each month, with rabies vaccine and microchip included at those visits, plus a grant-funded program through a private partner. The shelter also accepts pet food and cash donations, and says donated funds can help owners facing financial difficulty. Pet licenses are sold online or at the shelter front desk.",
+   "services": [
+    "spay and neuter for dogs and cats (limited monthly slots)",
+    "rabies vaccine and microchip with surgery visit",
+    "pet licensing",
+    "pet food donation drop-off"
+   ],
+   "eligibility": "Spay and neuter programs are for Mat-Su residents only, according to borough officials.",
+   "prices": [],
+   "booking": "Sign-ups for the shelter spay/neuter program were announced as rolling monthly through the shelter website; check the borough site for current openings.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://matsu.gov/services/pet-licensing",
+    "https://matsu.gov/services/donate-to-the-animal-shelter",
+    "https://ktna.org/mat-su-borough-rolls-out-new-low-cost-spay-and-neuter-programs/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
