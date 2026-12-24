@@ -320,6 +320,46 @@
     "https://rraec.com/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "ND",
+   "name": "Souris Valley Animal Shelter (Spay It Forward and Community Pantry)",
+   "kinds": [
+    "spay_neuter",
+    "pet_food"
+   ],
+   "city": "Minot",
+   "street": "1935 20th Ave SE",
+   "zip": "58701",
+   "phone": "701.852.6133",
+   "website": "https://svaspets.com/",
+   "service_area": "Ward, Bottineau, McLean, Mountrail, McHenry and Renville Counties for Spay It Forward; Minot community for the pet food pantry",
+   "run_by": "nonprofit no-kill animal shelter (501(c)(3))",
+   "about": "Minot's no-kill cat and dog shelter runs two help programs for owners who are short on money. Spay It Forward is a needs-based discount for spaying or neutering a dog or cat: approved households get a $50 certificate good at Pinkerton Animal Hospital, Severson Ahart Community Clinic or Towner Animal Health Clinic. Applications are reviewed once a month and certificates are limited by program funding. The shelter's Community Pantry gives pet food help to owners struggling to afford it; the shelter asks people to call before considering surrendering a pet.",
+   "services": [
+    "Spay It Forward spay/neuter discount certificate",
+    "Community Pantry pet food help"
+   ],
+   "eligibility": "Spay It Forward: pet must be healthy and need spay/neuter; applicant must be on needs-based public assistance and/or a single person earning under $35,000/year or a multiple-earner household earning under $65,000/year; proof of income or assistance is uploaded with the application; residents of Ward, Bottineau, McLean, Mountrail, McHenry or Renville Counties; one certificate per pet, one per household per month.",
+   "prices": [
+    {
+     "item": "Spay It Forward discount certificate toward spay or neuter",
+     "price": "$50",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Spay It Forward: apply online at svaspets.com/spay-it-forward, applications reviewed monthly, applicants notified by email; then schedule with the designated clinic, using the certificate within 5 months. Pantry: call the shelter at (701) 852-6133.",
+   "hours": "Shelter: Wednesday-Saturday 1 pm-5 pm; closed Sunday-Tuesday (or by appointment)",
+   "open_24h_confirmed": false,
+   "payment": "Remaining surgery cost and any other services are paid by the owner at time of service.",
+   "species": "dogs and cats",
+   "src": [
+    "https://svaspets.com/spay-it-forward/",
+    "https://svaspets.com/community-pantry/",
+    "https://svaspets.com/contact-us/",
+    "https://svaspets.com/about-us/"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
