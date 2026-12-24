@@ -130,6 +130,90 @@
     "https://www.akrvo.org/our-work/helping-hand/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "AK",
+   "name": "Fairbanks North Star Borough Animal Control (borough animal shelter)",
+   "kinds": [
+    "low_cost_vet",
+    "vaccines",
+    "microchip",
+    "euthanasia",
+    "pet_food"
+   ],
+   "city": "Fairbanks",
+   "street": "2408 Davis Road",
+   "zip": "99701",
+   "phone": "907-459-1451 Ext. 2",
+   "website": "https://www.fnsb.gov/160/Animal-Control",
+   "service_area": "Fairbanks North Star Borough",
+   "run_by": "borough government animal control division and shelter",
+   "about": "The borough's animal shelter does more than adoptions and enforcement. By appointment it gives rabies vaccines at a low cost every day it is open, microchips pets for free and registers the owner's details with the chip company, and humanely euthanizes ailing or injured animals at no charge. A self-serve pet pantry beside the front door holds donated pet food, supplies and gear for people in need. Its shelter veterinary team also spays and neuters animals, though no public prices are posted.",
+   "services": [
+    "low-cost rabies vaccination by appointment",
+    "free voluntary microchip with registration",
+    "free euthanasia for incurably ill, aged or badly injured pets",
+    "self-serve pet pantry with donated pet food and supplies",
+    "cat trap rentals for a small fee"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "microchip",
+     "price": "FREE",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "euthanasia",
+     "price": "free of charge",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call the shelter at 907-459-1451 Ext. 2 to schedule an appointment for rabies shots or a microchip; walk-ins accepted (appointments preferred). Euthanasia surrender: call Intake at (907) 459-1497. Pet pantry is self-serve at the front door.",
+   "hours": "Appointments Monday to Saturday, 11am-5:45pm; phone Monday to Saturday, 9am-6pm (closed 12:30pm-1:30pm); closed on borough holidays including Christmas Eve and Christmas Day",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets (rabies and microchip); other animals not stated",
+   "src": [
+    "https://www.fnsb.gov/769/Other-Services",
+    "https://www.fnsb.gov/756/Get-Involved",
+    "https://www.fnsb.gov/160/Animal-Control",
+    "https://www.fnsb.gov/1198/Hours-of-Operation"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "AK",
+   "name": "Fairbanks Senior Center Pets Need Vets Program",
+   "kinds": [
+    "bill_help",
+    "vaccines"
+   ],
+   "city": "Fairbanks",
+   "street": "",
+   "zip": "",
+   "phone": "",
+   "website": "https://fairbanksseniorcenter.networkforgood.com/projects/296923-2026-pets-need-love-too-campaign",
+   "service_area": "Fairbanks",
+   "run_by": "nonprofit senior center",
+   "about": "The Fairbanks Senior Center runs a program called Pets Need Vets that helps low-income older adults keep their pets healthy. Past grant funding paid for wellness exams, vaccines, medications, emergency treatments and pet food. Since FY2023 it has assisted 241 pets, and its April 2026 campaign sought $25,000 because demand outpaced funds, leaving a waitlist of 20 pets needing exams, vaccines and rabies shots.",
+   "services": [
+    "wellness exams",
+    "vaccines and rabies shots",
+    "medications and urgent treatments",
+    "pet food"
+   ],
+   "eligibility": "Aimed at low-income seniors; no income limit or application steps are stated on the page.",
+   "prices": [],
+   "booking": "Contact the Fairbanks Senior Center; a waitlist existed in April 2026.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "pets of seniors",
+   "src": [
+    "https://fairbanksseniorcenter.networkforgood.com/projects/296923-2026-pets-need-love-too-campaign"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
