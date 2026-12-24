@@ -27,7 +27,7 @@ exact, sourced facts on every record**, because pages are built only from what y
    `git add data/vet/sweep && git commit -q -m "Vet sweep <ST>: <what> (+A records)" && git pull -q --rebase origin main && git push -q origin HEAD:main`
 3. Repeat from step 1. **Stop starting new pieces 40 minutes after the run began** (check with `date`), and make sure everything
    is pushed before you end. If `vet_next.py` says ALL DONE, end the run.
-   **Pace rule (Dec 15, 2026): in the second pass do ONE piece per run, then end the run.** If `vet_next.py` says
+   **Pace rule (Dec 23, 2026, Ward has spare credits: "do all you can"): in the second pass do up to THREE pieces per run (run `vet_next.py` again after each pushed piece), then end the run.** If `vet_next.py` says
    "ALL DONE ... THIS HOUR (resting...)", end the run at once: no research, no page reader, no commit.
 
 ## What counts (record these, nothing else)
