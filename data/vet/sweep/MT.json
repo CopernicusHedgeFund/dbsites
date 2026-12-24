@@ -322,11 +322,12 @@
    "state": "MT",
    "name": "Bitter Root Humane Association",
    "kinds": [
+    "euthanasia",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
+    "microchip",
     "pet_food",
-    "microchip"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Hamilton",
    "street": "262 Fairgrounds Road",
@@ -334,25 +335,68 @@
    "phone": "(406) 363-5311",
    "website": "https://bitterroothumane.org/services/",
    "service_area": "Bitterroot Valley, Ravalli County",
-   "run_by": "nonprofit animal shelter serving the Bitterroot Valley since 1972",
+   "run_by": "nonprofit humane association",
    "about": "Bitter Root Humane Association in Hamilton is the animal shelter for the Bitterroot Valley. Beyond adoptions it runs a community pet pantry in its lobby that gives pet food and sometimes supplies to people who need a bit of help keeping their pets, low-cost spay and neuter clinics funded through grants and special programs, and free core vaccines with no appointment during open hours. Rabies vaccine is not always available, so owners should call ahead. Microchips and ID tags are also offered, with free microchip events announced at times.",
    "services": [
     "community pet food pantry",
-    "low-cost spay and neuter clinics",
     "free core vaccines, walk-in",
-    "microchipping and ID tags",
-    "pet cremation"
+    "low-cost spay and neuter clinics",
+    "microchips and ID tags",
+    "private and communal pet cremation"
    ],
-   "eligibility": "Pantry is for community members needing assistance; clinic availability is limited, call to ask.",
-   "prices": [],
-   "booking": "Call (406) 363-5311 for spay and neuter availability; vaccines are walk-in during open hours.",
-   "hours": "Sun 12-6; Mon-Fri 1-6; Sat 12-6",
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "private cremation with ashes in urn, 1-40 lbs",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation with ashes in urn, 41-99 lbs",
+     "price": "$110",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation with ashes in urn, 100-140 lbs",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "private cremation with ashes in urn, 141+ lbs",
+     "price": "$130",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, no ashes returned, 1-40 lbs",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, no ashes returned, 41-99 lbs",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, no ashes returned, 100-140 lbs",
+     "price": "$95",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "communal cremation, no ashes returned, 141+ lbs",
+     "price": "$115",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (406) 363-5311 for spay and neuter availability. Core vaccines are walk-in during open hours; rabies vaccine is not always available, so call ahead.",
+   "hours": "Mon-Fri 1pm-6pm, Sat and Sun 12pm-6pm",
    "open_24h_confirmed": false,
    "payment": "",
    "species": "dogs and cats",
    "src": [
     "https://bitterroothumane.org/services/",
-    "https://www.bitterroothumane.org/"
+    "https://www.bitterroothumane.org/",
+    "https://bitterroothumane.org/contact/",
+    "https://bitterroothumane.org/"
    ],
    "checked": "December 2026"
   },
@@ -668,6 +712,38 @@
     "https://www.bridgervetspecialists.com/emergencies"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Fox Hollow Animal Project",
+   "kinds": [
+    "spay_neuter"
+   ],
+   "city": "Corvallis",
+   "street": "493 Quast Lane",
+   "zip": "",
+   "website": "https://foxhollowanimalproject.org/",
+   "service_area": "Ravalli County",
+   "run_by": "nonprofit",
+   "about": "Fox Hollow Animal Project is a Montana nonprofit that provides high-volume, affordable spay and neuter surgery for companion animals, with a clinic on Quast Lane in Corvallis. Its site says it offers free trap-neuter-return for local cat colonies. At the time of the check, the appointments page says only cats in Ravalli County are being done. Appointments are made by phone.",
+   "services": [
+    "affordable spay and neuter",
+    "free trap-neuter-return for local cat colonies"
+   ],
+   "eligibility": "The appointments page says that at this time only cats in Ravalli County are being done.",
+   "prices": [],
+   "booking": "Call the number on the appointments page to make an appointment.",
+   "hours": "",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "cats",
+   "src": [
+    "https://foxhollowanimalproject.org/",
+    "https://foxhollowanimalproject.org/appointments.html",
+    "https://foxhollowanimalproject.org/feral-cats.html",
+    "https://foxhollowanimalproject.org/contact-us.html"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -819,6 +895,72 @@
     [
      "Humane Society of Western Montana",
      "https://myhswm.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Hamilton": {
+   "date": "2026-12-24",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Bitter Root Humane Association",
+     "https://bitterroothumane.org/",
+     "updated"
+    ],
+    [
+     "Fox Hollow Animal Project",
+     "https://foxhollowanimalproject.org/",
+     "recorded"
+    ],
+    [
+     "Spay Montana",
+     "https://tan-duck-rhk6.squarespace.com",
+     "already have"
+    ],
+    [
+     "Humane Society of Western Montana",
+     "https://myhswm.org/",
+     "already have"
+    ],
+    [
+     "Bitter Root Humane Association (brha.org address)",
+     "https://www.brha.org/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Helena": {
+   "date": "2026-12-24",
+   "examined": 5,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Lewis & Clark Humane Society",
+     "https://lchsmontana.org/",
+     "not low-cost"
+    ],
+    [
+     "Lewis & Clark County Sheriff Animal Control",
+     "https://www.lccountymt.gov/Sheriff/Animal-Control",
+     "not low-cost"
+    ],
+    [
+     "Helena Area Friends of Pets",
+     "https://helenafriendsofpets.org/",
+     "page would not load"
+    ],
+    [
+     "Helena Area Friends of Pets (alternate address)",
+     "https://www.helenaareafriendsofpets.org/",
+     "page would not load"
+    ],
+    [
+     "Spay Montana",
+     "https://tan-duck-rhk6.squarespace.com",
      "already have"
     ]
    ]
