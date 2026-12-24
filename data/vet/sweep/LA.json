@@ -567,6 +567,91 @@
     "https://www.lowcostanimal.org/spay-neuter"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Vetco Vaccination Clinic at Petco Kenner",
+   "kinds": [
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Kenner",
+   "street": "3500 Williams Blvd",
+   "zip": "70065",
+   "phone": "(504) 469-1880",
+   "website": "https://stores.petco.com/la/kenner/vaccinations-kenner-la-1417.html",
+   "service_area": "Kenner and the New Orleans metro area; open to the public",
+   "run_by": "Petco (Vetco vaccination clinic inside the store)",
+   "about": "A vaccination clinic that operates inside the Petco store in Kenner. The page lists set prices for single vaccines, puppy series visits and dog bundles, plus a microchip and a few preventive tests. The clinic gives only routine vaccines and preventive tests, not emergency or sick-pet care, and a vet is on site only on days with a booked appointment, so booking ahead is advised.",
+   "services": [
+    "dog and puppy vaccines",
+    "rabies vaccine",
+    "microchips",
+    "heartworm and tick-borne disease test",
+    "dewormers"
+   ],
+   "eligibility": "",
+   "prices": [
+    {
+     "item": "dog rabies vaccine",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper and parvo 5-in-1 vaccine",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog distemper, parvo and lepto 6-in-1 vaccine",
+     "price": "$56",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog leptospirosis vaccine",
+     "price": "$42",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella vaccine",
+     "price": "$48",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog canine influenza vaccine",
+     "price": "$52",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "heartworm and tick-borne disease test",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$32",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy visit 1",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy bundle",
+     "price": "$249",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Book online or call; the store notes that a vaccination clinic vet is on site only when an appointment is booked.",
+   "hours": "Store hours: Sun 10am-7pm, Mon-Sat 9am-9pm",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://stores.petco.com/la/kenner/vaccinations-kenner-la-1417.html"
+   ],
+   "checked": "December 2026"
   }
  ]
 }
