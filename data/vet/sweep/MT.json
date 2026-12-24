@@ -641,7 +641,7 @@
     "spay_neuter"
    ],
    "city": "Kalispell",
-   "street": "800 S. Main Street",
+   "street": "",
    "zip": "",
    "phone": "(406) 752-1310",
    "website": "https://flatheadcounty.gov/department-directory/animal/programs-and-services",
@@ -649,19 +649,19 @@
    "run_by": "county animal shelter",
    "about": "The county animal shelter offers a Pet Food Pantry that gives short-term help to owners in financial hardship so pets can stay home, subject to donations and inventory. It also microchips dogs and cats of Flathead County at a low set fee and runs a free trap-neuter-return program for feral cats. Availability of food depends on what has been donated, so the shelter asks people to call before visiting. The same county department also handles dog licensing, adoptions, working cat placement and foster applications for the county.",
    "services": [
-    "pet food pantry (temporary assistance)",
-    "microchip identification",
-    "trap-neuter-return for feral cats"
+    "temporary pet food pantry assistance",
+    "low-cost microchip",
+    "free trap-neuter-return for feral cats"
    ],
-   "eligibility": "Pantry help is temporary and depends on current donations and inventory; call the shelter to learn how to access it.",
+   "eligibility": "Pet food pantry is temporary help during financial hardship, subject to availability; microchip offered to dogs and cats of Flathead County.",
    "prices": [
     {
-     "item": "microchip for dogs and cats of Flathead County",
+     "item": "microchip identification",
      "price": "$25.00",
      "as_shown": "December 2026"
     }
    ],
-   "booking": "Call the shelter for pantry availability and microchip appointments.",
+   "booking": "Call the shelter at (406) 752-1310 or email to ask about pantry availability.",
    "hours": "",
    "open_24h_confirmed": false,
    "payment": "",
