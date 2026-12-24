@@ -124,6 +124,16 @@ class Site:
         self.lastmod = {}
         self.sources = json.loads((ROOT / "data/sources.json").read_text())
         self.skipped = []
+        self.held = []
+        rf = ROOT / "data" / key / "release.json"
+        self.release = json.loads(rf.read_text()) if rf.exists() else None
+        if self.release is not None:
+            self.release["released"] = set(self.release.get("released", []))
+
+    def held_kind(self, path):
+        """Listing pages that wait for a release batch: /clinic/<slug>/ and /<state>/<city>/ (and /<type>/<state>/)."""
+        parts = [x for x in path.strip("/").split("/") if x]
+        return len(parts) >= 2 and not path.startswith(("/guides/", "/help-with-vet-bills/"))
 
     # ---------- shell ----------
     def page(self, path, title, desc, body, crumbs=(), ld=(), index=True, affiliate=False):
@@ -144,6 +154,12 @@ class Site:
         disc = ('<p class="disc">Some links on this page are affiliate links. If you buy through one, we may be paid, at no cost to you. '
                 'Payment never changes the facts shown. <a href="/disclosure/">How we make money</a>.</p>') if affiliate else ""
         ldh = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
+        # Staged release (Ward's launch rules, Dec 23 2026): on a site with a release file, listing pages (city pages and
+        # single-program pages) stay built but noindex and out of the sitemap until released in weekly batches, richest first.
+        if index and self.release is not None and self.held_kind(path):
+            if path not in self.release["released"]:
+                self.held.append((path, words(body)))
+                index = False
         robots = "" if index else '<meta name="robots" content="noindex">'
         html = f"""<!doctype html>
 <html lang="en">
@@ -566,6 +582,10 @@ class Site:
             info = vet.build(self)
             self.legal(); self.sources_page(); self.finish()
             (self.dist / "assets/site.css").write_text(CSS + vet.MOTION_CSS)      # this site's moving pictures
+            if self.release is not None:     # what waits for a release batch, richest first (tools/vet_release.py reads it)
+                q = sorted(self.held, key=lambda x: -x[1])
+                (ROOT / "data" / self.key / "release_queue.json").write_text(json.dumps([{"path": a, "words": w} for a, w in q], indent=0))
+                print(f"   staged release: {len(self.release['released'])} listing pages released, {len(q)} waiting (noindex, not in sitemap)")
             print(f"{self.c['domain']}: {len(self.lastmod)} pages built, {len(self.skipped)} held back as too thin  {info}")
             for path, w, n in self.skipped[:15]:
                 print(f"   held back {path}: {w} words, {n} facts")
