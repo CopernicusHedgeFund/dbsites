@@ -567,6 +567,138 @@
     "https://flatheadspayneuter.org/contactdonate.html"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "MT",
+   "name": "Flathead County Animal Shelter Pet Food Pantry and Low-Cost Services",
+   "kinds": [
+    "pet_food",
+    "microchip",
+    "spay_neuter"
+   ],
+   "city": "Kalispell",
+   "street": "225 Cemetery Road",
+   "zip": "59901",
+   "phone": "(406) 752-1310",
+   "website": "https://flatheadcounty.gov/department-directory/animal/programs-and-services",
+   "service_area": "Flathead County, Kalispell area",
+   "run_by": "Flathead County government",
+   "about": "The county shelter in Kalispell runs a pet food pantry that gives temporary help to owners in hard times, microchips dogs and cats of Flathead County for a low fee, and runs a trap-neuter-return program with no-charge surgery, vaccines, parasite prevention, microchip and ear tip for outdoor feral cats. Seniors aged 65 or older can adopt a cat over 7 years old at no charge. Most visits are by appointment only.",
+   "services": [
+    "temporary pet food pantry assistance",
+    "low-cost microchipping",
+    "no-charge trap-neuter-return for feral cats",
+    "free senior cats for seniors age 65 or older",
+    "rabies vaccine when reclaiming a stray"
+   ],
+   "eligibility": "TNR: outdoor feral cats only, at least 4 months old (16 weeks), brought in a humane live trap. Seniors for Seniors: adopter 65 or older with proof of age, cat over 7 years old. Pantry: temporary help, call to ask.",
+   "prices": [
+    {
+     "item": "microchip for dogs and cats",
+     "price": "$25.00",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "trap-neuter-return for feral cats",
+     "price": "no charge",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine when reclaiming a stray, if needed",
+     "price": "$10",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Call (406) 752-1310 to ask about pantry help or TNR appointments. Traps can be rented from Midway Rental or Montana Fish, Wildlife and Parks.",
+   "hours": "Tue-Fri 12pm-5pm and Sat 11am-4pm, by appointment only; closed Sun, Mon and federal holidays",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://flatheadcounty.gov/department-directory/animal/programs-and-services",
+    "https://flatheadcounty.gov/department-directory/animal/services/tnr-program",
+    "https://flatheadcounty.gov/department-directory/animal",
+    "https://flatheadcounty.gov/department-directory/animal/faq"
+   ],
+   "checked": "December 2026"
   }
- ]
+ ],
+ "cities2": {
+  "Orchard Homes": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Humane Society of Western Montana",
+     "https://myhswm.org/",
+     "already have"
+    ],
+    [
+     "Missoula Animal Services",
+     "https://missoulapublichealth.org/animals/",
+     "not low-cost"
+    ],
+    [
+     "AniMeals No-Kill Adoption Center and Animal Food Bank",
+     "https://animeals.org/",
+     "page would not load"
+    ],
+    [
+     "Fox Hollow Animal Project",
+     "https://foxhollowanimalproject.org/",
+     "no prices or services published"
+    ],
+    [
+     "Spay Montana",
+     "https://tan-duck-rhk6.squarespace.com",
+     "already have"
+    ],
+    [
+     "Bitter Root Humane Association",
+     "https://bitterroothumane.org/",
+     "already have"
+    ]
+   ]
+  },
+  "Evergreen": {
+   "date": "2026-12-24",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Flathead County Animal Shelter",
+     "https://flatheadcounty.gov/department-directory/animal",
+     "updated"
+    ],
+    [
+     "Flathead Shelter Friends",
+     "https://flatheadshelterfriends.org/",
+     "not low-cost"
+    ],
+    [
+     "Flathead Spay & Neuter Task Force",
+     "https://www.alleycat.org/listing/flathead-spay-neuter-task-force/",
+     "already have"
+    ],
+    [
+     "Flathead Pet Emergency",
+     "https://flatheadpetemergency.com/",
+     "page would not load"
+    ],
+    [
+     "Logan Health pet services page",
+     "https://www.logan.org/logan-health-medical-center/nhn/service-animal-or-pet-services/",
+     "page would not load"
+    ],
+    [
+     "Mission Valley Animal Shelter",
+     "https://missionvalleyanimalshelter.squarespace.com/",
+     "already have"
+    ]
+   ]
+  }
+ }
 }
