@@ -73,7 +73,7 @@ SITES = {
         "listed": "moving companies and brokers",
     },
     "vet": {
-        "domain": "lowcostvetnearme.com", "brand": "Low Cost Vet Near Me", "dist": "dist_vet",
+        "domain": "lowcostvetnearme.com", "brand": "Low Cost Vet Near Me", "dist": "dist_vet", "furark": True,
         "contact": "hello@lowcostvetnearme.com", "accent": "#0b7a75",
         "tagline": "Low-cost vet care, checked at the source", "home_title": "Low Cost Vet Near Me: Find Affordable Vet Care",
         "nav": [("/low-cost-vets/", "Low-cost vets"), ("/spay-neuter/", "Spay and neuter"), ("/vaccine-clinics/", "Vaccines"), ("/emergency-vets/", "Emergency"), ("/help-with-vet-bills/", "Help with bills"), ("/pet-food-banks/", "Pet food"), ("/guides/", "Guides")],
@@ -588,7 +588,8 @@ class Site:
         if not self.c.get("furark"): return ""
         b = esc(self.c["brand"])
         return (f"<p>{b} is part of FurArk&trade;, a network of pet sites operated by {LEGAL_ORG}. "
-                f"FurArk and {b} are not insurance providers. Information only. FurArk&trade; is a trademark of {LEGAL_ORG}.</p>")
+                + (f"Information only, not a substitute for professional veterinary advice. " if self.key == "vet" else f"FurArk and {b} are not insurance providers. Information only. ")
+                + f"FurArk&trade; is a trademark of {LEGAL_ORG}.</p>")
 
     def build(self):
         if self.dist.exists():
