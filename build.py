@@ -17,6 +17,9 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 TODAY = date.today()
 LEGAL_ORG = "AltMountain LLC"
+# FurArk(TM): umbrella brand for AltMountain LLC pet sites (handoff from the trademark session, Dec 25, 2026). Not registered: use TM, never (R).
+# Spell it "FurArk"; use it only as an adjective ("a FurArk site"). Set FURARK_LIVE once furark.com serves a real page, so the header line links there.
+FURARK_LIVE = False
 LEGAL_ADDR = "PO Box 2341, Vail, CO 81658"
 INDEXNOW_KEY = "7f3c9a1e5b2d48c6a0e4f19d3b6c8a52"
 MIN_WORDS = 350      # visible words on a content page
@@ -24,7 +27,7 @@ MIN_FACTS = 5        # sourced facts on a content page
 
 SITES = {
     "pet": {
-        "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet",
+        "domain": "petinsurancedatabase.com", "brand": "Pet Insurance Database", "dist": "dist_pet", "furark": True,
         "contact": "hello@petinsurancedatabase.com", "accent": "#0b6e4f",
         "tagline": "Shopping for pet insurance? Know your rights first", "home_title": "Pet Insurance Help: Know Your Rights Before You Buy",
         "nav": [("/breeds/", "By breed"), ("/companies/", "Companies"), ("/states/", "Your rights by state"), ("/questions/", "Questions"), ("/vet-costs/", "Vet costs"), ("/sources/", "Our sources")],
@@ -40,7 +43,7 @@ SITES = {
         "listed": "insurance companies, brands and underwriters",
     },
     "cat": {
-        "domain": "petinsuranceforcats.com", "brand": "Pet Insurance for Cats", "dist": "dist_cat",
+        "domain": "petinsuranceforcats.com", "brand": "Pet Insurance for Cats", "dist": "dist_cat", "furark": True,
         "contact": "hello@petinsuranceforcats.com", "accent": "#7a3e9d",
         "tagline": "Insurance for your cat: what to know before you buy", "home_title": "Pet Insurance for Cats: What to Know Before You Buy",
         "nav": [("/questions/", "Cat insurance questions"), ("/costs/", "Costs"), ("/companies/", "Companies"), ("/sources/", "Our sources")],
@@ -87,7 +90,7 @@ SITES = {
 
 CSS = """*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1b1f23;background:#fff}
 .wrap{max-width:920px;margin:0 auto;padding:0 20px}header.site{border-bottom:1px solid #e3e6ea}header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:14px;padding-bottom:14px}
-.logo{font-weight:800;font-size:20px;color:var(--a);text-decoration:none}nav.main a{margin-right:16px;color:#1b1f23;text-decoration:none;font-weight:600;font-size:15px}nav.main a:hover{color:var(--a)}nav.main a.navcta{background:var(--a);color:#fff;padding:6px 12px;border-radius:999px;margin-right:8px;white-space:nowrap;display:inline-block;margin-top:4px;margin-bottom:4px}nav.main a.navcta:hover{color:#fff;opacity:.9}
+.logo{font-weight:800;font-size:20px;color:var(--a);text-decoration:none}.brandbox{display:flex;flex-direction:column;line-height:1.15}.furark{font-size:12px;color:#5b6570;text-decoration:none;font-weight:600;letter-spacing:.2px}a.furark:hover{color:var(--a)}nav.main a{margin-right:16px;color:#1b1f23;text-decoration:none;font-weight:600;font-size:15px}nav.main a:hover{color:var(--a)}nav.main a.navcta{background:var(--a);color:#fff;padding:6px 12px;border-radius:999px;margin-right:8px;white-space:nowrap;display:inline-block;margin-top:4px;margin-bottom:4px}nav.main a.navcta:hover{color:#fff;opacity:.9}
 h1{font-size:34px;line-height:1.2;margin:28px 0 12px}h2{font-size:24px;line-height:1.3;margin:34px 0 10px}h3{font-size:19px;margin:24px 0 8px}a{color:var(--a)}
 .lede{font-size:19px;color:#3a4149}.crumbs{font-size:14px;color:#5b6570;margin-top:18px}.crumbs a{color:#5b6570}
 table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e3e6ea;vertical-align:top}th{background:#f5f7f9}
@@ -176,7 +179,7 @@ class Site:
 {ldh}
 </head>
 <body style="--a:{c['accent']}">
-<header class="site"><div class="wrap"><a class="logo" href="/">{art.LOGO_TRUCK if self.key == "move" else art.LOGO_PAW}{esc(c['brand'])}</a><nav class="main">{nav}</nav></div></header>
+<header class="site"><div class="wrap">{self.brand_html()}<nav class="main">{nav}</nav></div></header>
 <main><div class="wrap">
 {cr}
 {disc}
@@ -185,7 +188,7 @@ class Site:
 <footer class="site"><div class="wrap">
 <p><a href="/about/">About</a><a href="/sources/">Our sources</a><a href="/disclosure/">How we make money</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></p>
 <p>{esc(c['brand'])} is independent. It is not affiliated with, endorsed by or sponsored by any of the {c['listed']} listed. Names and trademarks belong to their owners and are used only to identify them.</p>
-<p>&copy; {TODAY.year} {LEGAL_ORG}. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
+{self.furark_foot()}<p>&copy; {TODAY.year} {LEGAL_ORG}. All rights reserved. Scraping or copying this site's content is not allowed; see <a href="/terms/#no-scraping">Terms</a>.</p>
 </div></footer>
 {BEACON}
 </body>
@@ -571,6 +574,21 @@ class Site:
         api = self.dist / "api"; api.mkdir(exist_ok=True)
         for f in (ROOT / "src/api").glob("*.php"):
             shutil.copy(f, api / f.name)
+
+    def brand_html(self):
+        logo = f'<a class="logo" href="/">{art.LOGO_TRUCK if self.key == "move" else art.LOGO_PAW}{esc(self.c["brand"])}</a>'
+        return f'<span class="brandbox">{logo}{self.furark_tag()}</span>' if self.c.get("furark") else logo
+
+    def furark_tag(self):
+        if not self.c.get("furark"): return ""
+        t = "a FurArk&trade; site"
+        return f'<a class="furark" href="https://furark.com/">{t}</a>' if FURARK_LIVE else f'<span class="furark">{t}</span>'
+
+    def furark_foot(self):
+        if not self.c.get("furark"): return ""
+        b = esc(self.c["brand"])
+        return (f"<p>{b} is part of FurArk&trade;, a network of pet sites operated by {LEGAL_ORG}. "
+                f"FurArk and {b} are not insurance providers. Information only. FurArk&trade; is a trademark of {LEGAL_ORG}.</p>")
 
     def build(self):
         if self.dist.exists():
