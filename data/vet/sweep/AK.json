@@ -12,17 +12,17 @@
    "state": "AK",
    "name": "Alaska PAWS (formerly Alaska SPCA) Veterinary Clinic",
    "kinds": [
+    "free_vet",
     "low_cost_vet",
-    "spay_neuter",
-    "vaccines",
     "microchip",
-    "free_vet"
+    "spay_neuter",
+    "vaccines"
    ],
    "city": "Anchorage",
    "street": "3710 Woodland Dr. Suite 1200",
    "zip": "99517",
    "phone": "907-562-2999",
-   "website": "https://www.alaskaspca.org/clinic",
+   "website": "https://www.alaskapaws.org/",
    "service_area": "Anchorage and Alaska statewide",
    "run_by": "independent nonprofit (formerly the Alaska SPCA), donor-supported",
    "about": "Alaska PAWS runs a donor-supported nonprofit veterinary clinic in Anchorage focused on spay and neuter surgery for dogs, cats and rabbits, with limited exams, dentals and surgeries and a vaccine clinic. It says donations let it keep prices low, but services are not free and payment is due at the time of service. With Friends of Pets it offers a free spay and neuter clinic each month for low-income pet families, with proof of eligibility required. It is not an emergency clinic and sends emergencies to 24-hour hospitals. Pets are not kept overnight.",
@@ -31,7 +31,11 @@
     "vaccine clinic",
     "microchipping",
     "diagnostic exams",
-    "free monthly spay and neuter clinic for low-income families with Friends of Pets"
+    "free monthly spay and neuter clinic for low-income families with Friends of Pets",
+    "wellness exams",
+    "dentals",
+    "nail trims",
+    "subsidized assistance and reduced rates"
    ],
    "eligibility": "Free monthly spay and neuter clinic is for low-income pet families and needs proof of eligibility. Other services are open to the public.",
    "prices": [
@@ -79,10 +83,50 @@
      "item": "diagnostic exam (45 min)",
      "price": "$85",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "canine vaccine bundle (rabies, distemper/parvo, bordetella, leptospirosis)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine bordetella plus leptospirosis bundle",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline vaccine bundle (rabies, FVRCP, feline leukemia)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "single vaccine (leptospirosis, bordetella, feline leukemia)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "pre-dental exam",
+     "price": "$225",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vaccine walk-in fee per pet",
+     "price": "$20",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Schedule through the PetDesk online system or request an appointment; for the free low-income clinic request a Low-Income S/N appointment. Vaccine walk-ins are limited, end at 4:00 pm and carry an extra $20 per pet.",
-   "hours": "Clinic Mon-Fri 8am-6pm, Sat 8am-5:45pm (surgery drop-off 7-7:45am)",
+   "hours": "Clinic Mon-Fri 8am-6pm, Sat 8am-5:45pm (surgery drop-off 7-7:45am); vaccine clinic Mon-Sat 8am-5:20pm, walk-ins until 4pm",
    "open_24h_confirmed": false,
    "payment": "Payment due at time of service; cash and major cards (3% convenience fee on cards); no personal checks or CareCredit; payment plans through ScratchPay; surgery deposit required.",
    "species": "dogs, cats and rabbits",
@@ -91,7 +135,10 @@
     "https://www.alaskaspca.org/payment-options",
     "https://www.alaskaspca.org/fop-spay-neuter-clinic-application",
     "https://www.alaskaspca.org/clinic",
-    "https://www.alaskaspca.org/vaccine-clinic"
+    "https://www.alaskaspca.org/vaccine-clinic",
+    "https://www.alaskapaws.org/prices-services",
+    "https://www.alaskapaws.org/vaccine",
+    "https://www.alaskapaws.org/vetclinic"
    ],
    "checked": "December 2026"
   },
