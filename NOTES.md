@@ -241,3 +241,5 @@ only once it has real cat-specific pages (do not launch it as six foundation pag
 - Dec 25, 11:40am: Ward moved petinsurancedatabase.com and petinsuranceforcats.com to another session. Full handoff written to HANDOFF_PET.md. This session keeps movingcompanylookup.com only (and may build new sites). The check-up and report-email tasks still cover all three sites until the other session says otherwise.
 
 - Dec 25, 11:45am: TAKEN OVER by the shelter/rescue/FurArk session (petinsurancedatabase.com + petinsuranceforcats.com). Build check in the new session: pet 42, cat 17 pages, 0 broken links. The check-up task (trig_013TFunY1e22MSgZ24aarsfJ) and report email (trig_01FWN7TdNcpRLqiYQvQQirU9) still run from the database-sites setup for all three sites; this session does the overdue law check and partner-link check by hand in live chat.
+
+- Dec 25, 11:50am: Ward moved lowcostvetnearme.com to the FurArk session too (with the pet insurance sites). Handoff written to HANDOFF_VET.md. This session keeps movingcompanylookup.com only.
