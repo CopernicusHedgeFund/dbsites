@@ -123,12 +123,62 @@
      "item": "vaccine walk-in fee per pet",
      "price": "$20",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "dog bordetella/leptospirosis bundle",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog vaccine bundle (all four vaccines)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat vaccine bundle (all three vaccines)",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "single vaccine, each (dog rabies, DA2PP, bordetella, leptospirosis; cat rabies, FVRCP, feline leukemia)",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip, dog or cat",
+     "price": "$45",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "nail trim, dog or cat",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "diagnostic exam (plus cost of tests or imaging)",
+     "price": "$85",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "walk-in vaccine visit fee per pet",
+     "price": "$20",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay plus",
+     "price": "$495",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter plus",
+     "price": "$475",
+     "as_shown": "December 2026"
     }
    ],
-   "booking": "Schedule through the PetDesk online system or request an appointment; for the free low-income clinic request a Low-Income S/N appointment. Vaccine walk-ins are limited, end at 4:00 pm and carry an extra $20 per pet.",
-   "hours": "Clinic Mon-Fri 8am-6pm, Sat 8am-5:45pm (surgery drop-off 7-7:45am); vaccine clinic Mon-Sat 8am-5:20pm, walk-ins until 4pm",
+   "booking": "Request a spay/neuter or exam appointment online or call 907-562-2999; vaccine appointments are recommended because walk-in space is limited, and walk-ins (until 4pm) carry a $20 fee per pet. Cancel at least 24 hours ahead by email to avoid a no-show charge.",
+   "hours": "Clinic and vaccine clinic: Monday to Friday 8am-6pm at the clinic (surgery drop-offs 7am-7:45am); vaccine clinic page lists Monday-Saturday 8am-5:20pm, walk-ins until 4pm",
    "open_24h_confirmed": false,
-   "payment": "Payment due at time of service; cash and major cards (3% convenience fee on cards); no personal checks or CareCredit; payment plans through ScratchPay; surgery deposit required.",
+   "payment": "Scratchpay is listed on the clinic page; subsidized assistance and reduced rates are mentioned.",
    "species": "dogs, cats and rabbits",
    "src": [
     "https://www.alaskaspca.org/services-prices",
@@ -138,7 +188,9 @@
     "https://www.alaskaspca.org/vaccine-clinic",
     "https://www.alaskapaws.org/prices-services",
     "https://www.alaskapaws.org/vaccine",
-    "https://www.alaskapaws.org/vetclinic"
+    "https://www.alaskapaws.org/vetclinic",
+    "https://www.alaskapaws.org/clinicres",
+    "https://www.alaskapaws.org/help"
    ],
    "checked": "December 2026"
   },
