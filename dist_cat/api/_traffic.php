@@ -12,7 +12,7 @@ function db_traffic_summary(): array {
     $SE = '/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|brave|startpage|yandex|baidu|kagi|perplexity|chatgpt|openai)\./';
     $out = ['generated' => gmdate('c'), 'timezone' => 'America/Denver', 'sites' => []];
     $d7 = (new DateTime('now', new DateTimeZone('America/Denver')))->modify('-6 days')->format('Y-m-d');
-    foreach (['move' => 'movingcompanylookup.com', 'pet' => 'petinsurancedatabase.com', 'cat' => 'petinsuranceforcats.com'] as $key => $host) {
+    foreach (['move' => 'movingcompanylookup.com', 'pet' => 'petinsurancedatabase.com', 'cat' => 'petinsuranceforcats.com', 'vet' => 'lowcostvetnearme.com'] as $key => $host) {
         $days = []; $pages = []; $refs = []; $src = []; $others = []; $mix = []; $refpages = [];
         foreach (['hits', 'hits_people'] as $sub) {
             foreach (glob(db_private() . "/$sub/$key/*.log") ?: [] as $f) {

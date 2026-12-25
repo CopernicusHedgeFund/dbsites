@@ -17,7 +17,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.makedirs(OUT, exist_ok=True)
 d = json.load(open(SRC))
 ALL = [("movingcompanylookup.com", "Moving Company Lookup", "dist_move", "🚚"), ("petinsurancedatabase.com", "Pet Insurance Database", "dist_pet", "🐶"),
-       ("petinsuranceforcats.com", "Pet Insurance for Cats", "dist_cat", "🐱")]
+       ("petinsuranceforcats.com", "Pet Insurance for Cats", "dist_cat", "🐱"),
+       ("lowcostvetnearme.com", "Low Cost Vet Near Me", "dist_vet", "🩺")]
 LIVE = set(re.findall(r'"(dist_\w+)":', open(os.path.join(ROOT, "tools/indexnow.py")).read().split("LIVE")[1].split("}")[0]))
 BLUE, ORANGE, PURPLE, GREEN, GOLD, GRAY, PINK = "#1f4e8c", "#ff8a3d", "#7b61ff", "#2e9e6b", "#e8b100", "#9aa5b1", "#e15779"
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False, "axes.titleweight": "bold", "axes.titlesize": 13, "figure.dpi": 110})
