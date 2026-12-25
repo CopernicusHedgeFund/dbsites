@@ -846,6 +846,52 @@
     "https://bigeasyanimalrescue.org/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Lafayette Animal Shelter and Care Center Low-Cost Microchips",
+   "kinds": [
+    "microchip"
+   ],
+   "city": "Lafayette",
+   "street": "410 N. Dugas Rd.",
+   "zip": "70507",
+   "phone": "",
+   "website": "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/",
+   "service_area": "Lafayette Parish; microchip clinics are open to the public",
+   "run_by": "Lafayette Consolidated Government (city-parish animal shelter)",
+   "about": "The city-parish animal shelter microchips pets for a flat fee that includes lifetime registration, on weekdays at the shelter and at a quarterly Saturday clinic. It also runs free self-service microchip scanning stations around the parish that stay open around the clock, and has held an annual free drive-through rabies clinic for dogs with a limited number of $20 spay/neuter vouchers. For spay and neuter help the shelter points owners to SpayNation and says it may add Lafayette Parish residents to the Bissell Pet Foundation Fix the Future schedule.",
+   "services": [
+    "microchip with lifetime registration",
+    "free microchip scanning stations open 24/7",
+    "quarterly low-cost microchip clinic",
+    "referral to low-cost spay/neuter"
+   ],
+   "eligibility": "Quarterly clinic is open to the public for dogs and cats. Fix the Future spay/neuter listing is for Lafayette Parish residents by email request.",
+   "prices": [
+    {
+     "item": "microchip with lifetime registration, weekday at the shelter",
+     "price": "$15",
+     "as_shown": "January 2026"
+    },
+    {
+     "item": "microchip at the quarterly clinic (cash or credit card only)",
+     "price": "$15",
+     "as_shown": "January 2026"
+    }
+   ],
+   "booking": "Walk in Monday-Friday 8:00 AM-4:30 PM at the shelter, or attend the quarterly Saturday microchip clinic announced by the shelter.",
+   "hours": "Microchipping Mon-Fri 8:00 AM-4:30 PM",
+   "open_24h_confirmed": false,
+   "payment": "Cash or credit card at the microchip clinic",
+   "species": "dogs and cats",
+   "src": [
+    "https://lafayettela.gov/microchip",
+    "https://www.lafayettela.gov/news/posts/lascc-to-host-quarterly-low-cost-microchip-clinic/",
+    "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/pet-resources/",
+    "https://www.lafayettela.gov/news/posts/lafayette-animal-shelter-care-center-to-host-free-drive-through-rabies-vaccination-clinic-for-dogs/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -921,6 +967,67 @@
     [
      "Jefferson Protection & Animal Welfare Services",
      "https://jeffparish.net/",
+     "page would not load"
+    ]
+   ]
+  },
+  "Kenner": {
+   "date": "2026-12-25",
+   "examined": 4,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Vetco Vaccination Clinic at Petco Kenner",
+     "https://stores.petco.com/la/kenner/vaccinations-kenner-la-1417.html",
+     "already have"
+    ],
+    [
+     "Jefferson SPCA",
+     "https://www.jeffersonspca.org/",
+     "already have"
+    ],
+    [
+     "LowCostVaccination.com",
+     "https://lowcostvaccination.com/",
+     "already have"
+    ],
+    [
+     "Kenner Food Bank",
+     "https://www.kenner.la.us/363/Kenner-Food-Bank",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Lafayette": {
+   "date": "2026-12-25",
+   "examined": 5,
+   "searches": 15,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Lafayette Animal Shelter and Care Center",
+     "https://www.lafayettela.gov/lascc",
+     "recorded"
+    ],
+    [
+     "SpayNation for Dogs & Cats",
+     "https://www.spaynation.net/",
+     "already have"
+    ],
+    [
+     "Vetco Total Care Animal Hospital at Petco Lafayette",
+     "https://stores.petco.com/la/lafayette/vet-hospital-lafayette-la-1480.html",
+     "no prices or services published"
+    ],
+    [
+     "LASCC rescue partners page",
+     "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/rescue-partnerships/",
+     "not low-cost"
+    ],
+    [
+     "Lafayette Animal Emergency Clinic",
+     "https://www.petinsurancereview.com/find-a-vet/la/lafayette/lafayette-animal-emergency-clinic",
      "page would not load"
     ]
    ]
