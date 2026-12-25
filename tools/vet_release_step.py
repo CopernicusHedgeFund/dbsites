@@ -25,26 +25,17 @@ for e in r.get("log", []):
     if d <= today - dt.timedelta(days=21): mature_n = max(mature_n, e["total"])
 if launched <= today - dt.timedelta(days=21): mature_n = max(mature_n, r.get("launch_total", 200))
 if mature_n == 0 and not PROBE: out(old, f"hold: no batch is 21+ days old yet (launched {launched})")
-pool = r["released"][:]  # order does not matter for a sample of mature pages when every page is mature; else sample the oldest set
-if mature_n and mature_n < len(pool):
-    first = set(r.get("launch_set", pool[:mature_n])); pool = [p for p in pool if p in first] or pool[:mature_n]
-sample = random.sample(pool, min(3 if PROBE else 40, len(pool)))
-import google.auth
-from google.auth.transport.requests import AuthorizedSession
-creds, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/webmasters.readonly"])
-s = AuthorizedSession(creds)
-idx = checked = 0; states = {}
-for p in sample:
-    try:
-        j = s.post("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", json={"inspectionUrl": "https://lowcostvetnearme.com" + p, "siteUrl": "https://lowcostvetnearme.com/"}, timeout=60).json()
-        st = j["inspectionResult"]["indexStatusResult"].get("coverageState", "?")
-    except Exception as e:
-        st = "error"
-    states[st] = states.get(st, 0) + 1
-    if st != "error":
-        checked += 1; idx += st.startswith("Submitted and indexed") or st.startswith("Indexed")
-print("inspection results:", states)
-if PROBE: print(f"probe ok: {checked} of {len(sample)} checked, {idx} indexed"); sys.exit(0)
+# The Google check itself runs in CopernicusHedgeFund/shelterdayout (tools/vet_gate.py, Tuesdays 15:41 UTC), because this repo's
+# workflows cannot sign in to Search Console. It writes counts only to data/vet_gate.json there; read it here.
+import urllib.request
+try:
+    g = json.loads(urllib.request.urlopen("https://raw.githubusercontent.com/CopernicusHedgeFund/shelterdayout/main/data/vet_gate.json", timeout=60).read())
+except Exception as e:
+    out(old, f"hold: could not read the weekly Google check ({e})")
+print("google check:", g)
+if PROBE: sys.exit(0)
+if (today - dt.date.fromisoformat(g["date"])).days > 3: out(old, f"hold: the Google check is from {g['date']}, too old")
+idx, checked = g["indexed"], g["checked"]
 share = idx / checked if checked else 0
 if checked < 15: out(old, f"hold: only {checked} pages could be checked in Search Console")
 if share < 0.60: out(old, f"hold: {idx} of {checked} sampled pages released 21+ days ago are indexed ({share:.0%}), below 60%")
