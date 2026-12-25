@@ -1,5 +1,5 @@
 {
- "law_next": 0,
+ "law_next": 4,
  "link_next": 0,
  "runs": [
   {
@@ -31,6 +31,16 @@
    ],
    "done": true,
    "summary": "1 pages added, 0 updated, 0 links fixed; law check and partner links NOT done (web pages could not be read), carried to next run"
+  },
+  {
+   "date": "2026-12-25",
+   "steps": [
+    {
+     "step": "law",
+     "note": "CA (Ins. Code 12880-12880.8, SB 1217 Stats 2024 ch 612), DE (18 Del.C. 8801-8809, 84 Del. Laws c.184), FL (627.71545, ch 2025-11, 2026 Statutes), HI (HRS 431:33-104/105, Act 79 SLH 2025): every fact on the four pages matches the official text, read twice; no change needed (Dec 25 by the FurArk session)"
+    }
+   ],
+   "done": false
   }
  ]
 }

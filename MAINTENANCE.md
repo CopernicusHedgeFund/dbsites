@@ -42,3 +42,7 @@ He is hands-off. Affiliate sign-ups wait until about February to March 2027, if 
 - Pet site only. One new breed per check-up at most, in the demand order listed in NOTES.md (Dec 6 entry), and only when an open-access study under CC BY (such as a Royal Veterinary College VetCompass breed study) gives the figures. Read every figure twice, from two copies. Credit the authors and link the license on the page.
 - Never put a price on a breed page. Never describe a named insurer's terms. Insurer websites and SERFF stay blocked.
 - Add the breed as one entry in `tools/mk_pet_breed.py`, run it, then `python3 build.py`, and check the log ends with all three "pages built" lines before committing.
+
+## New Jersey goes into force Jan 1, 2027 (set up Dec 25, 2026)
+- tools/mk_pet_state.py now drops New Jersey from PENDING by itself from Jan 1, 2027, so the by-state question pages include it at the next build.
+- The first check-up run on or after Jan 1, 2027 must also reword data/pet/pages/state-new-jersey.json: lede and the "Not in force until January 1, 2027" section now say the law is in force since January 1, 2027 (re-read P.L.2025 c.224 once to confirm nothing changed), then build and commit dist_pet.

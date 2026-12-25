@@ -597,7 +597,8 @@ _p.write_text(_j3.dumps(_d, indent=1, ensure_ascii=False))
 
 # ================= Question pages compiled from the state pages above (every figure is the one on that state's page) =================
 ST = {}
-PENDING = {"/states/new-jersey/"}  # law passed but not yet in force: has its own page, left out of the by-state question pages until it starts
+import datetime as _dtp
+PENDING = {"/states/new-jersey/"} if _dtp.date.today() < _dtp.date(2027, 1, 1) else set()  # law passed but not yet in force: has its own page, left out of the by-state question pages until it starts
 for f in sorted((ROOT / "data/pet/pages").glob("state-*.json")):
     p = json.loads(f.read_text())
     if p["path"] in PENDING:
