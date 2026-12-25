@@ -222,6 +222,37 @@ def where(r):
     return ", ".join(x for x in [r.get("street"), r.get("city"), f'{r["state"]} {r.get("zip") or ""}'.strip()] if x)
 
 
+CITY_INDEX = []   # [city, ST, path, programs] for every built city page (home-page search, Dec 25 2026)
+
+FX = """<style>.find{background:#f0f8f7;border:1px solid #cfe7e3;border-radius:16px;padding:18px 20px;margin:22px 0}.find h2{margin:0 0 4px;font-size:22px}.find p{margin:0 0 10px;color:#3a4149;font-size:15px}
+.find form{display:flex;gap:8px;flex-wrap:wrap;position:relative}.find input{flex:1 1 260px;font:inherit;padding:11px 14px;border:2px solid #0b7a75;border-radius:999px;outline:none}.find button{font:inherit;font-weight:700;background:#0b7a75;color:#fff;border:0;border-radius:999px;padding:11px 20px;cursor:pointer}
+.find ul.sug{position:absolute;top:52px;left:0;right:0;max-width:560px;background:#fff;border:1px solid #d6dde3;border-radius:12px;list-style:none;margin:0;padding:6px 0;box-shadow:0 8px 24px rgba(0,0,0,.08);z-index:5}.find ul.sug:empty{display:none}.find ul.sug a{display:block;padding:8px 14px;text-decoration:none;color:#1b1f23}.find ul.sug a:hover,.find ul.sug a.on{background:#e8f4f2}.find ul.sug span{color:#5b6570;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.chips button{font:inherit;font-size:14px;font-weight:600;border:1.5px solid #0b7a75;background:#fff;color:#0b7a75;border-radius:999px;padding:6px 13px;cursor:pointer;transition:background .15s,color .15s}.chips button[aria-pressed=true]{background:#0b7a75;color:#fff}.prog[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){.prog{transition:opacity .2s}}</style>"""
+
+def city_search(site):
+    import json as _j
+    (site.dist / "assets").mkdir(parents=True, exist_ok=True)
+    (site.dist / "assets" / "cities.json").write_text(_j.dumps(sorted(CITY_INDEX), separators=(",", ":")))
+    return FX + """<div class="find"><h2>Find low-cost vet care in your city</h2><p>Type your city. We will take you to its page of low-cost clinics, spay and neuter, vaccines and emergency vets.</p>
+<form id="cf" role="search" onsubmit="return false"><input id="cq" type="search" placeholder="City, for example Phoenix" autocomplete="off" aria-label="Your city"><button id="cb" type="submit">Find care</button><ul class="sug" id="cs" role="listbox"></ul></form><p id="cm" class="src" style="margin-top:8px"></p></div>
+<script>(function(){var D=null,q=document.getElementById('cq'),s=document.getElementById('cs'),m=document.getElementById('cm'),f=document.getElementById('cf'),hit=[];
+function load(cb){if(D)return cb();fetch('/assets/cities.json').then(function(r){return r.json()}).then(function(j){D=j;cb()}).catch(function(){m.textContent='Search is not available right now. Pick your state below.'})}
+function e(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function find(v){v=v.toLowerCase().replace(/,.*$/,'').trim();if(v.length<2)return[];var a=[],b=[];D.forEach(function(c){var n=c[0].toLowerCase();if(n.indexOf(v)===0)a.push(c);else if(n.indexOf(v)>0)b.push(c)});return a.concat(b).slice(0,8)}
+function show(){load(function(){hit=find(q.value);s.innerHTML=hit.map(function(c){return '<li><a href="'+c[2]+'">'+e(c[0])+', '+c[1]+' <span>'+c[3]+' program'+(c[3]==1?'':'s')+'</span></a></li>'}).join('');m.textContent=''})}
+q.addEventListener('input',show);q.addEventListener('focus',function(){load(function(){})});
+f.addEventListener('submit',function(){load(function(){hit=find(q.value);if(hit.length)location.href=hit[0][2];else m.textContent='No city page yet for that name. Pick your state below to see programs that serve the whole state.'})})})();</script>"""
+
+def chips(rs):
+    from collections import Counter
+    c = Counter(k for r in rs for k in r["kinds"])
+    if len(rs) < 3 or len(c) < 2:
+        return ""
+    btn = "".join(f'<button type="button" data-k="{k}" aria-pressed="false">{esc(CAT[k]["label"])} ({c[k]:,})</button>' for k in ORDER if c[k])
+    return FX + f"""<div class="chips" role="group" aria-label="Show only"><button type="button" data-k="" aria-pressed="true">All ({len(rs):,})</button>{btn}</div>
+<script>(function(){{var g=document.currentScript.previousElementSibling;g.addEventListener('click',function(ev){{var b=ev.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}});var k=b.dataset.k;document.querySelectorAll('.prog').forEach(function(p){{p.hidden=!!k&&(' '+p.dataset.k+' ').indexOf(' '+k+' ')<0}})}})}})();</script>"""
+
 def card(r, prices=4):
     """One program on a state or city page: enough facts to act on, with a link to its full page."""
     t, t2 = tel(r.get("phone"))
@@ -278,6 +309,7 @@ def price_block(recs, where_txt):
 
 
 def build(site):
+    CITY_INDEX.clear()
     recs, clinics, osm_date = load()
     U = site.url
     st_recs = defaultdict(list); city_recs = defaultdict(list)
@@ -389,10 +421,11 @@ def build(site):
         fq, fld = faq(qas)
         body = f"""{MOTION}{strip(max(kinds, key=kinds.get))}<h1>Low-cost vet care in {esc(name)}, {esc(sn)}</h1>
 <p class="lede">{n_of(len(rs), 'low-cost or free program')} in {esc(name)}, checked on each organization's own website: {esc(', '.join(have))}.</p>
-{art.tiles([("paw", len(rs), "low-cost programs in " + name)] + [("heart", kinds[k], CAT[k]["label"].lower()) for k in ORDER if kinds[k]][:3])}
+{art.tiles([("paw", len(rs), "low-cost programs in " + name)] + [("heart", f"{kinds[k]:,}", CAT[k]["label"].lower()) for k in ORDER if kinds[k]][:3])}
+{chips(rs)}
 <p>Vet bills are hard to plan for, and the cheapest good option is rarely the first search result. This page lists the clinics and programs in {esc(name)} that say on their own websites that they are low-cost, free or income-based, with who qualifies and what they charge where they publish it. {f"Below them {'is' if len(sw) == 1 else 'are'} {n_of(len(sw), 'program')} that {'serves' if len(sw) == 1 else 'serve'} all of {esc(sn)}, and " if sw else "Below them is "}a plain list of {n_of(len(cl), 'veterinary clinic')} in {esc(name)} for regular care.</p>
 <h2>Low-cost and free programs in {esc(name)}</h2>
-{''.join(card(r) for r in rs)}
+{''.join(f'<div class="prog" data-k="{" ".join(r["kinds"])}">{card(r)}</div>' for r in rs)}
 {f'<h2>{esc(sn)} programs that also serve {esc(name)}</h2>' + ''.join(card(r, 0) for r in sw[:8]) if sw else ''}
 {f'<h2>All veterinary clinics in {esc(name)}</h2><p>These are general clinics, listed A to Z. We have not confirmed any of them as low-cost. Many will quote an exam fee by phone, and it costs nothing to call two or three and compare.</p><table><tr><th>Clinic</th><th>Address</th><th>Phone</th><th>Website</th></tr>{cl_rows}</table>' + (f'<p class="src">{len(cl) - 60} more clinics are not shown.</p>' if len(cl) > 60 else '') + (f'<p class="src">Clinic list includes data from © <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap contributors</a> (ODbL), read {esc(osm_date)}, and clinics confirmed on their own websites.</p>' if osm_used else '<p class="src">Clinics confirmed on their own websites.</p>') if cl_rows else ''}
 {fq}
@@ -401,6 +434,7 @@ def build(site):
         ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"Low-cost vet care in {name}, {st}", "numberOfItems": len(rs), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": r["name"], "url": U + f"/clinic/{r['slug']}/"} for i, r in enumerate(rs)]}
         path = city_url(st, ck)
         if site.gate(path, body, [1] * (len(rs) * 3 + len(cl))):
+            CITY_INDEX.append([name, st, path, len(rs)])
             site.page(path, f"Low-Cost Vet Care in {name}, {st}", f"{n_of(len(rs), 'low-cost or free vet program')} in {name}, {sn}: {', '.join(have[:4])}. Who qualifies, published prices, hours and phone numbers.", body, [(f"/{sslug[st]}/", sn)], [ld, fld])
             c["page"] = True
     live_city = {k for k, c in cities.items() if c.get("page")}
@@ -493,7 +527,7 @@ def build(site):
 
     # ---------- home ----------
     st_cards = "".join(f'<li><a href="/{sslug[s]}/">{esc(n)}</a> <span class="src">({len([r for r in st_recs[s] if r.get("page")])})</span></li>' for s, n in STATES.items() if st_recs.get(s + "_page"))
-    cat_cards = "".join(f'<li><a href="/{CAT[k]["slug"]}/">{esc(CAT[k]["label"])}</a><br><span class="src">{counts[k]} listed. For {esc(CAT[k]["want"])}.</span></li>' for k in ORDER if counts[k])
+    cat_cards = "".join(f'<li><a href="/{CAT[k]["slug"]}/">{esc(CAT[k]["label"])}</a><br><span class="src">{counts[k]:,} listed. For {esc(CAT[k]["want"])}.</span></li>' for k in ORDER if counts[k])
     pb, _ = price_block(live, "across the country")
     qas = [("How do I find a low-cost vet near me?", "Choose your state, then your city. Each city page lists the clinics and programs that say on their own websites that they are low-cost, free or income-based, with who qualifies, what they charge and how to book."),
            ("Is this site free?", "Yes. It is free to use, there is no sign-up, and no clinic or program pays to be listed or ranked."),
@@ -502,7 +536,8 @@ def build(site):
     fq, fld = faq(qas)
     body = f"""{MOTION}<div class="hero"><div><h1>Find low-cost vet care near you</h1>
 <p class="lede">{len(live):,} low-cost clinics, spay and neuter programs, vaccine clinics, pet food banks and 24-hour emergency hospitals in {n_states} states, each one checked on its own website.</p></div>{hero()}</div>
-{art.tiles([("paw", f"{len(live):,}", "low-cost programs listed"), ("heart", counts["spay_neuter"], "spay and neuter programs"), ("shield", counts["vaccines"], "vaccine clinics"), ("map", f"{len(clinics):,}", "veterinary clinics in the directory")])}
+{art.tiles([("paw", f"{len(live):,}", "low-cost programs listed"), ("heart", f"{counts['spay_neuter']:,}", "spay and neuter programs"), ("shield", f"{counts['vaccines']:,}", "vaccine clinics"), ("map", f"{len(clinics):,}", "veterinary clinics in the directory")])}
+{city_search(site)}
 <h2>What do you need?</h2><ul class="cards">{cat_cards}</ul>
 <h2 id="states">Low-cost vet care by state</h2><ul class="cards">{st_cards}</ul>
 {pb}
@@ -511,7 +546,8 @@ def build(site):
 <p>Behind the low-cost listings is a general directory of {len(clinics):,} veterinary clinics, shown on city pages so you can call around for regular care. We do not rate clinics, and we are not a clinic ourselves.</p>
 {fq}
 <p><a href="/guides/">Guides to paying less at the vet</a></p>"""
-    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": site.c["brand"], "url": U + "/", "description": "A free directory of low-cost, free and emergency veterinary care in the United States."}
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": site.c["brand"], "url": U + "/", "description": "A free directory of low-cost, free and emergency veterinary care in the United States.",
+          "publisher": {"@type": "Organization", "name": "AltMountain LLC", "url": U + "/about/", "email": site.c["contact"], "address": {"@type": "PostalAddress", "postOfficeBoxNumber": "2341", "addressLocality": "Vail", "addressRegion": "CO", "postalCode": "81658", "addressCountry": "US"}}}
     site.page("/", site.c["home_title"], f"Free directory of {len(live):,} low-cost vet clinics, spay and neuter programs, vaccine clinics, pet food banks and 24-hour emergency vets, by state and city.", body, [], [ld, fld])
 
     # ---------- guides ----------
@@ -608,5 +644,7 @@ def build(site):
 <h2>Corrections and additions</h2>
 <p>Run a low-cost program that is missing, or see something out of date? Email <a href="mailto:{site.c['contact']}">{site.c['contact']}</a> with a link to the page on your website that shows the details. Listings are free.</p>"""
     site.page("/about/", f"About {site.c['brand']}", f"What {site.c['brand']} is, how each listing is checked on the organization's own website, and who publishes it.", about)
-    site.page("/guides/", "Guides to Paying Less at the Vet", "Plain guides to finding low-cost vet care, help with vet bills, spay and neuter programs and what to do in a pet emergency.", f'<h1>Guides to paying less at the vet</h1><p class="lede">Short, plain guides built on the programs in this directory.</p><ul class="cards">{gl}</ul>')
+    site.page("/guides/", "Guides to Paying Less at the Vet", "Plain guides to finding low-cost vet care, help with vet bills, spay and neuter programs and what to do in a pet emergency.", f'<h1>Guides to paying less at the vet</h1><p class="lede">Short, plain guides built on the programs in this directory.</p><ul class="cards">{gl}</ul>'
+          f'<h2>Where to start</h2><p>If your pet is hurt or sick right now, start with the emergency guide and call ahead on the way, so the hospital is ready and can tell you what a first exam costs. If the problem can wait a day or two, the guide to finding low-cost care walks through who runs low-cost clinics, how to get an appointment and what to ask before you book. For planned care, the spay and neuter and vaccine guides explain how vouchers, clinic days and income rules usually work.</p>'
+          f'<p>Each guide links straight to the matching programs in your state, and every program page shows who qualifies, what it charges where it publishes prices, and the pages we read it from. We list {len(live):,} programs in {n_states} states, and we update a listing whenever an organization changes its own website. If you spot something out of date, tell us at <a href="mailto:{site.c["contact"]}">{site.c["contact"]}</a> and we will check it against the source and fix it.</p>')
     return {"programs": len(live), "cities": len(live_city), "clinics": len(clinics)}

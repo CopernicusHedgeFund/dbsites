@@ -4,7 +4,7 @@ import re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 bad_total = 0
-for d in ("dist_move", "dist_pet", "dist_cat"):
+for d in ("dist_move", "dist_pet", "dist_cat", "dist_vet"):
     base = ROOT / d; bad = {}
     for f in base.rglob("*.html"):
         for href in set(re.findall(r'(?:href|src)="(/[^"#?]*)', f.read_text(errors="replace"))):
