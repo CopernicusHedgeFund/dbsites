@@ -892,6 +892,51 @@
     "https://www.lafayettela.gov/news/posts/lafayette-animal-shelter-care-center-to-host-free-drive-through-rabies-vaccination-clinic-for-dogs/"
    ],
    "checked": "December 2026"
+  },
+  {
+   "state": "LA",
+   "name": "Caddo Parish Animal Services Free Rabies and Microchip Clinics",
+   "kinds": [
+    "free_vet",
+    "vaccines",
+    "microchip"
+   ],
+   "city": "Shreveport",
+   "street": "",
+   "zip": "",
+   "phone": "318-226-6624",
+   "website": "https://caddo.gov/",
+   "service_area": "Caddo Parish residents (Shreveport area); held at changing sites such as church or school parking lots",
+   "run_by": "Caddo Parish government (Department of Animal Services and Mosquito Control)",
+   "about": "The parish animal services department holds free drive-thru clinics that give 1-year rabies shots and microchips to pets owned by Caddo Parish residents. The most recent clinic on the parish site was Saturday April 18, 2026, 10:00am-2:00pm at Summer Grove Baptist Church in Shreveport; earlier clinics were held in spring and September of previous years at other locations. Service is first come, first served, and handouts on low-cost spay/neuter, mosquito and heartworm prevention are given out. Watch the parish news page for the next date.",
+   "services": [
+    "free 1-year rabies vaccine",
+    "free microchip",
+    "handouts on low-cost spay/neuter"
+   ],
+   "eligibility": "Pets owned by residents of Caddo Parish; dogs, cats and ferrets for the rabies shot.",
+   "prices": [
+    {
+     "item": "rabies shot at the free drive-thru clinic",
+     "price": "Free",
+     "as_shown": "April 2026"
+    },
+    {
+     "item": "microchip at the free drive-thru clinic",
+     "price": "Free",
+     "as_shown": "April 2026"
+    }
+   ],
+   "booking": "No appointment; drive-thru, first come first served on clinic days. Call Animal Services at 318-226-6624 for details.",
+   "hours": "April 18, 2026: 10:00am-2:00pm (Summer Grove Baptist Church, 8924 Jewella Ave, Shreveport)",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs, cats and ferrets",
+   "src": [
+    "https://caddo.gov/?p=13553",
+    "https://caddo.gov/caddo-parish-to-hold-free-rabies-and-microchip-clinic-september-24/"
+   ],
+   "checked": "December 2026"
   }
  ],
  "cities2": {
@@ -1029,6 +1074,67 @@
      "Lafayette Animal Emergency Clinic",
      "https://www.petinsurancereview.com/find-a-vet/la/lafayette/lafayette-animal-emergency-clinic",
      "page would not load"
+    ]
+   ]
+  },
+  "Ruston": {
+   "date": "2026-12-25",
+   "examined": 3,
+   "searches": 12,
+   "records_now": 1,
+   "outcomes": [
+    [
+     "Lincoln Parish Spay/Neuter Voucher Program",
+     "https://lincolnparish.org/node/4327",
+     "already have"
+    ],
+    [
+     "Robinson's Rescue Low Cost Spay/Neuter",
+     "https://www.alleycat.org/listing/robinsons-rescue-low-cost-spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Caddo Parish Animal Services",
+     "https://caddo.gov/",
+     "already have"
+    ]
+   ]
+  },
+  "Shreveport": {
+   "date": "2026-12-25",
+   "examined": 6,
+   "searches": 12,
+   "records_now": 2,
+   "outcomes": [
+    [
+     "Caddo Parish Animal Services",
+     "https://caddo.gov/",
+     "recorded"
+    ],
+    [
+     "Robinson's Rescue Low Cost Spay/Neuter",
+     "https://www.alleycat.org/listing/robinsons-rescue-low-cost-spay-neuter-clinic/",
+     "already have"
+    ],
+    [
+     "Humane Society of Northwest Louisiana",
+     "https://hsnwla.com/",
+     "no prices or services published"
+    ],
+    [
+     "Vetco Animal Hospital at Petco Shreveport",
+     "https://stores.petco.com/la/shreveport/vet-hospital-shreveport-la-.html",
+     "page would not load"
+    ],
+    [
+     "LowCostVaccination.com",
+     "https://lowcostvaccination.com/",
+     "already have"
+    ],
+    [
+     "Animal Emergency Clinic Inc",
+     "https://www.petinsurancereview.com/amp/find-a-vet/la/shreveport/animal-emergency-clinic-inc",
+     "no prices or services published"
     ]
    ]
   }
