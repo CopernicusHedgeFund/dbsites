@@ -6,5 +6,379 @@
   "Washington, D.C.": "2026-12-09",
   "Washington Navy Yard": "2026-12-09"
  },
- "records": []
+ "records": [
+  {
+   "state": "DC",
+   "name": "Brandywine Valley SPCA DC Village Animal Health Center",
+   "kinds": [
+    "low_cost_vet",
+    "microchip",
+    "spay_neuter",
+    "vaccines"
+   ],
+   "city": "Washington",
+   "street": "4 DC Village Lane SW",
+   "zip": "20032",
+   "phone": "(202) 888-8387",
+   "website": "https://www.bvspca.org/dc/",
+   "service_area": "Washington, DC; community cat surgery is for cats living in the District",
+   "run_by": "nonprofit animal welfare organization (Brandywine Valley SPCA)",
+   "about": "The Brandywine Valley SPCA runs animal care and control for the District on behalf of DC Health, and its DC Village campus includes a low-cost animal health center. The Express Pet Health clinic offers routine wellness exams, vaccine packages and preventive medications at prices the group describes as lower than private practices. Spay and neuter surgery for dogs and cats is priced by dog weight, and community (feral) cats brought in humane traps get free spay or neuter surgery plus rabies and FVRCP vaccines.",
+   "services": [
+    "wellness exams",
+    "vaccine packages for puppies, dogs, kittens and cats",
+    "a la carte vaccines",
+    "heartworm and FeLV/FIV testing",
+    "microchips",
+    "flea, tick and heartworm preventives",
+    "dog and cat spay and neuter",
+    "free return-to-field surgery for community cats",
+    "nail trims"
+   ],
+   "eligibility": "Express Pet Health is open to the public by appointment. Free community cat surgery is intended for community cats living in the District; appointments are needed for 12 or more cats or for cats from outside the District.",
+   "prices": [
+    {
+     "item": "cat neuter (male)",
+     "price": "$70",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "cat spay (female)",
+     "price": "$80",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter under 40 lbs (male)",
+     "price": "$160",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay under 40 lbs (female)",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 40-60 lbs",
+     "price": "$180",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 40-60 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 60-80 lbs",
+     "price": "$200",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 60-80 lbs",
+     "price": "$220",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 80-100 lbs",
+     "price": "$250",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 80-100 lbs",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog neuter 100+ lbs",
+     "price": "$270",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "dog spay 100+ lbs",
+     "price": "$320",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "wellness exam by a veterinarian",
+     "price": "$55",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "vet tech exam",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "puppy package",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "canine plus package",
+     "price": "$150",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "kitten package",
+     "price": "$60",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline package",
+     "price": "$90",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "feline plus package",
+     "price": "$120",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 1-year",
+     "price": "$30",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "rabies vaccine 3-year",
+     "price": "$35",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "FVRCP vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "DA2PPV vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Bordetella vaccine",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "microchip",
+     "price": "$25",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat spay/neuter with rabies and FVRCP vaccines",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Express Pet Health requires an appointment: call (202) 888-VETS. Spay and neuter surgery is scheduled by phone at (202) 888-8387. Community cat surgery is walk-in Monday to Friday at DC Village with cats in humane live traps; drop-off 8:00-8:30 a.m., pick-up 5:30-6:30 p.m.",
+   "hours": "Express Pet Health clinic Tue-Fri 9am-6pm, appointments required",
+   "open_24h_confirmed": false,
+   "payment": "Spay and neuter payment is by credit card only (no cash or checks).",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.bvspca.org/dc/",
+    "https://www.bvspca.org/dc/for-your-pet/wellness-clinic",
+    "https://www.bvspca.org/dc/for-your-pet/spay-neuter",
+    "https://www.bvspca.org/dc/for-your-pet/community-cats"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DC",
+   "name": "Humane Rescue Alliance",
+   "kinds": [
+    "pet_food",
+    "spay_neuter"
+   ],
+   "city": "Washington",
+   "street": "71 Oglethorpe St NW",
+   "zip": "20011",
+   "phone": "202-723-5730",
+   "website": "https://www.humanerescuealliance.org/",
+   "service_area": "Washington, DC; pet pantry is for DC residents",
+   "run_by": "nonprofit humane society",
+   "about": "The Humane Rescue Alliance runs a free Pet Pantry for DC pet owners who need help buying food, with distributions on a monthly schedule at three community sites. It also offers a trap-neuter-return package for community cats that bundles surgery, ear tip, tattoo, microchip, rabies and FVRCP vaccines and a flea and tick preventative for a flat fee. Animal control in the District moved to the Brandywine Valley SPCA on January 1, 2025.",
+   "services": [
+    "free pet food through the Pet Pantry",
+    "community cat trap-neuter-return package",
+    "humane trap loans with refundable deposit",
+    "help arranging vaccination and spay/neuter for pantry clients"
+   ],
+   "eligibility": "Pet Pantry is open to any pet owner who lives in DC; bring proof of DC residency the first time and complete an enrollment form. Within six months of enrollment, clients must show proof of up-to-date vaccines and spay/neuter for each animal. Food is limited to once a month for each enrolled animal. TNR package requires an appointment and the cat must arrive in a humane trap.",
+   "prices": [
+    {
+     "item": "community cat TNR package (DC residents)",
+     "price": "$50",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "community cat TNR package (non-DC residents)",
+     "price": "$100",
+     "as_shown": "December 2026"
+    },
+    {
+     "item": "Pet Pantry food",
+     "price": "free",
+     "as_shown": "December 2026"
+    }
+   ],
+   "booking": "Pet Pantry: show up during a scheduled distribution; first visit includes enrollment and an ID card used for later visits. TNR: call 202-723-5730 for an appointment.",
+   "hours": "Pet Pantry: first Thursday of the month 11am-1pm at Urban Outreach, 5343 C St. SE; third Friday 12-2pm at Union Temple Baptist Church (rear parking lot); last Friday 12-2pm at Bread for the City. May be closed or rescheduled below 32 degrees F.",
+   "open_24h_confirmed": false,
+   "payment": "",
+   "species": "dogs and cats",
+   "src": [
+    "https://www.humanerescuealliance.org/petpantry",
+    "https://www.humanerescuealliance.org/communitycats",
+    "https://www.humanerescuealliance.org/our-services"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DC",
+   "name": "VEG H Street (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Washington",
+   "street": "925 H Street NE #5",
+   "zip": "20002",
+   "phone": "(202) 794-7492",
+   "website": "https://www.veg.com/locations/washington-dc/h-street",
+   "service_area": "Washington, DC",
+   "run_by": "private emergency veterinary group",
+   "about": "VEG H Street is an emergency room and urgent care clinic for pets at 925 H Street Northeast in Washington, DC. Its own website describes it as a 24/7 emergency clinic that sees any kind of pet, including exotics, for problems ranging from accident wounds and vomiting to complex surgeries. Pet owners are invited to call the clinic and speak with a veterinarian before coming in, which helps them decide how urgent a problem is. It is part of the Veterinary Emergency Group, which also runs a second District location in Georgetown.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "emergency surgery",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (202) 794-7492 to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/h-street",
+    "https://www.veg.com/locations/washington-dc/h-street"
+   ],
+   "checked": "December 2026"
+  },
+  {
+   "state": "DC",
+   "name": "VEG Georgetown (Veterinary Emergency Group)",
+   "kinds": [
+    "emergency_24h"
+   ],
+   "city": "Washington",
+   "street": "2311 M Street NW",
+   "zip": "20037",
+   "phone": "(202) 946-6469",
+   "website": "https://www.veg.com/locations/washington-dc/georgetown",
+   "service_area": "Washington, DC",
+   "run_by": "private emergency veterinary group",
+   "about": "VEG Georgetown is an emergency room and urgent care clinic for pets at 2311 M Street Northwest in Washington, DC. Its own website describes it as a 24/7 emergency clinic that sees any kind of pet, including exotics, for everything from accident wounds to vomiting to complex surgeries. Pet owners are invited to call the clinic and speak with a veterinarian before coming in. It is part of the Veterinary Emergency Group, which also runs a second District location on H Street Northeast.",
+   "services": [
+    "24/7 emergency care",
+    "urgent care",
+    "exotic pet emergencies"
+   ],
+   "eligibility": "",
+   "prices": [],
+   "booking": "Call (202) 946-6469 to speak with a veterinarian.",
+   "hours": "Open 24 hours, 7 days a week",
+   "open_24h_confirmed": true,
+   "payment": "",
+   "species": "dogs, cats and exotic pets",
+   "src": [
+    "https://www.veg.com/lp/georgetown",
+    "https://www.veg.com/locations/washington-dc/georgetown"
+   ],
+   "checked": "December 2026"
+  }
+ ],
+ "cities2": {
+  "Washington": {
+   "date": "2026-12-25",
+   "examined": 6,
+   "searches": 10,
+   "records_now": 4,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA DC Village",
+     "https://www.bvspca.org/dc/",
+     "recorded"
+    ],
+    [
+     "Humane Rescue Alliance",
+     "https://www.humanerescuealliance.org/",
+     "recorded"
+    ],
+    [
+     "VEG H Street",
+     "https://www.veg.com/lp/h-street",
+     "recorded"
+    ],
+    [
+     "VEG Georgetown",
+     "https://www.veg.com/lp/georgetown",
+     "recorded"
+    ],
+    [
+     "DC Health animal services",
+     "https://dchealth.dc.gov/service/information-spay-and-neutering-your-pet",
+     "no prices or services published"
+    ],
+    [
+     "VCA SouthPaws Veterinary Specialists",
+     "https://vcahospitals.com/southpaws",
+     "not low-cost"
+    ]
+   ]
+  },
+  "Washington, D.C.": {
+   "date": "2026-12-25",
+   "examined": 6,
+   "searches": 8,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA DC Village",
+     "https://www.bvspca.org/dc/",
+     "already have"
+    ],
+    [
+     "Humane Rescue Alliance",
+     "https://www.humanerescuealliance.org/",
+     "already have"
+    ],
+    [
+     "VEG H Street",
+     "https://www.veg.com/lp/h-street",
+     "already have"
+    ],
+    [
+     "VEG Georgetown",
+     "https://www.veg.com/lp/georgetown",
+     "already have"
+    ],
+    [
+     "DC Health animal services",
+     "https://dchealth.dc.gov/service/information-spay-and-neutering-your-pet",
+     "no prices or services published"
+    ],
+    [
+     "VCA SouthPaws Veterinary Specialists",
+     "https://vcahospitals.com/southpaws",
+     "not low-cost"
+    ]
+   ]
+  }
+ }
 }
