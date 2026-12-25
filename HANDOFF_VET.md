@@ -7,7 +7,7 @@ Ward is moving the low-cost vet site to the session that runs the shelter, rescu
 - Domain: lowcostvetnearme.com (Ward bought it Dec 9, 2026). petvetdirectory.com is a spare, not forwarded.
 - Owner: AltMountain LLC, for-profit. Part of FurArk™ (header line "a FurArk™ site" linking to furark.com, footer with the vet-advice disclaimer, TM never ®).
 - Focus (Ward): low-cost care first (low-cost and nonprofit clinics, spay/neuter, vaccine clinics, 24-hour emergency, help with vet bills, pet food banks), full vet directory behind it.
-- Status: **built, NOT launched.** Ward: do not launch until he says go.
+- Status: **LAUNCHED Dec 25, 2026** on Ward's go (see NOTES.md). Weekly gated release runs on its own.
 - Hosting: attached to Ward's GoDaddy hosting Dec 9 (empty folder, nothing deployed). No cron yet.
 
 ## 2. How it is built
