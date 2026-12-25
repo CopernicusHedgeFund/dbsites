@@ -19,7 +19,7 @@ TODAY = date.today()
 LEGAL_ORG = "AltMountain LLC"
 # FurArk(TM): umbrella brand for AltMountain LLC pet sites (handoff from the trademark session, Dec 25, 2026). Not registered: use TM, never (R).
 # Spell it "FurArk"; use it only as an adjective ("a FurArk site"). Set FURARK_LIVE once furark.com serves a real page, so the header line links there.
-FURARK_LIVE = False
+FURARK_LIVE = True   # furark.com live since Dec 25, 2026
 LEGAL_ADDR = "PO Box 2341, Vail, CO 81658"
 INDEXNOW_KEY = "7f3c9a1e5b2d48c6a0e4f19d3b6c8a52"
 MIN_WORDS = 350      # visible words on a content page
