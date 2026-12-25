@@ -13,6 +13,7 @@
    "kinds": [
     "low_cost_vet",
     "microchip",
+    "pet_food",
     "spay_neuter",
     "vaccines"
    ],
@@ -23,7 +24,7 @@
    "website": "https://www.bvspca.org/dc/",
    "service_area": "Washington, DC; community cat surgery is for cats living in the District",
    "run_by": "nonprofit animal welfare organization (Brandywine Valley SPCA)",
-   "about": "The Brandywine Valley SPCA runs animal care and control for the District on behalf of DC Health, and its DC Village campus includes a low-cost animal health center. The Express Pet Health clinic offers routine wellness exams, vaccine packages and preventive medications at prices the group describes as lower than private practices. Spay and neuter surgery for dogs and cats is priced by dog weight, and community (feral) cats brought in humane traps get free spay or neuter surgery plus rabies and FVRCP vaccines.",
+   "about": "The Brandywine Valley SPCA runs animal care and control for the District on behalf of DC Health, and its DC Village campus includes a low-cost animal health center. The Express Pet Health clinic offers routine wellness exams, vaccine packages and preventive medications at prices the group describes as lower than private practices. Spay and neuter surgery for dogs and cats is priced by dog weight, and community (feral) cats brought in humane traps get free spay or neuter surgery plus rabies and FVRCP vaccines. The group also runs a free pet food pantry with monthly distributions at DC Village and its Ivy City Adoption Center.",
    "services": [
     "wellness exams",
     "vaccine packages for puppies, dogs, kittens and cats",
@@ -33,7 +34,8 @@
     "flea, tick and heartworm preventives",
     "dog and cat spay and neuter",
     "free return-to-field surgery for community cats",
-    "nail trims"
+    "nail trims",
+    "free pet food pantry"
    ],
    "eligibility": "Express Pet Health is open to the public by appointment. Free community cat surgery is intended for community cats living in the District; appointments are needed for 12 or more cats or for cats from outside the District.",
    "prices": [
@@ -171,10 +173,15 @@
      "item": "community cat spay/neuter with rabies and FVRCP vaccines",
      "price": "free",
      "as_shown": "December 2026"
+    },
+    {
+     "item": "pet food pantry",
+     "price": "free",
+     "as_shown": "December 2026"
     }
    ],
    "booking": "Express Pet Health requires an appointment: call (202) 888-VETS. Spay and neuter surgery is scheduled by phone at (202) 888-8387. Community cat surgery is walk-in Monday to Friday at DC Village with cats in humane live traps; drop-off 8:00-8:30 a.m., pick-up 5:30-6:30 p.m.",
-   "hours": "Express Pet Health clinic Tue-Fri 9am-6pm, appointments required",
+   "hours": "Express Pet Health clinic Tue-Fri 9am-6pm, appointments required; free Pet Food Pantry first Sunday of each month 9-11am at 4 DC Village Lane SW and third Sunday 9-11am at the Ivy City Adoption Center, 1516 Okie Street NE",
    "open_24h_confirmed": false,
    "payment": "Spay and neuter payment is by credit card only (no cash or checks).",
    "species": "dogs and cats",
@@ -182,7 +189,8 @@
     "https://www.bvspca.org/dc/",
     "https://www.bvspca.org/dc/for-your-pet/wellness-clinic",
     "https://www.bvspca.org/dc/for-your-pet/spay-neuter",
-    "https://www.bvspca.org/dc/for-your-pet/community-cats"
+    "https://www.bvspca.org/dc/for-your-pet/community-cats",
+    "https://bvspca.org/dc/pet-food-assistance"
    ],
    "checked": "December 2026"
   },
@@ -377,6 +385,44 @@
      "VCA SouthPaws Veterinary Specialists",
      "https://vcahospitals.com/southpaws",
      "not low-cost"
+    ]
+   ]
+  },
+  "Washington Navy Yard": {
+   "date": "2026-12-25",
+   "examined": 6,
+   "searches": 6,
+   "records_now": 0,
+   "outcomes": [
+    [
+     "Brandywine Valley SPCA DC",
+     "https://www.bvspca.org/dc/",
+     "updated"
+    ],
+    [
+     "Humane Rescue Alliance",
+     "https://www.humanerescuealliance.org/",
+     "already have"
+    ],
+    [
+     "Small Door Veterinary Navy Yard",
+     "https://www.smalldoorvet.com/locations/washington-dc/navy-yard/",
+     "not low-cost"
+    ],
+    [
+     "Bond Vet",
+     "https://www.bondvet.com/",
+     "not low-cost"
+    ],
+    [
+     "DC Health animal services",
+     "https://dchealth.dc.gov/node/1761586",
+     "no prices or services published"
+    ],
+    [
+     "District Veterinary Hospital Navy Yard",
+     "https://www.districtvethospital.com/",
+     "page would not load"
     ]
    ]
   }
